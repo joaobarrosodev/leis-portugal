@@ -1,11 +1,13 @@
 ###### Artigo 150.º — Tutela
 
-1 - O poder de tutela sobre as instituições de ensino superior é exercido pelo departamento governamental com responsabilidade pelo sector do ensino superior, tendo em vista, fundamentalmente, o cumprimento da lei e a defesa do interesse público.
+1 - O poder de tutela sobre as instituições de ensino superior é exercido pelo membro do Governo responsável pela área do ensino superior, tendo em vista, fundamentalmente, o cumprimento da lei e a defesa do interesse público.
 
 2 - Compete à instância tutelar, para além dos poderes específicos atribuídos pela presente lei:
 
 a) Conhecer e decidir dos recursos cuja interposição esteja prevista em disposição legal expressa;
 
-b) Praticar os outros actos previstos na lei.
+b) Praticar os outros atos previstos na lei.
 
-3 - Compete igualmente ao ministro da tutela convocar eleições para os órgãos das instituições de ensino superior, bem como desencadear o procedimento de eleição do reitor ou presidente, se os órgãos competentes o não fizerem em devido tempo.
+3 - Compete, igualmente, ao membro do Governo responsável pela área do ensino superior convocar eleições para os órgãos das instituições de ensino superior, bem como desencadear o procedimento de eleição do reitor, se os órgãos competentes o não fizerem no devido prazo.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

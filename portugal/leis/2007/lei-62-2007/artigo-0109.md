@@ -6,26 +6,24 @@
 
 3 - Integram o património de cada instituição de ensino superior pública, designadamente:
 
-a) Os imóveis por esta adquiridos ou construídos, mesmo que em terrenos pertencentes ao Estado, após, conforme o caso, a entrada em vigor da Lei n.º 108/88, de 24 de Setembro, e da Lei n.º 54/90, de 5 de Setembro;
+a) Os imóveis por esta adquiridos ou construídos, mesmo que em terrenos pertencentes ao Estado, após, conforme o caso, a entrada em vigor da <a href="https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494"><u>Lei n.º 108/88</u></a>, de 24 de setembro, e da <a href="https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606"><u>Lei n.º 54/90</u></a>, de 5 de setembro;
 
 b) Os imóveis do domínio privado do Estado que, nos termos legais, tenham sido transferidos para o seu património.
 
-4 - As instituições de ensino superior públicas podem administrar bens do domínio público ou privado do Estado ou de outra colectividade territorial que lhes tenham sido cedidas pelo seu titular, nas condições previstas na lei e nos protocolos firmados com as mesmas entidades.
+4 - As instituições de ensino superior públicas podem administrar bens do domínio público ou privado do Estado ou de outra coletividade territorial que lhes tenham sido cedidas pelo seu titular, nas condições previstas na lei e nos protocolos firmados com as mesmas entidades.
 
-5 - As instituições de ensino superior públicas podem adquirir e arrendar terrenos ou edifícios indispensáveis ao seu funcionamento, nos termos da lei.
+5 - As instituições de ensino superior públicas podem adquirir e arrendar bens imóveis indispensáveis ao seu funcionamento, nos termos da lei.
 
 6 - As instituições de ensino superior públicas podem dispor livremente do seu património, com as limitações estabelecidas na lei e nos seus estatutos.
 
-7 - A alienação, a permuta e a oneração de património ou a cedência do direito de superfície carecem de autorização por despacho conjunto do ministro responsável pela área das finanças e do ministro da tutela.
+7 - A alienação, a permuta, a oneração de património imóvel e a cedência do direito de superfície, desde que cumprido o disposto no n.º 10, carecem de autorização por despacho do membro do Governo responsável pela área do ensino superior, com comunicação ao membro do Governo responsável pela área das finanças.
 
-8 - Os imóveis que integram o património das instituições de ensino superior públicas não universitárias e que tenham deixado de ser necessários ao desempenho das atribuições e competências da instituição são, salvo quando construídos ou adquiridos através do recurso exclusivo a receitas próprias ou adquiridos por doação, incorporados no património do Estado, mediante despacho conjunto do ministro responsável pela área das finanças e do ministro da tutela, ouvida a instituição.
+8 - [Revogado.]
 
-9 - A percentagem do produto da alienação do património imóvel das instituições de ensino superior públicas que reverte para estas é fixada por despacho conjunto do ministro responsável pela área das finanças e do ministro da tutela e:
+9 - A aquisição e a cedência de utilização, onerosa ou gratuita, o arrendamento e a locação financeira, bem como o despejo por ocupação sem título, são da competência exclusiva dos órgãos de governo das instituições de ensino superior públicas, para os efeitos previstos no <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402"><u>Decreto-Lei n.º 280/2007</u></a>, de 7 de agosto, que estabelece o regime jurídico do património imobiliário público.
 
-a) É utilizado para despesas de investimento;
+10 - O produto da alienação de bens móveis e imóveis que integram o património próprio das instituições de ensino superior públicas, bem como a receita proveniente de cedência do direito de superfície, de cedência de utilização, de arrendamento e de qualquer outra forma de disposição e administração de património próprio, reverte na sua totalidade para a respetiva instituição, só podendo ser aplicado, após aprovação pelo conselho geral, em outros investimentos que passem a integrar o seu ativo imobilizado e se destinem exclusivamente à construção, reabilitação ou aquisição de bens destinados a atividades de ensino, investigação ou desenvolvimento, ou à construção de residências para estudantes.
 
-b) Não pode ser inferior a 50  %;
+11 - As instituições de ensino superior públicas mantêm atualizado o inventário do seu património, bem como o cadastro dos bens do domínio público ou privado do Estado que estejam sob a sua administração.
 
-c) Pode ser de até 100  % quando se destine exclusivamente à construção, reabilitação ou aquisição de bens destinados a actividades de ensino, investigação ou desenvolvimento.
-
-10 - As instituições de ensino superior públicas mantêm actualizado o inventário do seu património, bem como o cadastro dos bens do domínio público ou privado do Estado que tenham a seu cuidado.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

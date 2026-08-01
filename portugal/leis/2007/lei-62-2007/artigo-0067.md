@@ -6,8 +6,12 @@
 
 a) As atribuições da instituição;
 
-b) A estrutura dos órgãos de governo e de gestão, a composição e os modos de eleição ou designação dos seus membros, a duração dos mandatos e os modos da sua cessação;
+b) A estrutura dos órgãos de governo, de gestão e de controlo, a composição e os modos de eleição ou designação dos seus membros, a duração dos mandatos e os modos da sua cessação;
 
 c) A competência dos vários órgãos;
 
 d) O regime de autonomia das unidades orgânicas e os respectivos órgãos.
+
+3 - Os estatutos preveem que as listas de candidatos aos órgãos das instituições de ensino superior promovem a igualdade entre homens e mulheres, nos termos do artigo 6.º da Lei n.º 26/2019, de 28 de março.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

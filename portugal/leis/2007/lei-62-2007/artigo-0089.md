@@ -1,5 +1,9 @@
-###### Artigo 89.º — Destituição do reitor e do presidente
+###### Artigo 89.º — Destituição do reitor
 
-1 - Em situação de gravidade para a vida da instituição, o conselho geral convocado pelo presidente ou por um terço dos seus membros pode deliberar, por maioria de dois terços dos seus membros, a suspensão do reitor ou do presidente e, após o devido procedimento administrativo, por idêntica maioria, a sua destituição.
+1 - Em situação de gravidade para a vida da instituição, o conselho geral, convocado pelo presidente ou por um terço dos seus membros, pode deliberar, por maioria de dois terços dos seus membros, a suspensão do reitor e, após o devido procedimento administrativo, por idêntica maioria, a sua destituição.
 
-2 - As decisões de suspender ou de destituir o reitor ou o presidente só podem ser votadas em reuniões especificamente convocadas para o efeito.
+2 - As decisões de suspender ou de destituir o reitor só podem ser votadas em reuniões especificamente convocadas para o efeito.
+
+3 - As decisões referidas no número anterior são homologadas pelo membro do Governo responsável pela área do ensino superior, sem prejuízo do disposto no artigo 133.º
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

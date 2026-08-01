@@ -8,22 +8,20 @@ b) Consolidação do orçamento e das contas da instituição e das suas unidade
 
 c) Eficiência no uso dos meios financeiros disponíveis;
 
-d) Obrigação de comunicação, ao ministro responsável pela área das finanças e ao ministro da tutela, dos instrumentos de gestão previsional e de prestação de contas;
+d) Dever de comunicação, aos membros do Governo responsáveis pelas áreas das finanças e do ensino superior, dos instrumentos de gestão previsional e de prestação de contas;
 
-e) Sujeição à fiscalização e inspecção do ministério responsável pela área das finanças.
+e) Sujeição à fiscalização e inspeção do ministério responsável pela área das finanças.
 
-2 - As instituições de ensino superior públicas estão sujeitas ao Plano Oficial de Contabilidade Pública para o Sector da Educação (POC-Educação).
+2 - As instituições de ensino superior públicas estão sujeitas ao Sistema de Normalização Contabilística para as Administrações Públicas (SNC-AP).
 
-3 - As instituições de ensino superior públicas estão sujeitas ao estabelecido na lei quanto ao equilíbrio orçamental e à disciplina das finanças públicas.
+3 - As instituições de ensino superior públicas estão sujeitas à regra do equilíbrio orçamental, prevista no artigo 27.º da Lei de Enquadramento Orçamental, aprovada em anexo à <a href="https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477"><u>Lei n.º 151/2015</u></a>, de 11 de setembro, sem prejuízo de poderem ser dispensadas da sua aplicação, nos termos do n.º 4 do mesmo artigo, e de o decreto-lei de execução orçamental poder estabelecer não lhes serem aplicáveis as disposições sobre utilização condicionada das dotações orçamentais e cativações, previstas na lei do Orçamento do Estado e nesse decreto-lei.
 
-4 - As regras aplicáveis às instituições de ensino superior públicas quanto ao equilíbrio orçamental:
+4 - O disposto no número anterior não prejudica o previsto no n.º 4 do artigo 6.º-A do Estatuto da Aposentação, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188"><u>Decreto-Lei n.º 498/72</u></a>, de 9 de dezembro.
 
-a) São, para aquelas que já adoptem o Plano Oficial de Contabilidade Pública para o Sector da Educação e que tenham as contas certificadas, as constantes do n.º 2 do artigo 84.º da Lei n.º 91/2001, de 20 de Agosto, alterada pela Lei Orgânica n.º 2/2002, de 28 de Agosto, e pelas Leis n.os 23/2003, de 2 de Julho, e 48/2004, de 24 de Agosto, sem prejuízo da aplicação concomitante dos n.os 3 e 4 do artigo 25.º do mesmo diploma, de acordo com os critérios fixados por despacho conjunto do ministro responsável pela área das finanças e do ministro da tutela;
+5 - No caso de incumprimento do disposto no n.º 3, as instituições de ensino superior públicas podem ser penalizadas no exercício orçamental subsequente, no âmbito da execução orçamental, com a dedução na transferência do Orçamento do Estado a que teriam direito de um valor equivalente a 100 % do défice registado, sem prejuízo da responsabilidade financeira daí emergente.
 
-b) São, para as restantes, as constantes do artigo 25.º da Lei n.º 91/2001, de 20 de Agosto.
-
-5 - No caso de incumprimento do disposto no número anterior as instituições de ensino superior públicas podem ser penalizadas no exercício orçamental subsequente, no âmbito da execução orçamental, com a dedução na transferência do Orçamento do Estado a que teriam direito de um valor equivalente a 100  % do défice registado, sem prejuízo da responsabilidade financeira em causa.
-
-6 - Em caso de incumprimento injustificado dos deveres de informação previstos no presente artigo, bem como dos respectivos prazos, pode ser retido até 10  % do duodécimo das transferências correntes do Orçamento do Estado por cada mês de atraso.
+6 - Em caso de incumprimento injustificado dos deveres de informação previstos no presente artigo, bem como dos respetivos prazos, pode ser retido até 10 % do duodécimo das transferências correntes do Orçamento do Estado por cada mês de atraso.
 
 7 - São nulas e implicam responsabilidade financeira as decisões que determinem ou autorizem a realização de despesas ilegais ou sem cobertura orçamental.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

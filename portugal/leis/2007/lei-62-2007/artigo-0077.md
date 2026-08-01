@@ -1,6 +1,6 @@
-###### Artigo 77.º — Órgãos de governo das universidades e dos institutos universitários
+###### Artigo 77.º — Órgãos de governo das universidades, das universidades politécnicas, dos institutos universitários e dos institutos politécnicos
 
-1 - O governo das universidades e dos institutos universitários é exercido pelos seguintes órgãos:
+1 - O governo das universidades, das universidades politécnicas, dos institutos universitários e dos institutos politécnicos é exercido pelos seguintes órgãos:
 
 a) Conselho geral;
 
@@ -8,6 +8,8 @@ b) Reitor;
 
 c) Conselho de gestão.
 
-2 - Com vista a assegurar a coesão da universidade e a participação de todas as unidades orgânicas na sua gestão, os estatutos podem prever a criação de um senado académico constituído por representantes das unidades orgânicas, como órgão de consulta obrigatória do reitor nas matérias definidas nos próprios estatutos.
+2 - Com vista a assegurar a coesão das instituições de ensino superior, bem como a participação de todas as unidades orgânicas na sua gestão, os estatutos podem prever a criação de um senado académico, constituído por representantes das unidades orgânicas, como órgão de consulta obrigatória do reitor nas matérias definidas nos próprios estatutos.
 
-3 - Além dos órgãos previstos nos números anteriores, os estatutos podem prever a existência de outros órgãos, de natureza consultiva.
+3 - Além dos órgãos previstos nos números anteriores, os estatutos podem prever a existência de outros órgãos, de natureza consultiva, cujas constituição, competências e forma de funcionamento podem ser definidas no âmbito da autonomia de cada instituição.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

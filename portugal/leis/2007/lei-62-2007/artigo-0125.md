@@ -1,15 +1,11 @@
 ###### Artigo 125.º — Pessoal e despesas com pessoal
 
-1 - As instituições de ensino universitário públicas gerem livremente os seus recursos humanos, tendo em consideração as suas necessidades e os princípios de boa gestão e no estrito respeito das suas disponibilidades orçamentais, não lhes sendo aplicáveis as limitações estabelecidas nos termos do n.º 1 do artigo 121.º
+1 - As instituições de ensino superior públicas gerem livremente os seus recursos humanos, tendo em consideração as suas necessidades e os princípios de boa gestão e no estrito respeito das suas disponibilidades orçamentais, com as limitações estabelecidas no artigo 121.º
 
-2 - Para efeitos de acompanhamento da evolução das despesas com o pessoal, as instituições de ensino universitário públicas remetem trimestralmente ao ministro responsável pela área das finanças e ao ministro da tutela os seguintes elementos:
+2 - Para o efeito do acompanhamento da evolução das despesas com o pessoal, as instituições de ensino superior públicas remetem ao CTMO, no início de cada ano civil, a evolução global dos recursos humanos por referência ao ano civil anterior.
 
-a) Despesas com pessoal, incluindo contratos de avença, de tarefa e de aquisição de serviços com pessoas singulares;
+3 - [Revogado.]
 
-b) Número de admissões de pessoal, a qualquer título, e de aposentações, rescisões e outras formas de cessação do vínculo laboral;
+4 - Em caso de incumprimento injustificado dos deveres de informação previstos no presente artigo, bem como dos respetivos prazos, pode ser retido até 10 % do duodécimo das transferências correntes do Orçamento do Estado por cada mês de atraso.
 
-c) Fundamentação de eventuais aumentos de despesa com pessoal que não resultem de actualizações salariais, cumprimento de obrigações legais ou transferência de competências da administração central.
-
-3 - A informação a prestar nos termos do número anterior deve ser remetida nos termos fixados pelo ministério responsável pela área das finanças.
-
-4 - Em caso de incumprimento injustificado dos deveres de informação previstos no presente artigo, bem como dos respectivos prazos, pode ser retido até 10  % do duodécimo das transferências correntes do Orçamento do Estado por cada mês de atraso.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

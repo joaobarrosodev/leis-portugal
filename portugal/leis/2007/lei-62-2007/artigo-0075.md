@@ -2,15 +2,15 @@
 
 1 - A autonomia disciplinar confere às instituições de ensino superior públicas o poder de punir, nos termos da lei e dos estatutos, as infracções disciplinares praticadas por docentes, investigadores e demais funcionários e agentes, bem como pelos estudantes.
 
-2 - O exercício do poder disciplinar rege-se pelas seguintes normas:
+2 - O exercício do poder disciplinar rege-se:
 
-a) Pelo Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, no caso dos funcionários e agentes públicos;
+a) Pelo regime disciplinar previsto na Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, no caso de trabalhadores com vínculo de emprego público;
 
-b) Pelo Código do Trabalho e pela lei do regime jurídico do contrato de trabalho da Administração Pública, no caso do pessoal sujeito a contrato individual de trabalho;
+b) Pelo Código do Trabalho, aprovado em anexo à Lei n.º 7/2009, de 12 de fevereiro, no caso de trabalhadores com vínculo de direito privado;
 
 c) Pelo disposto nos n.os 4, 5 e 6, bem como nos estatutos e em regulamento próprio, no caso dos estudantes, com aplicação subsidiária do regime previsto na alínea a).
 
-3 - No caso do pessoal com estatuto de funcionário público, as sanções têm os efeitos previstos no Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local.
+3 - No caso dos trabalhadores com vínculo de emprego público, as sanções têm os efeitos previstos na Lei Geral do Trabalho em Funções Públicas.
 
 4 - Constituem infracção disciplinar dos estudantes:
 
@@ -30,4 +30,6 @@ d) A suspensão da avaliação escolar durante um ano;
 
 e) A interdição da frequência da instituição até cinco anos.
 
-6 - O poder disciplinar pertence ao reitor ou ao presidente, conforme os casos, podendo ser delegado nos directores ou presidentes das unidades orgânicas, sem prejuízo do direito de recurso para o reitor ou presidente.
+6 - O poder disciplinar pertence ao reitor, podendo ser delegado nos diretores ou presidentes das unidades orgânicas, sem prejuízo do direito de recurso para o reitor.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

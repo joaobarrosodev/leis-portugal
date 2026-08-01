@@ -1,19 +1,21 @@
-###### Artigo 100.º — Competência do director ou presidente da unidade orgânica
+###### Artigo 100.º — Competência do diretor ou presidente da unidade orgânica
 
-Compete ao director ou presidente da unidade orgânica:
+Compete ao diretor ou presidente da unidade orgânica:
 
 a) Representar a unidade orgânica perante os demais órgãos da instituição e perante o exterior;
 
 b) Presidir ao órgão com competências de gestão, se existir, dirigir os serviços da unidade orgânica e aprovar os necessários regulamentos;
 
-c) Aprovar o calendário e horário das tarefas lectivas, ouvidos o conselho científico ou técnico-científico e o conselho pedagógico;
+c) Aprovar o calendário e o horário das tarefas letivas, ouvidos o conselho científico e o conselho pedagógico;
 
-d) Executar as deliberações do conselho científico ou técnico-científico e do conselho pedagógico, quando vinculativas;
+d) Executar as deliberações do conselho científico e do conselho pedagógico, quando vinculativas;
 
-e) Exercer o poder disciplinar que lhe seja atribuído pelos estatutos ou delegado pelo reitor ou presidente da instituição;
+e) Exercer o poder disciplinar que lhe seja atribuído pelos estatutos ou delegado pelo reitor da instituição;
 
-f) Elaborar o orçamento e o plano de actividades, bem como o relatório de actividades e as contas;
+f) Elaborar o orçamento e o plano de atividades, bem como o relatório de atividades e as contas;
 
 g) Exercer as demais funções previstas na lei ou nos estatutos;
 
-h) Exercer as funções que lhe sejam delegadas pelo reitor ou presidente da instituição.
+h) Exercer as funções que lhe sejam delegadas pelo reitor da instituição.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

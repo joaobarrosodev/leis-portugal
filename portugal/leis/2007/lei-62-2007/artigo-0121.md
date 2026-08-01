@@ -1,5 +1,7 @@
-###### Artigo 121.º — Limites à nomeação e contratação
+###### Artigo 121.º — Limites à contratação
 
-1 - O número máximo de docentes, investigadores e outro pessoal, qualquer que seja o regime legal aplicável, que cada instituição de ensino superior pública pode nomear ou contratar é fixado por despacho do ministro da tutela através da aplicação de critérios estabelecidos por decreto-lei.
+1 - As instituições de ensino superior públicas podem proceder a contratações, independentemente do tipo de vínculo jurídico que venha a estabelecer-se, até ao limite percentual fixado anualmente na lei do Orçamento do Estado, tendo por referência o valor da despesa com pessoal pago no ano económico anterior.
 
-2 - Não está sujeita a quaisquer limitações, designadamente aquelas a que se refere o número anterior, a contratação de pessoal em regime de contrato individual de trabalho cujos encargos sejam satisfeitos exclusivamente através de receitas próprias, incluindo nestas as referentes a projectos de investigação e desenvolvimento, qualquer que seja a sua proveniência.
+2 - Além do disposto no número anterior, fica autorizada a contratação a termo de docentes e investigadores, bem como de pessoal técnico, especialista e de gestão, para a execução de programas, projetos e outros serviços no âmbito das missões e atribuições das instituições de ensino superior públicas, desde que os seus encargos onerem exclusivamente receitas transferidas de entidade pública financiadora, receitas próprias ou receitas de fundos europeus relativos a esses programas, projetos e outros serviços.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

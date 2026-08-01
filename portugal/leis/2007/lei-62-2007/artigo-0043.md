@@ -11,3 +11,5 @@ ii) Três ciclos de estudos de mestrado;
 iii) Um ciclo de estudos de doutoramento em área ou áreas compatíveis com a missão própria do ensino universitário;
 
 b) Preencher os requisitos a que se referem as alíneas b) a e) do artigo anterior.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

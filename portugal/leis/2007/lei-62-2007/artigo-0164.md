@@ -16,7 +16,7 @@ f) O funcionamento de ciclo de estudos que vise conferir grau académico sem o s
 
 g) A aplicação de estatutos não homologados;
 
-h) A violação das normas relativas à composição dos órgãos de governo e de gestão das instituições, bem como dos conselhos científico ou técnico-científico e pedagógico;
+h) A violação das normas relativas à composição dos órgãos de governo e de gestão das instituições, bem como dos conselhos científico e pedagógico;
 
 i) A omissão de publicação do relatório anual a que se refere o artigo 159.º
 
@@ -26,7 +26,7 @@ a) O uso de uma denominação não registada, bem como a utilização de uma den
 
 b) As infracções à norma sobre conflitos de interesses do artigo 106.º e o exercício de quaisquer cargos na instituição de ensino superior em violação de normas sobre incompatibilidades ou impedimentos constantes de outras leis e dos estatutos;
 
-c) A recusa de colaboração com as instâncias competentes no âmbito da avaliação externa dos estabelecimentos de ensino superior;
+c) A recusa de colaboração com as instâncias competentes no âmbito da avaliação externa das instituições de ensino superior;
 
 d) A recusa ou obstrução ao exercício da actividade de inspecção do ministério da tutela;
 
@@ -37,3 +37,5 @@ f) A não disponibilização pública da informação referida no artigo 162.º;
 g) A prestação ao ministério da tutela de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto.
 
 3 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

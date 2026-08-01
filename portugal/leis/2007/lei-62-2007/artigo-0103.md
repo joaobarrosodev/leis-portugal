@@ -1,14 +1,14 @@
-###### Artigo 103.º — Competência do conselho científico ou técnico-científico
+###### Artigo 103.º — Competência do conselho científico
 
-1 - Compete ao conselho científico ou técnico-científico, designadamente:
+1 - Compete ao conselho científico, designadamente:
 
 a) Elaborar o seu regimento;
 
-b) Apreciar o plano de actividades científicas da unidade ou instituição;
+b) Apreciar o plano de atividades científicas da unidade ou instituição;
 
 c) Pronunciar-se sobre a criação, transformação ou extinção de unidades orgânicas da instituição;
 
-d) Deliberar sobre a distribuição do serviço docente, sujeitando-a a homologação do reitor ou presidente ou do director ou presidente da escola, conforme os casos;
+d) Deliberar sobre a distribuição do serviço docente, sujeitando-a a homologação do reitor ou do diretor ou presidente da escola, conforme os casos;
 
 e) Pronunciar-se sobre a criação de ciclos de estudos e aprovar os planos de estudos dos ciclos de estudos ministrados;
 
@@ -20,12 +20,14 @@ h) Propor ou pronunciar-se sobre a realização de acordos e de parcerias intern
 
 i) Propor a composição dos júris de provas e de concursos académicos;
 
-j) Praticar os outros actos previstos na lei relativos à carreira docente e de investigação e ao recrutamento de pessoal docente e de investigação;
+j) Praticar os outros atos previstos na lei relativos à carreira docente e de investigação e ao recrutamento de pessoal docente e de investigação;
 
 l) Desempenhar as demais funções que lhe sejam atribuídas pela lei ou pelos estatutos.
 
-2 - Os membros do conselho científico ou técnico-científico não podem pronunciar-se sobre assuntos referentes:
+2 - Os membros do conselho científico não podem pronunciar-se sobre assuntos referentes:
 
-a) A actos relacionados com a carreira de docentes com categoria superior à sua;
+a) A atos relacionados com a carreira de docentes com categoria superior à sua;
 
 b) A concursos ou provas em relação aos quais reúnam as condições para serem opositores.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

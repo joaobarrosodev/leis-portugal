@@ -6,14 +6,16 @@ a) O não preenchimento dos requisitos necessários ao seu funcionamento;
 
 b) No caso dos estabelecimentos de ensino superior privados, a não verificação de algum dos pressupostos do seu reconhecimento de interesse público;
 
-c) A avaliação institucional gravemente negativa;
+c) A avaliação institucional negativa;
 
 d) O funcionamento em condições de grave degradação institucional ou pedagógica.
 
-2 - O procedimento de encerramento é instruído pelos serviços competentes do ministério da tutela e tem lugar por despacho fundamentado do ministro da tutela, publicado na 2.ª série do Diário da República, o qual fixa as condições e prazos em que o mesmo deve ter lugar.
+2 - O procedimento de encerramento é instruído pelo serviço com atribuições na área do ensino superior que assegura a implementação das políticas públicas de ensino superior e a sua regulação, sendo obrigatoriamente ouvidos os responsáveis pela instituição de ensino superior e, no caso das instituições de ensino superior privadas, da entidade instituidora.
 
-3 - A decisão ministerial deve ser precedida da audição dos responsáveis pelo estabelecimento de ensino e, no caso dos estabelecimentos privados, da entidade instituidora, sob pena de nulidade.
+3 - O encerramento compulsivo das instituições de ensino superior é determinado por decreto-lei, o qual fixa as condições e os prazos em que o mesmo deve ter lugar.
 
-4 - O encerramento compulsivo dos estabelecimentos de ensino pode ser solicitado às autoridades administrativas e policiais, com comunicação do despacho correspondente.
+4 - [Revogado.]
 
 5 - Pode igualmente ser determinado o encerramento compulsivo de uma unidade orgânica ou de um ciclo de estudos autorizado que se encontrem numa das situações previstas no n.º 1.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

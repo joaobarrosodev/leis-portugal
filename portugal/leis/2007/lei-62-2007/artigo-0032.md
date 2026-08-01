@@ -8,6 +8,8 @@ a) No acto de instituição seja feita, respectivamente, relação de todos os s
 
 b) Sejam comunicadas ao serviço competente no ministério da tutela as alterações à informação referida na alínea anterior no prazo de 30 dias após a sua ocorrência.
 
-3 - O reconhecimento das fundações cujo escopo compreenda a criação de estabelecimentos de ensino superior compete ao ministro da tutela, nos termos do artigo 188.º do Código Civil.
+3 - O reconhecimento das fundações cujo escopo compreenda a criação de estabelecimentos de ensino superior rege-se pelo disposto na Lei-Quadro das Fundações, aprovada em anexo à Lei n.º 24/2012, de 9 de julho.
 
 4 - As entidades instituidoras de estabelecimentos de ensino superior privados devem preencher requisitos apropriados de idoneidade institucional e de sustentabilidade financeira, oferecendo, obrigatoriamente, garantias patrimoniais ou seguros julgados suficientes.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

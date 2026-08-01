@@ -4,6 +4,8 @@
 
 ## Título I — Princípios e disposições comuns
 
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Missão do ensino superior](artigo-0002.md)
@@ -30,29 +32,37 @@
 
 [Artigo 13.º — Unidades orgânicas](artigo-0013.md)
 
+[Artigo 13.º-A — Estatuto de autonomia reforçada das unidades orgânicas](artigo-0013-a.md)
+
 [Artigo 14.º — Unidades orgânicas e outras instituições de investigação](artigo-0014.md)
 
 [Artigo 15.º — Entidades de direito privado](artigo-0015.md)
 
 [Artigo 16.º — Cooperação entre instituições](artigo-0016.md)
 
-[Artigo 17.º — Consórcios](artigo-0017.md)
+[Artigo 17.º — Consórcios de ensino superior](artigo-0017.md)
 
 [Artigo 18.º — Associações e organismos representativos](artigo-0018.md)
 
 [Artigo 19.º — Participação na política do ensino e investigação](artigo-0019.md)
 
-[Artigo 20.º — Acção social escolar e outros apoios educativos](artigo-0020.md)
+[Artigo 20.º — Ação social escolar e outros apoios educativos](artigo-0020.md)
 
 [Artigo 21.º — Associativismo estudantil](artigo-0021.md)
 
 [Artigo 22.º — Trabalhadores-estudantes](artigo-0022.md)
 
+[Artigo 22.º-A — Direitos e deveres dos estudantes](artigo-0022-a.md)
+
 [Artigo 23.º — Antigos estudantes](artigo-0023.md)
 
 [Artigo 24.º — Apoio à inserção na vida activa](artigo-0024.md)
 
-[Artigo 25.º — Provedor do estudante](artigo-0025.md)
+[Artigo 25.º — Provedoria](artigo-0025.md)
+
+[Artigo 25.º-A — Eleição do provedor do estudante nas instituições de ensino superior públicas](artigo-0025-a.md)
+
+[Artigo 25.º-B — Competência do provedor do estudante](artigo-0025-b.md)
 
 [Artigo 26.º — Atribuições do Estado](artigo-0026.md)
 
@@ -64,11 +74,21 @@
 
 [Artigo 30.º — Obrigações das entidades instituidoras de estabelecimentos de ensino superior privados](artigo-0030.md)
 
+[Artigo 30.º-A — Promoção internacional do ensino superior](artigo-0030-a.md)
+
 ## Título II — Instituições, unidades orgânicas e ciclos de estudos
 
 ### Capítulo I — Forma e procedimento de criação de instituições
 
 [Artigo 31.º — Instituições de ensino superior públicas](artigo-0031.md)
+
+[Artigo 31.º-A — Conversão de universidades politécnicas em universidades](artigo-0031-a.md)
+
+[Artigo 31.º-B — Conversão de universidades em universidades politécnicas](artigo-0031-b.md)
+
+[Artigo 31.º-C — Conversão de institutos universitários em universidades](artigo-0031-c.md)
+
+[Artigo 31.º-D — Conversão de institutos politécnicos em universidades politécnicas](artigo-0031-d.md)
 
 [Artigo 32.º — Estabelecimentos de ensino superior privados](artigo-0032.md)
 
@@ -78,43 +98,55 @@
 
 [Artigo 35.º — Forma do reconhecimento de interesse público](artigo-0035.md)
 
+[Artigo 35.º-A — Conversão de universidades politécnicas privadas em universidades privadas](artigo-0035-a.md)
+
+[Artigo 35.º-B — Conversão de universidades em universidades politécnicas privadas](artigo-0035-b.md)
+
+[Artigo 35.º-C — Conversão de institutos universitários em universidades privadas](artigo-0035-c.md)
+
+[Artigo 35.º-D — Conversão de institutos politécnicos em universidades politécnicas privadas](artigo-0035-d.md)
+
 [Artigo 36.º — Funcionamento de estabelecimento não reconhecido](artigo-0036.md)
 
 [Artigo 37.º — Transmissão, integração ou fusão de estabelecimento](artigo-0037.md)
 
-[Artigo 38.º — Período de instalação](artigo-0038.md)
+[Artigo 38.º — Regime de instalação](artigo-0038.md)
 
-### Capítulo II — Requisitos dos estabelecimentos
+### Capítulo II — Requisitos das instituições de ensino superior
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
 
 [Artigo 39.º — Igualdade de requisitos](artigo-0039.md)
 
-[Artigo 40.º — Requisitos gerais dos estabelecimentos de ensino superior](artigo-0040.md)
+[Artigo 40.º — Requisitos gerais das instituições de ensino superior](artigo-0040.md)
 
 [Artigo 41.º — Instalações](artigo-0041.md)
 
-[Artigo 42.º — Requisitos das universidades](artigo-0042.md)
+[Artigo 42.º — Requisitos das universidades e dos institutos universitários](artigo-0042.md)
 
 [Artigo 43.º — Requisitos dos institutos universitários](artigo-0043.md)
 
-[Artigo 44.º — Requisitos dos institutos politécnicos](artigo-0044.md)
+[Artigo 44.º — Requisitos das universidades politécnicas e dos institutos politécnicos](artigo-0044.md)
 
-[Artigo 45.º — Requisitos de outros estabelecimentos de ensino superior](artigo-0045.md)
+[Artigo 45.º — Requisitos de outras instituições de ensino superior](artigo-0045.md)
 
 [Artigo 46.º — Instituições em regime de instalação](artigo-0046.md)
 
-### Capítulo III — Corpo docente
+### Capítulo III — Corpo docente e de investigadores
 
-[Artigo 47.º — Corpo docente das instituições de ensino universitário](artigo-0047.md)
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
+
+[Artigo 47.º — Corpo docente e de investigadores das instituições de ensino universitário](artigo-0047.md)
 
 [Artigo 48.º — Título de especialista](artigo-0048.md)
 
-[Artigo 49.º — Corpo docente das instituições de ensino politécnico](artigo-0049.md)
+[Artigo 49.º — Corpo docente e de investigadores das instituições de ensino politécnico](artigo-0049.md)
 
 [Artigo 50.º — Estabilidade do corpo docente e de investigação](artigo-0050.md)
 
 [Artigo 51.º — Acumulações e incompatibilidades dos docentes](artigo-0051.md)
 
-[Artigo 52.º — Corpo docente dos estabelecimentos de ensino superior privados](artigo-0052.md)
+[Artigo 52.º — Corpo docente das instituições de ensino superior privadas](artigo-0052.md)
 
 [Artigo 53.º — Regime do pessoal docente e de investigação das instituições privadas](artigo-0053.md)
 
@@ -130,7 +162,9 @@
 
 [Artigo 56.º — Encerramento voluntário](artigo-0056.md)
 
-[Artigo 57.º — Fusão, integração ou transferência](artigo-0057.md)
+[Artigo 57.º — Fusão, integração, transmissão ou encerramento](artigo-0057.md)
+
+[Artigo 57.º-A — Transmissão, integração ou fusão em instituições de ensino superior públicas](artigo-0057-a.md)
 
 [Artigo 58.º — Guarda da documentação](artigo-0058.md)
 
@@ -186,13 +220,13 @@
 
 [Artigo 76.º — Autogoverno](artigo-0076.md)
 
-[Artigo 77.º — Órgãos de governo das universidades e dos institutos universitários](artigo-0077.md)
+[Artigo 77.º — Órgãos de governo das universidades, das universidades politécnicas, dos institutos universitários e dos institutos politécnicos](artigo-0077.md)
 
 [Artigo 78.º — Órgãos de governo dos institutos politécnicos](artigo-0078.md)
 
 [Artigo 79.º — Outras instituições](artigo-0079.md)
 
-[Artigo 80.º — Conselho científico ou técnico-científico e conselho pedagógico](artigo-0080.md)
+[Artigo 80 — Conselho científico e conselho pedagógico](artigo-0080.md)
 
 #### Secção II — Conselho geral
 
@@ -204,25 +238,29 @@
 
 [Artigo 84.º — Reuniões do conselho geral](artigo-0084.md)
 
-#### Secção III — Reitor e presidente
+#### Secção III — Reitor
 
-[Artigo 85.º — Funções do reitor e do presidente](artigo-0085.md)
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
+
+[Artigo 85.º — Funções do reitor](artigo-0085.md)
 
 [Artigo 86.º — Eleição](artigo-0086.md)
 
+[Artigo 86.º-A — Processo eleitoral](artigo-0086-a.md)
+
 [Artigo 87.º — Duração do mandato](artigo-0087.md)
 
-[Artigo 88.º — Vice-reitores e vice-presidentes](artigo-0088.md)
+[Artigo 88.º — Vice-reitores](artigo-0088.md)
 
-[Artigo 89.º — Destituição do reitor e do presidente](artigo-0089.md)
+[Artigo 89.º — Destituição do reitor](artigo-0089.md)
 
 [Artigo 90.º — Dedicação exclusiva](artigo-0090.md)
 
-[Artigo 91.º — Substituição do reitor e do presidente](artigo-0091.md)
+[Artigo 91.º — Substituição do reitor](artigo-0091.md)
 
-[Artigo 92.º — Competência do reitor e do presidente](artigo-0092.md)
+[Artigo 92.º — Competência do reitor](artigo-0092.md)
 
-[Artigo 93.º — Direcção das restantes instituições](artigo-0093.md)
+[Artigo 93.º — Direção das restantes instituições](artigo-0093.md)
 
 #### Secção IV — Conselho de gestão
 
@@ -236,19 +274,23 @@
 
 [Artigo 97.º — Estrutura dos órgãos](artigo-0097.md)
 
+[Artigo 97.º-A — Diretor ou presidente](artigo-0097-a.md)
+
 [Artigo 98.º — Competências](artigo-0098.md)
 
 [Artigo 99.º — Fiscalização financeira](artigo-0099.md)
 
-[Artigo 100.º — Competência do director ou presidente da unidade orgânica](artigo-0100.md)
+[Artigo 100.º — Competência do diretor ou presidente da unidade orgânica](artigo-0100.md)
 
 [Artigo 101.º — Limitação de mandatos](artigo-0101.md)
 
-#### Secção VI — Conselhos científico, técnico-científico e pedagógico
+#### Secção VI — Conselhos científico e pedagógico
 
-[Artigo 102.º — Composição do conselho científico ou técnico-científico](artigo-0102.md)
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
 
-[Artigo 103.º — Competência do conselho científico ou técnico-científico](artigo-0103.md)
+[Artigo 102.º — Composição do conselho científico](artigo-0102.md)
+
+[Artigo 103.º — Competência do conselho científico](artigo-0103.md)
 
 [Artigo 104.º — Conselho pedagógico](artigo-0104.md)
 
@@ -269,6 +311,8 @@
 [Artigo 108.º — Autonomia de gestão](artigo-0108.md)
 
 [Artigo 109.º — Autonomia patrimonial](artigo-0109.md)
+
+[Artigo 109.º-A — Avaliação de imóveis](artigo-0109-a.md)
 
 [Artigo 110.º — Autonomia administrativa](artigo-0110.md)
 
@@ -292,15 +336,17 @@
 
 [Artigo 119.º — Princípios gerais](artigo-0119.md)
 
-[Artigo 120.º — Pessoal dos quadros](artigo-0120.md)
+[Artigo 120.º — Mapas de pessoal](artigo-0120.md)
 
-[Artigo 121.º — Limites à nomeação e contratação](artigo-0121.md)
+[Artigo 121.º — Limites à contratação](artigo-0121.md)
 
-[Artigo 122.º — Duração dos contratos individuais de trabalho a termo certo](artigo-0122.md)
+[Artigo 122.º — Duração dos contratos a termo](artigo-0122.md)
 
 [Artigo 123.º — Administrador](artigo-0123.md)
 
-#### Secção III — Normas específicas quanto à autonomia de gestão das instituições de ensino universitário públicas
+#### Secção III — Normas complementares
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
 
 [Artigo 124.º — Autonomia patrimonial](artigo-0124.md)
 
@@ -314,7 +360,7 @@
 
 #### Secção V — Serviços de acção social escolar
 
-[Artigo 128.º — Serviços de acção social escolar](artigo-0128.md)
+[Artigo 128.º — Serviços de ação social escolar](artigo-0128.md)
 
 ### Capítulo VI — Instituições de ensino superior públicas de natureza fundacional
 
@@ -360,9 +406,9 @@
 
 [Artigo 144.º — Estrutura orgânica](artigo-0144.md)
 
-[Artigo 145.º — Conselhos científico, técnico-científico e pedagógico](artigo-0145.md)
+[Artigo 145.º — Conselhos científico e pedagógico](artigo-0145.md)
 
-[Artigo 146.º — Participação de docentes e discentes](artigo-0146.md)
+[Artigo 146.º — Participação de docentes e estudantes](artigo-0146.md)
 
 ## Título V — Avaliação e acreditação, fiscalização, tutela e responsabilidade das instituições de ensino superior
 
@@ -424,11 +470,17 @@
 
 [Artigo 169.º — Direito subsidiário](artigo-0169.md)
 
-## Título VI — Conselho Coordenador do Ensino Superior
+## Título VI — Órgãos consultivos
 
-[Artigo 170.º — Missão do Conselho Coordenador do Ensino Superior](artigo-0170.md)
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
 
-[Artigo 171.º — Composição, modo de funcionamento e competências do Conselho Coordenador do Ensino Superior](artigo-0171.md)
+[Artigo 170.º — Conselho Coordenador do Ensino Superior](artigo-0170.md)
+
+[Artigo 170.º-A — Conselho Nacional para a Inovação Pedagógica no Ensino Superior](artigo-0170-a.md)
+
+[Artigo 170.º-B — Conselho para a Transparência e Monitorização Orçamental](artigo-0170-b.md)
+
+[Artigo 171.º — Composição, modo de funcionamento e competências](artigo-0171.md)
 
 ## Título VII — Disposições transitórias e finais
 

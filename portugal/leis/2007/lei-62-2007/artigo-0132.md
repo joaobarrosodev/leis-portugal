@@ -6,6 +6,8 @@
 
 3 - Os estatutos estão sujeitos a homologação governamental, nos mesmos termos que os estatutos das demais instituições de ensino superior públicas.
 
-4 - A competência disciplinar sobre o pessoal docente e de investigação, bem como sobre os estudantes, cabe aos órgãos do estabelecimento nos mesmos termos que para as demais instituições de ensino superior públicas.
+4 - A competência disciplinar sobre o pessoal docente, de investigação e técnico, especialista e de gestão, bem como sobre os estudantes, cabe aos órgãos do estabelecimento nos mesmos termos que nas demais instituições de ensino superior públicas.
 
 5 - O disposto no artigo 116.º aplica-se igualmente às instituições de ensino superior públicas de natureza fundacional.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

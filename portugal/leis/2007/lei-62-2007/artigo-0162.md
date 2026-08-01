@@ -1,6 +1,6 @@
 ###### Artigo 162.º — Informação e publicidade
 
-1 - Os estabelecimentos de ensino mencionam obrigatoriamente nos seus documentos informativos destinados a difusão pública e na respectiva publicidade o conteúdo preciso do reconhecimento de interesse público, das autorizações de funcionamento de ciclos de estudos e de reconhecimento de graus.
+1 - As instituições de ensino superior mencionam obrigatoriamente, nos seus documentos informativos destinados a difusão pública e na respetiva publicidade, o conteúdo preciso do reconhecimento de interesse público, das autorizações de funcionamento de ciclos de estudos e de reconhecimento de graus.
 
 2 - Deve ser disponibilizada informação precisa e suficiente sobre os seguintes aspectos:
 
@@ -12,7 +12,7 @@ c) Unidades orgânicas;
 
 d) Ciclos de estudos em funcionamento, graus que conferem e estrutura curricular;
 
-e) Corpo docente, regime do vínculo à instituição e regime de prestação de serviços;
+e) Corpo docente e de investigação, regime do vínculo à instituição e regime de prestação de serviços;
 
 f) Regime de avaliação escolar;
 
@@ -25,3 +25,5 @@ i) Serviços de acção social escolar;
 j) Índices de aproveitamento e de insucesso escolar, bem como de empregabilidade dos ciclos de estudos ministrados;
 
 l) Outros elementos previstos na lei ou nos estatutos.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

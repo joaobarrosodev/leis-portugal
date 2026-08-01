@@ -8,6 +8,8 @@ b) O ensino superior privado, composto pelas instituições pertencentes a entid
 
 2 - Nos termos da Constituição, incumbe ao Estado a criação de uma rede de instituições de ensino superior públicas que satisfaça as necessidades do País.
 
-3 - É garantido o direito de criação de estabelecimentos de ensino superior privados, nos termos da Constituição e da presente lei.
+3 - É garantida a liberdade de aprender e de ensinar e o direito de criação de estabelecimentos de ensino superior privados nos termos da Constituição e da presente lei.
 
 4 - Não é permitido o funcionamento de instituições de ensino superior ou de ciclos de estudos conferentes de grau em regime de franquia.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

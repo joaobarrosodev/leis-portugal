@@ -8,6 +8,14 @@ b) Reforçar as condições para o desenvolvimento da oferta de actividades prof
 
 c) Apoiar a inserção dos seus diplomados no mundo do trabalho.
 
+d) Acompanhar a evolução tecnológica, da sociedade e da economia, tendo em vista a criação de condições para uma maior empregabilidade dos diplomados;
+
+e) Apoiar os estudantes que desenvolvam projetos de inovação e empreendedorismo, bem como start-ups vocacionadas para a inovação tecnológica;
+
+f) Fomentar o investimento nos programas de apoio aos estudantes que desenvolvam atividades de investigação e desenvolvimento (I&D).
+
 2 - Constitui obrigação de cada instituição proceder à recolha e divulgação de informação sobre o emprego dos seus diplomados, bem como sobre os seus percursos profissionais.
 
 3 - Compete ao Estado garantir a acessibilidade pública dessa informação, assim como a sua qualidade e comparabilidade, designadamente através da adopção de metodologias comuns.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

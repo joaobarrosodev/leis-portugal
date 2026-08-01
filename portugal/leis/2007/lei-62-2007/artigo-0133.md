@@ -4,10 +4,12 @@
 
 2 - Compete ao conselho de curadores:
 
-a) Nomear e exonerar o conselho de gestão sob proposta do reitor, director ou presidente;
+a) Nomear e exonerar o conselho de gestão sob proposta do reitor, diretor ou presidente;
 
-b) Homologar as deliberações do conselho geral de designação e destituição do reitor, director ou presidente;
+b) Homologar as eleições do reitor, diretor ou presidente e as deliberações do conselho geral de destituição do reitor, diretor ou presidente;
 
 c) Exercer a competência a que se refere a alínea h) do n.º 2 do artigo 82.º;
 
 d) Homologar as deliberações do conselho geral a que se referem as alíneas a), b), d), e) e f) do n.º 2 do artigo 82.º
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

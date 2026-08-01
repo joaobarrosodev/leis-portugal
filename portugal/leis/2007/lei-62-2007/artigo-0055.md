@@ -4,10 +4,16 @@
 
 2 - Nos mesmos termos podem ser fundidas, integradas ou cindidas instituições de ensino superior públicas.
 
-3 - O decreto-lei de extinção, fusão, integração ou cisão tem em consideração, com as devidas adaptações, os princípios fixados pelas normas gerais aplicáveis nesta matéria e determina as medidas para salvaguardar:
+3 - Os processos referidos nos números anteriores podem ser propostos pelas instituições de ensino superior, sendo apresentados ao membro do Governo responsável pela área do ensino superior, acompanhados de um estudo que fundamente a proposta.
+
+4 - O decreto-lei de extinção, fusão, integração ou cisão tem em consideração, com as devidas adaptações, os princípios fixados pelas normas gerais aplicáveis nesta matéria e determina as medidas para salvaguardar:
 
 a) Os direitos dos estudantes;
 
 b) Os direitos do pessoal, nos termos da lei;
 
 c) Os arquivos documentais da instituição.
+
+5 - Os processos de fusão, integração, cisão ou extinção devem ser conduzidos de forma transparente e participativa, garantindo a consulta e o envolvimento das comunidades académicas das instituições envolvidas.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

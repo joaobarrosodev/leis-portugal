@@ -8,6 +8,8 @@ b) A irrelevância, para todos os efeitos, do ensino ministrado no estabelecimen
 
 c) O indeferimento automático do requerimento de reconhecimento de interesse público que tenha sido ou venha a ser apresentado nos três anos seguintes pela mesma entidade instituidora para o mesmo ou outro estabelecimento de ensino.
 
-2 - As medidas a que se refere o número anterior são determinadas por despacho do ministro da tutela.
+2 - As medidas a que se refere o número anterior são determinadas por despacho do membro do Governo responsável pela área do ensino superior.
 
 3 - O encerramento é solicitado às autoridades administrativas e policiais com comunicação do despacho correspondente.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

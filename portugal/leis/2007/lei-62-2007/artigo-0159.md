@@ -10,7 +10,7 @@ c) Da eficiência da gestão administrativa e financeira;
 
 d) Da evolução da situação patrimonial e financeira e da sustentabilidade da instituição;
 
-e) Dos movimentos de pessoal docente e não docente;
+e) Dos movimentos de pessoal docente, investigador, técnico, especialista e de gestão;
 
 f) Da evolução das admissões e da frequência dos ciclos de estudos ministrados;
 
@@ -23,3 +23,5 @@ i) Da internacionalização da instituição e do número de estudantes estrange
 j) Da prestação de serviços externos e das parcerias estabelecidas;
 
 l) Dos procedimentos de auto-avaliação e de avaliação externa e seus resultados.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

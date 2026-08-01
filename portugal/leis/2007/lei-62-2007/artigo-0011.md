@@ -9,3 +9,7 @@
 4 - Cada instituição de ensino superior tem estatutos próprios que, no respeito da lei, enunciam a sua missão, os seus objectivos pedagógicos e científicos, concretizam a sua autonomia e definem a sua estrutura orgânica.
 
 5 - A autonomia das instituições de ensino superior não preclude a tutela ou a fiscalização governamental, conforme se trate de instituições públicas ou privadas, nem a acreditação e a avaliação externa, nos termos da lei.
+
+6 - Em conformidade com o disposto nos números anteriores, a autonomia das instituições deve ser exercida de forma a assegurar a autorresponsabilidade administrativa, a transparência e a eficácia na gestão, através de mecanismos robustos de prestação de contas à sociedade, bem como de sistemas internos e externos de auditoria e avaliação, em conformidade com os princípios da boa governação e da garantia de qualidade.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

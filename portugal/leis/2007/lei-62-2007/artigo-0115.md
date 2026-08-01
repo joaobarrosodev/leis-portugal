@@ -4,15 +4,15 @@
 
 a) As dotações orçamentais que lhes forem atribuídas pelo Estado;
 
-b) As receitas provenientes do pagamento de propinas e outras taxas de frequência de ciclos de estudos e outras acções de formação;
+b) As receitas provenientes do pagamento de propinas e outras taxas de frequência de ciclos de estudos e outras ações de formação;
 
-c) As receitas provenientes de actividades de investigação e desenvolvimento;
+c) As receitas provenientes de atividades de investigação e desenvolvimento;
 
 d) Os rendimentos da propriedade intelectual;
 
 e) Os rendimentos de bens próprios ou de que tenham a fruição;
 
-f) As receitas derivadas da prestação de serviços, emissão de pareceres e da venda de publicações e de outros produtos da sua actividade;
+f) As receitas derivadas da prestação de serviços, emissão de pareceres e da venda de publicações e de outros produtos da sua atividade;
 
 g) Os subsídios, subvenções, comparticipações, doações, heranças e legados;
 
@@ -30,16 +30,18 @@ n) As receitas provenientes de contratos de financiamento plurianual celebrados 
 
 o) Outras receitas previstas na lei.
 
-2 - As instituições de ensino superior públicas podem recorrer ao crédito nos termos estabelecidos na lei, mediante autorização por despacho conjunto do ministro responsável pela área das finanças e do ministro da tutela.
+2 - As instituições de ensino superior públicas podem recorrer ao crédito nos termos estabelecidos na lei, mediante autorização por despacho dos membros do Governo responsáveis pelas áreas das finanças e do ensino superior.
 
-3 - Com excepção das dotações transferidas do Orçamento do Estado e dos saldos das contas de gerência provenientes das dotações concedidas pelo Orçamento do Estado, podem as instituições de ensino superior públicas depositar em qualquer instituição bancária todas as demais receitas que arrecadem.
+3 - Com exceção das dotações transferidas do Orçamento do Estado e dos saldos das contas de gerência provenientes das dotações concedidas pelo Orçamento do Estado, podem as instituições de ensino superior públicas depositar em qualquer instituição bancária todas as demais receitas que arrecadem.
 
-4 - As receitas a que se refere a parte final do número anterior são geridas pelas instituições de ensino superior públicas através dos respectivos orçamentos privativos, conforme critérios por si estabelecidos.
+4 - As receitas a que se refere a parte final do número anterior são geridas pelas instituições de ensino superior públicas através dos respetivos orçamentos privativos, conforme critérios por si estabelecidos.
 
 5 - As aplicações financeiras de cada instituição de ensino superior pública devem ser realizadas no Tesouro, salvo para um valor que não exceda 25  % do seu montante total.
 
 6 - O princípio da não consignação de receitas não se aplica:
 
-a) Às receitas provenientes do Orçamento do Estado destinadas ao financiamento de despesas ou de projectos específicos;
+a) Às receitas provenientes do Orçamento do Estado destinadas ao financiamento de despesas ou de projetos específicos;
 
 b) Às receitas que, nos termos da lei ou de contrato, se destinem a cobrir determinadas despesas.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

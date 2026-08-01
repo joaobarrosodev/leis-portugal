@@ -1,11 +1,33 @@
-###### Artigo 17.º — Consórcios
+###### Artigo 17.º — Consórcios de ensino superior
 
-1 - Para efeitos de coordenação da oferta formativa e dos recursos humanos e materiais, as instituições públicas de ensino superior podem estabelecer consórcios entre si e com instituições públicas ou privadas de investigação e desenvolvimento.
+1 - As instituições de ensino superior públicas ou privadas podem estabelecer consórcios, entre si e com instituições públicas ou privadas, nacionais ou internacionais de investigação científica e desenvolvimento tecnológico, mediante os quais se obrigam, de forma articulada, a prosseguir, designadamente, os seguintes objetivos:
 
-2 - Os consórcios a que se refere o número anterior podem igualmente ser criados por iniciativa do Governo, por portaria do ministro da tutela, ouvidas as instituições.
+a) Concretização de parcerias e de projetos comuns;
 
-3 - As instituições de ensino superior público podem igualmente acordar entre si formas de articulação das suas actividades a nível regional, as quais podem ser também determinadas pelo ministro da tutela, ouvidas aquelas.
+b) Coordenação conjunta no desenvolvimento das suas atividades;
 
-4 - Os consórcios e acordos referidos nos números anteriores não prejudicam a identidade própria e a autonomia de cada instituição abrangida.
+c) Articulação das suas atividades a nível regional ou internacional;
 
-5 - Desde que satisfeitos os requisitos dos artigos 42.º e 44.º, o Governo pode autorizar a adopção pelos consórcios referidos nos números anteriores, respectivamente, da denominação de universidade ou de instituto politécnico.
+d) Coordenação da oferta formativa;
+
+e) Gestão coordenada dos recursos humanos;
+
+f) Incentivo à mobilidade de estudantes, de pessoal docente e investigador e de pessoal técnico, especialista e de gestão;
+
+g) Partilha de recursos humanos e materiais, equipamentos e serviços, inclusivamente no âmbito da ação social escolar;
+
+h) Articulação estratégica e a cooperação institucional entre as instituições.
+
+2 - [Revogado.]
+
+3 - [Revogado.]
+
+4 - Os consórcios e os acordos referidos no n.º 1 não prejudicam a identidade própria e a autonomia de cada instituição abrangida.
+
+5 - [Revogado.]
+
+6 - Os consórcios de ensino superior podem seguir os termos previstos para o contrato de consórcio, constantes do Decreto-Lei n.º 231/81, de 28 de julho, que estabelece o regime jurídico dos contratos de consórcio e de associação em participação.
+
+7 - Sem prejuízo do disposto no número anterior, o regime jurídico aplicável a consórcios que tenham por objetivo a partilha de recursos humanos e materiais, inclusivamente no âmbito da ação social escolar, é fixado por decreto-lei.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

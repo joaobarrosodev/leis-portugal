@@ -16,6 +16,8 @@ f) Informação estatística, designadamente acerca de vagas, candidatos, estuda
 
 g) Empregabilidade dos titulares de graus académicos;
 
-h) Base geral dos graduados no ensino superior;
+h) Base geral dos diplomados no ensino superior;
 
-i) Outros dados relevantes, definidos por portaria do ministro da tutela.
+i) Outros dados relevantes, definidos por portaria do membro do Governo responsável pela área do ensino superior.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

@@ -2,11 +2,11 @@
 
 1 - As instituições de ensino superior públicas são pessoas colectivas de direito público, podendo, porém, revestir também a forma de fundações públicas com regime de direito privado, nos termos previstos no capítulo vi do título iii.
 
-2 - Em tudo o que não contrariar a presente lei e demais leis especiais, e ressalvado o disposto no capítulo vi do título iii, as instituições de ensino superior públicas estão sujeitas ao regime aplicável às demais pessoas colectivas de direito público de natureza administrativa, designadamente à lei quadro dos institutos públicos, que vale como direito subsidiário naquilo que não for incompatível com as disposições da presente lei.
+2 - Em tudo o que não contrariar a presente lei e o estabelecido em leis especiais, e ressalvado o disposto no capítulo vi do título iii, as instituições de ensino superior públicas estão sujeitas ao regime aplicável às demais pessoas coletivas de direito público de natureza administrativa, designadamente à Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro, que vale como direito subsidiário naquilo que não for incompatível com as disposições da presente lei.
 
-3 - As entidades instituidoras de estabelecimentos de ensino superior privados são pessoas colectivas de direito privado, não tendo os estabelecimentos personalidade jurídica própria.
+3 - As instituições de ensino superior privadas são constituídas, nos termos do artigo 32.º, pelas respetivas entidades instituidoras, com a natureza de pessoas coletivas de direito privado, e pelos estabelecimentos de ensino superior, os quais não têm personalidade jurídica própria.
 
-4 - As instituições de ensino superior privadas regem-se pelo direito privado em tudo o que não for contrariado pela presente lei ou por outra legislação aplicável, sem prejuízo da sua sujeição aos princípios da imparcialidade e da justiça nas relações das instituições com os professores e estudantes, especialmente no que respeita aos procedimentos de progressão na carreira dos primeiros e de acesso, ingresso e avaliação dos segundos.
+4 - As instituições de ensino superior privadas regem-se pelo direito privado em tudo o que não for contrariado pela presente lei ou por outra legislação aplicável, sem prejuízo da sua sujeição aos princípios da imparcialidade e da justiça nas relações das instituições com os docentes, investigadores, pessoal técnico, especialista e de gestão e estudantes, especialmente no que respeita aos procedimentos de progressão na carreira dos primeiros e dos segundos, bem como de acesso, ingresso e avaliação dos estudantes.
 
 5 - São objecto de regulação genérica por lei especial as seguintes matérias, observado o disposto na presente lei e em leis gerais aplicáveis:
 
@@ -28,7 +28,7 @@ h) O financiamento das instituições de ensino superior públicas pelo Orçamen
 
 i) O regime e carreiras do pessoal docente e de investigação das instituições públicas;
 
-j) O regime do pessoal docente das instituições privadas;
+j) O regime e carreiras do pessoal docente e de investigação das instituições privadas;
 
 l) A acção social escolar;
 
@@ -36,4 +36,8 @@ m) Os organismos oficiais de representação das instituições de ensino superi
 
 6 - Como legislação especial, a presente lei e as leis referidas no número anterior não são afectadas por leis de carácter geral, salvo disposição expressa em contrário.
 
-7 - Para além das normas legais e estatutárias e demais regulamentos a que estão sujeitas, as instituições de ensino superior podem definir códigos de boas práticas em matéria pedagógica e de boa governação e gestão.
+7 - Sem prejuízo das normas legais e estatutárias e dos demais regulamentos a que estão sujeitas, as instituições de ensino superior devem definir códigos de boas práticas em matéria pedagógica e de boa governação e gestão, desempenho e planeamento estratégico.
+
+8 - As instituições de ensino superior devem aprovar códigos de boa conduta para a prevenção e o combate ao assédio.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

@@ -2,8 +2,10 @@
 
 1 - As unidades orgânicas de investigação designam-se centros, laboratórios, institutos, podendo adoptar outra denominação apropriada, nos termos dos estatutos da respectiva instituição.
 
-2 - Podem ser criadas unidades de investigação, com ou sem o estatuto de unidades orgânicas, associadas a universidades, unidades orgânicas de universidades, institutos universitários e outras instituições de ensino universitário, institutos politécnicos, unidades orgânicas de institutos politécnicos, e outras instituições de ensino politécnico.
+2 - Podem ser criadas unidades de investigação, com ou sem o estatuto de unidades orgânicas, associadas a instituições de ensino superior ou a outras unidades orgânicas.
 
 3 - Podem ainda ser criadas instituições de investigação comuns a várias instituições de ensino superior universitárias ou politécnicas ou suas unidades orgânicas.
 
 4 - O disposto na presente lei não prejudica a aplicação às instituições de investigação científica e desenvolvimento tecnológico criadas no âmbito de instituições do ensino superior da legislação que regula a actividade daquelas, designadamente em matéria de organização, de autonomia e de responsabilidade científicas próprias.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

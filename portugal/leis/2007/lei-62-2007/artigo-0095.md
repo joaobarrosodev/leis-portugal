@@ -2,6 +2,10 @@
 
 1 - Compete ao conselho de gestão conduzir a gestão administrativa, patrimonial e financeira da instituição, bem como a gestão dos recursos humanos, sendo-lhe aplicável a legislação em vigor para os organismos públicos dotados de autonomia administrativa.
 
-2 - Compete ainda ao conselho de gestão fixar as taxas e emolumentos.
+2 - No âmbito da gestão dos recursos humanos, compete ao conselho de gestão, após o parecer previsto no artigo 99.º-A da Lei Geral do Trabalho em Funções Públicas, autorizar a consolidação de mobilidades na categoria e intercarreiras ou intercategorias, observados os limites fixados no artigo 121.º
 
-3 - O conselho de gestão pode, nos termos dos estatutos, delegar nos órgãos próprios das unidades orgânicas e nos dirigentes dos serviços as competências consideradas necessárias a uma gestão mais eficiente.
+3 - Compete ainda ao conselho de gestão fixar as taxas e emolumentos, cujo valor está estritamente limitado aos custos da prestação concreta do ato ou serviço pelo qual são devidos.
+
+4 - O conselho de gestão pode, nos termos dos estatutos, delegar nos órgãos próprios das unidades orgânicas, no administrador e nos dirigentes dos serviços as competências consideradas necessárias a uma gestão mais eficiente.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

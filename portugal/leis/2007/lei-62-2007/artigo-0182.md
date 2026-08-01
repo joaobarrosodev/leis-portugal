@@ -24,6 +24,8 @@ j) Decreto-Lei n.º 252/97, de 26 de Setembro (adopta medidas de desenvolvimento
 
 2 - São derrogadas as demais normas que contrariem o disposto na presente lei.
 
-3 - A revogação a que se refere a alínea j) do n.º 1 entende-se sem prejuízo da aplicação do disposto nos n.os 2 e 3 do artigo 3.º do Decreto-Lei n.º 252/97, de 26 de Setembro, quando ainda não tenha ocorrido.
+3 - A revogação a que se refere a alínea j) do n.º 1 entende-se sem prejuízo da aplicação do disposto nos n.os 2 e 3 do artigo 13.º do Decreto-Lei n.º 252/97, de 26 de setembro, quando ainda não tenha ocorrido.
 
 4 - Enquanto não for publicado o diploma regulamentar do procedimento de reconhecimento de interesse público dos estabelecimentos de ensino superior privados, manter-se-á em vigor nessa matéria o disposto no Estatuto do Ensino Superior Particular e Cooperativo em tudo o que não contrariar a presente lei.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.

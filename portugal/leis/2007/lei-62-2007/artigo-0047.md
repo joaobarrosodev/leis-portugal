@@ -1,15 +1,11 @@
-###### Artigo 47.º — Corpo docente das instituições de ensino universitário
+###### Artigo 47.º — Corpo docente e de investigadores das instituições de ensino universitário
 
-1 - O corpo docente das instituições de ensino universitário deve satisfazer os seguintes requisitos:
+1 - O corpo docente e de investigadores das instituições de ensino universitário deve preencher, para cada ciclo de estudos, os requisitos fixados em lei especial.
 
-a) Preencher, para cada ciclo de estudos, os requisitos fixados, em lei especial, para a sua acreditação;
+2 - [Revogado.]
 
-b) Dispor, no conjunto dos docentes e investigadores que desenvolvam actividade docente ou de investigação, a qualquer título, na instituição, no mínimo, um doutor por cada 30 estudantes;
+3 - As unidades orgânicas devem incentivar a mobilidade académica de docentes e investigadores, designadamente através da valorização da experiência científica, pedagógica ou profissional desenvolvida noutras instituições de ensino superior, nacionais ou estrangeiras.
 
-c) Pelo menos metade dos doutores a que se refere a alínea anterior estarem em regime de tempo integral.
+> Nota: [Artigo 17.º, Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695) A redação do n.º 1 e a revogação do n.º 2 do presente artigo, produzem efeitos quando entrar em vigor a lei especial que fixa os requisitos que devem ser preenchidos, para cada ciclo de estudos, pelo corpo docente e de investigadores das instituições de ensino universitário e das instituições de ensino politécnico, respetivamente.
 
-2 - Os docentes e investigadores a que se referem as alíneas b) e c) do número anterior:
-
-a) Se em regime de tempo integral, só podem ser considerados para esse efeito nessa instituição;
-
-b) Se em regime de tempo parcial, não podem ser considerados para esse efeito em mais de duas instituições.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
