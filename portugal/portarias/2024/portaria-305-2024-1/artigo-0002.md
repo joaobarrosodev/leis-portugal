@@ -34,4 +34,6 @@
 
 17 - A DE-SNS através da Unidade de Gestão do Acesso procederá ao acompanhamento do processo de agendamento e da atividade cirúrgica dos utentes que integram a listagem nacional através do SIGLIC.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 284/2026/1 - Diário da República n.º 126/2026, Série I de 2026-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/284-2026-1143173402), em vigor a partir de 2026-08-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2025/1 - Diário da República n.º 10/2025, Série I de 2025-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/12-2025-903619168), em vigor a partir de 2025-01-16, produz efeitos a partir de 2025-01-02

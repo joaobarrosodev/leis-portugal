@@ -15,3 +15,5 @@ Foi ouvida a Direção Executiva do Serviço Nacional de Saúde, I. P. (DE-SNS),
 Assim:
 
 Ao abrigo do disposto nos artigos 23.º e 24.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo Decreto-Lei n.º 52/2022, de 4 de agosto, na sua redação atual, e no artigo 21.º do Decreto-Lei n.º 32/2024, de 10 de maio, manda o Governo, pela Ministra da Saúde, o seguinte:
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 284/2026/1 - Diário da República n.º 126/2026, Série I de 2026-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/284-2026-1143173402), em vigor a partir de 2026-08-01.

@@ -13,3 +13,5 @@
 6 - Cancelamentos de atos cirúrgicos por recusa ou falta de acesso ao processo clínico do doente por parte do HO, será notificado e avaliado pela DE-SNS e enviado à Ministra da Saúde.
 
 7 - Realizada a cirurgia, o HD procede à respetiva faturação à ULS de origem do utente, considerando-se essa faturação aceite para efeitos de pagamento no prazo legalmente fixado, caso não seja justificadamente devolvida no prazo legal de cinco dias.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 284/2026/1 - Diário da República n.º 126/2026, Série I de 2026-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/284-2026-1143173402), em vigor a partir de 2026-08-01.
