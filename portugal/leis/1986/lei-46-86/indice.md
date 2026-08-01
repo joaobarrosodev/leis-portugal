@@ -50,7 +50,7 @@
 
 [Artigo 17.º — Estabelecimentos](artigo-0017.md)
 
-[Artigo 17.º-A — Designação dos estabelecimentos](artigo-0017-a.md)
+[Artigo 17.º-A — Designação das instituições de ensino superior](artigo-0017-a.md)
 
 [Artigo 18.º — Investigação científica](artigo-0018.md)
 
