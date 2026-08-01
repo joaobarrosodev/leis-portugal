@@ -20,4 +20,6 @@ h) Representar a DGC em juízo e fora dele, nomeadamente nas comissões, grupos 
 
 2 - O diretor-geral identifica o titular do cargo de direção intermédia de 1.º grau que o substitui, nas suas faltas e impedimentos.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 152/2026 - Diário da República n.º 147/2026, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2026-1153698586), em vigor a partir de 2026-08-01, com efeitos a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28

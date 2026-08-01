@@ -13,3 +13,5 @@ c) Os subsídios, subvenções, comparticipações, doações e legados concedid
 d) O produto das taxas, multas, coimas e outros valores de natureza pecuniária que por lei lhe sejam consignados;
 
 e) Quaisquer receitas que por lei, contrato ou a outro título lhe sejam atribuídas.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 152/2026 - Diário da República n.º 147/2026, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2026-1153698586), em vigor a partir de 2026-08-01, com efeitos a partir de 2026-09-01.

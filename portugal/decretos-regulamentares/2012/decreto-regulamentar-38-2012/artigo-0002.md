@@ -50,4 +50,6 @@ s) Propor ao Governo medidas necessárias à prevenção e à proteção contra 
 
 6 - À DGC é reconhecida legitimidade processual e procedimental em processos principais e cautelares junto dos tribunais administrativos e judiciais, quanto aos direitos e interesses que lhe cumpre defender.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 152/2026 - Diário da República n.º 147/2026, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2026-1153698586), em vigor a partir de 2026-08-01, com efeitos a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
