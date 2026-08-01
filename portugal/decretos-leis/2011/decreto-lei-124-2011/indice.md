@@ -46,7 +46,7 @@
 
 [Artigo 15.º — INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.](artigo-0015.md)
 
-[Artigo 16.º — Instituto Nacional de Emergência Médica, I. P.](artigo-0016.md)
+[Artigo 16.º — INEM - Instituto Nacional de Emergência Médica, I. P.](artigo-0016.md)
 
 [Artigo 17.º — Instituto Português do Sangue e da Transplantação, I. P.](artigo-0017.md)
 
