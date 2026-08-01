@@ -20,8 +20,10 @@ c) Deterem um sistema de contabilidade organizada, que contemple um centro de cu
 
 3 - Os candidatos aos apoios previstos na presente secção não podem ser empresas em dificuldades, na aceção da alínea h) do artigo 3.º da presente portaria, nem sobre estes impender um processo de recuperação de auxílios de Estado, declarados incompatíveis com o mercado interno, pela Comissão Europeia.
 
-4 - As condições previstas nas alíneas a), c) e d) do n.º 1, bem como as previstas no n.º 2 e n.º 3 devem, encontrar-se cumpridas à data da submissão da candidatura.
+4 - As condições previstas nas alíneas a), c) e d) do n.º 1, bem como as previstas nas alíneas a) e c) do n.º 2 e no n.º 3 devem encontrar-se cumpridas à data da submissão da candidatura.
 
-5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
+5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea b) do n.º 2 pode ser aferida até à data da decisão da candidatura.
 
-6 - No caso de candidaturas em parceria, todos os parceiros devem reunir as condições estabelecidas nos n.<sup>os </sup>1 a 3.
+6 - No caso de candidaturas em parceria, todos os parceiros devem reunir as condições estabelecidas nos n.os 1 a 3.
+
+> Alterado pelo/a Artigo 15.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2025-02-05.

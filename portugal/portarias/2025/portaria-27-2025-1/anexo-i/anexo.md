@@ -1,6 +1,6 @@
 ## Anexo I — Áreas temáticas incluídas nos serviços de aconselhamento agrícola
 
-[a que se referem as alíneas a) a e) do artigo 3.º e a alínea a) do n.º 4 do artigo 7.º]
+[a que se referem as alíneas c) a e) do artigo 3.º e a alínea a) do n.º 4 do artigo 7.º]
 
 a) «Condicionalidade», que abrange os requisitos legais de gestão e as normas em matéria de boas condições agrícolas e ambientais, previstos no artigo 12.º e anexo iii do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho;
 
@@ -35,3 +35,5 @@ o) «Primeira instalação de jovens agricultores», que abrange as matérias re
 p) «Plano de gestão de pastoreio e fertilização», que abrange a matéria relativa à implementação da intervenção «Gestão do solo - Maneio da pastagem permanente», nos termos do previsto na alínea b) do n.º 7 do artigo 31.º do Regulamento (UE) 2021/2115;
 
 q) «Plano de fertilização», que abrange a matéria relativa à implementação da intervenção «Gestão do solo - Promoção da fertilização orgânica», nos termos previstos na alínea b) do n.º 7 do artigo 31.º do Regulamento (UE) 2021/2015.
+
+> Retificado pelo/a [Declaração de Retificação n.º 16/2025/1 - Diário da República n.º 47/2025, Série I de 2025-03-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2025-909953482), produz efeitos a partir de 2025-02-05

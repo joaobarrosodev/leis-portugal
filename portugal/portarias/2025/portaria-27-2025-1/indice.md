@@ -70,6 +70,8 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Áreas temáticas incluídas nos serviços de aconselhamento agrícola](anexo-i/anexo.md)
 
 [Anexo II — Áreas temáticas incluídas nos serviços de aconselhamento florestal](anexo-ii/anexo.md)
