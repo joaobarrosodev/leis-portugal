@@ -1,0 +1,5 @@
+O Decreto-Lei n.º 52/2025, de 28 de março, criou a Direção-Geral da Economia (DGE), através da extinção, por fusão, da Direção-Geral das Atividades Económicas (DGAE) e do Gabinete de Estratégia e Estudos (GEE), transferindo para a DGE a totalidade das atribuições destes serviços, estabelecendo ainda o procedimento de integração dos trabalhadores da DGAE e do GEE, definindo a sua missão, atribuições e o tipo de organização interna.
+
+No desenvolvimento da orgânica aprovada pelo Decreto-Lei n.º 52/2025, de 28 de março, importa determinar a respetiva estrutura nuclear e as correspondentes competências das unidades orgânicas, assim como estabelecer o número máximo de orgânicas flexíveis e de equipas multidisciplinares.
+
+Assim, ao abrigo do disposto nos n.<sup>os</sup> 4 e 5 do artigo 21.º da Lei n.º 4/2004, de 15 de janeiro, e, bem assim, nos termos do disposto nos artigos 12.º, 14.º, 15.º e 16.º do Decreto-Lei n.º 87-A/2025, de 25 de julho, manda o Governo, pelo Ministro de Estado e das Finanças, pelo Ministro da Presidência, pelo Ministro da Economia e da Coesão Territorial e pelo Ministro Adjunto e da Reforma do Estado, o seguinte:

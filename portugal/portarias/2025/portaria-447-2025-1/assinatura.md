@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 12 de dezembro de 2025. - O Ministro da Presidência, António Leitão Amaro, em 12 de dezembro de 2025. - O Ministro da Economia e da Coesão Territorial, Manuel Castro Almeida, em 5 de dezembro de 2025. - O Ministro Adjunto e da Reforma do Estado, Gonçalo Nuno da Cruz Saraiva Matias, em 11 de dezembro de 2025.
