@@ -40,8 +40,10 @@ g) Manter a situação tributária e contributiva regularizada perante a adminis
 
 h) Não locar ou alienar os equipamentos e as instalações cofinanciadas, durante o período de cinco anos a contar da liquidação do último pagamento, sem a prévia autorização da autoridade de gestão;
 
-i) Não interromper a execução da operação por período superior a 90 dias úteis seguidos.
+i) Não interromper a execução da operação por período superior a 90 dias seguidos.
 
 3 - Em casos excecionais e devidamente justificados, o presidente da comissão diretiva da autoridade de gestão do PEPAC no continente pode autorizar a prorrogação do prazo estabelecido nas alíneas a) e i) do número anterior.
 
 4 - Os relatórios previstos nas alíneas b) e c) do n.º 2 do presente artigo são aprovados pelo presidente da comissão diretiva da autoridade de gestão do PEPAC no continente.
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2024/1 - Diário da República n.º 170/2024, Série I de 2024-09-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2024-886673826), produz efeitos a partir de 2024-08-10
