@@ -18,9 +18,9 @@ b) Não terem sido condenados em processo-crime por factos que envolvam disponib
 
 c) Serem titulares da exploração agrícola e efetuarem o respetivo registo no sistema de identificação parcelar (SIP), bem como assegurar a identificação dos polígonos de investimento e respetivas infraestruturas.
 
-3 - As condições previstas nas alíneas a), c) e d) do n.º 1 e no número anterior devem encontrar-se cumpridas à data de submissão da candidatura.
+3 - As condições previstas nas alíneas a), c) e d) do n.º 1 e as previstas nas alíneas b) e c) do n.º 2 devem encontrar-se cumpridas à data de submissão da candidatura.
 
-4 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
+4 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea a) do n.º 2 pode ser aferida até à data da decisão da candidatura.
 
 5 - As condições previstas nas alíneas a), c) e d) do n.º 1 e no n.º 2 devem encontrar-se cumpridas até à data de assinatura do termo de aceitação, quando o candidato não tenha desenvolvido qualquer atividade.
 
@@ -31,3 +31,5 @@ a) Licenciamento Pecuário, ou demonstração de que a exploração se encontra 
 b) Título de Utilização dos Recursos Hídricos (TURH), para captações de água existentes na exploração;
 
 c) Registo Vitícola (RV) atualizado, quando seja desenvolvida a atividade de produção de uva.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2024-10-22.

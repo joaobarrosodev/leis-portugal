@@ -56,6 +56,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Níveis e limites de apoio](anexo-ii/anexo.md)
