@@ -1,0 +1,10 @@
+## Anexo I — Despesas elegíveis e não elegíveis
+
+| Tipo de investimento | Despesas elegíveis |
+| --- | --- |
+| Prevenção e controlo de agentes bióticos em espaços florestais | 1 - Prospeção associada à monitorização de pragas e doenças;2 - Aquisição de material e equipamento específico, associados à monitorização de pragas e doenças;3 - Recolha de amostras e realização de análises laboratoriais;4 - Identificação de árvores com sintomas de declínio;5 - Tratamentos fitossanitários de natureza física, química e biológica;6 - Abate e eliminação no local de árvores afetadas;7 - Aquisição, instalação e monitorização de armadilhas, e os respetivos materiais associados;8 - Correção e fertilização do solo; (*)9 - Controlo de espécies invasoras lenhosas:10 - Intervenções de silvicultura preventiva e de gestão;11 - Tratamentos químicos; |
+| Defesa da floresta contra agentes abióticos | 12 - Redução de densidades;13 - Desramações e podas;14 - Controlo da vegetação espontânea, enquanto despesa complementar das despesas elegíveis 12 e 13; (**)Infraestruturas:15 - Manutenção de pontos de água;16 - Manutenção de rede viária florestal fundamental incluída em troços da rede primária de faixas de gestão de combustível ou em secções da rede secundária de faixas de gestão de combustível de acesso à rede primária, enquanto despesa complementar das despesas elegíveis 12 a 15; |
+| Imateriais | 17 - Elaboração do PGF, incluindo os custos de levantamento perimetral em áreas sem cadastro geométrico, com um limite máximo de 4 000,00 € por candidatura;18 - Elaboração e acompanhamento da candidatura, incluindo a cartografia digital, com um limite máximo de 4 000,00 € por candidatura. |
+
+(*) As despesas referentes a correção e fertilização do solo apenas são consideradas elegíveis mediante apresentação de análise de solo que justifique a intervenção.
+(**) As operações referentes ao controlo da vegetação espontânea podem ser realizadas através de meios mecânicos, motomanuais, ou atividades de pastoreio especificamente contratadas para o efeito em explorações sem atividade pecuária ovina ou caprina, ou fogo controlado.
