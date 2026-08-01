@@ -30,4 +30,6 @@ b) Emitir parecer sobre todos os assuntos que lhe sejam submetidos pelo presiden
 
 6 - A participação nas reuniões da comissão técnico-científica não é remunerada.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 143/2026 - Diário da República n.º 136/2026, Série I de 2026-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2026-1148213726), em vigor a partir de 2026-08-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2023 - Diário da República n.º 58/2023, Série I de 2023-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2023-210531716), em vigor a partir de 2023-04-01

@@ -17,3 +17,5 @@ e) Autorizar a cedência, a qualquer título, de equipamentos, em conformidade c
 f) Aprovar planos e programas de cursos de formação de pessoal de emergência e autorizar a sua realização.
 
 3 - O conselho directivo pode delegar nos seus membros as competências que lhe são cometidas.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 143/2026 - Diário da República n.º 136/2026, Série I de 2026-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2026-1148213726), em vigor a partir de 2026-08-01.

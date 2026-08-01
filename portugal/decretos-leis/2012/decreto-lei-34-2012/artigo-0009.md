@@ -20,4 +20,6 @@ f) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou por 
 
 > Nota: [Artigo 186.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) determina que a alteração da percentagem prevista na alínea a) do n.º 2 do presente artigo produz efeitos em relação aos prémios de seguro cujos avisos de pagamento sejam emitidos a partir de 1 de janeiro de 2015.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 143/2026 - Diário da República n.º 136/2026, Série I de 2026-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2026-1148213726), em vigor a partir de 2026-08-01.
+
 > Alterado pelo/a Artigo 186.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
