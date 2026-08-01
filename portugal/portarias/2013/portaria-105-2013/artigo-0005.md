@@ -29,3 +29,5 @@ l) Efetuar a análise formal dos processos de registo e proceder à efetivação
 m) Proceder à organização e atualização de ficheiros das instituições particulares de solidariedade social e das instituições legalmente equiparadas;
 
 n) Estudar e conceber em conjunto com outros setores da administração central medidas específicas cujo desenvolvimento exige uma intervenção articulada propondo o respetivo enquadramento normativo.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 286/2026/1 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-2026-1143461619), em vigor a partir de 2026-08-01.

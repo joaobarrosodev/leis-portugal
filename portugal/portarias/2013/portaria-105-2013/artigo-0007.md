@@ -27,3 +27,5 @@ k) Efetuar o processamento dos vencimentos e outros abonos e realizar as operaç
 l) Assegurar a aquisição ou locação de bens e serviços e a respetiva contratação, administrar e inventariar o património e garantir a boa gestão dos bens patrimoniais e de consumo corrente;
 
 m) Zelar pela conservação, manutenção e segurança das instalações da DGSS.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 286/2026/1 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-2026-1143461619), em vigor a partir de 2026-08-01.

@@ -15,3 +15,5 @@ e) Assegurar a coordenação normativa da aplicação dos instrumentos internaci
 f) Cooperar com outros serviços e organismos nacionais e internacionais no âmbito do princípio do mútuo auxílio administrativo constante de instrumentos internacionais de coordenação de segurança social;
 
 g) Exercer as competências próprias como organismo de ligação entre os serviços e instituições dos sistemas coordenados sempre que para tal a Direção-Geral da Segurança Social esteja designada.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 286/2026/1 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-2026-1143461619), em vigor a partir de 2026-08-01.

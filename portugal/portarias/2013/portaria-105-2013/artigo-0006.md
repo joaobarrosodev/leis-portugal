@@ -14,4 +14,6 @@ e) Promover, junto das entidades competentes, orientações sobre os conteúdos 
 
 2 - Compete ainda à DSACC elaborar anualmente um relatório de atividades, com a identificação das exposições e reclamações recebidas, das diligências realizadas, iniciativas tomadas, bem como os resultados obtidos e propostas de alteração de procedimentos, o qual é enviado ao membro do Governo responsável pela área da segurança social.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 286/2026/1 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-2026-1143461619), em vigor a partir de 2026-08-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 105/2023 - Diário da República n.º 75/2023, Série I de 2023-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/105-2023-211844896), em vigor a partir de 2023-05-01

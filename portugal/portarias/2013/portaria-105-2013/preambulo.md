@@ -7,3 +7,5 @@ O Decreto Regulamentar n.º 36/2012, de 27 de março, definiu a missão, as atri
 Assim:
 
 Ao abrigo do disposto no n.os 4 e 5 do artigo 21.º da Lei n.º 4/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Solidariedade e da Segurança Social, o seguinte:
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 286/2026/1 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-2026-1143461619), em vigor a partir de 2026-08-01.

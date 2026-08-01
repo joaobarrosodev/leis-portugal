@@ -19,3 +19,5 @@ g) Apresentar propostas normativas que visem a modernização e simplificação 
 h) Participar na elaboração de propostas normativas que integrem matérias conexas com as prestações dos regimes de segurança social;
 
 i) Elaborar orientações técnico-normativas no domínio dos quadros jurídicos reguladores das prestações garantidas pelos regimes de segurança social.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 286/2026/1 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-2026-1143461619), em vigor a partir de 2026-08-01.
