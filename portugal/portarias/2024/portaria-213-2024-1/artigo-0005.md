@@ -38,6 +38,8 @@ c) A fusão tenha resultado na criação de uma nova pessoa coletiva ou na incor
 
 d) A fusão tenha ocorrido até três meses antes da apresentação do pedido de reconhecimento.
 
-4 - As condições previstas nas alíneas a), c) e d) do n.º 1 e nos n.<sup>os </sup>2 e 3 devem encontrar-se cumpridas à data da submissão da candidatura.
+4 - As condições previstas nas alíneas a), c) e d) do n.º 1 e nas alíneas a), b), c), d), e), f) e h) do n.º 2 e no n.º 3 devem encontrar-se cumpridas à data da submissão da candidatura.
 
-5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
+5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea g) do n.º 2 pode ser aferida até à data da decisão da candidatura.
+
+> Alterado pelo/a Artigo 13.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2024-09-19.
