@@ -20,13 +20,15 @@ c) Possuírem registo e declaração do beneficiário efetivo devidamente atuali
 
 3 - Os candidatos aos apoios previstos na presente portaria, não podem ser empresas em dificuldade, na aceção da alínea h) do artigo 3.º da presente portaria, nem sobre estes impender um processo de recuperação de auxílios de Estado, declarados incompatíveis com o mercado interno, pela Comissão Europeia.
 
-4 - As condições previstas nas alíneas a), c) e d) do n.º 1, na última parte da alínea a), nas alíneas b) e c) do n.º 2 e no n.º 3 do presente artigo devem encontrar-se cumpridas à data da submissão da candidatura.
+4 - As condições previstas nas alíneas a), c) e d) do n.º 1, na última parte da alínea a) e na alínea b) do n.º 2 e no n.º 3 do presente artigo devem encontrar-se cumpridas à data da submissão da candidatura.
 
-5 - A condição prevista na alínea b) do n.º 1 do presente artigo pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
+5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea c) do n.º 2 pode ser aferida até à data da decisão da candidatura.
 
 6 - A condição de os beneficiários serem detentores de espaços florestais e efetuarem o respetivo registo no Sistema de Identificação Parcelar (SIP) prevista na primeira parte da alínea a) do n.º 2 do presente artigo deve encontrar-se cumprida até à data de submissão autenticada do termo de aceitação.
 
 7 - O disposto na primeira parte do n.º 3 não é aplicável às entidades que se tenham tornado uma empresa em dificuldade devido às perdas e danos causados por agentes bióticos ou abióticos, calamidades naturais ou acontecimentos catastróficos.
+
+> Alterado pelo/a Artigo 8.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2025-03-22.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 281-B/2026/1 - Diário da República n.º 123/2026, Suplemento, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2026-1140260281), em vigor a partir de 2026-06-30, com efeitos a partir de 2025-03-22.
 
