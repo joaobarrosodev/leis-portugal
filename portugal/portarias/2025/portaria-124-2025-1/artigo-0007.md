@@ -1,4 +1,4 @@
-###### Artigo 7 — Critérios de elegibilidade dos beneficiários
+###### Artigo 7.º — Critérios de elegibilidade dos beneficiários
 
 1 - Nos termos do disposto no artigo 7.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, os candidatos aos apoios previstos na presente portaria devem reunir as seguintes condições:
 
@@ -20,11 +20,13 @@ c) Possuírem registo e declaração do beneficiário efetivo devidamente atuali
 
 3 - Os candidatos aos apoios previstos na presente portaria não podem ser empresas em dificuldade, na aceção da alínea d) do artigo 3.º da presente portaria, nem sobre estes impender um processo de recuperação de auxílios de Estado, declarados incompatíveis com o mercado interno, pela Comissão Europeia.
 
-4 - As condições previstas nas alíneas a), c) e d) do n.º 1, na última parte da alínea a), nas alíneas b) e c) do n.º 2 e no n.º 3 do presente artigo devem encontrar-se cumpridas à data da submissão da candidatura.
+4 - As condições previstas nas alíneas a), c) e d) do n.º 1, na última parte da alínea a) e na alínea b) do n.º 2 e no n.º 3 do presente artigo devem encontrar-se cumpridas à data da submissão da candidatura.
 
-5 - A condição prevista na alínea b) do n.º 1 do presente artigo pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
+5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea c) do n.º 2 pode ser aferida até à data da decisão da candidatura.
 
 6 - A condição de os beneficiários serem detentores de terras agrícolas e não agrícolas e efetuarem o respetivo registo no Sistema de Identificação Parcelar (SIP), prevista na primeira parte da alínea a) do n.º 2 do presente artigo, deve encontrar-se cumprida até à data de assinatura do termo de aceitação.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2025-03-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 281-B/2026/1 - Diário da República n.º 123/2026, Suplemento, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2026-1140260281), em vigor a partir de 2026-06-30, com efeitos a partir de 2025-03-22.
 

@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Tipos de investimento](artigo-0006.md)
 
-[Artigo 7 — Critérios de elegibilidade dos beneficiários](artigo-0007.md)
+[Artigo 7.º — Critérios de elegibilidade dos beneficiários](artigo-0007.md)
 
 [Artigo 8.º — Critérios de elegibilidade das operações](artigo-0008.md)
 
