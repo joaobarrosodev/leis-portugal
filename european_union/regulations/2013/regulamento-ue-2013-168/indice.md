@@ -280,16 +280,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Ver página 1 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Ver página 1 do presente Jornal Oficial.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 59 de 27.2.1998, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 59 de 27.2.1998, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
+> ([^3^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2006/126/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativa à carta de condução (JO L 403 de 30.12.2006, p. 18); ver definições de desempenho, categorias A1 e A2, no artigo 4.º, n.º 3, alíneas a) e b).
+> ([^4^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2006/126/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativa à carta de condução (JO L 403 de 30.12.2006, p. 18); ver definições de desempenho, categorias A1 e A2, no artigo 4.º, n.º 3, alíneas a) e b).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 24.
+> ([^5^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 24.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 374 de 27.12.2006, p. 10.
+> ([^6^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 374 de 27.12.2006, p. 10.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 199 de 28.7.2008, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria regras harmonizadas em matéria de inteligência artificial e que altera os Regulamentos (CE) n.º 300/2008, (UE) n.º 167/2013, (UE) n.º 168/2013, (UE) 2018/858, (UE) 2018/1139 e (UE) 2019/2144 e as Diretivas 2014/90/UE, (UE) 2016/797 e (UE) 2020/1828 (Regulamento da Inteligência Artificial) (JO L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/345df934-63ff-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 199 de 28.7.2008, p. 1.

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-02 | Regulamento (UE) n. ° 168/2013 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2013 |
 | 2020-11-14 | REGULAMENTO DELEGADO (UE) N. o 134/2014 e mais 2 atos |
 | 2024-11-27 | REGULAMENTO (UE) 2024/2838 |
+| 2026-08-02 | REGULAMENTO (UE) 2024/1689 |
