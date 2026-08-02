@@ -1,6 +1,6 @@
-### Classificação comum de ocorrências e incidentes de segurança ([^10^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0010))
+### Classificação comum de ocorrências e incidentes de segurança ([^11^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0011))
 
-| Classe [(^1^)](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0011) | Categoria [(^2^)](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0012) |
+| Classe [(^1^)](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0012) | Categoria [(^2^)](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0013) |
 | --- | --- |
 | Segurança do lado terra | Deteção ou utilização de engenhos explosivos improvisados (EEI) ou engenhos incendiários improvisados (EII) num carro armadilhado |
 |  | Deteção ou utilização de EEI/EII transportado por uma pessoa |

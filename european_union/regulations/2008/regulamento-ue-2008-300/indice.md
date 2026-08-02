@@ -192,30 +192,32 @@
 
 ## Apêndice IV
 
-[Modelo para a comunicação de informações sobre ocorrências e incidentes de segurança (^2^)](anexo-ii/modelo-para-a-comunicacao-de-informacoes-sobre-ocorrencias-e.md)
+[Modelo para a comunicação de informações sobre ocorrências e incidentes de segurança (^3^)](anexo-ii/modelo-para-a-comunicacao-de-informacoes-sobre-ocorrencias-e.md)
 
 ## Apêndice V
 
-[Classificação comum de ocorrências e incidentes de segurança (^10^)](anexo-ii/classificacao-comum-de-ocorrencias-e-incidentes-de-seguranca.md)
+[Classificação comum de ocorrências e incidentes de segurança (^11^)](anexo-ii/classificacao-comum-de-ocorrencias-e-incidentes-de-seguranca.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 240 de 24.8.1992, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 240 de 24.8.1992, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Para efeitos do modelo, o termo «ocorrência» abrange as ocorrências e incidentes de segurança da aviação.
+> ([^2^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria regras harmonizadas em matéria de inteligência artificial e que altera os Regulamentos (CE) n.º 300/2008, (UE) n.º 167/2013, (UE) n.º 168/2013, (UE) 2018/858, (UE) 2018/1139 e (UE) 2019/2144 e as Diretivas 2014/90/UE, (UE) 2016/797 e (UE) 2020/1828 (Regulamento da Inteligência Artificial) (JO L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Caso não seja possível determinar a data e hora exatas.
+> ([^3^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Para efeitos do modelo, o termo «ocorrência» abrange as ocorrências e incidentes de segurança da aviação.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Caso seja diferente da data da ocorrência.
+> ([^4^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Caso não seja possível determinar a data e hora exatas.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Nome e, eventualmente, o código IATA/OACI do aeroporto, bem como a área em que a ocorrência é observada.
+> ([^5^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Caso seja diferente da data da ocorrência.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0006)) O nome da pessoa singular que comunica as informações pode não ser preenchido.
+> ([^6^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Nome e, eventualmente, o código IATA/OACI do aeroporto, bem como a área em que a ocorrência é observada.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Por exemplo, a notificação da situação às autoridades policiais e/ou aeroportuárias locais.
+> ([^7^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0007)) O nome da pessoa singular que comunica as informações pode não ser preenchido.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Determinar, do ponto de vista do autor da comunicação, de que forma é afetado o nível de segurança da aviação.
+> ([^8^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Por exemplo, a notificação da situação às autoridades policiais e/ou aeroportuárias locais.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0009)) A presente secção pode incluir outras informações que o autor da comunicação pretenda, nomeadamente no que diz respeito à avaliação de risco preliminar; Ações destinadas a limitar o efeito na segurança da aviação; Medida(s) corretiva(s) (se aplicável); e estado do processo na empresa (se aplicável).
+> ([^9^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Determinar, do ponto de vista do autor da comunicação, de que forma é afetado o nível de segurança da aviação.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0010)) O apêndice V pode também servir de instrumento para categorizar dados de segurança e apoiar o desenvolvimento de definições de ocorrências pertinentes.
+> ([^10^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0010)) A presente secção pode incluir outras informações que o autor da comunicação pretenda, nomeadamente no que diz respeito à avaliação de risco preliminar; Ações destinadas a limitar o efeito na segurança da aviação; Medida(s) corretiva(s) (se aplicável); e estado do processo na empresa (se aplicável).
+
+> ([^11^](http://publications.europa.eu/resource/cellar/ebbfb59a-641b-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#src.E0011)) O apêndice V pode também servir de instrumento para categorizar dados de segurança e apoiar o desenvolvimento de definições de ocorrências pertinentes.
