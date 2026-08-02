@@ -10,11 +10,13 @@ c) o SERMI aconselha a Comissão sobre a introdução de orientações de execu�
 
 d) o SERMI deve respeitar as regras da EA em matéria de propriedade do regime;
 
-e) os membros do SERMI são representados pelas partes interessadas envolvidas no processo de acreditação, aprovação e autorização para efeitos de acesso às IRM relacionadas com a segurança.
+e) os membros do SERMI são representados pelas partes interessadas envolvidas no processo de acreditação, aprovação e autorização para efeitos de acesso às IRM relacionadas com a segurança;
+
+f) O SERMI gere uma lista de interpretações sancionadas, a utilizar exclusivamente para efeitos de interpretação do sistema.
 
 O CC é selecionado pelo SERMI e notificado à Comissão para aprovação.
 
-O CC selecionado deve cumprir a norma ETSI TS 319 411 -3 e satisfazer os requisitos em matéria de assinaturas eletrónicas estabelecidos no Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0025)), assim como os requisitos estabelecidos no ponto 4.6 do presente apêndice.
+O CC selecionado deve cumprir a norma ETSI TS 319 411 -3 e satisfazer os requisitos em matéria de assinaturas eletrónicas estabelecidos no Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0054)), assim como os requisitos estabelecidos no ponto 4.6 do presente apêndice.
 
 Além disso, o centro de confiança deve:
 

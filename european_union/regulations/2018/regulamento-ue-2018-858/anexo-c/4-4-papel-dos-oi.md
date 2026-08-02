@@ -19,3 +19,5 @@ h) os OI devem assegurar que todos os pagamentos relacionados com a autorizaçã
 i) os OI devem assegurar que os seus empregados recebem formação para atividades de reparação relativas à manutenção, reprogramação e funções de segurança automóvel;
 
 j) os OI devem solicitar aos respetivos CAB uma inspeção no local nos seis meses que antecedem o termo do seu certificado de inspeção de aprovação.
+
+4.4.2. Os RSS estão sujeitos às responsabilidades e aos requisitos estabelecidos no ponto 4.4.1.

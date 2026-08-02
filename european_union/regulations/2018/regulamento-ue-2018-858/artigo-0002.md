@@ -6,9 +6,9 @@
 
 O presente regulamento não se aplica aos seguintes veículos:
 
-a) Tratores agrícolas e florestais, conforme definidos no Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0001));
+a) Tratores agrícolas e florestais, conforme definidos no Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0001));
 
-b) Veículos de duas ou três rodas e quadriciclos, conforme definidos no Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0002));
+b) Veículos de duas ou três rodas e quadriciclos, conforme definidos no Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 c) Veículos de lagartas;
 
@@ -24,7 +24,7 @@ b) Veículos concebidos e construídos ou adaptados para utilização pela prote
 
 c) Veículos com propulsão própria, concebidos e construídos especificamente para realizar trabalhos e que, devido às suas características de construção, não se adequam ao transporte de passageiros nem de mercadorias, e que não são máquinas montadas no quadro de um veículo a motor.
 
-As referidas homologações não prejudicam a aplicação da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0003)).
+As referidas homologações não prejudicam a aplicação da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0003)).
 
 4.
 

@@ -4,9 +4,9 @@ Apenas os CAB acreditados pelo organismo nacional de acreditação (ONA), tal co
 
 A aprovação do OI e a autorização do empregado do OI são concedidas por um período de 60 meses a contar da data de emissão dos respetivos certificados de inspeção.
 
-Os OI que pretendam receber IRM relacionadas com a segurança devem obter um certificado de inspeção de aprovação de um CAB acreditado pelo ONA do Estado-Membro em que o OI está estabelecido.
+Os OI que pretendam receber IRM relacionadas com a segurança devem obter um certificado de inspeção de aprovação de um CAB acreditado.
 
-Os empregados do OI responsáveis pela gestão das IRM relacionadas com a segurança devem obter um certificado de inspeção de autorização junto de um CAB acreditado pelo ONA do Estado-Membro de residência do empregado do OI.
+Os empregados do OI responsáveis pelo tratamento das IRM relacionadas com a segurança devem obter um certificado de inspeção de autorização junto de um CAB acreditado.
 
 Os CAB devem informar os CC de quaisquer certificados de inspeção de aprovação ou certificados de inspeção de autorização emitidos, mediante os quais os CC devem criar um registo de autorização e emitir uma ficha de segurança e um certificado digital contendo informações que permitam a identificação inequívoca dos empregados do OI no sítio de IRM do fabricante dos veículos. Os CAB devem facultar aos empregados do OI uma ficha de segurança e o certificado digital.
 

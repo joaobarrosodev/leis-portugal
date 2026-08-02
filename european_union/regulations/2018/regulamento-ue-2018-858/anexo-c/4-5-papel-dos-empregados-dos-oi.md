@@ -17,3 +17,5 @@ g) os empregados do OI são responsáveis pela utilização correta da ficha de 
 h) os empregados do OI devem informar os respetivos OI e CC de qualquer perda ou utilização indevida da sua ficha de segurança no prazo de 24 horas após a perda ou utilização indevida;
 
 i) os empregados do OI devem comunicar às autoridades competentes qualquer pedido ou ato de outros empregados do OI respeitantes às IRM relacionadas com a segurança que não constitua uma atividade comercial legítima, tal como referido no ponto 6.3 do presente anexo.
+
+4.5.2. O empregado do RSS está sujeito às responsabilidades e aos requisitos estabelecidos no ponto 4.5.1.

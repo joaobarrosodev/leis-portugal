@@ -14,7 +14,7 @@ Os Estados-Membros garantem que as suas entidades homologadoras e as suas autori
 
 5. Os Estados-Membros não proíbem, não restringem nem impedem a colocação no mercado, a matrícula ou a entrada em circulação de veículos, sistemas, componentes ou unidades técnicas que sejam conformes com o presente regulamento, exceto nos casos previstos no capítulo XI.
 
-Em derrogação do primeiro parágrafo do presente número, os Estados-Membros podem decidir não autorizar a circulação na estrada, a colocação no mercado, a matrícula ou a entrada em circulação de veículos que tenham sido homologados nos termos do presente regulamento, mas que excedem as dimensões, os pesos e as cargas por eixo harmonizados constantes do anexo I da Diretiva 96/53/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0004)).
+Em derrogação do primeiro parágrafo do presente número, os Estados-Membros podem decidir não autorizar a circulação na estrada, a colocação no mercado, a matrícula ou a entrada em circulação de veículos que tenham sido homologados nos termos do presente regulamento, mas que excedem as dimensões, os pesos e as cargas por eixo harmonizados constantes do anexo I da Diretiva 96/53/CE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 6. Os Estados-Membros organizam e procedem à fiscalização do mercado e ao controlo dos veículos, dos sistemas, dos componentes e das unidades técnicas que entram no mercado, nos termos do presente regulamento e do capítulo III do Regulamento (CE) n.º 765/2008.
 

@@ -98,6 +98,10 @@
 | E7 | Sistemas para fornecer ao veículo informações sobre o estado do veículo e da zona circundante (no caso de veículos automatizados) | Regulamento (UE) 2019/2144 | X | X | X | X | X | X |  |  |  |  |  |  |
 | E8 | Circulação em pelotão (IF) | Regulamento (UE) 2019/2144 |  | X | X |  | X | X |  |  |  |  |  |  |
 | E9 | Sistemas para fornecer informações de segurança aos outros utentes da estrada (no caso de veículos automatizados) | Regulamento (UE) 2019/2144 | X | X | X | X | X | X |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32026R1188) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| E10 | Sistemas de assistência ao condutor no exercício do controlo dinâmico do veículo | Regulamento (UE) 2019/2144 | IF X | IF X | IF X | IF X | IF X | IF X |  |  |  |  |  |  |
+| E11 | Estacionamento automatizado | Regulamento (UE) 2019/2144 | IF X | IF X | IF X | IF X | IF X | IF X |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32022R2236) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | F | CARACTERÍSTICAS GERAIS DE CONSTRUÇÃO E DO VEÍCULO |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | F1 | Espaço para chapa de matrícula | Regulamento (UE) 2019/2144 | X | X | X | X | X | X | X | X | X | X |  |  |
 | F2 | Movimento em marcha-atrás | Regulamento (UE) 2019/2144 | X | X | X | X | X | X |  |  |  |  |  |  |
@@ -115,7 +119,9 @@
 | F14 | Construção geral dos autocarros | Regulamento (UE) 2019/2144 |  | X | X |  |  |  |  |  |  |  |  |  |
 | F15 | Resistência da superestrutura dos autocarros | Regulamento (UE) 2019/2144 |  | X | X |  |  |  |  |  |  |  |  |  |
 | F16 | Inflamabilidade dos autocarros | Regulamento (UE) 2019/2144 |  |  | X |  |  |  |  |  |  |  |  | X |
-| G | DESEMPENHO AMBIENTAL E EMISSÕES |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32026R1188) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G | DESEMPENHO AMBIENTAL E EMISSÕES para veículos "Euro 6", para veículos "Euro VI" e unidades técnicas e componentes [()](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0013) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32022R2236) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | G1 | Nível sonoro | Regulamento (UE) n.º 540/2014 | X | X | X | X | X | X |  |  |  |  | X |  |
 | G2 | Emissões do tubo de escape do veículo no laboratório | Regulamento (CE) n.º 715/2007 | X | X |  | X | X |  |  |  |  |  |  | X |
 | G2a | Determinação das emissões específicas de CO2 e do consumo de combustível do veículo e dispositivo para a monitorização a bordo do veículo do consumo de combustível e/ou de energia elétrica | Regulamento (CE) n.º 715/2007 | X | X |  | X | X |  |  |  |  |  |  | X |
@@ -133,9 +139,32 @@
 | G12 | Proteção contra a manipulação | Regulamento (CE) n.º 715/2007 Regulamento (CE) n.º 595/2009 | X | X | X | X | X | X |  |  |  |  |  |  |
 | G13 | Reciclabilidade | Diretiva 2005/64/CE | X |  |  | X |  |  |  |  |  |  |  |  |
 | G14 | Sistemas de ar condicionado | Diretiva 2006/40/CE | X |  |  | X |  |  |  |  |  |  |  | X |
+| [▼M8](http://publications.europa.eu/resource/celex/32026R1188) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G16 | Medição da potência do motor | Regulamento (CE) n.º 715/2007 Regulamento (CE) n.º 595/2009 | X | X | X | X | X | X |  |  |  |  | X |  |
+| G17 | Funcionamento dos sistemas que utilizam um reagente consumível e sistemas de controlo da poluição | Regulamento (CE) n.º 715/2007 Regulamento (CE) n.º 595/2009 | X | X | X | X | X | X |  |  |  |  |  |  |
+| GA | DESEMPENHO AMBIENTAL E EMISSÕES para veículos "Euro 7", para veículos "Euro 7ext" e unidades técnicas e componentes [()](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0014) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| GA1 | Nível sonoro | Regulamento (UE) n.º 540/2014 | X | X | X | X | X | X |  |  |  |  | X |  |
+| GA2 | Emissões do tubo de escape do veículo no laboratório | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão [()](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0015) | X |  |  | X |  |  |  |  |  |  |  | X |
+| GA2a | Determinação das emissões específicas de CO2 e do consumo de combustível do veículo e dispositivo para a monitorização a bordo do veículo do consumo de combustível e/ou de energia elétrica | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  |  | X |
+| GA4 | Emissões do tubo de escape em estrada | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA5 | Durabilidade das emissões do tubo de escape | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA6 | Emissões do cárter | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA7 | Emissões por evaporação | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  |  |  |
+| GA8 | Emissões do tubo de escape a baixa temperatura no laboratório | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  |  |  |
+| GA9 | Diagnóstico a bordo | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA10 | Ausência de dispositivos e estratégias manipuladores | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão Regulamento de Execução (UE) 2025/1707 da Comissão [()](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0016) | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA11 | Estratégias auxiliares em matéria de emissões | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA12 | Prevenção da manipulação não autorizada, segurança e cibersegurança | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  | X |  |
+| GA13 | Reciclabilidade | Diretiva 2005/64/CE | X |  |  | X |  |  |  |  |  |  |  |  |
+| GA14 | Sistemas de ar condicionado | Diretiva 2006/40/CE | X |  |  | X |  |  |  |  |  |  |  | X |
+| GA16 | Medição da potência do motor | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  |  |  |
+| GA17 | Funcionamento dos sistemas que utilizam um reagente consumível e sistemas de controlo da poluição | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1706 da Comissão | X |  |  | X |  |  |  |  |  |  |  |  |
+| GA18 | Monitorização a bordo (OBM), visualização a bordo dos dados ambientais e passaporte ambiental do veículo | Regulamento (UE) 2024/1257 Regulamento de Execução (UE) 2025/1707 da Comissão | X |  |  | X |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32022R2236) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | H | ACESSO ÀS INFORMAÇÕES DO VEÍCULO E ATUALIZAÇÃO DO *SOFTWARE* |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | H1 | Acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos. | Regulamento (UE) 2018/858, artigos 61.º a 66.° e anexo X. | X | X | X | X | X | X | X | X | X | X |  |  |
 | H2 | Atualização de *software* | Regulamento (UE) 2018/858, anexo IV Regulamento n.º 156 da ONU | X | X | X | X | X | X | X | X | X | X |  |  |
+| (^1^) Para os veículos ligeiros em conformidade com o Regulamento (CE) n.º 715/2007 (veículos Euro 6) ou veículos pesados em conformidade com o Regulamento (CE) n.º 595/2009 (veículos "Euro VI"), a conformidade com os elementos G2 a G12, G16 e G17 é obrigatória, no entanto, só está prevista uma homologação das emissões por veículo, quer ao abrigo do Regulamento (CE) n.º 715/2007, quer do Regulamento (CE) n.º 595/2009, em função do âmbito de aplicação. (^2^) Para os veículos em conformidade com o Regulamento (UE) 2024/1257 (veículos "Euro 7" ou "Euro 7ext"), são necessárias várias homologações e/ou declarações de conformidade, tal como estabelecido na legislação de execução referida nos elementos GA2 a GA18 (excluindo os elementos GA13 e GA14). Os requisitos aplicáveis aos veículos "Euro 7ext" são os indicados na coluna relativa aos veículos da categoria N1. (^3^) Regulamento de Execução (UE) 2025/1706 da Comissão, de 25 de julho de 2025, que estabelece regras, procedimentos e metodologias de ensaio para a aplicação do Regulamento (UE) 2024/1257 no que respeita à homologação dos gases de escape e das emissões por evaporação dos veículos das categorias M1 e N1 e que altera o Regulamento de Execução (UE) 2020/683 (JO L, 2025/1706, 5.9.2025, ELI: http://data.europa.eu/eli/reg_impl/2025/1706/oj). (^4^) Regulamento de Execução (UE) 2025/1707 da Comissão, de 25 de julho de 2025, que estabelece regras de execução do Regulamento (UE) 2024/1257 do Parlamento Europeu e do Conselho no respeitante a métodos, requisitos e ensaios específicos, incluindo os limiares de conformidade, para dispositivos OBFCM e sistemas OBM, às características e ao desempenho dos sistemas de aviso do condutor e dos métodos de indução e aos métodos para avaliar o seu funcionamento, bem como ao formato, dados e métodos de comunicação dos dados do EVP dos veículos a motor das categorias M1 e N1 (JO L, 2025/1707, 5.9.2025, ELI: http://data.europa.eu/eli/reg_impl/2025/1707/oj). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 As entradas referentes a rubricas e domínios no quadro acima são aplicáveis para efeitos das informações a fornecer em conformidade com o Regulamento de Execução (UE) 2020/683 da Comissão, anexo II, parte III, a partir de 6 de dezembro de 2022 para as novas homologações de veículos completos e a partir de 6 de dezembro de 2024 para as homologações existentes.
 

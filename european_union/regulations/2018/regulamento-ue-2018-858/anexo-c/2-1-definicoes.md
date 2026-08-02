@@ -31,3 +31,7 @@ b) fornecer a um fabricante de veículos informações sobre o estatuto de autor
 «Forum for Access to Security-Related Vehicle RMI» (Fórum para o acesso às IRM de veículos relacionadas com a segurança) ou «SERMI», a entidade responsável pela coordenação e aconselhamento da Comissão sobre a implementação dos procedimentos de acreditação, aprovação e autorização para efeitos de acesso às IRM relacionadas com a segurança.
 
 «autoridades competentes», as autoridades públicas com um mandato legal para agir no domínio da proteção, investigação e ação penal em matéria de segurança dos veículos.
+
+«prestador de serviços à distância (RSS)», um prestador de serviços que executa à distância, como serviço prestado ao OI no contexto das suas atividades relacionadas com o SERMI, a programação, instalação ou ativação de peças e equipamentos num veículo.
+
+«empregado do RSS», o empregado de um RSS aprovado que, mediante autorização do CAB, terá acesso às IRM relacionadas com a segurança.

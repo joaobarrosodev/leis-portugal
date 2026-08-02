@@ -460,7 +460,7 @@
 
 ## Apêndice 3
 
-### Processo de validação
+[Processo de validação](anexo-viii/processo-de-validacao.md)
 
 ## ANEXO IX
 
@@ -498,7 +498,7 @@
 
 ## Apêndice 1
 
-### Certificado do fabricante respeitante ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos
+[Certificado do fabricante respeitante ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos](anexo-x/certificado-do-fabricante-respeitante-ao-acesso-as-informaco.md)
 
 ## ANEXO A
 
@@ -518,7 +518,7 @@
 
 ## Apêndice 3
 
-### Procedimento de aprovação e autorização dos operadores independentes para aceder aos elementos de segurança dos veículos ([^20^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0024))
+### Procedimento de aprovação e autorização dos operadores independentes para aceder aos elementos de segurança dos veículos ([^22^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0053))
 
 [1. Âmbito de aplicação](anexo-c/1-ambito-de-aplicacao.md)
 
@@ -546,6 +546,10 @@
 
 [4.7. Papel dos fabricantes de veículos](anexo-c/4-7-papel-dos-fabricantes-de-veiculos.md)
 
+## Apêndice 4
+
+[Condições e procedimento de acesso à informação do sistema OBD do veículo](anexo-c/condicoes-e-procedimento-de-acesso-a-informacao-do-sistema-o.md)
+
 ## ANEXO XI
 
 ### TABELA DE CORRESPONDÊNCIA
@@ -558,44 +562,58 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado de tratores agrícolas e florestais (JO L 60 de 2.3.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado de tratores agrícolas e florestais (JO L 60 de 2.3.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2013, relativo à homologação e fiscalização do mercado dos veículos de duas ou três rodas e dos quadriciclos (JO L 60 de 2.3.2013, p. 52).
+> ([^2^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2013, relativo à homologação e fiscalização do mercado dos veículos de duas ou três rodas e dos quadriciclos (JO L 60 de 2.3.2013, p. 52).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas e que altera a Diretiva 95/16/CE (JO L 157 de 9.6.2006, p. 24).
+> ([^3^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas e que altera a Diretiva 95/16/CE (JO L 157 de 9.6.2006, p. 24).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 96/53/CE do Conselho, de 25 de julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59).
+> ([^4^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria regras harmonizadas em matéria de inteligência artificial e que altera os Regulamentos (CE) n.º 300/2008, (UE) n.º 167/2013, (UE) n.º 168/2013, (UE) 2018/858, (UE) 2018/1139 e (UE) 2019/2144 e as Diretivas 2014/90/UE, (UE) 2016/797 e (UE) 2020/1828 (Regulamento da Inteligência Artificial) (JO L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de dezembro de 2001, relativa à segurança geral dos produtos (JO L 11 de 15.1.2002, p. 4).
+> ([^5^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 96/53/CE do Conselho, de 25 de julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 19/2011 da Comissão, de 11 de janeiro de 2011, relativo às prescrições para homologação das chapas regulamentares do fabricante e do número de identificação de veículos a motor e seus reboques e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 8 de 12.1.2011, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de dezembro de 2001, relativa à segurança geral dos produtos (JO L 11 de 15.1.2002, p. 4).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 692/2008 da Comissão, de 18 de julho de 2008, que executa e altera o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos (JO L 199 de 28.7.2008, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 19/2011 da Comissão, de 11 de janeiro de 2011, relativo às prescrições para homologação das chapas regulamentares do fabricante e do número de identificação de veículos a motor e seus reboques e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 8 de 12.1.2011, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
+> ([^8^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 692/2008 da Comissão, de 18 de julho de 2008, que executa e altera o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos (JO L 199 de 28.7.2008, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2017/1151 da Comissão, de 1 de junho de 2017, que completa o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos, que altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 692/2008 da Comissão e o Regulamento (UE) n.º 1230/2012 da Comissão, e revoga o Regulamento (CE) n.º 692/2008 da Comissão (JO L 175 de 7.7.2017, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 510/2011 do Parlamento Europeu e do Conselho, de 11 de maio de 2011, que define normas de desempenho em matéria de emissões dos veículos comerciais ligeiros novos como parte da abordagem integrada da União para reduzir as emissões de CO2 dos veículos ligeiros (JO L 145 de 31.5.2011, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2017/1151 da Comissão, de 1 de junho de 2017, que completa o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos, que altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 692/2008 da Comissão e o Regulamento (UE) n.º 1230/2012 da Comissão, e revoga o Regulamento (CE) n.º 692/2008 da Comissão (JO L 175 de 7.7.2017, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1230/2012 da Comissão, de 12 de dezembro de 2012, que dá execução ao Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que respeita aos requisitos de homologação para massas e dimensões dos veículos a motor e seus reboques e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 353 de 21.12.2012, p. 31).
+> ([^11^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 510/2011 do Parlamento Europeu e do Conselho, de 11 de maio de 2011, que define normas de desempenho em matéria de emissões dos veículos comerciais ligeiros novos como parte da abordagem integrada da União para reduzir as emissões de CO2 dos veículos ligeiros (JO L 145 de 31.5.2011, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Na ausência de um documento de matrícula, a autoridade competente pode socorrer-se de documentos disponíveis que provem a data de fabrico ou a primeira compra.
+> ([^12^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) n.º 1230/2012 da Comissão, de 12 de dezembro de 2012, que dá execução ao Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que respeita aos requisitos de homologação para massas e dimensões dos veículos a motor e seus reboques e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 353 de 21.12.2012, p. 31).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 135 de 31.5.2018, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Na ausência de um documento de matrícula, a autoridade competente pode socorrer-se de documentos disponíveis que provem a data de fabrico ou a primeira compra.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO L 346 de 17.12.1997, p. 78.
+> ([^14^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0022)) JO L 135 de 31.5.2018, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Para alterações subsequentes, ver UNECE TRANS/WP.29/343.
+> ([^15^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0023)) JO L 346 de 17.12.1997, p. 78.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Regulamento n.º 83 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que respeita à emissão de poluentes em conformidade com as exigências do motor em matéria de combustível (JO L 42 de 15.2.2012, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Para alterações subsequentes, ver UNECE TRANS/WP.29/343.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Regulamento n.º 49 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes no que diz respeito às medidas a tomar contra a emissão de gases e partículas poluentes provenientes dos motores de ignição por compressão utilizados em veículos e a emissão de gases poluentes provenientes dos motores de ignição comandada alimentados a gás natural ou a gás de petróleo liquefeito utilizados em veículos (JO L 180 de 8.7.2011, p. 53).**◄**
+> ([^17^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0048)) Regulamento n.º 154 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos ligeiros de passageiros e comerciais no que diz respeito às emissões-critérios, às emissões de dióxido de carbono e ao consumo de combustível e/ou à medição do consumo de energia elétrica e da autonomia elétrica (WLTP), [2021/2039] (JO L 423 de 26.11.2021, p. 1, ELI: [http://data.europa.eu/eli/reg/2021/2039/oj](http://data.europa.eu/eli/reg/2021/2039/oj)).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0022)) Na aceção do artigo 3.º, n.º 10, do Regulamento (CE) n.º 715/2007.
+> ([^18^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0049)) Regulamento n.º 49 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes no que diz respeito às medidas a tomar contra a emissão de gases e de partículas poluentes provenientes dos motores de ignição por compressão e de ignição comandada utilizados em veículos [2023/64] (JO L 14 de 16.1.2023, p. 1, ELI: [http://data.europa.eu/eli/reg/2023/64/oj](http://data.europa.eu/eli/reg/2023/64/oj)).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0023)) Na aceção do artigo 3.º, n.º 8, do Regulamento (CE) n.º 595/2009.
+> ([^19^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0050)) Tal como definido no artigo 2.º do Regulamento de Execução (UE) 2023/138 da Comissão, de 21 de dezembro de 2022, que estabelece uma lista de conjuntos específicos de dados de elevado valor e as disposições relativas à respetiva publicação e reutilização (JO L 19 de 20.1.2023, p. 43, ELI: [http://data.europa.eu/eli/reg_impl/2023/138/oj](http://data.europa.eu/eli/reg_impl/2023/138/oj)).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Os requisitos estabelecidos no presente apêndice baseiam-se nos do «Sistema de acreditação, aprovação e autorização de acesso a informações relativas à reparação e manutenção relacionadas com a segurança (IRM)», validado em 19 de maio de 2016 pela Cooperação Europeia para a Acreditação (https://www.vehiclesermi.eu/).
+> ([^20^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0051)) Na aceção do artigo 3.º, n.º 10, do Regulamento (CE) n.º 715/2007.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#src.E0025)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
+> ([^21^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0052)) Na aceção do artigo 3.º, n.º 8, do Regulamento (CE) n.º 595/2009.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0053)) Os requisitos estabelecidos no presente apêndice baseiam-se nos do «Sistema de acreditação, aprovação e autorização de acesso a informações relativas à reparação e manutenção relacionadas com a segurança (IRM)», validado em 19 de maio de 2016 pela Cooperação Europeia para a Acreditação (https://www.vehiclesermi.eu/).
+
+> ([^23^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0054)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
+
+> ([^24^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0055)) Regulamento (UE) 2024/1257 do Parlamento Europeu e do Conselho, de 24 de abril de 2024, relativo à homologação de veículos a motor e motores e dos sistemas, componentes e unidades técnicas destinados a esses veículos, no que respeita às suas emissões e à durabilidade da bateria (Euro 7), que altera o Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho e que revoga os Regulamentos (CE) n.° 715/2007 e (CE) n.° 595/2009 do Parlamento Europeu e do Conselho, o Regulamento (UE) n.° 582/2011 da Comissão, o Regulamento (UE) 2017/1151 da Comissão, o Regulamento (UE) 2017/2400 da Comissão e o Regulamento de Execução (UE) 2022/1362 da Comissão (JO L, 2024/1257, 8.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1257/oj).
+
+> ([^25^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0056)) Regulamento n.º 83 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que respeita à emissão de poluentes em conformidade com as exigências do motor em matéria de combustível (JO L 42 de 15.2.2012, p. 1, ELI: [http://data.europa.eu/eli/reg/2012/83/oj](http://data.europa.eu/eli/reg/2012/83/oj)).
+
+> ([^26^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0057)) Regulamento n.º 168 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos ligeiros de passageiros e comerciais no que diz respeito às emissões em condições reais de condução (RDE) [2024/211] (JO L, 2024/211, 12.1.2024, ELI: http://data.europa.eu/eli/reg/2024/211/oj).
+
+> ([^27^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0058)) Regulamento (UE) 2024/2847 do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, relativo aos requisitos horizontais de cibersegurança dos produtos com elementos digitais e que altera os Regulamentos (UE) n.° 168/2013 e (UE) 2019/1020 e a Diretiva (UE) 2020/1828 (Regulamento de Ciber-Resiliência) (JO L, 2024/2847, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2847/oj).
+
+> ([^28^](http://publications.europa.eu/resource/cellar/79552902-a698-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0059)) Regulamento n.º 156 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que respeita às atualizações do *software* e ao sistema de gestão das atualizações do *software* [2021/388] (JO L 82 de 9.3.2021, p. 60, ELI: [http://data.europa.eu/eli/reg/2021/388/oj](http://data.europa.eu/eli/reg/2021/388/oj)).
