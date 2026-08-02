@@ -50,7 +50,7 @@ u) Lagartas;
 
 v) Acoplamentos mecânicos, incluindo proteção contra erros de adaptação.
 
-3. Os componentes de veículos, cujos riscos de natureza elétrica sejam abrangidos pelos atos delegados ou de execução adotados por força do presente regulamento, não estão sujeitos à Diretiva 2006/95/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à harmonização das legislações dos Estados-Membros no domínio do material elétrico destinado a ser utilizado dentro de certos limites de tensão ([^1^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0001)).
+3. Os componentes de veículos, cujos riscos de natureza elétrica sejam abrangidos pelos atos delegados ou de execução adotados por força do presente regulamento, não estão sujeitos à Diretiva 2006/95/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à harmonização das legislações dos Estados-Membros no domínio do material elétrico destinado a ser utilizado dentro de certos limites de tensão ([^1^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#E0001)).
 
 4. Os requisitos referidos nos n.^os^ 1 e 2 aplicam-se a veículos e a sistemas, componentes e unidades técnicas a destinados a esses veículos, desde que sejam aplicáveis nos termos do Anexo I.
 
@@ -61,3 +61,5 @@ Estas especificações técnicas detalhadas devem ser de molde a aumentar ou, pe
 a) Os veículos com uma velocidade máxima superior a 40 km/h oferecem um nível de segurança funcional no que respeita ao desempenho dos travões e, quando apropriado, aos sistemas de travagem antibloqueio, equivalente ao dos veículos a motor e seus reboques;
 
 b) A pressão máxima de contacto que os pneumáticos ou as lagartas exercem no piso duro da estrada não excede os 0,8 MPa
+
+Aquando da adoção de atos delegados nos termos do primeiro parágrafo relativos a sistemas de inteligência artificial que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#E0002)), devem ser tidos em conta os requisitos estabelecidos no capítulo III, secção 2, desse regulamento.

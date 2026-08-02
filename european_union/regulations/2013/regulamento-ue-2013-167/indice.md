@@ -242,12 +242,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 374 de 27.12.2006, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#src.E0001)) JO L 374 de 27.12.2006, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo aos requisitos respeitantes aos limites de emissão de gases e partículas poluentes e de homologação de motores de combustão interna para máquinas móveis não rodoviárias, que altera os Regulamentos (UE) 1024/2012 e (UE) n.º 167/2013 e altera e revoga a Diretiva 97/68/CE (JO L 252 de 16.9.2016, p. 53).
+> ([^2^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#src.E0002)) Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria regras harmonizadas em matéria de inteligência artificial e que altera os Regulamentos (CE) n.º 300/2008, (UE) n.º 167/2013, (UE) n.º 168/2013, (UE) 2018/858, (UE) 2018/1139 e (UE) 2019/2144 e as Diretivas 2014/90/UE, (UE) 2016/797 e (UE) 2020/1828 (Regulamento da Inteligência Artificial) (JO L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento Delegado (UE) 2015/96 da Comissão, de 1 de outubro de 2014, que completa o Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, no que respeita aos requisitos de desempenho ambiental e da unidade de propulsão de tratores agrícolas e florestais (JO L 16 de 23.1.2015, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#src.E0003)) Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo aos requisitos respeitantes aos limites de emissão de gases e partículas poluentes e de homologação de motores de combustão interna para máquinas móveis não rodoviárias, que altera os Regulamentos (UE) 1024/2012 e (UE) n.º 167/2013 e altera e revoga a Diretiva 97/68/CE (JO L 252 de 16.9.2016, p. 53).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 263 de 9.10.2007, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2015/96 da Comissão, de 1 de outubro de 2014, que completa o Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, no que respeita aos requisitos de desempenho ambiental e da unidade de propulsão de tratores agrícolas e florestais (JO L 16 de 23.1.2015, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 199 de 28.7.2008, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#src.E0005)) JO L 263 de 9.10.2007, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/6053f6be-9073-11f1-9262-01aa75ed71a1.0001.02/DOC_1#src.E0006)) JO L 199 de 28.7.2008, p. 1.
