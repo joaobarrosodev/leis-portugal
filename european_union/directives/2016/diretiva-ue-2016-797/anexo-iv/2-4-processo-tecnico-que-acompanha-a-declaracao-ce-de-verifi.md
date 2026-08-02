@@ -1,4 +1,4 @@
-### 2.4. Processo técnico que acompanha a declaração «CE» de verificação.
+#### 2.4. Processo técnico que acompanha a declaração «CE» de verificação.
 
 Compete ao requerente compilar o processo técnico que deve acompanhar a declaração «CE» de verificação, o qual deve conter os seguintes elementos:
 
@@ -16,4 +16,4 @@ c) Os processos a que se refere o artigo 15.º, n.º 4, organizados por cada org
 
 d) Os certificados de verificação emitidos de acordo com outros atos jurídicos da União;
 
-e) Quando é exigida a verificação da integração segura, conforme previsto no artigo 18.º, n.º 4, alínea c) e no artigo 21.º, n.º 3, alínea c), o processo técnico pertinente deve conter o(s) relatório(s) do avaliador sobre a aplicação dos MCS para a avaliação dos riscos a que se refere o artigo 6.º, n.º 3, da Diretiva 2004/49/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0007)).
+e) Quando é exigida a verificação da integração segura, conforme previsto no artigo 18.º, n.º 4, alínea c) e no artigo 21.º, n.º 3, alínea c), o processo técnico pertinente deve conter o(s) relatório(s) do avaliador sobre a aplicação dos MCS para a avaliação dos riscos a que se refere o artigo 6.º, n.º 3, da Diretiva 2004/49/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0008)).

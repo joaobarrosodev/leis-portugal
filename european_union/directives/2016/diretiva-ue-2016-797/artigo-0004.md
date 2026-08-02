@@ -8,7 +8,9 @@ Os veículos devem respeitar as ETI e as regras nacionais em vigor aquando do pe
 
 A conformidade e o cumprimento das ETI e das regras nacionais pelos subsistemas fixos e pelos veículos devem ser assegurados de forma permanente enquanto estiverem em utilização.
 
-3. Na medida do necessário, e a fim de alcançar os objetivos da presente diretiva, referidos no artigo 1.º, cada ETI deve:
+3.
+
+Na medida do necessário, e a fim de alcançar os objetivos da presente diretiva, referidos no artigo 1.º, cada ETI deve:
 
 a) Indicar o âmbito de aplicação previsto (parte da rede ou dos veículos referidos no anexo I, subsistema ou parte de subsistema referidos no anexo II);
 
@@ -18,7 +20,7 @@ c) Definir as especificações funcionais e técnicas que o subsistema e as suas
 
 d) Determinar os componentes de interoperabilidade e as interfaces que devem ser objeto de especificações europeias, incluindo normas europeias, necessários para a interoperabilidade do sistema ferroviário da União;
 
-e) Indicar, em cada caso, os procedimentos que devem ser utilizados para avaliar a conformidade ou a aptidão para utilização dos componentes de interoperabilidade, por um lado, ou para proceder à verificação CE dos subsistemas, por outro. Esses procedimentos devem basear-se nos módulos definidos na Decisão 2010/713/UE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0002));
+e) Indicar, em cada caso, os procedimentos que devem ser utilizados para avaliar a conformidade ou a aptidão para utilização dos componentes de interoperabilidade, por um lado, ou para proceder à verificação CE dos subsistemas, por outro. Esses procedimentos devem basear-se nos módulos definidos na Decisão 2010/713/UE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 f) Indicar a sua estratégia de aplicação. É necessário precisar, nomeadamente, as fases a completar tendo em conta o custo e as vantagens previsíveis e o impacto esperado a nível das partes interessadas afetadas, para passar gradualmente da situação existente à situação final em que o cumprimento das ETI deve ser a norma. Caso seja necessária uma aplicação coordenada da ETI, por exemplo, ao longo de um corredor ou entre os gestores de infraestrutura e as empresas ferroviárias, a estratégia pode incluir propostas para uma conclusão faseada;
 

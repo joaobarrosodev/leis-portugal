@@ -1,6 +1,8 @@
 ###### Artigo 14.º — Comunicação das regras nacionais
 
-1. Os Estados-Membros devem notificar à Comissão e à Agência as regras nacionais existentes, referidas no artigo 13.º, n.º 2, nos seguintes casos:
+1.
+
+Os Estados-Membros devem notificar à Comissão e à Agência as regras nacionais existentes, referidas no artigo 13.º, n.º 2, nos seguintes casos:
 
 a) Caso as regras nacionais não tenham sido notificadas até 15 de junho de 2016. Nesse caso, devem ser notificadas até 16 de dezembro de 2016;
 
@@ -14,7 +16,9 @@ d) Caso as regras nacionais se tornem redundantes após a publicação ou a revi
 
 3. Os Estados-Membros certificam-se de que as regras nacionais a que se refere o n.º 1, incluindo as regras relativas às interfaces dos veículos com a rede, são facilmente acessíveis e do domínio público, e utilizam uma terminologia que todas as partes interessadas podem compreender. Podem ser solicitadas informações adicionais aos Estados-Membros sobre essas regras nacionais.
 
-4. Os Estados-Membros podem estabelecer novas regras nacionais exclusivamente nos seguintes casos:
+4.
+
+Os Estados-Membros podem estabelecer novas regras nacionais exclusivamente nos seguintes casos:
 
 a) Quando uma ETI não satisfaça inteiramente os requisitos essenciais;
 
@@ -36,6 +40,6 @@ A Agência classifica as regras nacionais notificadas por força do presente art
 
 11. Os Estados-Membros podem decidir não notificar as regras e restrições de natureza estritamente local. Nesses casos, os Estados-Membros devem mencioná-las no registo da infraestrutura a que se refere o artigo 49.º.
 
-12. O procedimento de notificação previsto na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0004)) não se aplica às regras nacionais notificadas por força do presente artigo.
+12. O procedimento de notificação previsto na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0005)) não se aplica às regras nacionais notificadas por força do presente artigo.
 
 13. As regras nacionais não notificadas nos termos do presente artigo não se aplicam para efeitos da presente diretiva.

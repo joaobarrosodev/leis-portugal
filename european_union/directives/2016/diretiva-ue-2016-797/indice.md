@@ -206,67 +206,19 @@
 
 ### 2. Requisitos específicos de cada subsistema
 
-### 2.1. Infraestrutura
+[2.1. Infraestrutura](anexo-iii/2-1-infraestrutura.md)
 
-[2.1.1. Segurança](anexo-iii/2-1-1-seguranca.md)
+[2.2. Energia](anexo-iii/2-2-energia.md)
 
-[2.1.2. Acessibilidade](anexo-iii/2-1-2-acessibilidade.md)
+[2.3. Controlo-comando e sinalização](anexo-iii/2-3-controlo-comando-e-sinalizacao.md)
 
-### 2.2. Energia
+[2.4. Material circulante](anexo-iii/2-4-material-circulante.md)
 
-[2.2.1. Segurança](anexo-iii/2-2-1-seguranca.md)
+[2.5. Manutenção](anexo-iii/2-5-manutencao.md)
 
-[2.2.2. Proteção do ambiente](anexo-iii/2-2-2-protecao-do-ambiente.md)
+[2.6. Exploração e gestão do tráfego](anexo-iii/2-6-exploracao-e-gestao-do-trafego.md)
 
-[2.2.3. Compatibilidade técnica](anexo-iii/2-2-3-compatibilidade-tecnica.md)
-
-### 2.3. Controlo-comando e sinalização
-
-[2.3.1. Segurança](anexo-iii/2-3-1-seguranca.md)
-
-[2.3.2. Compatibilidade técnica](anexo-iii/2-3-2-compatibilidade-tecnica.md)
-
-### 2.4. Material circulante
-
-[2.4.1. Segurança](anexo-iii/2-4-1-seguranca.md)
-
-[2.4.2. Fiabilidade e disponibilidade](anexo-iii/2-4-2-fiabilidade-e-disponibilidade.md)
-
-[2.4.3. Compatibilidade técnica](anexo-iii/2-4-3-compatibilidade-tecnica.md)
-
-[2.4.4. Controlo](anexo-iii/2-4-4-controlo.md)
-
-[2.4.5. Acessibilidade](anexo-iii/2-4-5-acessibilidade.md)
-
-### 2.5. Manutenção
-
-[2.5.1. Saúde e segurança](anexo-iii/2-5-1-saude-e-seguranca.md)
-
-[2.5.2. Proteção do ambiente](anexo-iii/2-5-2-protecao-do-ambiente.md)
-
-[2.5.3. Compatibilidade técnica](anexo-iii/2-5-3-compatibilidade-tecnica.md)
-
-### 2.6. Exploração e gestão do tráfego
-
-[2.6.1. Segurança](anexo-iii/2-6-1-seguranca.md)
-
-[2.6.2. Fiabilidade e disponibilidade](anexo-iii/2-6-2-fiabilidade-e-disponibilidade.md)
-
-[2.6.3. Compatibilidade técnica](anexo-iii/2-6-3-compatibilidade-tecnica.md)
-
-[2.6.4. Acessibilidade](anexo-iii/2-6-4-acessibilidade.md)
-
-### 2.7. Aplicações telemáticas para os serviços de mercadorias e de passageiros
-
-[2.7.1. Compatibilidade técnica](anexo-iii/2-7-1-compatibilidade-tecnica.md)
-
-[2.7.2. Fiabilidade e disponibilidade](anexo-iii/2-7-2-fiabilidade-e-disponibilidade.md)
-
-[2.7.3. Saúde](anexo-iii/2-7-3-saude.md)
-
-[2.7.4. Segurança](anexo-iii/2-7-4-seguranca.md)
-
-[2.7.5. Acessibilidade](anexo-iii/2-7-5-acessibilidade.md)
+[2.7. Aplicações telemáticas para os serviços de mercadorias e de passageiros](anexo-iii/2-7-aplicacoes-telematicas-para-os-servicos-de-mercadorias-e.md)
 
 ## ANEXO IV
 
@@ -278,13 +230,7 @@
 
 [2.1. Introdução](anexo-iv/2-1-introducao.md)
 
-### 2.2. Declaração de verificação intermédia (DVI)
-
-[2.2.1. Princípios](anexo-iv/2-2-1-principios.md)
-
-[2.2.2. Partes do subsistema](anexo-iv/2-2-2-partes-do-subsistema.md)
-
-[2.2.3. Fases do procedimento de verificação](anexo-iv/2-2-3-fases-do-procedimento-de-verificacao.md)
+[2.2. Declaração de verificação intermédia (DVI)](anexo-iv/2-2-declaracao-de-verificacao-intermedia-dvi.md)
 
 [2.3. Certificado de verificação](anexo-iv/2-3-certificado-de-verificacao.md)
 
@@ -328,16 +274,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único (JO L 343 de 14.12.2012, p. 32).
+> ([^1^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único (JO L 343 de 14.12.2012, p. 32).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Decisão 2010/713/UE da Comissão, de 9 de novembro de 2010, relativa aos módulos para os procedimentos de avaliação da conformidade ou da aptidão para utilização e de verificação «CE» a utilizar no âmbito das especificações técnicas de interoperabilidade adotadas ao abrigo da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho (JO L 319 de 4.12.2010, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Decisão 2010/713/UE da Comissão, de 9 de novembro de 2010, relativa aos módulos para os procedimentos de avaliação da conformidade ou da aptidão para utilização e de verificação «CE» a utilizar no âmbito das especificações técnicas de interoperabilidade adotadas ao abrigo da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho (JO L 319 de 4.12.2010, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Decisão 98/500/CE da Comissão, de 20 de maio de 1998, relativa à criação de comités de diálogo setorial para promover o diálogo entre os parceiros sociais a nível europeu (JO L 225 de 12.8.1998, p. 27).
+> ([^3^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Decisão 98/500/CE da Comissão, de 20 de maio de 1998, relativa à criação de comités de diálogo setorial para promover o diálogo entre os parceiros sociais a nível europeu (JO L 225 de 12.8.1998, p. 27).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, relativa a um procedimento de informação no domínio das regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 241 de 17.9.2015, p. 1)*.*
+> ([^4^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria regras harmonizadas em matéria de inteligência artificial e que altera os Regulamentos (CE) n.º 300/2008, (UE) n.º 167/2013, (UE) n.º 168/2013, (UE) 2018/858, (UE) 2018/1139 e (UE) 2019/2144 e as Diretivas 2014/90/UE, (UE) 2016/797 e (UE) 2020/1828 (Regulamento da Inteligência Artificial) (JO L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativa a um quadro comum para a comercialização de produtos, e que revoga a Decisão 93/465/CEE (JO L 218 de 13.8.2008, p. 82).
+> ([^5^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, relativa a um procedimento de informação no domínio das regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 241 de 17.9.2015, p. 1)*.*
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Diretiva 96/48/CE do Conselho, de 23 de julho de 1996, relativa à interoperabilidade do sistema ferroviário transeuropeu de alta velocidade (JO L 235 de 17.9.1996, p. 6).
+> ([^6^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativa a um quadro comum para a comercialização de produtos, e que revoga a Decisão 93/465/CEE (JO L 218 de 13.8.2008, p. 82).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Diretiva 2004/49/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Diretiva 95/18/CE do Conselho relativa às licenças das empresas de transporte ferroviário e a Diretiva 2001/14/CE relativa à repartição de capacidade da infraestrutura ferroviária, à aplicação de taxas de utilização da infraestrutura ferroviária e à certificação da segurança (diretiva relativa à segurança ferroviária) (JO L 164 de 30.4.2004, p. 44).
+> ([^7^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 96/48/CE do Conselho, de 23 de julho de 1996, relativa à interoperabilidade do sistema ferroviário transeuropeu de alta velocidade (JO L 235 de 17.9.1996, p. 6).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2004/49/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Diretiva 95/18/CE do Conselho relativa às licenças das empresas de transporte ferroviário e a Diretiva 2001/14/CE relativa à repartição de capacidade da infraestrutura ferroviária, à aplicação de taxas de utilização da infraestrutura ferroviária e à certificação da segurança (diretiva relativa à segurança ferroviária) (JO L 164 de 30.4.2004, p. 44).

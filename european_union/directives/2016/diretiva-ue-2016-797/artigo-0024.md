@@ -8,11 +8,13 @@
 
 4. A Comissão define, através de atos de execução, o modelo de declaração de conformidade com o tipo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 51.º, n.º 3.
 
-5. A declaração de conformidade com o tipo é emitida de acordo com:
+5.
+
+A declaração de conformidade com o tipo é emitida de acordo com:
 
 a) Os procedimentos de verificação previstos nas ETI aplicáveis; ou
 
-b) Caso não sejam aplicáveis ETI, os procedimentos de avaliação da conformidade definidos nos módulos B+D, B+F e H1 da Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0005)).
+b) Caso não sejam aplicáveis ETI, os procedimentos de avaliação da conformidade definidos nos módulos B+D, B+F e H1 da Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 6. Se necessário, a Comissão pode estabelecer, por meio de atos de execução, módulos *ad hoc* de avaliação da conformidade. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 51.º, n.º 3.
 

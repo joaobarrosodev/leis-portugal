@@ -88,6 +88,6 @@ Para os efeitos da presente diretiva, entende-se por:
 
 43) «Pessoa com deficiência ou com mobilidade reduzida»: uma pessoa que tem uma incapacidade física, mental, intelectual ou sensorial permanente ou temporária que, em interação com obstáculos de vários tipos, a pode impedir de utilizar cabal e eficazmente os meios de transporte em condições de igualdade com os outros passageiros, ou cuja mobilidade ao utilizar um meio de transporte está diminuída devido à idade;
 
-44) «Gestor de infraestrutura»: um gestor da infraestrutura, na aceção do artigo 3.º, ponto 2), da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0001));
+44) «Gestor de infraestrutura»: um gestor da infraestrutura, na aceção do artigo 3.º, ponto 2), da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 45) «Empresa ferroviária»: uma empresa ferroviária, na aceção do artigo 3.º, ponto 1), da Diretiva 2012/34/UE, e qualquer outra empresa pública ou privada cuja atividade consista em prestar serviços de transporte ferroviário de mercadorias e/ou passageiros, devendo a tração ser obrigatoriamente garantida pela empresa; estão igualmente incluídas as empresas que apenas efetuem a tração.

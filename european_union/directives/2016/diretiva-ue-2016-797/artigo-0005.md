@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Elaboração, aprovação e revisão das ETI
 
-1. Com o objetivo de estabelecer objetivos específicos para cada ETI, a Comissão dispõe de poderes para adotar atos delegados, nos termos do artigo 50.º, em especial e sempre que adequado, no que se refere ao seguinte:
+1.
+
+Com o objetivo de estabelecer objetivos específicos para cada ETI, a Comissão dispõe de poderes para adotar atos delegados, nos termos do artigo 50.º, em especial e sempre que adequado, no que se refere ao seguinte:
 
 a) Âmbito de aplicação técnica e geográfica das ETI;
 
@@ -38,8 +40,10 @@ b) A Agência elabora os projetos de ETI com base nos parâmetros fundamentais r
 
 8. A Comissão, assistida pelo comité, elabora e atualiza periodicamente, nos termos do artigo 7.º do Regulamento (UE) 2016/796, a lista das associações de passageiros e organizações a consultar. Essa lista pode ser reexaminada e atualizada a pedido de um Estado-Membro ou por iniciativa da Comissão.
 
-9. Na elaboração, ou revisão das ETI, a Agência tem em conta o parecer dos parceiros sociais sobre as condições de qualificação profissional e de higiene e segurança no trabalho referidas no artigo 4.º, n.º 3, alínea g). Para o efeito, a Agência consulta os parceiros sociais antes de apresentar as recomendações relativas às ETI e as suas alterações à Comissão. Os parceiros sociais são consultados no âmbito do Comité de Diálogo Setorial, criado nos termos da Decisão 98/500/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0003)). Os parceiros sociais devem dar parecer no prazo de três meses a contar da consulta.
+9. Na elaboração, ou revisão das ETI, a Agência tem em conta o parecer dos parceiros sociais sobre as condições de qualificação profissional e de higiene e segurança no trabalho referidas no artigo 4.º, n.º 3, alínea g). Para o efeito, a Agência consulta os parceiros sociais antes de apresentar as recomendações relativas às ETI e as suas alterações à Comissão. Os parceiros sociais são consultados no âmbito do Comité de Diálogo Setorial, criado nos termos da Decisão 98/500/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0003)). Os parceiros sociais devem dar parecer no prazo de três meses a contar da consulta.
 
 10. Sempre que a revisão de uma ETI implicar alterações dos requisitos, a nova versão da ETI deve assegurar a compatibilidade com os subsistemas colocados em serviço de acordo com as anteriores versões das ETI.
 
 11. A Comissão estabelece, por meio de atos de execução, ETI para concretizar os objetivos específicos estabelecidos nos atos delegados referidos no n.º 1. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 51.º, n.º 3. Os referidos atos incluem todos os elementos enumerados no artigo 4.º, n.º 3 e devem cumprir todos os requisitos definidos no artigo 4.º, n.^os^ 4 a 6 e n.º 8.
+
+12. Aquando da adoção de atos delegados nos termos do n.º 1 e de atos de execução nos termos do n.º 11 relativos a sistemas de inteligência artificial que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4e94b669-7a7f-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0004)), devem ser tidos em conta os requisitos estabelecidos no capítulo III, secção 2, desse regulamento.
