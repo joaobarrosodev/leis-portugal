@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-08-28 | Diretiva 2014/90/UE do Parlamento Europeu e do Conselho, de 23 de julho de 2014 |
 | 2021-08-11 | DIRETIVA DELEGADA (UE) 2021/1206 |
+| 2026-08-02 | REGULAMENTO (UE) 2024/1689 |
