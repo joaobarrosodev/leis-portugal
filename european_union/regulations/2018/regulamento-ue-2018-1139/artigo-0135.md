@@ -2,7 +2,7 @@
 
 O artigo 5.º do Regulamento (UE) n.º 996/2010 é alterado do seguinte modo:
 
-«1. Todos os acidentes ou incidentes graves que envolvam aeronaves a que se aplica o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/a1fcac36-4b90-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0019)) são objeto de uma investigação de segurança no Estado-Membro em que ocorreu o acidente ou incidente grave.
+«1. Todos os acidentes ou incidentes graves que envolvam aeronaves a que se aplica o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/278bbb76-9078-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0021)) são objeto de uma investigação de segurança no Estado-Membro em que ocorreu o acidente ou incidente grave.
 
 2. Caso uma aeronave a que se aplica o Regulamento (UE) 2018/1139, registada num Estado-Membro, esteja envolvida num acidente ou incidente grave e não seja possível determinar de forma conclusiva que o local da ocorrência se situa no território de um certo Estado, a autoridade responsável pelas investigações de segurança do Estado-Membro de registo realiza uma investigação de segurança.
 

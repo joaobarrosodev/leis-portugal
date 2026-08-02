@@ -23,3 +23,5 @@ Os referidos atos de execução são adotados pelo procedimento de exame a que s
 2. As regras a que se refere o n.º 1 devem ter devidamente em conta o Plano Diretor de ATM europeu.
 
 3. Ao adotar esses atos de execução, a Comissão garante o cumprimento dos requisitos essenciais referidos no artigo 40.º do presente regulamento e tem devidamente em conta as normas e as práticas recomendadas internacionais, em especial as enunciadas nos anexos 2 a 4, 10, 11 e 15 da Convenção de Chicago.
+
+4. Aquando da adoção de atos de execução nos termos do n.º 1 relativos a sistemas de inteligência artificial que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689, devem ser tidos em conta os requisitos estabelecidos no capítulo III, secção2, desse regulamento.

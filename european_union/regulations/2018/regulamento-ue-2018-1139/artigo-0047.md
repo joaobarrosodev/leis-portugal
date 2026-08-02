@@ -17,3 +17,5 @@ e) As condições e procedimentos para as declarações a apresentar pelos prest
 f) As condições de estabelecimento das especificações pormenorizadas aplicáveis aos sistemas e aos componentes ATM/ANS que são objeto de uma declaração nos termos do artigo 45.º, n.^os^ 1 e 2.
 
 2. No que respeita à prestação de serviços ATM/ANS, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 128.º, para alterar o anexo VIII e, se aplicável, o anexo VII, se tal for necessário para ter em conta o progresso técnico, operacional ou científico, ou dados sobre segurança relacionados com os serviços ATM/ANS, a fim de alcançar os objetivos estabelecidos no artigo 1.º, e na medida do necessário para esse efeito.
+
+3. Aquando da adoção de atos delegados nos termos dos n.^os^ 1 e 2 relativos a sistemas de inteligência artificial que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689, devem ser tidos em conta os requisitos estabelecidos no capítulo III, secção 2, desse regulamento.

@@ -15,3 +15,5 @@ e) As regras e os procedimentos relativos à criação de sistemas de registo na
 f) As regras e os procedimentos para a conversão de certificados nacionais nos certificados obrigatórios nos termos do artigo 56.º, n.º 1.
 
 Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 127.º, n.º 3.
+
+Na adoção desses atos de execução relativamente a sistemas de inteligência artificial que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689, devem ser tidos em conta os requisitos estabelecidos no capítulo III, secção 2, desse regulamento.

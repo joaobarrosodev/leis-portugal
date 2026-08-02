@@ -23,3 +23,5 @@ h) Os requisitos de aeronavegabilidade adicionais dos produtos, peças e equipam
 Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 127.º, n.º 3.
 
 2. Ao adotar esses atos de execução, a Comissão garante o cumprimento dos requisitos essenciais referidos no artigo 9.º e tem devidamente em conta [**►C1**](http://publications.europa.eu/resource/celex/32018R1139R%2812%29) as normas e as práticas recomendadas internacionais**◄**, em especial as enunciadas nos anexos 1, 6 e 8 da Convenção de Chicago.
+
+3. Sem prejuízo do disposto no n.º 2, aquando da adoção de atos de execução nos termos do n.º 1 relativos a sistemas de inteligência artificial que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/278bbb76-9078-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0004)), devem ser tidos em conta os requisitos estabelecidos no capítulo III, secção 2, desse regulamento.

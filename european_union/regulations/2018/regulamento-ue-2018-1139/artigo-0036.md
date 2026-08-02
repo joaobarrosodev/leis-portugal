@@ -23,3 +23,5 @@ h) As regras e os procedimentos de aceitação e de conversão dos certificados 
 Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 127.º, n.º 3.
 
 2. Ao adotar os atos de execução, a Comissão garante o cumprimento dos requisitos essenciais referidos no artigo 33.º do presente regulamento e tem devidamente em conta [**►C1**](http://publications.europa.eu/resource/celex/32018R1139R%2812%29) as normas e as práticas recomendadas internacionais**◄**, em especial as enunciadas no anexo 14 da Convenção de Chicago.
+
+3. Sem prejuízo do disposto no n.º 2, aquando da adoção de atos de execução nos termos do n.º 1 relativos a sistemas de IA que constituem componentes de segurança na aceção do Regulamento (UE) 2024/1689, são tidos em conta os requisitos estabelecidos no capítulo III, secção 2, desse regulamento.

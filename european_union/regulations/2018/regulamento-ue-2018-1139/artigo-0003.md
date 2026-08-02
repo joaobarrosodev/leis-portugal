@@ -16,7 +16,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 7) «Sistema ATM/ANS»: a conjugação dos componentes de bordo e no solo, bem como o equipamento espacial, que prestam apoio aos serviços de navegação aérea em todas as fases de voo;
 
-8) «Plano diretor de ATM»: o plano aprovado pela Decisão 2009/320/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a1fcac36-4b90-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0002)), nos termos do artigo 1.º, n.º 2, do Regulamento (CE) n.º 219/2007 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a1fcac36-4b90-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0003));
+8) «Plano diretor de ATM»: o plano aprovado pela Decisão 2009/320/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/278bbb76-9078-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0002)), nos termos do artigo 1.º, n.º 2, do Regulamento (CE) n.º 219/2007 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/278bbb76-9078-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0003));
 
 9) «Certificação»: uma forma de reconhecimento, em conformidade com o presente regulamento, com base numa avaliação adequada, de que uma pessoa singular ou coletiva, produto, peça, equipamento não instalado, equipamento de controlo remoto de aeronave não tripulada, aeródromo, equipamento de aeródromo relacionado com a segurança, sistema ou componente ATM/ANS ou dispositivo de treino de simulação de voo cumprem os requisitos aplicáveis do presente regulamento e dos atos delegados e de execução nele baseados, mediante a emissão de um certificado que atesta essa conformidade;
 
