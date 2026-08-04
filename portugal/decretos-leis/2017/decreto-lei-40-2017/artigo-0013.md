@@ -22,7 +22,7 @@
 
 11 - No prazo de 10 dias contados do termo dos prazos referidos no n.º 3 do artigo 6.º ou no n.º 9, consoante o caso, a entidade coordenadora profere decisão no prazo de dois dias iniciando-se, sendo o caso, a contagem do prazo para a instalação do estabelecimento.
 
-12 - Se outro interessado apresentar, no prazo referido no n.º 8, um pedido de atribuição de título de atribuição de título com o mesmo objeto e finalidade, a entidade competente abre um procedimento sujeito à concorrência.
+12 - Se outro interessado apresentar, no prazo referido no n.º 7, um pedido de atribuição de título de atribuição de título com o mesmo objeto e finalidade, a entidade competente abre um procedimento sujeito à concorrência.
 
 13 - Cumpridos os formalismos legais e proferida a decisão prevista no número anterior, a entidade coordenadora notifica o interessado, no prazo de 10 dias, da emissão do TAA, dando-se início à contagem do prazo para a instalação do estabelecimento.
 
@@ -31,6 +31,8 @@
 15 - A licença é válida pelo prazo máximo de 25 anos, podendo a entidade coordenadora fixar um prazo inferior, mediante decisão fundamentada.
 
 16 - Quando, nos casos referidos no número anterior, exista rejeição de águas residuais em domínio hídrico, a licença é válida pelo prazo máximo de 10 anos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 23/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2023-224728397), produz efeitos a partir de 2023-09-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2023 - Diário da República n.º 186/2023, Série I de 2023-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2023-221990535), em vigor a partir de 2023-09-26
 

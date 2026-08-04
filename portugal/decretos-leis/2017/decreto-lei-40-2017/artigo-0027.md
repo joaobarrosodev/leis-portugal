@@ -4,6 +4,6 @@
 
 2 - Os produtores aquícolas devidamente autorizados podem apanhar e comercializar espécimes não constantes do título, provenientes estritamente de povoamentos naturais e que cresçam dentro das delimitações dos seus estabelecimentos, desde que a área do estabelecimento se encontre devidamente delimitada ou ocupada com as estruturas necessárias à produção aquícola licenciada e não ultrapasse 30 % da produção total anual do estabelecimento.
 
-3 - Os produtores aquícolas devidamente autorizados podem apanhar e comercializar espécimes não constantes do título, provenientes estritamente de povoamentos naturais e que cresçam dentro das delimitações dos seus estabelecimentos, desde que não ultrapasse 30 % da produção total anual do estabelecimento.
+> Retificado pelo/a [Declaração de Retificação n.º 23/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2023-224728397), produz efeitos a partir de 2023-09-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2023 - Diário da República n.º 186/2023, Série I de 2023-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2023-221990535), em vigor a partir de 2023-09-26
