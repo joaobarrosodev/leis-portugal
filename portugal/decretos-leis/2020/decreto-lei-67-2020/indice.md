@@ -56,7 +56,7 @@
 
 [Artigo 22.º — Sanções acessórias](artigo-0022.md)
 
-[Artigo 23.º — Instrução e decisão de processos](23.md)
+[23 — Instrução e decisão de processos](23.md)
 
 [Artigo 24.º — Produto das coimas](artigo-0024.md)
 

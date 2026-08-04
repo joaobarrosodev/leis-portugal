@@ -2,29 +2,29 @@
 
 1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
-a) A introdução, circulação, manutenção, multiplicação ou libertação, no território nacional, de pragas de quarentena da União e de pragas de quarentena de zonas protegidas nestas zonas, em violação, respetivamente, do n.º 1 do artigo 5.º e do n.º 2 do artigo 32.º do Regulamento (UE) n.º 2016/2031;
+a) [Revogada.]
 
 b) A não notificação imediata, pelos operadores profissionais, às autoridades competentes, de perigo iminente de entrada no território nacional de uma praga de quarentena da União ou de uma praga sujeita a medidas fitossanitárias adotadas nos termos do n.º 1 do artigo 30.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 3 do artigo 9.º do mesmo Regulamento;
 
 c) A não notificação imediata, pelos operadores profissionais, às autoridades competentes, da suspeita ou presença de uma praga de quarentena da União ou de uma praga sujeita a medidas fitossanitárias adotadas nos termos do n.º 1 do artigo 30.º do Regulamento (UE) n.º 2016/2031, bem como a não tomada imediata de medidas de precaução contra essa praga, em violação do n.º 1 do artigo 14.º e do n.º 2 do artigo 62.º do mesmo Regulamento, e do n.º 4 do artigo 8.º do presente decreto-lei;
 
-d) A não tomada imediata, pelo operador profissional, de medidas fitossanitárias necessárias para evitar a dispersão da praga, em violação do artigo 10.º, do n.º 4 do artigo 14.º, do n.º 1 do artigo 33.º e do n.º 2 do artigo 62.º do Regulamento (UE) n.º 2016/2031, e dos n.os 4 e 6 do artigo 8.º do presente decreto-lei;
+d) [Revogada.]
 
-e) A não tomada, pelo operador profissional, de medidas fitossanitárias notificadas para a eliminação da praga, em violação do n.º 5 do artigo 14.º, do n.º 1 do artigo 33.º e do n.º 2 do artigo 62.º do Regulamento (UE) n.º 2016/2031, e do n.º 4 do artigo 8.º do presente decreto-lei;
+e) [Revogada.]
 
-f) A não retirada imediata do mercado dos vegetais, produtos vegetais e outros objetos sob o controlo do operador profissional em que a praga possa estar presente ou a não tomada de medidas fitossanitárias caso já não estejam sob o seu controlo, em violação do n.º 6 do artigo 14.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031;
+f) [Revogada.]
 
 g) A não prestação às autoridades competentes de toda a informação relevante para o público, em violação do n.º 7 do artigo 14.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031;
 
 h) A não notificação imediata, por pessoas que não sejam operadores profissionais, às autoridades competentes da suspeita ou presença de uma praga de quarentena no território da União, em violação do n.º 1 do artigo 15.º do Regulamento (UE) n.º 2016/2031, e da alínea a) do artigo 9.º do presente decreto-lei;
 
-i) A não tomada imediata, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias necessárias para evitar a dispersão da praga, em violação do artigo 10.º, do n.º 3 do artigo 15.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e da alínea a) ou da alínea e) do artigo 9.º do presente decreto-lei;
+i) [Revogada.]
 
-j) A não tomada, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias notificadas para a eliminação da praga, em violação do n.º 3 do artigo 15.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e da alínea a) do artigo 9.º do presente decreto-lei;
+j) [Revogada.]
 
-k) A não tomada, pelo operador profissional, de medidas fitossanitárias notificadas pela autoridade competente, ao abrigo do n.º 1 do artigo 29.º ou de medidas adotadas nos termos do n.º 1 do artigo 30.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 5 do artigo 8.º do presente decreto-lei;
+k) [Revogada.]
 
-l) A não tomada, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias notificadas pela autoridade competente, ao abrigo do n.º 1 do artigo 29.º ou de medidas adotadas nos termos do n.º 1 do artigo 30.º do Regulamento (UE) n.º 2016/2031, em violação da alínea b) do artigo 9.º do presente decreto-lei;
+l) [Revogada.]
 
 m) A não notificação imediata, pelos operadores profissionais, às autoridades competentes de perigo iminente de entrada de uma praga de quarentena de uma zona protegida nessa zona do território nacional, em violação do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031;
 
@@ -50,7 +50,7 @@ w) A introdução ou circulação no território nacional de veículos, a maquin
 
 x) A introdução ou circulação em determinadas zonas protegidas do território nacional de veículos, maquinaria e materiais de embalagem a que se refere o artigo 59.º do Regulamento (UE) n.º 2016/2031, sem estarem isentos de pragas de quarentena dessas zonas protegidas, em violação desse mesmo artigo;
 
-y) A saída dos vegetais, produtos vegetais e outros objetos das estações de quarentena ou instalações de confinamento sem a autorização da autoridade competente, em violação do n.º 1 do artigo 64.º do Regulamento (UE) n.º 2016/2031, e do n.º 4 do artigo 6.º do presente decreto-lei;
+y) [Revogada.]
 
 z) A não inscrição obrigatória no registo oficial pelos operadores profissionais abrangidos pelo âmbito de aplicação do n.º 1 do artigo 65.º, em violação do n.º 1 do artigo 66.º do Regulamento (UE) n.º 2016/2031, e do n.º 1 do artigo 7.º do presente decreto-lei;
 
@@ -70,7 +70,7 @@ gg) A introdução e circulação de certos vegetais, produtos vegetais ou outro
 
 hh) A emissão de passaporte fitossanitário cujo conteúdo, formato ou afixação não respeite o disposto nos artigos 83.º e 88.º do Regulamento (UE) n.º 2016/2031, em violação do disposto nesses artigos;
 
-ii) A emissão de passaporte fitossanitário por operadores profissionais não autorizados, em violação do n.º 1 do artigo 84.º do Regulamento (UE) n.º 2016/2031;
+ii) [Revogada.]
 
 jj) A emissão de passaporte fitossanitário para vegetais, produtos vegetais ou outros objetos para os quais os operadores profissionais autorizados não são responsáveis, em violação do n.º 1 do artigo 84.º do Regulamento (UE) n.º 2016/2031;
 
@@ -84,21 +84,21 @@ nn) A não invalidação do passaporte fitossanitário pelo operador profissiona
 
 oo) A aplicação da marca em material de embalagem de madeira, novo ou reparado, madeira ou outros objetos, por um operador profissional autorizado nos termos do artigo 98.º do Regulamento (UE) n.º 2016/2031, sem cumprimento dos requisitos de marcação enunciados no anexo 2 da Norma Internacional para as Medidas Fitossanitárias n.º 15 (NIMF 15), ou sem cumprimento dos requisitos de tratamento nos termos do anexo 1 da NIMF 15, em violação do n.º 1 do artigo 96.º ou do n.º 1 do artigo 97.º do mesmo Regulamento;
 
-pp) A aplicação da marca em material de embalagem de madeira, madeira ou outros objetos, a fim de atestar que foi efetuado um tratamento nos termos do anexo 1 da NIMF 15, por um operador profissional não autorizado a marcar nos termos do artigo 98.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 1 do artigo 96.º do mesmo Regulamento;
+pp) [Revogada.]
 
 qq) A reparação do material de embalagem de madeira por um operador não autorizado a reparar e marcar nos termos do artigo 98.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 1 do artigo 97.º do mesmo Regulamento;
 
-rr) O exercício de atividades relativamente às quais o respetivo registo oficial se encontre suspenso ou revogado, em violação do n.º 8 do artigo 7.º do presente decreto-lei;
+rr) [Revogada.]
 
-ss) O não cumprimento das medidas fitossanitárias notificadas pelas autoridades competentes relativas a remessas destinadas à importação não conformes ou que comportam risco fitossanitário, em violação do n.º 3 do artigo 13.º do presente decreto-lei;
+ss) [Revogada.]
 
 tt) O não cumprimento das obrigações de facultar acesso, apoiar, cooperar e disponibilizar informações aos serviços oficiais, constantes do artigo 15.º do Regulamento (UE) n.º 2017/625, em violação do n.º 2 do artigo 8.º do presente decreto-lei;
 
-uu) O não cumprimento das medidas fitossanitárias corretivas notificadas pelas autoridades competentes ao abrigo dos artigos 137.º e 138.º do Regulamento (UE) n.º 2017/625, em violação do n.º 3 do artigo 8.º do presente decreto-lei;
+uu) [Revogada.]
 
-vv) A não tomada, pelo operador profissional, de medidas fitossanitárias necessárias para a erradicação ou confinamento de uma praga de quarentena da União ou uma praga de quarentena de uma zona protegida nessa zona protegida, notificadas pela autoridade competente, conforme previsto no artigo 17.º, no artigo 28.º e no n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 5 do artigo 8.º do presente decreto-lei;
+vv) [Revogada.]
 
-ww) A não tomada, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias necessárias para a erradicação ou confinamento de uma praga de quarentena da União ou uma praga de quarentena de uma zona protegida nessa zona protegida, notificadas pela autoridade competente, conforme previsto no artigo 17.º, no artigo 28.º e no n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, em violação da alínea b) do artigo 9.º do presente decreto-lei;
+ww) [Revogada.]
 
 xx) A não colaboração com as autoridades competentes, por pessoas que não sejam operadores profissionais, nas investigações previstas no artigo 17.º e no n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, em violação da alínea c) do artigo 9.º do presente decreto-lei;
 
@@ -106,19 +106,61 @@ yy) A não concessão de acesso às autoridades competentes, por pessoas que nã
 
 zz) A não disponibilização, pelos operadores dos portos marítimos, dos aeroportos e de transportes internacionais aos viajantes e pelos operadores de serviços postais e operadores profissionais envolvidos em vendas através de contratos à distância aos seus clientes, das informações previstas no artigo 45.º do Regulamento (UE) n.º 2016/2031, em violação do artigo 11.º do presente decreto-lei;
 
-aaa) A destruição dos vegetais, produtos vegetais e outros objetos que não respeite os termos da respetiva notificação, em violação do n.º 2 do artigo 16.º do presente decreto-lei;
+aaa) [Revogada.]
 
-bbb) A utilização para qualquer outra finalidade ou destino dos vegetais, produtos vegetais e outros objetos sujeitos à aplicação da medida fitossanitária de destruição notificada, em violação do n.º 3 do artigo 16.º do presente decreto-lei;
+bbb) [Revogada.]
 
-ccc) O não cumprimento de medidas de proteção fitossanitária notificadas, em violação do artigo 17.º do presente decreto-lei;
+ccc) [Revogada.]
 
 ddd) O incumprimento pelos responsáveis pelos locais, estabelecimentos, instalações, maquinarias, embalagens ou meios de transporte onde se exerçam atividades a inspecionar ou tenham lugar quaisquer atos a executar no âmbito de ações de controlo oficial, da obrigação de facultar a entrada e a permanência às autoridades de inspeção, fiscalização ou vigilância, bem como às que tenham como incumbência a execução de atos de cumprimento de normas previstas no presente decreto-lei, desde que se encontrem no exercício das suas funções, em violação dos n.os 1 e 2 do artigo 20.º do presente decreto-lei.
 
-2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+2 - Constitui contraordenação económica muito grave, punível nos termos do RJCE:
 
-3 - (Revogado.)
+a) A introdução, circulação, manutenção, multiplicação ou libertação, no território nacional, de pragas de quarentena da União e de pragas de quarentena de zonas protegidas nestas zonas, em violação, respetivamente, do n.º 1 do artigo 5.º e do n.º 2 do artigo 32.º do Regulamento (UE) n.º 2016/2031;
 
-4 - Às contraordenações económicas previstas nos números anteriores é subsidiariamente aplicável o RJCE.
+b) A não tomada imediata, pelo operador profissional, de medidas fitossanitárias necessárias para evitar a dispersão da praga, em violação do artigo 10.º, do n.º 4 do artigo 14.º, do n.º 1 do artigo 33.º e do n.º 2 do artigo 62.º do Regulamento (UE) n.º 2016/2031, e dos n.os 4 e 6 do artigo 8.º do presente decreto-lei;
+
+c) A não tomada, pelo operador profissional, de medidas fitossanitárias notificadas para a eliminação da praga, em violação do n.º 5 do artigo 14.º, do n.º 1 do artigo 33.º e do n.º 2 do artigo 62.º do Regulamento (UE) n.º 2016/2031, e do n.º 4 do artigo 8.º do presente decreto-lei;
+
+d) A não retirada imediata do mercado dos vegetais, produtos vegetais e outros objetos sob o controlo do operador profissional em que a praga possa estar presente ou a não tomada de medidas fitossanitárias caso já não estejam sob o seu controlo, em violação do n.º 6 do artigo 14.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031;
+
+e) A não tomada imediata, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias necessárias para evitar a dispersão da praga, em violação do artigo 10.º, do n.º 3 do artigo 15.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e da alínea a) ou da alínea e) do artigo 9.º do presente decreto-lei;
+
+f) A não tomada, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias notificadas para a eliminação da praga, em violação do n.º 3 do artigo 15.º e do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e da alínea a) do artigo 9.º do presente decreto-lei;
+
+g) A não tomada, pelo operador profissional, de medidas fitossanitárias notificadas pela autoridade competente, ao abrigo do n.º 1 do artigo 29.º ou de medidas adotadas nos termos do n.º 1 do artigo 30.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 5 do artigo 8.º ou do disposto na portaria aprovada ao abrigo do n.º 2 do artigo 27.º, ambos do presente decreto-lei;
+
+h) A não tomada, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias notificadas pela autoridade competente, ao abrigo do n.º 1 do artigo 29.º ou de medidas adotadas nos termos do n.º 1 do artigo 30.º do Regulamento (UE) n.º 2016/2031, em violação da alínea b) do artigo 9.º ou do disposto na portaria aprovada ao abrigo do artigo 27.º, ambos do presente decreto-lei;
+
+i) A saída dos vegetais, produtos vegetais e outros objetos das estações de quarentena ou instalações de confinamento sem a autorização da autoridade competente, em violação do n.º 1 do artigo 64.º do Regulamento (UE) n.º 2016/2031, e do n.º 4 do artigo 6.º do presente decreto-lei;
+
+j) A emissão de passaporte fitossanitário por operadores profissionais não autorizados, em violação do n.º 1 do artigo 84.º do Regulamento (UE) n.º 2016/2031;
+
+k) A aplicação da marca em material de embalagem de madeira, madeira ou outros objetos, a fim de atestar que foi efetuado um tratamento nos termos do anexo 1 da NIMF 15, por um operador profissional não autorizado a marcar nos termos do artigo 98.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 1 do artigo 96.º do mesmo regulamento;
+
+l) O exercício de atividades relativamente às quais o respetivo registo oficial se encontre suspenso ou revogado, em violação do n.º 9 do artigo 7.º do presente decreto-lei;
+
+m) O não cumprimento das medidas fitossanitárias notificadas pelas autoridades competentes relativas a remessas destinadas à importação não conformes ou que comportam risco fitossanitário, em violação do n.º 3 do artigo 13.º do presente decreto-lei;
+
+n) O não cumprimento das medidas fitossanitárias corretivas notificadas pelas autoridades competentes ao abrigo dos artigos 137.º e 138.º do Regulamento (UE) n.º 2017/625, em violação do n.º 3 do artigo 8.º do presente decreto-lei;
+
+o) A não tomada, pelo operador profissional, de medidas fitossanitárias necessárias para a erradicação ou confinamento de uma praga de quarentena da União ou uma praga de quarentena de uma zona protegida nessa zona protegida, notificadas pela autoridade competente, conforme previsto no artigo 17.º, no artigo 28.º e no n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 5 do artigo 8.º do presente decreto-lei;
+
+p) A não tomada, por pessoas que não sejam operadores profissionais, de medidas fitossanitárias necessárias para a erradicação ou confinamento de uma praga de quarentena da União ou uma praga de quarentena de uma zona protegida nessa zona protegida, notificadas pela autoridade competente, conforme previsto no artigo 17.º, no artigo 28.º e no n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, em violação da alínea b) do artigo 9.º do presente decreto-lei;
+
+q) A destruição dos vegetais, produtos vegetais e outros objetos que não respeite os termos da respetiva notificação, em violação do n.º 2 do artigo 16.º do presente decreto-lei;
+
+r) A utilização para qualquer outra finalidade ou destino dos vegetais, produtos vegetais e outros objetos sujeitos à aplicação da medida fitossanitária de destruição notificada, em violação do n.º 3 do artigo 16.º do presente decreto-lei;
+
+s) O não cumprimento de medidas de proteção fitossanitária notificadas, em violação do artigo 17.º do presente decreto-lei.
+
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+4 - [Revogado.]
+
+5 - Às contraordenações económicas previstas nos números anteriores é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 157/2026 - Diário da República n.º 148/2026, Série I de 2026-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2026-1153918006), em vigor a partir de 2026-08-04.
 
 > Alterado pelo/a Artigo 178.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 

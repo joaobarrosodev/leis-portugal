@@ -4,6 +4,8 @@
 
 2 - As inspeções não se realizam aos sábados, domingos e feriados.
 
-3 - Em casos devidamente justificados, as inspeções fitossanitárias podem ser efetuadas em derrogação ao disposto no número anterior, mediante autorização prévia da respetiva DRAP ou região autónoma ou, quando aplicável, do ICNF, I. P., e importando os custos adicionais referidos no artigo 26.º
+3 - Em casos devidamente justificados, as inspeções fitossanitárias podem ser efetuadas em derrogação ao disposto no número anterior, mediante autorização prévia da DGAV ou da região autónoma ou, quando aplicável, do ICNF, I. P., e importando os custos adicionais referidos no artigo 26.º
 
 4 - Um operador profissional interessado em expedir para um Estado-Membro uma remessa que se destina a exportação para um país terceiro, pode solicitar um certificado de pré-exportação relativo a vegetais, produtos vegetais ou outros objetos que foram cultivados, produzidos, armazenados ou transformados nas suas instalações, sujeitos a inspeção fitossanitária e, se necessário, amostragens, enquanto aí se encontrem, nos termos do artigo 102.º do Regulamento (UE) n.º 2016/2031.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 157/2026 - Diário da República n.º 148/2026, Série I de 2026-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2026-1153918006), em vigor a partir de 2026-08-04.

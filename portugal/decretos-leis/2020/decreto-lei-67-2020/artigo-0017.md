@@ -6,8 +6,10 @@
 
 3 - As notificações são efetuadas por via postal, transmissão eletrónica de dados ou por contacto pessoal com o notificando, no lugar em que for encontrado e, caso este se revele impossível, por edital afixado nos locais habituais, podendo, em ambos os casos, ser entregues ou comunicadas ao notificando pelas entidades referidas no n.º 5.
 
-4 - Para efeitos do presente decreto-lei, consideram-se locais habituais, os locais de afixação da DGAV, das DRAP, das regiões autónomas, do ICNF, I. P., e, bem assim, os existentes nas autarquias locais, a par dos respetivos sítios na Internet.
+4 - Para efeitos do presente decreto-lei, consideram-se locais habituais, os locais de afixação da DGAV, das Regiões Autónomas, do ICNF, I. P., e, bem assim, os existentes nas autarquias locais, a par dos respetivos sítios na Internet.
 
 5 - Caso seja necessário, o procedimento de notificação por edital efetua-se, também, pela sua remessa ao Comando-Geral da Guarda Nacional Republicana e à Direção Nacional da Polícia de Segurança Pública, ficando estas entidades incumbidas da sua divulgação ao nível das unidades centrais e das unidades territoriais envolvidas nos casos concretos.
 
 6 - Cada câmara municipal remete os editais às juntas de freguesia abrangidas pelo seu espaço geográfico e envolvidas nos casos concretos, para que estas promovam a sua divulgação nos respetivos locais de afixação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 157/2026 - Diário da República n.º 148/2026, Série I de 2026-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2026-1153918006), em vigor a partir de 2026-08-04.
