@@ -8,4 +8,6 @@ b) A dívida seja de valor igual ou inferior a (euro) 5000,00 ou a (euro) 10 000
 
 c) Não tenha apresentado pedido de pagamento em prestações nos termos da secção anterior.
 
-2 - Caso a dívida seja de IUC e no mesmo mês deva ser pago o imposto sobre dois ou mais veículos, a condição prevista na alínea b) do número anterior tem-se por verificada sempre que uma das liquidações respeite os limites nela previstos.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 161/2026 - Diário da República n.º 149/2026, Série I de 2026-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2026-1154275218), em vigor a partir de 2026-08-05, com efeitos a partir de 2027-01-01.
