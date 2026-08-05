@@ -10,7 +10,7 @@ b) Setores não energéticos, sempre que esses setores têm impacto no consumo d
 
 2. Até 11 de outubro de 2027, a Comissão procede a uma avaliação dos limiares estabelecidos no n.º 1, com vista a uma revisão em baixa, tendo em conta a possível evolução da economia e do mercado da energia. Até 11 de outubro de 2028, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho, seguido, se for caso disso, de propostas legislativas.
 
-3. Ao aplicarem o presente artigo, os Estados-Membros são incentivados a ter em conta a Recomendação (UE) 2021/1749 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0004)).
+3. Ao aplicarem o presente artigo, os Estados-Membros são incentivados a ter em conta a Recomendação (UE) 2021/1749 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 4. Os Estados-Membros asseguram que as autoridades competentes acompanham a aplicação do princípio da prioridade à eficiência energética, incluindo, se for caso disso, a integração setorial e os impactos transetoriais, sempre que as decisões de política, de planeamento e de investimento estejam sujeitas a requisitos de aprovação e acompanhamento.
 

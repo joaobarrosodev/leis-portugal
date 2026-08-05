@@ -70,8 +70,8 @@ A fim de facilitar a elaboração do relatório referido no primeiro parágrafo 
 
 Para efeitos do cumprimento da obrigação a que se refere o n.º 17, alínea b), e sem prejuízo de medidas nacionais adicionais, os Estados-Membros têm em conta as obrigações de divulgação existentes para as instituições financeiras, incluindo:
 
-a) As regras em matéria de divulgação de informações aplicáveis às instituições de crédito, nos termos do Regulamento Delegado (UE) 2021/2178 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0014));
+a) As regras em matéria de divulgação de informações aplicáveis às instituições de crédito, nos termos do Regulamento Delegado (UE) 2021/2178 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0014));
 
-b) Os requisitos de divulgação de informações sobre riscos ambientais, sociais e de governação (ASG) aplicáveis às instituições de crédito nos termos do artigo 449.º-A do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0015)).
+b) Os requisitos de divulgação de informações sobre riscos ambientais, sociais e de governação (ASG) aplicáveis às instituições de crédito nos termos do artigo 449.º-A do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0015)).
 
 A fim de facilitar a recolha e a agregação de dados sobre o volume de produtos de crédito centrados na eficiência energética para efeitos de cumprimento da obrigação referida no n.º 17, alínea b), a Comissão fornece aos Estados-Membros, até 15 de março de 2024, orientações sobre as modalidades de acesso, recolha e agregação de dados relativos ao volume de produtos de crédito centrados na eficiência energética a nível nacional.

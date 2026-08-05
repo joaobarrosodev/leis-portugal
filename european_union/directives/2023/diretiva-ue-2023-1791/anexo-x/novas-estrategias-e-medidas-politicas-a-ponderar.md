@@ -1,6 +1,6 @@
 ### NOVAS ESTRATÉGIAS E MEDIDAS POLÍTICAS A PONDERAR
 
-11. Panorâmica de possíveis novas medidas políticas legislativas e não legislativas ([^28^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0029)) destinadas a concretizar o potencial económico identificado nos termos dos pontos 9 e 10, juntamente com previsões em matéria de:
+11. Panorâmica de possíveis novas medidas políticas legislativas e não legislativas ([^28^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0029)) destinadas a concretizar o potencial económico identificado nos termos dos pontos 9 e 10, juntamente com previsões em matéria de:
 
 a) Redução das emissões de gases com efeito de estufa;
 

@@ -1,6 +1,6 @@
 ### ANÁLISE DO POTENCIAL ECONÓMICO DA EFICIÊNCIA NO AQUECIMENTO E ARREFECIMENTO
 
-9. Deve-se efetuar, por meio da análise de custo-benefício referida no artigo 25.º, n.º 3, um estudo do potencial económico ([^25^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0026)) de diferentes tecnologias de aquecimento e arrefecimento em todo o território nacional, que defina cenários alternativos para tecnologias de aquecimento e arrefecimento mais eficientes e renováveis, distinguindo, se possível, a energia proveniente de fontes fósseis e de fontes renováveis.
+9. Deve-se efetuar, por meio da análise de custo-benefício referida no artigo 25.º, n.º 3, um estudo do potencial económico ([^25^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0026)) de diferentes tecnologias de aquecimento e arrefecimento em todo o território nacional, que defina cenários alternativos para tecnologias de aquecimento e arrefecimento mais eficientes e renováveis, distinguindo, se possível, a energia proveniente de fontes fósseis e de fontes renováveis.
 
 a) Calor e frio residuais gerados por processos industriais;
 
@@ -20,9 +20,9 @@ g) Rede de aquecimento e arrefecimento urbano.
 
 a) Considerações:
 
-i) a análise de custo-benefício realizada para efeitos do artigo 25.º, n.º 3, deve incluir uma componente económica, que tenha em conta fatores socioeconómicos e ambientais ([^26^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0027)), e uma componente financeira, para avaliar os projetos do ponto de vista dos investidores, sendo que ambas as componentes, económica e financeira, devem utilizar o valor atual líquido como critério de avaliação,
+i) a análise de custo-benefício realizada para efeitos do artigo 25.º, n.º 3, deve incluir uma componente económica, que tenha em conta fatores socioeconómicos e ambientais ([^26^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0027)), e uma componente financeira, para avaliar os projetos do ponto de vista dos investidores, sendo que ambas as componentes, económica e financeira, devem utilizar o valor atual líquido como critério de avaliação,
 
-ii) o cenário de base deverá servir de referência, ter em conta as políticas em vigor à data de apresentação da avaliação exaustiva ([^27^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0028)) em apreço e estar associado aos dados recolhidos nos termos da parte I e da parte II, ponto 6, do presente anexo,
+ii) o cenário de base deverá servir de referência, ter em conta as políticas em vigor à data de apresentação da avaliação exaustiva ([^27^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0028)) em apreço e estar associado aos dados recolhidos nos termos da parte I e da parte II, ponto 6, do presente anexo,
 
 iii) os cenários alternativos ao cenário de base devem ter em conta os objetivos em matéria de eficiência energética e de energias renováveis estabelecidos no Regulamento (UE) 2018/1999, devendo cada cenário apresentar os seguintes elementos, em comparação com o cenário de base:
 

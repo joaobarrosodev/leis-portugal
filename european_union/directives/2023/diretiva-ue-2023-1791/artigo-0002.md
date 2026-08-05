@@ -2,7 +2,7 @@
 
 Para efeitos da presente diretiva, entende-se por:
 
-1) «Energia», os produtos energéticos na aceção do artigo 2.º, alínea d), do Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0002));
+1) «Energia», os produtos energéticos na aceção do artigo 2.º, alínea d), do Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 2) «Prioridade à eficiência energética», prioridade à eficiência energética na aceção do artigo 2.º, ponto 18, do Regulamento (UE) 2018/1999;
 
@@ -60,7 +60,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 29) «Prestador de serviços energéticos», uma pessoa singular ou coletiva que fornece serviços energéticos ou aplica medidas para melhorar a eficiência energética nas instalações de um cliente final;
 
-30) «Pequenas e médias empresas» ou «PME», empresas na aceção do artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/7cad1721-9e98-11ee-b164-01aa75ed71a1.0008.02/DOC_1#E0003));
+30) «Pequenas e médias empresas» ou «PME», empresas na aceção do artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/4ffe3c6c-69b3-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 31) «Microempresa», uma empresa na aceção do artigo 2.º, n.º 3, do anexo da Recomendação 2003/361/CE;
 
