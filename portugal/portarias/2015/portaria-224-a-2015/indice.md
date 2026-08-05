@@ -24,6 +24,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — (quadro a que se refere o n.º 1 do artigo 2.º)](anexo-i/anexo.md)
+[Anexo I — (a que se refere o n.º 1 do artigo 2.º)](anexo-i/anexo.md)
 
 [Anexo II — (minuta do contrato de patrocínio a que se refere o n.º 1 do artigo 6.º)](anexo-ii/anexo.md)
