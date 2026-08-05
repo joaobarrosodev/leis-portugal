@@ -40,6 +40,10 @@ c) O tipo de suspensão corresponde ao dos eixos motores.
 
 7 - Quando estejam em causa veículos movidos por motores Wankel, a cilindrada a que se refere o n.º 1 é apurada nos termos do n.º 5 do artigo 7.º do Código do Imposto sobre Veículos.
 
+8 - O sujeito passivo comunica os elementos previstos na alínea b) do n.º 3 à Autoridade Tributária e Aduaneira, através do portal das finanças, até ao último dia do mês de fevereiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161/2026 - Diário da República n.º 149/2026, Série I de 2026-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2026-1154275218), em vigor a partir de 2026-08-05, com efeitos a partir de 2027-01-01.
+
 > Alterado pelo/a Artigo 289.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 201.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

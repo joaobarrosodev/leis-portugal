@@ -273,3 +273,9 @@
 [Artigo 23.º — Pagamento imediato do imposto](anexo-ii/artigo-0023.md)
 
 [Artigo 24.º — Cancelamento da matrícula](anexo-ii/artigo-0024.md)
+
+### Capítulo IV — Garantias
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 161/2026 - Diário da República n.º 149/2026, Série I de 2026-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2026-1154275218), em vigor a partir de 2026-08-05, com efeitos a partir de 2027-01-01.
+
+[Artigo 25.º — Garantias](anexo-ii/artigo-0025.md)

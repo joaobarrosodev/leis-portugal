@@ -41,3 +41,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-01-01 | Lei n.º 82-A/2023 e mais 1 ato |
 | 2025-01-01 | Lei n.º 45-A/2024 |
 | 2026-01-01 | Lei n.º 73-A/2025 |
+| 2026-08-05 | Decreto-Lei n.º 161/2026 |
