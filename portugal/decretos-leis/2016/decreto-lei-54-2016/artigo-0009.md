@@ -22,6 +22,10 @@ g) Outros elementos de interesse para a atribuição, ou não, do dano à ação
 
 h) A data da vistoria e a assinatura dos intervenientes na mesma.
 
+i) Caso o animal atacado permaneça desaparecido à data da vistoria, a análise dos elementos de prova que indiciem como resultado a sua morte.
+
 4 - Findo o procedimento referido nos números anteriores, o ICNF, I. P., determina se os danos sofridos são efetivamente passíveis de indemnização ou não.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 158/2026 - Diário da República n.º 149/2026, Série I de 2026-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2026-1154275215), em vigor a partir de 2026-08-05.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2025-914597186), em vigor a partir de 2025-04-15
