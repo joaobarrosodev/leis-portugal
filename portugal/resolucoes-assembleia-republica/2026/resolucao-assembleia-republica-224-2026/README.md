@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-07-28 | Resolução da Assembleia da República n.º 224/2026 |
+| 2026-08-06 | Declaração de Retificação n.º 30/2026/1 |
