@@ -1,8 +1,10 @@
 #### Requisitos específicos aplicáveis a certos métodos
 
-Ao utilizarem este método, os operadores das empresas prestam particular atenção a fim de evitar a fractura do crânio.
+Ao utilizarem este método em ruminantes, os operadores das empresas devem prestar particular atenção a fim de evitar fraturar o crânio.
 
-Este método só é utilizado no caso dos ruminantes com menos de 10 kg de peso vivo.
+Em leitões, o dispositivo deve ser aplicado com um único impacto na linha mediana do osso parietal frontal. O corpo do leitão deve estar imobilizado e a cabeça apoiada numa superfície dura.
+
+Nos borregos e cabritos recém-nascidos, o bocal do dispositivo deve ser aplicado com um único impacto na linha mediana por detrás da nuca (ou seja, entre as orelhas), com o queixo junto ao pescoço.
 
 Este método assegura a maceração instantânea e a morte imediata dos animais. O aparelho contém um dispositivo mecânico com lâminas de rotação rápida ou martelos de esponja. A capacidade do aparelho é suficiente para assegurar a morte instantânea de todos os animais, mesmo se manipulados em grande número.
 
@@ -73,3 +75,21 @@ c) Está isento de todo e qualquer componente ou gás irritante.
 10.4. A câmara deve ser sujeita a um ensaio para deteção de fugas e os manómetros devem ser calibrados antes de cada sessão operacional e pelo menos diariamente.
 
 10.5. Os registos da pressão absoluta de vácuo, do tempo de exposição, da temperatura e da humidade devem ser conservados durante, pelo menos, um ano.
+
+A concentração de oxigénio residual deve ser continuamente monitorizada e ser inferior a 2 % em volume até os animais estarem mortos; o tempo de exposição deve ser de, pelo menos, 5 minutos para as aves de capoeira e de 7 minutos para os suínos.
+
+O índice de expansão da espuma deve ser mantida em 1:> 250.
+
+O diâmetro das bolhas em 95 % da espuma deve ser de, pelo menos, 10 milímetros e a homogeneidade da espuma deve ser mantida.
+
+A taxa de produção de espuma deve ser adequada para encher o contentor em menos de 60 segundos.
+
+A distribuição de espuma no interior do contentor deve ser uniforme e sem bolsas de ar.
+
+A densidade de ocupação no interior do contentor deve ser adequada para estabelecer uma exposição uniforme e simultânea dos animais à anoxia.
+
+A temperatura da água de alimentação deve ser tépida e o nitrogénio totalmente vaporizado antes de chegar ao gerador de espuma.
+
+O agente espumante não deve ser nocivo para os animais.
+
+A espuma deve ser transparente, e a observação dos animais não pode estar obstruída.
