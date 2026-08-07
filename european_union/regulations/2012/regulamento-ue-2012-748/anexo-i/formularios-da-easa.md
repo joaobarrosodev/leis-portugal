@@ -4,7 +4,7 @@ Os Formulários da EASA («Agência Europeia para a Segurança da Aviação») r
 
 Apêndice I — Formulário 1 da AESA — Certificado de aptidão para o serviço
 
-Apêndice II — Formulários 15a, 15c e 15d da AESA — Certificado de Avaliação da Aeronavegabilidade
+Apêndice II — Reservado
 
 Apêndice III — Formulário 20a da AESA — Licença de Voo
 

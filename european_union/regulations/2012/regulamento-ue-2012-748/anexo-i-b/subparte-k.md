@@ -38,7 +38,7 @@ iii) se destinem a instalação numa aeronave cujo proprietário tenha verificad
 
 4. no caso da incorporação de uma alteração normalizada nos termos do ponto 21L.A.102 ou de uma reparação normalizada nos termos do ponto 21L.A.202, peças cujas consequências de não conformidade com os respetivos dados de projeto tenham um efeito de segurança negligenciável no produto, identificadas como tal nas especificações de certificação com vista a alterações normalizadas e reparações normalizadas emitidas em conformidade com o ponto 21.B.70 do anexo I (parte 21). A fim de determinar os efeitos para a segurança de uma peça não conforme, podem ser estabelecidas nas presentes especificações de certificação atividades de verificação específicas a realizar pela pessoa que instala a peça no produto;
 
-5. peças isentas de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0028)); e
+5. peças isentas de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0029)); e
 
 6. peças que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5.
 

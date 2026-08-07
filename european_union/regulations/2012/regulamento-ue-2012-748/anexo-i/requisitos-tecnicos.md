@@ -4,7 +4,7 @@ A presente subparte estabelece os direitos e as obrigações gerais dos requeren
 
 As ações a realizar e as obrigações a assumir pelo titular ou requerente de um certificado para um produto, peça, equipamento, ou unidade de controlo e de monitorização (CMU) ou respetivo componente ao abrigo do presente ponto, podem ser realizadas ou assumidas, em seu nome, por toda e qualquer outra pessoa singular ou coletiva, desde que o titular ou requerente do referido certificado possa demonstrar que celebrou um acordo com outra pessoa, com vista a assegurar o cumprimento adequado das obrigações do titular.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0005)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0005)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
 
 1. Estabelecer e manter um sistema de recolha, investigação e análise dos relatórios de ocorrências, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com o ponto 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. O sistema de comunicação deve incluir:
 
@@ -456,7 +456,7 @@ f) Se o requerente optar por cumprir uma especificação de certificação defin
 
 g) Quando o requerimento de alteração de um certificado-tipo para uma aeronave incluir alterações dos dados de adequação operacional, ou for completado após o requerimento inicial de modo a incluí-las, a fundamentação da certificação dos dados de adequação operacional deve ser estabelecida em conformidade com as alíneas a) a f).
 
-h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0006)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
+h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0006)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
 
 Em caso de alteração que afete os dados de adequação operacional, o titular da aprovação da pequena alteração deve disponibilizar:
 
@@ -812,7 +812,7 @@ e) A entidade de produção deve estabelecer, como parte do sistema de gestão d
 
 f) Sempre que a entidade de produção seja titular de um ou vários certificados de entidade adicionais no âmbito do Regulamento (UE) 2018/1139, o sistema de gestão da produção pode ser integrado no sistema exigido por esse(s) certificado(s).
 
-Para além do sistema de gestão da produção exigido pelo ponto 21.A.139, a entidade de produção deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento Delegado (UE) 2022/1645 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0007)) a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+Para além do sistema de gestão da produção exigido pelo ponto 21.A.139, a entidade de produção deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento Delegado (UE) 2022/1645 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0007)) a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
 
 a) A entidade de produção deve estabelecer e manter um manual da entidade de produção (POE) que forneça, diretamente ou por referência cruzada, as seguintes informações relacionadas com o sistema de gestão da produção descrito no ponto 21.A.139:
 
@@ -996,45 +996,67 @@ i) uma declaração de conformidade:
 
 — no caso de uma aeronave importada, uma declaração de conformidade emitida nos termos do ponto 21.A.163, alínea b), ou, no caso de uma aeronave importada em conformidade com o artigo 9.º, n.º 2, do presente regulamento, uma declaração assinada pela autoridade exportadora atestando que a aeronave está conforme com um projeto aprovado pela Agência;
 
-ii) um relatório de massa e centragem, juntamente com uma tabela de carga, quando exigido pelas especificações de certificação aplicáveis à aeronave em causa; e
+ii) a declaração de massa e centragem correspondente à configuração atual da aeronave, consoante o caso;
 
-iii) o manual de voo, sempre que seja exigido pelas especificações de certificação aplicáveis à aeronave em questão;
+iii) o manual de voo, se exigido pela fundamentação da certificação de tipo aplicável;
 
-3. no caso de uma aeronave usada, oriunda de:
+3. no caso de uma aeronave usada, que, aquando da apresentação do pedido:
 
-i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do [Regulamento (UE) n.º 1321/2014](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014R1321&qid=1631608949075) da Comissão ([^7^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0008)) ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107;
+i) possua um certificado de aeronavegabilidade emitido em conformidade com o presente anexo, uma cópia desse certificado e um dos seguintes documentos:
 
-ii) um país terceiro:
+A) um certificado de avaliação da aeronavegabilidade (CAA) válido emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0008)) ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, consoante o caso;
 
-— uma declaração emitida pela autoridade competente do Estado onde a aeronave está, ou esteve, registada, a especificar o estado de aeronavegabilidade da mesma à data da transferência;
+B) uma recomendação para a emissão de um certificado de avaliação da aeronavegabilidade nos termos de uma avaliação da aeronavegabilidade em conformidade com o anexo I (parte M) do Regulamento (UE) n.º 1321/2014, em caso de incumprimento das condições estabelecidas no anexo I (parte M), ponto M.A.901, alínea b), subalínea 1), do Regulamento (UE) n.º 1321/2014;
 
-— um relatório de massa e centragem, juntamente com uma tabela de carga, quando exigido pelas especificações de certificação aplicáveis à aeronave em causa;
+ii) não possua um certificado de aeronavegabilidade emitido em conformidade com o presente anexo:
 
-— o manual de voo, sempre que tal manual seja exigido pelos códigos de aeronavegabilidade para determinada aeronave;
+A) uma declaração da autoridade competente responsável pela supervisão da aeronave, a especificar o estado de aeronavegabilidade da mesma à data em que essa autoridade cessou as suas responsabilidades de supervisão;
 
-— registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade restrito emitido em conformidade com o ponto 21.B.327;
+B) a declaração de massa e centragem correspondente à configuração atual da aeronave, consoante o caso;
 
-— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da aeronavegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 [(7)](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0008) ou um certificado de avaliação da aeronavegabilidade em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107;
+C) o manual de voo, se exigido pela fundamentação da certificação de tipo aplicável;
 
-— a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2.
+D) os registos históricos que permitam estabelecer as normas respeitantes ao seu fabrico, à configuração e manutenção da aeronave, incluindo todas as limitações associadas ao certificado de aeronavegabilidade emitido em conformidade com o ponto 21.B.327;
+
+E) uma recomendação para a emissão de um certificado de avaliação da aeronavegabilidade em conformidade com uma avaliação da aeronavegabilidade em conformidade com o anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ou um certificado de avaliação da aeronavegabilidade em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, a menos que seja acordado que a avaliação da aeronavegabilidade deve ser efetuada pela autoridade competente;
+
+F) a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas estabelecidas no anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2;
+
+G) se o anterior certificado de aeronavegabilidade da aeronave tiver sido emitido em conformidade com o presente anexo, mas tiver sido posteriormente objeto de renúncia ou de revogação, em alternativa à declaração exigida no ponto A), toda a documentação seguinte:
+
+a) uma declaração que inclua:
+
+1) os pormenores dos motivos da revogação ou renúncia do certificado de aeronavegabilidade;
+
+2) os pormenores sobre a forma como a aeronave foi conservada e mantida desde a revogação ou renúncia do certificado de aeronavegabilidade;
+
+3) todas as outras informações pertinentes relacionadas com o estado e o historial da aeronave;
+
+b) um programa de avaliação desenvolvido e executado em conformidade com os pontos 21.ª.174, alínea d), subalínea 3), e 21.ª.174, alínea d), subalínea 4), salvo se especificado em contrário pela autoridade competente do Estado-Membro de registo.
 
 c) Salvo se especificado em contrário, as declarações referidas na alínea b), subalíneas 2) i) e3) ii) devem ser emitidas num prazo máximo de 60 dias antes da apresentação da aeronave à autoridade competente do Estado-Membro de registo.
+
+d) Em derrogação do disposto no ponto 21.ª.174, alínea b), subalínea 3) ii) A), em casos excecionais e com o acordo prévio da autoridade competente, pode ser apresentado um pedido sem uma declaração a especificar o estado de aeronavegabilidade da aeronave, desde que estejam cumpridas todas as condições seguintes:
+
+1) a autoridade competente do Estado-Membro de registo considera que a declaração de aeronavegabilidade não foi recusada pela anterior autoridade da aviação por preocupações em matéria de aeronavegabilidade, a menos que essas preocupações tenham sido analisadas e corrigidas;
+
+2) a autoridade competente do Estado-Membro de registo dispõe de elementos de prova da aprovação do projeto de acordo com o qual a aeronave foi inicialmente construída e entregue;
+
+3) encontra-se desenvolvido um programa de avaliação que especifica as investigações necessárias para compensar a falta da declaração de aeronavegabilidade referida no ponto 21.ª.174, alínea b), subalínea 3) ii) A);
+
+4) as atividades de investigação foram efetuadas de acordo com o programa de avaliação e os resultados foram resumidos num relatório de avaliação;
+
+5) a pedido da autoridade competente do Estado-Membro de registo, o requerente permite o acesso a, e faculta cópias de quaisquer informações utilizadas na elaboração do programa de avaliação e do relatório de avaliação.
+
+i) uma entidade certificada em conformidade com o anexo V-C (parte CAMO), ponto CAMO.A.125, alínea g), ou com o do anexo V-D (parte CAO), ponto CAO.A.095, alínea c), subalínea 3), do Regulamento (UE) n.º 1321/2014, ou em conformidade com o anexo II (parte CAO.UAS) do Regulamento Delegado (UE) 2024/1107, conforme aplicável;
+
+ii) a autoridade competente do Estado-Membro de registo, apenas para aeronaves com uma MTOM de 2 730 kg ou inferior e mediante aceitação dessa autoridade.
 
 Os manuais, as tabuletas, as listagens, as marcações dos instrumentos, bem como as restantes informações necessárias e exigidas pelas especificações de certificação aplicáveisdevem ser redigidos numa ou mais das línguas oficiais da União aceites pela autoridade competente do Estado-Membro de registo.
 
 Os certificados de aeronavegabilidade apenas podem ser alterados ou modificados pela autoridade competente do Estado-Membro de registo.
 
-a) Caso a aeronave tenha novo proprietário:
-
-1. se for mantido o mesmo registo, o certificado de aeronavegabilidade, ou o certificado de aeronavegabilidade restrito que esteja exclusivamente conforme com um certificado-tipo restrito, deve ser transferido em conjunto com a aeronave;
-
-2. se a aeronave estiver registada noutro Estado-Membro, o certificado de aeronavegabilidade, ou o certificado de aeronavegabilidade restrito que esteja exclusivamente conforme com um certificado-tipo restrito, deve ser emitido:
-
-i) mediante a apresentação do anterior certificado de aeronavegabilidade e de um certificado de avaliação da aeronavegabilidade válido emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, consoante for aplicável;
-
-ii) se forem cumpridas as disposições previstas no ponto 21.A.175;
-
-b) Caso a aeronave tenha um novo proprietário e seja detentora de um certificado de aeronavegabilidade restrito não conforme com um certificado-tipo restrito, o certificado de aeronavegabilidade deve ser transferido juntamente com a aeronave se esta não mudar de registo, ou reemitido com o aval oficial da autoridade competente do Estado-Membro de registo para que é feita a transferência.
+O certificado de aeronavegabilidade e o certificado de avaliação da aeronavegabilidade devem ser transferidos juntamente com a aeronave se esta não mudar de registo.
 
 a) O prazo de validade dos certificados de aeronavegabilidade é ilimitado. Permanece válido sob reserva do cumprimento de todas as seguintes condições:
 
@@ -1304,7 +1326,7 @@ b) Sempre que aplicável, em conformidade com os procedimentos para a autorizaç
 
 c) No caso de peças normalizadas, em conformidade com normas oficialmente reconhecidas.
 
-Sempre que a homologação de uma peça, equipamento ou componente de CMU for expressamente exigida pela legislação da União ([^8^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0009)) ou tendo em conta as medidas da Agência referidas no artigo 10.º do Regulamento (UE) n.º 748/2012, a peça, o equipamento ou o componente de CMU em questão devem satisfazer os requisitos da autorização ETSO aplicável ou as especificações reconhecidas pela Agência como sendo equivalentes no caso específico em questão.
+Sempre que a homologação de uma peça, equipamento ou componente de CMU for expressamente exigida pela legislação da União ([^8^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0009)) ou tendo em conta as medidas da Agência referidas no artigo 10.º do Regulamento (UE) n.º 748/2012, a peça, o equipamento ou o componente de CMU em questão devem satisfazer os requisitos da autorização ETSO aplicável ou as especificações reconhecidas pela Agência como sendo equivalentes no caso específico em questão.
 
 a) Uma peça ou equipamento é elegível para instalação num produto com certificação de tipo em condições de segurança operacional, marcado em conformidade com a subparte Q e acompanhado de um certificado de aptidão para serviço (formulário 1 da AESA), que certifique que o produto foi fabricado em conformidade com os dados do projeto aprovados.
 
@@ -1324,7 +1346,7 @@ iii) se destinem a instalação numa aeronave cujo proprietário tenha verificad
 
 4. em caso de incorporação de uma alteração normalizada nos termos do ponto 21.A.90B ou de uma reparação normalizada em conformidade com o ponto 21.A.431B, peças ou equipamentos, cujas consequências de não conformidade com os dados do projeto tenham um efeito de segurança negligenciável no produto, que estejam identificados como tal nas especificações de certificação para as alterações normalizadas e reparações normalizadas em conformidade com a alínea a), ponto 2, do ponto 21.A.90B e a alínea a), ponto 2, do ponto 21.A.431B. A fim de determinar os efeitos de peças ou equipamentos não conforme, as atividades de verificação específicas a realizar pela pessoa que instala a peça ou equipamento podem ser estabelecidas nas especificações de certificação acima referidas;
 
-5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0010)); e
+5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0010)); e
 
 6. peças ou equipamentos que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5; e
 

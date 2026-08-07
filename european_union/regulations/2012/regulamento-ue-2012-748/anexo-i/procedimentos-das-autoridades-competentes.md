@@ -364,7 +364,7 @@ e) no caso de quaisquer atividades de supervisão realizadas em instalações si
 
 f) a autoridade competente deve coligir e tratar todas as informações consideradas necessárias para a realização de atividades de supervisão.
 
-g) No que respeita à certificação e supervisão da conformidade da organização com o disposto no ponto 21.A.139A do presente anexo, para além de cumprir o disposto nas alíneas a) a f) do presente ponto, a autoridade competente deve rever qualquer aprovação concedida nos termos do ponto IS.D.OR.200, alínea e), do anexo do Regulamento Delegado (UE) 2022/1645 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0011)), na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+g) No que respeita à certificação e supervisão da conformidade da organização com o disposto no ponto 21.A.139A do presente anexo, para além de cumprir o disposto nas alíneas a) a f) do presente ponto, a autoridade competente deve rever qualquer aprovação concedida nos termos do ponto IS.D.OR.200, alínea e), do anexo do Regulamento Delegado (UE) 2022/1645 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0011)), na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
 
 a) a autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas no ponto 21.B.221, alínea a).
 
@@ -454,83 +454,73 @@ b) No que diz respeito a outras alterações que requeiram um pedido de aprovaç
 
 (3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
 
-a) A autoridade competente do Estado-Membro de registo deve efetuar todas as investigações necessárias sobre os requerentes ou titulares de um certificado de aeronavegabilidade, por forma a fundamentar a emissão, revalidação, alteração, suspensão ou revogação do certificado ou licença.
+a) Salvo quando seja emitido um certificado de aeronavegabilidade nos termos do ponto 21.B.326, alínea a), subalínea 2, subalínea i) ou do ponto 21.B.327, alínea a), subalínea 2, subalínea i), a autoridade competente do Estado-Membro de registo deve realizar atividades de investigação suficientes para justificar a emissão, prorrogação da validade, alteração, suspensão ou revogação do certificado de aeronavegabilidade ou do certificado de aeronavegabilidade restrito.
 
-b) A autoridade competente do Estado-Membro de registo deve elaborar procedimentos de avaliação que devem abranger, no mínimo, os seguintes aspetos:
+b) A autoridade competente do Estado-Membro de registo deve estabelecer procedimentos para as suas investigações que devem abranger, no mínimo, os seguintes aspetos:
 
-1. avaliação da elegibilidade do requerente;
+1. Avaliação da elegibilidade do requerente;
 
-2. avaliação da validade do requerimento;
+2. Avaliação das condições para o requerimento;
 
-3. classificação dos certificados de aeronavegabilidade;
+3. Classificação dos certificados de aeronavegabilidade;
 
-4. avaliação da validade da documentação fornecida com o requerimento;
+4. Avaliação da validade da documentação fornecida com o requerimento;
 
-5. inspeção de aeronaves e, no caso de aeronaves não tripuladas, da CMU;
+5. Inspeção da aeronave;
 
-6. determinação das condições, restrições ou limitações a impor aos certificados de aeronavegabilidade.
+6. Determinação das condições, restrições ou limitações a impor aos certificados de aeronavegabilidade;
+
+7. Aceitação do programa de avaliação e análise do relatório de avaliação elaborado em conformidade com o ponto 21.A.174, alínea d).
 
 a) Se considerar que foram cumpridos os requisitos do ponto 21.B.326 e os requisitos aplicáveis da secção A, subparte H, do presente anexo, a autoridade competente do Estado-Membro de registo deve, num prazo razoável, emitir ou alterar o certificado de aeronavegabilidade (formulário 25 da AESA, ver apêndice VI).
 
 b) Se considerar que foram cumpridos os requisitos do ponto 21.B.327 e os requisitos aplicáveis da secção A, subparte H, do presente anexo, a autoridade competente do Estado-Membro de registo deve, num prazo razoável, emitir ou alterar o certificado de aeronavegabilidade restrito (formulário 24 da AESA, ver apêndice V).
 
-c) No caso das aeronaves novas e usadas provenientes de Estados não membros, além do certificado de aeronavegabilidade adequado, referido na alínea a) ou b), a autoridade competente do Estado-Membro de registo deve emitir:
+c) Se for caso disso, para além do certificado de aeronavegabilidade a que se refere a alínea a) ou a alínea b), a autoridade competente do Estado-Membro de registo deve emitir um certificado de avaliação da aeronavegabilidade em conformidade com o ponto M.B.901 do anexo I (parte M) ou com o ponto ML.B.901 do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou com o ponto AR.UAS.CAW.902 do anexo (parte AR.UAS) do Regulamento de Execução (UE) 2024/1109 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0012)), conforme aplicável.
 
-1. No caso das aeronaves abrangidas pelo anexo I (parte M) do [Regulamento (UE) n.º 1321/2014](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=celex:32014R1321) da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15a da AESA, cf. apêndice II);
+a) A autoridade competente do Estado-Membro de registo deve emitir um certificado de aeronavegabilidade para:
 
-2. No caso das aeronaves novas abrangidas pelo anexo V-B (parte ML) do [Regulamento (UE) n.º 1321/2014 da Comissão](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=celex:32014R1321), um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II);
+1) As aeronaves novas:
 
-3. No caso das aeronaves usadas provenientes de Estados não membros, abrangidas pelo anexo V-B (parte ML) do [Regulamento (UE) n.º 1321/2014 da Comissão](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=celex:32014R1321), um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II), quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade;
+i) mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 2,
 
-4. No caso das aeronaves não tripuladas novas abrangidas pelo anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15d da AESA, cf. apêndice II);
+ii) se a autoridade competente do Estado-Membro de registo considerar que a aeronave está em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez;
 
-5. No caso das aeronaves não tripuladas usadas originárias de Estados não membros abrangidas pelo anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15d da AESA, cf. apêndice II) quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade.
+2) As aeronaves usadas transferidas de outro Estado-Membro que possuam um certificado de aeronavegabilidade emitido em conformidade com o presente anexo, mediante a apresentação de uma cópia do certificado de aeronavegabilidade em vigor e de um dos seguintes elementos:
 
-A autoridade competente do Estado-Membro de registo deve emitir um certificado de aeronavegabilidade para:
+i) a documentação exigida no ponto 21.A.174, alínea b), subalínea 3, subalínea i), subalínea A),
 
-a) As aeronaves novas:
+ii) a documentação exigida no ponto 21.A.174, alínea b), subalínea 3, subalínea i), subalínea B);
 
-1. mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 2;
+3) As aeronaves usadas que não possuam um certificado de aeronavegabilidade emitido em conformidade com o presente anexo, mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 3, subalínea ii), que demonstre o cumprimento das seguintes condições:
 
-2. se a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, conforme o caso, está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo; e
+i) a aeronave, ou o UAS, consoante for aplicável, está conforme com um projeto aprovado ao abrigo de um certificado-tipo e qualquer certificado-tipo suplementar, alteração ou reparação aprovadas em conformidade com o presente anexo,
 
-3. se a autoridade competente do Estado-Membro de registo considerar que a aeronave está em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez.
+ii) foram cumpridas as diretivas de aeronavegabilidade aplicáveis,
 
-b) As aeronaves usadas:
-
-1. mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 3, para demonstrar que:
-
-i) a aeronave, ou o UAS, consoante for aplicável, está conforme com um projeto de tipo aprovado ao abrigo de um certificado-tipo e qualquer certificado-tipo suplementar, alteração ou reparação aprovados em conformidade com o presente anexo, e
-
-ii) foram cumpridas as diretrizes de aeronavegabilidade aplicáveis e
-
-iii) a avaliação de aeronavegabilidade foi efetuada em conformidade com as disposições da subparte I do anexo I (parte M) ou da subparte I do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou da subparte I do anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 conforme adequado;
+iii) foi efetuada uma avaliação de aeronavegabilidade em conformidade com o requisito aplicável estabelecido no anexo I (parte M) ou no anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou no anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 conforme aplicável,
 
 iv) a aeronave estava em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez;
 
-2. se a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, conforme o caso, está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo; e
-
-3. se a autoridade competente do Estado-Membro de registo considerar que a aeronave está em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez.
+b) Nos casos referidos na alínea a), subalínea 1, na alínea a), subalínea 2, subalínea ii), e na alínea a), subalínea 3, o Estado-Membro de registo deve emitir um certificado de aeronavegabilidade, se considerar que a aeronave ou o UAS, consoante o aplicável, está em conformidade com um projeto aprovado e está em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo.
 
 a) A autoridade competente do Estado-Membro de registo deve emitir um certificado de aeronavegabilidade restrito para:
 
-1. As aeronaves novas:
+1. As aeronaves novas, mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 2;
 
-i) mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 2);
+2. As aeronaves usadas transferidas de outro Estado-Membro que possuam um certificado de aeronavegabilidade restrito emitido em conformidade com o presente anexo, mediante a apresentação de uma cópia do certificado de aeronavegabilidade restrito em vigor e de um dos seguintes elementos:
 
-ii) se a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, consoante o aplicável, estão conformes com o projeto aprovado pela Agência ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo;
+i) a documentação exigida no ponto 21.A.174, alínea b), subalínea 3, subalínea i), subalínea A),
 
-2. As aeronaves usadas:
+ii) a documentação exigida no ponto 21.A.174, alínea b), subalínea 3, subalínea i), subalínea B),
 
-i) mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 3), para demonstrar:
+3. As aeronaves usadas que não possuam um certificado de aeronavegabilidade restrito emitido em conformidade com o presente anexo, mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 3, subalínea ii), que demonstre o cumprimento das seguintes condições:
 
-A) a conformidade da aeronave ou do UAS, consoante for aplicável, com um projeto aprovado pela Agência ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e de qualquer certificado-tipo suplementar, com as alterações ou reparações aprovadas em conformidade com o presente anexo I (parte 21);
+i) a conformidade da aeronave ou do UAS, consoante for aplicável, com um projeto aprovado ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e de qualquer certificado-tipo suplementar, com as alterações ou reparações aprovadas em conformidade com o presente anexo,
 
-B) o cumprimento das diretivas de aeronavegabilidade aplicáveis; e
+ii) o cumprimento das diretivas de aeronavegabilidade aplicáveis,
 
-C) a realização de uma inspeção à aeronave, em conformidade com as disposições do anexo I (parte M) ou do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou do anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 conforme adequado;
-
-ii) quando a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, conforme o caso, está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo.
+iii) foi efetuada uma avaliação de aeronavegabilidade em conformidade com o requisito aplicável estabelecido no anexo I (parte M) ou no anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou no anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 conforme aplicável.
 
 b) No caso das aeronaves que não satisfazem os requisitos essenciais previstos no Regulamento (CE) n.º 216/2008, nem sejam elegíveis para efeitos de emissão de um certificado-tipo restrito, a Agência, de modo a ter em conta, na medida do necessário, os desvios aos requisitos essenciais:
 
@@ -539,6 +529,8 @@ b) No caso das aeronaves que não satisfazem os requisitos essenciais previstos 
 2. especifica as limitações de utilização da aeronave em questão.
 
 c) As limitações de utilização devem ser associadas aos certificados de aeronavegabilidade restritos, incluindo as restrições de espaço aéreo, na medida do necessário, de modo a ter em conta os desvios aos requisitos essenciais em matéria de aeronavegabilidade especificados no Regulamento (CE) n.º 216/2008.
+
+d) Nos casos referidos na alínea a), subalínea 1, na alínea a), subalínea 2, subalínea ii), e na alínea a), subalínea 3, o Estado-Membro de registo deve emitir um certificado de aeronavegabilidade restrito, se considerar que a aeronave ou o UAS, consoante o aplicável, está em conformidade com um projeto aprovado e está em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo.
 
 a) A autoridade competente do Estado-Membro de registo deve efetuar todas as investigações necessárias sobre os requerentes ou titulares de um certificado de ruído, por forma a fundamentar a emissão, revalidação, alteração, suspensão ou revogação do certificado ou licença.
 

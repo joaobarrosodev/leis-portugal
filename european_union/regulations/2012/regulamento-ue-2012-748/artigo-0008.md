@@ -6,7 +6,7 @@
 
 3. As pessoas singulares ou coletivas envolvidas nos projetos de aeronaves sujeitas à declaração de conformidade do projeto a que se refere o artigo 2.º, n.º 3, não precisam de demonstrar a sua capacidade.
 
-4. Em derrogação do ponto 21.B.433, alínea d), pontos 1 e 2, do anexo I (parte 21), uma entidade de manutenção que seja titular de um certificado de aprovação válido emitido em conformidade com o anexo I (parte 21) pode retificar, até 7 de março de 2025, quaisquer constatações de incumprimento relacionadas com os requisitos do anexo I introduzidos pelo Regulamento Delegado (UE) 2022/201 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0003)).
+4. Em derrogação do ponto 21.B.433, alínea d), pontos 1 e 2, do anexo I (parte 21), uma entidade de manutenção que seja titular de um certificado de aprovação válido emitido em conformidade com o anexo I (parte 21) pode retificar, até 7 de março de 2025, quaisquer constatações de incumprimento relacionadas com os requisitos do anexo I introduzidos pelo Regulamento Delegado (UE) 2022/201 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 Se após 7 de março de 2025 a entidade não tiver dado seguimento a essas constatações, o certificado de aprovação deverá ser revogado, limitado ou total ou parcialmente suspenso.
 

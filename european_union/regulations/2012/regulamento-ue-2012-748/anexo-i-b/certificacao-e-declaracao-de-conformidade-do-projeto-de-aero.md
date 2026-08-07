@@ -84,7 +84,7 @@
 | 21L.A.142 | Elegibilidade |
 | 21L.A.143 | Requerimento para a emissão de um certificado de aeronavegabilidade ou um certificado de aeronavegabilidade restrito |
 | 21L.A.144 | Obrigações do requerente de um certificado de aeronavegabilidade ou de um certificado de aeronavegabilidade restrito |
-| 21L.A.145 | Transferibilidade e reemissão de um certificado de aeronavegabilidade e de um certificado de aeronavegabilidade restrito nos Estados-Membros |
+| 21L.A.145 | Transmissibilidade |
 | 21L.A.146 | Prorrogação da validade de um certificado de aeronavegabilidade e de um certificado de aeronavegabilidade restrito |
 | SUBPARTE I — | CERTIFICADOS DE RUÍDO E CERTIFICADOS DE RUÍDO RESTRITOS |
 | 21L.A.161 | Âmbito de aplicação |

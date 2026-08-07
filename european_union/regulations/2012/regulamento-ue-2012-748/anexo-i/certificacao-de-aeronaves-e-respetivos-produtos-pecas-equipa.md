@@ -105,7 +105,9 @@
 | 21.A.174 | Requerimento |
 | 21.A.175 | Língua |
 | 21.A.177 | Alterações ou modificações |
-| 21.A.179 | Transmissibilidade e reemissão nos Estados-Membros |
+| [▼M21](http://publications.europa.eu/resource/celex/32026R0056) |  |
+| 21.A.179 | Transmissibilidade |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.181 | Prazo e continuidade da validade |
 | 21.A.182 | Identificação da aeronave |
 | SUBPARTE I — CERTIFICADOS DE RUÍDO |  |
@@ -253,7 +255,7 @@
 | SUBPARTE H — CERTIFICADOS DE AERONAVEGABILIDADE E CERTIFICADOS DE AERONAVEGABILIDADE RESTRITOS |  |
 | 21.B.320 | Investigações |
 | 21.B.325 | Emissão de certificados de aeronavegabilidade |
-| 21.B.326 | Certificados de aeronavegabilidade |
+| 21.B.326 | >Certificados de aeronavegabilidade |
 | 21.B.327 | Certificado de aeronavegabilidade restrito |
 | SUBPARTE I — CERTIFICADOS DE RUÍDO |  |
 | 21.B.420 | Investigações |
@@ -286,7 +288,9 @@
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | Apêndices |  |
 |  | Apêndice I — Formulário 1 da AESA — Certificado de aptidão para o serviço |
-|  | Apêndice II — Formulários 15a e 15c da AESA — Certificado de Avaliação da Aeronavegabilidade |
+| [▼M21](http://publications.europa.eu/resource/celex/32026R0056) |  |
+|  | Apêndice II — Reservado |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 |  | Apêndice III — Formulário 20a da AESA — Licença de Voo |
 |  | Apêndice IV — Formulário 20b da AESA — Licença de Voo (emitida por entidades certificadas) |
 |  | Apêndice V — Formulário 24 da AESA — Certificado de aeronavegabilidade restrito |

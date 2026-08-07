@@ -1,6 +1,6 @@
 ### CERTIFICADO DE AERONAVEGABILIDADE
 
-| [(^*1^)](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0017) | [Estado-Membro de registo] [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] | [(^*1^)](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0017) |
+| [(^*1^)](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0018) | [Estado-Membro de registo] [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] | [(^*1^)](http://publications.europa.eu/resource/cellar/75eb7f3c-6994-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0018) |
 | --- | --- | --- |
 | 1. Nacionalidade e número de matrícula | 2. Fabricante e designação dada à aeronave pelo fabricante | 3. Número de série da aeronave |
 | 4. Categorias |  |  |
