@@ -52,6 +52,8 @@ a) É proibida a pesca nos seguintes locais:
 
 3 - Em caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto na alínea h) do n.º 1, bem como no caso de abandono de artes na água, deverá, desses factos, ser dado conhecimento imediato à Capitania do Porto.
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 329/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/329-2026-1154555262), em vigor a partir de 2026-08-07.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1398/2007 - Diário da República n.º 206/2007, Série I de 2007-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/1398-2007-629087), em vigor a partir de 2007-10-30.
 
 > Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), com efeitos a partir de 1990-09-17.

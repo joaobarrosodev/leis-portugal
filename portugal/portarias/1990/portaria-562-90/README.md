@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-10-01 | Portaria n.º 514/96 |
 | 2001-02-08 | Portaria n.º 27/2001 |
 | 2007-10-30 | Portaria n.º 1398/2007 |
+| 2026-08-07 | Portaria n.º 329/2026/1 |

@@ -88,6 +88,8 @@ Descrição: peso de chumbo de forma fusiforme, tendo na extremidade superior um
 
 Descrição: pequena haste de madeira, geralmente com a espessura de 1 cm e comprimento de 25 cm, tendo na extremidade inferior até um máximo de sete anzóis, com barbela, e que na extremidade superior está ligada a uma linha, destinando-se à captura de polvo.
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 329/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/329-2026-1154555262), em vigor a partir de 2026-08-07.
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1398/2007 - Diário da República n.º 206/2007, Série I de 2007-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/1398-2007-629087), em vigor a partir de 2007-10-30.
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 514/96 - Diário da República n.º 224/1996, Série I-B de 1996-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/514-1996-214544), em vigor a partir de 1996-10-01.
