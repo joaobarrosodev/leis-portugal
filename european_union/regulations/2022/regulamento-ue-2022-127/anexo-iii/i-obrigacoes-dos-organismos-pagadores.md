@@ -86,7 +86,7 @@ i) verificação da presença dos cereais ou do arroz nos silos ou compartimento
 
 ii) identificação dos cereais ou do arroz,
 
-iii) inspeção das condições de armazenagem e controlo da qualidade dos produtos armazenados nas condições estabelecidas no Regulamento Delegado (UE) 2016/1238 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/b087b5f7-5ea3-11f1-aa6d-01aa75ed71a1.0022.02/DOC_1#E0009)),
+iii) inspeção das condições de armazenagem e controlo da qualidade dos produtos armazenados nas condições estabelecidas no Regulamento Delegado (UE) 2016/1238 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/282c02ec-ac75-11f1-b9e5-01aa75ed71a1.0021.02/DOC_1#E0009)),
 
 iv) comparação do local de armazenagem e da identidade dos cereais ou do arroz com os registos do armazém,
 

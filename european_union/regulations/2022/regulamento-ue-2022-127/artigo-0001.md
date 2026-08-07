@@ -6,7 +6,7 @@ Os Estados-Membros devem acreditar como organismos pagadores os serviços ou org
 
 a) No que respeita aos tipos de intervenção previstos no Regulamento (UE) 2021/2115, as despesas referem-se às realizações comunicadas que lhes correspondem e foram efetuadas em conformidade com os sistemas de governação aplicáveis;
 
-b) Os pagamentos são efetuados de forma legal e regular no que respeita às medidas estabelecidas nos Regulamentos (UE) n.º 228/2013 ([^1^](http://publications.europa.eu/resource/cellar/b087b5f7-5ea3-11f1-aa6d-01aa75ed71a1.0022.02/DOC_1#E0001)), (UE) n.º 229/2013 ([^2^](http://publications.europa.eu/resource/cellar/b087b5f7-5ea3-11f1-aa6d-01aa75ed71a1.0022.02/DOC_1#E0002)), (UE) n.º 1308/2013 e (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b087b5f7-5ea3-11f1-aa6d-01aa75ed71a1.0022.02/DOC_1#E0003));
+b) Os pagamentos são efetuados de forma legal e regular no que respeita às medidas estabelecidas nos Regulamentos (UE) n.º 228/2013 ([^1^](http://publications.europa.eu/resource/cellar/282c02ec-ac75-11f1-b9e5-01aa75ed71a1.0021.02/DOC_1#E0001)), (UE) n.º 229/2013 ([^2^](http://publications.europa.eu/resource/cellar/282c02ec-ac75-11f1-b9e5-01aa75ed71a1.0021.02/DOC_1#E0002)), (UE) n.º 1308/2013 e (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/282c02ec-ac75-11f1-b9e5-01aa75ed71a1.0021.02/DOC_1#E0003));
 
 c) Os pagamentos efetuados são contabilizados de forma exata e integral;
 
