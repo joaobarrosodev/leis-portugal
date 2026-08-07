@@ -9,3 +9,5 @@
 4 - A pesca desportiva deverá obedecer às disposições do presente Regulamento que lhe sejam aplicáveis, nomeadamente quanto ao número e abertura dos anzóis (anexo I) e aos tamanhos mínimos das espécies capturadas (anexo II).
 
 5 - A Capitania do Porto poderá autorizar concursos de pesca desportiva na zona, desde que verificadas as necessárias condições de segurança, salubridade e protecção dos recursos vivos, bem como observadas as limitações impostas pelos regulamentos da Reserva Natural da Ria Formosa.
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 328/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/328-2026-1154555261), em vigor a partir de 2026-08-07.

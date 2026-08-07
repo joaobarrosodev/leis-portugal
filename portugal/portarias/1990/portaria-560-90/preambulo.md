@@ -8,10 +8,4 @@ Assim, ao abrigo do artigo 59.º do Decreto Regulamentar n.º 43/87, de 17 de Ju
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º É aprovado o Regulamento da Pesca na Ria Formosa, que, com os seus anexos, faz parte integrante da presente portaria.
-
-2.º O Regulamento da Pesca na Ria Formosa entra em vigor 60 dias após a publicação da presente portaria.
-
-3.º Por foça do disposto no artigo 60.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, deixam de ter aplicação as disposições do edital relativas à pesca na zona delimitada no artigo 2.º do regulamento aprovado por esta portaria a partir da sua entrada em vigor.
-
-Ministério da Agricultura, Pescas e Alimentação.
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 328/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/328-2026-1154555261), em vigor a partir de 2026-08-07.

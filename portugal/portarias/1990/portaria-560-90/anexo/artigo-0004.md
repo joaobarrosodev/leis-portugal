@@ -22,4 +22,6 @@ g) Cana de pesca e linha de mão.
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 328/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/328-2026-1154555261), em vigor a partir de 2026-08-07.
+
 > Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), em vigor a partir de 1990-08-31.
