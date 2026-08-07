@@ -1,0 +1,3 @@
+de 6 de agosto de 2026
+
+que inicia um inquérito sobre a eventual evasão às medidas *anti-dumping* instituídas pelo Regulamento de Execução (UE) 2024/357 sobre as importações de determinados tecidos de fibra de vidro de malha aberta originários da República Popular da China através de importações de determinados tecidos de fibra de vidro de malha aberta expedidos do Kosovo ([^*3^](http://publications.europa.eu/resource/cellar/ec50841d-b6ed-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0003)), da Moldávia, da Macedónia do Norte e da Sérvia, independentemente de serem ou não declarados originários do Kosovo, da Moldávia, da Macedónia do Norte e da Sérvia, e que torna obrigatório o registo dessas importações
