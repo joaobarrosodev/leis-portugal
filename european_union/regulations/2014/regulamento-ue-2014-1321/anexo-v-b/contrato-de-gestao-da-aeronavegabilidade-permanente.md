@@ -91,3 +91,5 @@ x) informar regularmente a CAMO ou CAO contratada sobre as horas de voo da aeron
 xi) introduzir o CRS nos livros de bordo, conforme mencionado no ponto ML.A.803, alínea c), na sequência de manutenção efetuada pelo piloto-proprietário;
 
 xii) informar a CAMO ou CAO contratada, no prazo máximo de 30 dias a contar da conclusão de qualquer trabalho de manutenção pelo piloto-proprietário.
+
+f) Se um proprietário ou um operador celebrar contratos com a CAMO ou a CAO em conformidade com o ponto ML.A.201 do presente anexo, as obrigações de cada parte no que respeita à comunicação obrigatória e voluntária de ocorrências em conformidade com o Regulamento (UE) n.º 376/2014 devem ser claramente especificadas.

@@ -3,7 +3,7 @@
 | ÍNDICE |  |
 | --- | --- |
 | CAO.1 | Generalidades |
-| SECÇÃO A — REQUISITOS DA ENTIDADE |  |
+| SECÇÃO A — | REQUISITOS DA ENTIDADE |
 | CAO.A.010 | Âmbito |
 | CAO.A.015 | Requerimento |
 | CAO.A.017 | Meios de conformidade |
@@ -17,7 +17,7 @@
 | CAO.A.055 | Dados de manutenção e ordens de trabalho |
 | CAO.A.060 | Normas de manutenção |
 | CAO.A.065 | Certificado de aptidão para serviço da aeronave |
-| CAO.A.070 | Certificado de aptidão para serviço de componente |
+| CAO.A.070 | Certificado de aptidão para serviço de componente de aeronave |
 | CAO.A.075 | Gestão da aeronavegabilidade permanente |
 | CAO.A.080 | Dados de gestão da aeronavegabilidade permanente |
 | CAO.A.085 | Avaliação da aeronavegabilidade |
@@ -27,13 +27,12 @@
 | CAO.A.105 | Alterações à entidade |
 | CAO.A.110 | Manutenção da validade |
 | CAO.A.115 | Constatações |
-| SECÇÃO B — REQUISITOS DA AUTORIDADE |  |
+| CAO.A.120 | Comunicação de ocorrências |
+| SECÇÃO B — | REQUISITOS DA AUTORIDADE |
 | CAO.B.010 | Âmbito |
-| [▼M8](http://publications.europa.eu/resource/celex/32020R0270) ————— |  |
-| [▼C2](http://publications.europa.eu/resource/celex/32019R1383R%2801%29) |  |
 | CAO.B.017 | Meios de conformidade |
 | CAO.B.020 | Arquivamento de registos |
-| CAO.B.025 | Intercâmbio mútuo de informações |
+| CAO.B.025 | Intercâmbio de informações |
 | CAO.B.030 | Responsabilidades |
 | CAO.B.035 | Isenções |
 | CAO.B.040 | Requerimento |
@@ -43,4 +42,5 @@
 | CAO.B.060 | Constatações |
 | CAO.B.065 | Alterações |
 | CAO.B.070 | Suspensão, limitação e revogação |
-| Apêndice I — | Certificado de entidade de aeronavegabilidade combinada (RAC) — Formulário 3-CAO da AESA |
+| CAO.B.075 | Informação a comunicar à Agência |
+| Apêndice I — | Certificado de entidade de aeronavegabilidade combinada (CAO) — Formulário 3-CAO da AESA |

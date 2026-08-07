@@ -22,13 +22,13 @@ e) Se a própria autoridade competente utilizar meios de conformidade alternativ
 
 2. Notificar imediatamente a Agência.
 
-a) Em caso de deficiências graves na aplicação do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, a autoridade competente deve notificar imediatamente a Agência.
+a) A autoridade competente do Estado-Membro em causa notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-b) A autoridade competente deve fornecer à Agência as informações de segurança pertinentes que constem dos relatórios de ocorrências que tenha recebido em conformidade com o ponto CAMO.A.160.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e nos seus atos delegados e de execução, a autoridade competente fornece à Agência, o mais rapidamente possível, todas as informações relevantes para a segurança decorrentes dos relatórios de ocorrências armazenados na base de dados nacional, nos termos do artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
 c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0027)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^14^](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0024)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
 b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
 

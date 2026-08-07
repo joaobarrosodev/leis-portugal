@@ -88,7 +88,7 @@ a) A CAO deve fornecer um manual que contenha, pelo menos, as seguintes informa�
 
 (6) uma lista do pessoal responsável pela elaboração e pela aprovação dos programas de manutenção aeronáutica (PMA), bem como o respetivo âmbito de certificação, se for caso disso;
 
-(7) uma lista do pessoal de avaliação da aeronavegabilidade, bem como o respetivo âmbito de certificação, se for caso disso;
+(7) uma lista do pessoal de avaliação da aeronavegabilidade com o respetivo âmbito de certificação, bem como do pessoal autorizado a elaborar um programa de avaliação e a realizar as atividades de investigação correspondentes, se for caso disso;
 
 (8) uma lista do pessoal responsável pela emissão das licenças de voo, se for caso disso;
 
@@ -142,15 +142,15 @@ c) Em derrogação da alínea a), a CAO pode recorrer a pessoal de certificaçã
 
 d) A CAO registará os dados relativos ao pessoal de certificação e conservará uma lista atualizada de todo o pessoal de certificação, juntamente com informações pormenorizadas sobre o respetivo âmbito de certificação, que deverão constar do manual da entidade.
 
-a) Para que possa ser certificada para a realização de avaliações de aeronavegabilidade e, se for caso disso, emitir licenças de voo, a CAO deve dispor de pessoal adequado de avaliação da aeronavegabilidade, que deverá cumprir os seguintes requisitos:
+a) Para que possa ser autorizada a realizar avaliações de aeronavegabilidade e, se for caso disso, a emitir licenças de voo, a entidade deve dispor de pessoal de avaliação da aeronavegabilidade que cumpra os seguintes requisitos:
 
-(1) ter adquirido experiência no domínio da aeronavegabilidade permanente de, pelo menos, 1 ano no caso dos planadores e dos balões, e de, pelo menos, 3 anos no caso de todas as outras aeronaves;
+1) ter adquirido experiência no domínio da aeronavegabilidade permanente de, pelo menos, um ano no caso dos planadores e dos balões, e de, pelo menos, três anos no caso de todas as outras aeronaves;
 
-(2) ser titular de uma licença adequada emitida em conformidade com o artigo 5.º do presente regulamento de um grau aeronáutico ou equivalente, ou ter adquirido experiência no domínio da aeronavegabilidade permanente para além da referida no ponto 1 de pelo menos dois anos no caso dos planadores e dos balões e de pelo menos quatro anos no caso de todas as outras aeronaves;
+2) ser titular de uma licença adequada em conformidade com o anexo III (parte 66), de um grau aeronáutico ou equivalente, ou ter adquirido experiência no domínio da aeronavegabilidade permanente para além da referida na subalínea 1 de pelo menos dois anos no caso dos planadores e dos balões e de pelo menos quatro anos no caso de todas as outras aeronaves;
 
-(3) ter recebido formação adequada no domínio da manutenção aeronáutica.
+3) ter recebido formação oficial no domínio da manutenção aeronáutica.
 
-b) Antes de emitir uma autorização ao pessoal de avaliação da aeronavegabilidade para efetuar uma avaliação de aeronavegabilidade, a CAO deve designar a pessoa incumbida da avaliação da aeronavegabilidade de uma aeronave sob a supervisão da autoridade competente ou de uma pessoa previamente autorizada na qualidade de pessoal de avaliação da aeronavegabilidade da CAO. Se essa supervisão for satisfatória, a autoridade competente reconhecerá formalmente o pessoal competente para proceder à avaliação da aeronavegabilidade.
+b) Antes de a entidade emitir uma autorização de avaliação da aeronavegabilidade a um candidato, o interessado deve efetuar uma avaliação da aeronavegabilidade sob a supervisão da autoridade competente ou de uma pessoa autorizada pela entidade na qualidade de pessoal de avaliação da aeronavegabilidade, em conformidade com um procedimento aprovado pela autoridade competente. Se a avaliação da aeronavegabilidade sob supervisão for satisfatória, a autoridade competente deve aceitar formalmente essa pessoa na qualidade de pessoal de avaliação da aeronavegabilidade.
 
 c) A CAO assegurará que o seu pessoal responsável pela avaliação da aeronavegabilidade possa demonstrar que possui uma experiência recente e adequada em termos de aeronavegabilidade permanente.
 
@@ -230,7 +230,7 @@ ii) relativamente às aeronaves que cumpram o disposto no anexo I (parte M), apr
 
 A CAO deverá conservar e utilizar dados de manutenção aplicáveis e atualizados, especificados no ponto M.A.401 do anexo I (parte M) ou no ponto ML.A.401 do anexo V-B (parte ML), conforme aplicável, para a execução das tarefas relacionadas com a gestão da aeronavegabilidade permanente referidas no ponto CAO.A.075 do presente anexo (parte CAO). Esses dados podem ser prestados pelo proprietário, sob reserva de um contrato, tal como referido no ponto 2) da alínea h), nos pontos 1) e 3) da alínea i), do anexo I (parte M), no ponto 1) da alínea e) ou na alínea f) do ponto M.A.201; nesse caso, a CAO só necessita de conservar esses dados durante a vigência do contrato, a menos que deva conservar os dados em conformidade com a alínea b) do ponto CAO.A.090 do presente anexo (parte CAO).
 
-A CAO deve proceder a avaliações de aeronavegabilidade em conformidade com o ponto M.A.901 do anexo I (parte M) ou com o ponto ML.A.903 do anexo V-B (parte ML), conforme aplicável.
+A CAO deve realizar as avaliações de aeronavegabilidade em conformidade com o ponto M.A.903 do anexo I (parte M) ou com o ponto ML.A.903 do anexo V-B (parte ML), conforme aplicável.
 
 a) A CAO arquivará os seguintes registos:
 
@@ -242,25 +242,27 @@ i) ponto M.A.305 e, se aplicável, ponto M.A.306 do anexo I (parte M);
 
 ii) ponto ML.A.305 do Anexo V-B (parte ML);
 
-(3) se a CAO detiver a prerrogativa referida na alínea c) do ponto CAO.A.095, deverá conservar uma cópia de cada certificado de avaliação da aeronavegabilidade (CAA), emitido em conformidade com a alínea a) do ponto ML.A.901do anexo V-B (parte ML), e com a recomendação emitida ou, se for caso disso, da sua prorrogação, juntamente com todos os documentos comprovativos;
+(3) uma cópia de cada licença de voo emitida, e dos documentos conexos, em conformidade com o ponto 21.A.5, alínea c), subalínea 2, do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.7, alínea c), do anexo I-B (parte 21 — Light) do Regulamento (CE) n.º 748/2012, durante um período de cinco anos a contar da data de emissão da licença de voo;
 
-(4) se a CAO detiver a prerrogativa referida na alínea d) do ponto A.095, deverá conservar uma cópia de cada licença de voo emitida em conformidade com o ponto 21.A.729 do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+(4) uma cópia de cada certificado de avaliação da aeronavegabilidade e das recomendações emitidas, conforme aplicável, juntamente com o relatório da avaliação da aeronavegabilidade;
+
+(5) uma cópia de cada programa de avaliação e relatório de avaliação emitido em conformidade com o ponto 21.A.174, alínea d), do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea h), do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012.
 
 b) A CAO deverá conservar uma cópia dos registos descritos no ponto 1 da alínea a), bem como de quaisquer dados de manutenção conexos, durante um período de 3 anos a contar da data em que a aeronave ou o componente de aeronave a que os trabalhos dizem respeito tiver sido libertado para serviço.
 
-c) A CAO deverá conservar uma cópia dos registos referidos nos pontos 2 a 4 da alínea a) durante um período de 2 anos a contar da data em que a aeronave tiver sido permanentemente retirada de serviço.
+c) A entidade deve conservar uma cópia de todos os registos referidos na alínea a), subalíneas 4 e 5, do presente ponto durante um período de três anos após a gestão da aeronavegabilidade permanente da aeronave em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável, ter sido transferida para outra pessoa ou entidade.
 
 d) Os registos devem ser conservados de forma a estarem protegidos contra danos, alterações e roubo.
 
 e) Todos os equipamentos informáticos utilizados para apoiar os registos de manutenção devem ser armazenados num local diferente do que contém esses dados e num ambiente que assegure a sua conservação em boas condições.
 
-f) Se a gestão da aeronavegabilidade permanente de uma aeronave for transferida para outra organização ou pessoa, os registos mantidos nos termos do disposto nos pontos 2 a 4 da alínea a) devem ser transferidos para essa entidade ou essa pessoa. A partir do momento da transferência, as alíneas b) e c) passam a ser aplicáveis a essa entidade ou a essa pessoa.
+f) Sempre que a gestão da aeronavegabilidade permanente de uma aeronave seja transferida para outra organização ou pessoa, os registos mantidos nos termos da alínea a), subalíneas 2 a 5, devem ser transferidos para essa entidade ou essa pessoa. A partir do momento da transferência, a alínea c) passa a ser aplicável a essa entidade ou a essa pessoa.
 
 g) Se a CAO cessar a sua atividade, todos os registos conservados serão transferidos do seguinte modo:
 
 (1) Os registos referidos no ponto 1 da alínea a) devem ser transferidos para o último proprietário ou cliente da aeronave ou do componente de aeronave ou devem ser armazenados conforme especificado pela autoridade competente;
 
-(2) Os registos referidos nos pontos 2 a 4 da alínea a) devem ser transferidos para o proprietário da aeronave.
+(2) Os registos referidos na alínea a), subalíneas 2 a 5, devem ser transferidos para o proprietário da aeronave.
 
 A CAO goza das seguintes prerrogativas:
 
@@ -282,19 +284,29 @@ b) Gestão da aeronavegabilidade permanente
 
 (3) Assegurar a execução de determinadas tarefas relacionadas com a aeronavegabilidade permanente por parte de qualquer outra entidade contratada que conste do seu título de certificação e que esteja abrangida pelo seu sistema de qualidade.
 
-(4) Prorrogar, em conformidade com a alínea f) do ponto M.A.901 do anexo I (parte M) ou com a alínea c) do ponto ML.A.901 do anexo V-B (parte ML), um CAA que tenha sido emitido pela autoridade competente, ou por outra entidade ou pessoa, consoante o caso.
+(4) Prorrogar a validade de um certificado de avaliação da aeronavegabilidade em vigor em conformidade com o ponto M.A.902, alínea a), do anexo I (parte M) ou com o ponto ML.A.902, alínea a), do anexo V-B (parte ML), conforme aplicável, sob reserva das condições estabelecidas no ponto M.A.902, alínea b), do anexo I (parte M) ou no ponto ML.A.902, alínea b), do anexo V-B (parte ML), conforme aplicável.
 
 c) Avaliação dos requisitos de aeronavegabilidade:
 
-(1) Uma CAO que tenha o seu estabelecimento principal num dos Estados-Membros, cuja aprovação inclua as prerrogativas referidas na alínea b), pode ser certificada para efetuar avaliações da aeronavegabilidade em conformidade com o ponto M.A.901 do anexo I (parte M) ou com o ponto ML.A.903 do Anexo V-B (parte ML), conforme aplicável, e:
+(1) Uma CAO que tenha o seu estabelecimento principal num Estado-Membro, cuja aprovação inclua as prerrogativas referidas na alínea b) do presente ponto, pode ser certificada para efetuar avaliações da aeronavegabilidade em conformidade com o ponto M.A.903 do anexo I (parte M) ou com o ponto ML.A.903 do Anexo V-B (parte ML), conforme aplicável, e:
 
-i) emitir o CAA ou uma recomendação para a emissão do CAA;
+i) emitir o respetivo certificado de avaliação da aeronavegabilidade, nas condições previstas no ponto M.A.901, alínea b), subalínea 1, do anexo I (parte M) ou no ponto ML.A.901, alínea b), do anexo V-B (parte ML), conforme aplicável;
 
-ii) prorrogar a validade de um CAA existente.
+ii) emitir uma recomendação para a emissão de um certificado de avaliação da aeronavegabilidade dirigida à autoridade competente do Estado-Membro de registo, nas condições previstas no ponto M.A.901, alínea b), subalínea 2, do anexo I (parte M).
 
 (2) Uma CAO, cujo local de estabelecimento principal se situe num dos Estados-Membros, cuja certificação inclua as prerrogativas referidas na alínea a), pode ser autorizada a realizar avaliações da aeronavegabilidade em conformidade com o disposto no ponto ML.A.903 do anexo V-B (parte ML), e a emitir o CAA correspondente.
 
+(3) Qualquer CAO que beneficie das prerrogativas referidas na subalínea 1 ou 2 pode, para as aeronaves relativamente às quais a entidade tenha sido autorizada a realizar a avaliação da aeronavegabilidade, e sob reserva do procedimento de certificação adequado do CAE referido no ponto CAO.A.025, ser autorizada a:
+
+i) desenvolver um programa de avaliação em conformidade com o ponto 21.A.174, alínea d), subalínea 3, do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea h), subalínea 3, do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012;
+
+ii) realizar as atividades de investigação previstas no programa de avaliação e emitir o relatório de avaliação em conformidade com o ponto 21.A.174, alínea d), subalínea 4, do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea h), subalínea 4, do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012.
+
 d) Licença de voo
+
+i) sejam cumpridas as condições referidas no ponto M.A.902, alínea b), subalínea 1, e no ponto M.A.902, alínea b), subalínea 2, do anexo I (parte M);
+
+ii) a aeronavegabilidade permanente da aeronave seja gerida pela CAO que emite a licença de voo.
 
 e) A CAO pode ser certificada para uma ou mais prerrogativas.
 
@@ -351,3 +363,33 @@ a) Uma constatação de nível 1 corresponde a um incumprimento grave do prescri
 b) Uma constatação de nível 2 corresponde a um incumprimento do prescrito na parte CAO que possa reduzir o nível de segurança e, eventualmente, pôr em risco a segurança de voo.
 
 c) Após ter recebido a notificação de uma constatação em conformidade com o ponto CAO.B.060, a CAO adota um plano de medidas corretivas e demonstra, a contento da autoridade competente, que tomou as medidas corretivas necessárias para resolver a constatação no prazo fixado por essa autoridade.
+
+a) A entidade deve estabelecer e manter um sistema de comunicação de ocorrências, incluindo a comunicação obrigatória e voluntária. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução.
+
+b) A entidade deve comunicar à sua autoridade competente e à entidade responsável pelo projeto da aeronave ou componente de aeronave qualquer ocorrência ou estado de segurança de uma aeronave ou componente identificado pela entidade que coloque em perigo ou, se não for corrigido, possa colocar em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa e, em especial, quaisquer acidentes ou incidentes graves.
+
+c) A entidade deve também comunicar qualquer ocorrência ou situação que afete uma aeronave ou componente de aeronave, conforme aplicável:
+
+1) Ao proprietário ou operador da aeronave em causa, se essa ocorrência ou situação tiver sido detetada durante a gestão da aeronavegabilidade permanente em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável;
+
+2) À pessoa ou entidade responsável pela aeronavegabilidade permanente da aeronave em causa, em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável, quando essa ocorrência ou situação tiver sido detetada durante a execução das atividades inerentes à aeronavegabilidade permanente solicitadas por essa pessoa ou entidade.
+
+3) À pessoa ou entidade que solicitou a manutenção do componente, se diferente da pessoa ou entidade referida na subalínea 2, quando essa ocorrência ou situação tiver sido detetada durante a manutenção do componente.
+
+d) Para as organizações que não têm o seu estabelecimento principal num Estado-Membro:
+
+1) O relatório inicial com caráter obrigatório deve:
+
+i) salvaguardar adequadamente a confidencialidade da identidade do autor da comunicação e das pessoas mencionadas no relatório;
+
+ii) ser elaborado tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a entidade ter tomado conhecimento da ocorrência, salvo circunstâncias excecionais que o impeçam;
+
+iii) ser elaborado no formato e nos moldes estabelecidos pela autoridade competente;
+
+iv) conter todas as informações pertinentes sobre a situação conhecida da organização;
+
+2) Se for caso disso, deve ser elaborado um relatório de acompanhamento que forneça informações pormenorizadas sobre as ações que a organização pretende tomar para evitar ocorrências semelhantes no futuro, assim que essas ações forem identificadas. Esses relatórios de acompanhamento devem:
+
+i) ser transmitidos às entidades referidas nas alíneas b) e c) às quais foi enviado o relatório inicial;
+
+ii) ser elaborados no formato e nos moldes estabelecidos pela autoridade competente.

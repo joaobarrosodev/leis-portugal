@@ -22,7 +22,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção são res
 
 d) O piloto-comandante — ou, no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o operador — é responsável pela devida execução da inspeção antes do voo. Esta inspeção tem de ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^8^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0008)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
+e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^8^](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0008)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
 
 1) Assegurar que não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -44,7 +44,7 @@ e-A) Em derrogação da alínea e), ponto 2, pelo menos dois operadores que faç
 
 e-B) Em derrogação da alínea e), ponto 2, se a denúncia ou a revogação de um certificado de operador aéreo resultar numa situação em que uma transportadora aérea certificada em conformidade com o Regulamento (CE) n.º 1008/2008, transportadora aérea essa que faz parte de um grupo empresarial de transportadoras aéreas, deixou de cumprir o disposto no ponto M.A.201, alínea e-A), essa transportadora aérea certificada deverá definir e aplicar um plano de ação que satisfaça a autoridade competente para dar cumprimento ao disposto no ponto M.A.201, alínea e), ponto 2, o mais rapidamente possível.
 
-f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^9^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0009)), o operador deve assegurar que:
+f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^9^](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0009)), o operador deve assegurar que:
 
 1) Não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -80,19 +80,25 @@ j) O proprietário/operador deve velar por que todas as pessoas autorizadas pela
 
 k) Caso uma aeronave que figura num certificado de operador aéreo seja utilizada para as operações não comerciais ou para as operações especializadas a que se refere a subsecção ORO.GEN.310 do anexo III ou a subsecção NCO.GEN.104 do anexo VII do Regulamento (UE) n.º 965/2012, o operador deve assegurar que as tarefas associadas à aeronavegabilidade permanente sejam executadas pela CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou a subparte G do presente anexo (parte M) ou pela entidade de aeronavegabilidade combinada («CAO») certificada em conformidade com o anexo V-D (parte CAO), consoante o caso, do titular do certificado de operador aéreo.
 
-a) Sem prejuízo dos requisitos de comunicação de informações estabelecidos no anexo II (parte 145) e no anexo V-C (parte CAMO), todas as pessoas ou entidades responsáveis nos termos do ponto M.A.201 devem notificar situação que tenha sido detetada numa aeronave ou componente de aeronave e que comprometa a segurança do voo:
+a) As pessoas identificadas abaixo devem notificar qualquer incidente ou situação de segurança que tenha sido detetado numa aeronave ou componente de aeronave que comprometa a segurança ou, se não for corrigido ou resolvido, possa comprometer a segurança de uma aeronave, os seus ocupantes ou qualquer outra pessoa:
 
-1. à autoridade competente designada pelo Estado de registo da aeronave e, se for diferente do Estado-Membro de registo, à autoridade competente designada pelo Estado-Membro do operador;
+1) o proprietário que realiza, ele próprio, as tarefas inerentes à aeronavegabilidade permanente em conformidade com o ponto M.A.201, alínea i), subalíneas 2) e 3);
 
-2. à entidade responsável pelo projeto de tipo ou projeto de tipo suplementar.
+2) o pessoal de certificação independente referido no ponto M.A.801, alínea b), subalínea 1;
 
-b) As notificações referidas na alínea a) devem ser efetuadas de acordo com o procedimento estabelecido pela autoridade competente referida na alínea a) e incluir todas as informações relevantes sobre a situação identificada pela pessoa ou entidade que procede a essas notificações.
+3) o piloto-proprietário referido no ponto M.A.801, alínea b), subalínea 2.
 
-c) No caso de a manutenção ou a avaliação da aeronavegabilidade da aeronave ser efetuada com base num contrato escrito, a pessoa ou a organização responsável por essas atividades deve igualmente comunicar ao proprietário e ao operador da aeronave e, se for diferente, à CAMO ou à CAO em causa, a situação a que se refere a alínea a).
+b) As notificações a que se refere a alínea a) devem:
 
-d) A pessoa ou entidade deve apresentar as notificações referidas na alíneas a) e c) logo que possível, mas sempre dentro do prazo de 72 horas após a pessoa ou entidade ter detetado as situações a que a notificação diz respeito, salvo em circunstâncias excecionais que assim o impeçam.
+1) ser apresentadas à autoridade competente do Estado-Membro de registo da aeronave e à entidade responsável pelo projeto da aeronave ou componente de aeronave;
 
-e) Assim que essas atividades forem identificadas, a organização responsável deve apresentar um relatório de acompanhamento, que deverá incluir informações pormenorizadas sobre as medidas que tenciona adotar para prevenir futuras ocorrências similares. O relatório de acompanhamento deve ser apresentado na forma e do modo estabelecidos pela autoridade competente.
+2) ser apresentadas tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a tomada de conhecimento da ocorrência ou da situação, salvo circunstâncias excecionais que o impeçam;
+
+3) ser apresentadas na forma e segundo o procedimento estabelecidos pela autoridade competente do Estado-Membro de registo da aeronave;
+
+4) conter todas as informações pertinentes sobre a ocorrência ou condição identificada pela pessoa que procede à notificação.
+
+c) Além dos requisitos estabelecidos nas alíneas a) e b), a pessoa responsável pela manutenção da aeronave deve também notificar qualquer ocorrência ou situação que afete a aeronave à pessoa ou entidade responsável, em conformidade com o ponto M.A.201, pela aeronavegabilidade permanente da aeronave.
 
 A aeronavegabilidade permanente da aeronave e o bom funcionamento do equipamento operacional e de emergência devem ser assegurados mediante:
 
@@ -770,158 +776,162 @@ c) O âmbito das operações de manutenção limitada por pilotos-proprietários
 
 d) O CRS deve ser inscrito no sistema de registos de aeronavegabilidade permanente da aeronave e conter os dados básicos referentes à manutenção executada, os dados de manutenção utilizados, a data da sua conclusão, assim como a identificação, a assinatura e o número de licença do piloto-proprietário que emitiu o referido certificado.
 
-A fim de assegurar a validade do certificado de aeronavegabilidade, as aeronaves e os respetivos registos de aeronavegabilidade permanente devem ser periodicamente sujeitos a uma avaliação da aeronavegabilidade.
+a) A fim de assegurar a validade do certificado de aeronavegabilidade, as aeronaves devem ser periodicamente sujeitas a uma avaliação da aeronavegabilidade, em conformidade com o ponto M.A.903.
 
-a) Após avaliação satisfatória da aeronavegabilidade de uma aeronave, deve ser emitido um certificado de avaliação da aeronavegabilidade, em conformidade com o apêndice III do presente anexo (Formulários 15a ou 15b da AESA). O certificado de avaliação da aeronavegabilidade é válido por 1 ano.
+b) A realização satisfatória de uma avaliação da aeronavegabilidade deve conduzir:
 
-b) Uma aeronave num ambiente controlado é uma aeronave em relação à qual, nos 12 meses precedentes:
+1) a um certificado de avaliação da aeronavegabilidade (CAA), emitido em conformidade com o apêndice III (Formulário 15b da AESA), se estiverem preenchidas as seguintes condições:
 
-1. a aeronavegabilidade contínua foi gerida por uma única CAMO ou CAO;
+i) a aeronavegabilidade permanente da aeronave foi continuamente gerida em conformidade com o ponto M.A.201 do presente anexo ou com o ponto ML.A.201 do anexo V-B, conforme aplicável, desde a emissão do CAA anteriormente em vigor,
 
-2. a manutenção foi assegurada por uma entidade de manutenção certificada em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO), incluindo os casos em que as operações de manutenção referidas no ponto M.A.803, alínea b), são efetuadas e libertadas para serviço em conformidade com o ponto M.A.801, alínea b), pontos 1 ou 2, do presente anexo.
+ii) a aeronave foi objeto de manutenção em conformidade com o presente regulamento, desde a emissão do CAA anteriormente em vigor,
 
-c) [**►M8**](http://publications.europa.eu/resource/celex/32020R0270) No caso das aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 e das aeronaves com MTOM superior a 2 730 kg que se encontrem num ambiente controlado, a entidade de gestão da aeronavegabilidade permanente da aeronave referida na alínea b), ponto 1), pode, em conformidade com o ponto CAMO.A.125 do anexo V-C, alínea e), ou com o ponto M.A.711, alínea b), do presente anexo ou o ponto CAO.A.095, alínea c), ponto 1), do Anexo V-D, conforme aplicável, e mediante cumprimento do disposto na alínea j):**◄**
+iii) o certificado de aeronavegabilidade foi emitido em conformidade com o Regulamento (UE) n.º 748/2012 e não foi objeto de revogação ou de renúncia aquando da avaliação;
 
-1. emitir um certificado de avaliação da aeronavegabilidade, em conformidade com o ponto M.A.901;
+2) a uma recomendação para a emissão de um CAA dirigida à autoridade competente, se as condições previstas estabelecidas na subalínea 1) não estiverem preenchidas.
 
-2. prorrogar, no máximo, duas vezes, a validade do certificado de avaliação da aeronavegabilidade que emitiu, por um período de um ano de cada vez, no caso de a aeronave em causa ter permanecido num ambiente controlado.
+c) Uma entidade certificada para realizar avaliações da aeronavegabilidade em conformidade com o ponto CAMO.A.125, alínea e), do anexo V-C (parte CAMO) ou com o ponto CAO.A.095, alínea c), subalínea 1, do anexo V-D (parte CAO) pode realizar uma avaliação da aeronavegabilidade de uma aeronave incluída no seu âmbito de trabalho.
 
-d) O certificado de avaliação da aeronavegabilidade deve ser emitido pela autoridade competente após uma avaliação satisfatória com base numa recomendação formulada por uma CAMO ou CAO, enviada juntamente com o pedido do proprietário ou operador para todas as aeronaves utilizadas pelas transportadoras aéreas certificadas em conformidade com o Regulamento (CE) n.º 1008/2008, bem como para as aeronaves com uma MTOM superior a 2 730 kg que satisfaçam as seguintes condições alternativas:
+d) Quando a avaliação da aeronavegabilidade for efetuada pela entidade especificada na alínea c), o CAA ou a recomendação devem ser assinados pelo pessoal de avaliação da aeronavegabilidade que efetuou a avaliação da aeronavegabilidade.
 
-1. que não se encontrem num ambiente controlado;
+e) A pessoa ou entidade responsável pela aeronavegabilidade permanente da aeronave em conformidade com o ponto M.A.201 deve, mediante pedido e sempre que necessário para o efeito, assegurar que a entidade ou a autoridade competente que efetua a avaliação da aeronavegabilidade ou a avaliação de uma recomendação para um CAA:
 
-2. cuja aeronavegabilidade permanente seja gerida por uma entidade não detentora da prerrogativa de efetuar avaliações da aeronavegabilidade.
+1) possui a documentação e os registos da aeronave exigidos;
 
-e) No caso das aeronaves com MTOM igual ou inferior a 2 730 kg não utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, uma CAMO ou uma CAO da escolha do proprietário ou operador pode, em conformidade com o ponto CAMO.A.125, alínea e), do anexo V-C, com o ponto M.A.711, alínea b), do presente anexo, ou com o ponto CAO.A.095, alínea c), do anexo V-D, conforme aplicável, e sob reserva do disposto na alínea j):
+2) dispõe de instalações adequadas, no local apropriado, para o seu pessoal;
 
-1. emitir o certificado de avaliação da aeronavegabilidade, em conformidade com o ponto M.A.901;
+3) tem acesso à aeronave;
 
-2. prorrogar, no máximo, duas vezes, a validade do certificado de avaliação da aeronavegabilidade que emitiu, por um período de um ano de cada vez, se a aeronave tiver permanecido num ambiente controlado sob a sua gestão.
+4) dispõe, quando necessário, da assistência do pessoal de certificação adequado.
 
-f) Em derrogação ao disposto no ponto M.A.901, alínea c), ponto 2, e alínea e), ponto 2, no que diz respeito às aeronaves que se encontram num ambiente controlado, a entidade a que se refere a alínea b), ponto 1, responsável pela gestão da aeronavegabilidade permanente da aeronave, pode, mediante cumprimento do disposto na alínea j), renovar por duas vezes, por um período de um ano de cada vez, a validade de um certificado de avaliação da aeronavegabilidade emitido pela autoridade competente ou por outra CAMO ou CAO.
+f) Em derrogação do disposto no ponto M.A.902, alínea a), a avaliação da aeronavegabilidade pode ser efetuada 90 dias ou menos antes da data de caducidade do CAA, sem perda da continuidade do padrão de avaliação da aeronavegabilidade.
 
-g) Sempre que as circunstâncias revelarem a existência de potenciais riscos para a segurança da aviação, deve ser a própria autoridade competente a proceder à avaliação da aeronavegabilidade e a emitir o respetivo certificado.
+g) A avaliação da aeronavegabilidade não pode ser subcontratada.
 
-h) Sem prejuízo do disposto na alínea g), a autoridade competente pode assumir a responsabilidade pela avaliação da aeronavegabilidade e emitir o correspondente certificado de avaliação da aeronavegabilidade nos seguintes casos:
+h) Não pode ser emitido um CAA, se existirem provas ou indícios de que a aeronave não está em condições de aeronavegabilidade.
 
-1. se a aeronavegabilidade permanente da aeronave for gerida por uma CAMO ou CAO localizada num país terceiro;
+i) Deve ser enviada ao Estado-Membro de registo da aeronave uma cópia de todos os CAA emitidos ou prorrogados relativos à aeronave em causa, num prazo de 10 dias a contar da data de emissão ou prorrogação.
 
-2. outras aeronaves com MTOM igual ou inferior a 2 730 kg, quando tal seja solicitado pelo respetivo proprietário.
+j) Sem prejuízo do disposto no ponto M.B.901, alínea b), para as aeronaves com uma MTOM igual ou inferior a 2 730 kg, a autoridade competente pode efetuar a avaliação da aeronavegabilidade e emitir ela própria um CAA, a pedido do proprietário.
 
-i) Quando for a própria autoridade competente a emitir o certificado de avaliação da aeronavegabilidade em conformidade com as alíneas g) ou h), ou após a avaliação da recomendação em conformidade com o ponto M.B.901, o proprietário ou o operador da aeronave deve, se necessário para esse efeito, providenciar à autoridade competente:
+k) Em caso de renúncia ou revogação, o certificado deve ser devolvido à autoridade competente do Estado-Membro de registo, quando tal seja solicitado pela respetiva autoridade.
 
-1. a documentação exigida pela autoridade competente;
+a) Um CAA é válido por um ano e a sua validade pode ser prorrogada por um período de um ano, podendo ser, no máximo, prorrogada duas vezes consecutivas. A prorrogação da validade do CAA tem início:
 
-2. instalações adequadas, no local apropriado, para o seu pessoal;
+1) na data de caducidade anterior, se:
 
-3. o apoio de pessoal de certificação.
+i) a prorrogação for efetuada no prazo de 30 dias antes da data de caducidade do CAA,
 
-j) O certificado de avaliação da aeronavegabilidade não pode ser emitido ou ter o seu prazo de validade renovado se existirem provas ou razões para considerar que a aeronave não cumpre os requisitos de aeronavegabilidade.
+ii) a prorrogação for efetuada após a data de caducidade do CAA;
 
-k) A avaliação da aeronavegabilidade da aeronave deve incluir uma análise completa e documentada dos registos da aeronave, estabelecendo que os seguintes requisitos foram cumpridos:
+2) na data em que a prorrogação é efetuada, se for efetuada mais de 30 dias antes da data de caducidade do CAA.
 
-1. as horas de voo e os respetivos ciclos de voo da célula, do motor e das hélices foram registados de forma adequada;
+b) O CAA só pode ser prorrogado pela entidade gestora da aeronavegabilidade permanente da aeronave, sob reserva das seguintes condições:
 
-2. o manual de voo é aplicável à versão da aeronave e reflete a última revisão;
+1) a aeronavegabilidade permanente da aeronave foi continuamente gerida por essa entidade, desde a emissão do CAA;
 
-3. toda a manutenção prevista para a aeronave de acordo com o PMA foi executada;
+2) a aeronave foi, desde a emissão do CAA, objeto de manutenção realizada por uma entidade de manutenção certificada em conformidade com o anexo II (parte 145) ou com o anexo V-D (parte CAO), conforme aplicável;
 
-4. todos os defeitos identificados foram corrigidos ou, caso aplicável, a sua resolução foi adiada de forma controlada em conformidade com o ponto M.A.403;
+3) a entidade que gere a aeronavegabilidade permanente da aeronave não tem provas ou motivos para crer que a aeronave não está em condições de aeronavegabilidade.
 
-5. todas as DA aplicáveis foram aplicadas e registadas de forma adequada;
+c) Os CAA perdem a validade se:
 
-6. todas as modificações e reparações efetuadas na aeronave foram registadas e estão em conformidade com o ponto M.A.304;
+1) caducarem ou forem suspensos, devolvidos ou revogados;
 
-7. os componentes com vida útil limitada ou sujeitos a controlo do tempo instalados na aeronave encontram-se devidamente identificados e registados, e não excederam a sua limitação;
+2) o certificado de aeronavegabilidade for suspenso, devolvido ou revogado.
 
-8. os trabalhos de manutenção foram dados como concluídos em conformidade com o presente anexo;
+d) Nenhuma aeronave pode voar se o CAA não for válido ou se a aeronavegabilidade permanente da aeronave ou qualquer componente da aeronavegabilidade permanente não cumprir os requisitos aplicáveis do presente anexo.
 
-9. a atual declaração de massa e centragem corresponde à versão atual da aeronave e é válida;
+a) A avaliação da aeronavegabilidade é um processo que abrange todas as tarefas e atividades destinadas à avaliação do estado de aeronavegabilidade de uma aeronave, que tem por base uma análise documentada dos registos conexos de aeronavegabilidade permanente da aeronave e uma inspeção física.
 
-10. a aeronave satisfaz os requisitos da última revisão efetuada ao seu projeto de tipo aprovado pela Agência;
+b) Através da análise documentada, o pessoal de avaliação da aeronavegabilidade deve garantir que:
 
-11. se exigido, a aeronave é titular de um certificado de ruído correspondente à versão atualizada da aeronave em conformidade com a subparte I do anexo I (parte 21) ou, se aplicável, a subparte I da secção A do anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012.
+1) A vida útil total acumulada no parâmetro aplicável da aeronave, do(s) motor(es), da(s) hélice(s), dos componentes com vida útil limitada e dos componentes sujeitos a controlo do tempo foi devidamente registada;
 
-l) A avaliação da aeronavegabilidade da aeronave deve incluir uma inspeção física da aeronave. Para efeitos de realização dessa inspeção, os membros do pessoal de avaliação da aeronavegabilidade não devidamente qualificados em conformidade com o anexo III (parte 66) devem ser assistidos por pessoal qualificado.
+2) O manual de voo é aplicável à versão da aeronave e está atualizado;
 
-m) Através dessa inspeção, o pessoal de avaliação da aeronavegabilidade deve confirmar se:
+3) Toda a manutenção prevista para a aeronave de acordo com o PMA, tal como especificado no ponto M.A.302, foi executada;
 
-1. todas as marcações e letreiros se encontram devidamente instalados;
+4) Os defeitos identificados foram corrigidos ou, quando aplicável, a sua retificação foi adiada em conformidade com o ponto M.A.403;
 
-2. a aeronave cumpre os requisitos do seu manual de voo aprovado;
+5) As diretivas de aeronavegabilidade aplicáveis e as medidas impostas pela autoridade competente foram aplicadas e devidamente introduzidas no sistema de registos de aeronavegabilidade permanente da aeronave;
 
-3. a versão da aeronave está em conformidade com a documentação aprovada;
+6) As modificações e reparações efetuadas na aeronave foram introduzidas no sistema de registo de aeronavegabilidade permanente da aeronave e estão em conformidade com o ponto M.A.304;
 
-4. não foi detetado qualquer defeito que não tenha sido corrigido, em conformidade com o ponto M.A.403;
+7) Os componentes com vida útil limitada ou sujeitos a controlo do tempo instalados na aeronave encontram-se devidamente identificados e introduzidos no sistema de registo de aeronavegabilidade permanente da aeronave, e não excedem a sua limitação;
 
-5. não existem incoerências entre a aeronave e a revisão documentada dos registos referidos na alínea k).
+8) Se aplicável, a declaração de massa e centragem atualizada corresponde à versão atual da aeronave e é válida;
 
-n) Em derrogação do disposto na alínea a), a avaliação da aeronavegabilidade pode ser antecipada por um período máximo de 90 dias sem prejuízo da continuidade do procedimento de avaliação, por forma a permitir que a inspeção possa ocorrer durante uma verificação da manutenção.
+9) A aeronave está em conformidade com o projeto de tipo aplicável;
 
-o) O certificado de avaliação da aeronavegabilidade (Formulário 15b da AESA) ou a recomendação de emissão do certificado de avaliação da aeronavegabilidade (Formulário 15a da AESA) a que se refere o apêndice III do presente anexo só pode ser emitido:
+10) Se emitido, a aeronave é titular de um certificado de aeronavegabilidade válido em conformidade com a secção A, subparte H, do anexo I (parte 21) ou, conforme aplicável, com a secção A, subparte H, do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012;
 
-1. por pessoal de avaliação da aeronavegabilidade autorizado em nome da entidade certificada;
+11) Se emitido, a aeronave é titular de um certificado de ruído válido correspondente à versão atualizada da aeronave em conformidade com a secção A, subparte I, do anexo I (parte 21) ou, conforme aplicável, com a secção A, subparte I, da secção A do anexo I-B (parte 21 — Light), do Regulamento (UE) n.º 748/2012;
 
-2. se a avaliação da aeronavegabilidade tiver sido concluída.
+12) a manutenção foi certificada em conformidade com uma das seguintes condições:
 
-p) Deve ser enviada ao Estado-Membro de registo de uma aeronave uma cópia de todos os certificados de avaliação da aeronavegabilidade emitidos ou alargados à aeronave visada, num prazo de 10 dias.
+i) cumprimento dos requisitos aplicáveis previstos no presente regulamento, durante o período em que a aeronave é abrangida pelo âmbito de aplicação do presente regulamento,
 
-q) As tarefas relativas à avaliação da aeronavegabilidade não podem ser subcontratadas.
+ii) cumprimento dos requisitos de aeronavegabilidade pertinentes do Estado responsável pela supervisão da aeronave, durante o período em que a aeronave não foi abrangida pelo âmbito de aplicação do presente regulamento.
 
-r) Se o resultado da avaliação da aeronavegabilidade for inconclusivo, a entidade que a ela procedeu deve notificar a autoridade competente o mais rapidamente possível e, em qualquer caso, no prazo de 72 horas a contar do momento em que a organização identificar a razão pela qual a avaliação da aeronavegabilidade é inconclusiva.
+c) Através da inspeção da aeronave, o pessoal de avaliação da aeronavegabilidade deve garantir que:
 
-s) O certificado de avaliação da aeronavegabilidade não deve ser emitido até que todas as constatações tenham sido encerradas.
+1) As marcações e tabuletas exigidas estão devidamente instaladas e cumprem os requisitos estabelecidos no ponto 21.A.175 do anexo I (parte 21) ou, conforme aplicável, no ponto 21L.A.144, alínea a), do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012;
 
-a) Os certificados de avaliação da aeronavegabilidade devem ser invalidados se:
+2) A aeronave cumpre os requisitos do seu manual de voo aprovado;
 
-1. forem suspensos ou revogados; ou
+3) A versão da aeronave está em conformidade com a documentação;
 
-2. o certificado de aeronavegabilidade estiver suspenso ou revogado; ou
+4) Não foi detetado qualquer defeito que não tenha sido corrigido, em conformidade com o ponto M.A.403;
 
-3. a aeronave não constar do registo de aeronaves de um Estado-Membro; ou
+5) Não existe qualquer incoerência entre a aeronave e a análise documentada dos registos referida na alínea b).
 
-4. estiver suspenso ou revogado o certificado-tipo ao abrigo do qual foi emitido o certificado de aeronavegabilidade.
+d) No que respeita à inspeção, o pessoal de avaliação da aeronavegabilidade não qualificado como pessoal certificado para a aeronave específica objeto da avaliação da aeronavegabilidade deve ser assistido por pessoal qualificado.
 
-b) Nenhuma aeronave pode voar se o respetivo certificado de aeronavegabilidade for inválido ou se:
+e) A avaliação da aeronavegabilidade deve ser planeada e efetuada de modo que o período decorrido entre a análise dos registos de aeronavegabilidade permanente da aeronave e a respetiva verificação durante a inspeção seja o mais curto possível.
 
-1. a sua aeronavegabilidade permanente ou qualquer componente nela instalado na aeronave não cumprirem os requisitos da presente parte; ou
+f) Se, por qualquer motivo, a avaliação da aeronavegabilidade não puder ser concluída, a entidade que efetua a avaliação da aeronavegabilidade deve informar a autoridade competente do Estado-Membro de registo o mais rapidamente possível.
 
-2. deixar de estar em conformidade com o projeto de tipo aprovado pela Agência; ou
+g) O CAA e a recomendação não podem ser emitidos até que todas as medidas destinadas a eliminar a não conformidade detetada tenham sido aplicadas.
 
-3. tiver sido operada fora das limitações expressas no manual de voo aprovado ou no certificado de aeronavegabilidade, sem que tenha sido tomada uma medida apropriada; ou
+h) Os pormenores e os resultados da avaliação da aeronavegabilidade devem ser registados num relatório de avaliação da aeronavegabilidade.
 
-4. tiver estado envolvida num acidente ou incidente que afetou a sua aeronavegabilidade, sem que tenha sido tomada uma medida apropriada para restaurar a aeronavegabilidade; ou
+a) O pessoal de avaliação da aeronavegabilidade que atua em nome da autoridade competente é considerado qualificado em conformidade com o ponto M.B.901, alínea c).
 
-5. tiver sido sujeita a uma modificação ou reparação não conformes com o ponto M.A.304.
+b) O pessoal de avaliação da aeronavegabilidade que atue em nome de uma entidade referida no anexo V-C (parte CAMO) ou no anexo V-D (parte CAO) deve estar qualificado em conformidade com o anexo V-C (parte CAMO) ou com o anexo V-D (parte CAO), respetivamente.
 
-c) Em caso de renúncia ou revogação, o título de certificação deve ser devolvido à autoridade competente.
+a) Sempre que transferir no território da União uma matrícula de uma aeronave que, no momento do requerimento, possua um certificado de aeronavegabilidade emitido em conformidade com o Regulamento (UE) n.º 748/2012, o requerente deve:
 
-a) Sempre que transferir uma matrícula de uma aeronave dentro da UE, o requerente deve:
+1) Primeiramente, comunicar à autoridade competente do Estado-Membro de registo em que a aeronave está matriculada o nome do Estado-Membro em que a aeronave será matriculada;
 
-(1) comunicar ao antigo Estado-Membro de matrícula o nome do Estado-Membro em que a aeronave será matriculada; e
+2) De seguida, requerer à autoridade competente do novo Estado-Membro de registo a emissão de um novo certificado de aeronavegabilidade, nos termos do ponto 21.A.174, alínea b), subalínea 3, subalínea i), do anexo I (parte 21) ou, conforme aplicável, do ponto 21L.A.143, alínea e), do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012.
 
-(2) apresentar um requerimento ao novo Estado-Membro para a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) ou, se aplicável, no anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012.
+b) No momento da apresentação do requerimento ao novo Estado-Membro de registo:
 
-b) Não obstante o disposto no ponto M.A.902, alínea a)3, o anterior certificado de avaliação da aeronavegabilidade deve permanecer válido até à sua data de caducidade.
+1) Se o CAA for válido, deve:
 
-a) Sempre que importar uma aeronave de um país terceiro, ou de um sistema regulamentar em que não seja aplicável o Regulamento (UE) 2018/1139, para um Estado-Membro de registo, o requerente deve:
+i) permanecer válido até à sua data de caducidade, exceto se estiverem preenchidas as condições estabelecidas no ponto M.A.902, alínea c),
 
-1. Solicitar à autoridade competente do Estado-Membro de registo a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) ou no anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012;
+ii) ser alterado de modo a introduzir a nova nacionalidade e o número de matrícula pela autoridade competente do novo Estado-Membro de registo;
 
-2. para as aeronaves que não sejam novas, mandar efetuar uma avaliação da aeronavegabilidade, em conformidade com o ponto M.A.901;
+2) Se o CAA não for válido ou se deixar de ser válido durante o processo de transferência, o requerente deve tomar uma das seguintes medidas:
 
-3. mandar efetuar a manutenção necessária para dar cumprimento ao PMA, aprovado em conformidade com o ponto M.A.302.
+i) assegurar que a validade do CAA é restabelecida,
 
-b) A entidade que procede à avaliação da aeronavegabilidade permanente, sempre que considerar a conformidade da aeronave com os requisitos aplicáveis, enviará à autoridade competente do Estado-Membro de registo uma recomendação documentada para a emissão de um certificado de avaliação da aeronavegabilidade.
+ii) assegurar a obtenção de um novo CAA em conformidade com o ponto M.A.901.
 
-c) O proprietário da aeronave deve facultar à autoridade competente do Estado-Membro de registo o acesso à aeronave para inspeção.
+a) Ao requerer um certificado de aeronavegabilidade para aeronaves que não possuam um certificado de aeronavegabilidade emitido em conformidade com o Regulamento (UE) n.º 748/2012 à data do pedido, o requerente deve:
 
-d) A autoridade competente do Estado-Membro de registo só deve emitir um certificado de aeronavegabilidade quando considerar que a aeronave obedece às disposições do anexo I (parte 21) ou, se aplicável, do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012.
+1) Solicitar à autoridade competente do Estado-Membro de registo a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) ou, conforme aplicável, no anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012;
 
-e) A autoridade competente do Estado-Membro deve igualmente emitir um certificado de avaliação da aeronavegabilidade, que deve ser será válido por um ano, salvo se alegar razões de segurança para limitar a sua validade.
+2) Para as aeronaves que não sejam novas, mandar efetuar uma avaliação satisfatória da aeronavegabilidade, em conformidade com o ponto M.A.903;
 
-a) Uma constatação de nível 1 corresponde a uma a uma não-conformidade significativa com os requisitos estabelecidos no presente anexo, que reduz o nível de segurança e compromete seriamente a segurança de voo.
+3) Mandar efetuar todas as operações de manutenção necessárias para cumprir o PMA aprovado em conformidade com o ponto M.A.302;
 
-b) Uma constatação de nível 2 corresponde a uma não-conformidade com os requisitos estabelecidos no presente anexo que pode reduzir o nível de segurança e, eventualmente, comprometer a segurança de voo.
+4) Se o certificado de aeronavegabilidade anterior tiver sido emitido em conformidade com o Regulamento (UE) n.º 748/2012, mas tiver sido revogado ou devolvido, notificar à autoridade competente que o emitiu, se esta for diferente, o nome do Estado-Membro em que a aeronave será matriculada.
 
-c) Após receção da notificação de constatações segundo o ponto M.B.903, a pessoa ou entidade responsável referida no ponto M.A.201 deve definir um plano de medidas corretivas e fazer a demonstração destas perante a autoridade competente num prazo acordado pela referida autoridade, incluindo uma medida corretiva adequada com vista a evitar a recorrência de constatações e a sua causa principal.
+b) A recomendação para a emissão de um CAA deve ser enviada pelo requerente à autoridade competente do Estado-Membro de registo, tal como especificado no ponto 21.A.174, alínea b), subalínea 3, subalínea ii), do anexo I (parte 21) ou, conforme aplicável, no ponto 21L.A.143, alínea f), do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012, salvo se a avaliação da aeronavegabilidade for efetuada pela autoridade competente em conformidade com o ponto M.A.901, alínea j), do presente anexo.
+
+c) Caso seja exigido um programa de avaliação em conformidade com o ponto 21.A.174, alínea b), subalínea 3, subalínea ii), subalínea G), subalínea b), ou o ponto 21.A.174, alínea d), do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea f), subalínea 6, subalínea b), ou o ponto 21L.A.143, alínea h), do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012, o relatório de avaliação a que se refere o ponto 21.A.174, alínea d), subalínea 4, do anexo I (parte 21) ou o ponto 21L.A.143, alínea h), subalínea 4, do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012 deve ser tido em conta pela entidade ou autoridade competente que efetua a avaliação da aeronavegabilidade. O relatório de avaliação deve ser apresentado juntamente com a recomendação referida na alínea b) do presente ponto, salvo se a avaliação da aeronavegabilidade for efetuada pela autoridade competente em conformidade com o ponto M.A.901, alínea j), do presente anexo.
+
+Após receção da notificação de constatações segundo o ponto M.B.907, a pessoa ou entidade responsável pela aeronavegabilidade permanente da aeronave a que se refere o ponto M.A.201 deve definir um plano de medidas corretivas que inclua correções e medidas corretivas e demonstrar perante a autoridade competente no prazo acordado a aplicação das correções.

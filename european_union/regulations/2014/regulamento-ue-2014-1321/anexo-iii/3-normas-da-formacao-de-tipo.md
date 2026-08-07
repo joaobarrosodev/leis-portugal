@@ -14,23 +14,23 @@ c) Duração:
 
 | Categoria | Horas |
 | --- | --- |
-| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) com massa máxima à descolagem superior a 30 000 kg |  |
+| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0015) com massa máxima à descolagem superior a 30 000 kg |  |
 | B1.1 | 150 |
 | B1.2 | 120 |
 | B2 | 100 |
 | C | 30 |
-| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) com massa máxima à descolagem igual ou inferior a 30 000 kg e superior a 5 700 kg |  |
+| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0015) com massa máxima à descolagem igual ou inferior a 30 000 kg e superior a 5 700 kg |  |
 | B1.1 | 120 |
 | B1.2 | 100 |
 | B2 | 100 |
 | C | 25 |
-| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) com massa máxima à descolagem igual ou inferior a 5 700 kg [(^*2^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0016) |  |
+| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0015) com massa máxima à descolagem igual ou inferior a 5 700 kg [(^*2^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0016) |  |
 | B1.1 | 80 |
 | B1.2 | 60 |
 | B1.E | 60 |
 | B2 | 60 |
 | C | 15 |
-| Helicópteros [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) [(^*3^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0017) |  |
+| Helicópteros [(^*1^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0015) [(^*3^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0017) |  |
 | B1.3 | 120 |
 | B1.4 | 100 |
 | B2 | 100 |

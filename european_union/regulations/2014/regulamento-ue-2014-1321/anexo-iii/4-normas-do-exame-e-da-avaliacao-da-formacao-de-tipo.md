@@ -8,7 +8,7 @@ b) As opções incorretas devem parecer igualmente plausíveis a qualquer leigo 
 
 c) Nas perguntas que envolvem números, as respostas incorretas correspondem a erros metodológicos, tais como a utilização do sinal errado (+ em vez de -) ou de unidades de medida incorretas. Não pode tratar-se meramente de números aleatórios;
 
-d) O nível do exame relativo a cada capítulo ([^11^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0018)) deve corresponder ao definido na secção 2 «Níveis da formação de tipo». É admissível, no entanto, um número limitado de perguntas de nível inferior;
+d) O nível do exame relativo a cada capítulo ([^11^](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0018)) deve corresponder ao definido na secção 2 «Níveis da formação de tipo». É admissível, no entanto, um número limitado de perguntas de nível inferior;
 
 e) O exame efetua-se sem consulta. Não é admitido nenhum tipo de material de referência, excetuando nos exames para as categorias B1 e B2, em que os examinandos devem demonstrar a sua capacidade de interpretar documentos técnicos;
 

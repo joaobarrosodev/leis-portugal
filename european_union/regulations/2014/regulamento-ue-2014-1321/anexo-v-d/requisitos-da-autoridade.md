@@ -99,3 +99,7 @@ A autoridade competente deve:
 a) Suspender uma certificação com justa causa em caso de potencial ameaça à segurança; ou
 
 b) Suspender, revogar ou limitar um título de certificação nos termos do ponto CAO.B.060.
+
+a) A autoridade competente do Estado-Membro em causa notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
+
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e nos seus atos delegados e de execução, a autoridade competente fornece à Agência, o mais rapidamente possível, todas as informações relevantes para a segurança decorrentes dos relatórios de ocorrências armazenados na base de dados nacional, nos termos do artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.

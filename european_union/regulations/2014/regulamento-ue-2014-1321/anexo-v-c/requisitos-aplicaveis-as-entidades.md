@@ -42,17 +42,27 @@ d) Qualquer entidade certificada em conformidade com o presente anexo pode:
 
 3. Assegurar a execução de determinadas tarefas relacionadas com a aeronavegabilidade permanente por parte de qualquer entidade subcontratada, que trabalhe sob o seu sistema de gestão, enumerada no certificado;
 
-4. Prorrogar um certificado de avaliação da aeronavegabilidade, nas condições previstas no ponto M.A.901, alínea f), do anexo I (parte M) ou no ponto ML.A.901, alínea c), do anexo V-B (parte ML), conforme aplicável;
+4. Prorrogar a validade de um certificado de avaliação da aeronavegabilidade em vigor em conformidade com o ponto M.A.902, alínea a), do anexo I (parte M) ou com o ponto ML.A.902, alínea a), do anexo V-B (parte ML), conforme aplicável, sob reserva das condições estabelecidas no ponto M.A.902, alínea b), do anexo I (parte M) ou no ponto ML.A.902, alínea b), do anexo V-B (parte ML), conforme aplicável;
 
 5. Aprovar o PMA, em conformidade com o ponto 2) da alínea b) do ponto ML.A.302, no caso das aeronaves geridas em conformidade com o anexo V-B (parte ML).
 
-e) Além disso, qualquer entidade certificada em conformidade com o presente anexo e que tenha o seu estabelecimento principal num dos Estados-Membros pode ser autorizada a avaliar a aeronavegabilidade em conformidade com o ponto M.A.901 do anexo I (parte M) ou o ponto ML.A.903 do anexo V-B (parte ML), conforme aplicável, e:
+e) Além disso, qualquer entidade certificada em conformidade com o presente anexo e que tenha o seu estabelecimento principal num Estado-Membro pode ser autorizada a avaliar a aeronavegabilidade em conformidade com o ponto M.A.903 do anexo I (parte M) ou o ponto ML.A.903 do anexo V-B (parte ML), conforme aplicável, e:
 
-1. Emitir e prorrogar o respetivo certificado de avaliação da aeronavegabilidade, nas condições previstas no ponto M.A.901, alínea c), ponto 2), e na alínea e), ponto 2), do presente anexo (parte M), ou no ponto ML.A.901, alínea c), do anexo V-B (parte ML), conforme aplicável;
+1) Emitir o respetivo certificado de avaliação da aeronavegabilidade, nas condições previstas no ponto M.A.901, alínea b), subalínea 1, do anexo I (parte M) ou no ponto ML.A.901, alínea b), do anexo V-B (parte ML), conforme aplicável;
 
-2. Emitir uma recomendação de avaliação da aeronavegabilidade dirigida à autoridade competente do Estado-Membro de registo, nas condições previstas no ponto M.A.901, alínea d), ou no ponto M.A.904, alínea b), do anexo I (parte M).
+2) Emitir uma recomendação para a emissão de um certificado de avaliação da aeronavegabilidade dirigida à autoridade competente do Estado-Membro de registo, nas condições previstas no ponto M.A.901, alínea b), subalínea 2, do anexo I (parte M).
 
-f) Além disso, qualquer entidade que beneficie das prerrogativas mencionadas na alínea e) pode ser autorizada a emitir licenças de voo em conformidade com o ponto 21.A.711, alínea d), do anexo I (parte 21), do Regulamento (UE) n.º 748/2012, para as aeronaves específicas relativamente às quais a entidade certificada tenha sido autorizada a emitir certificados de avaliação da aeronavegabilidade, caso pretenda atestar a conformidade com as condições de voo aprovadas, sob reserva do procedimento de certificação adequado do CAME, referido no ponto CAMO.A.300.
+f) Além disso, qualquer entidade que beneficie das prerrogativas mencionadas na alínea e) do presente ponto pode ser autorizada a emitir licenças de voo em conformidade com o ponto 21.A.711, alínea d), do anexo I (parte 21), do Regulamento (UE) n.º 748/2012, para as aeronaves relativamente às quais a entidade tenha sido autorizada a efetuar a avaliação da aeronavegabilidade, caso pretenda atestar a conformidade com as condições de voo aprovadas, sob reserva do procedimento de certificação adequado do CAME, referido no ponto CAMO.A.300 do presente ponto.
+
+i) sejam cumpridas as condições referidas no ponto M.A.902, alínea b), subalínea 1, e no ponto M.A.902, alínea b), subalínea 2,
+
+ii) a aeronavegabilidade permanente da aeronave seja gerida pela CAMO que emite a licença de voo.
+
+g) Além disso, qualquer entidade que beneficie das prerrogativas referidas na alínea e) pode, para as aeronaves relativamente às quais a entidade tenha sido autorizada a realizar a avaliação da aeronavegabilidade, e sob reserva do procedimento de certificação adequado do CAME referido no ponto CAMO.A.300, ser autorizada a:
+
+1) desenvolver um programa de avaliação em conformidade com o ponto 21.A.174, alínea d), subalínea 3, do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea h), subalínea 3, do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012;
+
+2) Realizar as atividades de investigação previstas no programa de avaliação e emitir o relatório de avaliação em conformidade com o ponto 21.A.174, alínea d), subalínea 4, do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea h), subalínea 4, do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012.
 
 a) Devem ser previamente aprovadas as seguintes alterações à entidade:
 
@@ -104,15 +114,33 @@ a) Qualquer medida de segurança exigida pela autoridade competente em conformid
 
 b) Qualquer informação de segurança obrigatória pertinente emitida pela Agência.
 
-a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0026)).
+a) A entidade deve estabelecer e manter um sistema de comunicação de ocorrências, obrigatória ou voluntária, no quadro do seu sistema de gestão. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução.
 
-b) Sem prejuízo do disposto na alínea a), a entidade deve assegurar que qualquer incidente, avaria, defeito técnico, ultrapassagem dos limites técnicos ou ocorrência que possa sugerir uma informação imprecisa, incompleta ou ambígua contida nos dados estabelecidos de acordo com o anexo I (parte 21) ou, se aplicável, com o anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012, ou outra situação irregular que tenha colocado em risco, ou que possa ter colocado em risco, a operação segura da aeronave e que não tenha dado origem a um acidente ou incidente grave, é comunicado à autoridade competente e à entidade responsável pelo projeto da aeronave.
+b) A entidade deve comunicar à sua autoridade competente e à entidade responsável pelo projeto da aeronave ou componente de aeronave qualquer ocorrência ou estado de segurança de uma aeronave ou componente identificado pela entidade que coloque em perigo ou, se não for corrigido, possa colocar em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa e, em especial, quaisquer acidentes ou incidentes graves.
 
-c) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018, os relatórios referidos nas alíneas a) e b) devem ser elaborados na forma e do modo estabelecidos pela autoridade competente e incluir todas as informações pertinentes sobre a ocorrência que seja do conhecimento da entidade.
+c) A entidade deve também comunicar qualquer ocorrência ou situação que afete uma aeronave ou componente de aeronave, conforme aplicável:
 
-d) Os relatórios devem ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo máximo de 72 horas após a identificação pela entidade da ocorrência a que se refere o relatório, salvo circunstâncias excecionais que o impeçam.
+1) Ao proprietário ou operador da aeronave em causa, se essa ocorrência ou situação tiver sido detetada durante a gestão da aeronavegabilidade permanente em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável;
 
-e) Se pertinente, a entidade deve elaborar um relatório de acompanhamento contendo informações detalhadas sobre as medidas que tenciona tomar para evitar ocorrências similares no futuro, logo que tais medidas sejam identificadas. Este relatório deve ser elaborado na forma e do modo estabelecidos pela autoridade competente.
+2) À pessoa ou entidade responsável pela aeronavegabilidade permanente da aeronave em causa, em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável, quando essa ocorrência ou situação tiver sido detetada durante a execução das atividades inerentes à aeronavegabilidade permanente solicitadas por essa pessoa ou entidade.
+
+d) Para as entidades que não têm o seu estabelecimento principal num Estado-Membro:
+
+1) O relatório inicial com caráter obrigatório deve:
+
+i) salvaguardar adequadamente a confidencialidade da identidade do autor da comunicação e das pessoas mencionadas no relatório;
+
+ii) ser elaborado tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a entidade ter tomado conhecimento da ocorrência, salvo circunstâncias excecionais que o impeçam;
+
+iii) ser elaborado no formato e nos moldes estabelecidos pela autoridade competente;
+
+iv) conter todas as informações pertinentes sobre a situação conhecida da organização;
+
+2) Se for caso disso, deve ser elaborado um relatório de acompanhamento que forneça informações pormenorizadas sobre as ações que a organização pretende tomar para evitar ocorrências semelhantes no futuro, assim que essas ações forem identificadas. Esses relatórios de acompanhamento devem:
+
+i) ser transmitidos às entidades referidas nas alíneas b) e c) às quais foi enviado o relatório inicial;
+
+ii) ser elaborados no formato e nos moldes estabelecidos pela autoridade competente.
 
 a) A entidade deve instituir, implementar e manter um sistema de gestão, que inclua:
 
@@ -170,13 +198,17 @@ a) Registos de gestão da aeronavegabilidade permanente
 
 2. A entidade deve registar todos os dados relativos aos trabalhos executados.
 
-3. Caso a entidade beneficie do privilégio especificado no ponto CAMO.A.125, alínea e), deve conservar uma cópia de cada certificado de avaliação da aeronavegabilidade e recomendação emitidos ou, conforme o caso, prorrogados, juntamente com toda a documentação de apoio. Além disso, a entidade deve conservar uma cópia de cada certificado de avaliação da aeronavegabilidade que tenha prorrogado ao abrigo da prerrogativa especificada no ponto CAMO.A.125, alínea d), número (4).
+3) A entidade deve conservar uma cópia de cada certificado de avaliação da aeronavegabilidade e das recomendações emitidas, conforme aplicável, juntamente com o relatório da avaliação da aeronavegabilidade.
 
-4. Caso a entidade beneficie da prerrogativa especificada no ponto CAMO.A.125, alínea f), deve conservar uma cópia de cada licença de voo emitida em conformidade com o disposto no ponto 21.A.729 do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+4) A entidade deve conservar uma cópia de cada programa de avaliação e relatório de avaliação emitido em conformidade com o ponto 21.A.174, alínea d), do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.143, alínea h), do anexo I-B (parte 21 — Light) do Regulamento (UE) n.º 748/2012.
 
-5. A entidade deve conservar uma cópia de todos os registos referidos na alínea (a), números (2) a (4), até 3 anos após a responsabilidade pela aeronave em conformidade com o ponto M.A.201 ou ML.A.201 ter sido definitivamente transferida para outra pessoa ou entidade.
+5) A entidade deve conservar uma cópia de cada licença de voo emitida, e dos documentos conexos, em conformidade com o ponto 21.A.5, alínea c), subalínea 2, do anexo I (parte 21) ou, conforme aplicável, com o ponto 21L.A.7, alínea c), do anexo I-B (parte 21 — Light) do Regulamento (CE) n.º 748/2012, durante um período de cinco anos a contar da data de emissão da licença de voo.
 
-6. Sempre que uma entidade cesse a sua atividade, todos os registos por si conservados devem ser transmitidos ao proprietário da aeronave.
+6) A entidade deve conservar uma cópia de todos os registos referidos nas subalíneas 2, 3 e 4 do presente ponto durante um período de três anos após a gestão da aeronavegabilidade permanente da aeronave em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável, ter sido transferida para outra pessoa ou entidade.
+
+7) Se a entidade que emite o certificado de avaliação da aeronavegabilidade, a recomendação, o programa/relatório de avaliação ou a licença de voo for diferente da entidade que gere a aeronavegabilidade permanente da aeronave, a entidade emissora deve conservar uma cópia de todos os registos referidos nas subalíneas 3, 4 e 5, e de todos os documentos comprovativos durante um período de cinco anos a contar da data de emissão do certificado de avaliação da aeronavegabilidade, da recomendação, do programa/relatório de avaliação ou da licença de voo.
+
+8) Sempre que uma entidade cesse a sua atividade, todos os registos por si conservados devem ser transmitidos ao proprietário da aeronave.
 
 b) Registos do sistema de gestão, contratação e subcontratação
 
@@ -222,7 +254,7 @@ a) A entidade deve fornecer à autoridade competente o manual de gestão da aero
 
 7. Um organograma da entidade, indicando a respetiva hierarquia de funções e responsabilidades entre as pessoas referidas no ponto CAMO.A.305, alínea a), números (3) a (5), alínea b), número (2) e alíneas e) e f), e relacionadas com o ponto CAMO.A.200, alínea a), número 1;
 
-8. Uma lista do pessoal autorizado a emitir certificados de avaliação da aeronavegabilidade ou as recomendações a que se refere o ponto CAMO.A.305, alínea e), especificando, se for caso disso, o pessoal autorizado a emitir licenças de voo em conformidade com o ponto CAMO.A.125, alínea c);
+8. uma lista do pessoal autorizado a emitir certificados de avaliação da aeronavegabilidade ou recomendações a que se refere o ponto CAMO.A.305, alínea e), especificando, se for caso disso, o pessoal autorizado a emitir licenças de voo em conformidade com o ponto CAMO.A.125, alínea f), bem como o pessoal autorizado a elaborar um programa de avaliação e a realizar as atividades de investigação correspondentes em conformidade com o ponto CAMO.A.125, alínea g);
 
 9. Uma descrição geral das instalações e respetiva localização;
 
@@ -234,7 +266,7 @@ i) A documentação dos principais processos do sistema de gestão, conforme def
 
 ii) Os procedimentos sobre a forma como a entidade deve controlar as atividades contratadas e subcontratadas, conforme definido no ponto CAMO.A.205 e no ponto CAMO.A.315, alínea c);
 
-iii) Os procedimentos relativos à gestão da aeronavegabilidade permanente, à avaliação da aeronavegabilidade e às licenças de voo, como aplicável;
+iii) Os procedimentos relativos à gestão da aeronavegabilidade permanente, à avaliação da aeronavegabilidade, ao programa de avaliação e às licenças de voo, como aplicável;
 
 iv) O procedimento que define o âmbito das alterações que não exigem certificação prévia e descreve a forma como essas alterações serão geridas e notificadas, conforme definido no ponto CAMO.A.115, alínea b), e no ponto CAMO.A.130, alínea c);
 
@@ -284,21 +316,21 @@ f) No caso de entidades que podem renovar os certificados de avaliação da aero
 
 g) A entidade deve definir e controlar as competências do pessoal envolvido no controlo da conformidade, na gestão da segurança, na gestão da aeronavegabilidade permanente, nas avaliações da aeronavegabilidade ou na formulação de recomendações e, se for caso disso, na concessão de licenças de voo, em conformidade com o procedimento e as regras estabelecidos pela autoridade competente. Além da perícia necessária para o desempenho de cada função, essas competências incluem o conhecimento dos princípios de gestão da segurança e dos fatores humanos relevantes para função e responsabilidades na entidade.
 
-a) O pessoal responsável pela avaliação da aeronavegabilidade competente, que emite os certificados de avaliação da aeronavegabilidade ou recomendações nos termos do ponto CAMO.A.125, alínea e), e, se aplicável, as licenças de voo em conformidade com a alínea f) do mesmo ponto, deve ter:
+a) Para que possa ser autorizada a realizar avaliações de aeronavegabilidade e, se for caso disso, a emitir licenças de voo, a entidade deve dispor de pessoal de avaliação da aeronavegabilidade que cumpra os seguintes requisitos:
 
-1. Experiência mínima de cinco anos no domínio da aeronavegabilidade permanente;
+1) ter uma experiência mínima de cinco anos no domínio da aeronavegabilidade permanente;
 
-2. Uma licença adequada em conformidade com o anexo III (parte 66) ou um diploma de estudos superiores em aeronáutica ou outro documento nacional equivalente;
+2) ser titular de uma licença adequada em conformidade com o anexo III (parte 66) ou um diploma de estudos superiores em aeronáutica ou outro documento nacional equivalente;
 
-3. Formação oficial em manutenção aeronáutica;
+3) ter recebido formação oficial no domínio da manutenção aeronáutica;
 
-4. Desempenhado um cargo dentro da entidade certificada com competências apropriadas.
+4) desempenhar um cargo dentro da entidade certificada com competências apropriadas.
 
 b) Sem prejuízo do disposto na alínea a),números (1), (3) e (4), o requisito mencionado na alínea a), número (2), da mesma alínea pode ser substituído por cinco anos de experiência no domínio da aeronavegabilidade permanente, adicionalmente à experiência já exigida na alínea a), número (1).
 
-c) O pessoal de avaliação da aeronavegabilidade nomeado pela entidade apenas pode ser autorizado por esta quando formalmente aceite pela autoridade competente, após realização satisfatória de uma avaliação da aeronavegabilidade sob supervisão desta autoridade ou de pessoal de avaliação da aeronavegabilidade da entidade já autorizado, em conformidade com o procedimento aprovado pela autoridade competente no âmbito do CAME.
+c) Antes de a entidade emitir uma autorização de avaliação da aeronavegabilidade a um candidato, o interessado deve efetuar uma avaliação da aeronavegabilidade sob a supervisão da autoridade competente ou de uma pessoa autorizada pela entidade na qualidade de pessoal de avaliação da aeronavegabilidade, em conformidade com um procedimento aprovado pela autoridade competente. Se a avaliação da aeronavegabilidade sob supervisão for satisfatória, a autoridade competente deve aceitar formalmente essa pessoa na qualidade de pessoal de avaliação da aeronavegabilidade.
 
-d) A entidade deve assegurar que o pessoal de avaliação da aeronavegabilidade pode demonstrar que possui uma experiência apropriada e recente no domínio da gestão da aeronavegabilidade permanente.
+d) As entidades devem assegurar que o pessoal de avaliação da aeronavegabilidade pode comprovar que possui experiência apropriada e recente na área da gestão da aeronavegabilidade permanente.
 
 a) A entidade deve assegurar que todas as atividades de gestão da aeronavegabilidade permanente são executadas em conformidade com a secção A, subparte C, do anexo I (parte M) ou secção A, subparte C, do anexo V-B (parte ML), conforme aplicável.
 
@@ -330,6 +362,6 @@ d) Não obstante o disposto na alínea c), o contrato pode assumir a forma de or
 
 e) A entidade deve assegurar que os fatores humanos e as limitações de desempenho humano são tidos em conta no âmbito da gestão da aeronavegabilidade permanente, incluindo todas as atividades contratadas e subcontratadas.
 
-Sempre que uma entidade certificada em conformidade com o ponto CAMO.A.125, alínea e), realizar avaliações da aeronavegabilidade, deve para tal cumprir o ponto M.A.901 do anexo I (parte M) ou o ponto ML.A.903 do anexo V-B (parte ML), conforme aplicável.
+Sempre que uma entidade certificada em conformidade com o ponto CAMO.A.125, alínea e), do presente anexo realizar avaliações da aeronavegabilidade, deve para tal cumprir o ponto M.A.903 do anexo I (parte M) ou o ponto ML.A.903 do anexo V-B (parte ML), conforme aplicável.
 
 A entidade deverá conservar e utilizar dados de manutenção aplicáveis e atualizados, especificados no ponto M.A.401 do anexo I (parte M) ou no ponto ML.A.401 do anexo V-B (parte ML), conforme aplicável, para a execução das tarefas relacionadas com a gestão da aeronavegabilidade permanente referidas no ponto CAMO.A.315 do presente anexo (parte CAMO). Esses dados podem ser fornecidos pelo proprietário ou pelo operador, mediante um contrato adequado a celebrar com esse mesmo proprietário ou operador. Nesse caso, a entidade de gestão da aeronavegabilidade permanente apenas tem de conservar os dados durante a vigência do contrato, salvo disposição em contrário no ponto CAMO.A.220, alínea a).

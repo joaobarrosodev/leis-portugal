@@ -1,149 +1,117 @@
 ### Certificado de Avaliação da Aeronavegabilidade - Formulário 15 da AESA
 
-[ESTADO-MEMBRO]
+[ESTADO-MEMBRO(***)]
 
-um Estado-Membro da União Europeia (*)
+Estado-Membro da União Europeia (*)
 
-CERTIFICADO DE AVALIAÇÃO DA AERONAVEGABILIDADE (CAA)
+**CERTIFICADO DE AVALIAÇÃO DA AERONAVEGABILIDADE (CAA)**
 
-Referência do CAA:
+Referência do CAA: …
 
-Em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, a seguinte entidade, certificada em conformidade com a secção A do Anexo V-C (parte CAMO) ou com a secção A do Anexo V-B (parte CAO) do Regulamento (UE) n.o 1321/2014 da Comissão,
+Em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, a seguinte entidade, certificada em conformidade com a secção A do Anexo V-C (parte CAMO) ou com a secção A do Anexo V-D (parte CAO) do Regulamento (UE) n.º 1321/2014 da Comissão,
 
 [NOME E ENDEREÇO DA ENTIDADE CERTIFICADA]
 
-Referência da certificação: [CÓDIGO DO ESTADO-MEMBRO].MG.[NNNN].
+[REFERÊNCIA DA CERTIFICAÇÃO]
 
-certifica que efetuou uma avaliação da aeronavegabilidade, em conformidade com o anexo I, ponto M.A.901 (parte M), do Regulamento (UE) n.o 1321/2014 da Comissão, da seguinte aeronave:
+certifica que efetuou uma avaliação da aeronavegabilidade, em conformidade com o ponto M.A.903 do anexo I do Regulamento (UE) n.º 1321/2014, da seguinte aeronave:
 
-Fabricante da aeronave:
+Fabricante da aeronave: …
 
-Designação do fabricante:
+Designação do fabricante da aeronave: …
 
-Matrícula da aeronave:
+Matrícula da aeronave: …
 
-Número de série da aeronave:
+Número de série da aeronave: …
 
-e que esta satisfaz os requisitos de aeronavegabilidade à data da avaliação.
+e que a mesma aeronave satisfaz os requisitos de aeronavegabilidade à data da avaliação.
 
-Data de emissão:
+Data de emissão: … Data de caducidade: …
 
-Válido até:
+Horas de voo da célula (FH) à data da avaliação (**): …
 
-Horas de voo da célula (FH) à data de emissão (**):
+Nome e assinatura: … N.º da autorização: …
 
-Assinatura:
+Primeira prorrogação: O certificado de avaliação da aeronavegabilidade foi prorrogado em conformidade com o ponto M.A.902 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014.
 
-Autorização n.o:
+Data de emissão: … Data de caducidade: …
 
-Primeira renovação: A aeronave permaneceu num ambiente controlado, em conformidade com o anexo I, ponto M.A.901 (parte M), do Regulamento (UE) n.o 1321/2014 da Comissão, durante o último ano. A aeronave satisfaz os requisitos de aeronavegabilidade à data da emissão.
+Horas de voo da célula (FH) à data de emissão (**): …
 
-Data de emissão:
+Assinatura: …N.º da autorização: …
 
-Válido até:
+Nome da entidade certificada: … Referência da certificação: …
 
-Horas de voo da célula (FH) à data de emissão (**):
+Segunda prorrogação: O certificado de avaliação da aeronavegabilidade foi prorrogado em conformidade com o ponto M.A.902 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014.
 
-Assinatura:
+Data de emissão: … Data de caducidade: …
 
-Nome da empresa:
+Horas de voo da célula (FH) à data de emissão (**): …
 
-Autorização n.o:
+Assinatura: … N.º da autorização: …
 
-Referência da certificação:
+Nome da entidade certificada: … Referência da certificação: …
 
-Segunda renovação: A aeronave permaneceu num ambiente controlado, em conformidade com o anexo I, ponto M.A.901 (parte M), do Regulamento (UE) n.o 1321/2014 da Comissão, durante o último ano. A aeronave satisfaz os requisitos de aeronavegabilidade à data da emissão.
+(*) Suprimir no caso dos Estados não-membros da UE ou da AESA.
 
-Data de emissão:
+(**) Exceto balões e dirigíveis.
 
-Válido até:
+(***) Ou a AESA, se esta for a autoridade competente.
 
-Horas de voo da célula (FH) à data de emissão (**):
+Sempre que o formulário seja emitido numa língua que não o inglês, deve incluir adicionalmente uma tradução em inglês.
 
-Assinatura:
-
-Nome da empresa:
-
-(*) Suprimir no caso dos Estados não-membros da UE
-
-Autorização n.o:
-
-Referência da certificação:
-
-Formulário 15b da AESA - Versão 5
-
-(*) Riscar no caso dos Estados não membros da UE.
-
-(**) Exceto no caso de dirigíveis.
-
-[**►(^1^)(^2^) M8**](http://publications.europa.eu/resource/celex/32020R0270)
-
-[**►(^3^) M11**](http://publications.europa.eu/resource/celex/32021R0700)
+Formulário 15b da AESA — Versão 7
 
 [ESTADO-MEMBRO]
 
 Estado-Membro da União Europeia (*)
 
-CERTIFICADO DE AVALIAÇÃO DA AERONAVEGABILIDADE (CAA)
+**CERTIFICADO DE AVALIAÇÃO DA AERONAVEGABILIDADE (CAA)**
 
-Referência do CAA:
+Referência do CAA: …
 
-Nos termos do Regulamento (UE) n.o 2018/1139 do Parlamento Europeu e do Conselho, a [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] certifica que a aeronave a seguir especificada:
+Em conformidade com o Regulamento (UE) n.º 2018/1139 do Parlamento Europeu e do Conselho, a [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] certifica que a aeronave a seguir especificada:
 
-Fabricante da aeronave:
+Fabricante da aeronave: …
 
-Designação dada pelo fabricante:
+Designação do fabricante da aeronave: …
 
-Matrícula da aeronave:
+Matrícula da aeronave: …
 
-Número de série da aeronave:
+Número de série da aeronave: …
 
 satisfaz os requisitos de aeronavegabilidade à data da avaliação.
 
-Data de emissão:
+Data de emissão: … Data de caducidade: …
 
-Válido até:
+Horas de voo da célula (FH) à data da avaliação (**): …
 
-Horas de voo da célula (FH) à data de emissão (**):
+Assinatura: … N.º de autorização (se aplicável): …
 
-Assinatura:
+Primeira prorrogação: O certificado de avaliação da aeronavegabilidade foi prorrogado em conformidade com o ponto M.A.902 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão.
 
-Autorização n.o:
+Data de emissão: … Data de caducidade: …
 
-Primeira renovação: A aeronave permaneceu num ambiente controlado, em conformidade com o anexo I, ponto M.A.901 (parte M), do Regulamento (UE) n.o 1321/2014 da Comissão, durante o último ano. A aeronave satisfaz os requisitos de aeronavegabilidade à data da emissão.
+Horas de voo da célula (FH) à data de emissão (**): …
 
-Data de emissão:
+Assinatura: … N.º da autorização: …
 
-Válido até:
+Nome da entidade certificada: … Referência da certificação: …
 
-Horas de voo da célula (FH) à data de emissão (**):
+Segunda prorrogação: O certificado de avaliação da aeronavegabilidade foi prorrogado em conformidade com o ponto M.A.902 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014.
 
-Assinatura:
+Data de emissão: … Data de caducidade: …
 
-Nome da empresa:
+Horas de voo da célula (FH) à data de emissão (**): …
 
-Autorização n.o:
+Assinatura: … N.º da autorização: …
 
-Referência da certificação:
+Nome da entidade certificada: … Referência da certificação: …
 
-Segunda renovação: A aeronave permaneceu num ambiente controlado, em conformidade com o anexo I, ponto M.A.901 (parte M), do Regulamento (UE) n.o 1321/2014 da Comissão, durante o último ano. A aeronave satisfaz os requisitos de aeronavegabilidade à data da emissão.
+(*) Suprimir no caso dos Estados não membros da UE.
 
-Data de emissão:
+(**) Exceto balões e dirigíveis.
 
-Válido até:
+Sempre que o formulário seja emitido numa língua que não o inglês, deve incluir adicionalmente uma tradução em inglês.
 
-Horas de voo da célula (FH) à data de emissão (**):
-
-Assinatura:
-
-Nome da empresa:
-
-Autorização n.o:
-
-Referência da certificação:
-
-Formulário 15a da AESA — Versão 5
-
-(*) Riscar no caso dos Estados não membros da UE.
-
-(**) Exceto no caso de dirigíveis.
+Formulário 15a da AESA — Versão 6

@@ -15,7 +15,7 @@ Os requisitos relativos aos conhecimentos básicos para a categoria L5 são os m
 | 5L «Estrutura em material compósito» | X | X | X | X | n/a | n/a | n/a | n/a | n/a |
 | 6L «Estrutura metálica» | n/a | X | n/a | X | n/a | n/a | n/a | n/a | n/a |
 | 7L «Estrutura — sistemas gerais, mecânicos e elétricos» | X | X | X | X | n/a | n/a | n/a | n/a | n/a |
-| 8L «Grupo motopropulsor» | n/a | n/a | X | X | n/a | n/a | X | X | X [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0020) |
+| 8L «Grupo motopropulsor» | n/a | n/a | X | X | n/a | n/a | X | X | X [(^*1^)](http://publications.europa.eu/resource/cellar/3cc14635-7fba-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0020) |
 | 9L «Balões — Balões a ar quente» | n/a | n/a | n/a | n/a | X | n/a | X | n/a | n/a |
 | 10L «Balões — balões a gás (livres/cativos)» | n/a | n/a | n/a | n/a | n/a | X | n/a | X | X |
 | 11L «Dirigíveis — DIRIGÍVEIS a ar quente/gás» | n/a | n/a | n/a | n/a | n/a | n/a | X | X | X |
