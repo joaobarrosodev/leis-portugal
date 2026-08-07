@@ -8,6 +8,8 @@
 
 4 - A autorização para o uso da arte de arrasto de vara caduca com a alienação a qualquer título da embarcação que a possui, salvo se feita a favor de qualquer descendente em linha recta do seu proprietário, em caso de abandono de actividade por parte deste.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 330/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/330-2026-1154555263), em vigor a partir de 2026-08-07.
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1483/2002 - Diário da República n.º 270/2002, Série I-B de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/1483-2002-448723), em vigor a partir de 2002-11-27.
 
 > Alterado pelo/a [Portaria n.º 441/97 - Diário da República n.º 151/1997, Série I-B de 1997-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/441-1997-156388), em vigor a partir de 1997-07-08.

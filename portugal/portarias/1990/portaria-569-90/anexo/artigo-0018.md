@@ -16,6 +16,8 @@ b) É autorizada no período entre 1 de Março e 31 de Dezembro;
 
 c) Não é autorizada em simultâneo com redes de tresmalho, pelo que o licenciamento para ambas as artes deve ser feito em períodos desfasados.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 330/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/330-2026-1154555263), em vigor a partir de 2026-08-07.
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2011-03-02.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 670/2010 - Diário da República n.º 155/2010, Série I de 2010-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/670-2010-343130), em vigor a partir de 2010-08-12.

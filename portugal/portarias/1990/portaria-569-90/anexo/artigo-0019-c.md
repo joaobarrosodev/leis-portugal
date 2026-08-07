@@ -30,4 +30,6 @@ Espaçamento mínimo entre dentes - 15 mm;
 
 Espaçamento mínimo das barras da grelha - 16 mm.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 330/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/330-2026-1154555263), em vigor a partir de 2026-08-07.
+
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2026-03-02.

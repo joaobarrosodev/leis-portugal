@@ -10,8 +10,6 @@ Assim, ao abrigo do artigo 59.º do Decreto Regulamentar n.º 43/87, de 17 de Ju
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º É aprovado o Regulamento da Pesca nas Águas Interiores não Oceânicas do Rio Tejo, que, com os seus anexos, faz parte integrante da presente portaria.
+> Nota: [Artigo 13.º, Portaria n.º 330/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/330-2026-1154555263) A partir de 1 de janeiro de 2028, é proibido o uso de arrasto de vara, mantendo-se, até essa data, autorizado nos termos previstos no presente diploma, cujo regime continua aplicável para esse efeito.
 
-2.º O Regulamento da Pesca referido no número anterior entra em vigor 60 dias após a sua publicação.
-
-Ministério da Agricultura, Pescas e Alimentação.
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 330/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/330-2026-1154555263), em vigor a partir de 2026-08-07.

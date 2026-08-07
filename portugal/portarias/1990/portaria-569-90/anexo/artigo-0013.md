@@ -26,4 +26,6 @@ b) Não é permitido utilizar artes de deriva em condições de reduzida ou má 
 
 2 - No caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto no ponto 8) da alínea a) do n.º 1, bem como nos casos de abandono de artes na água, deverá desses factos ser dado conhecimento imediato à Capitania do Porto ou à delegação marítima mais próxima.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 330/2026/1 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/330-2026-1154555263), em vigor a partir de 2026-08-07.
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2011-03-02.
