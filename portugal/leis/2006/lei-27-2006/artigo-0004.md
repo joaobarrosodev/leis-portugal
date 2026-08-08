@@ -20,8 +20,12 @@ c) Informação e formação das populações, visando a sua sensibilização em
 
 d) Planeamento de soluções de emergência, visando a busca, o salvamento, a prestação de socorro e de assistência, bem como a evacuação, alojamento e abastecimento das populações;
 
-e) Inventariação dos recursos e meios disponíveis e dos mais facilmente mobilizáveis, ao nível local, regional e nacional;
+e) Planeamento de soluções de emergência, visando a busca, o salvamento, a prestação de socorro e de assistência, bem como a evacuação, alojamento e abastecimento dos animais;
 
-f) Estudo e divulgação de formas adequadas de protecção dos edifícios em geral, de monumentos e de outros bens culturais, de infra-estruturas, do património arquivístico, de instalações de serviços essenciais, bem como do ambiente e dos recursos naturais;
+f) Inventariação dos recursos e meios disponíveis e dos mais facilmente mobilizáveis, ao nível local, regional e nacional;
 
-g) Previsão e planeamento de acções atinentes à eventualidade de isolamento de áreas afectadas por riscos.
+g) Estudo e divulgação de formas adequadas de protecção dos edifícios em geral, de monumentos e de outros bens culturais, de infra-estruturas, do património arquivístico, de instalações de serviços essenciais, bem como do ambiente e dos recursos naturais;
+
+h) Previsão e planeamento de acções atinentes à eventualidade de isolamento de áreas afectadas por riscos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2026 - Diário da República n.º 148/2026, Série I de 2026-08-03](https://diariodarepublica.pt/dr/detalhe/lei/38-2026-1153917999), em vigor a partir de 2026-08-08.
