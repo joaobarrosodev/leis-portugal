@@ -20,7 +20,9 @@ g) Continuar a formação cultural e profissional dos cidadãos pela promoção 
 
 h) Promover e valorizar a língua e a cultura portuguesas;
 
-i) Promover o espírito crítico e a liberdade de expressão e de investigação.
+i) Promover o espírito crítico e a liberdade de expressão e de investigação;
+
+j) Garantir o pleno acesso à formação superior e à consequente inserção no mercado de trabalho dos jovens com necessidades educativas específicas.
 
 3 - O ensino superior organiza-se num sistema binário flexível, integrando instituições de natureza universitária e de natureza politécnica, articulando esforços e competências de ensino e de investigação em função das respetivas missões, predominando:
 
@@ -29,6 +31,8 @@ a) Nas instituições de ensino superior de natureza universitária, o ensino e 
 b) Nas instituições de ensino superior de natureza politécnica, o ensino e a formação técnica avançada, baseados na investigação aplicada, no desenvolvimento tecnológico e na inovação, com forte ligação ao tecido económico e social.
 
 4 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2026 - Diário da República n.º 152/2026, Série I de 2026-08-07](https://diariodarepublica.pt/dr/detalhe/lei/41-2026-1154789323), em vigor a partir de 2026-08-08.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
 

@@ -30,9 +30,11 @@ a) Os maiores de 23 anos que, não sendo titulares da habilitação de acesso ao
 
 b) Os titulares de qualificações pós-secundárias apropriadas.
 
-6 - O Estado deve criar as condições que garantam aos cidadãos a possibilidade de frequentar o ensino superior, de forma a impedir os efeitos discriminatórios decorrentes das desigualdades económicas e regionais ou de desvantagens sociais prévias.
+6 - O Estado deve criar as condições que garantam aos cidadãos a possibilidade de frequentar o ensino superior, de forma a impedir os efeitos discriminatórios decorrentes das desigualdades económicas e regionais, de desvantagens sociais prévias ou de dificuldades acentuadas e persistentes ao nível da comunicação, interação, cognição ou aprendizagem derivadas de necessidades educativas específicas.
 
 7 - Os trabalhadores-estudantes terão regimes especiais de acesso e ingresso e de frequência do ensino superior que garantam os objectivos da aprendizagem ao longo da vida e da flexibilidade e mobilidade dos percursos escolares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2026 - Diário da República n.º 152/2026, Série I de 2026-08-07](https://diariodarepublica.pt/dr/detalhe/lei/41-2026-1154789323), em vigor a partir de 2026-08-08.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04
 

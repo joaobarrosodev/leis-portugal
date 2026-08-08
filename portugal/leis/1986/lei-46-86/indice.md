@@ -78,7 +78,7 @@
 
 [Artigo 27.º — Promoção do sucesso escolar](artigo-0027.md)
 
-[Artigo 28.º — Apoios a alunos com necessidades escolares específicas](artigo-0028.md)
+[Artigo 28.º — Apoios a alunos com necessidades educativas específicas](artigo-0028.md)
 
 [Artigo 29.º — Apoio psicológico e orientação escolar e profissional](artigo-0029.md)
 
