@@ -72,6 +72,8 @@ c) A pessoa referida na alínea b) deve:
 
 a) Os operadores de pequenos helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, sejam concebidos para amarar ou certificados para amaragem, devem assegurar que, em caso de se encontrar instalado e estivado durante o voo um sistema de flutuação de emergência, este deve ser automaticamente acionado ao contacto com a água.
 
+b) Os operadores de helicópteros de pequena categoria A e de grandes helicópteros cujo projeto requeira, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, amarar ou certificação para amaragem, devem assegurar que, se for instalado e estivado um sistema de flutuação de emergência durante o voo, esse sistema seja automaticamente instalado ao contacto com a água e não dependa de nenhuma ação do piloto durante o voo.
+
 Os operadores de pequenos helicópteros e de grandes helicópteros devem assegurar que a probabilidade de um incêndio pós-colisão seja, tanto quanto possível, minimizada na conceção do sistema de combustível quando:
 
 a) o certificado-tipo para helicóptero foi emitido em 2 de outubro de 1994 ou após essa data, e:

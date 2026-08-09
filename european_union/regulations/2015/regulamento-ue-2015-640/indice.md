@@ -36,6 +36,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5a5d3fe2-045f-11f0-9503-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 748/2012 da Comissão, de 3 de agosto de 2012, que estabelece as normas de execução relativas à aeronavegabilidade e à certificação ambiental das aeronaves e dos produtos, peças e equipamentos conexos, bem como à certificação das entidades de projeto e produção (JO L 224 de 21.8.2012, p. 1, ELI: [http://data.europa.eu/eli/reg/2012/748/oj](http://data.europa.eu/eli/reg/2012/748/oj)).
+> ([^1^](http://publications.europa.eu/resource/cellar/3bd13277-69a2-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 748/2012 da Comissão, de 3 de agosto de 2012, que estabelece as normas de execução relativas à aeronavegabilidade e à certificação ambiental das aeronaves e dos produtos, peças e equipamentos conexos, bem como à certificação das entidades de projeto e produção (JO L 224 de 21.8.2012, p. 1, ELI: [http://data.europa.eu/eli/reg/2012/748/oj](http://data.europa.eu/eli/reg/2012/748/oj)).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/5a5d3fe2-045f-11f0-9503-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2015/640, de 23 de abril de 2015, relativo a especificações de aeronavegabilidade adicionais para um determinado tipo de operações e que altera o Regulamento (UE) n.º 965/2012 (JO L 106 de 24.4.2015, p. 18.»
+> ([^*1^](http://publications.europa.eu/resource/cellar/3bd13277-69a2-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2015/640, de 23 de abril de 2015, relativo a especificações de aeronavegabilidade adicionais para um determinado tipo de operações e que altera o Regulamento (UE) n.º 965/2012 (JO L 106 de 24.4.2015, p. 18.»
