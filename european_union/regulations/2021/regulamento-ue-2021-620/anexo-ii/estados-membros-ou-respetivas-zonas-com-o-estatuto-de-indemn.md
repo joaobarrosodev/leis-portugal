@@ -7,8 +7,8 @@
 | Dinamarca | Todo o território |
 | Alemanha | Todo o território |
 | Estónia | Todo o território |
-| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Espanha | Comunidad Autónoma de Canarias Comunidad Autónoma de Castilla y León: Province of Burgos, León, Valladolid Comunidad Autónoma de Cataluña Comunidad Autónoma de Galicia Comunidad Autónoma de Islas Baleares Comunidad Autónoma de Murcia Comunidad Autónoma del País Vasco Comunidad Autónoma del Principado de Asturias |
+| [▼M17](http://publications.europa.eu/resource/celex/32026R1215) |  |
+| Espanha | Comunidad Autónoma de Aragón: provincia de Huesca Comunidad Autónoma de Canarias Comunidad Autónoma de Castilla y León: provincias de Burgos, León, Valladolid Comunidad Autónoma de Cataluña Comunidad Autónoma de Galicia Comunidad Autónoma de Islas Baleares Comunidad Autónoma de Murcia Comunidad Autónoma del País Vasco Comunidad Autónoma del Principado de Asturias |
 | [▼M4](http://publications.europa.eu/resource/celex/32022R1218) |  |
 | França | Todo o território |
 | [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
