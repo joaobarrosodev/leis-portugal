@@ -14,8 +14,6 @@
 
 7. Diretiva 94/11/CE do Parlamento Europeu e do Conselho, de 23 de março de 1994, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à rotulagem dos materiais utilizados nos componentes principais dos artigos de calçado para venda ao consumidor (JO L 100 de 19.4.1994, p. 37);
 
-8. Diretiva 94/62/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 1994, relativa a embalagens e resíduos de embalagens (JO L 365 de 31.12.1994, p. 10);
-
 9. Diretiva 2000/14/CE do Parlamento Europeu e do Conselho, de 8 de maio de 2000, relativa à aproximação das legislações dos Estados-Membros em matéria de emissões sonoras para o ambiente dos equipamentos para utilização no exterior (JO L 162 de 3.7.2000, p. 1);
 
 10. Diretiva 2000/53/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa aos veículos em fim de vida (JO L 269 de 21.10.2000, p. 34);

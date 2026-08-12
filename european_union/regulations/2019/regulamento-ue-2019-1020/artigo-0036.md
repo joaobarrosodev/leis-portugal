@@ -28,7 +28,7 @@ i) Atividades realizadas no âmbito de programas de assistência técnica, coope
 
 4. A União financia a interface eletrónica a que se refere o artigo 34.º, n.º 2, permitindo o intercâmbio de dados entre o sistema de informação e comunicação e os sistemas nacionais de fiscalização do mercado.
 
-5. O apoio financeiro concedido pela União às atividades desenvolvidas ao abrigo do presente regulamento é executado nos termos do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/fb186f6a-1d01-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0024)), quer diretamente, quer por delegação de tarefas de execução orçamental às entidades enunciadas no artigo 62.º, n.º 1, alínea c), do referido regulamento.
+5. O apoio financeiro concedido pela União às atividades desenvolvidas ao abrigo do presente regulamento é executado nos termos do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/ba447ab3-69ab-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0024)), quer diretamente, quer por delegação de tarefas de execução orçamental às entidades enunciadas no artigo 62.º, n.º 1, alínea c), do referido regulamento.
 
 6. As dotações atribuídas às atividades referidas no presente regulamento são determinadas anualmente pela autoridade orçamental, nos limites do quadro financeiro em vigor.
 
