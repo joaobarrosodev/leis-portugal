@@ -50,7 +50,7 @@ Para mais do que um ICE, repetir o ponto
 | Binário útil máximo | : |  | Nm | a |  | rpm |  |
 | Lubrificante do motor | : | marca e tipo |  |  |  |  |  |
 | Sistema de arrefecimento | : | tipo: ar/água/óleo |  |  |  |  |  |
-| Isolamento | : | material, quantidade, localização, volume nominal e peso nominal [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0036) |  |  |  |  |  |
+| Isolamento | : | material, quantidade, localização, volume nominal e peso nominal [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0040) |  |  |  |  |  |
 | (^1^) É permitida uma tolerância de +/- 10 % para o volume e o peso. |  |  |  |  |  |  |  |
 
 Para mais do que um combustível de ensaio, repetir o ponto
@@ -111,7 +111,7 @@ Para mais do que uma transmissão, repetir o ponto
 | Caixa de velocidades | : | manual/automática/de variação contínua |
 | --- | --- | --- |
 | Procedimentos de mudança de velocidades |  |  |
-| Modo predominante [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0037) | : | sim/não normal/drive/eco/... |
+| Modo predominante [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0041) | : | sim/não normal/drive/eco/... |
 | Modo mais favorável para as emissões de CO2 e o consumo de combustível (se aplicável) | : |  |
 | Modo mais desfavorável para as emissões de CO2 e o consumo de combustível (se aplicável) | : |  |
 | Modo de consumo de energia elétrica mais elevado (se aplicável) | : |  |
@@ -125,7 +125,7 @@ Para mais do que uma transmissão, repetir o ponto
 | Pressão dos pneus (kPa) | : |  |
 | (^1^) Para OVC-HEV, especificar para condições de funcionamento em modo de conservação de carga e em modo de perda de carga. |  |  |
 
-Relações de transmissão (RT), relações primárias (RP) e [velocidade do veículo (km/h)]/[velocidade do motor (1 000 (mín.–^1^)] (V1 000 ) para cada uma das relações da caixa de velocidades (RB, sigla inglesa).
+Relações de transmissão (RT), relações primárias (RP) e [velocidade do veículo (km/h)]/[velocidade do motor (1 000 (mín.–^1^)] (V 1 000 ) para cada uma das relações da caixa de velocidades (RB, sigla inglesa).
 
 | RB | RP | RT | V1 000 |
 | --- | --- | --- | --- |
@@ -290,7 +290,7 @@ Poderá haver mais do que uma eletrónica de potência (PE, sigla inglesa) (conv
 
 | (2) Ver relatório(s) da família Ki | : |  |
 | --- | --- | --- |
-| Tipo 1/I para a determinação de Ki | : | em conformidade com o anexo B4 do Regulamento n.º 154 da ONU ou Regulamento n.º 83 da UNECE [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0038) |
+| Tipo 1/I para a determinação de Ki | : | em conformidade com o anexo B4 do Regulamento n.º 154 da ONU ou Regulamento n.º 83 da UNECE [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0042) |
 | Identificador da família de regeneração | : |  |
 | (^1^) Indicar conforme aplicável. |  |  |
 
@@ -383,14 +383,14 @@ Valor calculado MCO2,weighted
 
 | Consumo de combustível (l/100 km) | Baixo | Médio | Alto | Muito alto | Combinado |
 | --- | --- | --- | --- | --- | --- |
-| Valores finais FCp,H/FCc,H [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0039) |  |  |  |  |  |
+| Valores finais FCp,H/FCc,H [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0043) |  |  |  |  |  |
 | (^1^) Calculado a partir dos valores de CO2 alinhados. |  |  |  |  |  |
 
 A - Monitorização do consumo de combustível e/ou de energia a bordo dos veículos referidos no artigo 4.º-A
 
 Estão acessíveis os parâmetros enumerados no anexo XXII, ponto 3: sim/não aplicável
 
-| Fuel_ConsumedWLTP (litres) [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) | Veículo ALTO – Ensaio 1 | x,xxx |
+| Fuel_ConsumedWLTP (litres) [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) | Veículo ALTO – Ensaio 1 | x,xxx |
 | --- | --- | --- |
 | Veículo ALTO – Ensaio 2 (se aplicável) | x,xxx |  |
 | Veículo ALTO – Ensaio 3 (se aplicável) | x,xxx |  |
@@ -398,14 +398,14 @@ Estão acessíveis os parâmetros enumerados no anexo XXII, ponto 3: sim/não ap
 | Veículo BAIXO – Ensaio 2 (se aplicável) | x,xxx |  |
 | Veículo BAIXO – Ensaio 3 (se aplicável) | x,xxx |  |
 | Total | x,xxx |  |
-| Fuel_ConsumedOBFCM (litros) [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0041) | Veículo ALTO – Ensaio 1 | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |
-| Veículo ALTO – Ensaio 2 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
-| Veículo ALTO – Ensaio 3 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
-| Veículo BAIXO – Ensaio 1 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
-| Veículo BAIXO – Ensaio 2 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
-| Veículo BAIXO – Ensaio 3 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
-| Total | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
-| Rigor [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0041) | x,xxx |  |
+| Fuel_ConsumedOBFCM (litros) [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0045) | Veículo ALTO – Ensaio 1 | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |
+| Veículo ALTO – Ensaio 2 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |  |
+| Veículo ALTO – Ensaio 3 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |  |
+| Veículo BAIXO – Ensaio 1 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |  |
+| Veículo BAIXO – Ensaio 2 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |  |
+| Veículo BAIXO – Ensaio 3 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |  |
+| Total | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0044) |  |
+| Rigor [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0045) | x,xxx |  |
 | (^1^) No caso de o sinal do sistema OBFCM ser lido apenas até duas casas decimais, a terceira casa decimal deve ser igualada a zero. (^2^) Em conformidade com o anexo XXII. (^3^) Em conformidade com o anexo XXII. (^4^) Em conformidade com o anexo XXII. |  |  |
 
 Consumo de combustível (l/100 km ou kg/100 km) Combinado
@@ -551,12 +551,12 @@ Repetir o ponto 2.1.1
 | Poluentes | CO | THC (a) | NMHC (a) | NOx | THC + NOx (b) | Matéria Particulada (PM, sigla inglesa) | Número de partículas (PN, sigla inglesa) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.10^11^/km) |  |
-| Valores máximos [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0044) |  |  |  |  |  |  |  |
+| Valores máximos [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0048) |  |  |  |  |  |  |  |
 | (^1^) Indicar para cada poluente o valor máximo entre os resultados médios dos ensaios dos VH, VL (se aplicável) e VM (se aplicável). |  |  |  |  |  |  |  |
 
 Estão incluídos os dados de emissões necessários à realização dos ensaios relativos à inspeção técnica
 
-| Ensaio | CO (% vol) | Lambda [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0045) | Velocidade de rotação do motor (mín.–^1^) | Temperatura do óleo (°C) |
+| Ensaio | CO (% vol) | Lambda [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0049) | Velocidade de rotação do motor (mín.–^1^) | Temperatura do óleo (°C) |
 | --- | --- | --- | --- | --- |
 | Em regime de rotação em vazio |  | — |  |  |
 | Em regime de rotação à velocidade máxima em vazio |  |  |  |  |
@@ -571,7 +571,7 @@ Controlo das emissões de gases do cárter para a atmosfera: nenhum
 | Identificador da família | : |  |
 | --- | --- | --- |
 | Ver relatório(s) da família de durabilidade | : |  |
-| Ciclo do tipo 1/I para ensaios das emissões-critérios | : | Em conformidade com o anexo B4 do Regulamento n.º 154 da ONU ou Regulamento n.º 83 da UNECE [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0046) |
+| Ciclo do tipo 1/I para ensaios das emissões-critérios | : | Em conformidade com o anexo B4 do Regulamento n.º 154 da ONU ou Regulamento n.º 83 da UNECE [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0050) |
 | (^1^) Indicar conforme aplicável. |  |  |
 
 | Número da família RDE | : | MSxxxx |
@@ -614,7 +614,7 @@ Controlo das emissões de gases do cárter para a atmosfera: nenhum
 | Ver relatório(s) ou número de homologação | : |  |
 | --- | --- | --- |
 
-| Abordagem mais desfavorável relativamente ao isolamento do veículo | : | sim/não [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0047) |
+| Abordagem mais desfavorável relativamente ao isolamento do veículo | : | sim/não [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0051) |
 | --- | --- | --- |
 | Arrefecimento do veículo na abordagem mais desfavorável | : | sim/não (^10^) |
 | Família ATCT composta por uma única família de interpolação | : | sim/não (^10^) |

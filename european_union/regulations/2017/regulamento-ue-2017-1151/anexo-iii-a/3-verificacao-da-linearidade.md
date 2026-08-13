@@ -6,12 +6,12 @@ Todos os analisadores, caudalímetros, sensores e sinais devem cumprir os requis
 
 | Instrumento/parâmetro de medição |  | Declive *a* 1 | Erro-padrão da estimativa SEE | Coeficiente de determinação *r* ^2^ |
 | --- | --- | --- | --- | --- |
-| Caudal de combustível [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0075) | ≤ 1 % xmax | 0,98 – 1,02 | ≤ 2 % de xmax | ≥ 0,990 |
+| Caudal de combustível [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0080) | ≤ 1 % xmax | 0,98 – 1,02 | ≤ 2 % de xmax | ≥ 0,990 |
 | Caudal de ar ^15^ | ≤ 1 % xmax | 0,98 – 1,02 | ≤ 2 % de xmax | ≥ 0,990 |
 | Caudal mássico das emissões de escape | ≤ 2 % xmax | 0,97 – 1,03 | ≤ 3 % de xmax | ≥ 0,990 |
 | Analisadores de gases | ≤ 0,5 % máx. | 0,99 – 1,01 | ≤ 1 % de xmax | ≥ 0,998 |
-| Binário [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0076) | ≤ 1 % xmax | 0,98 – 1,02 | ≤ 2 % de xmax | ≥ 0,990 |
-| Analisadores de PN [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0077) | ≤ 5 % xmax | 0,85 – 1,15 [(^4^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0078) | ≤ 10 % de xmax | ≥ 0,950 |
+| Binário [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0081) | ≤ 1 % xmax | 0,98 – 1,02 | ≤ 2 % de xmax | ≥ 0,990 |
+| Analisadores de PN [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0082) | ≤ 5 % xmax | 0,85 – 1,15 [(^4^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0083) | ≤ 10 % de xmax | ≥ 0,950 |
 | (^1^) Facultativo para a determinação do caudal mássico das emissões de escape. (^2^) Parâmetro facultativo. (^3^) A verificação da linearidade deve ser feita com partículas tipo fuligem, como definidas no ponto 6.2 do presente apêndice. (^4^) A atualizar com base na propagação dos erros e gráficos de rastreabilidade. |  |  |  |  |
 
 Os requisitos de linearidade previstos no ponto 3.2 devem ser verificados:

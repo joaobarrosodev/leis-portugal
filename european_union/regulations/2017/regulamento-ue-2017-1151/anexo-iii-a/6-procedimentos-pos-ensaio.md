@@ -2,7 +2,7 @@
 
 A verificação da regulação da sensibilidade e do zero dos analisadores dos componentes gasosos deve ser efetuada com gases de calibração idênticos aos utilizados no âmbito do ponto 4.5 para avaliar o zero e a deriva da resposta do analisador em comparação com a calibração pré-ensaio. Admite-se colocar o analisador a zero antes de se verificar a deriva da regulação da sensibilidade, se a deriva do zero tiver sido determinada para se manter na gama admissível. A verificação da deriva pós-ensaio deve ser concluída o mais rapidamente possível após o ensaio e antes de o PEMS ou os analisadores ou sensores independentes serem desligados ou colocados em modo de não-funcionamento. A diferença entre os resultados pré-ensaio e pós-ensaio deve estar em conformidade com os requisitos especificados no quadro A4/2.
 
-| Poluente | Deriva absoluta da resposta ao zero | *Deriva absoluta da resposta à regulação da sensibilidade* [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0074) |
+| Poluente | Deriva absoluta da resposta ao zero | *Deriva absoluta da resposta à regulação da sensibilidade* [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0079) |
 | --- | --- | --- |
 | CO2 | ≤ 2 000 ppm/ensaio | ≤ 2 % da leitura ou ≤ 2 000 ppm/ensaio, consoante o que for maior |
 | CO | ≤ 75 ppm/ensaio | ≤ 2 % da leitura ou ≤ 75 ppm/ensaio, consoante o que for maior |

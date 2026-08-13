@@ -30,6 +30,6 @@ b) Conformidade em circulação, em conformidade com o artigo 9.º;
 
 c) Acesso ao sistema OBD e à informação relativa à reparação e manutenção de veículos, em conformidade com o artigo 13.º;
 
-O presente regulamento é também aplicável para efeitos do procedimento de correspondência estabelecido nos Regulamentos de Execução (UE) 2017/1152 ([^*1^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0010)) e (UE) 2017/1153 ([^*2^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0011)) da Comissão.
+O presente regulamento é também aplicável para efeitos do procedimento de correspondência estabelecido nos Regulamentos de Execução (UE) 2017/1152 ([^*1^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0010)) e (UE) 2017/1153 ([^*2^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0011)) da Comissão.
 
 3) O anexo I é alterado em conformidade com o anexo XVII do presente regulamento.

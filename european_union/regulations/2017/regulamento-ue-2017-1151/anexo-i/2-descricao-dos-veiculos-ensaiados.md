@@ -191,8 +191,8 @@ Repetir o ponto 2.3.1 com dados VL.
 | Instalação (designação/localização/referência da pista) | : |  |
 | Modo de desaceleração em roda livre | : | sim/não |
 | Alinhamento das rodas | : | Valores de convergência e sopé |
-| Distância ao solo [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0052) | : |  |
-| Altura do veículo [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0053) | : |  |
+| Distância ao solo [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0056) | : |  |
+| Altura do veículo [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0057) | : |  |
 | Lubrificantes de tração | : |  |
 | Lubrificantes da chumaceira de rolamentos | : |  |
 | Regulação dos travões de modo a evitar atritos parasitas não representativos | : |  |
@@ -231,8 +231,8 @@ Ou
 | Instalação (designação/localização/referência da pista) | : |  |
 | Modo de desaceleração em roda livre | : | sim/não |
 | Alinhamento das rodas | : | Valores de convergência e sopé |
-| Distância ao solo [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0054) | : |  |
-| Altura do veículo [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0055) | : |  |
+| Distância ao solo [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0058) | : |  |
+| Altura do veículo [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0059) | : |  |
 | Lubrificantes de tração | : |  |
 | Lubrificantes da chumaceira de rolamentos | : |  |
 | Regulação dos travões de modo a evitar atritos parasitas não representativos | : |  |

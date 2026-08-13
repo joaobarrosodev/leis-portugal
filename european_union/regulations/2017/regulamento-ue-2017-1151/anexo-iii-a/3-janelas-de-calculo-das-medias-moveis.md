@@ -26,7 +26,7 @@ em que:
 
 **Durante a homologação**, o valor de referência de CO2 deve ser retirado dos valores de CO2 do ensaio WLTP referentes ao veículo individual obtidos em conformidade com o Regulamento n.º 154 da ONU, incluindo todas as correções adequadas.
 
-**Para efeitos do ensaio ISC ou de fiscalização do mercado**, a massa de CO2 de referência deve ser obtida do certificado de conformidade ([^28^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0092)) do veículo individual. O valor para veículos OVC-HEV deve ser obtido a partir do ensaio WLTP realizado utilizando o modo de conservação de carga.
+**Para efeitos do ensaio ISC ou de fiscalização do mercado**, a massa de CO2 de referência deve ser obtida do certificado de conformidade ([^29^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0097)) do veículo individual. O valor para veículos OVC-HEV deve ser obtido a partir do ensaio WLTP realizado utilizando o modo de conservação de carga.
 
 *t* 2,*j* deve ser selecionado de forma que:
 

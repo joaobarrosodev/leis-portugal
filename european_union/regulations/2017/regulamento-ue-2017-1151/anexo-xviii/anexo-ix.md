@@ -32,9 +32,9 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 0.2. Tipo: …
 
-— Variante ([^62^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158)): …
+— Variante ([^63^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163)): …
 
-— Versão [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Versão [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
 0.2.1. Designação comercial: …
 
@@ -50,7 +50,7 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 está conforme em todos os aspetos ao modelo descrito na homologação (…*número da homologação, incluindo o número de eventual extensão*) emitida em (… *data de emissão*) e
 
-pode ser matriculado a título definitivo nos Estados-Membros cujo trânsito circula pela direita/esquerda ([^63^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0159)) e utilizam unidades do sistema métrico/imperial ([^64^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0160)) para o indicador de velocidade, bem como unidades do sistema métrico/imperial [(64)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0160) para o conta-quilómetros (se aplicável) ([^65^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0161)).
+pode ser matriculado a título definitivo nos Estados-Membros cujo trânsito circula pela direita/esquerda ([^64^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0164)) e utilizam unidades do sistema métrico/imperial ([^65^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0165)) para o indicador de velocidade, bem como unidades do sistema métrico/imperial [(65)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0165) para o conta-quilómetros (se aplicável) ([^66^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0166)).
 
 (Local) (Data): … (Assinatura): …
 
@@ -62,9 +62,9 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 0.2. Tipo: …
 
-— Variante [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Variante [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
-— Versão [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Versão [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
 0.2.1. Designação comercial: …
 
@@ -80,7 +80,7 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 está conforme em todos os aspetos ao modelo descrito na homologação (…*número da homologação, incluindo o número de eventual extensão*) emitida em (… *data de emissão*) e
 
-pode ser matriculado a título definitivo nos Estados-Membros cujo trânsito circula pela direita/esquerda [(63)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0159) e utilizam unidades do sistema métrico/imperial [(64)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0160) para o indicador de velocidade, bem como unidades do sistema métrico/imperial [(64)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0160) para o conta-quilómetros (se aplicável) [(65)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0161).
+pode ser matriculado a título definitivo nos Estados-Membros cujo trânsito circula pela direita/esquerda [(64)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0164) e utilizam unidades do sistema métrico/imperial [(65)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0165) para o indicador de velocidade, bem como unidades do sistema métrico/imperial [(65)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0165) para o conta-quilómetros (se aplicável) [(66)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0166).
 
 (Local) (Data): … (Assinatura): …
 
@@ -90,9 +90,9 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 0.2. Tipo: …
 
-— Variante [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Variante [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
-— Versão [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Versão [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
 0.2.1. Designação comercial: …
 
@@ -100,9 +100,9 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 — Tipo: …
 
-— Variante [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Variante [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
-— Versão [(62)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0158): …
+— Versão [(63)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0163): …
 
 0.4. Categoria do veículo: …
 
@@ -116,11 +116,11 @@ O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
 0.10. Número de identificação do veículo: …
 
-a) foi completado e alterado ([^66^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)) do seguinte modo: … e
+a) foi completado e alterado ([^67^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)) do seguinte modo: … e
 
 b) está conforme em todos os aspetos ao modelo descrito na homologação (…*número da homologação, incluindo o número de eventual extensão*) emitida em (… *data de emissão*) e
 
-c) pode ser matriculado a título definitivo nos Estados-Membros cujo trânsito circula pela direita/esquerda [(63)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0159) e utilizam unidades do sistema métrico/imperial [(64)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0160) para o indicador de velocidade, bem como unidades do sistema métrico/imperial [(64)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0160) para o conta-quilómetros (se aplicável) [(65)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0161).
+c) pode ser matriculado a título definitivo nos Estados-Membros cujo trânsito circula pela direita/esquerda [(64)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0164) e utilizam unidades do sistema métrico/imperial [(65)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0165) para o indicador de velocidade, bem como unidades do sistema métrico/imperial [(65)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0165) para o conta-quilómetros (se aplicável) [(66)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0166).
 
 (Local) (Data): … (Assinatura): …
 
@@ -130,7 +130,7 @@ Anexos: … Certificado de conformidade emitido em cada fase anterior.
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos ([^67^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163)): … mm
+4. Distância entre eixos ([^68^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168)): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -180,29 +180,29 @@ Anexos: … Certificado de conformidade emitido em cada fase anterior.
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima ([^68^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164)): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima ([^69^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169)): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) ([^69^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165))
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) ([^70^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170))
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 29. Velocidade máxima: … km/h
 
@@ -214,17 +214,17 @@ Anexos: … Certificado de conformidade emitido em cada fase anterior.
 
 3. … mm
 
-35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) ([^70^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166)): …
+35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) ([^71^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171)): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-38. Código da carroçaria ([^71^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167)): …
+38. Código da carroçaria ([^72^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172)): …
 
-40. Cor do veículo ([^72^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0168)): …
+40. Cor do veículo ([^73^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0173)): …
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) ([^73^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169)): …
+42. Número de lugares sentados (incluindo o do condutor) ([^74^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174)): …
 
 42.1. Lugar(es) sentado(s) designado(s) para ser(em) utilizado(s) apenas com o veículo imobilizado: …
 
@@ -236,7 +236,7 @@ Anexos: … Certificado de conformidade emitido em cada fase anterior.
 
 — Em movimento: … dB(A)
 
-47. Nível das emissões de escape ([^74^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170)): Euro …
+47. Nível das emissões de escape ([^75^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175)): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -252,13 +252,13 @@ Anexos: … Certificado de conformidade emitido em cada fase anterior.
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape ([^75^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171)) ([^76^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172)) ([^77^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173)):
+48. Emissões de escape ([^76^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176)) ([^77^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177)) ([^78^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178)):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo I ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo I ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -266,7 +266,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) ([^78^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0174)):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) ([^79^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0179)):
 
 | Valores NEDC | Emissões de CO2 | Consumo de combustível em caso de ensaio das emissões em conformidade com o Regulamento (CE) n.º 692/2008 |
 | --- | --- | --- |
@@ -281,9 +281,9 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | --- | --- | --- |
 | Autonomia elétrica |  | … km |
 
-3.1. Código geral das ecoinovações ([^79^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0175)): …
+3.1. Código geral das ecoinovações ([^80^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0180)): …
 
-3.2. Redução total das emissões de CO2 devido às ecoinovações ([^80^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0176)) (repetir para cada combustível de referência ensaiado):
+3.2. Redução total das emissões de CO2 devido às ecoinovações ([^81^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0181)) (repetir para cada combustível de referência ensaiado):
 
 3.2.1. Redução NEDC: … g/km (se aplicável)
 
@@ -310,7 +310,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações ([^81^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177)) …
+52. Observações ([^82^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182)) …
 
 Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
@@ -322,7 +322,7 @@ Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -376,7 +376,7 @@ Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) ([^82^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178))
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) ([^83^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183))
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -414,29 +414,29 @@ Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -450,21 +450,21 @@ Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
 3. … mm etc.
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
-39. Classe do veículo: classe I/classe II/classe III/classe A/classe B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+39. Classe do veículo: classe I/classe II/classe III/classe A/classe B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) [(73)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169): …
+42. Número de lugares sentados (incluindo o do condutor) [(74)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174): …
 
 42.1. Lugar(es) sentado(s) designado(s) para ser(em) utilizado(s) apenas com o veículo imobilizado: …
 
@@ -474,11 +474,11 @@ Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -494,13 +494,13 @@ Combinação pneus/rodas: parâmetros técnicos (sem referência à RR)
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo I ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo I ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -508,7 +508,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(78)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0174):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(79)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0179):
 
 | Valores NEDC | Emissões de CO2 | Consumo de combustível em caso de ensaio de emissões NEDC em conformidade com o Regulamento (CE) n.º 692/2008 |
 | --- | --- | --- |
@@ -523,9 +523,9 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | --- | --- | --- |
 | Autonomia elétrica |  | … km |
 
-3.1. Código geral das ecoinovações [(79)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0175): …
+3.1. Código geral das ecoinovações [(80)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0180): …
 
-3.2. Redução total das emissões de CO2 devido às ecoinovações [(80)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0176) (repetir para cada combustível de referência ensaiado):
+3.2. Redução total das emissões de CO2 devido às ecoinovações [(81)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0181) (repetir para cada combustível de referência ensaiado):
 
 3.2.1. Redução NEDC: … g/km (se aplicável)
 
@@ -552,7 +552,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -562,7 +562,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -616,7 +616,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -654,29 +654,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -688,21 +688,21 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
-39. Classe do veículo: classe I/classe II/classe III/classe A/classe B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+39. Classe do veículo: classe I/classe II/classe III/classe A/classe B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) [(73)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169): …
+42. Número de lugares sentados (incluindo o do condutor) [(74)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174): …
 
 42.1. Lugar(es) sentado(s) designado(s) para ser(em) utilizado(s) apenas com o veículo imobilizado: …
 
@@ -714,11 +714,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -734,7 +734,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
@@ -750,7 +750,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -758,7 +758,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -792,7 +792,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 13.2. Massa do veículo sem carga: … kg
 
-14. Massa do veículo de base em ordem de marcha: … kg [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) ([^83^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0179))
+14. Massa do veículo de base em ordem de marcha: … kg [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) ([^84^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0184))
 
 16. Massas máximas tecnicamente admissíveis
 
@@ -826,29 +826,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -862,27 +862,27 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. … mm
 
-35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
-40. Cor do veículo [(72)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0168): …
+40. Cor do veículo [(73)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0173): …
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) [(73)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169): …
+42. Número de lugares sentados (incluindo o do condutor) [(74)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -898,13 +898,13 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo 1 ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo 1 ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -912,7 +912,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(78)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0174):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(79)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0179):
 
 | Valores NEDC | Emissões de CO2 | Consumo de combustível em caso de ensaio das emissões em conformidade com o Regulamento (CE) n.º 692/2008 |
 | --- | --- | --- |
@@ -926,9 +926,9 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | --- | --- | --- |
 | Autonomia elétrica |  | … km |
 
-3.1. Código geral das ecoinovações [(79)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0175): …
+3.1. Código geral das ecoinovações [(80)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0180): …
 
-3.2. Redução total das emissões de CO2 devido às ecoinovações [(80)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0176) (repetir para cada combustível de referência ensaiado):
+3.2. Redução total das emissões de CO2 devido às ecoinovações [(81)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0181) (repetir para cada combustível de referência ensaiado):
 
 3.2.1. Redução NEDC: … g/km (se aplicável)
 
@@ -953,11 +953,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | Autonomia elétrica (EAER) |  | … km |
 | Autonomia elétrica (cidade) (EAER city) |  | … km |
 
-50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162):
+50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167):
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 Lista de pneus: parâmetros técnicos (sem referência à RR)
 
@@ -969,7 +969,7 @@ Lista de pneus: parâmetros técnicos (sem referência à RR)
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -1027,7 +1027,7 @@ Lista de pneus: parâmetros técnicos (sem referência à RR)
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -1067,29 +1067,29 @@ Lista de pneus: parâmetros técnicos (sem referência à RR)
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Classe de veículo híbrido (elétrico): OVC-HEV/NOVC-HEV/OVC-FCHV/ NOVC-FCHV [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -1099,27 +1099,27 @@ Lista de pneus: parâmetros técnicos (sem referência à RR)
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda/classe de resistência ao rolamento (se aplicável) [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) [(73)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169): …
+42. Número de lugares sentados (incluindo o do condutor) [(74)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -1135,13 +1135,13 @@ Lista de pneus: parâmetros técnicos (sem referência à RR)
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo 1 ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo 1 ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -1149,7 +1149,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(78)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0174):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(79)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0179):
 
 | Valores NEDC | Emissões de CO2 | Consumo de combustível em caso de ensaio das emissões em conformidade com o Regulamento (CE) n.º 692/2008 |
 | --- | --- | --- |
@@ -1163,9 +1163,9 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | --- | --- | --- |
 | Autonomia elétrica |  | … km |
 
-3.1. Código geral das ecoinovações [(79)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0175): …
+3.1. Código geral das ecoinovações [(80)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0180): …
 
-3.2. Redução total das emissões de CO2 devido às ecoinovações [(80)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0176) (repetir para cada combustível de referência ensaiado):
+3.2. Redução total das emissões de CO2 devido às ecoinovações [(81)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0181) (repetir para cada combustível de referência ensaiado):
 
 3.2.1. Redução NEDC: … g/km (se aplicável)
 
@@ -1190,11 +1190,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | Autonomia elétrica (EAER) |  | … km |
 | Autonomia elétrica (cidade) (EAER city) |  | … km |
 
-50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162):
+50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167):
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -1204,7 +1204,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -1262,7 +1262,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -1302,29 +1302,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -1334,27 +1334,27 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) [(73)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169): …
+42. Número de lugares sentados (incluindo o do condutor) [(74)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -1370,7 +1370,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
@@ -1384,17 +1384,17 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162):
+50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167):
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
 1.1. Número e posição de eixos com rodado duplo: …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -1460,23 +1460,23 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
-50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162):
+50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167):
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -1484,7 +1484,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 2. Eixos direcionais (número, posição): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -1538,7 +1538,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. … kg etc.
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -1566,23 +1566,23 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-38. Código da carroçaria [(71)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0167): …
+38. Código da carroçaria [(72)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0172): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …å
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …å
 
-50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162):
+50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: Sim/classe(s): …/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167):
 
 51. Para os veículos para fins especiais: designação em conformidade com o anexo II, secção 5: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 O abaixo-assinado [… (*nome completo e funções*)] certifica que o veículo:
 
@@ -1642,7 +1642,7 @@ não pode ser matriculado a título definitivo sem homologações complementares
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -1710,29 +1710,29 @@ não pode ser matriculado a título definitivo sem homologações complementares
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 29. Velocidade máxima: … km/h
 
@@ -1744,17 +1744,17 @@ não pode ser matriculado a título definitivo sem homologações complementares
 
 3. … mm
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 41. Número e configuração das portas: …
 
-42. Número de lugares sentados (incluindo o do condutor) [(73)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0169): …
+42. Número de lugares sentados (incluindo o do condutor) [(74)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0174): …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -1770,13 +1770,13 @@ não pode ser matriculado a título definitivo sem homologações complementares
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo 1 ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo 1 ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -1784,7 +1784,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176):
 
 |  | Emissões de CO2 | Consumo de combustível |
 | --- | --- | --- |
@@ -1797,7 +1797,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | --- | --- | --- |
 | Autonomia elétrica |  | … km |
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -1807,7 +1807,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -1867,7 +1867,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -1905,29 +1905,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -1941,11 +1941,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. … mm
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
@@ -1953,11 +1953,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -1973,13 +1973,13 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo 1 ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo 1 ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -1987,7 +1987,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -1997,7 +1997,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -2057,7 +2057,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -2095,29 +2095,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -2129,11 +2129,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
@@ -2141,11 +2141,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -2161,7 +2161,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
@@ -2175,7 +2175,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -2183,7 +2183,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -2255,29 +2255,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -2291,9 +2291,9 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. … mm
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
@@ -2301,11 +2301,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -2321,13 +2321,13 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo 1 ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo 1 ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -2335,7 +2335,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176):
 
 |  | Emissões de CO2 | Consumo de combustível |
 | --- | --- | --- |
@@ -2348,11 +2348,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 | --- | --- | --- |
 | Autonomia elétrica |  | … km |
 
-3.1. Código geral das ecoinovações [(79)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0175): …
+3.1. Código geral das ecoinovações [(80)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0180): …
 
-3.2. Redução total das emissões de CO2 devido às ecoinovações [(80)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0176) (repetir para cada combustível de referência ensaiado): …
+3.2. Redução total das emissões de CO2 devido às ecoinovações [(81)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0181) (repetir para cada combustível de referência ensaiado): …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -2362,7 +2362,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -2422,7 +2422,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -2462,29 +2462,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -2494,11 +2494,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
@@ -2506,11 +2506,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -2526,13 +2526,13 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
-1.1. Procedimento de ensaio: Tipo 1 ou ESC [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.1. Procedimento de ensaio: Tipo 1 ou ESC [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+1.2. Procedimento de ensaio: Tipo 1 (valores médios NEDC, valores mais elevados WLTP) ou WHSC (EURO VI) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 2.1. Procedimento de ensaio: ETC (se aplicável)
 
@@ -2540,7 +2540,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -2550,7 +2550,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. Eixos motores (número, posição, interligação): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -2610,7 +2610,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 16.4. Massa máxima tecnicamente admissível do conjunto: …kg
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -2650,29 +2650,29 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 22. Princípio de funcionamento: …
 
-23. Modo elétrico puro: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23. Modo elétrico puro: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-23.1. Veículo híbrido (elétrico): sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+23.1. Veículo híbrido (elétrico): sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 24. Número e disposição dos cilindros: …
 
 25. Cilindrada: … cm^3^
 
-26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26. Combustível: Gasóleo/gasolina/GPL/GNC-biometano/GNL/etanol/biodiesel/hidrogénio [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.1. Monocombustível/bicombustível/multicombustível/duplo combustível [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+26.2. (Duplo combustível apenas) Tipo 1A/Tipo 1B/Tipo 2A/Tipo 2B/Tipo 3B [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 27. Potência máxima
 
-27.1. Potência útil máxima [(68)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0164): … kW a… min^–1^ (motor de combustão interna) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+27.1. Potência útil máxima [(69)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0169): … kW a… min^–1^ (motor de combustão interna) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-27.2. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.2. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.3. Potência horária máxima: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.3. Potência horária máxima: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
-27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(69)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0165)
+27.4. Potência máxima de 30 minutos: … kW (motor elétrico) [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(70)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0170)
 
 28. Caixa de velocidades (tipo): …
 
@@ -2682,11 +2682,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+33. Eixo(s) motor(es) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
-36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+36. Ligações dos travões do reboque: mecânicas/elétricas/pneumáticas/hidráulicas [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
 37. Pressão na linha de alimentação para o sistema de travagem do reboque: … bar
 
@@ -2694,11 +2694,11 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
 46. Nível sonoro
 
-47. Nível das emissões de escape [(74)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0170): Euro …
+47. Nível das emissões de escape [(75)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0175): Euro …
 
 47.1. Instalados para o ensaio de emissões
 
@@ -2714,7 +2714,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 47.1.3.2. f2, N/(km/h)^2^
 
-48. Emissões de escape [(75)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0171) [(76)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0172) [(77)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0173):
+48. Emissões de escape [(76)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0176) [(77)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0177) [(78)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0178):
 
 Número do ato regulamentar de base e do último ato regulamentar modificativo aplicável: …
 
@@ -2728,13 +2728,13 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
 1.1. Número e posição de eixos com rodado duplo: …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -2806,17 +2806,17 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 1. Número de eixos: … e rodas: …
 
@@ -2824,7 +2824,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 2. Eixos direcionais (número, posição): …
 
-4. Distância entre eixos [(67)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0163): … mm
+4. Distância entre eixos [(68)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0168): … mm
 
 4.1. Espaçamento dos eixos:
 
@@ -2884,7 +2884,7 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 3. … kg etc.
 
-17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162) [(82)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0178)
+17. Massas máximas admissíveis para efeitos de matrícula/circulação no tráfego nacional/internacional [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167) [(83)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0183)
 
 17.1. Massas máximas em carga admissíveis para efeitos de matrícula/circulação: … kg
 
@@ -2912,17 +2912,17 @@ Número do ato regulamentar de base e do último ato regulamentar modificativo a
 
 32. Posição do(s) eixo(s) carregável(eis): …
 
-34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162)
+34. Eixo(s) equipado(s) com suspensão pneumática ou equivalente: sim/não [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167)
 
-35. Combinação pneu/roda [(70)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0166): …
+35. Combinação pneu/roda [(71)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0171): …
 
 44. Número ou marca de homologação do dispositivo de engate (se instalado): …
 
 45. Tipos ou classes de dispositivos de engate que podem ser instalados: …
 
-45.1. Valores característicos [(66)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0162): D: …/ V: …/ S: …/ U: …
+45.1. Valores característicos [(67)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0167): D: …/ V: …/ S: …/ U: …
 
-52. Observações [(81)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0177): …
+52. Observações [(82)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0182): …
 
 — —
 

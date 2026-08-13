@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-27 | REGULAMENTO (UE) 2017/1154 DA COMISSÃO de 7 de junho de 2017 e mais 1 ato |
 | 2019-01-01 | leis-portugal (ato por identificar) |
 | 2023-09-01 | REGULAMENTO (UE) 2018/1832 e mais 2 atos |
+| 2026-08-13 | REGULAMENTO (UE) 2026/1791 |

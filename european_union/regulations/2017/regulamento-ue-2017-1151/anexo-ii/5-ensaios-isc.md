@@ -44,7 +44,7 @@ Os veículos não devem ter sofrido alterações aerodinâmicas que não possam 
 
 Deve excluir-se um veículo do ensaio ISC se a informação armazenada no computador de bordo indicar que o veículo foi utilizado após a apresentação de um código de falha e que não foi realizada uma reparação de acordo com as especificações do fabricante.
 
-Deve excluir-se um veículo do ensaio ISC se o combustível do depósito do veículo não cumprir as normas aplicáveis estabelecidas na Diretiva 98/70/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0056)) ou se existirem provas ou registos de abastecimento com um tipo de combustível impróprio.
+Deve excluir-se um veículo do ensaio ISC se o combustível do depósito do veículo não cumprir as normas aplicáveis estabelecidas na Diretiva 98/70/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0060)) ou se existirem provas ou registos de abastecimento com um tipo de combustível impróprio.
 
 Antes ou depois da realização dos ensaios ISC, os veículos aceites para ensaio devem ser objeto de um diagnóstico de falhas e de qualquer operação de manutenção normal que seja necessária em conformidade com o apêndice 1.
 

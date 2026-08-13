@@ -22,9 +22,9 @@ Soma dos fatores de utilização calculados até ao período (j-1).
 
 | Parâmetro | Valor |
 | --- | --- |
-| dnea [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0182) | 800 km |
-| dneb [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0182) | 2 200 km |
-| dnec [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0182) | 4 260 km |
+| dnea [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0187) | 800 km |
+| dneb [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0187) | 2 200 km |
+| dnec [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0187) | 4 260 km |
 | C1 | 26,25 |
 | C2 | – 38,94 |
 | C3 | – 631,05 |

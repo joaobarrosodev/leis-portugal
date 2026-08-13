@@ -4,9 +4,9 @@ Os sensores ou o equipamento auxiliar utilizados para determinar, por exemplo, t
 
 | Parâmetros de medição | Rigor |
 | --- | --- |
-| Caudal de combustível [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0079) | ± 1 % da leitura [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0080) |
-| Caudal de ar [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0081) | ± 2 % da leitura |
-| Velocidade do veículo [(^4^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0082) | ± 1,0 km/h em valores absolutos |
+| Caudal de combustível [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0084) | ± 1 % da leitura [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0085) |
+| Caudal de ar [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0086) | ± 2 % da leitura |
+| Velocidade do veículo [(^4^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0087) | ± 1,0 km/h em valores absolutos |
 | Temperaturas ≤ 600 K | ± 2 K em valores absolutos |
 | Temperaturas > 600 K | ± 0,4 % da leitura em Kelvin |
 | Pressão ambiente | ± 0,2 kPa em valores absolutos |

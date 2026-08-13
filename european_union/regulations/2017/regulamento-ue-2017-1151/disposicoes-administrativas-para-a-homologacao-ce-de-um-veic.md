@@ -1,6 +1,6 @@
 ##### Disposições administrativas para a homologação CE de um veículo no que respeita às emissões
 
-1. Uma vez cumpridos todos os requisitos pertinentes, a entidade homologadora concede uma homologação CE e emite um número de homologação em conformidade com o sistema de numeração estabelecido no anexo IV do Regulamento de Execução (UE) 2020/683 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0005)).
+1. Uma vez cumpridos todos os requisitos pertinentes, a entidade homologadora concede uma homologação CE e emite um número de homologação em conformidade com o sistema de numeração estabelecido no anexo IV do Regulamento de Execução (UE) 2020/683 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 Sem prejuízo do disposto no anexo IV do Regulamento (UE) 2020/683, a parte 3 do número de homologação deve obedecer ao disposto no anexo I, apêndice 6.
 

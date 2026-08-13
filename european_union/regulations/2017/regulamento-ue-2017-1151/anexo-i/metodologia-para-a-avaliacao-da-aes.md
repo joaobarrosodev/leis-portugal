@@ -8,7 +8,7 @@ A avaliação da AES realizada pela entidade homologadora deve incluir, pelo men
 
 (b) Sempre que uma tecnologia ou conceção que permita um melhor controlo das emissões esteja disponível no mercado aquando da avaliação preliminar da AES, deve ser utilizada sem modulação injustificada.
 
-2) Quando utilizado para justificar uma AES, deve demonstrar-se e documentar de forma adequada o risco de danos súbitos e irreparáveis no «conversor de energia de propulsão e na transmissão», conforme definido na Resolução Mútua n.º 2 (MR2) dos acordos da UNECE, de 1958 e 1998, que contêm Definições do Sistema de Propulsão do Veículo ([^12^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0024)), incluindo as informações a seguir:
+2) Quando utilizado para justificar uma AES, deve demonstrar-se e documentar de forma adequada o risco de danos súbitos e irreparáveis no «conversor de energia de propulsão e na transmissão», conforme definido na Resolução Mútua n.º 2 (MR2) dos acordos da UNECE, de 1958 e 1998, que contêm Definições do Sistema de Propulsão do Veículo ([^12^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0026)), incluindo as informações a seguir:
 
 (a) A prova de danos catastróficos do motor (ou seja, súbitos e irreparáveis) deve ser apresentada pelo fabricante, juntamente com uma avaliação de risco que inclua uma avaliação da probabilidade de ocorrência do risco e da gravidade das consequências possíveis, incluindo os resultados de ensaios realizados para esse efeito;
 

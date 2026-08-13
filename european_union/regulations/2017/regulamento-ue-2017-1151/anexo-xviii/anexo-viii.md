@@ -14,7 +14,7 @@ Número do ato regulamentar de base e do último ato regulamentar de alteração
 
 Indicar o último ato regulamentar de alteração aplicável à homologação. No caso de o ato regulamentar ter duas ou mais fases de aplicação, indicar também a fase de aplicação: …
 
-Combustível(eis) ([^38^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0121)) … (gasóleo, gasolina, GPL, GN, bicombustíveis: gasolina/GN, GPL, GN/biometano, multicombustível: gasolina/etanol …)
+Combustível(eis) ([^39^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0126)) … (gasóleo, gasolina, GPL, GN, bicombustíveis: gasolina/GN, GPL, GN/biometano, multicombustível: gasolina/etanol …)
 
 | Variante/versão: | … | … | … |
 | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Tipo 2, ensaio à velocidade elevada de marcha lenta sem carga:
 
 2.1.4. Ensaio de tipo 4 (emissões por evaporação): … g/ensaio
 
-| 2.1.5. | Ensaio de tipo 5 (durabilidade dos dispositivos antipoluição): — Distância percorrida para envelhecimento (km) (por exemplo, 160 000 km): … — Fator de deterioração DF: calculado/fixo ([^43^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0126)) — Valores: Variante/versão: … … … CO … … … THC … … … NMHC … … … NOx: … … … THC + NOx: … … … Massa de partículas (PM) … … … Número de partículas (P) (^1^) … … … |  |  |
+| 2.1.5. | Ensaio de tipo 5 (durabilidade dos dispositivos antipoluição): — Distância percorrida para envelhecimento (km) (por exemplo, 160 000 km): … — Fator de deterioração DF: calculado/fixo ([^44^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0131)) — Valores: Variante/versão: … … … CO … … … THC … … … NMHC … … … NOx: … … … THC + NOx: … … … Massa de partículas (PM) … … … Número de partículas (P) (^1^) … … … |  |  |
 | --- | --- | --- | --- |
 | Variante/versão: | … | … | … |
 | CO | … | … | … |
@@ -75,11 +75,11 @@ Tipo 2, ensaio à velocidade elevada de marcha lenta sem carga:
 | CO (g/km) | … | … | … |
 | THC (g/km) | … | … | … |
 
-2.1.7. OBD: sim/não ([^44^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0127))
+2.1.7. OBD: sim/não ([^45^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0132))
 
 Indicar o último ato regulamentar de alteração aplicável à homologação. No caso de o ato regulamentar ter duas ou mais fases de aplicação, indicar também a fase de aplicação:…
 
-Combustível(eis) ([^45^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0128)) … (gasóleo, gasolina, GPL, GN, etanol, etc.)
+Combustível(eis) ([^46^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0133)) … (gasóleo, gasolina, GPL, GN, etanol, etc.)
 
 | Variante/versão: | … | … | … |
 | --- | --- | --- | --- |
@@ -128,19 +128,19 @@ Número do ato regulamentar de base e do último ato regulamentar de alteração
 | Emissão mássica de CO2 (condições urbanas) (g/km) | … | … | … |
 | Emissão mássica de CO2 (condições extraurbanas) (g/km) | … | … | … |
 | Emissão mássica de CO2 (combinadas) (g/km) | … | … | … |
-| Consumo de combustível (condições urbanas) (l/100 km) [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0138) | … | … | … |
-| Consumo de combustível (condições extraurbanas) (l/100 km) [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0139) | … | … | … |
-| Consumo de combustível (combinadas) (l/100 km) [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0140) | … | … | … |
+| Consumo de combustível (condições urbanas) (l/100 km) [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0143) | … | … | … |
+| Consumo de combustível (condições extraurbanas) (l/100 km) [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0144) | … | … | … |
+| Consumo de combustível (combinadas) (l/100 km) [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0145) | … | … | … |
 | (^1^) A unidade “l/100 km” é substituída por “m^3^/100 km” no caso de veículos alimentados a GN e H2GN, e por “kg/100 km” no caso dos veículos alimentados a hidrogénio. (^2^) A unidade “l/100 km” é substituída por “m^3^/100 km” no caso de veículos alimentados a GN e H2GN, e por “kg/100 km” no caso dos veículos alimentados a hidrogénio. (^3^) A unidade “l/100 km” é substituída por “m^3^/100 km” no caso de veículos alimentados a GN e H2GN, e por “kg/100 km” no caso dos veículos alimentados a hidrogénio. |  |  |  |
 
-| Identificador da família de interpolação [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0141) | Variante/versões |
+| Identificador da família de interpolação [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0146) | Variante/versões |
 | --- | --- |
 | … | … |
 | … | … |
 | … | … |
 | (^1^) O formato do identificador de interpolação é explicitado no anexo XIX, ponto 5.0, do Regulamento (UE) 2017/1151 da Comissão, de 1 de junho de 2017, que completa o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos, que altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 692/2008 da Comissão e o Regulamento (UE) n.º 1230/2012 da Comissão, e revoga o Regulamento (CE) n.º 692/2008 da Comissão (JO L 175 de 7.7.2017, p. 1). |  |
 
-| Identificador da família de matrizes de resistência ao avanço em estrada [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0142) | Variante/versões |
+| Identificador da família de matrizes de resistência ao avanço em estrada [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0147) | Variante/versões |
 | --- | --- |
 | … | … |
 | … | … |
@@ -290,22 +290,22 @@ Nos termos do Regulamento n.º 83 (se aplicável)
 
 |  | Variante/Versão: … |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Decisão que aprova a ecoinovação [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0149) | Código da ecoinovação [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0150) | Tipo 1/I (NEDC/ciclo WLTP) | 1. Emissões de CO2 do veículo de referência (g/km) | 2. Emissões de CO2 do veículo ecoinovador (g/km) | 3. Emissões de CO2 do veículo de referência no ciclo de ensaio do tipo 1 [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0151) | 4. Emissões de CO2 do veículo ecoinovador no ciclo de ensaio do tipo 1 (= 3.5.1.3 do anexo I) | 5. Taxa de utilização (TU), ou seja, proporção de tempo de utilização da tecnologia em condições normais de funcionamento. | Redução das emissões de CO2 ((1 – 2) – (3 – 4)) * 5 |
+| Decisão que aprova a ecoinovação [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0154) | Código da ecoinovação [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0155) | Tipo 1/I (NEDC/ciclo WLTP) | 1. Emissões de CO2 do veículo de referência (g/km) | 2. Emissões de CO2 do veículo ecoinovador (g/km) | 3. Emissões de CO2 do veículo de referência no ciclo de ensaio do tipo 1 [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0156) | 4. Emissões de CO2 do veículo ecoinovador no ciclo de ensaio do tipo 1 (= 3.5.1.3 do anexo I) | 5. Taxa de utilização (TU), ou seja, proporção de tempo de utilização da tecnologia em condições normais de funcionamento. | Redução das emissões de CO2 ((1 – 2) – (3 – 4)) * 5 |
 | xxx/201x | … | … | … | … | … | … | … | … |
 | … | … | … | … | … | … | … | … | … |
 | … | … | … | … | … | … | … | … | … |
-|  | Total da redução de emissões de CO2 em NEDC (g/km) [(^4^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0152) | … |  |  |  |  |  |  |
+|  | Total da redução de emissões de CO2 em NEDC (g/km) [(^4^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0157) | … |  |  |  |  |  |  |
 | (^1^) (^h4^) Número da decisão da Comissão que aprova a ecoinovação. (^2^) (^h5^) Código atribuído na Decisão da Comissão que aprova a ecoinovação. (^3^) (^h6^) Se for aplicado um método de modelização em vez do ciclo de ensaio de tipo 1, este valor deve ser o valor indicado pelo método de modelização. (^4^) (^h7^) Soma das reduções de emissões de CO2 de cada ecoinovação no ensaio de tipo I em conformidade com o Regulamento n.º 83 da UNECE. |  |  |  |  |  |  |  |  |
 
 Nos termos do anexo XXI do Regulamento (UE) 2017/1151 (se aplicável)
 
 |  | Variante/Versão: … |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Decisão que aprova a ecoinovação [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0153) | Código da ecoinovação [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0154) | Tipo 1/I (NEDC/ciclo WLTP) | 1. Emissões de CO2 do veículo de referência (g/km) | 2. Emissões de CO2 do veículo ecoinovador (g/km) | 3. Emissões de CO2 do veículo de referência no ciclo de ensaio do tipo 1 [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0155) | 4. Emissões de CO2 do veículo ecoinovador no ciclo de ensaio do tipo 1 | 5. Taxa de utilização (TU), ou seja, proporção de tempo de utilização da tecnologia em condições normais de funcionamento. | Redução das emissões de CO2 ((1 – 2) – (3 – 4)) * 5 |
+| Decisão que aprova a ecoinovação [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0158) | Código da ecoinovação [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0159) | Tipo 1/I (NEDC/ciclo WLTP) | 1. Emissões de CO2 do veículo de referência (g/km) | 2. Emissões de CO2 do veículo ecoinovador (g/km) | 3. Emissões de CO2 do veículo de referência no ciclo de ensaio do tipo 1 [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0160) | 4. Emissões de CO2 do veículo ecoinovador no ciclo de ensaio do tipo 1 | 5. Taxa de utilização (TU), ou seja, proporção de tempo de utilização da tecnologia em condições normais de funcionamento. | Redução das emissões de CO2 ((1 – 2) – (3 – 4)) * 5 |
 | xxx/201x | … | … | … | … | … | … | … | … |
 | … | … | … | … | … | … | … | … | … |
 | … | … | … | … | … | … | … | … | … |
-|  | Total da redução de emissões de CO2 no WLTP (g/km) [(^4^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0156) |  |  |  |  |  |  |  |
+|  | Total da redução de emissões de CO2 no WLTP (g/km) [(^4^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0161) |  |  |  |  |  |  |  |
 | (^1^) (^h4^) Número da decisão da Comissão que aprova a ecoinovação. (^2^) (^h5^) Código atribuído na Decisão da Comissão que aprova a ecoinovação. (^3^) (^h6^) Se for aplicado um método de modelização em vez do ciclo de ensaio de tipo 1, este valor deve ser o valor indicado pelo método de modelização. (^4^) (^h7^) Soma das reduções de emissões de CO2 de cada ecoinovação no ensaio do tipo 1 em conformidade com o anexo XXI, subanexo 4, do Regulamento (UE) 2017/1151. |  |  |  |  |  |  |  |  |
 
 (^h^) Ecoinovações.

@@ -1,6 +1,6 @@
 #### 3.3. Seleção de veículos para ensaios PEMS
 
-Os ensaios PEMS não devem ser exigidos para cada «*modelo de veículo no que se refere às emissões em condições reais de circulação*». O fabricante do veículo pode agrupar vários modelos de veículos no que respeita às emissões, para formar uma «*família de ensaios PEMS*» em conformidade com os requisitos do ponto 3.3.1, que devem ser validados em conformidade com os requisitos do ponto 3.4.
+Os ensaios PEMS não devem ser exigidos para cada « *modelo de veículo no que se refere às emissões* ». O fabricante do veículo pode agrupar vários modelos de veículos no que respeita às emissões para formar uma «família de ensaio PEMS» em conformidade com os requisitos do ponto 3.3.1, que devem ser validados em conformidade com os requisitos do ponto 3.4.
 
 | N | — | Número de modelos de veículos no que respeita às emissões |
 | --- | --- | --- |

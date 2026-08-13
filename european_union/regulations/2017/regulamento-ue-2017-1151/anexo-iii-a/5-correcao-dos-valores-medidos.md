@@ -1,13 +1,6 @@
 #### 5. CORREÇÃO DOS VALORES MEDIDOS
 
-| cref,z |  | é a concentração de referência do gás de colocação no zero (geralmente zero) [ppm] |
-| --- | --- | --- |
-| cref,s |  | é a concentração de referência do gás de regulação da sensibilidade [ppm] |
-| cpre,z |  | é a concentração do gás de colocação no zero medida pelo analisador antes do ensaio [ppm] |
-| cpre,s |  | é a concentração do gás de regulação da sensibilidade medida pelo analisador antes do ensaio [ppm] |
-| cpost,z |  | é a concentração do gás de colocação no zero medida pelo analisador após o ensaio [ppm] |
-| cpost,s |  | é a concentração do gás de regulação da sensibilidade medida pelo analisador após o ensaio [ppm] |
-| cgas |  | é a concentração do gás da amostra [ppm] |
+A correção da deriva deve ser calculada em conformidade com o ponto 5.0 do anexo 7 do Regulamento n.º 168 da ONU.
 
 Se as emissões forem medidas em base seca, as concentrações medidas devem ser convertidas em base húmida, de acordo com a fórmula seguinte:
 

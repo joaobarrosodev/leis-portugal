@@ -51,7 +51,7 @@ Para mais do que um ICE, repetir o ponto
 | Binário útil máximo | : |  | Nm | a |  | rpm |  |
 | Lubrificante do motor | : | marca e tipo |  |  |  |  |  |
 | Sistema de arrefecimento | : | tipo: ar/água/óleo |  |  |  |  |  |
-| Isolamento | : | material, quantidade, localização, volume nominal e peso nominal [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0048) |  |  |  |  |  |
+| Isolamento | : | material, quantidade, localização, volume nominal e peso nominal [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0052) |  |  |  |  |  |
 | (^1^) É permitida uma tolerância de +/- 10 % para o volume e o peso. |  |  |  |  |  |  |  |
 
 Para mais do que um combustível de ensaio, repetir o ponto
@@ -122,7 +122,7 @@ Para mais do que uma transmissão, repetir o ponto
 | Circunferência dinâmica (m) | : |  |
 | Pressão dos pneus (kPa) | : |  |
 
-Relações de transmissão (RT), relações primárias (RP) e [velocidade do veículo (km/h)] / (velocidade do motor (1 000 (mín.–^1^)] (V1 000 ) para cada uma das relações da caixa de velocidades (RB).
+Relações de transmissão (RT), relações primárias (RP) e [velocidade do veículo (km/h)] / (velocidade do motor (1 000 (mín.–^1^)] (V 1 000 ) para cada uma das relações da caixa de velocidades (RB).
 
 | RB | RP | RT | V1000 |
 | --- | --- | --- | --- |
@@ -223,7 +223,7 @@ Poderá haver mais do que uma eletrónica de potência (PE, sigla inglesa) (conv
 | --- | --- | --- | --- | --- | --- |
 | Valor medido M CO2,p,1/MCO2,c,2 |  |  |  |  |  |
 | Valor medido corrigido de velocidade e distância MCO2,p,2b/MCO2,c,2b |  |  |  |  |  |
-| Coeficiente de correção RCB [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0049) |  |  |  |  |  |
+| Coeficiente de correção RCB [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0053) |  |  |  |  |  |
 | MCO2,p,3 / MCO2,c,3 |  |  |  |  |  |
 | (^1^) Correção tal como referida no anexo B6, apêndice 2, do Regulamento n.º 154 da ONU para veículos ICE puros, KCO2 para veículos HEV. |  |  |  |  |  |
 
@@ -249,7 +249,7 @@ Forneça informações ou consulte o relatório de ensaio do tipo 1
 | --- | --- | --- | --- | --- | --- |
 | Valor medido M CO2,p,1/MCO2,c,2 |  |  |  |  |  |
 | Valor medido corrigido de velocidade e distância MCO2,p,2b/MCO2,c,2b |  |  |  |  |  |
-| Coeficiente de correção RCB [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0050) |  |  |  |  |  |
+| Coeficiente de correção RCB [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0054) |  |  |  |  |  |
 | MCO2,p,3 / MCO2,c,3 |  |  |  |  |  |
 | (^1^) Correção tal como referida no anexo B6, apêndice 2, do Regulamento n.º 154 da ONU para veículos ICE puros e no anexo B6, apêndice 2, do Regulamento n.º 154 da ONU para veículos HEV (KCO2 ). |  |  |  |  |  |
 
@@ -261,7 +261,7 @@ Tipo 1 (23 °C) MCO2,23 º
 
 *Fator de correção da família (FCF)*
 
-| Abordagem mais desfavorável relativamente ao isolamento do veículo | : | sim/não [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0051) |
+| Abordagem mais desfavorável relativamente ao isolamento do veículo | : | sim/não [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0055) |
 | --- | --- | --- |
 | Arrefecimento do veículo na abordagem mais desfavorável | : | sim/não (^13^) |
 | Família ATCT composta por uma única família de interpolação | : | sim/não (^13^) |

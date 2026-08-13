@@ -24,6 +24,6 @@ No caso de os sistemas, componentes ou unidades técnicas possuírem controlos e
 
 1.3.1. Número(s) e/ou símbolo(s) que caracterizam o(s) tipo(s) de motor(es) e o(s) modelo(s) de veículo(s): …
 
-1.3.2. Destina-se o dispositivo de substituição para controlo da poluição a ser compatível com os requisitos do OBD (sim/não) ([^30^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0109))
+1.3.2. Destina-se o dispositivo de substituição para controlo da poluição a ser compatível com os requisitos do OBD (sim/não) ([^31^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0114))
 
 1.4. Descrição e desenhos mostrando a posição do dispositivo de substituição para controlo da poluição em relação ao(s) coletor(es) de escape do motor: …

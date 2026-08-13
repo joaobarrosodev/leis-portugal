@@ -12,12 +12,12 @@ Os resultados da validação do PEMS devem cumprir os requisitos indicados no qu
 
 | Parâmetro [unidade] | Tolerância absoluta admissível |
 | --- | --- |
-| Distância [km] [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0083) | 250 m da referência de laboratório |
-| THC [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0084) [mg/km] | 15 mg/km ou 15 % da referência de laboratório, consoante o que for maior |
-| CH4 [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0085) [mg/km] | 15 mg/km ou 15 % da referência de laboratório, consoante o que for maior |
-| NMHC [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0083) [mg/km] | 20 mg/km ou 20 % da referência de laboratório, consoante o que for maior |
-| PN [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0083) [#/km] | 8•10^10^ p/km ou 42 % da referência de laboratório [(^3^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0085) consoante o que for maior |
-| CO [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0083) [mg/km] | 100 mg/km ou 15 % da referência de laboratório, consoante o que for maior |
+| Distância [km] [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0088) | 250 m da referência de laboratório |
+| THC [(^2^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0089) [mg/km] | 15 mg/km ou 15 % da referência de laboratório, consoante o que for maior |
+| CH4 [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0090) [mg/km] | 15 mg/km ou 15 % da referência de laboratório, consoante o que for maior |
+| NMHC [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0088) [mg/km] | 20 mg/km ou 20 % da referência de laboratório, consoante o que for maior |
+| PN [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0088) [#/km] | 8•10^10^ p/km ou 42 % da referência de laboratório [(^3^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0090) consoante o que for maior |
+| CO [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0088) [mg/km] | 100 mg/km ou 15 % da referência de laboratório, consoante o que for maior |
 | CO2 [g/km] | 10 g/km ou 7,5 % da referência de laboratório, consoante o que for maior |
-| NOx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0083) [mg/km] | 10 mg/km ou 12,5 % da referência de laboratório, consoante o que for maior |
+| NOx [(^1^)](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0088) [mg/km] | 10 mg/km ou 12,5 % da referência de laboratório, consoante o que for maior |
 | (^1^) Só se aplica caso a velocidade do veículo seja determinada pela ECU; para cumprir a tolerância máxima, admite-se regular as medições da velocidade do veículo efetuadas pela ECU com base nos resultados do ensaio de validação. (^2^) Este parâmetro só é obrigatório caso as medições sejam exigidas para cumprir os limites. (^3^) Sistema PMP. |  |

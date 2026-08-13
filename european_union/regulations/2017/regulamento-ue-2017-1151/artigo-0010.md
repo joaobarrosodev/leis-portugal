@@ -4,7 +4,7 @@
 
 Para efeitos do presente regulamento, os catalisadores e os filtros de partículas são considerados dispositivos de controlo da poluição.
 
-Consideram-se cumpridos os requisitos pertinentes se os dispositivos de substituição para controlo da poluição tiverem sido homologados nos termos do Regulamento n.º 103 da UNECE ([^7^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0007)).
+Consideram-se cumpridos os requisitos pertinentes se os dispositivos de substituição para controlo da poluição tiverem sido homologados nos termos do Regulamento n.º 103 da UNECE ([^7^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 2. Os dispositivos de substituição de origem para controlo da poluição, do tipo indicado no ponto 2.3 da adenda ao apêndice 4 do anexo I e que se destinam a equipar veículos abrangidos pelo documento de homologação pertinente, não precisam de estar conformes ao anexo XIII, desde que preencham as condições indicadas nos pontos 2.1 e 2.2 do mesmo anexo.
 

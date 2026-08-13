@@ -22,7 +22,7 @@ forem observadas, o percurso é inválido.
 
 Se > 74,6 *km/h* e
 
-(v × apos)k-[95] > (– 0,097 × + 31,365)
+(v × apos)k-[95] > (– 0,097 × + [**►M6**](http://publications.europa.eu/resource/celex/32026R1791) 31,635**◄**)
 
 forem observadas, o percurso é inválido.
 

@@ -152,7 +152,7 @@
 
 [Sistema de numeração dos certificados de homologação CE](anexo-i/sistema-de-numeracao-dos-certificados-de-homologacao-ce.md)
 
-## Apêndice 7
+[Apêndice 7](anexo-i/apendice-7.md)
 
 ## Apêndice 8-A
 

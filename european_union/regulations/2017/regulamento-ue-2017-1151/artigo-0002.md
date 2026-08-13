@@ -1,12 +1,12 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do presente regulamento, aplicam-se as definições estabelecidas no Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0001)).
+Para efeitos do presente regulamento, aplicam-se as definições estabelecidas no Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0001)).
 
 São igualmente aplicáveis as seguintes definições:
 
 1) [**►M5**](http://publications.europa.eu/resource/celex/32023R0443) «Modelo de veículo no que respeita às emissões», um grupo de veículos que:**◄**
 
-a) Não diferem entre si quanto aos critérios que constituem uma «família de interpolação», conforme especificado no ponto 6.3.2 do Regulamento n.º 154 da ONU ([^2^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0002));
+a) Não diferem entre si quanto aos critérios que constituem uma «família de interpolação», conforme especificado no ponto 6.3.2 do Regulamento n.º 154 da ONU ([^2^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 b) estão incluídos numa única «gama de interpolação de CO2» nos termos do anexo B6, ponto 2.3.2, do Regulamento n.º 154 da ONU ou do anexo B8, ponto 4.5.1, do Regulamento n.º 154 da ONU;
 
@@ -80,7 +80,7 @@ i) reagente exigido (se aplicável);
 
 22) «Ciclo de condução», em relação aos sistemas OBD dos veículos, o arranque do motor, um modo de condução durante o qual podem ser detetadas as anomalias eventualmente presentes e a paragem do motor;
 
-23-A) «Terceiro», um terceiro que cumpre os requisitos do Regulamento de Execução (UE) 2022/163 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0003));
+23-A) «Terceiro», um terceiro que cumpre os requisitos do Regulamento de Execução (UE) 2022/163 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 24) «Deficiência», no contexto dos sistemas OBD, que no máximo dois componentes ou sistemas diferentes são monitorizados e apresentam características de funcionamento temporárias ou permanentes, que prejudicam a monitorização, de outro modo eficiente, desses componentes ou sistemas pelo OBD ou não satisfazem todos os outros requisitos pormenorizados para o OBD;
 
@@ -124,7 +124,7 @@ c) esteja integrado num grupo de fabricantes ligados, mas tenha instalações pr
 
 38) «Potência nominal do motor» (Prated), a potência útil máxima do motor em kW medida em conformidade com os requisitos do anexo XX;
 
-39) «Potência máxima durante trinta minutos», a potência útil máxima de uma unidade de tração elétrica em corrente contínua (CC), conforme definido no ponto 5.3.2 do Regulamento n.º 85 da UNECE ([^4^](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0004)).
+39) «Potência máxima durante trinta minutos», a potência útil máxima de uma unidade de tração elétrica em corrente contínua (CC), conforme definido no ponto 5.3.2 do Regulamento n.º 85 da UNECE ([^4^](http://publications.europa.eu/resource/cellar/b81680ab-ccc2-11f1-8b4c-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 40) «Arranque a frio», no contexto da monitorização do coeficiente de rendimento em circulação, a temperatura do fluido de arrefecimento do motor no arranque do motor ou temperatura equivalente inferior ou igual a 35 °C e inferior ou igual a 7 °C acima da temperatura ambiente, se disponível;
 
