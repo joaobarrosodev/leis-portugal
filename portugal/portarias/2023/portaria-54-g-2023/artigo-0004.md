@@ -24,8 +24,10 @@ j) «Produtos apícolas», o mel natural, a geleia real e o pólen, comestíveis
 
 k) «Programa sanitário apícola», o programa anual elaborado pelos serviços competentes, que estabelece as medidas de sanidade veterinária para defesa no território nacional das doenças das abelhas, bem como os requisitos a que devem obedecer as zonas controladas;
 
-l) ‘Unidades de Produção Primária (UPP)’, os locais de extração e processamento de mel ou de outros produtos apícolas provenientes da exploração do próprio apicultor, com destino a estabelecimento de extração e de processamento de mel, ou a venda ou cedência, a qualquer título, ao consumidor final ou ao comércio a retalho local, nos limites do distrito de implantação da unidade, ou em representações temporárias de produtos regionais, até à quantidade máxima definida na Portaria n.º 74/2014, de 20 de março;
+l) ‘Unidades de Produção Primária (UPP)’, os locais de extração e processamento de mel ou de outros produtos apícolas provenientes da exploração do próprio apicultor, com destino a estabelecimento de extração e de processamento de mel, ou a venda ou cedência, a qualquer título, ao consumidor final ou ao comércio a retalho, dentro da área geográfica da unidade de nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS II) em que se insere a unidade de produção primária, ou em representações temporárias de produtos regionais, dentro do território nacional, até às quantidades máximas determinadas ao abrigo da alínea c) do n.º 2 do artigo 2.º do Decreto-Lei n.º 1/2007, de 2 de janeiro, na redação atual;
 
 m) «Zona controlada», a área geográfica reconhecida pela DGAV, que cumpre os requisitos previstos no Decreto-Lei n.º 203/2005, de 25 de novembro, ou na legislação regional aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 334/2026/1 - Diário da República n.º 155/2026, Série I de 2026-08-12](https://diariodarepublica.pt/dr/detalhe/portaria/334-2026-1155188971), em vigor a partir de 2026-08-13.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2024/1 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744), em vigor a partir de 2024-12-21
