@@ -10,6 +10,8 @@ c) Procedimento simplificado;
 
 d) (Revogada.)
 
+e) Acordo de cooperação internacional, no quadro da ação cultural externa do Estado.
+
 2 - O concurso pode ser adotado para atribuição de quaisquer apoios, sendo as propostas avaliadas por uma comissão de apreciação, nos termos do artigo 15.º
 
 3 - No caso do programa de apoio sustentado a que se refere o artigo 10.º, a atribuição de apoio financeiro depende sempre de concurso.
@@ -20,12 +22,14 @@ d) (Revogada.)
 
 6 - (Revogado.)
 
-7 - Independentemente da forma de atribuição do apoio, as candidaturas aos programas de apoio devem ser submetidas eletronicamente no sítio na Internet da DGARTES, o qual pode ser acedido através do portal ePortugal.
+7 - Independentemente da forma de atribuição do apoio, as candidaturas aos programas de apoio devem ser submetidas eletronicamente no sítio na Internet da DGARTES, o qual pode ser acedido através do portal gov.pt.
 
 8 - Na submissão de candidaturas devem ser utilizados mecanismos de autenticação segura, incluindo os do Cartão de Cidadão e Chave Móvel Digital, bem como os meios de identificação eletrónica emitidos noutros Estados-Membros reconhecidos para o efeito nos termos do artigo 6.º do Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014.
 
 9 - Quando, por motivos de indisponibilidade dos sistemas de informação, não for possível o cumprimento do disposto nos n.os 7 e 8, a transmissão da informação em causa pode ser realizada por outros meios de transmissão eletrónica de dados de acordo com as instruções divulgadas no sítio na Internet da DGARTES.
 
 10 - Os documentos eletrónicos submetidos com as candidaturas devem ser assinados, preferencialmente, com recurso a assinaturas eletrónicas qualificadas, incluindo as do Cartão de Cidadão e Chave Móvel Digital ou outras que constem da Lista Europeia de Serviços de Confiança, sem prejuízo do disposto no artigo 4.º da Lei n.º 37/2014, de 26 de junho, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164-A/2026 - Diário da República n.º 155/2026, Suplemento, Série I de 2026-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-a-2026-1156670572), em vigor a partir de 2026-08-13.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2021-164955305), em vigor a partir de 2021-06-12

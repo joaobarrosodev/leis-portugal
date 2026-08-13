@@ -10,10 +10,12 @@ c) Apoio em parceria com a administração local.
 
 2 - A abertura das modalidades de programa de apoio previstas no número anterior depende de despacho do membro do Governo responsável pela área da cultura, no qual são fixadas as condições do programa de apoio, nos termos do presente decreto-lei, sob proposta fundamentada da DGARTES.
 
-3 - A modalidade prevista na alínea c) do n.º 1 assenta em objetivos estratégicos comuns, fixados em acordo de parceria, para o desenvolvimento de projetos artísticos por parte de entidades que melhor reduzam as assimetrias territoriais existentes e a qualidade da oferta cultural, promovendo o acesso à fruição pública das artes de forma mais equilibrada em todo o território nacional.
+3 - A modalidade prevista na alínea c) do n.º 1 assenta em objetivos estratégicos comuns, fixados em acordo de parceria, para o desenvolvimento de projetos artísticos por parte de entidades que melhor reduzam as assimetrias territoriais existentes e reforcem a qualidade da oferta cultural, promovendo o acesso à fruição pública das artes de forma mais equilibrada em todo o território nacional.
 
 4 - No programa de apoio em parceria podem ser considerados os encargos das entidades candidatas com os recursos materiais e humanos necessários à sua atividade regular.
 
 5 - Nas modalidades previstas nas alíneas a) e c) do n.º 1 a DGARTES celebra com as respetivas pessoas coletivas o acordo de parceria que, antecedendo o programa de apoio em parceria, estabelece as condições do programa que, nos termos do presente decreto-lei, devem constar do aviso de abertura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164-A/2026 - Diário da República n.º 155/2026, Suplemento, Série I de 2026-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-a-2026-1156670572), em vigor a partir de 2026-08-13.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2021-164955305), em vigor a partir de 2021-06-12

@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Entidades candidatas](artigo-0002.md)
+[Artigo 2.º — Entidades candidatas e critérios de elegibilidade](artigo-0002.md)
 
 [Artigo 3.º — Fins e objetivos](artigo-0003.md)
 
@@ -18,21 +18,27 @@
 
 [Artigo 7.º — Plano estratégico plurianual](artigo-0007.md)
 
-[Artigo 8.º — Declaração anual](artigo-0008.md)
+[Artigo 8 — Declaração anual](artigo-0008.md)
 
 [Artigo 9.º — Abertura dos programas de apoio](artigo-0009.md)
 
 [Artigo 9.º-A — Princípio da preferência pela contratação de profissionais em regime de contrato de trabalho](artigo-0009-a.md)
 
+[Artigo 9.º-B — Princípios aplicáveis aos procedimentos de atribuição de apoios](artigo-0009-b.md)
+
 ### Capítulo II — Programas de apoio
 
-[Artigo 10.º — Programa de apoio sustentado](artigo-0010.md)
+[Artigo 10 — Programa de apoio sustentado](artigo-0010.md)
 
 [Artigo 11.º — Programa de apoio a projetos](artigo-0011.md)
 
 [Artigo 12.º — Programa de apoio em parceria](artigo-0012.md)
 
 [Artigo 12.º-A — Apoio no âmbito da Rede Portuguesa de Arte Contemporânea](artigo-0012-a.md)
+
+[Artigo 12.º-B — Programa de apoio a novos criadores e primeiras obras](artigo-0012-b.md)
+
+[Artigo 12.º-C — Apoio à Ação Cultural Externa](artigo-0012-c.md)
 
 ### Capítulo III — Atribuição dos apoios
 
@@ -41,6 +47,8 @@
 [Artigo 14.º — Requisitos gerais de acesso](artigo-0014.md)
 
 [Artigo 15.º — Comissões de apreciação](artigo-0015.md)
+
+[Artigo 15.º-A — Comissão de renovação](artigo-0015-a.md)
 
 ### Capítulo IV — Formalização, acompanhamento e avaliação
 
@@ -54,7 +62,7 @@
 
 [Artigo 20.º — Relatório de avaliação global](artigo-0020.md)
 
-[Artigo 21.º — Auditoria](artigo-0021.md)
+[Artigo 21.º — Acompanhamento e auditoria](artigo-0021.md)
 
 [Artigo 22.º — Obrigações genéricas das entidades beneficiárias](artigo-0022.md)
 
