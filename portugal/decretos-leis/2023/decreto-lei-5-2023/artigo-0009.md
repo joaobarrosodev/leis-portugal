@@ -22,7 +22,7 @@ h) Aprovar, sob proposta do órgão de coordenação técnica e ouvida a rede de
 
 i) Aprovar, sob proposta do órgão de coordenação técnica e ouvida a rede de monitorização e avaliação, o plano global de avaliação do Portugal 2030;
 
-j) Homologar, após parecer do órgão de coordenação técnica, as propostas de reprogramação aprovadas pelo comité de acompanhamento, sob proposta das autoridades de gestão;
+j) [Revogado];
 
 k) Aprovar o plano anual de avisos para apresentação de candidaturas (plano anual de avisos), sob proposta das autoridades de gestão, exceto no que se refere ao Programa Mar, quando aplicável, após parecer e consolidação pelo órgão de coordenação técnica;
 
@@ -57,5 +57,7 @@ f) Conhecer o conteúdo dos avisos para apresentação de candidaturas que não 
 7 - Sem prejuízo do disposto no número anterior, a regulamentação específica prevista na alínea c) do n.º 2 é aprovada, após deliberação da CIC Portugal 2030, através de portaria do membro do Governo responsável pela gestão global dos fundos europeus.
 
 8 - Compete ao coordenador da CIC Portugal 2030 homologar as decisões de aprovação da autoridade de gestão do programa de assistência técnica relativas às operações de que seja beneficiária a Agência, I. P.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-01-25 | Decreto-Lei n.º 5/2023 |
 | 2024-06-07 | Decreto-Lei n.º 39/2024 |
 | 2026-02-18 | Decreto-Lei n.º 40/2026 |
+| 2026-08-14 | Decreto-Lei n.º 165/2026 |

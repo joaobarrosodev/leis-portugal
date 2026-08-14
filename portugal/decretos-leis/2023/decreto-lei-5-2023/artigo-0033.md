@@ -4,7 +4,7 @@
 
 a) Instrumentos Territoriais Integrados CIM/AM, concretizados através de contratos para o desenvolvimento e coesão territorial;
 
-b) Instrumentos Territoriais Integrados Redes Urbanas;
+b) Redes Urbanas;
 
 c) Parcerias para a Coesão Urbana;
 
@@ -21,3 +21,5 @@ g) Desenvolvimento Local de Base Comunitária, no âmbito do FEAMPA.
 3 - O instrumento territorial previsto na alínea g) do n.º 1 é apenas apoiado pelo FEAMPA em todo o território nacional.
 
 4 - Os instrumentos previstos no n.º 1 são passíveis de ser mobilizados nas Regiões Autónomas, com as adaptações necessárias ao respetivo quadro político-administrativo e à natureza arquipelágica dos seus territórios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.
