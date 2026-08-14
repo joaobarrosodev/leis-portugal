@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Prova de rendimentos
 
-1 - A prova dos rendimentos declarados pelos requerentes das prestações previstas no n.º 1 do artigo 1.º, faz-se através da interconexão de dados entre as bases de dados da segurança social e da administração fiscal, nos termos previstos no Decreto-Lei n.º 92/2004, de 20 de Abril.
+1 - A prova dos rendimentos declarados pelos requerentes das prestações previstas na alínea a) do n.º 1 do artigo 1.º, faz-se através da interconexão de dados entre as bases de dados da segurança social e da administração fiscal, nos termos previstos no Decreto-Lei n.º 92/2004, de 20 de abril.
 
 2 - Sempre que não seja possível efectuar a prova de rendimentos nos termos previstos no número anterior, a entidade gestora das prestações, no âmbito das suas competências gestionárias, solicitará as provas que considere indispensáveis à atribuição e manutenção das referidas prestações, sem prejuízo do disposto no n.º 4.
 
@@ -10,4 +10,6 @@ a) Até 31 de Dezembro de 2010, para as prestações por encargos familiares e s
 
 b) Até 30 dias antes da data da renovação anual, para as prestações de RSI.
 
-4 - Sempre que possível, as restantes provas de rendimentos declarados pelos requerentes para efeitos de atribuição e manutenção das prestações e apoios sociais previstos no artigo 1.º, efectuam-se através de interconexão de dados entre as bases de dados dos serviços detentores da informação relevante para a verificação da condição de recursos e dos serviços que devem efectuar essa verificação, nos termos a definir em portaria dos membros do Governo responsáveis pelas áreas envolvidas.
+4 - Sempre que possível, as restantes provas de rendimentos declarados pelos requerentes para efeitos de atribuição e manutenção das prestações e apoios sociais previstos na alínea a) do n.º 1 do artigo 1.º, efetuam-se através de interconexão de dados entre as bases de dados dos serviços detentores da informação relevante para a verificação da condição de recursos e dos serviços que devem efetuar essa verificação, nos termos a definir em portaria dos membros do Governo responsáveis pelas áreas envolvidas.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.

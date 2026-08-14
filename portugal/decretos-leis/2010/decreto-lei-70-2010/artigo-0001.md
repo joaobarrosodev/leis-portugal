@@ -4,13 +4,13 @@
 
 a) Prestações por encargos familiares;
 
-b) (Revogada).
+b) (Revogada);
 
-c) Rendimento social de inserção;
+c) (Revogada);
 
-d) Subsídio social de desemprego;
+d) (Revogada);
 
-e) Subsídios sociais no âmbito da parentalidade.
+e) (Revogada).
 
 2 - As regras previstas no presente decreto-lei são ainda aplicáveis aos seguintes apoios sociais ou subsídios, quando sujeitos a condição de recursos:
 
@@ -37,6 +37,8 @@ c) Decreto-Lei n.º 176/2003, de 2 de Agosto, alterado pelos Decretos-Leis n.os 
 d) Decreto-Lei n.º 283/2003, de 8 de Novembro, alterado pelo Decreto-Lei n.º 42/2006, de 23 de Fevereiro;
 
 e) Decreto-Lei n.º 91/2009, de 9 de Abril.
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), em vigor a partir de 2018-12-28
 
