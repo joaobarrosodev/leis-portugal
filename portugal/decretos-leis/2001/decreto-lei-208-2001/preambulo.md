@@ -1,7 +1,3 @@
-Decreto-Lei n.º 208/2001
-
-de 27 de Julho
-
 Na prossecução do reforço da protecção social conferida aos cidadãos mais desfavorecidos, a Lei n.º 30-C/2000, de 29 de Dezembro, que aprovou o Orçamento do Estado para 2001, criou um complemento extraordinário de solidariedade, a atribuir, a partir de Julho de 2001, aos beneficiários das pensões sociais de invalidez e de velhice do regime não contributivo e de regimes equiparados.
 
 Este complemento, que acresce às referidas pensões, é de 2500$00 ((euro) 12,47) para os titulares com menos de 70 anos e de 5000$00 ((euro) 24,94) para os que tenham ou venham a completar idade igual ou superior a 70 anos.
@@ -17,3 +13,5 @@ Razão pela qual, em conformidade com o disposto no artigo 27.º da Lei n.º 30-
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.

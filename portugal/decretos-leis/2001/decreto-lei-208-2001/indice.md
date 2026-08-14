@@ -1,6 +1,6 @@
 # Decreto-Lei n.º 208/2001
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
