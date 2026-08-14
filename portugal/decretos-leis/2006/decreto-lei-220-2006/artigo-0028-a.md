@@ -14,12 +14,14 @@ c) Subsídio por cessação de atividade profissional.
 
 4 - Quando os beneficiários sejam casados ou vivam em união de facto a majoração é de 10 % para cada um.
 
-5 - Sempre que o cônjuge ou pessoa que vive em união de facto deixe de ser titular de subsídio de desemprego e lhe seja atribuído subsídio social de desemprego subsequente, ou deixe de ser titular do subsídio por cessação de atividade ou de subsídio por cessação de atividade profissional e permaneça em situação de desemprego sem auferir qualquer prestação social por essa eventualidade, mantém-se a majoração do subsídio de desemprego em relação ao beneficiário desta prestação social.
+5 - Sempre que o cônjuge ou unido de facto deixe de ser titular de subsídio de desemprego e lhe seja atribuída a prestação social única, ou deixe de ser titular do subsídio por cessação de atividade ou de subsídio por cessação de atividade profissional e permaneça em situação de desemprego sem auferir qualquer prestação social por essa eventualidade, mantém-se a majoração do subsídio de desemprego em relação ao beneficiário desta prestação social.
 
 6 - O conceito de agregado monoparental referido no n.º 1 obedece ao previsto no artigo 8.º-A do Decreto-Lei n.º 176/2003, de 2 de agosto, na sua redação atual, que institui o abono de família para crianças e jovens e define a proteção na eventualidade de encargos familiares no âmbito do subsistema de proteção familiar.
 
 7 - A majoração prevista no n.º 1 depende de requerimento e da prova das condições de atribuição.
 
 8 - A majoração do subsídio de desemprego prevista no presente artigo aplica-se ainda aos beneficiários que, à data da entrada em vigor do presente decreto-lei, se encontrem a receber essa prestação ou cujos requerimentos para a sua atribuição estejam pendentes de decisão por parte dos serviços competentes.
+
+> Alterado pelo/a Artigo 49.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 119/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2021-175983734), em vigor a partir de 2021-12-17, produz efeitos a partir de 2022-01-01

@@ -16,10 +16,12 @@ e) As situações de doença, nos termos do artigo 45.º
 
 a) A suspensão ou a cessação das prestações;
 
-b) A redução dos montantes do subsídio social de desemprego;
+b) [Revogado];
 
 c) A decisão judicial proferida no âmbito dos processos nas situações previstas nos n.os 2 e 5 do artigo 9.º
 
 3 - A comunicação prevista nos números anteriores, salvo o disposto na alínea b) do n.º 1, deve ser efectuada no prazo de cinco dias úteis a contar da data do conhecimento do facto.
 
 4 - A restituição das prestações indevidamente recebidas é efectuada nos termos estabelecidos no respectivo regime jurídico, sem prejuízo da responsabilidade contra-ordenacional ou criminal a que houver lugar.
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.

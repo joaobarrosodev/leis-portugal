@@ -26,4 +26,6 @@ d) Preencherem a condição de recursos legalmente prevista para acesso ao subs�
 
 9 - A prestação social prevista no presente artigo enquadra-se no âmbito do subsistema de solidariedade, nos termos da Lei n.º 4/2007, de 16 de janeiro.
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 > Aditado pelo/a Artigo 334.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

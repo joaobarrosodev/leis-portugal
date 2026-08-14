@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Caracterização da eventualidade](artigo-0002.md)
 
-[Artigo 3.º — Medidas passivas](artigo-0003.md)
+[Artigo 3.º — Medida passiva](artigo-0003.md)
 
 [Artigo 4.º — Medidas activas](artigo-0004.md)
 
@@ -84,9 +84,9 @@
 
 [Artigo 33.º — Montante do subsídio de desemprego parcial](artigo-0033.md)
 
-[Artigo 34.º — Montante único das prestações de desemprego](artigo-0034.md)
+[Artigo 34.º — Montante único do subsídio de desemprego](artigo-0034.md)
 
-[Artigo 34.º-A — Pagamento parcial do montante único das prestações de desemprego](artigo-0034-a.md)
+[Artigo 34-A — Pagamento parcial do montante único do subsídio de desemprego](artigo-0034-a.md)
 
 [Artigo 35.º — Actualização do valor do indexante dos apoios sociais](artigo-0035.md)
 
@@ -94,7 +94,7 @@
 
 [Artigo 36.º — Início das prestações](artigo-0036.md)
 
-[Artigo 37.º — Período de concessão das prestações de desemprego](artigo-0037.md)
+[Artigo 37.º — Período de concessão do subsídio de desemprego](artigo-0037.md)
 
 [Artigo 38.º — Subsídio social de desemprego subsequente ao subsídio de desemprego](artigo-0038.md)
 
@@ -206,7 +206,7 @@
 
 [Artigo 75.º — Intervenção supletiva da Autoridade para as Condições do Trabalho](artigo-0075.md)
 
-[Artigo 76.º — Meios de prova específicos do subsídio social de desemprego e do subsídio de desemprego parcial](artigo-0076.md)
+[Artigo 76.º — Meios de prova específicos do subsídio de desemprego parcial](artigo-0076.md)
 
 [Artigo 77.º — Suspensão do prazo para requerer](artigo-0077.md)
 

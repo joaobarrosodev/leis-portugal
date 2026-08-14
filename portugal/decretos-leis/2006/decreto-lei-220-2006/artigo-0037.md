@@ -1,6 +1,6 @@
-###### Artigo 37.º — Período de concessão das prestações de desemprego
+###### Artigo 37.º — Período de concessão do subsídio de desemprego
 
-1 - O período de concessão do subsídio de desemprego e do subsídio social de desemprego inicial é estabelecido em função da idade do beneficiário e do número de meses com registo de remunerações no período imediatamente anterior à data do desemprego, nos seguintes termos:
+1 - O período de concessão do subsídio de desemprego é estabelecido em função da idade do beneficiário e do número de meses com registo de remunerações no período imediatamente anterior à data do desemprego, nos seguintes termos:
 
 a) Beneficiários com idade inferior a 30 anos:
 
@@ -34,7 +34,7 @@ ii) Com registo de remunerações num período igual ou superior a 15 meses e in
 
 iii) Com registo de remunerações num período igual ou superior a 24 meses, 540 dias.
 
-2 - Os períodos de concessão do subsídio de desemprego e do subsídio social de desemprego inicial previstos no número anterior são majorados em função da carreira contributiva no período imediatamente anterior à data do desemprego, nos seguintes termos:
+2 - Os períodos de concessão do subsídio de desemprego previstos no número anterior são majorados em função da carreira contributiva no período imediatamente anterior à data do desemprego, nos seguintes termos:
 
 a) Para os beneficiários com idade inferior a 40 anos, um acréscimo de 30 dias por cada cinco anos com registo de remunerações nos últimos 20 anos;
 
@@ -47,6 +47,8 @@ c) Para os beneficiários com idade igual ou superior a 50 anos, um acréscimo d
 4 - Nas situações em que o trabalhador tenha retomado o exercício de actividade profissional no decurso dos primeiros seis meses de atribuição das prestações é considerado ainda, na determinação do período de concessão e respectivo acréscimo da prestação de desemprego imediatamente subsequente, o período de remunerações tido em conta na atribuição da prestação de desemprego imediatamente anterior.
 
 5 - Nas situações em que o trabalhador não tenha beneficiado dos acréscimos, previstos no n.º 2, por ter retomado o trabalho antes de ter esgotado o período máximo de concessão da prestação inicial de desemprego, os períodos de registo de remunerações que não tenham sido considerados relevam, para efeitos de acréscimo do período de concessão de prestações, em posterior situação de desemprego.
+
+> Alterado pelo/a Artigo 49.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01
 
