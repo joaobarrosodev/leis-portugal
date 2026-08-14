@@ -12,7 +12,7 @@ d) Implementar atividades de animação e apoio à família para as crianças qu
 
 e) Elaborar os relatórios de diagnóstico técnico e acompanhamento e de atribuição de prestações pecuniárias de caráter eventual em situações de carência económica e de risco social;
 
-f) Celebrar e acompanhar os contratos de inserção dos beneficiários do rendimento social de inserção;
+f) No âmbito da prestação social única (PSU), verificar o cumprimento das obrigações aplicáveis aos titulares e aos membros do agregado familiar deste, que não se enquadrem no âmbito de competência da instituição gestora competente e do Instituto de Emprego e Formação Profissional, I. P.;
 
 g) Desenvolver programas nas áreas de conforto habitacional para pessoas idosas, designadamente em articulação com entidades públicas, instituições particulares de solidariedade social ou com as estruturas de gestão dos programas temáticos;
 
@@ -25,3 +25,5 @@ i) Emitir parecer, vinculativo quando desfavorável, sobre a criação de servi�
 a) Participar na organização dos recursos e no planeamento das respostas e equipamentos sociais ao nível supraconcelhio, exercendo as competências das plataformas supraconcelhias e assegurando a representação das entidades que as integram;
 
 b) Elaborar as cartas sociais supramunicipais, para identificação de prioridades e respostas sociais a nível intermunicipal.
+
+> Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.

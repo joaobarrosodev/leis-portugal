@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-08-12 | Decreto-Lei n.º 55/2020 |
 | 2022-02-15 | Decreto-Lei n.º 23/2022 |
 | 2022-12-30 | Decreto-Lei n.º 87-B/2022 |
+| 2026-08-14 | Decreto-Lei n.º 166/2026 |
