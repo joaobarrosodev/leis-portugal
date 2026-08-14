@@ -54,6 +54,8 @@
 
 [Artigo 22.º — Valor do complemento](artigo-0022.md)
 
+[Artigo 22.º-A — Equiparação dos valores de referência do complemento da prestação social para a inclusão e do complemento solidário para idosos](artigo-0022-a.md)
+
 ### Capítulo IV — Duração da prestação
 
 [Artigo 23.º — Início do direito à prestação](artigo-0023.md)
