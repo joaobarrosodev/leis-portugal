@@ -64,7 +64,7 @@ p) Os pontos de contacto, para além da Linha dos Fundos, onde podem ser obtidas
 
 6 - Quando não exista regulamentação específica aplicável, os elementos previstos no artigo 11.º, bem como os demais elementos que de acordo com o presente decreto-lei devam integrar a regulamentação específica, constam dos avisos para apresentação de candidaturas.
 
-7 - Nas situações previstas no número anterior o aviso para apresentação de candidaturas, incluindo o respetivo conteúdo, carece, com exceção das tipologias da assistência técnica, de aprovação pela CIC Portugal 2030, aplicando-se com as necessárias adaptações o procedimento previsto para a aprovação da regulamentação específica.
+7 - Nas situações previstas no número anterior, o aviso para apresentação de candidaturas, incluindo o respetivo conteúdo, carece, com exceção das tipologias da assistência técnica e das tipologias associadas a compensações por custos adicionais ou perdas de rendimento previstas no regulamento FEAMPA, de aprovação pela CIC Portugal 2030, aplicando-se, com as necessárias adaptações, o procedimento previsto para a aprovação da regulamentação específica.
 
 8 - Sem prejuízo da possibilidade de retificação a todo o tempo dos erros de escrita ou de cálculo ou quaisquer inexatidões devidas a lapso manifesto, as autoridades de gestão podem proceder a alterações aos avisos para apresentação de candidaturas, nos seguintes termos:
 
@@ -75,5 +75,7 @@ b) Em situações excecionais ou imprevisíveis, devidamente justificadas, sendo
 9 - Os avisos alterados nos termos do número anterior são objeto de republicação pela mesma forma e meios dos avisos que alteram e incluem a fundamentação da respetiva alteração.
 
 10 - Sempre que as alterações referidas na alínea b) do n.º 8 tenham implicações nas condições de admissibilidade e seleção das candidaturas, o aviso para apresentação de candidaturas deve ser prorrogado, pelo prazo mínimo de 10 dias, para que os beneficiários possam ajustar ou rever os respetivos processos de candidatura, incluindo as candidaturas já submetidas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

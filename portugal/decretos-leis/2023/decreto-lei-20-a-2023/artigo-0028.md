@@ -18,13 +18,13 @@ c) Adiantamento contra garantia, mediante a constituição de garantia idónea, 
 
 d) Outras modalidades de adiantamento, definidas nos termos do n.º 4.
 
-3 - Os pagamentos a título de adiantamento nas modalidades previstas nas alíneas a) a c) do número anterior são aplicáveis, isolada ou cumulativamente, quando previstos na regulamentação específica ou nos avisos para apresentação de candidaturas e nos termos nos mesmos fixados.
+3 - As modalidades de pagamentos a título de adiantamento previstas nas alíneas a) a c) do número anterior são aplicáveis, isolada ou cumulativamente, quando previstos na regulamentação específica, nos avisos para apresentação de candidaturas ou em regulamento administrativo do órgão pagador, e nos termos aí fixados.
 
 4 - O órgão de coordenação política previsto no Decreto-Lei n.º 5/2023, de 25 de janeiro, pode estabelecer outras modalidades de adiantamento, para além das previstas nas alíneas a) a c) do n.º 2, por aviso para apresentação de candidaturas ou por tipologia de intervenção ou operação, ou uma percentagem de adiantamento superior ao limite previsto na alínea a) do n.º 2.
 
 5 - Os pagamentos aos beneficiários, para além dos adiantamentos, são efetuados para cada operação sob a forma de:
 
-a) Reembolso tendo em consideração a execução física ou financeira reportada após os adiantamentos, caso existam, de acordo com os prazos e a periodicidade definida em regulamentação específica, desde que a soma dos adiantamentos e dos pagamentos intermédios de reembolso não exceda o valor máximo global definido pela autoridade de gestão, o qual não pode ser superior a 95 % do montante total aprovado, ficando o pagamento restante condicionado à confirmação da execução da operação na sequência de pedido de pagamento de saldo final;
+a) Reembolso tendo em consideração a execução física ou financeira reportada após os adiantamentos, caso existam, de acordo com os prazos e a periodicidade definida em regulamentação específica ou em regulamento administrativo do órgão pagador, desde que a soma dos adiantamentos e dos pagamentos intermédios de reembolso não exceda o valor máximo global definido pela autoridade de gestão, o qual não pode ser superior a 95 % do montante total aprovado, ficando o pagamento restante condicionado à confirmação da execução da operação na sequência de pedido de pagamento de saldo final;
 
 b) Saldo final que vier a ser aprovado finda a operação.
 
@@ -60,7 +60,7 @@ a) Existência de disponibilidade de tesouraria;
 
 b) Existência de regular situação contributiva e tributária dos beneficiários;
 
-c) Existência de regular situação perante os fundos europeus;
+c) Existência de regular situação perante os fundos europeus e cumprimento dos planos de reembolso, quando existam, fixados em financiamentos de natureza reembolsável no âmbito dos fundos da política de coesão, independentemente do período de programação a que respeitem;
 
 d) Inexistência de decisão de suspensão de pagamentos.
 
@@ -69,3 +69,5 @@ d) Inexistência de decisão de suspensão de pagamentos.
 19 - Os créditos dos beneficiários revertem a favor do respetivo órgão pagador, para utilização na implementação de fundos europeus, nas situações em que se verifique a dissolução ou extinção do beneficiário, bem como nas situações em que sejam declarados insolventes e, nestes casos, o respetivo processo, após rateio final, se encontre encerrado à data em que estão reunidas as condições para efetivar o pagamento.
 
 20 - Nas operações em cooperação, os pagamentos são realizados diretamente a cada um dos beneficiários ou, no caso da parceria, ao seu coordenador, nos termos indicados pelas autoridades de gestão nas ordens de pagamento a remeter ao órgão pagador.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.

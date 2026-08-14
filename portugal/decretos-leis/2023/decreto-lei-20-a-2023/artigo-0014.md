@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Requisitos de elegibilidade das entidades candidatas e dos beneficiários
 
-1 - As entidades candidatas e os beneficiários devem reunir, desde a data da apresentação da candidatura, sem prejuízo do disposto nas alíneas b) e c), e até à data da conclusão da respetiva operação, os seguintes requisitos:
+1 - As entidades candidatas e os beneficiários devem reunir, desde a data da apresentação da candidatura, sem prejuízo do disposto nas alíneas b), c) e d), e até à data da conclusão da respetiva operação, os seguintes requisitos:
 
 a) Estar legalmente constituídos e devidamente registados, incluindo no Registo Central de Beneficiário Efetivo (RCBE) relativamente às pessoas que os controlem, quando aplicável;
 
@@ -8,7 +8,7 @@ b) Ter a situação tributária e contributiva regularizada perante, respetivame
 
 c) Ter a situação regularizada em matéria de restituições no âmbito dos fundos europeus, incluindo os apoios concedidos pelo Plano de Recuperação e Resiliência, a verificar nos momentos da aprovação da operação e dos respetivos pagamentos;
 
-d) Encontrar-se legalmente habilitados a desenvolver a respetiva atividade;
+d) Encontrar-se legalmente habilitados a desenvolver a respetiva atividade, nos termos e condições a fixar na regulamentação específica dos fundos;
 
 e) Dispor ou poder assegurar recursos humanos próprios, bem como os meios técnicos e materiais necessários à execução da operação;
 
@@ -39,3 +39,5 @@ l) Não se encontrar em processo de insolvência.
 7 - Os beneficiários dos apoios dos fundos europeus são objeto de uma avaliação do risco de incumprimento, baseada na manutenção atualizada de informação inserida em codificação própria, incidente designadamente sobre os requisitos previstos no n.º 1, e que é disponibilizada pela Agência para o Desenvolvimento e Coesão, I. P. (Agência, I. P.), e pelo Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), às autoridades de gestão para a finalidade específica de suporte à respetiva análise de risco.
 
 8 - No caso dos beneficiários previstos no n.º 2 do artigo anterior, a verificação dos requisitos estabelecidos no presente artigo reporta-se ao organismo que assume a qualidade de beneficiário responsável pela execução de políticas públicas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.

@@ -2,7 +2,7 @@
 
 1 - A regulamentação específica e os avisos para apresentação de candidaturas fixam a elegibilidade das despesas em função das tipologias de ação, nomeadamente quanto à sua natureza, limites e regras de flexibilidade.
 
-2 - São elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários entre 1 de janeiro de 2021 e 31 de dezembro de 2029, sem prejuízo das demais regras de elegibilidade de despesas, designadamente as constantes da legislação europeia e nacional aplicável.
+2 - Sem prejuízo do disposto no n.º 8, são elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários entre 1 de janeiro de 2021 e 31 de dezembro de 2029, sem prejuízo das demais regras de elegibilidade de despesas, designadamente as constantes da legislação europeia e nacional aplicável.
 
 3 - No âmbito dos contratos de locação e de aluguer de longa duração, são elegíveis as despesas realizadas e efetivamente pagas pelo beneficiário a título de rendas ao locador, bem como os prémios de seguro relacionados com o contrato, não sendo, porém, elegíveis os juros eventualmente associados ao valor dessas rendas, devendo ainda ser observadas as seguintes regras específicas:
 
@@ -16,7 +16,7 @@ c) Se o termo do contrato de locação financeira ou de aluguer de longa duraç�
 
 5 - Para além dos custos não elegíveis previstos na regulamentação europeia, e sem prejuízo dos que venham a ser fixados na regulamentação específica ou nos avisos para apresentação de candidaturas, não são elegíveis:
 
-a) O imposto sobre o valor acrescentado (IVA) recuperável, ainda que não tenha sido ou não venha a ser efetivamente recuperado pelo beneficiário;
+a) O imposto sobre o valor acrescentado (IVA) recuperável, ainda que não tenha sido ou não venha a ser efetivamente recuperado pelo beneficiário, exceto para as operações financiadas pelo FEDER, Fundo de Coesão e Fundo para uma Transição Justa (FTJ) cujo custo total seja inferior a 5 000 000,00 €, (incluindo o IVA) e que não se encontrem ainda concluídas;
 
 b) As despesas pagas no âmbito de contratos efetuados através de intermediários ou consultores, em que o montante a pagar é expresso em percentagem do montante cofinanciado ou das despesas elegíveis da operação;
 
@@ -41,3 +41,9 @@ k) Quaisquer negócios jurídicos celebrados, seja a que título for, com titula
 6 - O disposto na alínea d) do número anterior não é aplicável aos apoios atribuídos a participantes em ações apoiadas, nomeadamente quanto a bolsas e subsídios destinados a facilitar a sua participação nas ações, cujos pagamentos são realizados obrigatoriamente por transferência bancária.
 
 7 - O disposto nas alíneas g), h) e j) do n.º 5 não são aplicáveis a operações que financiam a atividade das autoridades de gestão e do órgão de coordenação técnica previstos no Decreto-Lei n.º 5/2023, de 25 de janeiro.
+
+8 - Para os programas que tenham mobilizado pelo menos 10 % da respetiva dotação para as novas prioridades estratégicas da União Europeia introduzidas pelo Regulamento (UE) 2025/1914 do Parlamento Europeu e do Conselho, de 18 de setembro de 2025, são elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários até 31 de dezembro de 2030.
+
+9 - O disposto na alínea a) do n.º 5 não é aplicável a operações executadas ao abrigo de regimes de auxílios de Estado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.
