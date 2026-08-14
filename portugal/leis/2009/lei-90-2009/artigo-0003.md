@@ -6,11 +6,13 @@ a) Pensão de invalidez, no âmbito do regime especial de proteção na invalide
 
 b) Pensão de aposentação por invalidez atribuível aos beneficiários do regime de protecção social convergente;
 
-c) Pensão social de invalidez, no âmbito do regime especial de proteção na invalidez, atribuível aos beneficiários do regime não contributivo;
+c) [Revogado];
 
 d) Complemento por dependência atribuível aos beneficiários de qualquer dos regimes de proteção social, independentemente da qualidade de pensionista.
 
 2 - (Revogado).
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2016 - Diário da República n.º 54/2016, Série I de 2016-03-17](https://diariodarepublica.pt/dr/detalhe/lei/6-2016-73897624)
 

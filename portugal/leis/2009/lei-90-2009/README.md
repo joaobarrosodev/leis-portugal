@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-01-01 | Lei n.º 6/2016 e mais 1 ato |
 | 2016-03-18 | Lei n.º 6/2016 |
 | 2019-09-07 | Decreto-Lei n.º 136/2019 |
+| 2026-08-14 | Decreto-Lei n.º 166/2026 |

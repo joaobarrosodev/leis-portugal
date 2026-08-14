@@ -6,4 +6,6 @@
 
 3 - O disposto nos números anteriores não prejudica a possibilidade de aplicação das regras de cálculo previstas no artigo 32.º do Decreto-Lei n.º 187/2007, de 10 de Maio, se mais favorável.
 
-4 - O montante da pensão do regime não contributivo do subsistema de solidariedade é igual ao valor mínimo de pensão de invalidez e de velhice correspondente a uma carreira contributiva inferior a 15 anos.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
