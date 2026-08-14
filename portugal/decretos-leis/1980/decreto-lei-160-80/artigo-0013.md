@@ -4,7 +4,9 @@
 
 2 - O subsídio por assistência a terceira pessoa não é cumulável com o subsídio de educação especial.
 
-3 - A pensão social de velhice não é cumulável com as restantes prestações pecuniárias previstas no presente decreto-lei, com exceção do subsídio por assistência de terceira pessoa, nem com a prestação social para a inclusão.
+3 -  [Revogado].
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 > Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, com efeitos a partir de 2017-10-01.
 

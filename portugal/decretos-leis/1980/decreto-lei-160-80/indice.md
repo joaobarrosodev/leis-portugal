@@ -10,6 +10,8 @@
 
 [Artigo 3.º — (Âmbito quanto aos serviços e instituições)](artigo-0003.md)
 
+[Artigo 3.º-A — Instituição gestora](artigo-0003-a.md)
+
 ### Capítulo II — Conteúdo e condições das prestações
 
 [Artigo 4.º — (Condição geral de recursos)](artigo-0004.md)
