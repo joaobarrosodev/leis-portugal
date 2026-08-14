@@ -1,8 +1,10 @@
 # Lei n.º 13/2003
 
-[Diploma — Revoga o rendimento mínimo garantido previsto na Lei n.º 19-A/96, de 29 de Junho, e cria o rendimento social de inserção](preambulo.md)
+[Ato — Revoga o rendimento mínimo garantido previsto na Lei n.º 19-A/96, de 29 de Junho, e cria o rendimento social de inserção](preambulo.md)
 
 ### Capítulo I — Natureza e condições de atribuição
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -23,6 +25,8 @@
 [Artigo 8.º — Confidencialidade](artigo-0008.md)
 
 ### Capítulo II — Prestação do rendimento social de inserção
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 9.º — Valor do rendimento social de inserção](artigo-0009.md)
 
@@ -62,6 +66,8 @@
 
 ### Capítulo III — Atribuição da prestação e contrato de inserção
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
 [Artigo 17.º — Instrução do processo e decisão](artigo-0017.md)
@@ -75,6 +81,8 @@
 [Artigo 20.º — Apoios à contratação](artigo-0020.md)
 
 ### Capítulo IV — Duração do direito à prestação
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
@@ -96,11 +104,15 @@
 
 ### Capítulo V — Fiscalização e articulação
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 [Artigo 25.º — Acompanhamento e fiscalização](artigo-0025.md)
 
 [Artigo 26.º — Articulação com outras prestações](artigo-0026.md)
 
 ### Capítulo VI — Regime sancionatório
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 27.º — Responsabilidade](artigo-0027.md)
 
@@ -115,6 +127,8 @@
 [Artigo 31.º-A — Recusa da celebração do plano pessoal de emprego](artigo-0031-a.md)
 
 ### Capítulo VII — Órgãos e competências
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 32.º — Competência para atribuição da prestação](artigo-0032.md)
 
@@ -132,15 +146,21 @@
 
 ### Capítulo VIII — Financiamento
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 [Artigo 38.º — Financiamento](artigo-0038.md)
 
 ### Capítulo IX — Disposições transitórias
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 39.º — Direitos adquiridos](artigo-0039.md)
 
 [Artigo 40.º — Estruturas operativas locais](artigo-0040.md)
 
 ### Capítulo X — Disposições finais
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
 

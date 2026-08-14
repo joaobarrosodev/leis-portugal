@@ -26,6 +26,8 @@ e) Se encontrem a prestar apoio indispensável a membros do seu agregado familia
 
 8 - O contrato de inserção deve identificar a pessoa que presta o apoio previsto na alínea e) do n.º 1, bem como os membros do agregado familiar a quem o apoio é prestado, assim como a natureza e previsão da sua duração.
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 100/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/100-2019-124500714), em vigor a partir de 2019-09-07, produz efeitos a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29

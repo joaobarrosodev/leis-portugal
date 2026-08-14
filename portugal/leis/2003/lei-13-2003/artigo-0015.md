@@ -34,6 +34,8 @@ b) Rendimentos empresariais e profissionais, o rendimento a que se refere o arti
 
 15 - Para efeitos de determinação dos rendimentos e consequente cálculo do montante da prestação de rendimento social de inserção, é ainda considerado o valor do complemento da prestação social para a inclusão.
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 > Alterado pelo/a Artigo 168.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
