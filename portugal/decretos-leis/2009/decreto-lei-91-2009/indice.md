@@ -120,9 +120,15 @@
 
 ### Capítulo III — Protecção no âmbito do subsistema de solidariedade
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 #### Secção I — Âmbito e caracterização dos subsídios sociais
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 ##### Subsecção I — Âmbito pessoal e material
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 45.º — Âmbito pessoal](artigo-0045.md)
 
@@ -134,9 +140,13 @@
 
 ##### Subsecção II — Caracterização dos subsídios sociais
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 [Artigo 49.º — Caracterização dos subsídios sociais](artigo-0049.md)
 
 #### Secção II — Condições de atribuição
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 50.º — Disposição geral](artigo-0050.md)
 
@@ -152,7 +162,9 @@
 
 #### Secção III — Montantes dos subsídios sociais
 
-[Artigo 56 — Montante dos subsídios sociais por risco clínico em caso de gravidez, por deslocação a unidade hospitalar fora da ilha de residência da grávida para realização de parto, para acompanhamento, por interrupção da gravidez e por riscos específicos](artigo-0056.md)
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
+[Artigo 56.º — Montante dos subsídios sociais por risco clínico em caso de gravidez, por deslocação a unidade hospitalar fora da ilha de residência da grávida para realização de parto, para acompanhamento, por interrupção da gravidez e por riscos específicos](artigo-0056.md)
 
 [Artigo 57.º — Montante do subsídio social parental inicial](artigo-0057.md)
 
@@ -164,11 +176,17 @@
 
 #### Secção IV — Duração e acumulação dos subsídios sociais
 
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
+
 ##### Subsecção I — Início e duração dos subsídios sociais
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 61.º — Período de concessão](artigo-0061.md)
 
 ##### Subsecção II — Acumulação dos subsídios sociais
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 166/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556), em vigor a partir de 2026-08-14, com efeitos a partir de 2026-12-31.
 
 [Artigo 62.º — Inacumulabilidade com prestações](artigo-0062.md)
 
