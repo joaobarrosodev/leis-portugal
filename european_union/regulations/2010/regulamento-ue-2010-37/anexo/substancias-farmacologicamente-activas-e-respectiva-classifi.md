@@ -586,6 +586,8 @@
 | *Hypericum perforatum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | [▼M93](http://publications.europa.eu/resource/celex/32025R1102) |  |  |  |  |  |  |
 | IL-8 bovina recombinante (com cauda de histidinas) — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso intrauterino numa dose máxima de 1 000 μg por animal | NENHUMA ENTRADA |
+| [▼M97](http://publications.europa.eu/resource/celex/32026R1806) |  |  |  |  |  |  |
+| Gonadotrofina coriónica equina recombinante (reCG, análogos recombinantes da gonadotrofina sérica proveniente de éguas prenhes) — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | [▼M85](http://publications.europa.eu/resource/celex/32021R0621) |  |  |  |  |  |  |
 | Imidaclopride | Imidaclopride | Peixes de barbatana | 600 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
