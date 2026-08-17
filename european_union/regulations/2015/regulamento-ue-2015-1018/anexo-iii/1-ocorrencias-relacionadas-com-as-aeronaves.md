@@ -1,29 +1,31 @@
-#### 1. OCORRÊNCIAS RELACIONADAS COM AS AERONAVES
+### 1. OCORRÊNCIAS RELACIONADAS COM AS AERONAVES
 
-1) Colisão ou quase colisão, no solo ou em voo, entre duas aeronaves ou entre uma aeronave e o solo ou um obstáculo ([^3^](http://publications.europa.eu/resource/cellar/bb0e5174-83cb-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0003)), incluindo o embate no solo sem perda de controlo (quase CFIT)
+(1) Colisão ou quase colisão, no solo ou em voo, entre duas aeronaves, ou entre uma aeronave e um UAS, o solo ou um obstáculo ([^6^](http://publications.europa.eu/resource/cellar/a860e016-9b3c-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0006)), incluindo uma quase situação de voo controlado contra o solo (quase CFIT).
 
-2) Não observância das distâncias mínimas de separação ([^4^](http://publications.europa.eu/resource/cellar/bb0e5174-83cb-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0004))
+(2) Não observância das distâncias mínimas de separação ([^7^](http://publications.europa.eu/resource/cellar/a860e016-9b3c-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
-3) Separação inadequada ([^5^](http://publications.europa.eu/resource/cellar/bb0e5174-83cb-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0005))
+(3) Separação inadequada ([^8^](http://publications.europa.eu/resource/cellar/a860e016-9b3c-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0008)).
 
-4) ACAS RA
+(4) Aviso de resolução do sistema anticolisão de bordo (ACAS RA).
 
-5) Colisão com animais selvagens, incluindo com aves
+(5) Colisão com animais selvagens, incluindo com aves.
 
-6) Saída de caminho de circulação ou de pista
+(6) Saída de caminho de rolagem ou de pista.
 
-7) Incursão efetiva ou potencial num caminho de circulação ou pista
+(7) Incursão efetiva ou potencial num caminho de rolagem ou numa pista.
 
-8) Incursão na área de aproximação final e de descolagem (FATO)
+(8) Incursão na área de aproximação final e de descolagem (FATO).
 
-9) Desvio em relação à autorização concedida à aeronave pelo controlo de tráfego aéreo (ATC)
+(9) Desvio em relação à autorização concedida à aeronave pelo controlo de tráfego aéreo (ATC) ou às respetivas instruções.
 
-10) Desvio em relação às regras de gestão de tráfego aéreo (ATM) aplicáveis à aeronave:
+(10) Desvio em relação às regras de gestão de tráfego aéreo (ATM) aplicáveis à aeronave:
 
-a) desvio em relação aos procedimentos ATM publicados aplicáveis à aeronave;
+a) Aeronave que se afasta dos procedimentos ATM publicados aplicáveis;
 
-b) violação do espaço aéreo, incluindo entrada não autorizada num espaço aéreo;
+b) Violação do espaço aéreo, incluindo entrada não autorizada num espaço aéreo;
 
-c) desvio em relação às disposições relativas ao transporte e ao funcionamento do equipamento aeronáutico ligado à gestão do tráfego aéreo, conforme previsto nos regulamentos aplicáveis.
+c) Desvio em relação às disposições relativas ao transporte e ao funcionamento do equipamento aeronáutico ligado à gestão do tráfego aéreo, conforme previsto nos regulamentos aplicáveis.
 
-11) Ocorrências ligadas a confusões relacionadas com o indicativo de chamada
+(11) Penetração da aeronave tripulada num espaço aéreo «U» ativo designado dentro de um espaço aéreo controlado.
+
+(12) Ocorrências ligadas a confusões relacionadas com o indicativo de chamada.
