@@ -14,11 +14,11 @@
 
 #### Secção II — Intervenientes e competências
 
-[Artigo 5.º — Competências](artigo-0005.md)
+[Artigo 5.º — Competências em geral](artigo-0005.md)
 
 [Artigo 6.º — Comissão de Análise](artigo-0006.md)
 
-[Artigo 7.º — Competências da Comissão de Análise](artigo-0007.md)
+[Artigo 7.º — Competências da Agência para a Gestão do Sistema Educativo, I. P.](artigo-0007.md)
 
 #### Secção III — Procedimentos e formalidades
 

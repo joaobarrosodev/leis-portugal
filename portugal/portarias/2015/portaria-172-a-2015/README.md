@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-20 | Portaria n.º 165/2017 |
 | 2024-07-31 | Portaria n.º 176-A/2024/1 |
 | 2025-08-14 | Portaria n.º 285-A/2025/1 |
+| 2026-08-18 | Portaria n.º 348-A/2026/1 |

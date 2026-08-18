@@ -1,19 +1,21 @@
-###### Artigo 7.º — Competências da Comissão de Análise
+###### Artigo 7.º — Competências da Agência para a Gestão do Sistema Educativo, I. P.
 
-Constituem competências da Comissão de Análise:
+Compete à AGSE, I. P.:
 
 a) Propor ao membro do Governo os subcritérios de análise;
 
 b) Propor ao membro do Governo as ponderações dos critérios e subcritérios a constarem no aviso de abertura dos procedimentos;
 
-c) Analisar as candidaturas admitidas a concurso;
+c) Analisar as candidaturas admitidas a concurso e elaborar a proposta de lista final de avaliação e de seleção;
 
 d) Analisar as propostas de renovação e extensão apresentadas por entidades titulares de contratos de associação;
 
-e) Tornar público o resultado do procedimento e da aprovação do montante de financiamento por entidade a contratar, através de lista divulgada na página eletrónica da DGAE;
+e) Tornar público o resultado do procedimento e da aprovação do montante de financiamento por entidade a contratar, através de lista divulgada no sítio na Internet da AGSE, I. P.;
 
-f) Tornar pública a lista das extensões e das renovações autorizadas nos termos da presente portaria e o respetivo montante de financiamento por entidade, através da divulgação na página eletrónica da DGAE;
+f) Tornar pública a lista das extensões e das renovações autorizadas nos termos da presente portaria e o respetivo montante de financiamento por entidade, através da divulgação no sítio na Internet da AGSE, I. P.;
 
 g) Acompanhar globalmente a execução dos contratos;
 
 h) No final dos contratos, da sua renovação ou da extensão, elaborar parecer sobre o seu cumprimento e enviar ao membro do Governo para homologação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 348-A/2026/1 - Diário da República n.º 158/2026, Suplemento, Série I de 2026-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/348-a-2026-1159784841), em vigor a partir de 2026-08-18.
