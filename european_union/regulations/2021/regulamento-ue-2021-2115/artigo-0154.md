@@ -2,7 +2,7 @@
 
 1. O Regulamento (UE) n.º 1305/2013 é revogado com efeitos a partir de 1 de janeiro de 2023.
 
-Contudo, sob reserva do Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0025)), continua a aplicar-se à execução dos programas de desenvolvimento rural nos termos do Regulamento (UE) n.º 1305/2013 até 31 de dezembro de 2025. Nas mesmas condições, aplica-se até 31 de dezembro de 2025 às despesas incorridas pelos beneficiários e pagas pelo organismo pagador no âmbito desses programas de desenvolvimento rural.
+Contudo, sob reserva do Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/7c2b12df-95b6-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0025)), continua a aplicar-se à execução dos programas de desenvolvimento rural nos termos do Regulamento (UE) n.º 1305/2013 até 31 de dezembro de 2025. Nas mesmas condições, aplica-se até 31 de dezembro de 2025 às despesas incorridas pelos beneficiários e pagas pelo organismo pagador no âmbito desses programas de desenvolvimento rural.
 
 O artigo 32.º e o anexo III do Regulamento (UE) n.º 1305/2013 continuam a ser aplicáveis no que se refere à designação das zonas sujeitas a condicionalismos naturais e outros condicionalismos específicos. As referências aos programas de desenvolvimento rural entendem-se como referências aos planos estratégicos da PAC.
 

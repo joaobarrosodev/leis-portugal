@@ -18,7 +18,7 @@ d) 43 % das despesas públicas elegíveis no caso das outras regiões.
 
 Em derrogação dos n.^os^ 1 e 2, se a taxa fixada no plano estratégico da PAC nos termos do n.º 2 for inferior, a taxa de contribuição máxima do FEADER é de:
 
-a) 65 % das despesas públicas elegíveis, para os pagamentos destinados a atender a condicionalismos naturais ou outros condicionalismos locais específicos nos termos do artigo 71.º;
+a) 65 % das despesas públicas elegíveis, para os pagamentos destinados a atender a condicionalismos naturais ou outros condicionalismos locais específicos nos termos do artigo 71.º e para o apoio ao abrigo do artigo 78.º-B;
 
 b) 80 % das despesas públicas elegíveis, para os pagamentos ao abrigo do artigo 70.º, os pagamentos ao abrigo do artigo 72.º, o apoio aos investimentos não produtivos a que se refere o artigo 73.º, o apoio aos projetos dos grupos operacionais da PEI ao abrigo do artigo 77.º, n.º 1, alínea a), e a iniciativa LEADER ao abrigo do artigo 77.º, n.º 1, alínea b;
 

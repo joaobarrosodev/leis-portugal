@@ -4,14 +4,14 @@
 | --- | --- |
 | ex 0101 | Cavalos, asininos e muares, vivos: |
 |  | – Cavalos |
-| 0101 21 00 | – – Reprodutores de raça pura [(^1^)](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0037) |
+| 0101 21 00 | – – Reprodutores de raça pura [(^1^)](http://publications.europa.eu/resource/cellar/7c2b12df-95b6-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0037) |
 | 0101 29 | – – Outros: |
 | 0101 29 10 | – – – Destinados a abate |
 | 0101 29 90 | – – – Outros |
 | 0101 30 00 | – Asininos |
 | 0101 90 00 | – Outros |
 | ex 0103 | Animais vivos da espécie suína: |
-| 0103 10 00 | – Reprodutores de raça pura [(^2^)](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0038) |
+| 0103 10 00 | – Reprodutores de raça pura [(^2^)](http://publications.europa.eu/resource/cellar/7c2b12df-95b6-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0038) |
 | ex 0106 | Outros animais vivos: |
 | 0106 14 10 | – Coelhos domésticos |
 | ex 0106 19 00 | – – Outros: renas e veados |

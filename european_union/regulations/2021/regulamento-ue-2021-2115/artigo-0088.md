@@ -26,6 +26,8 @@ Os Estados-Membros podem decidir aumentar a percentagem referida no primeiro par
 
 Os montantes correspondentes às percentagens das dotações dos Estados-Membros para pagamentos diretos a que referem o primeiro e o segundo parágrafos do presente número e utilizados para os tipos de intervenção noutros sectores num determinado exercício são considerados como sendo dotações dos Estados-Membros por exercício para os tipos de intervenção noutros sectores.
 
-7. Os Estados-Membros podem rever as suas decisões a que se refere o n.º 6 em 2025, no âmbito de um pedido de alteração dos seus planos estratégicos da PAC, a realizar nos termos do artigo 119.º.
+7. A partir 1 de janeiro de 2025, os Estados-Membros podem rever as suas decisões a que se refere o n.º 6 do presente artigo no âmbito de um pedido de alteração dos seus planos estratégicos da PAC apresentado em conformidade com o artigo 119.º e podem decidir utilizar até 6 % das suas dotações para pagamentos diretos estabelecidas no anexo V, se pertinente após dedução das dotações para o algodão previstas no anexo VIII, para os tipos de intervenção noutros setores previstos no título III, capítulo III, secção 7.
+
+Os montantes correspondentes às percentagens das dotações dos Estados-Membros para pagamentos diretos a que se refere o primeiro parágrafo do presente número e utilizados para os tipos de intervenção noutros setores num determinado exercício são considerados como sendo dotações dos Estados-Membros por exercício para os tipos de intervenção noutros setores.
 
 8. Os montantes previstos no plano estratégico da PAC que resultam da aplicação dos n.^os^ 6 e 7 são vinculativos para o Estado-Membro em causa.

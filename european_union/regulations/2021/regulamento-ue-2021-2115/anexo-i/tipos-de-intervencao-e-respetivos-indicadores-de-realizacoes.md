@@ -1,4 +1,4 @@
-### Tipos de intervenção e respetivos indicadores de realizações ([^26^](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0029))
+### Tipos de intervenção e respetivos indicadores de realizações ([^26^](http://publications.europa.eu/resource/cellar/7c2b12df-95b6-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0029))
 
 | Tipos de intervenção | Indicadores de realizações |
 | --- | --- |
@@ -12,6 +12,9 @@
 | Regimes ecológicos (artigo 31.º) | O.8 Número de hectares ou de cabeças normais ou colmeias que beneficiam de regimes ecológicos |
 | Instrumentos de gestão dos riscos (artigo 76.º) | O.9 Número de unidades que dispõem de instrumentos de gestão dos riscos apoiados pela PAC |
 | Pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, de fenómenos climáticos adversos ou de acontecimentos catastróficos (artigo 78.º-A) | O.9-A Número de agricultores que beneficiam de pagamentos em situações de crise na sequência de catástrofes naturais, de fenómenos climáticos adversos ou de acontecimentos catastróficos |
+| [▼M8](http://publications.europa.eu/resource/celex/32026R1768) |  |
+| Apoio aos agricultores afetados pelo forte aumento dos preços dos adubos devido à crise no Médio Oriente (artigo 78.º-B) | O.9-B Número de agricultores que beneficiam de apoio na sequência do forte aumento dos preços dos adubos |
+| [▼M5](http://publications.europa.eu/resource/celex/32025R2649) |  |
 | Apoio associado ao rendimento (artigo 32.º) | O.10 Número de hectares que beneficiam de apoio associado ao rendimento |
 | O.11 Número de animais que beneficiam de apoio associado ao rendimento |  |
 | Condicionalismos naturais ou outros condicionalismos locais específicos (artigo 71.º) | O.12 Número de hectares que beneficiam de apoio para zonas sujeitas a condicionalismos naturais ou outros condicionalismos específicos, com repartição por tipo de zona |

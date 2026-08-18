@@ -26,17 +26,27 @@ c) O programa operacional contempla apenas os apoios específicos à produção 
 
 d) A organização de produtores ou a associação de organizações de produtores reconhecida ao abrigo do Regulamento (UE) n.º 1308/2013 executa pela primeira vez um programa operacional;
 
-e) As organizações de produtores representam menos de 20 % da produção de frutas e de produtos hortícolas num Estado-Membro;
+e) As organizações de produtores comercializam menos de 20 % da produção de frutas e de produtos hortícolas num Estado-Membro; essa taxa de comercialização é calculada, para cada ano de vigência de um programa operacional, como o valor da produção de frutas e produtos hortícolas obtida no Estado-Membro em causa e comercializada por organizações de produtores reconhecidas nos termos do Regulamento (UE) n.º 1308/2013 durante um período correspondente ao período de referência previsto nos atos delegados adotados com base no artigo 45.º, alínea c) (o valor da produção comercializada), dividido pelo valor total da produção de frutas e produtos hortícolas obtida nesse Estado-Membro durante o mesmo período;
 
 f) A organização de produtores opera numa das regiões ultraperiféricas;
 
 g) O programa operacional inclui intervenções ligadas aos objetivos referidos no artigo 46.º, alíneas d), e), f), i) e j);
 
-h) O programa operacional é executado pela primeira vez por uma organização de produtores reconhecida que resulta da fusão de duas ou mais organizações de produtores reconhecidas.
+h) O programa operacional é executado pela primeira vez por uma organização de produtores reconhecida que resulta da fusão de duas ou mais organizações de produtores reconhecidas;
+
+i) A organização de produtores ou a associação de organizações de produtores executa um programa operacional num Estado-Membro no qual o grau de organização dos produtores do setor das frutas e produtos hortícolas tenha sido inferior a 10 % nos três anos consecutivos anteriores à execução do programa operacional; o grau de organização é calculado dividindo o valor da produção de frutas e produtos hortícolas obtida no Estado-Membro em causa e comercializada por organizações de produtores ou associações de organizações de produtores reconhecidas nos termos do Regulamento (UE) n.º 1308/2013 nos três anos consecutivos anteriores à execução do programa operacional, pelo valor total da produção de frutas e produtos hortícolas obtida nesse Estado-Membro durante o mesmo período.
 
 4. O limite de 50 % fixado no n.º 1 aumenta para 80 % para as despesas ligadas ao objetivo referido no artigo 46.º, alínea d), caso essas abranjam pelo menos 5 % das despesas ao abrigo do programa operacional.
 
 5. O limite de 50 % fixado no n.º 1 aumenta para 80 % para as despesas ligadas aos objetivos referidos no artigo 46.º, alíneas e) e f), caso essas abranjam pelo menos 20 % das despesas ao abrigo do programa operacional.
+
+5-A.
+
+O limite de 50 % fixado no n.º 1 do presente artigo aumenta para 70 % para as despesas ligadas aos objetivos referidos no artigo 46.º, alínea a), b) ou c), caso estejam reunidas as condições seguintes:
+
+a) As despesas estão relacionadas com investimentos em ativos tangíveis e intangíveis a que se refere o artigo 47.º, n.º 1, alínea a), efetuados por jovens agricultores ou novos agricultores que adiram pela primeira vez a uma organização de produtores reconhecida ao abrigo do Regulamento (UE) n.º 1308/2013;
+
+b) Os investimentos referidos na alínea a) são efetuados nas instalações desses jovens agricultores ou novos agricultores, no âmbito do seu primeiro programa operacional ou durante os três anos seguintes à data em que esses jovens agricultores ou novos agricultores aderiram à organização de produtores.
 
 6.
 
@@ -49,3 +59,5 @@ i) distribuição gratuita a fundações e organizações de beneficência, apro
 ii) distribuição gratuita a instituições penitenciárias, escolas e instituições de ensino público, estabelecimentos referidos no artigo 22.º do Regulamento (UE) n.º 1308/2013 e colónias de férias, bem como hospitais e lares de idosos, designados pelos Estados-Membros, os quais tomam todas as medidas necessárias para garantir que as quantidades distribuídas a este título acrescem às normalmente adquiridas pelos estabelecimentos em causa;
 
 b) Ações relacionadas com o acompanhamento profissional de outras organizações de produtores reconhecidas ao abrigo do Regulamento (UE) n.º 1308/2013, desde que essas organizações de produtores pertençam às regiões dos Estados-Membros a que se refere o artigo 53.º, n.º 2, do presente regulamento, ou de produtores individuais.
+
+7. O limite de 50 % previsto no n.º 1 é aumentado para 70 % das despesas efetivamente incorridas num determinado ano com programas operacionais executados por organizações de produtores ou associações de organizações de produtores afetadas nesse ano por acontecimentos climáticos adversos, calamidades naturais, doenças de plantas ou pragas a identificar pelos Estados-Membros, na condição de o referido aumento só ser concedido nos casos em que os prejuízos excedam um limiar de, pelo menos, 30 % da produção anual média da organização de produtores ou da associação de organizações de produtores nos três anos anteriores, ou da média trienal calculada com base nos cinco anos anteriores, excluindo o valor mais alto e o valor mais baixo.

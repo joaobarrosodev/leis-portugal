@@ -14,6 +14,8 @@ b) Para contribuição do FEADER a partir da data de apresentação do plano est
 
 Em derrogação do primeiro parágrafo do presente número e do n.º 4, segundo parágrafo, do presente artigo o plano estratégico da PAC pode dispor que, em caso de adoção de medidas de emergência devido a catástrofes naturais, acontecimentos catastróficos ou fenómenos climáticos adversos ou de mudança significativa e súbita das condições socioeconómicas do Estado-Membro ou região, a elegibilidade das despesas financiadas pelo FEADER relacionadas com alterações do plano estratégico da PAC possa começar a contar da data em que ocorreu o acontecimento.
 
+Em derrogação do primeiro parágrafo do presente número, o plano estratégico da PAC pode dispor que, no caso de um tipo de intervenção nos termos do artigo 78.º-B, a elegibilidade das despesas financiadas pelo FEADER relacionadas com alterações do plano estratégico da PAC possa ter início antes da data de apresentação do pedido de alteração à Comissão, mas não antes de 22 de julho de 2026.
+
 4. As despesas são elegíveis para contribuição do FEADER se tiverem sido incorridas pelo beneficiário e pagas até 31 de dezembro de 2029. Além disso, as despesas só são elegíveis para contribuição do FEADER se o apoio em causa for efetivamente pago pelo organismo pagador até 31 de dezembro de 2029.
 
 Os Estados-Membros estabelecem a data de início de elegibilidade dos custos incorridos pelo beneficiário. A data de início não pode ser anterior a 1 de janeiro de 2023.

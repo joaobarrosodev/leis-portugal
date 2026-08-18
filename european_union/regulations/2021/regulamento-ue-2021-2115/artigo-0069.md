@@ -18,4 +18,6 @@ g) Cooperação;
 
 h) Intercâmbio de conhecimentos e divulgação de informação;
 
-i) Pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, fenómenos climáticos adversos ou acontecimentos catastróficos.
+i) Pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, fenómenos climáticos adversos ou acontecimentos catastróficos;
+
+j) Apoio aos agricultores afetados pelo forte aumento dos preços dos adubos devido à crise no Médio Oriente.

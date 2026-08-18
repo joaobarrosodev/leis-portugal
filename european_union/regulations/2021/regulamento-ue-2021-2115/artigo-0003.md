@@ -38,7 +38,7 @@ b) No contexto dos regimes de auxílio estatal, a empresa que recebe o auxílio;
 
 c) No contexto dos instrumentos financeiros, o organismo que executa o fundo de participação ou, nos casos em que não exista uma estrutura de fundo de participação, o organismo que executa o fundo específico ou, nos casos em que a autoridade de gestão a que se refere o artigo 123.º («autoridade de gestão») gere o instrumento financeiro, a autoridade de gestão;
 
-14) «Taxa de apoio», a taxa de despesa pública para uma operação; no contexto de instrumentos financeiros, refere-se ao equivalente-subvenção bruto do apoio, na aceção do artigo 2.º, ponto 20, do Regulamento (UE) n.º 702/2014 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0001));
+14) «Taxa de apoio», a taxa de despesa pública para uma operação; no contexto de instrumentos financeiros, refere-se ao equivalente-subvenção bruto do apoio, na aceção do artigo 2.º, ponto 20, do Regulamento (UE) n.º 702/2014 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7c2b12df-95b6-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0001));
 
 15) «LEADER», o desenvolvimento local de base comunitária a que se refere o artigo 31.º do Regulamento (UE) 2021/1060;
 

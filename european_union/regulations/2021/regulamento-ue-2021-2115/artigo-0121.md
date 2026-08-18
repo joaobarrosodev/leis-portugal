@@ -6,4 +6,4 @@ Esse prazo não inclui:
 
 a) O período que começa no dia seguinte à data em que a Comissão envia ao Estado-Membro as suas observações ou um pedido de documentos revistos e que termina na data em que o Estado-Membro responde à Comissão;
 
-b) No caso das alterações relacionadas com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7 e o artigo 103.º, n.º 5, o período para a adoção do ato delegado para a alteração das dotações nos termos do artigo 87.º, n.º 2.
+b) No caso das alterações relacionadas com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7, o artigo 103.º, n.º 5, e o artigo 103.º-A, o período para a adoção do ato delegado para a alteração das dotações nos termos do artigo 87.º, n.º 2.

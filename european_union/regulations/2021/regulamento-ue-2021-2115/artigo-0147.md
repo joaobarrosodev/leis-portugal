@@ -8,7 +8,7 @@ Em derrogação do primeiro parágrafo do presente número, sempre que as condi�
 
 3.
 
-O montante total da ajuda nacional transitória que pode ser concedida por sector está limitado à percentagem a seguir indicada do nível de pagamentos em cada um dos enquadramentos financeiros sectoriais autorizado pela Comissão, nos termos do artigo 132.º, n.º 7, ou o artigo 133.º-A, n.º 5, do Regulamento (CE) n.º 73/2009 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0024)), em 2013:
+O montante total da ajuda nacional transitória que pode ser concedida por sector está limitado à percentagem a seguir indicada do nível de pagamentos em cada um dos enquadramentos financeiros sectoriais autorizado pela Comissão, nos termos do artigo 132.º, n.º 7, ou o artigo 133.º-A, n.º 5, do Regulamento (CE) n.º 73/2009 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/7c2b12df-95b6-11f1-9262-01aa75ed71a1.0020.02/DOC_2#E0024)), em 2013:
 
 — 50 % em 2023,
 

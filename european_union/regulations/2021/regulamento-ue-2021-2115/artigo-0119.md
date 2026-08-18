@@ -10,7 +10,7 @@ a) Alterações que introduzam novas intervenções nos planos estratégicos da 
 
 b) Alterações que conduzam a alterações dos objetivos intermédios ou das metas no âmbito dos indicadores de resultados assinalados com «PR» no anexo I;
 
-c) Alterações relacionadas com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7, os artigos 92.º a 98.º ou o artigo 103.º, n.^os^ 1, 5 e 6;
+c) Alterações relacionadas com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7, os artigos 92.º a 98.º, o artigo 103.º, n.^os^ 1, 5 e 6, ou o artigo 103.º-A;
 
 d) Alterações dos planos financeiros e de metas do plano estratégico da PAC a que se refere o artigo 112.º, incluindo alterações da contribuição do FEADER para o InvestEU referida no artigo 81.º, alterações da contribuição total do FEADER para cada tipo de intervenção para todo o período abrangido pelo plano estratégico da PAC ou alterações relacionadas com as taxas de contribuição do FEADER a que se refere o artigo 91.º.
 
@@ -26,7 +26,7 @@ Os pedidos de alterações estratégicas devem ser devidamente fundamentados e, 
 
 7. Um pedido de alteração estratégica pode ser apresentado duas vezes por ano civil, sem prejuízo de eventuais exceções previstas no presente regulamento ou a determinar pela Comissão nos termos do artigo 122.º. Além disso, podem ainda ser apresentados mais três pedidos de alteração estratégica durante o período de vigência do plano estratégico da PAC. O presente número não se aplica aos pedidos de alteração para apresentar os elementos em falta do plano estratégico da PAC nos termos do artigo 118.º, n.º 5.
 
-Um pedido de alteração estratégica relacionado com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7, ou o artigo 103.º, n.º 5 ou 6, não contam para a limitação estabelecida no primeiro parágrafo do presente número.
+Um pedido de alteração estratégica relacionado com o artigo 17.º, n.º 5, o artigo 78.º-B, o artigo 88.º, n.º 7, o artigo 103.º, n.º 5 ou 6, ou o artigo 103.º-A não conta para a limitação estabelecida no primeiro parágrafo do presente número.
 
 8. Uma alteração estratégica relacionada com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7, ou o artigo 103.º, n.º 1, que diga respeito ao FEAGA produz efeitos a partir de 1 de janeiro do ano civil seguinte ao ano da aprovação pela Comissão do pedido dessa alteração estratégica e na sequência da alteração correspondente das dotações nos termos do artigo 87.º, n.º 2.
 

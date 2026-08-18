@@ -1,4 +1,4 @@
-### Montante máximo por Estado-Membro que pode ser reservado para pagamentos em situações de crise aos agricultores a que se refere o artigo 96.º-A, n.º 1
+### Montante máximo por Estado-Membro que pode ser reservado para os pagamentos em situações de crise aos agricultores a que se refere o artigo 78.º-A e para o apoio aos agricultores a que se refere o artigo 78.º-B
 
 | *(Preços correntes em EUR)* |  |  |
 | --- | --- | --- |
@@ -30,5 +30,3 @@
 | Eslováquia | 20 090 491 | 20 146 020 |
 | Finlândia | 26 326 118 | 26 380 675 |
 | Suécia | 26 954 340 | 26 961 185 |
-
----
