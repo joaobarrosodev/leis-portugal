@@ -112,6 +112,8 @@
 
 [Artigo 38.º — Distribuição do Fundo de Financiamento das Freguesias](artigo-0038.md)
 
+[Artigo 38.º-A — Financiamento do município da ilha do Corvo ao abrigo do Fundo de Financiamento das Freguesias](artigo-0038-a.md)
+
 [Artigo 39.º — Dedução às transferências](artigo-0039.md)
 
 ### Capítulo IV — Regras orçamentais
