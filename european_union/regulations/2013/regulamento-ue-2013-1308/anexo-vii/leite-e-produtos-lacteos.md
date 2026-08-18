@@ -50,4 +50,4 @@ b) As designações ou denominações, na aceção do artigo 5.º da Diretiva 20
 
 5. As designações referidas nos n.^os^ 1, 2 e 3, não podem ser utilizadas para produtos não referidos nesses números.
 
-6. No que se refere a produtos não referidos na presente parte, n.^os^ 1, 2 e 3, não pode ser utilizado qualquer rótulo, documento comercial, material publicitário ou forma de publicidade, na aceção do artigo 2.º da Diretiva 2006/114/CE do Conselho ([^30^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0049)), nem qualquer forma de apresentação que indique, implique ou sugira que o produto em causa é um produto lácteo.
+6. No que se refere a produtos não referidos na presente parte, n.^os^ 1, 2 e 3, não pode ser utilizado qualquer rótulo, documento comercial, material publicitário ou forma de publicidade, na aceção do artigo 2.º da Diretiva 2006/114/CE do Conselho ([^31^](http://publications.europa.eu/resource/cellar/0d59a8e1-a675-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0050)), nem qualquer forma de apresentação que indique, implique ou sugira que o produto em causa é um produto lácteo.

@@ -32,6 +32,6 @@ ii) no que diz respeito à indicação geográfica protegida, a relação entre 
 
 j) Outros requisitos aplicáveis, se previstos pelos Estados-Membros ou, se pertinente, por um agrupamento de produtores reconhecido desde que esses requisitos sejam objetivos, não discriminatórios e compatíveis com o direito nacional e da União.
 
-2. O caderno de especificações pode incluir práticas sustentáveis nos termos do artigo 7.º do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0014)).
+2. O caderno de especificações pode incluir práticas sustentáveis nos termos do artigo 7.º do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0d59a8e1-a675-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0014)).
 
 3. Se o vinho ou vinhos puderem ser parcialmente desalcoolizados, o caderno de especificações deve incluir igualmente uma descrição do vinho ou vinhos parcialmente desalcoolizados em conformidade, com as devidas adaptações, com o n.º 1, alínea d), e, quando aplicável, as práticas enológicas específicas utilizadas para os produzir, bem como as restrições aplicáveis à sua produção.

@@ -6,9 +6,9 @@ A rotulagem e a apresentação dos produtos referidos no Anexo VII, Parte II, po
 
 a) Denominação da categoria do produto vitivinícola nos termos do anexo VII, parte II. Para as categorias de produtos vitivinícolas definidas no anexo VII, parte II, ponto 1 e pontos 4 a 9, se esses produtos tiverem sido submetidos a um tratamento de desalcoolização em conformidade com o anexo VIII, parte I, secção E, a denominação da categoria é acompanhada:
 
-i) da menção “desalcoolizado” se o título alcoométrico volúmico adquirido do produto não for superior a 0,5 %, ou
+i) da menção «desalcoolizado» se o título alcoométrico volúmico adquirido do produto não for superior a 0,5 %, ou
 
-ii) da menção “parcialmente desalcoolizado” se o título alcoométrico volúmico adquirido do produto for superior a 0,5 % e inferior ao título alcoométrico adquirido mínimo da categoria antes da desalcoolização;
+ii) da menção «parcialmente desalcoolizado» se o título alcoométrico volúmico adquirido do produto for superior a 0,5 % e inferior ao título alcoométrico adquirido mínimo da categoria antes da desalcoolização;
 
 b) Para vinhos com denominação de origem protegida ou indicação geográfica protegida:
 
@@ -42,7 +42,7 @@ a) Quando o rótulo ostentar uma menção tradicional nos termos do artigo 112.�
 
 b) Em circunstâncias excecionais e devidamente justificadas a determinar pela Comissão, por meio de atos delegados adotados nos termos do artigo 227.º, a fim de assegurar a observância de práticas de rotulagem existentes.
 
-4. Em derrogação do n.º 1, alínea h), a declaração nutricional que consta da embalagem ou do rótulo a ela afixado pode ser limitada ao valor energético, que pode ser expresso utilizando o símbolo "E" de energia. Em tais casos, a declaração nutricional completa é fornecida por via eletrónica identificada na embalagem ou no rótulo a ela afixado. Essa declaração nutricional não pode ser apresentada juntamente com outras informações destinadas a fins comerciais ou de marketing, e não podem ser recolhidos nem rastreados dados do utilizador.
+4. Em derrogação do n.º 1, alínea h), a declaração nutricional que consta da embalagem ou do rótulo a ela afixado pode ser limitada ao valor energético, que pode ser expresso utilizando o símbolo «E» de energia. Em tais casos, a declaração nutricional completa é fornecida por via eletrónica identificada na embalagem ou no rótulo a ela afixado. Essa declaração nutricional não pode ser apresentada juntamente com outras informações destinadas a fins comerciais ou de marketing, e não podem ser recolhidos nem rastreados dados do utilizador.
 
 5.
 
@@ -54,4 +54,6 @@ b) A lista de ingredientes não pode ser apresentada juntamente com outras infor
 
 c) A indicação das menções a que se refere o artigo 9.º, n.º1, alínea c), do Regulamento (UE) n.º 1169/2011 deve figurar diretamente na embalagem ou num rótulo a esta afixado.
 
-A indicação referida no primeiro parágrafo, alínea c), do presente número, inclui o termo "contém" seguido do nome da substância ou produto enumerado no anexo II do Regulamento (UE) n.º 1169/2011.
+A indicação referida no primeiro parágrafo, alínea c), do presente número, inclui o termo «contém» seguido do nome da substância ou produto enumerado no anexo II do Regulamento (UE) n.º 1169/2011.
+
+6. No entanto, o artigo 1.º, ponto 8, é aplicável a partir de 19 de março de 2030 e o artigo 1.º, ponto 10, alínea a), é aplicável a partir de 19 de setembro de 2027.

@@ -2,7 +2,7 @@
 
 1. A fim de melhorar a transparência na cadeia de abastecimento alimentar, clarificar as escolhas dos operadores económicos e das autoridades públicas, facilitar o acompanhamento da evolução do mercado e das ameaças de perturbação do mercado, a Comissão cria observatórios dos mercados da União.
 
-2. A Comissão pode decidir para que sectores agrícolas enumerados no artigo 1.º, n.º 2, os observatórios dos mercados da União devem ser criados.
+2. A Comissão pode decidir para que setores agrícolas enumerados no artigo 1.º, n.º 2, os observatórios dos mercados da União devem ser criados. A Comissão pode decidir estabelecer uma distinção concreta nesses observatórios entre produção biológica e não biológica.
 
 3.
 

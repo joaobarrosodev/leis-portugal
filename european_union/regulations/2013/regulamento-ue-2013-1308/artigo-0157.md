@@ -40,7 +40,9 @@ xiv) contribuição para a gestão e o desenvolvimento de iniciativas para a val
 
 xv) definir cláusulas-tipo de partilha de valor, na aceção do artigo 172.º-A, incluindo os ganhos e as perdas registados no mercado, para determinar a forma como qualquer evolução dos preços pertinentes de mercado dos produtos em causa ou de outros mercados de matérias primas deve ser repartida entre eles;
 
-xvi) promoção e aplicação de medidas para prevenir, controlar e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais, nomeadamente através da criação e da gestão de fundos mútuos ou da contribuição para esses fundos, tendo em vista o pagamento de uma compensação financeira aos agricultores pelos custos e pelas perdas económicas decorrentes da promoção e da execução dessas medidas.
+xvi) promoção e aplicação de medidas para prevenir, controlar e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais, nomeadamente através da criação e da gestão de fundos mútuos ou da contribuição para esses fundos, tendo em vista o pagamento de uma compensação financeira aos agricultores pelos custos e pelas perdas económicas decorrentes da promoção e da execução dessas medidas;
+
+xvii) promoção da utilização das menções facultativas referidas no artigo 88.º-A.
 
 1-A. Os Estados-Membros podem, mediante pedido, decidir conceder mais de um reconhecimento a uma organização interprofissional que opere em vários sectores referidos no artigo 1.º, n.º 2, desde que a organização interprofissional preencha as condições a que se refere o n.º 1 para cada sector para o qual pretende ser reconhecida.
 

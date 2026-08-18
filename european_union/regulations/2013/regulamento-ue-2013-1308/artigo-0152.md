@@ -4,9 +4,9 @@
 
 Os Estados-Membros podem, mediante pedido, reconhecer as organizações de produtores que:
 
-a) Sejam compostas e controladas, nos termos do artigo 153.º, n.º 2, alínea c), pelos produtores de um setor específico enumerado no artigo 1.º, n.º 2;
+a) Sejam compostas pelos produtores de um setor específico enumerado no artigo 1.º, n.º 2, e controladas por agricultores membros que produzam produtos da terra oriundos da agricultura ou da produção animal, em conformidade com o artigo 153.º, n.º 2, alínea c); pode ser concedido um reconhecimento para um ou mais dos setores específicos enumerados no artigo 1.º, n.º 2, desde que a organização de produtores cumpra as condições para o reconhecimento para todos eles.
 
-b) Sejam constituídas por iniciativa dos produtores e realizem pelo menos uma das seguintes atividades:
+b) Sejam constituídas por iniciativa dos agricultores que produzam produtos da terra oriundos da agricultura ou da produção animal e realizem pelo menos uma das seguintes atividades:
 
 i) a transformação conjunta,
 
@@ -36,7 +36,7 @@ iv) fazer investigação e promover iniciativas de nos domínios dos métodos de
 
 v) promover a utilização de práticas de cultivo e técnicas de produção que respeitem o ambiente, bem como práticas e técnicas que respeitem o bem-estar dos animais e prestar assistência técnica às mesmas;
 
-vi) promover e prestar assistência técnica à utilização de normas de produção, melhorar a qualidade dos produtos e desenvolver produtos com denominação de origem protegida, com indicação geográfica protegida ou abrangidos por uma marca de qualidade nacional;
+vi) promover e prestar assistência técnica com vista à utilização de normas de produção, melhorar a qualidade dos produtos, desenvolver produtos com denominação de origem protegida, com indicação geográfica protegida ou abrangidos por uma marca de qualidade nacional, e realizar iniciativas de promoção das cadeias de abastecimento curtas ou da utilização das menções facultativas referidas no artigo 88.º-A;
 
 vii) gerir e valorizar os subprodutos, os fluxos residuais e os resíduos, nomeadamente para proteger a qualidade das águas, do solo e da paisagem, para preservar ou fomentar a biodiversidade e incrementar a circularidade,
 
@@ -48,7 +48,7 @@ x) Gerir os fundos mutualistas;
 
 xi) prestar a necessária assistência técnica à utilização dos mercados de futuros e de regimes de seguros.
 
-1-A. Em derrogação do artigo 101.º, n.º 1, do TFUE, uma organização de produtores reconhecida ao abrigo do n.º 1 do presente artigo pode planear a produção, otimizar os custos de produção, colocar no mercado e negociar contratos de fornecimento dos produtos agrícolas em nome dos seus membros para a totalidade ou parte da sua produção total.
+1-A. Em derrogação do artigo 101.º, n.º 1, do TFUE, uma organização de produtores reconhecida ao abrigo do n.º 1 do presente artigo ou uma organização de produtores, incluindo uma cooperativa ou qualquer outra forma jurídica equivalente reconhecida pela legislação nacional que tenha solicitado o reconhecimento, mas não tenha ainda sido reconhecida como organização de produtores por um Estado-Membro, desde que cumpra os requisitos estabelecidos no n.º 1 do presente artigo e do artigo 154.º do presente regulamento, pode planear a produção, otimizar os custos de produção, colocar no mercado e negociar contratos de fornecimento dos produtos agrícolas em nome dos seus membros para a totalidade ou parte da sua produção total. A organização de produtores em questão pode beneficiar dessa derrogação no prazo previsto no artigo 154.º, n.º 4, alínea a), do presente regulamento, ou, se o Estado-Membro não tiver tomado nenhuma decisão sobre o pedido de reconhecimento até ao final desse prazo, no prazo de cinco anos a contar da data de apresentação do pedido de reconhecimento, salvo se o Estado-Membro em causa tiver decidido recusar o reconhecimento.
 
 As atividades a que se refere o primeiro parágrafo podem ser realizadas desde que:
 
@@ -66,6 +66,14 @@ No entanto, os Estados-Membros podem prever derrogações à condição prevista
 
 1-B. Para efeitos do presente artigo, as referências às organizações de produtores abrangem também as associações de organizações de produtores reconhecidas ao abrigo do artigo 156.º, n.º 1, se essas associações cumprirem os requisitos fixados no n.º 1 do presente artigo.
 
+Sempre que uma associação de organizações de produtores reconhecida ao abrigo do artigo 156.º, n.º 1, não cumprir as condições estabelecidas no n.º 1-A, segundo parágrafo, alíneas a) e b), do presente artigo, mas os seus membros cumpram as referidas condições, essa associação pode igualmente exercer as atividades referidas no n.º 1-A, primeiro parágrafo, do presente artigo, contanto que:
+
+a) Os seus membros tenham sido reconhecidos nos termos do n.º 1 do presente artigo;
+
+b) Os seus membros não sejam membros de outra associação de organizações de produtores reconhecida no que respeita aos produtos abrangidos pelas atividades referidas no n.º 1-A, primeiro parágrafo, do presente artigo; e
+
+c) O volume do produto abrangido pelas atividades referidas no n.º 1-A, primeiro parágrafo, do presente artigo, não exceda 36 % da produção nacional total deste produto no Estado-Membro em questão.
+
 1-C. Em casos pontuais, a autoridade nacional da concorrência referida no artigo 5.º do Regulamento (CE) n.º 1/2003 pode decidir que, de futuro, uma ou mais das atividades referidas no primeiro parágrafo do n.º 1-A sejam modificadas, abandonadas, ou simplesmente não exercidas, caso o considere necessário para evitar a eliminação da concorrência, ou caso considere que os objetivos estabelecidos no artigo 39.º do TFUE se encontram comprometidos.
 
 No que se refere a negociações que envolvam mais do que um Estado-Membro, a decisão referida no primeiro parágrafo do presente número é tomada pela Comissão sem aplicar o procedimento a que se refere o artigo 229.º, n.^os^ 2 ou 3.
@@ -74,4 +82,4 @@ No exercício dos poderes previstos no primeiro parágrafo do presente número, 
 
 As decisões referidas no presente número não são aplicáveis antes da data da sua notificação às empresas em causa.
 
-2. Uma organização de produtores reconhecida nos termos do n.º 1 pode continuar a ser reconhecida no caso de estar envolvida na comercialização de produtos do código NC ex 22 08 que não os referidos no Anexo I dos Tratados, desde que a proporção de tais produtos não exceda 49 % do valor total da produção comercializada da organização de produtores e que tais produtos não beneficiem de apoio da União. No caso das organizações de produtores do setor das frutas e dos produtos hortícolas, os produtos a que se refere o parágrafo anterior não contam para o cálculo do valor da produção comercializada, para efeitos do artigo 34.º, n.º 2.
+2. Uma organização de produtores reconhecida nos termos do n.º 1 pode continuar a ser reconhecida no caso de estar envolvida na comercialização de produtos do código NC ex 2208 que não os referidos no Anexo I dos Tratados, desde que a proporção de tais produtos não exceda 49 % do valor total da produção comercializada da organização de produtores e que tais produtos não beneficiem de apoio da União. No caso das organizações de produtores do setor das frutas e dos produtos hortícolas, os produtos a que se refere o parágrafo anterior não contam para o cálculo do valor da produção comercializada, para efeitos do artigo 34.º, n.º 2.

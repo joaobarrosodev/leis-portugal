@@ -20,6 +20,6 @@ c) Se o Estado-Membro tiver considerado essa região de produção diferente afe
 
 d) Os Estados-Membros podem prever critérios de atribuição e gestão das autorizações de replantação a fim de evitar o aumento das superfícies vitícolas e da produção de vinho em regiões propensas a excedente na oferta em que tenham sido aplicadas medidas de crise, assim como para terem em conta a evolução do mercado de acordo com as suas estratégias setoriais nacionais ou regionais.
 
-As condições referidas no segundo parágrafo, alíneas b), c) e d), não se aplicam às autorizações de replantação em zonas caracterizadas pela dificuldade excecional de cultivo devido a fatores estruturais e morfológicos referidos na parte D do anexo II do Regulamento Delegado (UE) 2018/273 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0010)).
+As condições referidas no segundo parágrafo, alíneas b), c) e d), não se aplicam às autorizações de replantação em zonas caracterizadas pela dificuldade excecional de cultivo devido a fatores estruturais e morfológicos referidos na parte D do anexo II do Regulamento Delegado (UE) 2018/273 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/0d59a8e1-a675-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0010)).
 
 4. O presente artigo não se aplica em caso de arranque de plantações não autorizadas.

@@ -10,13 +10,13 @@ a) Com ou sem transferência da propriedade do leite cru, pelos agricultores, pa
 
 b) Quer o preço negociado seja ou não o mesmo para a produção conjunta de alguns ou da totalidade dos agricultores membros;
 
-c) Desde que, no que se refere a essa organização de produtores todas as condições seguintes estejam cumpridas:
+c) Desde que, no que se refere a essa organização de produtores, todas as condições seguintes estejam cumpridas:
 
-i) o volume de leite cru objeto dessas negociações não exceda 4 % da produção total da União,
+i) o volume de leite cru objeto dessas negociações não exceda 7 % da produção total da União,
 
-ii) o volume de leite cru objeto dessas negociações, produzido em qualquer Estado-Membro, não exceda 33 % da produção nacional total desse Estado-Membro, e
+ii) o volume de leite cru objeto dessas negociações, produzido em qualquer Estado-Membro, não exceda 36 % da produção nacional total desse Estado-Membro, e
 
-iii) o volume de leite cru objeto dessas negociações, entregue em qualquer Estado-Membro, não exceda 33 % da produção nacional total desse Estado-Membro;
+iii) o volume de leite cru objeto dessas negociações, entregue em qualquer Estado-Membro, não exceda 36 % da produção nacional total desse Estado-Membro;
 
 d) Contanto que os agricultores em causa não sejam membros de qualquer outra organização de produtores que negoceie igualmente tais contratos em seu nome; no entanto, os Estados-Membros podem prever derrogações a esta condição em casos devidamente justificados em que os agricultores explorem duas unidades de produção distintas situadas em zonas geográficas diferentes;
 
@@ -40,7 +40,7 @@ As decisões referidas no presente número não são aplicáveis antes da data d
 
 Para efeitos do presente artigo, entende-se por:
 
-a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0026));
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/0d59a8e1-a675-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0026));
 
 b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
 

@@ -10,7 +10,7 @@ b) A utilização da menção permite uma comunicação mais clara do valor acre
 
 c) Aquando da colocação do produto no mercado, a característica ou o atributo a que se refere a alínea a) é identificável pelos consumidores em vários Estados-Membros;
 
-d) As condições e a utilização da menção estão em conformidade com a Diretiva 2000/13/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0013)) ou com o Regulamento (UE) n.º 1169/2011.
+d) As condições e a utilização da menção estão em conformidade com a Diretiva 2000/13/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0d59a8e1-a675-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0013)) ou com o Regulamento (UE) n.º 1169/2011.
 
 Ao introduzir uma menção reservada facultativa adicional, a Comissão tem em conta as normas internacionais pertinentes e as menções reservadas existentes para os produtos ou setores em questão.
 
