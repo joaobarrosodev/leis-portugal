@@ -8,15 +8,17 @@ c) Os ativos do organismo de investimento alternativo, na proporção da percent
 a) Os rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição, que respeitem a resultados do período de tributação imediatamente anterior, são tributados à taxa de 5 % na proporção correspondente aos rendimentos resultantes de contratos de arrendamento ou subarrendamento habitacional previstos na alínea b) do número anterior;
 b) O montante dos restantes rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição ou mediante operação de resgate ou liquidação, é, para efeitos de IRS ou de IRC, igual à diferença entre o montante obtido e o montante correspondente à percentagem de exclusão a considerar de acordo com a tabela seguinte:
 
-| Ativo elegível | Exclusão de tributação |
-| --- | --- |
-| Mais de 5 % até 10 % | 2,5 % |
-| Mais de 10 % até 15 % | 5 % |
-| Mais de 15 % até 25 % | 7,5 % |
-| Mais de 25 % a 50 % | 15 % |
-| Mais de 50 % | 30 % |
+| Ativo elegível | Exclusão de tributação |  |
+| --- | --- | --- |
+| De 5 % até 10 % | 2,5 % |  |
+| Mais de 10 % até 15 % | 5 % |  |
+| Mais de 15 % até 25 % | 7,5 % |  |
+| Mais de 25 % a 50 % | 15 % |  |
+| Mais de 50 % | 30 % |  |
 
 3 - A tudo o que não esteja previsto no número anterior é aplicável o artigo 22.º-A do EBF, com as necessárias adaptações.4 - Aos organismos de investimento alternativo que se enquadrem nos dois últimos escalões da tabela prevista na alínea b) do n.º 2 é aplicável uma redução em 25 % da taxa prevista na verba 29.2 da TGIS.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134), com efeitos a partir de 2026-05-25.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-01-01.
 

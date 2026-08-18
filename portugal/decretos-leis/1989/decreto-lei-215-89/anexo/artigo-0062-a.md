@@ -10,7 +10,7 @@ b) Associações de municípios e freguesias;
 
 c) Fundações em que o Estado, as regiões autónomas ou as autarquias locais participem no património inicial.
 
-3 - São considerados gastos ou perdas do exercício, até ao limite de 8/1000 do volume de vendas ou de serviços prestados, em valor correspondente a 130 % para efeitos do IRC ou da categoria B do IRS, os donativos atribuídos às entidades de natureza privada, previstas no n.º 1.
+3 - São considerados gastos ou perdas do exercício, até ao limite de 1 % do volume de vendas ou de serviços prestados, em valor correspondente a 130 % para efeitos do IRC ou da categoria B do IRS, os donativos atribuídos às entidades de natureza privada, previstas no n.º 1.
 
 4 - Os donativos previstos nos n.os 2 e 3 anteriores são considerados gastos em valor correspondente a 140 % do seu valor quando atribuídos ao abrigo de contratos plurianuais que fixem objectivos a atingir pelas entidades beneficiárias e os montantes a atribuir pelos sujeitos passivos.
 
@@ -29,5 +29,7 @@ b) No caso de bens com a natureza de inventários, o custo de aquisição ou de 
 9 - A entidade beneficiária privada deve requerer, fundamentadamente, junta da entidade acreditadora, o reconhecimento de natureza científica da actividade por si desenvolvida, competindo à entidade acreditadora emitir parecer sobre o mesmo e remeter o pedido à tutela.
 
 10 - Do despacho conjunto referido no n.º 8, consta necessariamente a fixação do prazo de validade de tal reconhecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2026 - Diário da República n.º 158/2026, Série I de 2026-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2026-1159105698), em vigor a partir de 2026-08-18.
 
 > Aditado pelo/a Artigo 145.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
