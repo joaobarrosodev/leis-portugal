@@ -6,7 +6,7 @@ a) «Irregularidade», uma irregularidade na aceção do artigo 1.º, n.º 2, do
 
 b) «Sistemas de governação», os organismos de governação a que se refere o título II, capítulo II, do presente regulamento e os requisitos básicos da União, incluindo as obrigações dos Estados-Membros no que diz respeito à proteção eficaz dos interesses financeiros da União a que se refere o artigo 59.º do presente regulamento, bem como à execução, nos termos do artigo 9.º do Regulamento (UE) 2021/2115, dos seu planos estratégicos da PAC conforme aprovados pela Comissão, e o sistema de notificação criado para efeitos do relatório anual de desempenho a que se refere o artigo 134.º do mesmo regulamento;
 
-c) «Requisitos básicos da União», os requisitos estabelecidos no Regulamento (UE) 2021/2115 e no presente regulamento, no Regulamento Financeiro e na Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#E0001));
+c) «Requisitos básicos da União», os requisitos estabelecidos no Regulamento (UE) 2021/2115 e no presente regulamento, no Regulamento Financeiro e na Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 d) «Deficiências graves no bom funcionamento dos sistemas de governação», a existência de uma deficiência sistémica, tendo em conta a sua recorrência, gravidade e efeito comprometedor sobre a correta declaração de despesas, sobre a elaboração de relatórios de desempenho ou sobre o respeito do direito da União;
 

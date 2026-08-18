@@ -6,7 +6,7 @@ As dotações para a reserva são inscritas diretamente no orçamento da União.
 
 a) Medidas destinadas a estabilizar os mercados agrícolas ao abrigo dos artigos 8.º a 21.º do Regulamento (UE) n.º 1308/2013;
 
-b) Medidas excecionais ao abrigo dos artigos 219.º, 220.º e 221.º do Regulamento (UE) n.º 1308/2013.
+b) Medidas excecionais ao abrigo dos artigos 219.º, 220.º, 221.º e 222.º do Regulamento (UE) n.º 1308/2013.
 
 2. O montante da reserva é de 450 milhões de EUR a preços correntes no início de cada ano do período 2023-2027, exceto se um montante mais elevado for fixado no orçamento da União. A Comissão pode ajustar o montante da reserva agrícola durante o ano, se for caso disso, tendo em conta a evolução do mercado ou as perspetivas do ano em curso ou do ano seguinte e tendo em conta as dotações disponíveis no âmbito do sublimite máximo do FEAGA.
 

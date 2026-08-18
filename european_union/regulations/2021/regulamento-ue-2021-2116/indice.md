@@ -220,17 +220,17 @@
 
 [Artigo 70.º — Sistema de vigilância de superfícies](artigo-0070.md)
 
-[«Artigo 70.º-A](artigo-70-o-a.md)
+[«Artigo 70.º-A — Avaliação da qualidade do sistema de identificação das parcelas agrícolas, do sistema de pedido geoespacial e do sistema de vigilância de superfícies](artigo-70-o-a.md)
 
 [Artigo 71.º — Sistema de identificação dos beneficiários](artigo-0071.md)
 
-[Artigo 72.º](artigo-0072.md)
+[Artigo 72.º — Sistema de controlo e sanções](artigo-0072.md)
 
 [Artigo 73.º — Sistema de identificação e registo dos direitos ao pagamento](artigo-0073.md)
 
 [Artigo 74.º — Poderes delegados da Comissão relacionados com o sistema integrado](artigo-0074.md)
 
-[Artigo 75.º](artigo-0075.md)
+[Artigo 75.º — Competências de execução em matérias abrangidas pelos artigos 68.º a 70.º-A](artigo-0075.md)
 
 ## CAPÍTULO III
 
@@ -344,28 +344,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0001)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
+> ([^1^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^2^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0003)) Regulamento (CE) n.º 58/2003 do Conselho, de 19 de dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários (JO L 11 de 16.1.2003, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 58/2003 do Conselho, de 19 de dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários (JO L 11 de 16.1.2003, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativo à execução de ações de informação e de promoção dos produtos agrícolas no mercado interno e em países terceiros, e que revoga o Regulamento (CE) n.º 3/2008 do Conselho (JO L 317 de 4.11.2014, p. 56).
+> ([^5^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativo à execução de ações de informação e de promoção dos produtos agrícolas no mercado interno e em países terceiros, e que revoga o Regulamento (CE) n.º 3/2008 do Conselho (JO L 317 de 4.11.2014, p. 56).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0006)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^6^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0007)) Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho, de 9 de março de 2016, relativo às doenças animais transmissíveis e que altera e revoga determinados atos no domínio da saúde animal («Lei da Saúde Animal») (JO L 84 de 31.3.2016, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho, de 9 de março de 2016, relativo às doenças animais transmissíveis e que altera e revoga determinados atos no domínio da saúde animal («Lei da Saúde Animal») (JO L 84 de 31.3.2016, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0008)) Diretiva 91/676/CEE do Conselho, de 12 de dezembro de 1991, relativa à proteção das águas contra a poluição causada por nitratos de origem agrícola (JO L 375 de 31.12.1991, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 91/676/CEE do Conselho, de 12 de dezembro de 1991, relativa à proteção das águas contra a poluição causada por nitratos de origem agrícola (JO L 375 de 31.12.1991, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0009)) Diretiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de março de 2007 que estabelece uma infraestrutura de informação geográfica na Comunidade Europeia (Inspire) (JO L 108, de 25.4.2007, p. 1.).
+> ([^9^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de março de 2007 que estabelece uma infraestrutura de informação geográfica na Comunidade Europeia (Inspire) (JO L 108, de 25.4.2007, p. 1.).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0010)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
+> ([^10^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0011)) Diretiva 96/22/CE do Conselho, de 29 de abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias ß-agonistas em produção animal e que revoga as Diretivas 81/602/CEE, 88/146/CEE e 88/299/CEE (JO L 125 de 23.5.1996, p. 3).
+> ([^11^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 96/22/CE do Conselho, de 29 de abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias ß-agonistas em produção animal e que revoga as Diretivas 81/602/CEE, 88/146/CEE e 88/299/CEE (JO L 125 de 23.5.1996, p. 3).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0012)) [**►C1**](http://publications.europa.eu/resource/celex/32021R2116R%2801%29) Regulamento (UE) 2021/2117 do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, que altera os Regulamentos (UE) n.º 1308/2013, que estabelece uma organização comum dos mercados dos produtos agrícolas, (UE) n.º 1151/2012, relativo aos regimes de qualidade para produtos agrícolas e dos géneros alimentícios, (UE) n.º 251/2014, relativo à definição, descrição, apresentação, rotulagem e proteção das indicações geográficas dos produtos vitivinícolas aromatizados e (UE) n.º 228/2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União (ver página 262 do presente Jornal Oficial).**◄**
+> ([^12^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0012)) [**►C1**](http://publications.europa.eu/resource/celex/32021R2116R%2801%29) Regulamento (UE) 2021/2117 do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, que altera os Regulamentos (UE) n.º 1308/2013, que estabelece uma organização comum dos mercados dos produtos agrícolas, (UE) n.º 1151/2012, relativo aos regimes de qualidade para produtos agrícolas e dos géneros alimentícios, (UE) n.º 251/2014, relativo à definição, descrição, apresentação, rotulagem e proteção das indicações geográficas dos produtos vitivinícolas aromatizados e (UE) n.º 228/2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União (ver página 262 do presente Jornal Oficial).**◄**
 
-> ([^13^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#src.E0013)) Regulamento (CE) n.º 27/2004 da Comissão, de 5 de janeiro de 2004, que estabelece normas transitórias de execução do Regulamento (CE) n.º 1257/1999 do Conselho no que diz respeito ao financiamento pelo FEOGA, secção Garantia, das medidas de desenvolvimento rural para a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia (JO L 5 de 9.1.2004, p. 36).
+> ([^13^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento (CE) n.º 27/2004 da Comissão, de 5 de janeiro de 2004, que estabelece normas transitórias de execução do Regulamento (CE) n.º 1257/1999 do Conselho no que diz respeito ao financiamento pelo FEOGA, secção Garantia, das medidas de desenvolvimento rural para a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia (JO L 5 de 9.1.2004, p. 36).

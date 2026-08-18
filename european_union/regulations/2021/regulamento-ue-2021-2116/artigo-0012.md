@@ -20,7 +20,7 @@ iii) O sistema de notificação criado para efeitos do relatório anual de desem
 
 c) Os relatórios do desempenho relativos aos indicadores de realizações e os relatórios do desempenho relativos aos indicadores de resultados para efeitos do acompanhamento plurianual do desempenho a que se refere o artigo 128.º do Regulamento (UE) 2021/2115, demonstrando que foi cumprido o artigo 37.º do presente regulamento, estão corretos;
 
-d) As despesas relativas às medidas previstas nos Regulamentos (UE) n.º 228/2013, (UE) n.º 229/2013 e (UE) n.º 1308/2013 e no Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#E0005)), cujo reembolso tenha sido solicitado à Comissão, são legais e regulares.
+d) As despesas relativas às medidas previstas nos Regulamentos (UE) n.º 228/2013, (UE) n.º 229/2013 e (UE) n.º 1308/2013 e no Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/51c62c72-95bf-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0005)), cujo reembolso tenha sido solicitado à Comissão, são legais e regulares.
 
 Esse parecer indica ainda se a análise põe em causa as afirmações constantes da declaração de gestão referida no artigo 9.º, n.º 3, primeiro parágrafo, alínea d). O exame abrange ainda a análise da natureza e da extensão dos erros e deficiências identificados nos sistemas de governação por auditoria e controlos, bem como as medidas corretivas adotadas ou previstas pelo organismo pagador, conforme indicado no artigo 9.º, n.º 3, primeiro parágrafo, alínea c).
 
