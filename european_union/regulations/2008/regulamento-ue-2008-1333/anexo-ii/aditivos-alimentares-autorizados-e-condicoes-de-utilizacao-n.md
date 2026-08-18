@@ -455,7 +455,7 @@
 | E 527 | Hidróxido de amónio | *quantum satis* |  |  |  |
 | E 528 | Hidróxido de magnésio | *quantum satis* |  |  |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
-| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0043) |  |  |  |  |
+| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/73f94bed-709d-11f1-9800-01aa75ed71a1.0020.02/DOC_1#E0043) |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
 |  | *Nota*: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
 |  | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |
@@ -471,12 +471,14 @@
 |  | E 338 | Ácido fosfórico |  | (1) (4) |  |
 |  | E 339 | Fosfatos de sódio | 1 000 | (1) (4) |  |
 |  | E 340 | Fosfatos de potássio | 1 000 | (1) (4) |  |
-|  | E 407 | Carragenina | 300 |  |  |
-|  | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 | (21) |  |
-|  | E 412 | Goma de guar | 10 000 | (21) |  |
-|  | E 414 | Goma arábica (goma de acácia) | 10 000 | (21) |  |
-|  | E 415 | Goma xantana | 10 000 | (21) |  |
-|  | E 440 | Pectinas | 5 000 | (21) |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+|  | E 407 | Carragenina | 300 | (X) |  |
+|  | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 | (X) |  |
+|  | E 412 | Goma de guar | 10 000 | (X) |  |
+|  | E 414 | Goma arábica (goma de acácia) | 10 000 | (X) |  |
+|  | E 415 | Goma xantana | 10 000 | (X) |  |
+|  | E 440 | Pectinas | 5 000 | (X) |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
 |  | E 471 | Mono e diglicéridos de ácidos gordos | 4 000 | (14) |  |
 |  | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 | (14) | Unicamente quando vendidos sob a forma de pó |
 |  | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 | (14) | Unicamente quando vendidos na forma líquida e quando os produtos contêm proteínas parcialmente hidrolisadas, péptidos ou aminoácidos |
@@ -499,7 +501,9 @@
 |  |  | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |
 |  |  | (14): Se forem incorporadas num género alimentício mais do que uma das substâncias E 322, E 471, E 472c e E 473, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes |  |  |  |
 |  |  | (19): Os aditivos E 304, E 306, E 307, E 308 e E 309 são autorizados estremes ou em combinação |  |  |  |
-|  |  | (21): Os aditivos E 410, E 412, E 414, E 415 e E 440 são autorizados estremes ou em combinação |  |  |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+|  |  | (X): Se forem incorporadas num género alimentício mais do que uma das substâncias E 407, E 410, E 412, E 414, E 415 e E 440, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes. |  |  |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **02** | **Gorduras, óleos e emulsões de gorduras e óleos** |  |  |  |  |
 | **02.1** | **Gorduras e óleos essencialmente isentos de água (excepto a matéria gorda láctea anidra)** |  |  |  |  |
@@ -569,7 +573,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/73f94bed-709d-11f1-9800-01aa75ed71a1.0020.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -3399,7 +3403,7 @@
 | **13.1** | **Alimentos para lactentes e crianças pequenas** |  |  |  |  |
 | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
-|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0046) |  |  |  |  |
+|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/73f94bed-709d-11f1-9800-01aa75ed71a1.0020.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/73f94bed-709d-11f1-9800-01aa75ed71a1.0020.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/73f94bed-709d-11f1-9800-01aa75ed71a1.0020.02/DOC_1#E0046) |  |  |  |  |
 | **13.1.1** | **Fórmulas para lactentes, tal como definidas no Regulamento (UE) n.º 609/2013** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 |  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
@@ -3416,7 +3420,8 @@
 | E 338 | Ácido fosfórico | 1 000 | (4) (44) |  |  |
 | E 339 | Fosfatos de sódio | 1 000 | (4) (15) |  |  |
 | E 340 | Fosfatos de potássio |  | (4) (15) |  |  |
-| E 412 | Goma de guar | 1 000 |  | Unicamente quando os produtos líquidos contêm proteínas parcialmente hidrolisadas |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | 4 000 | (14) |  |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 | (14) | Unicamente quando vendidos sob a forma de pó |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 | (14) | Unicamente vendidos na forma líquida e quando os produtos contêm proteínas parcialmente hidrolisadas, péptidos ou aminoácidos |  |
@@ -3562,7 +3567,7 @@
 | **13.1.5** | **Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes e crianças pequenas** |  |  |  |  |
 | **13.1.5.1** | **Alimentos destinados a fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| Podem usar-se os aditivos das categorias 13.1.1 e 13.1.2 |  |  |  |  |  |
+| [**►M126**](http://publications.europa.eu/resource/celex/32026R0196) Podem usar-se os aditivos das categorias 13.1.1 e 13.1.2, exceto o aditivo E 412.**◄** |  |  |  |  |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  |  |  |
 | E 304(i) | Palmitato de L-ascorbilo | 100 |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
@@ -3574,10 +3579,13 @@
 | E 341 | Fosfatos de cálcio | 1 000 | (1) (4) (20) |  |  |
 | E 401 | Alginato de sódio | 1 000 |  | A partir dos quatro meses, em produtos alimentares específicos com composição adaptada, destinados às perturbações do metabolismo e à alimentação geral por sondas |  |
 | E 405 | Alginato de propilenoglicol | 200 |  | A partir dos 12 meses, em dietas específicas para crianças jovens com intolerância ao leite de vaca ou problemas congénitos de metabolismo |  |
-| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 |  | Desde o nascimento, em produtos destinados à redução do refluxo gastroesofágico |  |
-| E 412 | Goma de guar | 10 000 |  | Desde o nascimento, em produtos de fórmulas líquidas que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 5 300 |  | Desde o nascimento, em produtos destinados à redução do refluxo gastroesofágico |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 415 | Goma xantana | 1 200 |  | Desde o nascimento, para a utilização em produtos à base de aminoácidos ou péptidos destinados a doentes com problemas relacionados com a má absorção de proteínas, perturbação do aparelho gastrointestinal ou problemas congénitos de metabolismo |  |
-| E 440 | Pectinas | 10 000 |  | Desde o nascimento, em produtos utilizados no caso de perturbações gastrointestinais |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+| E 440 | Pectinas | 4 000 |  | Desde o nascimento, em produtos utilizados no caso de perturbações gastrointestinais |  |
 | [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
 | E 466 | Carboximetilcelulose de sódio, goma de celulose | 10 000 |  | Desde o nascimento, em produtos destinados à gestão dietética de perturbações do metabolismo |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3591,21 +3599,26 @@
 | E 524 | Hidróxido de sódio | *quantum satis* |  | Unicamente para ajuste do pH |  |
 | E 525 | Hidróxido de potássio | *quantum satis* |  | Unicamente para ajuste do pH |  |
 | E 526 | Hidróxido de cálcio | *quantum satis* |  | Unicamente para ajuste do pH |  |
-| E 1450 | Octenilsuccinato de amido sódico | 20 000 |  | Unicamente fórmulas para lactentes e fórmulas de transição |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+| E 1450 | Octenilsuccinato de amido sódico | 20 000 |  | Unicamente fórmulas para lactentes e fórmulas de transição Período de aplicação: até 18 de fevereiro de 2028 |  |
+| E 1450 | Octenilsuccinato de amido sódico | 10 000 |  | Unicamente fórmulas para lactentes e fórmulas de transição Período de aplicação: a partir de 18 de fevereiro de 2028 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (20): Os aditivos E 339, E 340 e E 341 são autorizados estremes ou em combinação |  |  |  |  |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
 | **13.1.5.2** | **Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes a partir dos quatro meses de idade e a crianças pequenas** |  |  |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| Podem usar-se os aditivos das categorias 13.1.2 e 13.1.3, exceto E 270, E 333 e E 341 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| [**►M126**](http://publications.europa.eu/resource/celex/32026R0196) Podem usar-se os aditivos das categorias 13.1.2 e 13.1.3, exceto E 270, E 333, E 341e E 412.**◄** |  |  |  |  |  |
 | E 401 | Alginato de sódio | 1 000 |  | A partir dos quatro meses, em produtos alimentares específicos com composição adaptada, destinados às perturbações do metabolismo e à alimentação geral por sondas |  |
 | E 405 | Alginato de propilenoglicol | 200 |  | A partir dos 12 meses, em dietas específicas para crianças jovens com intolerância ao leite de vaca ou problemas congénitos de metabolismo |  |
-| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 |  | Desde o nascimento, em produtos destinados à redução do refluxo gastroesofágico |  |
-| E 412 | Goma de guar | 10 000 |  | Desde o nascimento, em produtos de fórmulas líquidas que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 5 300 |  | Desde o nascimento, em produtos destinados à redução do refluxo gastroesofágico |  |
+| E 412 | Goma de guar | 10 000 |  | Desde o nascimento, em produtos de fórmulas líquidas que contêm proteínas hidrolisadas, péptidos ou aminoácidos Período de aplicação: até 27 de abril de 2027 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 415 | Goma xantana | 1 200 |  | Desde o nascimento, para a utilização em produtos à base de aminoácidos ou péptidos destinados a doentes com problemas relacionados com a má absorção de proteínas, perturbação do aparelho gastrointestinal ou problemas congénitos de metabolismo |  |
-| E 440 | Pectinas | 10 000 |  | Desde o nascimento, em produtos utilizados no caso de perturbações gastrointestinais |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+| E 440 | Pectinas | 4 000 |  | Desde o nascimento, em produtos utilizados no caso de perturbações gastrointestinais |  |
 | [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
 | E 466 | Carboximetilcelulose de sódio, goma de celulose | 10 000 |  | Desde o nascimento, em produtos destinados à gestão dietética de perturbações do metabolismo |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3613,7 +3626,9 @@
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 |  | Unicamente quando vendidos sob a forma de pó; desde o nascimento |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 |  | Unicamente quando vendidos na forma líquida; desde o nascimento |  |
 | E 473 | Ésteres de sacarose de ácidos gordos | 120 |  | Unicamente produtos que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
-| E 1450 | Octenilsuccinato de amido sódico | 20 000 |  |  |  |
+| [▼M126](http://publications.europa.eu/resource/celex/32026R0196) |  |  |  |  |  |
+| E 1450 | Octenilsuccinato de amido sódico | 20 000 |  | Período de aplicação: até 18 de fevereiro de 2028 |  |
+| E 1450 | Octenilsuccinato de amido sódico | 10 000 |  | Período de aplicação: a partir de 18 de fevereiro de 2028 |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
 | **13.2** | **Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013 (exceto produtos da categoria de géneros alimentícios 13.1.5)** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3987,7 +4002,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/73f94bed-709d-11f1-9800-01aa75ed71a1.0020.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
