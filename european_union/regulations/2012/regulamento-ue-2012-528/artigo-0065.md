@@ -1,6 +1,6 @@
 ###### Artigo 65.º — Cumprimento dos requisitos
 
-1. Os Estados-Membros tomam as disposições necessárias à monitorização dos produtos biocidas e artigos tratados que tiverem sido colocados no mercado, a fim de determinar se cumprem os requisitos do presente regulamento. O Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^36^](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0036)) é aplicável em conformidade.
+1. Os Estados-Membros tomam as disposições necessárias à monitorização dos produtos biocidas e artigos tratados que tiverem sido colocados no mercado, a fim de determinar se cumprem os requisitos do presente regulamento. O Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^36^](http://publications.europa.eu/resource/cellar/05042162-9b33-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0036)) é aplicável em conformidade.
 
 2. Os Estados-Membros tomam as disposições necessárias à realização de controlos oficiais a fim de verificar o cumprimento do presente regulamento.
 
