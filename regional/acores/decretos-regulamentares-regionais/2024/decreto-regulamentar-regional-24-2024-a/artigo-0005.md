@@ -6,6 +6,8 @@
 
 3 - Os apoios previstos para os projetos referidos na alínea a) do artigo 2.º do RJAAC subdividem-se nas categorias seguintes:
 
-a) Apoios sustentados, aplicáveis a projetos que tenham uma programação com regularidade anual ou bianual, que promovam atividades em regime sequencial, em parte ou em toda a Região Autónoma dos Açores, com longa diacronia e com missões e objetivos concretamente definidos na candidatura, nos termos da mesma;
+a) Apoios sustentados que promovam atividades em regime sequencial, de atribuição anual ou plurianual, com diacronia não inferior a quatro anos;
 
-b) Apoios singulares, de caráter anual, aplicáveis a projetos de criação, programação, investigação ou circulação, de frequência pontual e com objetivos claros, no sentido de promover e desenvolver ações culturais que valorizem o arquipélago e as suas comunidades.
+b) Apoios singulares de frequência pontual e de atribuição única.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 19/2026/A - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2026-1160130323), em vigor a partir de 2026-08-20.

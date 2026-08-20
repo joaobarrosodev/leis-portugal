@@ -24,25 +24,25 @@
 
 [Artigo 8.º — Forma](artigo-0008.md)
 
-[Artigo 9.º — Cláusulas](artigo-0009.md)
+[Artigo 9 — Cláusulas](artigo-0009.md)
 
 ### Capítulo IV — CONCESSÃO DOS APOIOS
 
-[Artigo 10.º — Pedido de apoio](artigo-0010.md)
+[Artigo 10 — Pedido de apoio](artigo-0010.md)
 
 [Artigo 11.º — Equipa de acompanhamento](artigo-0011.md)
 
-[Artigo 12.º — Comissão de apreciação](artigo-0012.md)
+[Artigo 12 — Comissão de apreciação](artigo-0012.md)
 
-[Artigo 13.º — Tramitação](artigo-0013.md)
+[Artigo 13 — Tramitação](artigo-0013.md)
 
 [Artigo 14.º — Classificação dos projetos](artigo-0014.md)
 
-[Artigo 15.º — Critérios de apreciação](artigo-0015.md)
+[Artigo 15 — Critérios de apreciação](artigo-0015.md)
 
-[Artigo 16.º — Obrigações dos beneficiários](artigo-0016.md)
+[Artigo 16 — Obrigações dos beneficiários](artigo-0016.md)
 
-[Artigo 17.º — Processamento da comparticipação financeira](artigo-0017.md)
+[Artigo 17 — Processamento da comparticipação financeira](artigo-0017.md)
 
 ### Capítulo V — BOLSAS DE ESTUDO, FORMAÇÃO E CRIAÇÃO
 
@@ -61,3 +61,5 @@
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)

@@ -1,4 +1,4 @@
-###### Artigo 9.º — Cláusulas
+###### Artigo 9 — Cláusulas
 
 Para efeitos do disposto no n.º 2 do artigo 6.º do RJAAC, o clausulado do contrato, ou do protocolo, deve conter os elementos seguintes:
 
@@ -8,7 +8,7 @@ b) Referência ao Decreto Legislativo Regional n.º 29/2006/A, de 8 de agosto, a
 
 c) Referência ao presente diploma;
 
-d) Descrição pormenorizada dos projetos ou atividades a desenvolver;
+d) Descrição dos projetos ou atividades a desenvolver;
 
 e) Período de vigência;
 
@@ -29,3 +29,5 @@ l) Estrutura de acompanhamento e controlo da execução do contrato;
 m) Penalizações face a situações de incumprimento, por qualquer das entidades contratantes;
 
 n) Outras cláusulas que se revelem necessárias para salvaguardar interesses específicos relacionados com o objeto concreto dos contratos, com a qualidade do requerente particular ou com a participação de terceiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 19/2026/A - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2026-1160130323), em vigor a partir de 2026-08-20.
