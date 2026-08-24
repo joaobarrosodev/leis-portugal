@@ -6,9 +6,9 @@ a) Quando constituírem os crimes previstos nos artigos 221.º, 262.º a 271.º,
 
 b) Contra portugueses, por portugueses que viverem habitualmente em Portugal ao tempo da sua prática e aqui forem encontrados.
 
-c) Quando constituírem os crimes previstos nos artigos 144.º-A, 144.º-B, 154.º-B e 154.º-C, 159.º a 161.º, 278.º a 280.º, 335.º, 372.º a 374.º, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
+c) Quando constituírem os crimes previstos nos artigos 144.º-A, 144.º-B, 154.º-B e 154.º-C, 159.º, 161.º, 278.º a 280.º, 335.º, 372.º a 374.º, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
 
-d) Quando constituírem os crimes previstos nos artigos 171.º, 172.º, 174.º, 175.º e 176.º a 176.º-B e, sendo a vítima menor, os crimes previstos nos artigos 144.º, 163.º e 164.º:
+d) Quando constituírem os crimes previstos nos artigos 160.º, 171.º, 172.º, 174.º, 175.º e 176.º a 176.º-B e, sendo a vítima menor, os crimes previstos nos artigos 144.º, 163.º e 164.º:
 
 i) Desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português; ou
 
@@ -29,6 +29,8 @@ f) Por estrangeiros que forem encontrados em Portugal e cuja extradição haja s
 g) Por pessoa colectiva ou contra pessoa colectiva que tenha sede em território português.
 
 2 - A lei penal portuguesa é ainda aplicável a factos cometidos fora do território nacional que o Estado Português se tenha obrigado a julgar por tratado ou convenção internacional.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 53/2026 - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/lei/53-2026-1160130310), em vigor a partir de 2026-08-24.
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

@@ -352,15 +352,21 @@
 
 ### Capítulo IX — Perda de instrumentos, produtos e vantagens
 
-[Artigo 109.º — Perda de instrumentos](codigo-penal/artigo-0109.md)
+[Artigo 109.º — Perda de instrumentos e produtos](codigo-penal/artigo-0109.md)
 
-[Artigo 110.º — Perda de produtos e vantagens](codigo-penal/artigo-0110.md)
+[Artigo 110.º — Perda de vantagens](codigo-penal/artigo-0110.md)
 
 [Artigo 111.º — Instrumentos, produtos ou vantagens pertencentes a terceiro](codigo-penal/artigo-0111.md)
 
 [Artigo 112.º — Pagamento diferido ou a prestações e atenuação](codigo-penal/artigo-0112.md)
 
-[Artigo 112.º-A — Pagamento de valor declarado perdido a favor do Estado](codigo-penal/artigo-0112-a.md)
+[Artigo 112-A — Pagamento de valor declarado perdido a favor do Estado](codigo-penal/artigo-0112-a.md)
+
+[Artigo 112.º-B — Perda de bens em caso de extinção da responsabilidade criminal ou do procedimento](codigo-penal/artigo-0112-b.md)
+
+[Artigo 112.º-C — Aplicabilidade ao processo autónomo de perda](codigo-penal/artigo-0112-c.md)
+
+[Artigo 112.º-D — Prescrição do procedimento autónomo e da perda a favor do Estado](codigo-penal/artigo-0112-d.md)
 
 ## Título IV — Queixa e acusação particular
 
@@ -496,7 +502,7 @@
 
 [Artigo 159.º — Escravidão](codigo-penal/artigo-0159.md)
 
-[Artigo 160.º — Tráfico de pessoas](codigo-penal/artigo-0160.md)
+[Artigo 160.º — Tráfico de seres humanos](codigo-penal/artigo-0160.md)
 
 [Artigo 162.º — Tomada de reféns](codigo-penal/artigo-0162.md)
 
@@ -804,9 +810,9 @@
 
 [Artigo 278.º-B — Dispensa ou atenuação da pena](codigo-penal/artigo-0278-b.md)
 
-[Artigo 279.º-A — Actividades perigosas para o ambiente](codigo-penal/artigo-0279-a.md)
-
 [Artigo 279.º — Poluição](codigo-penal/artigo-0279.md)
+
+[Artigo 279.º-A — Actividades perigosas para o ambiente](codigo-penal/artigo-0279-a.md)
 
 [Artigo 280.º — Poluição com perigo comum](codigo-penal/artigo-0280.md)
 

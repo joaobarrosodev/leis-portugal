@@ -14,6 +14,8 @@ e) A sentença condenatória, após notificação ao arguido, não transitar em 
 
 f) O delinquente cumprir no estrangeiro pena ou medida de segurança privativas da liberdade.
 
+g) O debate instrutório, a audiência ou o ato em que a assistência for necessária esteja interrompido ou adiado por força da substituição do defensor do arguido.
+
 2 - No caso previsto na alínea b) do número anterior a suspensão não pode ultrapassar 3 anos.
 
 3 - No caso previsto na alínea c) do n.º 1 a suspensão não pode ultrapassar o prazo normal de prescrição.
@@ -23,6 +25,8 @@ f) O delinquente cumprir no estrangeiro pena ou medida de segurança privativas 
 5 - Os prazos a que alude o número anterior são elevados para o dobro se tiver havido recurso para o Tribunal Constitucional.
 
 6 - A prescrição volta a correr a partir do dia em que cessar a causa da suspensão.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
