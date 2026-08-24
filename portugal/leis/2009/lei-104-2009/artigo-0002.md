@@ -2,7 +2,7 @@
 
 1 - As vítimas que tenham sofrido danos graves para a respectiva saúde física ou mental directamente resultantes de actos de violência, praticados em território português ou a bordo de navios ou aeronaves portuguesas, têm direito à concessão de um adiantamento da indemnização pelo Estado, ainda que não se tenham constituído ou não possam constituir-se assistentes no processo penal, quando se encontrem preenchidos os seguintes requisitos cumulativos:
 
-a) A lesão tenha provocado uma incapacidade permanente, uma incapacidade temporária e absoluta para o trabalho de pelo menos 30 dias ou a morte;
+a) [Revogada.]
 
 b) O facto tenha provocado uma perturbação considerável no nível e qualidade de vida da vítima ou, no caso de morte, do requerente;
 
@@ -16,4 +16,6 @@ c) Não tenha sido obtida efectiva reparação do dano em execução de sentenç
 
 5 - A concessão do adiantamento da indemnização às pessoas referidas no número anterior não depende da concessão de indemnização às vítimas de lesão.
 
-6 - Quando o acto de violência configure um crime contra a liberdade e autodeterminação sexual ou contra menor, pode ser dispensada a verificação do requisito previsto na alínea a) do n.º 1 se circunstâncias excepcionais e devidamente fundamentadas o aconselharem.
+6 - [Revogado.]
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 53/2026 - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/lei/53-2026-1160130310), em vigor a partir de 2026-08-24.

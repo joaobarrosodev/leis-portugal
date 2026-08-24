@@ -38,13 +38,13 @@
 
 [Artigo 13.º — Instrução](artigo-0013.md)
 
-[Artigo 14.º — Decisão do pedido](artigo-0014.md)
+[Artigo 14 — Decisão do pedido](artigo-0014.md)
 
 ### Capítulo VI — Direitos do Estado
 
-[Artigo 15.º — Sub-rogação](artigo-0015.md)
+[Artigo 15 — Sub-rogação](artigo-0015.md)
 
-[Artigo 16.º — Reembolso](artigo-0016.md)
+[Artigo 16 — Reembolso](artigo-0016.md)
 
 ### Capítulo VII — Responsabilidade criminal
 

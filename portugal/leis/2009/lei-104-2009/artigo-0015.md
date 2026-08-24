@@ -1,8 +1,8 @@
-###### Artigo 15.º — Sub-rogação
+###### Artigo 15 — Sub-rogação
 
 1 - O Estado, através da Comissão, fica sub-rogado nos direitos dos lesados contra o autor dos actos de violência e pessoas com responsabilidade meramente civil, dentro dos limites da indemnização prestada.
 
-2 - Para efeitos de exercício dos direitos referidos no número anterior a Comissão é apoiada juridicamente pela Direcção de Serviços Jurídicos e de Contencioso da Secretaria-Geral do Ministério da Justiça ou contrata os necessários serviços jurídicos, nos termos legalmente estabelecidos.
+2 - [Revogado.]
 
 3 - Para efeitos do disposto nos números anteriores, o comprovativo do adiantamento da indemnização, cujo modelo é aprovado por portaria do membro do Governo responsável pela área da justiça, tem força executiva própria e serve de suporte à execução instaurada.
 
@@ -11,3 +11,5 @@
 5 - Nos casos previstos no número anterior, o tribunal de execução das penas deve, aquando da homologação do plano individual de readaptação ou aquando da decisão de aplicação de medidas de flexibilização da pena, ter em consideração o dever de indemnização que recai sobre o recluso.
 
 6 - O autor dos actos de violência, as pessoas com responsabilidade meramente civil e os serviços prisionais ou de reinserção social, nos casos em que o autor dos actos geradores da indemnização estiver em execução de pena sob a respectiva tutela, devem informar a Comissão dos pagamentos que sejam efectuados à vítima por conta da reparação efectiva dos danos sofridos.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 53/2026 - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/lei/53-2026-1160130310).

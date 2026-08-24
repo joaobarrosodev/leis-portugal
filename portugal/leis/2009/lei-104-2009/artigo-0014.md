@@ -1,4 +1,4 @@
-###### Artigo 14.º — Decisão do pedido
+###### Artigo 14 — Decisão do pedido
 
 1 - A instrução é concluída no prazo máximo de um mês.
 
@@ -12,6 +12,8 @@
 
 6 - A Comissão deve garantir um funcionamento interno permanente de forma a dar prontamente resposta às situações previstas no número anterior.
 
-7 - As entidades públicas podem colaborar com a Comissão na decisão dos pedidos, nos termos a definir por portaria do membro do Governo responsável pela área da justiça.
+7 - [Revogado.]
 
 8 - A Comissão comunica ao tribunal onde correr o processo respeitante ao facto gerador do dano, exclusivamente por via electrónica, a decisão que conceda o adiantamento da indemnização.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 53/2026 - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/lei/53-2026-1160130310).
