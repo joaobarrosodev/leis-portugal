@@ -134,8 +134,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/60ad4dc7-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2022/2371 do Parlamento Europeu e do Conselho, de 23 de novembro de 2022, relativo às ameaças transfronteiriças graves para a saúde e que revoga a Decisão n.º 1082/2013/UE (JO L 314 de 6.12.2022, p. 26, ELI: [http://data.europa.eu/eli/reg/2022/2371/oj](http://data.europa.eu/eli/reg/2022/2371/oj)).
+> ([^1^](http://publications.europa.eu/resource/cellar/5fec0d58-ac07-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2022/2371 do Parlamento Europeu e do Conselho, de 23 de novembro de 2022, relativo às ameaças transfronteiriças graves para a saúde e que revoga a Decisão n.º 1082/2013/UE (JO L 314 de 6.12.2022, p. 26, ELI: [http://data.europa.eu/eli/reg/2022/2371/oj](http://data.europa.eu/eli/reg/2022/2371/oj)).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/60ad4dc7-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0002)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, intravenosa, intramuscular, subcutânea e outras.
+> ([^2^](http://publications.europa.eu/resource/cellar/5fec0d58-ac07-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0002)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, intravenosa, intramuscular, subcutânea e outras.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/60ad4dc7-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 35 de 15.2.1995, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/5fec0d58-ac07-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 35 de 15.2.1995, p. 1.
