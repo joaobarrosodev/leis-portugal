@@ -12,6 +12,10 @@
 
 6 - É gratuito o reconhecimento presencial de assinatura efetuado em declarações ou requerimentos para fins de atribuição da nacionalidade portuguesa.
 
+7 - É gratuito o acesso pela Comissão de Proteção às Vítimas de Crimes às bases de dados de registos, para os efeitos previstos no artigo 13.º da Lei n.º 104/2009, de 14 de setembro.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 53/2026 - Diário da República n.º 160/2026, Série I de 2026-08-19](https://diariodarepublica.pt/dr/detalhe/lei/53-2026-1160130310), em vigor a partir de 2026-08-24.
+
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 19/2015 - Diário da República n.º 23/2015, Série I de 2015-02-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2015-66414231), em vigor a partir de 2015-06-04
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01

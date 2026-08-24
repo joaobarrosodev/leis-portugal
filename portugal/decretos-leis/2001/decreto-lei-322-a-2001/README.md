@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-04-04 | Decreto-Lei n.º 28/2024 |
 | 2024-08-01 | Decreto-Lei n.º 48-D/2024 |
 | 2026-04-16 | Decreto-Lei n.º 87/2026 |
+| 2026-08-24 | Lei n.º 53/2026 |
