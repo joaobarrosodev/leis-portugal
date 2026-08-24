@@ -16,8 +16,8 @@
 
 ## ANEXO I
 
-[Parte A: Zonas de proteção e de vigilância estabelecidas em redor do foco confirmado](anexo-i/parte-a-zonas-de-protecao-e-de-vigilancia-estabelecidas-em-r.md)
+[Parte A: zonas de proteção e de vigilância estabelecidas em redor do foco confirmado](anexo-i/parte-a-zonas-de-protecao-e-de-vigilancia-estabelecidas-em-r.md)
 
-[Parte B: Outras zonas submetidas a restrições](anexo-i/parte-b-outras-zonas-submetidas-a-restricoes.md)
+[Parte B: outras zonas submetidas a restrições](anexo-i/parte-b-outras-zonas-submetidas-a-restricoes.md)
 
 [ANEXO II](anexo-ii/anexo.md)
