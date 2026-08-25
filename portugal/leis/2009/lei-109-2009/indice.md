@@ -64,6 +64,10 @@
 
 ### Capítulo IV — Cooperação internacional
 
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 24.º do/a [Lei n.º 55/2026 - Diário da República n.º 161/2026, Série I de 2026-08-20](https://diariodarepublica.pt/dr/detalhe/lei/55-2026-1160472900), em vigor a partir de 2026-08-25.
+
 [Artigo 20.º — Âmbito da cooperação internacional](artigo-0020.md)
 
 [Artigo 21.º — Ponto de contacto permanente para a cooperação internacional](artigo-0021.md)
@@ -77,6 +81,14 @@
 [Artigo 25.º — Acesso transfronteiriço a dados informáticos armazenados quando publicamente disponíveis ou com consentimento](artigo-0025.md)
 
 [Artigo 26.º — Intercepção de comunicações em cooperação internacional](artigo-0026.md)
+
+#### Secção II — Cooperação no âmbito do Regulamento (UE) 2023/1543 do Parlamento Europeu e do Conselho, de 12 de julho de 2023, relativo às ordens europeias de produção e às ordens europeias de conservação para efeitos de prova eletrónica em processos penais e para efeitos de execução de penas privativas de liberdade na sequência de processos penais
+
+[Artigo 26.º-A — Ordens europeias de produção e ordens europeias de conservação de prova eletrónica entre Estados-Membros da União Europeia](artigo-0026-a.md)
+
+[Artigo 26.º-B — Autoridades nacionais de emissão](artigo-0026-b.md)
+
+[Artigo 26.º-C — Autoridades nacionais de execução](artigo-0026-c.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
