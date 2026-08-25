@@ -70,7 +70,7 @@
 
 [Artigo 18.º — Cooperação entre serviços, o acompanhante e a mulher grávida ou puérpera](artigo-0018.md)
 
-[Artigo 18.º-A — Informação sobre direitos e prevenção da violência obstétrica](artigo-0018-a.md)
+[Artigo 18.º-A — Informação sobre direitos e prevenção de práticas inadequadas, desrespeitosas ou não consentidas na gravidez, parto e puerpério](artigo-0018-a.md)
 
 #### Secção III — Acompanhamento em internamento hospitalar
 
