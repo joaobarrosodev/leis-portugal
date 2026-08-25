@@ -2,44 +2,38 @@
 
 1 - A categoria de amador é averbada ao CAN do respectivo titular.
 
-2 - Os CAN são atribuídos, pelo ICP-ANACOM aos amadores das categorias 1, 2, e 3, nos termos do n.º 2 do artigo 3.º e aos amadores das categorias A, B e C, nos termos do n.º 2 do artigo 25.º
+2 - Os CAN são atribuídos pela ANACOM nos termos do n.º 2 do artigo 3.º
 
-3 - Os CAN são válidos por um período de 10 anos, independentemente da alteração de categoria durante esse período, e são renováveis automaticamente por igual período, salvo comunicação escrita do respectivo titular, efectuada até 30 dias antes do termo da respectiva validade, ou o titular se encontre em falta de pagamento da taxa anual nos termos da alínea a) do n.º 7.
+3 - Os CAN são válidos por 10 anos, independentemente da alteração de categoria durante esse período, sendo automaticamente renováveis por iguais períodos, salvo comunicação escrita do respetivo titular, efetuada até 30 dias antes do termo da respetiva validade, nos termos da alínea a) do n.º 7.
 
 4 - O CAN deve ser alterado nos seguintes casos:
 
 a) Por iniciativa do ICP-ANACOM, sempre que se verifique uma alteração na categoria de amador;
 
-b) Por iniciativa do amador, mediante comunicação ao ICP-ANACOM da alteração dos dados pessoais constantes no CAN.
+b) Por iniciativa do amador, mediante comunicação à ANACOM da alteração dos dados pessoais do titular ou da localização da estação, constantes do CAN.
 
-5 - O CAN pode ser suspenso pelo ICP-ANACOM, nos seguintes casos:
+5 - O CAN pode ser suspenso pela ANACOM, mediante solicitação do seu titular, por um ou vários períodos de duração igual ou superior a 12 meses, não podendo exceder o limite máximo de 5 anos, em cada período de validade do CAN.
 
-a) Por solicitação do amador, por um período superior a 12 meses e igual ou inferior a 5 anos;
-
-b) Por falta de pagamento durante dois anos consecutivos da taxa anual prevista na alínea h) do n.º 1 do artigo 19.º, após notificação pelo ICP-ANACOM, até que o titular efectue o respectivo pagamento ou ocorra a caducidade do CAN, nos termos da alínea a) do n.º 7.
-
-6 - O CAN pode ser revogado pelo ICP-ANACOM nos seguintes casos:
-
-a) A pedido do titular;
-
-b) Decorrido o prazo de cinco anos previsto na alínea a) do n.º 5 no caso de, após notificação pelo ICP-ANACOM com uma antecedência de 30 dias em relação ao término do prazo, o amador não informar da sua pretensão de activar o CAN.
+6 - O CAN pode ser revogado pela ANACOM a pedido do titular.
 
 7 - O CAN caduca quando se verifique algum dos seguintes factos:
 
-a) Termo do prazo, quando seja comunicada pelo titular a opção pela não renovação automática ou quando o titular se encontre em falta de pagamento da taxa anual prevista na alínea h) do n.º 1 do artigo 19.º, após notificação do ICP-ANACOM com uma antecedência mínima de 30 dias em relação ao termo do prazo;
+a) Termo do prazo de validade do CAN, quando seja comunicada pelo titular a opção pela não renovação automática;
 
-b) Ao fim de cinco anos, quando o amador se mantenha na categoria 3;
+b) [Revogada.]
 
-c) Comunicação da cessação da actividade pelo amador;
+c) Comunicação da cessação da atividade pelo titular;
 
-d) Comunicação do falecimento do titular.
+d) Falecimento do titular.
 
-8 - Após revogação de um CAN ao abrigo do n.º 6 ou da caducidade por aplicação do disposto nas alíneas a), b) e c) do número anterior, o seu titular apenas pode aceder à categoria averbada no seu anterior CAN mediante exame.
+8 - Após revogação de um CAN ao abrigo do n.º 6 ou da caducidade por aplicação do disposto nas alíneas a) e c) do número anterior, o seu titular apenas pode obter novo CAN nos termos do disposto no artigo 3.º
 
-9 - Nos casos previstos nas alíneas a) e b) do n.º 7, o seu titular fica impedido de realizar novo exame de aptidão de amador por um período dois anos, a contar da data em que ocorreu o facto que determinou a caducidade.
+9 - [Revogado.]
 
 10 - Nos casos de suspensão, revogação e caducidade do CAN previstos nos números anteriores, o titular é obrigado a cessar de imediato a sua actividade no âmbito do serviço de amador e do serviço de amador por satélite e a devolver o título à ANACOM num prazo de 40 dias a contar da data de notificação da suspensão ou revogação ou da data em que ocorreu o facto que determinou a caducidade.
 
 11 - No caso de alteração do CAN, o título alterado deve ser devolvido ao ICP-ANACOM no prazo de 40 dias a partir da data da emissão do novo título.
 
-12 - Os elementos que constituem o CAN, bem como os procedimentos para a sua emissão, alteração, suspensão e revogação são definidos e publicitados pelo ICP-ANACOM.
+12 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2026 - Diário da República n.º 102/2026, Série I de 2026-05-27](https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654), em vigor a partir de 2026-08-25.

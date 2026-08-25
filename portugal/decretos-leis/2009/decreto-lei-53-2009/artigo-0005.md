@@ -1,21 +1,31 @@
 ###### Artigo 5.º — Categorias de amador
 
-1 - Existem seis categorias de amador: 1, 2, 3, A, B e C, correspondendo as três primeiras - 1, 2 e 3 - à classificação dos amadores após exame de aptidão realizado ao abrigo do presente decreto-lei e dos procedimentos nele previstos e as outras três - A, B e C - às categorias já existentes, que se mantêm.
+1 - Existem as seguintes categorias de amador:
 
-2 - O acesso à categoria 3 é feito mediante a aprovação no exame respectivo.
+a) 1, 2 e 3, correspondentes à classificação dos amadores habilitados ao abrigo do presente decreto-lei e dos procedimentos nele previstos;
 
-3 - Sem prejuízo do disposto nos n.os 8 e 9 do artigo 6.º, o acesso à categoria 2 é feito mediante:
+b) A, B e C, correspondentes às categorias de amador criadas ao abrigo do regime de amador de radiocomunicações, atribuídas antes de 1 de junho de 2009, nos termos da legislação revogada pelo presente decreto-lei.
 
-a) Aprovação no exame respectivo, ao qual podem candidatar-se os amadores maiores de 16 anos com pelo menos dois anos de permanência na categoria 3 e os amadores da categoria C;
+2 - O acesso à categoria 3 pode ser efetuado por não amadores ou por amadores da categoria C, mediante:
 
-b) Solicitação dos titulares de documentos habilitantes válidos emitidos pela CEPT, UIT ou por país com o qual Portugal tenha um acordo de reciprocidade.
+a) Aprovação no exame respetivo;
 
-4 - Sem prejuízo do disposto nos n.os 8 e 9 do artigo 6.º, o acesso à categoria 1 é feito mediante:
+b) Apresentação de requerimento à ANACOM, nos casos previstos na alínea c) do n.º 2 do artigo 3.º
 
-a) Aprovação no exame respectivo, ao qual podem candidatar-se os amadores com pelo menos um ano de permanência na categoria 2 e os amadores das categorias A e B;
+3 - O acesso à categoria 2 é efetuado mediante:
 
-b) Solicitação dos titulares de documentos habilitantes válidos emitidos pela CEPT, UIT ou por país com o qual Portugal tenha um acordo de reciprocidade.
+a) Aprovação no exame respetivo, ao qual podem candidatar-se os amadores da categoria 3;
+
+b) Apresentação de requerimento à ANACOM, nos casos previstos nas alíneas b) e c) do n.º 2 do artigo 3.º
+
+4 - O acesso à categoria 1 é efetuado mediante:
+
+a) Aprovação no exame respetivo, ao qual podem candidatar-se os amadores da categoria 2 e os amadores das categorias A e B;
+
+b) Apresentação de requerimento à ANACOM, nos casos previstos nas alíneas b) e c) do n.º 2 do artigo 3.º
 
 5 - Os amadores aos quais tenha sido aplicada, nos dois anos anteriores, qualquer sanção por violação das obrigações previstas no presente decreto-lei não podem candidatar-se a qualquer exame.
 
-6 - O ICP-ANACOM define e publicita os procedimentos e as regras a observar relativamente ao acesso às categorias de amador de titulares de documentos habilitantes válidos emitidos pela CEPT, UIT ou por país com o qual Portugal tenha um acordo de reciprocidade.
+6 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2026 - Diário da República n.º 102/2026, Série I de 2026-05-27](https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654), em vigor a partir de 2026-08-25.

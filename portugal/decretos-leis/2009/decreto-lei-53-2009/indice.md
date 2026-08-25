@@ -10,7 +10,7 @@
 
 ### Capítulo II — Acesso e exercício da actividade de amador
 
-[Artigo 3.º — Acesso à actividade de amador](artigo-0003.md)
+[Artigo 3.º — Acesso à atividade de amador](artigo-0003.md)
 
 [Artigo 4.º — Exame de aptidão de amador](artigo-0004.md)
 
@@ -28,7 +28,7 @@
 
 [Artigo 10.º — Licenças de estação de uso comum](artigo-0010.md)
 
-[Artigo 11.º — Licenças emitidas ao abrigo de recomendações da CEPT e da UIT](artigo-0011.md)
+[Artigo 11.º — Licenças emitidas ao abrigo de documentos da CEPT ou da UIT](artigo-0011.md)
 
 [Artigo 12.º — Obrigações dos utilizadores das estações de amador](artigo-0012.md)
 
@@ -56,19 +56,19 @@
 
 [Artigo 20.º — Fiscalização](artigo-0020.md)
 
-[Artigo 21.º — Contra-ordenações e coimas](artigo-0021.md)
+[Artigo 21.º — Contraordenações e coimas](artigo-0021.md)
 
 [Artigo 22.º — Sanções acessórias](artigo-0022.md)
 
 [Artigo 23.º — Apreensão e restituição de estações](artigo-0023.md)
 
-[Artigo 24.º — Processamento das contra-ordenações](artigo-0024.md)
+[Artigo 24.º — Processamento das contraordenações](artigo-0024.md)
 
 ### Capítulo VIII — Disposições finais
 
 [Artigo 25.º — Regularização de títulos](artigo-0025.md)
 
-[Artigo 26.º — Utilização de meios electrónicos](artigo-0026.md)
+[Artigo 26.º — Utilização de meios eletrónicos](artigo-0026.md)
 
 [Artigo 26.º-A — Regulamentos](artigo-0026-a.md)
 

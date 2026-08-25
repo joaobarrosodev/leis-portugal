@@ -1,23 +1,19 @@
 ###### Artigo 8.º — Utilização de estações
 
-1 - Sem prejuízo das limitações fixadas na lei, os titulares de CAN, com excepção dos da categoria 3, podem:
+1 - Sem prejuízo das limitações fixadas na lei, os titulares de CAN podem:
 
 a) Utilizar as suas estações individuais de amador, tanto fixas, com o limite de uma estação principal e uma adicional, como móveis ou portáteis, nos termos do presente decreto-lei, bem como de todas as regras de execução e procedimentos aprovados e publicitados pelo ICP-ANACOM ao abrigo do mesmo;
 
 b) Utilizar estações de uso comum;
 
-c) Utilizar, de acordo com a sua categoria, estações individuais de outros amadores, com excepção das estações dos amadores da categoria 3;
+c) Utilizar, de acordo com a sua categoria, estações individuais de outros amadores;
 
 d) Partilhar a utilização das suas estações individuais com outros amadores, de acordo com a sua categoria.
 
-2 - Sem prejuízo das limitações fixadas na lei, os titulares de CAN da categoria 3, podem:
+2 - Sem prejuízo das limitações fixadas na lei, os titulares de CAN menores de 16 anos só podem utilizar estações de amador em modo de emissão desde que supervisionados por um amador, com idade igual ou superior a 16 anos e com privilégios no acesso às faixas de frequências iguais ou superiores aos seus, o qual é responsável pelo funcionamento e pela utilização da estação.
 
-a) Utilizar as suas estações individuais de amador, tanto fixas, com o limite de uma estação principal e uma adicional, como móveis ou portáteis, apenas em modo de recepção, nos termos do presente decreto-lei, bem como de todas as regras de execução e procedimentos aprovados e publicitados pelo ICP-ANACOM ao abrigo do mesmo;
+3 - Aos titulares de documento habilitante válido, emitido nos termos das recomendações, decisões e relatórios aplicáveis da CEPT ou da UIT ou emitido por país com o qual Portugal tenha um acordo de reciprocidade, aplicam-se as regras previstas nos números anteriores.
 
-b) Utilizar estações individuais de qualquer amador de categoria superior, sob a sua supervisão, nos modos de emissão e recepção, utilizando as faixas de frequências que a este forem permitidas;
+4 - [Revogado.]
 
-c) Utilizar as estações de amador de uso comum, nos modos de emissão e recepção, sob a supervisão de um amador da categoria 1, A ou B, nas faixas de frequências com estatuto primário que a este forem permitidas.
-
-3 - Aos titulares de documento habilitante válido emitido pela CEPT, UIT ou por país com o qual Portugal tenha um acordo de reciprocidade aplicam-se as regras previstas no n.º 1.
-
-4 - Compete ao ICP-ANACOM publicitar quais os documentos habilitantes válidos referidos no número anterior, bem como os procedimentos específicos a que se encontra sujeita a utilização das estações por parte dos respectivos titulares.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2026 - Diário da República n.º 102/2026, Série I de 2026-05-27](https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654), em vigor a partir de 2026-08-25.

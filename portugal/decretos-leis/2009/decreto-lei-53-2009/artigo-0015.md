@@ -12,4 +12,6 @@ b) A largura de faixa necessária à respectiva utilização.
 
 4 - O ICP-ANACOM pode consignar frequências ou subfaixas de frequências específicas a estações de uso comum que, pelas suas características, requeiram uma gestão de frequências coordenada com outras estações do serviço de amador e do serviço de amador por satélite, ficando o funcionamento daquelas estações limitado às frequências ou subfaixas de frequências consignadas.
 
-5 - Os utilizadores e os responsáveis pelo funcionamento das estações de amador devem seguir as recomendações da UIT e da CEPT, no que respeita à gestão de frequências, em tudo o que não prejudique a legislação aplicável.
+5 - Os utilizadores e os responsáveis pelo funcionamento das estações de amador devem observar as recomendações, decisões e relatórios aplicáveis da UIT ou da CEPT, no que respeita à gestão de frequências, sem prejuízo do disposto na legislação aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2026 - Diário da República n.º 102/2026, Série I de 2026-05-27](https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654), em vigor a partir de 2026-08-25.

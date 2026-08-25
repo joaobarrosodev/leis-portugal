@@ -28,24 +28,36 @@ f) Condições genéricas e específicas aplicáveis à estação.
 
 6 - As licenças de amador de uso comum são intransmissíveis.
 
-7 - A licença pode ser alterada pelo ICP-ANACOM:
+7 - A licença pode ser alterada pela ANACOM:
 
-a) Sempre que necessário, por motivos de gestão do espectro, de acordo com os princípios da prossecução do interesse público e da proporcionalidade;
+a) Sempre que necessário, por motivos, devidamente fundamentados, de gestão do espectro ou de gestão dos indicativos de chamada;
 
 b) A pedido do titular, mediante comunicação da alteração dos dados constantes da licença.
 
-8 - A licença pode ser revogada pelo ICP-ANACOM:
+8 - A licença pode ser revogada pela ANACOM:
 
 a) Sempre que necessário, por motivos de gestão do espectro devidamente fundamentados, de acordo com os princípios da prossecução do interesse público e da proporcionalidade;
 
 b) A pedido do titular.
 
-9 - A licença caduca pelo decurso do prazo quando seja comunicada pelo titular a opção pela sua não renovação automática.
+9 - A licença caduca:
 
-10 - Nos casos de revogação e caducidade da licença previstos nos números anteriores, o titular da licença é obrigado a retirar a respectiva estação de funcionamento e a devolver o documento ao ICP-ANACOM num prazo de 40 dias a partir da data de notificação da revogação ou da caducidade.
+a) Pelo decurso do prazo de validade, quando seja comunicada pelo titular à ANACOM a opção pela sua não renovação automática, preferencialmente, através dos formulários eletrónicos disponibilizados para o efeito no sítio desta autoridade na Internet;
+
+b) Pelo não cumprimento, por parte de uma associação de amadores, durante dois anos consecutivos, da obrigação prevista na alínea d) do n.º 2 do artigo 13.º;
+
+c) Quando se verifique que as estações, de acordo com a informação prestada nos termos da subalínea ii) da alínea d) do n.º 2 do artigo 13.º, se encontram inoperativas durante dois anos consecutivos.
+
+10 - Nos casos de revogação e caducidade da licença previstos no presente artigo, o titular da licença é obrigado a:
+
+a) Retirar a respetiva estação de funcionamento;
+
+b) Caso o prazo de validade da licença não tenha ainda terminado, devolver o documento à ANACOM no prazo de 40 dias a contar da data de notificação da revogação ou da data em que ocorreu o facto que determinou a caducidade.
 
 11 - No caso de alteração da licença, a anterior deve ser devolvida ao ICP-ANACOM num prazo de 40 dias a partir da data de emissão do novo documento.
 
 12 - A emissão de segunda via da licença pode ser solicitada pelo titular ao ICP-ANACOM sem necessidade de apresentação de quaisquer elementos.
 
-13 - Compete ao ICP-ANACOM definir e publicitar os elementos que devem instruir os requerimentos de licenças de amador de uso comum, bem como os procedimentos para a sua emissão.
+13 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2026 - Diário da República n.º 102/2026, Série I de 2026-05-27](https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654), em vigor a partir de 2026-08-25.
