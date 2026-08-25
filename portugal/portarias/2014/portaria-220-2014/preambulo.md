@@ -1,7 +1,3 @@
-Portaria n.º 220/2014
-
-de 22 de outubro
-
 O Decreto-Lei n.º 382/99, de 22 de setembro, alterado pelo Decreto-Lei n.º 226-A/2007, de 31 de maio, estabelece as normas e os critérios para a delimitação de perímetros de proteção de captações de águas subterrâneas destinadas ao abastecimento público, com a finalidade de proteger a qualidade das águas dessas captações.
 
 Os perímetros de proteção visam prevenir, reduzir e controlar a poluição das águas subterrâneas, nomeadamente, por infiltração de águas pluviais lixiviantes e de águas excedentes de rega e de lavagens, potenciar os processos naturais de diluição e de autodepuração, prevenir, reduzir e controlar as descargas acidentais de poluentes e, por último, proporcionar a criação de sistemas de aviso e alerta para a proteção dos sistemas de abastecimento de água proveniente de captações subterrâneas, em situações de poluição acidental destas águas.
@@ -13,3 +9,5 @@ Na sequência de um estudo apresentado pelos Serviços Municipalizados de Água 
 Assim:
 
 Nos termos do n.º 1 do artigo 4.º do Decreto-Lei n.º 382/99, de 22 de setembro, na redação dada pelo artigo 88.º do Decreto-Lei n.º 226-A/2007, de 31 de maio, manda o Governo, pelo Secretário de Estado do Ambiente, no uso das competências delegadas nos termos da subalínea ii) da alínea a) e da subalínea iv) da alínea b) do n.º 1 do Despacho n.º 13322/2013, de 11 de outubro, publicado no Diário da República, 2.ª série, n.º 202, de 18 de outubro, com a redação dada pela alínea c) do n.º 1 do Despacho n.º 1941-A/2014, de 5 de fevereiro, publicado no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro, o seguinte:
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 373/2026/1 - Diário da República n.º 163/2026, Série I de 2026-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/373-2026-1161149392), em vigor a partir de 2026-08-25.

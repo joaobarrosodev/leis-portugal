@@ -33,3 +33,5 @@ f) Pedreiras e explorações mineiras, bem como quaisquer indústrias extrativas
 g) Oficinas, estações de serviço de automóveis, postos de abastecimento e áreas de serviço de combustíveis e infraestruturas aeronáuticas são permitidas desde que seja garantida a impermeabilização do solo sob as zonas afetas à manutenção, reparação e circulação de automóveis e aeronaves, bem como as zonas de armazenamento de óleos e lubrificantes, devendo, em qualquer caso, ser garantida a recolha ou tratamento de efluentes;
 
 h) Depósitos de sucata, devendo ser assegurada a impermeabilização do solo e a recolha ou tratamento das águas de escorrência, nas zonas de armazenamento.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 373/2026/1 - Diário da República n.º 163/2026, Série I de 2026-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/373-2026-1161149392), em vigor a partir de 2026-08-25.

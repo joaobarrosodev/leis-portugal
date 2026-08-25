@@ -45,3 +45,5 @@ e) Espaços destinados a práticas desportivas e os parques de campismo, que pod
 f) Instalação de coletores de águas residuais e estações de tratamento de águas residuais, que podem ser permitidos desde que respeitem critérios rigorosos de estanquicidade, devendo as estações de tratamento de águas residuais estar ainda sujeitas a verificações periódicas do seu estado de conservação;
 
 g) Fossas de esgoto, que apenas podem ser permitidas caso respeitem rigorosos critérios de estanquicidade, devendo as fossas existentes ser substituídas ou reconvertidas em sistemas estanques, e desde que, logo que estejam disponíveis sistemas públicos de saneamento de águas residuais nestas zonas, sejam desativadas todas as fossas com a efetivação da ligação predial ao sistema de saneamento.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 373/2026/1 - Diário da República n.º 163/2026, Série I de 2026-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/373-2026-1161149392), em vigor a partir de 2026-08-25.

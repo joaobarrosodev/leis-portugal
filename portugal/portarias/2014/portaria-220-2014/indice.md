@@ -1,6 +1,6 @@
 # Portaria n.º 220/2014
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
