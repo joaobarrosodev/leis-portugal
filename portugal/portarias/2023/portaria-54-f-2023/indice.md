@@ -64,7 +64,7 @@
 
 ### Capítulo III — Obrigações dos beneficiários
 
-[Artigo 25.º — Obrigações gerais](artigo-0025.md)
+[Artigo 25 — Obrigações gerais](artigo-0025.md)
 
 [Artigo 26.º — Obrigações específicas em investimentos](artigo-0026.md)
 
@@ -100,7 +100,9 @@
 
 [Artigo 41.º — Casos de força maior](artigo-0041.md)
 
-[Artigo 42.º — Reduções e exclusões](artigo-0042.md)
+[Artigo 42 — Incumprimento das obrigações](artigo-0042.md)
+
+[Artigo 42.º-A — Reduções e exclusões](artigo-0042-a.md)
 
 ### Capítulo V — Acompanhamento, avaliação e comunicações
 
