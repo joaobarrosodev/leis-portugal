@@ -60,6 +60,12 @@
 
 [Artigo 26.º — Direito transitório](artigo-0026.md)
 
+[Artigo 27.º — Norma revogatória](artigo-0027.md)
+
+[Artigo 28.º — Entrada em vigor e produção de efeitos](artigo-0028.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo I — Áreas elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Critérios de prioridade e respetiva ponderação](anexo-ii/anexo.md)
