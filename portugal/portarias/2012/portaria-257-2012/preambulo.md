@@ -1,7 +1,3 @@
-Portaria n.º 257/2012
-
-de 27 de agosto
-
 A alteração ao regime jurídico do rendimento social de inserção regulado pela Lei n.º 13/2003, de 21 de maio, concretizada através do Decreto-Lei n.º 133/2012, de 27 de junho, implicou a revogação do Decreto-Lei n.º 283/2003, de 8 de novembro, e determinou que os procedimentos considerados necessários à execução da referida lei fossem aprovados por portaria do membro do Governo responsável pela área da solidariedade e da segurança social.
 
 Nestes termos, a presente portaria estabelece as regras referentes à atribuição e ao pedido de renovação da prestação do rendimento social de inserção, ao contrato de inserção e aos núcleos locais de inserção, tendo como preocupação a desburocratização e a simplificação do respetivo procedimento administrativo, com vista ao reforço da eficácia da proteção garantida por esta prestação.
@@ -21,3 +17,5 @@ O cumprimento pontual de cada contrato de inserção é assegurado por parte do 
 Assim:
 
 Ao abrigo do artigo 9.º e do artigo 43.º da Lei n.º 13/2003, de 21 de maio, na redação dada pelo Decreto-Lei n.º 133/2012, de 27 de junho, manda o Governo, pelo Ministro da Solidariedade e da Segurança Social, o seguinte:
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.

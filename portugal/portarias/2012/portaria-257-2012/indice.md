@@ -1,14 +1,18 @@
 # Portaria n.º 257/2012
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 ### Capítulo I — Objeto, atribuição e renovação da prestação
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 1.º — Objeto](artigo-0001-2.md)
 
 #### Secção I — Atribuição da prestação
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
 
 [Artigo 2.º — Requerimento](artigo-0002.md)
 
@@ -38,9 +42,13 @@
 
 #### Secção II — Renovação da prestação
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
+
 [Artigo 15.º — Renovação do direito à prestação](artigo-0015.md)
 
 ### Capítulo II — Contrato de inserção
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
 
 [Artigo 16.º — Relatório social](artigo-0016.md)
 
@@ -55,6 +63,8 @@
 [Artigo 20.º — Efeitos da mudança de residência](artigo-0020.md)
 
 ### Capítulo III — Núcleos locais de inserção
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
 
 [Artigo 21.º — Âmbito territorial](artigo-0021.md)
 
@@ -75,6 +85,8 @@
 [Artigo 27.º-B — Utilizadores do sistema de informação específico](artigo-0027-b.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
 
 [Artigo 28.º — Apoio público à habitação social](artigo-0028.md)
 

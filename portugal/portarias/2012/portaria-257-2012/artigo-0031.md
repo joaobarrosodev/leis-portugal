@@ -4,6 +4,8 @@
 
 2 - Nos anos de 2022 e seguintes o valor do rendimento social de inserção é definido através de portaria dos membros do Governo responsáveis pelas áreas das finanças e solidariedade e segurança social.
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71/2026/1 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/71-2026-1049254415), em vigor a partir de 2026-02-14, produz efeitos a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 39/2025/1 - Diário da República n.º 32/2025, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/portaria/39-2025-907471182), em vigor a partir de 2025-02-15, produz efeitos a partir de 2025-01-01

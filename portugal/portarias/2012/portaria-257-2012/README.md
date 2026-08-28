@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-12-12 | Portaria n.º 420/2023 |
 | 2025-02-15 | Portaria n.º 39/2025/1 |
 | 2026-02-14 | Portaria n.º 71/2026/1 |
+| 2026-08-28 | Portaria n.º 394/2026/1 |

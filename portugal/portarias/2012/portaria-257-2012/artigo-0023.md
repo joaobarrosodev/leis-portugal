@@ -34,4 +34,6 @@ d) Acompanha a execução do contrato de inserção, incluindo as alterações q
 
 6 - Sem prejuízo do previsto nos n.os 2 e 3, sob proposta do coordenador, os membros do NLI aprovam, no prazo de 30 dias após o prazo referido no n.º 3 do artigo anterior, designadamente as regras de funcionamento, os circuitos de informação, bem como os termos de articulação com as diversas entidades, dos quais é dado conhecimento aos serviços competentes da segurança social, preferencialmente por correio eletrónico.
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 394/2026/1 - Diário da República n.º 166/2026, Série I de 2026-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245), em vigor a partir de 2026-08-28, com efeitos a partir de 2026-12-31.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2021 - Diário da República n.º 53/2021, Série I de 2021-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/65-2021-159614842), em vigor a partir de 2021-03-18, produz efeitos a partir de 2020-08-13
