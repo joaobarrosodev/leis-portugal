@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-05-21 | DIRETIVA 2012/7/UE DA COMISSÃO de 2 de março de 2012 e mais 13 atos |
 | 2022-07-05 | DIRETIVA (UE) 2020/2088 e mais 1 ato |
 | 2022-12-05 | DIRETIVA (UE) 2021/903 DA COMISSÃO de 3 de junho de 2021 |
+| 2026-08-29 | DIRETIVA (UE) 2026/192 DA COMISSÃO de 28 de janeiro de 2026 |
