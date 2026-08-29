@@ -1,0 +1,5 @@
+Nos termos do artigo 40.º-A do Decreto-Lei n.º 43/2011, de 24 de março, na sua redação atual, os anexos que contêm os requisitos específicos de segurança, os avisos, os elementos que deve conter a Declaração «CE» de conformidade e a documentação técnica para efeitos de demonstração da conformidade, correspondentes, respetivamente, aos anexos II, V, III e IV à Diretiva 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à segurança dos brinquedos (Diretiva 2009/48/CE), são aprovados por portaria do membro do Governo responsável pela área da economia, respetivamente, com a designação de anexo I, anexo II, anexo III e anexo IV.
+
+Assim:
+
+Ao abrigo do disposto no artigo 40.º-A do Decreto-Lei n.º 43/2011, de 24 de março, na sua redação atual, o Governo, pela Secretária de Estado do Turismo, Comércio e Serviços, no exercício das competências delegadas pelo Ministro da Economia e do Mar, nos termos do ponto 12.4 do Despacho n.º 7476/2022, de 3 de junho, publicado no Diário da República, n.º 114, 2.ª série, de 14 de junho de 2022, manda o seguinte:
