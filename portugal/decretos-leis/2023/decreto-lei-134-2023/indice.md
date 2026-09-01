@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Destinatários](artigo-0002.md)
+[Artigo 2 — Destinatários](artigo-0002.md)
 
 [Artigo 3.º — Valor do prémio salarial](artigo-0003.md)
 
