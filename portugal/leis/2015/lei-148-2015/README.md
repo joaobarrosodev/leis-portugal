@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-09-09 | Lei n.º 148/2015 |
 | 2018-08-01 | Lei n.º 35/2018 |
 | 2022-01-01 | Lei n.º 99-A/2021 |
+| 2026-09-01 | Decreto-Lei n.º 171/2026 |

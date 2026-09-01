@@ -160,6 +160,8 @@
 
 [Artigo 50.º — Divulgação da decisão](anexo/artigo-0050.md)
 
+[Artigo 50.º-A — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0050-a.md)
+
 ### Capítulo IX — Regime financeiro
 
 [Artigo 51.º — Receitas](anexo/artigo-0051.md)
