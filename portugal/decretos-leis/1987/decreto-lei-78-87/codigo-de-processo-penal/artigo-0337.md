@@ -6,11 +6,13 @@
 
 3 - Quanto a medida se mostrar necessária para desmotivar a situação de contumácia, o tribunal pode decretar a proibição de obter determinados documentos, certidões ou registos junto de autoridades públicas, bem como o arresto, na totalidade ou em parte, dos bens do arguido.
 
-4 - Ao arresto é correspondentemente aplicável o disposto no artigo 228.º, n.os 2, 3, 4 e 5.
+4 - [Revogado.]
 
 5 - O despacho que declarar a contumácia é anunciado nos termos da parte final do n.º 13 do artigo 113.º e notificado, com indicação dos efeitos previstos no n.º 1, ao defensor e a parente ou a pessoa da confiança do arguido.
 
 6 - O despacho que declarar a contumácia, com especificação dos respectivos efeitos, e aquele que declarar a sua cessação são registados no registo de contumácia.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/1-2018-114582930), em vigor a partir de 2018-02-13
 

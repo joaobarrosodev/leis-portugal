@@ -38,7 +38,9 @@ j) Não frequentar certas associações ou participar em determinadas reuniões;
 
 l) Não ter em seu poder determinados animais, coisas ou objetos capazes de facilitar a prática de outro crime;
 
-m) Qualquer outro comportamento especialmente exigido pelo caso.
+m) Entregar ao Estado os produtos e vantagens efetivamente resultantes de facto ilícito típico, bem como os instrumentos utilizados para praticá-lo, nos termos dos artigos 109.º e seguintes do Código Penal;
+
+n) Qualquer outro comportamento especialmente exigido pelo caso.
 
 3 - Em processos por crime de corrupção, de recebimento ou oferta indevidos de vantagem ou de criminalidade económico-financeira, é sempre oponível à arguida que seja pessoa coletiva ou entidade equiparada a injunção de adotar ou implementar ou alterar programa de cumprimento normativo, com vigilância judiciária, adequado a prevenir a prática dos referidos crimes.
 
@@ -56,7 +58,9 @@ m) Qualquer outro comportamento especialmente exigido pelo caso.
 
 10 - No caso do artigo 203.º do Código Penal, é dispensada a concordância do assistente prevista na alínea a) do n.º 1 do presente artigo quando a conduta ocorrer em estabelecimento comercial, durante o período de abertura ao público, relativamente à subtração de coisas móveis de valor diminuto e desde que tenha havido recuperação imediata destas, salvo quando cometida por duas ou mais pessoas.
 
-11 - Em processos contra pessoa coletiva ou entidade equiparada, são oponíveis as injunções e regras de conduta previstas nas alíneas a), b), c), l) e m) do n.º 2, bem como a injunção de adotar ou implementar um programa de cumprimento normativo com medidas de controlo e vigilância idóneas para prevenir crimes da mesma natureza ou para diminuir significativamente o risco da sua ocorrência.
+11 - Em processos contra pessoa coletiva ou entidade equiparada, são oponíveis as injunções e regras de conduta previstas nas alíneas a), b), c), l), m) e n) do n.º 2, bem como a injunção de adotar ou implementar um programa de cumprimento normativo com medidas de controlo e vigilância idóneas para prevenir crimes da mesma natureza ou para diminuir significativamente o risco da sua ocorrência.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

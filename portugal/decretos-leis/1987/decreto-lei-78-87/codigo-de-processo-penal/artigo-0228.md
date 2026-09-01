@@ -8,11 +8,15 @@
 
 4 - Em caso de controvérsia sobre a propriedade dos bens arrestados, pode o juiz remeter a decisão para o tribunal civil, mantendo-se entretanto o arresto decretado.
 
-5 - O arresto é revogado a todo o tempo em que e arguido ou o civilmente responsável prestem a caução económica imposta.
+5 - O arresto é revogado a todo o tempo em que o arguido, a pessoa afetada ou o civilmente responsável prestem a caução económica imposta.
 
 6 - Decretado o arresto, é promovido o respetivo registo nos casos e nos termos previstos na legislação registal aplicável, promovendo-se o subsequente cancelamento do mesmo quando sobrevier a extinção da medida.
 
 7 - O arresto preventivo é aplicável à pessoa coletiva ou entidade equiparada.
+
+8 - É correspondentemente aplicável o disposto no artigo 185.º e nos n.os 7 e 8 do artigo 227.º
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

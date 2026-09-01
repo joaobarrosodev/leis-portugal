@@ -8,9 +8,11 @@
 
 4 - Em caso de conexão de processos, a declaração de contumácia implica a separação daqueles em que tiver sido proferida.
 
-5 - A declaração de contumácia não impede o prosseguimento do processo para efeitos da declaração da perda de instrumentos, produtos e vantagens a favor do Estado.
+5 - [Revogado.]
 
 6 - Os números anteriores são correspondentemente aplicáveis à pessoa coletiva ou entidade equiparada arguida, sendo a notificação edital feita nos termos do n.º 17 do artigo 113.º
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

@@ -14,6 +14,10 @@ c) (Revogado.)
 
 4 - No caso previsto no número anterior, o tribunal não pode aplicar pena de prisão superior a cinco anos.
 
+5 - Sem prejuízo do disposto nos n.os 2 e 3 do artigo 398.º-L, é igualmente da competência do tribunal singular decidir os processos autónomos de perda.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2016 - Diário da República n.º 39/2016, Série I de 2016-02-25](https://diariodarepublica.pt/dr/detalhe/lei/1-2016-73716679), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
