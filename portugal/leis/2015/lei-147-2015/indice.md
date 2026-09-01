@@ -294,6 +294,8 @@
 
 [Artigo 85.º — Reporte dos documentos de prestação de contas](anexo-i/artigo-0085.md)
 
+[Artigo 85.º-A — Acessibilidade da informação no ponto de acesso único europeu](anexo-i/artigo-0085-a.md)
+
 ### Capítulo III — Condições financeiras das empresas de seguros e de resseguros com sede em Portugal
 
 #### Secção I — Regras gerais relativas às condições financeiras
