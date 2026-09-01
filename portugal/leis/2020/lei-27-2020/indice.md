@@ -615,3 +615,5 @@
 [Artigo 229.º — Sanções acessórias](anexo/artigo-0229.md)
 
 [Artigo 230.º — Direito subsidiário](anexo/artigo-0230.md)
+
+[Artigo 231.º — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0231.md)
