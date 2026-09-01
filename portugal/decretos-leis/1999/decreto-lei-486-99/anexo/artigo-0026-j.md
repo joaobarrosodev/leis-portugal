@@ -24,4 +24,8 @@ f) Se o acordo com o gestor de ativos não incluir um ou mais dos elementos prev
 
 4 - As empresas de seguros ou resseguros podem incluir as informações referidas no presente artigo no seu relatório sobre a solvência e a situação financeira, previsto na legislação do setor segurador.
 
+5 - Para efeitos do presente artigo e do artigo 26.º-M, o conceito de investidores institucionais abrange os organismos de investimento coletivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01, com efeitos a partir de 2030-01-10.
+
 > Aditado pelo/a Artigo 16.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

@@ -1,4 +1,4 @@
-###### Artigo 376.º — Cooperação com instituições congéneres estrangeiras
+###### Artigo 376.º — Cooperação com instituições congéneres estrangeiras e com organizações internacionais
 
 1 - No exercício das suas atribuições, a CMVM coopera com as instituições congéneres ou equiparadas de outros Estados.
 
@@ -19,6 +19,10 @@ d) Formação de quadros e troca de experiências no âmbito das respectivas atr
 5 - A CMVM comunica à Autoridade Europeia dos Valores Mobiliários e dos Mercados a celebração de acordos de cooperação para a troca de informações com instituições congéneres ou equiparadas de Estados que não sejam membros da União Europeia.
 
 6 - O disposto no presente artigo é aplicável, com as necessárias adaptações, às relações decorrentes da participação da CMVM em organizações internacionais.
+
+7 - A CMVM pode transmitir ou partilhar informação com o Fundo Monetário Internacional, para efeitos do programa de avaliação do setor financeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

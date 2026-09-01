@@ -1,6 +1,6 @@
 ###### Artigo 194.º — Aquisição potestativa
 
-1 - Quem, na sequência do lançamento de oferta pública de aquisição geral em que seja visada sociedade emitente de ações admitidas à negociação em mercado regulamentado em Portugal, referida no n.º 1 do artigo 13.º-B, atinja ou ultrapasse, diretamente ou nos termos do n.º 1 do artigo 20.º, 90 % dos direitos de voto correspondentes ao capital social até ao apuramento dos resultados da oferta pode, nos três meses subsequentes, adquirir as ações remanescentes mediante contrapartida em dinheiro.
+1 - Quem, na sequência do lançamento de oferta pública de aquisição geral em que seja visada sociedade emitente de ações admitidas à negociação em mercado regulamentado em Portugal, referida no n.º 1 do artigo 13.º-B, atinja ou ultrapasse, diretamente ou nos termos do n.º 1 do artigo 20.º, 90 % dos direitos de voto correspondentes ao capital social e 90 % do capital social até ao apuramento dos resultados da oferta pode, nos três meses subsequentes, adquirir as ações remanescentes mediante contrapartida em dinheiro.
 
 2 - A contrapartida mínima a pagar nos termos do número anterior é:
 
@@ -17,6 +17,8 @@ b) Em qualquer caso, se mais elevado, o valor que o oferente ou qualquer das pes
 4 - Ao conteúdo do anúncio preliminar aplica-se, com as devidas adaptações, o disposto nas alíneas a) a e) do n.º 1 do artigo 176.º
 
 5 - A publicação do anúncio preliminar obriga o sócio dominante a consignar a contrapartida em depósito junto de instituição de crédito, à ordem dos titulares das acções remanescentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 

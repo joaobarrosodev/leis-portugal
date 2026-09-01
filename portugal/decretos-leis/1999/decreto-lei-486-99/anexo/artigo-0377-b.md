@@ -1,6 +1,6 @@
 ###### Artigo 377.º-B — Cooperação no âmbito do Sistema Europeu de Supervisores Financeiros
 
-1 - A CMVM coopera com a Autoridade Europeia dos Valores Mobiliários e dos Mercados, prestando-lhe, com a maior brevidade possível, a informação necessária ao exercício das suas funções, nos termos do artigo 35.º e 36.º do Regulamento (UE) n.º 1095/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+1 - A CMVM coopera com a Autoridade Europeia dos Valores Mobiliários e dos Mercados, prestando-lhe, com a maior brevidade possível, a informação necessária ao exercício das suas funções, nos termos da legislação europeia aplicável.
 
 2 - A CMVM comunica os acordos de delegação de funções celebrados com instituições congéneres dos Estados Membros da União Europeia à Comissão Europeia, à Autoridade Europeia dos Valores Mobiliários e dos Mercados e às instituições congéneres dos demais Estados Membros.
 
@@ -27,6 +27,8 @@ c) Desenvolve todos os esforços para dar cumprimento às orientações e recome
 d) Coopera de forma estreita, em articulação com o Banco de Portugal, com o Comité Europeu do Risco Sistémico relativamente às matérias da sua competência.
 
 10 - A CMVM comunica ainda ao Banco de Portugal informação sobre as sanções impostas a sociedades gestoras de sistemas de negociação multilateral ou organizado pela prática de infrações relativas à violação de regras prudenciais que devam ser comunicadas à Autoridade Bancária Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

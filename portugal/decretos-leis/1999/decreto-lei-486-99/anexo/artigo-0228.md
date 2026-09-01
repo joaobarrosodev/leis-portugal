@@ -18,6 +18,8 @@ b) Ter divulgado, nos termos da lei, os seus relatórios de gestão e contas anu
 
 7 - (Revogado).
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

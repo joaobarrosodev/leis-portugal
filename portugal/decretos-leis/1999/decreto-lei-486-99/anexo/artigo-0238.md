@@ -1,14 +1,16 @@
 ###### Artigo 238.º — Regime do prospecto de admissão
 
-1 - Ao prospeto de admissão de valores mobiliários em mercado regulamentado são aplicáveis, com as necessárias adaptações, os artigos 121.º, 122.º e 149.º a 154.º
+1 - Ao prospeto de admissão de valores mobiliários em mercado regulamentado são aplicáveis, com as necessárias adaptações, os artigos 121.º, 122.º, 149.º a 154.º e 163.º-A.
 
-2 - (Revogado.)
+2 - [Revogado.]
 
 3 - À responsabilidade pelo conteúdo do prospeto são aplicáveis as seguintes especificidades:
 
 a) São responsáveis as pessoas referidas nas alíneas b), d), f), h) e i) do n.º 1 do artigo 149.º;
 
 b) O direito à indemnização é exercido no prazo de seis meses após o conhecimento da deficiência do prospeto ou da sua alteração e cessa, em qualquer caso, decorridos dois anos a contar da divulgação do prospeto de admissão ou da alteração que contém a informação ou previsão desconforme.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 

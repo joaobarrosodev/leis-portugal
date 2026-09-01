@@ -36,14 +36,16 @@ p) Composição e descrição do modo de funcionamento dos órgãos sociais do e
 
 q) Uma descrição da política de diversidade aplicada pela sociedade relativamente aos seus órgãos de administração e de fiscalização, designadamente, em termos de idade, sexo, habilitações e antecedentes profissionais, os objetivos dessa política de diversidade, a forma como foi aplicada e os resultados no período de referência.
 
-2 - Caso a política referida na alínea r) do número anterior não seja aplicada, o relatório detalhado sobre a estrutura e as práticas de governo societário contém uma explicação para esse facto.
+2 - Caso a política referida na alínea q) do número anterior não seja aplicada, o relatório detalhado sobre a estrutura e as práticas de governo societário contém uma explicação para esse facto.
 
-3 - O dever previsto na alínea r) do n.º 1 não se aplica aos emitentes que sejam pequenas e médias empresas, nos termos da lei em matéria de contabilidade.
+3 - O dever previsto na alínea q) do n.º 1 não se aplica aos emitentes que sejam pequenas e médias empresas, nos termos da lei em matéria de contabilidade.
 
 4 - O órgão de administração de sociedades emitentes de ações admitidas à negociação em mercado regulamentado sujeitas a lei pessoal portuguesa apresenta anualmente à assembleia geral um relatório explicativo das matérias a que se refere o n.º 1.
 
-5 - As sociedades emitentes de outros valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal, que não os referidos no n.º 1, divulgam anualmente a informação referida nas alíneas c), d), f), h), i) e m) do n.º 1, salvo se as respetivas ações forem negociadas num sistema de negociação multilateral, caso em que divulgam todas as informações referidas no n.º 1.
+5 - As sociedades emitentes de outros valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal, que não os referidos no n.º 1, divulgam anualmente a informação referida nas alíneas c), d), f), h), i) e l) do n.º 1, salvo se as respetivas ações forem negociadas num sistema de negociação multilateral, caso em que divulgam todas as informações referidas no n.º 1.
 
 6 - O relatório detalhado sobre a estrutura e as práticas de governo societário não contém remissões, exceto para o relatório anual de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Aditado pelo/a Artigo 16.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

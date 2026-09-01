@@ -12,7 +12,7 @@ d) As sociedades gestoras de organismos de investimento coletivo, as sociedades 
 
 e) [Revogada.]
 
-f) Prestadores de serviços de financiamento colaborativo.
+f) Os prestadores de serviços de financiamento colaborativo que não estejam sujeitos a supervisão prudencial de outra entidade.
 
 2 - A supervisão prudencial é orientada pelos seguintes princípios:
 
@@ -55,6 +55,8 @@ i) Exigir que limitem a remuneração variável em termos de percentagem dos luc
 j) Exigir que detenham fundos próprios superiores aos impostos pelas regras aplicáveis ou que adotem medidas que visem reforçar a base de fundos próprios.
 
 6 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 27.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27.
 

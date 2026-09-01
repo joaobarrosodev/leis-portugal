@@ -18,4 +18,6 @@ c) Estreitamente relacionados com determinado setor ou mercado, na medida em que
 
 d) Que explícita ou implicitamente recomendem ou sugiram uma estratégia de investimento e contenham um parecer fundamentado sobre o valor presente ou futuro dos instrumentos financeiros ou dos ativos, ou que contenham uma análise e pontos de vista originais e conduzam a conclusões baseadas em informações novas ou pré-existentes que permitam formular uma estratégia de investimento e sejam relevantes e suscetíveis de acrescentar valor ao serviço prestado pela empresa de investimento em nome dos respetivos clientes.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
+
 > Aditado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01

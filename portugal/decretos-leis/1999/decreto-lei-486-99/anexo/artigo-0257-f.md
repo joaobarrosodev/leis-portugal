@@ -1,10 +1,10 @@
-###### Artigo 257.º-F — Controlos de gestão de posições em instrumentos financeiros derivados de mercadorias
+###### Artigo 257.º-F — Controlos de gestão de posições em instrumentos financeiros derivados de mercadorias e derivados de licenças de emissão
 
-1 - As entidades gestoras de uma plataforma de negociação que negoceie instrumentos financeiros derivados de mercadorias adotam e aplicam controlos de gestão de posições nesses instrumentos que permitam, designadamente:
+1 - As entidades gestoras de uma plataforma de negociação que negoceie instrumentos financeiros derivados de mercadorias ou derivados de licenças de emissão adotam e aplicam controlos de gestão de posições nesses instrumentos que permitam, designadamente:
 
 a) O acompanhamento de posições abertas nesses instrumentos;
 
-b) O acesso a todas as informações relevantes sobre a dimensão e finalidade de uma posição detida em instrumentos financeiros derivados de mercadorias, incluindo sobre os respetivos beneficiários efetivos, quaisquer acordos de atuação concertada e ativos ou passivos relacionados com o mercado dos ativos subjacentes, nomeadamente, se for caso disso, informação sobre as posições detidas em derivados de mercadorias com o mesmo ativo subjacente e as mesmas características negociados noutras plataformas de negociação e em instrumentos financeiros derivados economicamente equivalentes negociados no mercado de balcão;
+b) O acesso a todas as informações e documentação relevantes, sobre a dimensão e finalidade de uma posição detida, os respetivos beneficiários efetivos e quaisquer acordos de atuação concertada e ativos ou passivos relacionados com o mercado dos ativos subjacentes, nomeadamente, se for caso disso, informação sobre as posições detidas em derivados de mercadorias ou posições detidas em derivados de mercadorias com o mesmo ativo subjacente e as mesmas características negociados noutras plataformas de negociação e em instrumentos financeiros derivados economicamente equivalentes negociados no mercado de balcão;
 
 c) Exigir que uma pessoa feche ou reduza uma posição em instrumentos financeiros derivados de mercadorias, de forma temporária ou permanente, e adotar medidas adequadas para assegurar o seu cumprimento;
 
@@ -21,6 +21,8 @@ d) Exigir que uma pessoa forneça liquidez ao mercado a preços e volumes acorda
 6 - A CMVM define, através de regulamento, o conteúdo e o modo como deve ser prestada a informação prevista no número anterior.
 
 7 - As regras relativas aos controlos de posições de instrumentos financeiros derivados de mercadorias são comunicadas pela CMVM à Autoridade Europeia dos Valores Mobiliários e dos Mercados, incluindo os dados pormenorizados dos limites aplicados às posições.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-28
 

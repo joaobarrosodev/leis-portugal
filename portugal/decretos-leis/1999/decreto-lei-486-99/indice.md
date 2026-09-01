@@ -80,6 +80,8 @@
 
 [Artigo 12.º-E — Divulgação através de remissão](anexo/artigo-0012-e.md)
 
+[Artigo 12.º-F — Estudos patrocinados por emitentes](anexo/artigo-0012-f.md)
+
 ### Capítulo IV — Emitentes de valores mobiliários admitidos à negociação
 
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
@@ -91,6 +93,8 @@
 [Artigo 13.º-A — Estado-Membro competente](anexo/artigo-0013-a.md)
 
 [Artigo 13.º-B — Envio à CMVM e divulgação de informação](anexo/artigo-0013-b.md)
+
+[Artigo 13.º-C — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0013-c.md)
 
 [Artigo 14.º — Menção em actos externos](anexo/artigo-0014.md)
 
@@ -203,6 +207,8 @@
 [Artigo 26.º-K — Transparência dos gestores de carteiras](anexo/artigo-0026-k.md)
 
 [Artigo 26.º-L — Transparência dos consultores em matéria de votação](anexo/artigo-0026-l.md)
+
+[Artigo 26.º-M — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0026-m.md)
 
 #### Secção IV — Informação relativa a instrumentos financeiros admitidos à negociação
 
@@ -473,6 +479,8 @@
 [Artigo 108.º — Direito aplicável](anexo/artigo-0108.md)
 
 [Artigo 109.º — Oferta pública](anexo/artigo-0109.md)
+
+[Artigo 109.º-A — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0109-a.md)
 
 [Artigo 110.º — Ofertas particulares](anexo/artigo-0110.md)
 
@@ -752,7 +760,7 @@
 
 [Artigo 201.º — Internalização sistemática](anexo/artigo-0201.md)
 
-[Artigo 201.º-A — Sistemas de negociação multilateral de PME em crescimento](anexo/artigo-0201-a.md)
+[Artigo 201.º-A — Sistemas de negociação multilateral de PME em crescimento e segmento de PME em crescimento](anexo/artigo-0201-a.md)
 
 [Artigo 201.º-B — Obrigação de negociação de ações em formas organizadas de negociação](anexo/artigo-0201-b.md)
 
@@ -858,7 +866,7 @@
 
 [Artigo 228.º — Admissão a mercado de cotações oficiais](anexo/artigo-0228.md)
 
-[Artigo 229.º — Admissão de acções à negociação em mercado de cotações oficiais](anexo/artigo-0229.md)
+[Artigo 229.º — Admissão de ações à negociação em mercado regulamentado](anexo/artigo-0229.md)
 
 [Artigo 230.º — Admissão de obrigações à negociação em mercado de cotações oficiais](anexo/artigo-0230.md)
 
@@ -994,15 +1002,17 @@
 
 [Artigo 257.º-D — Difusão de informação](anexo/artigo-0257-d.md)
 
-### Capítulo V — Limites de posições, controlos de gestão e reporte de posições em derivados de mercadorias, licenças de emissão e respetivos derivados
+### Capítulo V — Limites de posições, controlos de gestão e reporte de posições em derivados de mercadorias e derivados de licenças de emissão
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Aditado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 [Artigo 257.º-E — Limites de posições em instrumentos financeiros derivados de mercadorias](anexo/artigo-0257-e.md)
 
-[Artigo 257.º-F — Controlos de gestão de posições em instrumentos financeiros derivados de mercadorias](anexo/artigo-0257-f.md)
+[Artigo 257.º-F — Controlos de gestão de posições em instrumentos financeiros derivados de mercadorias e derivados de licenças de emissão](anexo/artigo-0257-f.md)
 
-[Artigo 257.º-G — Reporte de posições de instrumentos financeiros derivados de mercadorias, licenças de emissão e respetivos derivados](anexo/artigo-0257-g.md)
+[Artigo 257.º-G — Reporte de posições de instrumentos financeiros derivados de mercadorias e derivados de licenças de emissão](anexo/artigo-0257-g.md)
 
 [Artigo 257.º-H — Comunicações entre a CMVM e outras autoridades competentes](anexo/artigo-0257-h.md)
 
@@ -1152,7 +1162,7 @@
 
 [Artigo 298.º — Processo de registo](anexo/artigo-0298.md)
 
-[Artigo 299.º — Indeferimento tácito](anexo/artigo-0299.md)
+[Artigo 299.º — Prazo do registo](anexo/artigo-0299.md)
 
 [Artigo 300.º — Recusa de registo](anexo/artigo-0300.md)
 
@@ -1582,7 +1592,7 @@
 
 [Artigo 375.º — Cooperação com outras instituições nacionais](anexo/artigo-0375.md)
 
-[Artigo 376.º — Cooperação com instituições congéneres estrangeiras](anexo/artigo-0376.md)
+[Artigo 376.º — Cooperação com instituições congéneres estrangeiras e com organizações internacionais](anexo/artigo-0376.md)
 
 [Artigo 377.º — Cooperação e assistência no quadro da União Europeia](anexo/artigo-0377.md)
 
@@ -1590,7 +1600,9 @@
 
 [Artigo 377.º-B — Cooperação no âmbito do Sistema Europeu de Supervisores Financeiros](anexo/artigo-0377-b.md)
 
-[Artigo 377.º-C — Cooperação](anexo/artigo-0377-c.md)
+[Artigo 377.º-C — Cooperação no âmbito da supervisão e fiscalização do regime do abuso de mercado, no processamento de infrações e no âmbito do combate ao branqueamento de capitais e prevenção do terrorismo](anexo/artigo-0377-c.md)
+
+[Artigo 377.º-D — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0377-d.md)
 
 ## Título VIII — Crimes e ilícitos de mera ordenação social
 

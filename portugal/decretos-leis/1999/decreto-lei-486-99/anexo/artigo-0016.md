@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Deveres de comunicação
 
-1 - Quem atinja ou ultrapasse participação de 5 %, 10 %, 15 %, 20 %, 25 %, um terço, metade, dois terços e 90 % dos direitos de voto correspondentes ao capital social de uma sociedade emitente de ações admitidas à negociação em mercado regulamentado referida no n.º 1 do artigo 13.º-B e quem reduza a sua participação para valor inferior a qualquer daqueles limiares, comunica esse facto à sociedade participada e à CMVM, o mais rapidamente possível e no prazo máximo de quatro dias de negociação após o dia da ocorrência do facto ou do seu conhecimento.
+1 - Quem atinja ou ultrapasse participação de 5 %, 10 %, 15 %, 20 %, 25 %, um terço, metade, dois terços e 90 % dos direitos de voto correspondentes ao capital social de uma sociedade emitente de ações admitidas à negociação em mercado regulamentado referida na alínea a) do n.º 1 do artigo 13.º-B e quem reduza a sua participação para valor inferior a qualquer daqueles limiares, comunica esse facto à sociedade participada e à CMVM, o mais rapidamente possível e no prazo máximo de quatro dias de negociação após o dia da ocorrência do facto ou do seu conhecimento.
 
 2 - (Revogado.)
 
@@ -47,6 +47,8 @@ b) Aquele a quem são imputados os direitos de voto pode fazer uma comunicação
 10 - Para efeitos da presente secção, no caso de certificados de depósito admitidos à negociação em mercado regulamentado, as referências a emitente correspondem ao emitente dos valores mobiliários representados, independentemente de os mesmos estarem admitidos à negociação em mercado regulamentado.
 
 11 - As comunicações às sociedades participadas previstas neste artigo podem ser redigidas num idioma de uso corrente nos mercados financeiros internacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 

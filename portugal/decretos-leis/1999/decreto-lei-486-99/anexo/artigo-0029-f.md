@@ -1,6 +1,6 @@
 ###### Artigo 29.º-F — Regime linguístico
 
-1 - Para efeitos do presente artigo, são informações reguladas, divulgadas pelos emitentes de valores mobiliários nos idiomas aqui previstos, as referidas nos artigos 29.º-G a 29.º-K e outras informações previstas em legislação da União Europeia que não estejam sujeitas a regime linguístico obrigatório específico.
+1 - Para efeitos do presente artigo, são informações reguladas, divulgadas pelos emitentes de valores mobiliários nos idiomas aqui previstos, as referidas nos artigos 13.º-A, 17.º, 29.º-G a 29.º-K, 29.º-Q e 29.º-R e outras informações previstas em legislação da União Europeia que não estejam sujeitas a regime linguístico obrigatório específico.
 
 2 - Os emitentes que tenham Portugal como Estado-Membro competente e cujos valores mobiliários estejam admitidos à negociação exclusivamente em mercado regulamentado situado ou a funcionar em Portugal divulgam as informações reguladas:
 
@@ -33,5 +33,7 @@ a) Num idioma aceite pelas autoridades competentes dos Estados-Membros competent
 b) Num idioma de uso corrente nos mercados financeiros internacionais, à escolha do emitente ou da pessoa que, sem o consentimento daquele, tenha solicitado essa admissão.
 
 8 - O disposto no número anterior aplica-se igualmente aos valores mobiliários representativos de dívida cujo valor nominal unitário seja de, pelo menos, 50 000 (euro) ou, se emitidos em moeda diferente do euro cujo valor nominal unitário seja, na data de emissão, equivalente àquele, que tenham já sido admitidos à negociação num mercado regulamentado num ou mais Estados-Membros antes de 31 de dezembro de 2010, pelo período correspondente ao prazo restante dos instrumentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Aditado pelo/a Artigo 16.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

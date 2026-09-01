@@ -6,7 +6,7 @@ a) Os serviços e atividades de investimento em instrumentos financeiros;
 
 b) Os serviços auxiliares dos serviços e atividades de investimento;
 
-c) [Revogada];
+c) [Revogada.]
 
 d) O exercício das funções de depositário de organismo de investimento coletivo.
 
@@ -24,7 +24,7 @@ d) Às pessoas que tenham por única atividade de investimento a negociação po
 
 i) Sejam criadores de mercado;
 
-ii) Sejam membros ou participantes num mercado regulamentado ou sistema de negociação multilateral ou tenham acesso eletrónico direto a uma plataforma de negociação, exceto se forem entidades não financeiras que executam transações numa plataforma de negociação que reduzam, de forma objetivamente mensurável, os riscos diretamente relacionados com a atividade comercial ou a atividade de financiamento de tesouraria dessas entidades não financeiras ou dos respetivos grupos;
+ii) Sejam membros ou participantes num mercado regulamentado ou sistema de negociação multilateral, exceto se forem entidades não financeiras que executam transações numa plataforma de negociação que reduzam, de forma objetivamente mensurável, os riscos diretamente relacionados com a atividade comercial ou a atividade de financiamento de tesouraria dessas entidades não financeiras ou dos respetivos grupos;
 
 iii) Exerçam uma atividade de negociação algorítmica de alta frequência;
 
@@ -54,11 +54,11 @@ k) Às entidades habilitadas por lei especial a exercer atividades de intermedia
 
 l) Aos prestadores de serviços de financiamento colaborativo.
 
-4 - (Revogado.)
+4 - [Revogado.]
 
-5 - (Revogado.)
+5 - [Revogado.]
 
-6 - [Revogado].
+6 - [Revogado.]
 
 7 - As entidades referidas na alínea g) do n.º 3 informam a CMVM, a pedido desta, sobre:
 
@@ -71,6 +71,8 @@ b) Os serviços prestados a clientes ou fornecedores como atividade auxiliar.
 9 - Os membros ou participantes de mercado regulamentado ou sistema de negociação multilateral que não sejam intermediários financeiros estão sujeitos aos deveres previstos na Secção IV-A do Capítulo I do presente título.
 
 10 - A CMVM pode regulamentar o conteúdo e a forma da informação prevista na subalínea iv) da alínea g) do n.º 3 e no n.º 7.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 

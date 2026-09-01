@@ -14,7 +14,11 @@ a) O triplo do benefício económico obtido, mesmo que total ou parcialmente sob
 
 b) No caso de contraordenações muito graves, 10 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração;
 
-c) Nas contraordenações por uso ou transmissão de informação privilegiada e manipulação de mercado, 15 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração.
+c) No caso de contraordenações graves, 2 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração;
+
+d) No caso de contraordenações menos graves, 0,8 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração;
+
+e) Nas contraordenações por uso ou transmissão de informação privilegiada e manipulação de mercado, 15 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração.
 
 3 - As contraordenações previstas nos artigos seguintes respeitam tanto à violação de deveres consagrados neste Código e sua regulamentação, como à violação de deveres consagrados em outras leis, nacionais ou da União Europeia, e sua regulamentação, que digam respeito às seguintes matérias:
 
@@ -37,6 +41,8 @@ f) Oferentes, pessoas que solicitam a admissão à negociação de criptoativos,
 6 - Sempre que uma lei ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anterior, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se perante a identidade do facto houver lugar à aplicação do regime concretamente mais favorável.
 
 7 - Quando norma diversa das previstas no n.º 3 determinar a competência contraordenacional da CMVM, é aplicável o regime substantivo e processual do presente Código.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 27.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27.
 

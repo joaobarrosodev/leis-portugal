@@ -20,13 +20,15 @@ g) Divulgar publicamente o facto de um emitente, oferente ou pessoa que solicita
 
 h) Determinar que uma entidade reduza ou não aumente a sua posição ou exposição a instrumentos financeiros derivados de mercadorias;
 
-i) Proibir ou limitar a comercialização, distribuição ou venda de instrumentos financeiros ou um determinado tipo de atividade ou prática financeira, nos termos previstos na legislação da União Europeia relativa aos mercados de instrumentos financeiros, e exercer os demais poderes de intervenção previstos na lei e na legislação da União Europeia relativa às vendas a descoberto.
+i) Proibir, suspender ou limitar a comercialização, distribuição ou venda de instrumentos financeiros, recomendações e estudos ou um determinado tipo de atividade ou prática financeira, nos termos previstos na legislação da União Europeia relativa aos mercados de instrumentos financeiros, e exercer os demais poderes de intervenção previstos na lei e na legislação da União Europeia relativa às vendas a descoberto.
 
 3 - Nas situações previstas no n.º 1 e nas alíneas a), b) e c) do n.º 2, as pessoas singulares ou colectivas em causa ficam sujeitas ao dever de não revelar a clientes ou a terceiros o teor ou a ocorrência do acto praticado.
 
 4 - Nos recursos das decisões tomadas pela CMVM, no exercício dos poderes de supervisão, presume-se, até prova em contrário, que o diferimento da execução é gravemente prejudicial para o interesse público.
 
 5 - Nas situações da alínea b) do n.º 2, e sem prejuízo da possibilidade de emissão de ordem para o efeito, aplica-se, com as devidas adaptações, o artigo 409.º, quando a notificação das pessoas obedeceu ao n.º 1 do artigo 411.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2026 - Diário da República n.º 165/2026, Série I de 2026-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
