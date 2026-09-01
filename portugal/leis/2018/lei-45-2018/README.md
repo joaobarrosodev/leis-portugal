@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-08-10 | Lei n.º 45/2018 |
+| 2026-09-01 | Lei n.º 59/2026 |

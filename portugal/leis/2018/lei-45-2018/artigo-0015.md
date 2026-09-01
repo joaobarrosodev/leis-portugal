@@ -4,15 +4,15 @@
 
 2 - Os valores das tarifas são fixados livremente entre as partes, sem prejuízo do disposto nos números seguintes, devendo os preços finais cobrir todos os custos associados ao serviço, em harmonia com as melhores práticas do sector dos transportes.
 
-3 - O operador da plataforma eletrónica pode cobrar uma taxa de intermediação, a qual não pode ser superior a 25 % do valor da viagem calculada nos termos dos números anteriores.
+3 - O gestor da plataforma eletrónica pode cobrar uma taxa de intermediação, a qual não pode ser superior a 25 % do valor da viagem calculado nos termos dos números anteriores, sem IVA.
 
 4 - A plataforma eletrónica deve disponibilizar ao utilizador de um modo claro, percetível e objetivo, antes do início de cada viagem e durante a mesma:
 
 a) A fórmula de cálculo do preço, indicando nomeadamente de forma discriminada o preço total, a taxa de intermediação aplicada e as tarifas aplicáveis, nomeadamente por distância, tempo e fator de tarifa dinâmica;
 
-b) Uma estimativa do preço da viagem a realizar, calculada com base nos elementos fornecidos pelo utilizador e fatores de ponderação que compõem a fórmula de cálculo do preço a cobrar pelo operador do serviço.
+b) [Revogada.]
 
-5 - Os prestadores de serviço podem aplicar uma tarifa dinâmica, a qual não pode ser superior ao valor decorrente da aplicação de um fator de majoração de 100 % ao valor médio do preço cobrado pelos serviços prestados nas 72 horas imediatamente anteriores por esse operador.
+5 - Os prestadores de serviço podem aplicar tarifas dinâmicas, calculadas de acordo com a fórmula de cálculo disponibilizada nos termos do n.º 4 e com os fatores de ponderação aí indicados, desde que estes sejam previamente comunicados ao utilizador de forma clara, percetível e objetiva, nos termos do presente artigo.
 
 6 - A plataforma eletrónica deve também disponibilizar para qualquer itinerário, em alternativa, uma proposta de preço fixo predeterminado, que, em caso de aceitação pelo utilizador, corresponde ao preço a cobrar no final do serviço independentemente da distância percorrida ou do tempo despendido.
 
@@ -28,6 +28,8 @@ c) O tempo e a distância total do percurso;
 
 d) Valor total do preço a pagar, com discriminação do IVA à taxa legal aplicável e de outros impostos ou taxas;
 
-e) Demonstração do cálculo do preço, com base nos elementos e fator de ponderação que compõem a respetiva fórmula de cálculo, incluindo a taxa de intermediação cobrada pelo operador de plataforma eletrónica.
+e) Demonstração do cálculo do preço, com base nos elementos e fator de ponderação que compõem a respetiva fórmula de cálculo, incluindo a taxa de intermediação cobrada pelo gestor de plataforma eletrónica.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 59/2026 - Diário da República n.º 164/2026, Série I de 2026-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-2026-1161801432), em vigor a partir de 2026-09-01.
 
 > Retificado pelo/a [Declaração de Retificação n.º 25-A/2018 - Diário da República n.º 154/2018, 1º Suplemento, Série I de 2018-08-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-a-2018-116029380), em vigor a partir de 2018-11-01

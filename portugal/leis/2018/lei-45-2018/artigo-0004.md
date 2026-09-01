@@ -1,6 +1,6 @@
-###### Artigo 4.º — Idoneidade do operador de transporte em veículo descaracterizado a partir de plataforma eletrónica
+###### Artigo 4.º — Idoneidade do operador de transporte remunerado de passageiros em veículos de disponibilização eletrónica
 
-1 - A idoneidade do operador de transporte em veículo descaracterizado a partir de plataforma eletrónica é aferida relativamente aos titulares dos órgãos de administração, direção ou gerência, designadamente através da consulta do certificado de registo criminal.
+1 - A idoneidade do operador de TVDE é aferida relativamente aos titulares dos órgãos de administração, direção ou gerência, designadamente através da consulta do certificado de registo criminal.
 
 2 - São consideradas idóneas as pessoas relativamente às quais não se verifique qualquer dos seguintes factos:
 
@@ -13,3 +13,5 @@ c) Inibição do exercício do comércio por ter sido declarada a falência ou i
 3 - A condenação pela prática de um dos crimes previstos na alínea b) do número anterior não afeta a idoneidade de todos aqueles que tenham sido reabilitados, nos termos do disposto nos artigos 11.º e 12.º da Lei n.º 37/2015, de 5 de maio, nem impede o IMT, I. P., de considerar, fundamentadamente, que estão reunidas as condições de idoneidade, tendo em conta, nomeadamente, o tempo decorrido desde a prática dos factos.
 
 4 - Para efeitos do presente artigo, o operador de TVDE deve enviar anualmente ao IMT, I. P., o certificado de registo criminal dos titulares dos respetivos órgãos de administração, direção ou gerência, ou autorizar à sua obtenção, nos termos dos n.os 4 e 5 do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 59/2026 - Diário da República n.º 164/2026, Série I de 2026-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-2026-1161801432), em vigor a partir de 2026-09-01.
