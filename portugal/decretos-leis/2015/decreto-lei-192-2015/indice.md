@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Regime simplificado](artigo-0005.md)
 
+[Artigo 5.º-A — Relatório de gestão](artigo-0005-a.md)
+
 [Artigo 6.º — Finalidades do Sistema de Normalização Contabilística para as Administrações Públicas](artigo-0006.md)
 
 [Artigo 7.º — Consolidação de contas](artigo-0007.md)
@@ -45,3 +47,5 @@
 [Anexo II — (a que se refere o artigo 2.º)](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o artigo 2.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se referem o n.º 5 do artigo 3.º e o n.º 1 do artigo 5.º-A)](anexo-iv/anexo.md)

@@ -8,4 +8,8 @@
 
 4 - O SNC-AP aplica-se às entidades referidas no n.º 2 a partir do ano seguinte, inclusive, ao da sua inclusão no subsetor respetivo, e deixa de lhe ser aplicável a partir do ano seguinte, inclusive, ao da sua exclusão do subsetor respetivo.
 
+5 - Aos organismos e entidades previstos na Lei-Quadro do Sistema de Informações da República Portuguesa é aplicável o disposto no artigo 5.º-A e no anexo iv ao presente decreto-lei e que dele faz parte integrante, devendo ser salvaguardado o regime do segredo de Estado, nos termos previstos na Lei Orgânica n.º 2/2014, de 6 de agosto, e na Lei n.º 30/84, de 5 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 172/2026 - Diário da República n.º 168/2026, Série I de 2026-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2026-1164128604), em vigor a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 164.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
