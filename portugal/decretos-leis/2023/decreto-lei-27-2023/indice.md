@@ -316,6 +316,8 @@
 
 [Artigo 103.º — Prestação de informação pelas sociedades gestoras de OIA](anexo/artigo-0103.md)
 
+[Artigo 103.º-A — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0103-a.md)
+
 ### Capítulo IV — Governo
 
 #### Secção I — Sociedade gestora
