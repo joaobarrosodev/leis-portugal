@@ -28,7 +28,7 @@ j) Elaborar o relatório anual anticorrupção e apresentá-lo à Assembleia da 
 
 k) Coordenar a conceção e execução do programa do mês anticorrupção;
 
-l) Instituir, em articulação com a Procuradoria-Geral da República, um procedimento de análise retrospetiva de processos penais findos referentes a corrupção e infrações conexas, com o objetivo de reforçar o conhecimento sobre estas infrações e de melhorar práticas de prevenção, deteção e repressão;
+l) Instituir, em articulação com a Procuradoria-Geral da República, um procedimento de análise retrospetiva de processos penais findos referentes a corrupção e infrações conexas, bem como de processos autónomos de perda, com o objetivo de reforçar o conhecimento sobre estas infrações e de melhorar práticas de prevenção, deteção e repressão;
 
 m) Dar parecer, a solicitação da Assembleia da República, do Governo ou dos órgãos de governo próprio das regiões autónomas, sobre a elaboração ou aprovação de instrumentos normativos, internos ou internacionais, de prevenção ou repressão dos crimes referidos na alínea g);
 
@@ -41,5 +41,7 @@ p) Instaurar, instruir e decidir processos relativos à prática de contraordena
 q) Desenvolver, incentivar ou patrocinar, por si ou em colaboração com outras entidades, estudos, inquéritos, publicações, ações de formação e outras iniciativas semelhantes.
 
 4 - O MENAC não pode exercer atividades ou usar os seus poderes fora do âmbito das suas atribuições, nem dedicar os seus recursos a fins não relacionados com a sua missão.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

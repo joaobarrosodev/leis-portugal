@@ -24,6 +24,8 @@ i) Com outras entidades de direito público ou privado.
 
 3 - Todas as entidades públicas e privadas têm o dever de prestar ao MENAC as informações que se revelem necessárias ao estrito cumprimento das suas atribuições, sem prejuízo do segredo de Estado, de justiça, de advogado, bancário, de supervisão, médico, jornalístico, religioso ou outro legalmente regulado.
 
-4 - Sem prejuízo do segredo de justiça, devem ser remetidas ao MENAC cópias de todas as decisões de arquivamento, de acusação, de pronúncia ou de não pronúncia, sentenças absolutórias ou condenatórias respeitantes a factos enunciados na alínea g) do n.º 3 do artigo 2.º
+4 - Sem prejuízo do segredo de justiça, devem ser remetidas ao MENAC cópias de todas as decisões de arquivamento, de acusação, de pronúncia ou de não pronúncia, sentenças absolutórias ou condenatórias respeitantes a factos enunciados na alínea g) do n.º 3 do artigo 2.º, bem como de todas as decisões sobre os processos autónomos de perda.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29
