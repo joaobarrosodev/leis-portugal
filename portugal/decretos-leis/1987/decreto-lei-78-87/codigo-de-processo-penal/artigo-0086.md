@@ -16,7 +16,7 @@ a) Assistência, pelo público em geral, à realização do debate instrutório 
 
 b) Narração dos actos processuais, ou reprodução dos seus termos, pelos meios de comunicação social;
 
-c) Consulta do auto e obtenção de cópias, extractos e certidões de quaisquer partes dele.
+c) Consulta do auto e obtenção de cópias em papel, cópias em suporte digital disponibilizado pelo requerente e certidões de quaisquer partes dele, bem como o descarregamento de cópias digitais obtidas através da consulta eletrónica do mesmo.
 
 7 - A publicidade não abrange os dados relativos à reserva da vida privada que não constituam meios de prova. A autoridade judiciária especifica, por despacho, oficiosamente ou a requerimento, os elementos relativamente aos quais se mantém o segredo de justiça, ordenando, se for caso disso, a sua destruição ou que sejam entregues à pessoa a quem disserem respeito.
 
@@ -49,6 +49,8 @@ a) A pedido de pessoas publicamente postas em causa; ou
 b) Para garantir a segurança de pessoas e bens ou a tranquilidade pública.
 
 14 - Se, através dos esclarecimentos públicos prestados nos termos dos números anteriores, for confirmado que a pessoa publicamente posta em causa assume a qualidade de suspeito, tem esta pessoa o direito de ser ouvida no processo, a seu pedido, num prazo razoável, que não deverá ultrapassar os três meses, com salvaguarda dos interesses da investigação.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

@@ -238,11 +238,27 @@
 
 [Artigo 84.º — (Caso julgado)](codigo-de-processo-penal/artigo-0084.md)
 
+## Título VII — Pessoa afetada
+
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
+[Artigo 84.º-A — Pessoa afetada](codigo-de-processo-penal/artigo-0084-a.md)
+
+[Artigo 84.º-B — Posição processual](codigo-de-processo-penal/artigo-0084-b.md)
+
+[Artigo 84.º-C — Dever de informação](codigo-de-processo-penal/artigo-0084-c.md)
+
+[Artigo 84.º-D — Direitos e deveres processuais](codigo-de-processo-penal/artigo-0084-d.md)
+
+[Artigo 84.º-E — Assistência por advogado](codigo-de-processo-penal/artigo-0084-e.md)
+
 ## Livro II — Dos actos processuais
 
 ## Título I — Disposições gerais
 
 [Artigo 85.º — (Manutenção da ordem nos actos processuais)](codigo-de-processo-penal/artigo-0085.md)
+
+[Artigo 85.º-A — Dever de gestão e adequação processual](codigo-de-processo-penal/artigo-0085-a.md)
 
 [Artigo 86.º — (Publicidade do processo e segredo de justiça)](codigo-de-processo-penal/artigo-0086.md)
 
@@ -292,7 +308,7 @@
 
 [Artigo 107.º — (Renúncia ao decurso e prática de acto fora do prazo)](codigo-de-processo-penal/artigo-0107.md)
 
-[Artigo 107.º-A — Sanção pela prática extemporânea de actos processuais](codigo-de-processo-penal/artigo-0107-a.md)
+[Artigo 107-A — Sanção pela prática extemporânea de actos processuais](codigo-de-processo-penal/artigo-0107-a.md)
 
 [Artigo 108.º — (Aceleração de processo atrasado)](codigo-de-processo-penal/artigo-0108.md)
 
@@ -484,7 +500,7 @@
 
 [Artigo 184.º — (Aposição e levantamento de selos)](codigo-de-processo-penal/artigo-0184.md)
 
-[Artigo 185.º — Apreensão de coisas sem valor, perecíveis, perigosas ou deterioráveis](codigo-de-processo-penal/artigo-0185.md)
+[Artigo 185.º — Venda antecipada de bens apreendidos](codigo-de-processo-penal/artigo-0185.md)
 
 [Artigo 186.º — Restituição de animais, coisas e objetos apreendidos](codigo-de-processo-penal/artigo-0186.md)
 
@@ -808,7 +824,7 @@
 
 [Artigo 311.º-B — Contestação e rol de testemunhas](codigo-de-processo-penal/artigo-0311-b.md)
 
-[Artigo 312.º — (Data da audiência)](codigo-de-processo-penal/artigo-0312.md)
+[Artigo 312.º — Apreciação preliminar dos requerimentos de prova e data da audiência](codigo-de-processo-penal/artigo-0312.md)
 
 [Artigo 313.º — Notificação do despacho que designa dia para a audiência](codigo-de-processo-penal/artigo-0313.md)
 
@@ -998,19 +1014,19 @@
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
-[Artigo 391.º-A — Quando tem lugar](codigo-de-processo-penal/artigo-0391-a.md)
+[Artigo 391-A — Quando tem lugar](codigo-de-processo-penal/artigo-0391-a.md)
 
-[Artigo 391.º-B — Acusação, arquivamento e suspensão do processo](codigo-de-processo-penal/artigo-0391-b.md)
+[Artigo 391-B — Acusação, arquivamento e suspensão do processo](codigo-de-processo-penal/artigo-0391-b.md)
 
-[Artigo 391.º-C — Saneamento do processo](codigo-de-processo-penal/artigo-0391-c.md)
+[Artigo 391-C — Saneamento do processo](codigo-de-processo-penal/artigo-0391-c.md)
 
-[Artigo 391.º-D — Reenvio para outra forma de processo](codigo-de-processo-penal/artigo-0391-d.md)
+[Artigo 391-D — Reenvio para outra forma de processo](codigo-de-processo-penal/artigo-0391-d.md)
 
 [Artigo 391.º-E — Julgamento](codigo-de-processo-penal/artigo-0391-e.md)
 
 [Artigo 391.º-F — Sentença](codigo-de-processo-penal/artigo-0391-f.md)
 
-[Artigo 391.º-G — Recorribilidade](codigo-de-processo-penal/artigo-0391-g.md)
+[Artigo 391-G — Recorribilidade](codigo-de-processo-penal/artigo-0391-g.md)
 
 ## Título III — Do processo sumaríssimo
 
@@ -1020,7 +1036,7 @@
 
 [Artigo 393.º — Partes civis](codigo-de-processo-penal/artigo-0393.md)
 
-[Artigo 394.º — (Requerimento)](codigo-de-processo-penal/artigo-0394.md)
+[Artigo 394 — (Requerimento)](codigo-de-processo-penal/artigo-0394.md)
 
 [Artigo 395.º — Rejeição do requerimento](codigo-de-processo-penal/artigo-0395.md)
 
@@ -1029,6 +1045,60 @@
 [Artigo 397.º — Decisão](codigo-de-processo-penal/artigo-0397.md)
 
 [Artigo 398.º — Prosseguimento do processo](codigo-de-processo-penal/artigo-0398.md)
+
+## Livro VIII-A — Do processo de perda de bens
+
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
+## Título I — Das fases preliminares
+
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
+[Artigo 398.º-A — Audição da pessoa afetada](codigo-de-processo-penal/artigo-0398-a.md)
+
+[Artigo 398.º-B — Medidas de garantia patrimonial](codigo-de-processo-penal/artigo-0398-b.md)
+
+[Artigo 398.º-C — Requerimento de perda](codigo-de-processo-penal/artigo-0398-c.md)
+
+## Título II — Do julgamento
+
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
+[Artigo 398.º-D — Saneamento](codigo-de-processo-penal/artigo-0398-d.md)
+
+[Artigo 398.º-E — Contestação](codigo-de-processo-penal/artigo-0398-e.md)
+
+[Artigo 398.º-F — Despacho que designa dia para a audiência](codigo-de-processo-penal/artigo-0398-f.md)
+
+[Artigo 398.º-G — Julgamento e sentença](codigo-de-processo-penal/artigo-0398-g.md)
+
+[Artigo 398.º-H — Intervenção espontânea de pessoa afetada](codigo-de-processo-penal/artigo-0398-h.md)
+
+## Título III — Dos recursos e revisão
+
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
+[Artigo 398.º-I — Recurso](codigo-de-processo-penal/artigo-0398-i.md)
+
+[Artigo 398.º-J — Revisão](codigo-de-processo-penal/artigo-0398-j.md)
+
+## Título IV — Dos processos autónomos de perda
+
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
+
+[Artigo 398.º-K — Instauração de processo autónomo de perda](codigo-de-processo-penal/artigo-0398-k.md)
+
+[Artigo 398.º-L — Conversão do processo penal em processo autónomo de perda](codigo-de-processo-penal/artigo-0398-l.md)
+
+[Artigo 398.º-M — Meios de obtenção da prova e meios de prova](codigo-de-processo-penal/artigo-0398-m.md)
+
+[Artigo 398.º-N — Sentença](codigo-de-processo-penal/artigo-0398-n.md)
+
+[Artigo 398.º-O — Oportunidade e caducidade](codigo-de-processo-penal/artigo-0398-o.md)
+
+[Artigo 398.º-P — Intervenção do lesado](codigo-de-processo-penal/artigo-0398-p.md)
+
+[Artigo 398.º-Q — Disposições supletivas e subsidiárias](codigo-de-processo-penal/artigo-0398-q.md)
 
 ## Livro IX — Dos recursos
 
@@ -1095,6 +1165,8 @@
 [Artigo 426.º — (Reenvio do processo para novo julgamento)](codigo-de-processo-penal/artigo-0426.md)
 
 [Artigo 426.º-A — Competência para o novo julgamento](codigo-de-processo-penal/artigo-0426-a.md)
+
+[Artigo 426.º-B — Defesa contra as demoras abusivas](codigo-de-processo-penal/artigo-0426-b.md)
 
 ### Capítulo III — Do recurso perante as relações
 
@@ -1358,10 +1430,14 @@
 
 [Artigo 520.º — Responsabilidade do denunciante](codigo-de-processo-penal/artigo-0520.md)
 
-[Artigo 521.º — Regras especiais](codigo-de-processo-penal/artigo-0521.md)
+[Artigo 521 — Regras especiais](codigo-de-processo-penal/artigo-0521.md)
+
+[Artigo 521.º-A — Multa pela prática de ato dilatório](codigo-de-processo-penal/artigo-0521-a.md)
 
 [Artigo 522.º — Isenções](codigo-de-processo-penal/artigo-0522.md)
 
 [Artigo 523.º — Custas no pedido cível](codigo-de-processo-penal/artigo-0523.md)
+
+[Artigo 523.º-A — Custas no processo de perda de bens](codigo-de-processo-penal/artigo-0523-a.md)
 
 [Artigo 524.º — Disposições subsidiárias](codigo-de-processo-penal/artigo-0524.md)
