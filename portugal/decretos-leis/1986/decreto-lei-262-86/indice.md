@@ -194,6 +194,8 @@
 
 [Artigo 70.º-A — Depósitos para as sociedades em nome colectivo e em comandita simples](anexo/artigo-0070-a.md)
 
+[Artigo 70.º-B — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0070-b.md)
+
 ### Capítulo VII — Responsabilidade civil pela constituição, administração e fiscalização da sociedade
 
 [Artigo 71.º — (Responsabilidade quanto à constituição da sociedade)](anexo/artigo-0071.md)
@@ -264,9 +266,9 @@
 
 > Aditado pelo/a Artigo 28.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
-[Artigo 96.º-A — Instrumentos, poderes e mecanismos de resolução](anexo/artigo-0096-a.md)
-
 [Artigo 97.º — (Noção. Modalidades)](anexo/artigo-0097.md)
+
+[Artigo 96.º-A — Instrumentos, poderes e mecanismos de resolução](anexo/artigo-0096-a.md)
 
 [Artigo 98.º — Projeto de fusão](anexo/artigo-0098.md)
 
