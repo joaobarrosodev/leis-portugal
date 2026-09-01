@@ -4,21 +4,21 @@
 
 2 - Por cada citação por via postal enviada pela secretaria a pessoa coletiva, em cumprimento do disposto no n.º 9 do artigo 246.º é devida metade de 1 UC.
 
-3 - As citações, notificações ou afixações de editais, quando praticadas no mesmo local, contam como uma só.
+3 - [Revogado.]
 
-4 - As taxas devidas pela emissão de certidões, traslados, cópias certificadas ou extractos são fixadas do seguinte modo:
+4 - As taxas devidas pela emissão de certidões, pela entrega de cópias em papel e de cópias em suporte digital disponibilizado pelo requerente são fixadas na tabela v, que faz parte integrante do presente regulamento, a que acrescem 0,30 € por página sempre que haja lugar a impressão em suporte papel de elementos do processo.
 
-a) Até 50 páginas, o valor a pagar pelo conjunto é de um quinto de 1 UC;
+5 - Excetuam-se do disposto no número anterior, dando sempre origem ao pagamento de taxa de justiça no valor de um décimo de 1 UC as certidões emitidas de forma automatizada com base na informação estruturada constante do sistema de suporte à atividade dos tribunais, nos termos do n.º 4 do artigo 170.º do Código de Processo Civil, previstas em portaria do membro do governo responsável pela área da justiça.
 
-b) Quando exceda 50 páginas, ao valor referido na alínea anterior é acrescido um décimo de 1 UC por cada conjunto ou fracção de 25 páginas.
+6 - [Revogado.]
 
-5 - As certidões, traslados, cópias ou extractos que sejam entregues por via electrónica dão origem ao pagamento de taxa de justiça no valor de um décimo de uma UC.
+7 - As taxas previstas no n.º 4 são pagas previamente, sendo o requerente notificado para pagamento no prazo de 10 dias, sem prejuízo da possibilidade de pagamento imediato, se o requerimento for feito presencialmente.
 
-6 - Por cada fotocópia simples o valor a pagar, por página, é de 1/500 de 1 UC.
+8 - Para efeitos do acréscimo previsto no n.º 4, no caso de emissão de certidão são apenas contabilizadas as impressões em suporte papel dos documentos que a integrem, excluindo as páginas redigidas pela secretaria.
 
-7 - O custo dos actos avulsos é apurado e pago imediatamente ou no prazo de 10 dias após notificação para o efeito, se o interessado não estiver presente.
+9 - Para os casos que não estão previstos no presente regulamento, designadamente o descarregamento de cópias digitais obtidas através da consulta eletrónica do processo, não é devido o pagamento de qualquer taxa.
 
-8 - Para os casos que não estão previstos no presente Regulamento, não é devido o pagamento de qualquer taxa.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10.
 

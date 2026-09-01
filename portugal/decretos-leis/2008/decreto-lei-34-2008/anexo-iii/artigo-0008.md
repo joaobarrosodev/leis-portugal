@@ -6,7 +6,7 @@
 
 3 - O documento comprovativo do pagamento referido nos números anteriores deve ser junto ao processo com a apresentação do requerimento na secretaria ou no prazo de 10 dias a contar da sua formulação no processo, devendo o interessado ser notificado no acto para o efeito.
 
-4 - Na falta de apresentação do documento comprovativo nos termos do número anterior, a secretaria notifica o interessado para proceder à sua apresentação no prazo de 10 dias, com um acréscimo de taxa de justiça de igual montante.
+4 - Na falta de apresentação do documento comprovativo nos termos do número anterior, a secretaria notifica o interessado para, no prazo de 10 dias, proceder ao pagamento com acréscimo de taxa de justiça de igual montante.
 
 5 - O não pagamento das quantias referidas no número anterior determina que o requerimento para constituição de assistente ou abertura de instrução seja considerado sem efeito.
 
@@ -14,10 +14,12 @@
 
 7 - É devida taxa de justiça pela impugnação das decisões de autoridades administrativas, no âmbito de processos contra-ordenacionais, quando a coima não tenha sido previamente liquidada, no montante de 1 UC, podendo ser corrigida, a final, pelo juiz, nos termos da tabela iii, que faz parte integrante do presente Regulamento, tendo em consideração a gravidade do ilícito.
 
-8 - A taxa de justiça referida no número anterior é autoliquidada nos 10 dias subsequentes à notificação ao arguido da data de marcação da audiência de julgamento ou do despacho que a considere desnecessária, devendo ser expressamente indicado ao arguido o prazo e os modos de pagamento da mesma.
+8 - A taxa de justiça referida no número anterior é devida no prazo de 10 dias subsequentes à notificação ao arguido da data de marcação da audiência de julgamento ou do despacho que a considere desnecessária.
 
 9 - Nos restantes casos, a taxa de justiça é paga a final, sendo fixada pelo juiz tendo em vista a complexidade da causa, dentro dos limites fixados pela tabela iii.
 
 10 - Se o juiz não fixar a taxa de justiça nos termos do número anterior, considera-se a mesma fixada no dobro do seu limite mínimo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.

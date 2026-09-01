@@ -1,4 +1,4 @@
-###### Artigo 7.º — Regras especiais
+###### Artigo 7.º — Regras especiais de fixação do valor da taxa de justiça
 
 1 - A taxa de justiça nos processos especiais fixa-se nos termos da tabela i, salvo os casos expressamente referidos na tabela ii, que fazem parte integrante do presente Regulamento.
 
@@ -8,7 +8,7 @@
 
 4 - A taxa de justiça devida pelos incidentes e procedimentos cautelares, pelos procedimentos de injunção, incluindo os procedimentos europeus de injunção de pagamento, pelos procedimentos anómalos e pelas execuções é determinada de acordo com a tabela ii, que faz parte integrante do presente Regulamento.
 
-5 - Nas execuções por custas, multas ou coimas o executado é responsável pelo pagamento da taxa de justiça nos termos da tabela ii.
+5 - Nas execuções por multa penal ou coima o executado é responsável pelo pagamento da taxa de justiça nos termos da tabela ii.
 
 6 - Nos procedimentos de injunção, incluindo os procedimentos europeus de injunção de pagamento, que sigam como acção, é devido o pagamento de taxa de justiça pelo autor e pelo réu, no prazo de 10 dias a contar da data da distribuição, nos termos gerais do presente Regulamento, descontando-se, no caso do autor, o valor pago nos termos do disposto no n.º 4.
 
@@ -18,7 +18,7 @@
 
 9 - A modificação do objeto do processo, no âmbito da ação administrativa, está sujeita a tributação, nos termos do 1.1 da tabela I-B.
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2018 - Diário da República n.º 208/2018, Série I de 2018-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2018-116809383), em vigor a partir de 2018-10-30.
 

@@ -4,12 +4,16 @@
 
 2 - Os meios de transporte a utilizar são determinados, com preferência pelos transportes colectivos públicos:
 
-a) Pelo presidente do tribunal, quando se trate de magistrado ou funcionário judicial;
+a) Pelo presidente do tribunal, quando se trate de magistrado judicial;
 
-b) Nos tribunais em que não haja presidente, pelo juiz presidente da secção, quanto a magistrado e pelo secretário de justiça, quanto a funcionário judicial;
+b) [Revogada.]
 
 c) Pelo magistrado do Ministério Público coordenador, quando se trate de magistrados do Ministério Público.
+
+d) Pelo administrador judiciário, quando se trate de oficial de justiça.
 
 3 - Se os magistrados ou funcionários utilizarem, a título excepcional, veículo próprio, são compensados nos termos gerais previstos pela lei.
 
 4 - As despesas referidas no presente artigo são contabilizadas como encargos e imputadas à parte que requereu a diligência ou que dela aproveita.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.

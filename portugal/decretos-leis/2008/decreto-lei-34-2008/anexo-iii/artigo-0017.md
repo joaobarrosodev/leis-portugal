@@ -1,8 +1,8 @@
 ###### Artigo 17.º — Remunerações fixas
 
-1 - As entidades que intervenham nos processos ou que coadjuvem em quaisquer diligências, salvo os técnicos que assistam os advogados, têm direito às remunerações previstas no presente Regulamento.
+1 - As entidades que intervenham nos processos ou que coadjuvem em quaisquer diligências, salvo os técnicos que assistam os advogados, têm direito às remunerações previstas no presente regulamento, a fixar pelo magistrado titular do processo.
 
-2 - A remuneração de peritos, tradutores, intérpretes, consultores técnicos e liquidatários, administradores e entidades encarregadas da venda extrajudicial em qualquer processo é efectuada nos termos do disposto no presente artigo e na tabela iv, que faz parte integrante do presente Regulamento.
+2 - Sem prejuízo do previsto em lei especial, a remuneração de peritos, tradutores, intérpretes, consultores técnicos e liquidatários, administradores e entidades encarregadas da venda extrajudicial em qualquer processo é efetuada nos termos do disposto no presente artigo e na tabela iv, que faz parte integrante do presente regulamento.
 
 3 - Quando a taxa seja variável, a remuneração é fixada numa das seguintes modalidades, tendo em consideração o tipo de serviço, os usos do mercado e a indicação dos interessados:
 
@@ -34,7 +34,7 @@ b) Remuneração em função do número de páginas ou fracção de um parecer o
 
 15 - (Revogado;)
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 

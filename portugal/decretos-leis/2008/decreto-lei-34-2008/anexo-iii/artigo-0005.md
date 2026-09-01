@@ -2,7 +2,7 @@
 
 1 - A taxa de justiça é expressa com recurso à unidade de conta processual (UC).
 
-2 - A UC é actualizada anual e automaticamente de acordo com o indexante dos apoios sociais (IAS), devendo atender-se, para o efeito, ao valor de UC respeitante ao ano anterior.
+2 - (Revogado);
 
 3 - O valor correspondente à UC para cada processo, tal como definido no n.º 2 do artigo 1.º, fixa-se no momento em que o mesmo se inicia, independentemente do momento em que a taxa deva ser paga.
 
@@ -23,3 +23,5 @@
 > Nota: [Artigo 182.º, Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583) Mantém-se, em 2019, a suspensão da atualização automática da unidade de conta processual (UC) prevista no n.º 2 do presentre artigo, continuando em vigor o valor das custas vigente em 2018.
 
 > Nota: [Artigo 178.º, Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586) Suspende, em 2018, a atualização automática da unidade de conta processual (UC) prevista no n.º 2 do presente artigo, mantendo-se em vigor o valor das custas vigente em 2017.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.

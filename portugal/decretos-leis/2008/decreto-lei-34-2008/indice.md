@@ -92,9 +92,9 @@
 
 [Artigo 5.º — Unidade de conta](anexo-iii/artigo-0005.md)
 
-[Artigo 6.º — Regras gerais](anexo-iii/artigo-0006.md)
+[Artigo 6.º — Regras gerais de fixação do valor da taxa de justiça](anexo-iii/artigo-0006.md)
 
-[Artigo 7.º — Regras especiais](anexo-iii/artigo-0007.md)
+[Artigo 7.º — Regras especiais de fixação do valor da taxa de justiça](anexo-iii/artigo-0007.md)
 
 [Artigo 8.º — Taxa de justiça em processo penal e contra-ordenacional](anexo-iii/artigo-0008.md)
 
@@ -190,6 +190,8 @@
 
 [Anexo TABELA II — (a que se referem os n.os 1, 4, 5 e 7 do artigo 7.º do Regulamento)](anexo-tabela-ii/anexo.md)
 
-[TABELA III — (a que se referem os n.ºs 4 e 5 do artigo 8.º do Regulamento)](anexo-tabela-iii/anexo.md)
+[Anexo TABELA III — (a que se referem os n.ºs 4 e 5 do artigo 8.º do Regulamento)](anexo-tabela-iii/anexo.md)
 
 [TABELA IV — (a que se referem os n.ºs 2 e 5 do artigo 17.º do Regulamento)](tabela-iv/anexo.md)
+
+[TABELA V — (a que se refere o n.º 4 do artigo 9.º)](tabela-v/anexo.md)
