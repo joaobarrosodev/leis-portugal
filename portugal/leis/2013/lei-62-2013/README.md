@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-07-25 | Lei n.º 57/2025 |
 | 2026-03-29 | Decreto-Lei n.º 25/2026 |
 | 2026-04-20 | Lei n.º 12-A/2026 |
+| 2026-09-01 | Lei n.º 37/2026 |
