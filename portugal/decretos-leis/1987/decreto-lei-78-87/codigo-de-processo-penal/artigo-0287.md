@@ -6,7 +6,7 @@ a) Pelo arguido, relativamente a factos pelos quais o Ministério Público ou o 
 
 b) Pelo assistente, se o procedimento não depender de acusação particular, relativamente a factos pelos quais o Ministério Público não tiver deduzido acusação.
 
-2 - O requerimento não está sujeito a formalidades especiais, mas deve conter, em súmula, as razões de facto e de direito de discordância relativamente à acusação ou não acusação, bem como, sempre que disso for caso, a indicação dos atos de instrução que o requerente pretende que o juiz leve a cabo, dos meios de prova que não tenham sido considerados no inquérito e dos factos que, através de uns e de outros, se espera provar, sendo ainda aplicável ao requerimento do assistente o disposto nas alíneas b) e d) do n.º 3 do artigo 283.º, não podendo ser indicadas mais de 20 testemunhas.
+2 - O requerimento é deduzido por artigos e deve conter, em súmula, as razões de facto e de direito de discordância relativamente à acusação ou não acusação, bem como, sempre que disso for caso, a indicação dos atos de instrução que o requerente pretende que o juiz leve a cabo, dos meios de prova que não tenham sido considerados no inquérito e dos factos que, através de uns e de outros, se espera provar, sendo ainda aplicável ao requerimento do assistente o disposto nas alíneas b) e d) do n.º 3 do artigo 283.º, não podendo ser indicadas mais de 20 testemunhas.
 
 3 - O requerimento só pode ser rejeitado por extemporâneo, por incompetência do juiz ou por inadmissibilidade legal da instrução.
 
@@ -15,6 +15,8 @@ b) Pelo assistente, se o procedimento não depender de acusação particular, re
 5 - O despacho de abertura de instrução é notificado ao Ministério Público, ao assistente, ao arguido e ao seu defensor.
 
 6 - É aplicável o disposto no n.º 14 do artigo 113.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

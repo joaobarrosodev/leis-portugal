@@ -14,4 +14,6 @@ e) Tomar todas as medidas preventivas, disciplinares e coactivas, legalmente adm
 
 f) Garantir o contraditório e impedir a formulação de perguntas legalmente inadmissíveis;
 
-g) Dirigir e moderar a discussão, proibindo, em especial, todos os expedientes manifestamente impertinentes ou dilatórios.
+g) Dirigir e moderar a discussão, proibindo, em especial, todos os expedientes manifestamente impertinentes ou dilatórios, e determinar, por despacho irrecorrível, que requerimentos devem ser apresentados por escrito por respeitarem a questões sem relevo para a prossecução imediata da audiência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.

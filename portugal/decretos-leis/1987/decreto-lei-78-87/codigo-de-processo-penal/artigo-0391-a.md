@@ -1,8 +1,8 @@
-###### Artigo 391.º-A — Quando tem lugar
+###### Artigo 391-A — Quando tem lugar
 
-1 - Em caso de crime punível com pena de multa ou com pena de prisão não superior a 5 anos, havendo provas simples e evidentes de que resultem indícios suficientes de se ter verificado o crime e de quem foi o seu agente, o Ministério Público, em face do auto de notícia ou após realizar inquérito sumário, deduz acusação para julgamento em processo abreviado.
+1 - Havendo provas simples e evidentes de que resultem indícios suficientes de se ter verificado o crime e de quem foi o seu agente, o Ministério Público, em face do auto de notícia ou após realizar inquérito sumário, deduz acusação para julgamento em processo abreviado.
 
-2 - São ainda julgados em processo abreviado, nos termos do número anterior, os crimes puníveis com pena de prisão de limite máximo superior a 5 anos, mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, entender que não deve ser aplicada, em concreto, pena de prisão superior a 5 anos.
+2 - [Revogado.]
 
 3 - Para efeitos do disposto no n.º 1, considera-se que há provas simples e evidentes quando:
 
@@ -13,6 +13,8 @@ b) A prova for essencialmente documental e possa ser recolhida no prazo previsto
 c) A prova assentar em testemunhas presenciais com versão uniforme dos factos.
 
 4 - O disposto nos números anteriores é correspondentemente aplicável no processo contra pessoa coletiva ou entidade equiparada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

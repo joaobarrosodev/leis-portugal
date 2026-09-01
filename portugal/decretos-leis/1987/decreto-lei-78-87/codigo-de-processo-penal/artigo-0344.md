@@ -12,15 +12,17 @@ c) Redução do imposto de justiça em metade.
 
 3 - Exceptuam-se do disposto no número anterior os casos em que:
 
-a) Houver co-arguidos e não se verificar a confissão integral, sem reservas e coerente de todos eles;
+a) Houver co-arguidos e não se verificar a confissão integral, sem reservas e coerente de todos eles; ou
 
 b) O tribunal, em sua convicção, suspeitar do carácter livre da confissão, nomeadamente por dúvidas sobre a imputabilidade plena do arguido ou da veracidade dos factos confessados; ou
 
-c) O crime for punível com pena de prisão superior a cinco anos.
+c) [Revogada.]
 
 4 - Verificando-se a confissão integral e sem reservas nos casos do número anterior ou a confissão parcial ou com reservas, o tribunal decide, em sua livre convicção, se deve ter lugar e em que medida, quanto aos factos confessados, a produção da prova.
 
 5 - O disposto nos números anteriores é correspondentemente aplicável no processo contra pessoa coletiva ou entidade equiparada, podendo o seu representante fazer uma confissão dos factos que são imputados à representada, contanto que a confissão caiba nos seus poderes de representação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

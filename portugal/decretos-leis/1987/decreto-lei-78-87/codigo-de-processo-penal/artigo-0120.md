@@ -18,8 +18,12 @@ a) Tratando-se de nulidade de acto a que o interessado assista, antes que o acto
 
 b) Tratando-se da nulidade referida na alínea b) do número anterior, até cinco dias após a notificação do despacho que designar dia para a audiência;
 
-c) Tratando-se de nulidade respeitante ao inquérito ou à instrução, até ao encerramento do debate instrutório ou, não havendo lugar a instrução, até cinco dias após a notificação do despacho que tiver encerrado o inquérito;
+c) Tratando-se de nulidade respeitante ao inquérito, no requerimento de abertura de instrução ou, não havendo lugar a instrução, até ao termo do prazo para ser requerida;
 
-d) Logo no início da audiência nas formas de processo especiais.
+d) Tratando-se de nulidade respeitante à instrução, até ao encerramento do debate instrutório;
+
+e) Logo no início da audiência nas formas de processo especiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

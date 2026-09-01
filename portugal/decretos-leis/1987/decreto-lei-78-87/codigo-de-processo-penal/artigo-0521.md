@@ -1,8 +1,10 @@
-###### Artigo 521.º — Regras especiais
+###### Artigo 521 — Regras especiais
 
 1 - À prática de quaisquer actos em processo penal é aplicável o disposto no Código de Processo Civil quanto à condenação no pagamento de taxa sancionatória excepcional.
 
-2 - Quando se trate de actos praticados por pessoa que não for sujeito processual penal e estejam em causa condutas que entorpeçam o andamento do processo ou impliquem a disposição substancial de tempo e meios, pode o juiz condenar o visado ao pagamento de uma taxa fixada entre 1 UC e 3 UC.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2009-04-20
 

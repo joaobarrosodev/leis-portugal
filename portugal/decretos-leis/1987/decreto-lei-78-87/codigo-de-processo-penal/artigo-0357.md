@@ -8,7 +8,9 @@ b) Quando tenham sido feitas perante autoridade judiciária com assistência de 
 
 2 - As declarações anteriormente prestadas pelo arguido reproduzidas ou lidas em audiência não valem como confissão nos termos e para os efeitos do artigo 344.º
 
-3 - É correspondentemente aplicável o disposto nos n.os 7 a 9 do artigo anterior.
+3 - É correspondentemente aplicável o disposto nos n.os 8 a 10 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2026 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2026-1152409207), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
