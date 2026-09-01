@@ -1,0 +1,9 @@
+###### Artigo 8.º — Mediadores de seguros ligados
+
+1 - Sem prejuízo do disposto no número seguinte, as pessoas singulares ou coletivas inscritas na categoria de mediador de seguros ligado, ao abrigo das subalíneas i) ou ii) da alínea a) do artigo 8.º do Decreto-Lei n.º 144/2006, de 31 de julho, à data da produção de efeitos da presente lei, consideram-se automaticamente registadas, respetivamente, na categoria de agente de seguros e na categoria de mediador de seguros a título acessório.
+
+2 - As instituições de crédito e as empresas de investimento definidas nos pontos 1 e 2 do n.º 1 do artigo 4.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, inscritas na categoria de mediador de seguros ligado, ao abrigo das subalíneas i) ou ii) da alínea a) do artigo 8.º do Decreto-Lei n.º 144/2006, de 31 de julho, à data da produção de efeitos da presente lei, consideram-se automaticamente registadas na categoria de agente de seguros.
+
+3 - Os mediadores de seguros e os mediadores de seguros a título acessório referidos nos n.os 1 e 2 devem assegurar o cumprimento do disposto, respetivamente, nas alíneas b) e c) do n.º 1 do artigo 16.º e nas alíneas b) e c) do n.º 1 do artigo 20.º do regime jurídico da distribuição de seguros e de resseguros, aprovado em anexo à presente lei, no prazo de 120 dias após a data da produção de efeitos do mesmo.
+
+4 - Caso os mediadores de seguros e os mediadores de seguros a título acessório pretendam registar-se em categoria de mediador de seguros ou em categoria de distribuidor de seguros distinta das previstas nos n.os 1 e 2, devem solicitar o respetivo registo nos termos do regime jurídico da distribuição de seguros e de resseguros, aprovado em anexo à presente lei, no prazo de 120 dias após a data da produção de efeitos do mesmo.

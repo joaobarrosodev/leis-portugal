@@ -1,0 +1,3 @@
+###### Artigo 117.º — Direito subsidiário
+
+Às infrações previstas no presente capítulo é subsidiariamente aplicável, em tudo que não contrarie as disposições dele constantes, o regime geral dos ilícitos de mera ordenação social.
