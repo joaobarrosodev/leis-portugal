@@ -14,6 +14,8 @@
 
 [Artigo 4.º — Competência](artigo-0004.md)
 
+[Artigo 4.º-A — Ações imediatas](artigo-0004-a.md)
+
 [Artigo 5.º — Composição e coordenação](artigo-0005.md)
 
 [Artigo 6.º — Funcionamento](artigo-0006.md)
@@ -23,6 +25,8 @@
 [Artigo 8.º — Acesso à informação](artigo-0008.md)
 
 [Artigo 9.º — Cooperação](artigo-0009.md)
+
+[Artigo 9.º-A — Intercâmbio de informações](artigo-0009-a.md)
 
 ### Capítulo III — Administração de bens
 
@@ -54,7 +58,7 @@
 
 > Aditado pelo/a Artigo 8.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
-[Artigo 18.º-A — Plataforma informática](18-a.md)
+[18.º-A — Plataforma informática](18-a.md)
 
 ### Capítulo V — Intercâmbio de dados e informações e protecção de dados
 

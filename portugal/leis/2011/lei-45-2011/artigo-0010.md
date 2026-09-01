@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Administração de bens
 
-1 - A administração dos bens apreendidos, recuperados ou declarados perdidos a favor do Estado, no âmbito de processos nacionais ou de atos de cooperação judiciária internacional, é assegurada por um gabinete do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P. (IGFEJ, I. P.), designado Gabinete de Administração de Bens (GAB).
+1 - A administração dos bens apreendidos, arrestados, recuperados ou declarados perdidos a favor do Estado, no âmbito de processos nacionais ou de atos de cooperação judiciária internacional, é assegurada por um gabinete do Instituto de Gestão Financeira e Equipamentos da Justiça, IP (IGFEJ, IP), designado Gabinete de Administração de Bens (GAB).
 
 2 - Compete ao conselho diretivo do IGFEJ, I. P., a prática de todos os atos de administração e gestão do GAB, assim como a definição das suas normas de funcionamento e a regulamentação dos procedimentos instituídos no presente capítulo.
 
@@ -8,7 +8,7 @@
 
 a) Proteger, conservar e gerir os bens recuperados ou à guarda do Estado;
 
-b) Determinar a venda;
+b) Determinar a venda, ou realizá-la a solicitação da pessoa afetada, quando a autoridade judiciária tenha informado que o bem não é um meio de prova relevante;
 
 c) Determinar a afetação a finalidade pública ou socialmente útil conexa com a administração da justiça, conquanto os bens a afetar se revelem de interesse para a entidade beneficiária e sejam adequados ao exercício e prossecução das suas competências legais ou estatutárias;
 
@@ -23,5 +23,7 @@ f) Exercer as demais competências que lhe sejam legalmente atribuídas.
 5 - O GAB procede ao exame, à descrição e ao registo da avaliação do bem para efeitos de fixação do valor de eventual indemnização.
 
 6 - O GAB fornece ao GRA dados estatísticos para os efeitos do n.º 2 do artigo 3.º
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 37/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/lei/37-2026-1152696582), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
