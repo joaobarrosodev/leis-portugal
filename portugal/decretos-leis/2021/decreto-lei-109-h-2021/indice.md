@@ -416,6 +416,8 @@
 
 [Artigo 133.º — Cooperação no âmbito do Sistema Europeu de Supervisão Financeira](anexo-i/artigo-0133.md)
 
+[Artigo 133.º-A — Acessibilidade da informação no ponto de acesso único europeu](anexo-i/artigo-0133-a.md)
+
 [Artigo 134.º — Cooperação com autoridades competentes de diferentes Estados-Membros](anexo-i/artigo-0134.md)
 
 [Artigo 135.º — Supervisão presencial das sucursais estabelecidas em Portugal por empresas de investimento com sede noutro Estado-Membro](anexo-i/artigo-0135.md)
