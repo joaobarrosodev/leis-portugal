@@ -44,6 +44,8 @@
 
 [Artigo 16.º — Mecanismos de controlo interno](artigo-0016.md)
 
+[Artigo 16.º-A — Acessibilidade da informação no ponto de acesso único europeu](artigo-0016-a.md)
+
 #### Secção III — Coordenador
 
 [Artigo 17.º — Nomeação do coordenador](artigo-0017.md)
