@@ -118,6 +118,8 @@
 
 [Artigo 30.º — Disponibilização de informação](anexo/artigo-0030.md)
 
+[Artigo 30.º-A — Acessibilidade da informação no ponto de acesso único europeu](anexo/artigo-0030-a.md)
+
 #### Secção V — Informação à Comissão do Mercado de Valores Mobiliários
 
 [Artigo 31.º — Deveres de informação](anexo/artigo-0031.md)
