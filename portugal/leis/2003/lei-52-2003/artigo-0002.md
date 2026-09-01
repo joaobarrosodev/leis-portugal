@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Conceito de grupo terrorista e de infração terrorista
 
-1 - Considera-se grupo terrorista a associação de duas ou mais pessoas que, independentemente de ter ou não funções formalmente definidas para os seus membros, continuidade na sua composição ou estrutura elaborada, se mantém ao longo do tempo e atua de forma concertada com o objetivo de cometer infrações terroristas.
+1 - Considera-se grupo terrorista a associação de duas ou mais pessoas que, independentemente de ter ou não funções formalmente definidas para os seus membros, continuidade na sua composição ou estrutura elaborada, se mantém ao longo do tempo e atua de forma concertada com o objetivo de cometer infrações terroristas, bem como os grupos e entidades enumerados no anexo da Posição Comum do Conselho de 27 de dezembro de 2001, relativa à aplicação de medidas específicas de combate ao terrorismo (2001/931/PESC).
 
 2 - Não se considera grupo terrorista a associação constituída fortuitamente para a prática imediata de uma infração.
 
@@ -41,6 +41,8 @@ e) Crimes que impliquem o emprego de energia nuclear, armas de fogo, armas e sub
 f) Crime de ameaça com prática de crime, previsto no artigo 305.º do Código Penal.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 33/2026 - Diário da República n.º 139/2026, Série I de 2026-07-21](https://diariodarepublica.pt/dr/detalhe/lei/33-2026-1149748262), em vigor a partir de 2026-09-01.
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
