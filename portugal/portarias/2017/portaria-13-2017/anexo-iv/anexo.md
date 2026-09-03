@@ -1,31 +1,56 @@
-## Anexo IV — Zona de proteção alargada
+## Anexo IV — Planta de localização das zonas de proteção
 
-(a que se referem o n.º 1 e n.º 2 do artigo 4.º)
+(a que se refere o artigo 5.º)
 
-(ver documento original)
+Extrato da Carta Militar de Portugal - 1:25000 (IGeoE)
 
-Pólo de captação de Picotos/Pinhal de Leiria
+Polo de captação de Picotos/Pinhal de Leiria
 
-Furos HO3, HO4 e HO1
+Furo HO1, Furo HO3 e Furo HO4
 
-(ver documento original)
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813679.png) |
+| --- |
 
-Pólo de captação da Marinha Grande
+Polo de captação da Marinha Grande
 
-Furos AC4, HO6 e SL6
+Furo AC4, Furo HO6 e Furo SL6
 
-(ver documento original)
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813680.png)
 
-Furos JK2 e Estádio
+Furo JK2 e furo Estádio
 
-(ver documento original)
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813681.png)
 
-Furo RA1
+Furo SL2
 
-(ver documento original)
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813682.png)
+
+Furo SL3
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813683.png)
 
 Furo SL4
 
-(ver documento original)
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813684.png)
 
-Nota. . As coordenadas das captações e dos vértices encontram-se no sistema de coordenadas EPSG 3763 (PT - TM06/ETRS89, origem no ponto central).
+Furo SL7
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813685.png)
+
+Polo de captação de Vieira
+
+Furo AC1, Furo RA2, Furo SO1 e Furo AC3
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813686.png)
+
+Furo SL5
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813687.png)
+
+Polo de captação da Moita
+
+Furo SL1
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1165236032/1165813688.png)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 401/2026/1 - Diário da República n.º 170/2026, Série I de 2026-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/401-2026-1165236032), em vigor a partir de 2026-09-03.

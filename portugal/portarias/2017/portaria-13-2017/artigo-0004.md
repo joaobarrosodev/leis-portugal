@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Zona de proteção alargada
 
-1 - A zona de proteção alargada respeitante aos perímetros de proteção das captações furo SL2 e furo SL3 do Pólo de captação da Marinha Grande; das captações furo AC1, furo RA2, furo SO1, furo AC3 e furo SL5 do Pólo de captação de Vieira e da captação furo SL1 do Pólo de captação da Moita, corresponde à área da superfície do terreno definida pelo circulo com centro na captação e com o raio indicado no quadro constante do anexo IV da presente portaria, da qual faz parte integrante.
+1 - A zona de proteção alargada respeitante aos perímetros de proteção das captações furo SL2 e furo SL3 do polo de captação da Marinha Grande, das captações furo AC1, furo RA2, furo SO1, furo AC3 e furo SL5 do polo de captação de Vieira e da captação furo SL1 do polo de captação da Moita, corresponde à área da superfície do terreno definida pelo círculo com origem no ponto cujas coordenadas constam no quadro constante do anexo iii da presente portaria, da qual faz parte integrante, e com o raio indicado no mesmo quadro.
 
-2 - A zona de proteção alargada respeitante aos perímetros de proteção das captações furo HO3, furo HO4 e furo HO1 do Pólo de captação de Picotos/Pinhal de Leiria e das captações furo AC4, furo HO6, furo JK2, furo SL6, furo RA1, furo SL4 e furo Estádio do Pólo de captação da Marinha Grande corresponde à área da superfície do terreno exterior à zona de proteção intermédia e delimitada através do polígono que resulta da união dos vértices indicados nos quadros constantes no anexo IV à presente portaria, da qual faz parte integrante.
+2 - A zona de proteção alargada respeitante aos perímetros de proteção das captações designadas por furo AC4, furo HO6, furo JK2, furo SL6, furo SL7, furo SL4 e furo Estádio do polo de captação da Marinha Grande e das captações designadas por furo HO1, furo HO3 e furo HO4 do polo de captação de Picotos/Pinhal de Leiria, corresponde à área da superfície do terreno exterior à zona de proteção intermédia e delimitada através do polígono que resulta da união dos vértices indicados nos quadros constantes do anexo iii à presente portaria, da qual faz parte integrante.
 
 3 - Na zona de proteção alargada referida nos números anteriores são interditas, nos termos dos n.os 4 e 5 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de setembro, as seguintes atividades e instalações:
 
@@ -43,3 +43,5 @@ ii) sejam implementados sistemas de controlo e deteção de fugas, no caso de de
 j) Depósitos de sucata, devendo nos depósitos existentes à data de entrada em vigor da presente portaria ser assegurada a impermeabilização do solo e a recolha ou tratamento das águas de escorrência nas zonas de armazenamento;
 
 k) Realização de novas sondagens para pesquisa e captação de água subterrânea, ficando a sua execução sujeita à obtenção de título, nos termos do Decreto-Lei n.º 226-A/2007, de 31 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 401/2026/1 - Diário da República n.º 170/2026, Série I de 2026-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/401-2026-1165236032), em vigor a partir de 2026-09-03.
