@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-06-16 | Decisão de Execução (UE) 2026/1279 da Comissão, de 12 de junho de 2026 |
+| 2026-09-04 | DECISÃO DE EXECUÇÃO (UE) 2026/1971 |
