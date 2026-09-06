@@ -14,9 +14,15 @@
 
 [Artigo 4.º — Contrato de transporte](artigo-0004.md)
 
+[Artigo 4.º-A — Entidades competentes](artigo-0004-a.md)
+
+[Artigo 4.º-B — Viagens multimodais](artigo-0004-b.md)
+
 [Artigo 5.º — Obrigações do operador](artigo-0005.md)
 
-[Artigo 6.º — Transporte de pessoas com mobilidade condicionada](artigo-0006.md)
+[Artigo 6.º — Transporte de pessoas com mobilidade reduzida](artigo-0006.md)
+
+[Artigo 6.º-A — Obrigações do gestor de terminal](artigo-0006-a.md)
 
 [Artigo 7.º — Deveres e obrigações dos passageiros](artigo-0007.md)
 
@@ -40,13 +46,13 @@
 
 [Artigo 17.º — Reembolso do título de transporte](artigo-0017.md)
 
-[Artigo 18.º — Indemnização do preço do bilhete](artigo-0018.md)
+[Artigo 18.º — Indemnização do preço do bilhete e das assinaturas, passes ou títulos de transporte sazonais](artigo-0018.md)
 
 [Artigo 19.º — Documentação do atraso ou supressão de serviços](artigo-0019.md)
 
 ### Capítulo III — Preços e títulos de transporte
 
-[Artigo 20.º — Princípios gerais de fixação de preços](artigo-0020.md)
+[Artigo 20.º — Princípios gerais de fixação de tarifas](artigo-0020.md)
 
 [Artigo 21.º — Divulgação de preços](artigo-0021.md)
 
@@ -66,7 +72,7 @@
 
 [Artigo 27.º — Contraordenações](artigo-0027.md)
 
-[Artigo 28.º — Instrução do processo e aplicação das coimas](artigo-0028.md)
+[Artigo 28.º — Processamento das contraordenações](artigo-0028.md)
 
 [Artigo 29.º — Produto das coimas](artigo-0029.md)
 
@@ -75,6 +81,8 @@
 [Artigo 30.º — Aditamento ao Decreto-Lei n.º 170-A/2014, de 7 de novembro](artigo-0030.md)
 
 [Artigo 31.º — Transportes regulares especializados e ocasionais](artigo-0031.md)
+
+[Artigo 31.º-A — Aplicação a outros operadores](artigo-0031-a.md)
 
 [Artigo 32.º — Isenções ao regulamento](artigo-0032.md)
 

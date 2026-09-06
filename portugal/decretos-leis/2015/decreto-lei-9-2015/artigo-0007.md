@@ -8,7 +8,7 @@ a) Viajar sem título de transporte válido;
 
 b) Entrar ou sair do veículo quando este esteja em movimento, fora das paragens, ou depois do sinal sonoro que anuncia o fecho das portas;
 
-c) Ocupar lugar reservado a pessoas com mobilidade condicionada, grávidas e pessoas com crianças de colo, exceto se os mesmos não forem manifestamente necessários para o efeito;
+c) Ocupar lugar reservado a pessoas com deficiência ou com mobilidade reduzida, grávidas e pessoas com crianças de colo, exceto se os mesmos não forem manifestamente necessários para o efeito atendendo à lotação e à ocupação do veículo em cada momento;
 
 d) Projetar para o exterior do veículo quaisquer objetos;
 
@@ -49,5 +49,7 @@ q) Entrar nos veículos quando a lotação estiver esgotada.
 a) Se encontram em visível estado de embriaguez ou sob a influência de substâncias psicotrópicas, de modo a que possam incomodar ou prejudicar os outros passageiros;
 
 b) Transportem armas que não estejam devidamente acondicionadas, ou objetos perigosos, salvo se forem agentes da autoridade.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 173/2026 - Diário da República n.º 169/2026, Série I de 2026-09-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2026-1164281329), em vigor a partir de 2026-09-06, com efeitos a partir de 2026-12-01.
 
 > Rectificado pelo/a [Declaração de Retificação n.º 3-A/2015 - Diário da República n.º 11/2015, 1º Suplemento, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-a-2015-66248783), em vigor a partir de 2015-01-16

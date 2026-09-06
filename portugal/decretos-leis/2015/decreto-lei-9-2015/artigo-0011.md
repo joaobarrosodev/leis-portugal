@@ -8,8 +8,10 @@
 
 4 - Cada passageiro não pode transportar mais de um contentor com animais de companhia, nas condições referidas no número anterior.
 
-5 - Os cães de assistência acompanhantes de pessoas com mobilidade condicionada são transportados nos veículos, gratuitamente e não açaimados, nos termos do Decreto-Lei n.º 74/2007, de 27 de março.
+5 - Os cães de assistência acompanhantes de pessoas com deficiência ou com mobilidade reduzida são transportados nos veículos, gratuitamente e não açaimados, nos termos do Decreto-Lei n.º 74/2007, de 27 de março.
 
 6 - É proibido o transporte de animais perigosos e potencialmente perigosos, nos termos previstos no Decreto-Lei n.º 315/2009, de 29 de outubro, alterado pela Lei n.º 46/2013, de 4 de julho.
 
 7 - Sem prejuízo do disposto no presente decreto-lei, as condições gerais do transporte podem definir a quantidade de bagagens de mão e objetos portáteis admitidos gratuitamente, em função do tipo de serviço.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 173/2026 - Diário da República n.º 169/2026, Série I de 2026-09-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2026-1164281329), em vigor a partir de 2026-09-06, com efeitos a partir de 2026-12-01.
