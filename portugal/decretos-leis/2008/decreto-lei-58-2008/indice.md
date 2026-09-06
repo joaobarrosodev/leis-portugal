@@ -10,17 +10,23 @@
 
 ### Capítulo II — Disposições relativas ao contrato de transporte
 
-[Artigo 3.º — Contrato de transporte](artigo-0003.md)
+[Artigo 3 — Contrato de transporte](artigo-0003.md)
 
-[Artigo 3.º-A — Entidades competentes](3-a.md)
+[3.º-A — Entidades competentes](3-a.md)
+
+[Artigo 3.º-B — Normas de qualidade do serviço](artigo-0003-b.md)
 
 [Artigo 4.º — Obrigações do operador, do gestor da infraestrutura ou do gestor de estação](artigo-0004.md)
 
-[Artigo 5.º — Transporte de passageiros com mobilidade condicionada](artigo-0005.md)
+[Artigo 5.º — Transporte de passageiros com deficiência ou com mobilidade reduzida](artigo-0005.md)
 
 [Artigo 6.º — Deveres e obrigações dos passageiros](artigo-0006.md)
 
 [Artigo 7.º — Título de transporte](artigo-0007.md)
+
+[Artigo 7.º-A — Títulos de transporte e bilhetes únicos](artigo-0007-a.md)
+
+[Artigo 7.º-B — Condições e tarifas não discriminatórias do contrato de transporte](artigo-0007-b.md)
 
 [Artigo 8.º — Passageiros com direito a transporte sem custo para o utilizador](artigo-0008.md)
 
@@ -38,9 +44,9 @@
 
 [Artigo 15.º — Supressão temporária de serviços](artigo-0015.md)
 
-[Artigo 16.º — Reembolso do título de transporte](artigo-0016.md)
+[Artigo 16 — Reembolso e reencaminhamento](artigo-0016.md)
 
-[Artigo 16.º-A — Indemnização do preço do bilhete](artigo-0016-a.md)
+[Artigo 16-A — Indemnização do preço do bilhete](artigo-0016-a.md)
 
 [Artigo 17.º — Documentação do atraso ou supressão de serviços](artigo-0017.md)
 
@@ -82,9 +88,17 @@
 
 [Artigo 32.º — Deveres de informação](artigo-0032.md)
 
+[Artigo 32.º-A — Informações sobre as viagens](artigo-0032-a.md)
+
+[Artigo 32.º-B — Acesso às informações sobre o tráfego e as viagens](artigo-0032-b.md)
+
 [Artigo 33.º — Dever de cooperação](artigo-0033.md)
 
-[Artigo 34.º — Supervisão e fiscalização](artigo-0034.md)
+[Artigo 34.º — Fiscalização](artigo-0034.md)
+
+[Artigo 34.º-A — Reclamações](artigo-0034-a.md)
+
+[Artigo 34.º-B — Apresentação e tratamento de reclamações](artigo-0034-b.md)
 
 ### Capítulo VII — Regime sancionatório
 

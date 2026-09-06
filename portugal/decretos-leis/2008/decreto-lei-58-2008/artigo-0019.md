@@ -8,6 +8,8 @@ b) O custo de exploração por passageiro/quilómetro;
 
 c) Os custos de natureza administrativa.
 
-2 - O preço pode, ainda, reflectir factores de qualidade, segurança e conforto, bem como o tempo de percurso.
+2 - O preço pode, ainda, refletir fatores de qualidade, segurança, conforto, tempo de percurso, antecedência na aquisição ou procura.
 
-3 - O operador pode praticar descontos sobre o preço, nomeadamente em função do número de viagens ou de negócios jurídicos que celebre com passageiros.
+3 - O operador pode fixar preços variáveis ou dinâmicos, bem como descontos comerciais ou promocionais, em função, entre outros, dos fatores referidos no número anterior, nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2026 - Diário da República n.º 169/2026, Série I de 2026-09-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2026-1164281329), em vigor a partir de 2026-09-06, com efeitos a partir de 2026-10-01.
