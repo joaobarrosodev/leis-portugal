@@ -12,21 +12,23 @@
 
 [Artigo 3.º — Regulamentos municipais](artigo-0003.md)
 
-### Capítulo II — Controlo prévio
+### Capítulo II — Licenciamento e comunicação prévia de operações urbanísticas
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
 
 #### Secção I — Âmbito e competência
 
-[Artigo 4.º — Licença e comunicação prévia](artigo-0004.md)
+[Artigo 4.º — Licença, comunicação prévia e comunicação prévia com prazo](artigo-0004.md)
 
-[Artigo 4.º-A — Modelos de licença, de resposta à comunicação prévia e de atos](artigo-0004-a.md)
+[Artigo 4.º-A — Títulos urbanísticos](artigo-0004-a.md)
 
 [Artigo 5.º — Competência](artigo-0005.md)
 
-[Artigo 6.º — Isenção de controlo prévio](artigo-0006.md)
+[Artigo 6.º — Isenção de licença e comunicação prévia](artigo-0006.md)
 
 [Artigo 6.º-A — Obras de escassa relevância urbanística](artigo-0006-a.md)
 
-[Artigo 7.º — Operações urbanísticas promovidas pela Administração Pública](artigo-0007.md)
+[Artigo 7.º — Operações urbanísticas promovidas pela Administração Pública ou para fins de interesse público](artigo-0007.md)
 
 #### Secção II — Formas de procedimento
 
@@ -34,7 +36,7 @@
 
 [Artigo 8.º — Procedimento](artigo-0008.md)
 
-[Artigo 8.º-A — Plataforma Eletrónica dos Procedimentos Urbanísticos](artigo-0008-a.md)
+[Artigo 8.º-A — Plataforma Eletrónica de Licenciamentos Urbanísticos](artigo-0008-a.md)
 
 [Artigo 8.º-B — Realização de passos e formalidades procedimentais em simultâneo](artigo-0008-b.md)
 
@@ -52,7 +54,7 @@
 
 [Artigo 13.º-A — Parecer, aprovação ou autorização em razão da localização](artigo-0013-a.md)
 
-[Artigo 13.º-B — Consultas prévias](artigo-0013-b.md)
+[Artigo 13.º-B — Parecer, aprovação ou autorização que não respeite a aspetos relacionados com a localização](artigo-0013-b.md)
 
 [Artigo 13.º-C — Audiência prévia dos interessados](artigo-0013-c.md)
 
@@ -60,7 +62,7 @@
 
 [Artigo 14.º — Pedido de informação prévia](artigo-0014.md)
 
-[Artigo 15.º — Consultas no âmbito do procedimento de informação prévia](artigo-0015.md)
+[Artigo 15.º — Consultas e apreciação no âmbito do procedimento de informação prévia](artigo-0015.md)
 
 [Artigo 16.º — Deliberação](artigo-0016.md)
 
@@ -81,6 +83,8 @@
 [Artigo 23.º — Deliberação final, prazos e deferimento tácito](artigo-0023.md)
 
 [Artigo 24.º — Indeferimento do pedido de licenciamento](artigo-0024.md)
+
+[Artigo 24.º-A — Audiência prévia dos interessados](artigo-0024-a.md)
 
 [Artigo 25.º — Reapreciação do pedido](artigo-0025.md)
 
@@ -166,7 +170,7 @@
 
 [Artigo 55.º — Contrato de urbanização](artigo-0055.md)
 
-[Artigo 56.º — Execução por fases](artigo-0056.md)
+[Artigo 56.º — Execução por fases das obras de urbanização](artigo-0056.md)
 
 ##### Subsecção III — Obras de edificação
 
@@ -174,7 +178,7 @@
 
 [Artigo 58.º — Prazo de execução](artigo-0058.md)
 
-[Artigo 59.º — Execução por fases](artigo-0059.md)
+[Artigo 59.º — Execução por fases das obras de edificação](artigo-0059.md)
 
 [Artigo 60.º — Edificações existentes](artigo-0060.md)
 
@@ -184,13 +188,13 @@
 
 [Artigo 62.º — Âmbito](artigo-0062.md)
 
-[Artigo 62.º-A — Utilização após operação urbanística sujeita a controlo prévio](artigo-0062-a.md)
+[Artigo 62.º-A — Utilização ou alteração de uso de edifício ou fração sujeita a comunicação prévia](artigo-0062-a.md)
 
-[Artigo 62.º-B — Alteração à utilização de edifícios sem operação urbanística prévia](artigo-0062-b.md)
+[Artigo 62.º-B — Utilização ou alteração de uso de edifício ou fração sujeita a comunicação prévia com prazo](artigo-0062-b.md)
 
 [Artigo 62.º-C — Utilização de edifícios isentos de controlo prévio urbanístico](artigo-0062-c.md)
 
-[Artigo 63.º — Instrução da comunicação prévia com prazo para utilização sem operação urbanística prévia](artigo-0063.md)
+[Artigo 63.º — Instrução da comunicação prévia com prazo para a utilização ou alteração de uso](artigo-0063.md)
 
 [Artigo 64.º — Tramitação e efeitos da comunicação prévia com prazo](artigo-0064.md)
 
@@ -198,7 +202,11 @@
 
 [Artigo 66.º — Propriedade horizontal](artigo-0066.md)
 
-#### Secção IV — Validade e eficácia dos atos de licenciamento e autorização de utilização e efeitos da comunicação prévia
+#### Secção IV — Validade e eficácia dos atos
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
@@ -212,7 +220,11 @@
 
 [Artigo 70.º — Responsabilidade civil da Administração](artigo-0070.md)
 
-##### Subsecção II — Caducidade e revogação da licença e autorização de utilização e cessação de efeitos da comunicação prévia
+##### Subsecção II — Caducidade e cessação de efeitos
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
@@ -266,7 +278,7 @@
 
 [Artigo 88.º — Obras inacabadas](artigo-0088.md)
 
-[Artigo 88.º-A — Dever de utilização](artigo-0088-a.md)
+[Artigo 88.º-A — Condições de segurança e salubridade das edificações](artigo-0088-a.md)
 
 #### Secção IV — Utilização e conservação do edificado
 
@@ -276,7 +288,7 @@
 
 [Artigo 90.º — Vistoria prévia](artigo-0090.md)
 
-[Artigo 90.º-A — Obras determinadas pela câmara municipal](artigo-0090-a.md)
+[Artigo 90.º-A — Execução das obras determinadas pela câmara municipal](artigo-0090-a.md)
 
 [Artigo 91.º — Obras coercivas](artigo-0091.md)
 
@@ -301,6 +313,8 @@
 [Artigo 98.º — Contra-ordenações](artigo-0098.md)
 
 [Artigo 99.º — Sanções acessórias](artigo-0099.md)
+
+[Artigo 99.º-A — Regime das contraordenações urbanísticas](artigo-0099-a.md)
 
 [Artigo 100.º — Responsabilidade criminal](artigo-0100.md)
 
@@ -350,17 +364,17 @@
 
 [Artigo 114.º — Impugnação administrativa](artigo-0114.md)
 
-[Artigo 115.º — Acção administrativa especial](artigo-0115.md)
+[Artigo 115.º — Ação administrativa](artigo-0115.md)
 
 ### Capítulo V — Taxas inerentes às operações urbanísticas
 
-[Artigo 116.º — Taxa pela realização, manutenção e reforço de infra-estruturas urbanísticas](artigo-0116.md)
+[Artigo 116.º — Taxas urbanísticas](artigo-0116.md)
 
 [Artigo 117.º — Liquidação das taxas](artigo-0117.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
-[Artigo 118.º — Conflitos decorrentes da aplicação dos regulamentos municipais](artigo-0118.md)
+[Artigo 118.º — Resolução alternativa de litígios](artigo-0118.md)
 
 [Artigo 119.º — Relação dos instrumentos de gestão territorial, das servidões e restrições de utilidade pública e de outros instrumentos relevantes](artigo-0119.md)
 

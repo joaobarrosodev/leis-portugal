@@ -2,13 +2,13 @@
 
 1 - Sem prejuízo das competências atribuídas por lei a outras entidades, o presidente da câmara municipal é competente para embargar obras de urbanização, de edificação ou de demolição, bem como quaisquer trabalhos de remodelação de terrenos, quando estejam a ser executadas:
 
-a) Sem a necessária licença ou comunicação prévia;
+a) Sem a necessária licença, comunicação ou informação prévia emitida com os efeitos do n.º 2 do artigo 17.º;
 
-b) Em desconformidade com o respetivo projeto ou com as condições do licenciamento ou comunicação prévia, salvo o disposto no artigo 83.º; ou
+b) Em desconformidade com o respetivo projeto ou com as condições do licenciamento ou comunicação prévia ou, da informação prévia referida na alínea anterior, salvo o disposto no artigo 83.º;
 
 c) Em violação das normas legais e regulamentares aplicáveis.
 
-2 - A notificação é feita ao responsável pela direção técnica da obra, bem como ao titular do alvará de licença ou apresentante da comunicação prévia e, quando possível, ao proprietário do imóvel no qual estejam a ser executadas as obras ou seu representante, sendo suficiente para obrigar à suspensão dos trabalhos qualquer dessas notificações ou a de quem se encontre a executar a obra no local.
+2 - A notificação é feita ao responsável pela direção da obra, bem como ao titular da licença, comunicação ou informação prévia e, quando possível, ao proprietário do imóvel no qual estejam a ser executadas as obras ou seu representante, sendo suficiente para obrigar à suspensão dos trabalhos qualquer dessas notificações ou a de quem se encontre a executar a obra no local.
 
 3 - Após o embargo, é de imediato lavrado o respetivo auto, que contém, obrigatória e expressamente, a identificação do funcionário municipal responsável pela fiscalização de obras, das testemunhas e do notificado, a data, a hora e o local da diligência e as razões de facto e de direito que a justificam, o estado da obra e a indicação da ordem de suspensão e proibição de prosseguir a obra e do respetivo prazo, bem como as cominações legais do seu incumprimento.
 
@@ -21,5 +21,7 @@ c) Em violação das normas legais e regulamentares aplicáveis.
 7 - No caso de as obras estarem a ser executadas por pessoa coletiva, o embargo e o respetivo auto são ainda comunicados para a respetiva sede social ou representação em território nacional.
 
 8 - O embargo, assim como a sua cessação ou caducidade, é objeto de registo na conservatória do registo predial, mediante comunicação do despacho que o determinou, procedendo-se aos necessários averbamentos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.

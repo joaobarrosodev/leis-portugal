@@ -1,16 +1,18 @@
 ###### Artigo 64.º — Tramitação e efeitos da comunicação prévia com prazo
 
-1 - O edifício ou suas frações autónomas pode ser utilizado para a finalidade pretendida decorridos 20 dias após a submissão da comunicação prévia com prazo a que se refere o artigo anterior, salvo na situação prevista no número seguinte.
+1 - O edifício ou suas frações autónomas pode ser utilizado para a finalidade pretendida decorridos dez dias após a submissão da comunicação prévia com prazo a que se refere o artigo 62.º-B, salvo na situação prevista no número seguinte.
 
-2 - O presidente da câmara municipal no prazo previsto no número anterior pode determinar a realização de vistoria, a efetuar nos termos do artigo seguinte, quando se verifique alguma das seguintes situações:
+2 - O presidente da câmara municipal, no prazo previsto no número anterior, pode:
 
-a) A submissão do termo de responsabilidade não se encontre completo; ou
+a) Proferir despacho de rejeição quando a comunicação não esteja devidamente instruída ou resultar dos elementos instrutórios que a utilização pretendida é manifestamente contrária às normas legais ou regulamentares aplicáveis, ou constitua, comprovadamente, uma sobrecarga incomportável para as infraestruturas ou serviços gerais existentes;
 
-b) Existirem indícios sérios de que o edifício não é idóneo para o fim pretendido.
+b) Determinar a realização de vistoria, a efetuar nos termos do artigo seguinte, quando se verifique que existem indícios sérios de que o edifício não é idóneo para o fim pretendido.
 
 3 - (Revogado.)
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
 

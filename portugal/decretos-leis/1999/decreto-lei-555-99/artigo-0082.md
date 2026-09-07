@@ -1,8 +1,8 @@
 ###### Artigo 82.º — Ligação às redes públicas
 
-1 - Uma vez efetuado o pagamento das taxas, cujo recibo titula a operação urbanística, o requerente solicita às entidades gestoras a ligação dos sistemas de água, de saneamento, de gás, de eletricidade e de telecomunicações, podendo os requerentes optar, mediante autorização das entidades gestoras, pela realização das obras indispensáveis à sua concretização nas condições regulamentares e técnicas definidas por aquelas entidades.
+1 - Uma vez cumpridos os requisitos previstos no artigo 80.º, e até ao início dos trabalhos, o interessado solicita às entidades gestoras a ligação dos sistemas de água, de saneamento, de gás, de eletricidade e de telecomunicações, podendo optar pela realização das obras indispensáveis à sua concretização, mediante autorização dessas entidades e nas condições regulamentares e técnicas por aquelas definidas.
 
-2 - No caso de obras sujeitas a comunicação prévia, constitui título bastante para os efeitos previstos no número anterior a apresentação dos documentos referidos no n.º 2 do artigo 74.º
+2 - [Revogado.]
 
 3 - (Revogado.)
 
@@ -11,6 +11,8 @@
 5 - As ligações à rede de água, eletricidade e gás, telecomunicações e esgotos podem ainda ser efetuadas por empresas certificadas pelas entidades responsáveis por essas redes, casos em que fica o interessado dispensado de qualquer formalidade.
 
 6 - Para efeitos do número anterior, as entidades gestoras de redes de água, esgotos, eletricidade, telecomunicações ou gás, disponibilizam no seu sítio na Internet uma lista, com pelo menos sete empresas habilitadas a proceder à ligação à rede.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
 

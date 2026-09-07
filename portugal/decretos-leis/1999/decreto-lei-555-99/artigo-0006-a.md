@@ -14,19 +14,19 @@ e) A edificação de equipamento lúdico ou de lazer associado a edificação pr
 
 f) A demolição das edificações referidas nas alíneas anteriores;
 
-g) A instalação de painéis solares fotovoltaicos ou geradores eólicos associada a edificação principal, para produção de energias renováveis, incluindo de microprodução, que não excedam, no primeiro caso, a área de cobertura da edificação e a cércea desta em 1 m de altura, e, no segundo, a cércea da mesma em 4 m e que o equipamento gerador não tenha raio superior a 1,5 m, bem como de colectores solares térmicos para aquecimento de águas sanitárias que não excedam os limites previstos para os painéis solares fotovoltaicos;
+g) A instalação de painéis solares fotovoltaicos ou geradores eólicos associada a edificação principal, para produção de energias renováveis, incluindo de microprodução, que não excedam, no primeiro caso, a área de cobertura da edificação e a altura desta em 1 m, e, no segundo, a altura da mesma em 4 m e que o equipamento gerador não tenha raio superior a 1,5 m, bem como de unidades de armazenamento de energia e coletores solares térmicos para aquecimento de águas sanitárias que não excedam os limites previstos para os painéis solares fotovoltaicos, e desde que o depósito ou unidade de armazenamento de água e energia seja ocultado;
 
 h) A substituição dos materiais de revestimento exterior ou de cobertura ou telhado por outros que, conferindo acabamento exterior idêntico ao original, promovam a eficiência energética;
 
 i) Outras obras, como tal qualificadas em regulamento municipal;
 
-j) A substituição dos materiais dos vãos por outros que, conferindo acabamento exterior idêntico ao original, promovam a eficiência energética.
+j) A substituição dos caixilhos dos vãos por outros que promovam a eficiência energética, desde que mantida a geometria e a relação volumétrica dos diferentes componentes da caixilharia, conferindo acabamento exterior idêntico ao original, incluindo nos imóveis situados em zonas de proteção de imóveis classificados ou em vias de classificação.
 
 2 - Exceptuam-se do disposto no número anterior as obras e instalações em:
 
-a) Imóveis classificados ou em vias de classificação, de interesse nacional ou de interesse público;
+a) Imóveis classificados ou em vias de classificação, de interesse nacional, de interesse público ou de interesse municipal;
 
-b) Imóveis situados em zonas de protecção de imóveis classificados ou em vias de classificação;
+b) Imóveis situados em zonas de proteção de imóveis classificados ou em vias de classificação, sem prejuízo do disposto na alínea j) do n.º 1;
 
 c) Imóveis integrados em conjuntos ou sítios classificados ou em vias de classificação.
 
@@ -45,6 +45,8 @@ b) A cércea e raio do equipamento;
 c) O nível de ruído produzido pelo equipamento;
 
 d) Termo de responsabilidade onde o apresentante da notificação declare conhecer e cumprir as normas legais e regulamentares aplicáveis à instalação de geradores eólicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-01-01.
 

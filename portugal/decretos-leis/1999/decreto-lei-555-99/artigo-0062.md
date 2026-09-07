@@ -1,8 +1,10 @@
 ###### Artigo 62.º — Âmbito
 
-1 - A autorização de utilização de edifícios ou suas frações autónomas na sequência de realização de obra sujeita a controlo prévio destina-se a verificar a conclusão da operação urbanística, no todo ou em parte, e a conformidade da obra com o projeto de arquitetura e arranjos exteriores aprovados e com as condições do respetivo procedimento de controlo prévio, assim como a conformidade da utilização prevista com as normas legais e regulamentares que fixam os usos e utilizações admissíveis, podendo contemplar utilizações mistas.
+A utilização de edifícios ou suas frações na sequência da realização de obras apenas pode consumar-se após a conclusão das mesmas, no todo ou em parte, observando a sua conformidade com os projetos de arquitetura e de arranjos exteriores aprovados ou submetidos, bem como com as condições do respetivo procedimento, garantindo também a conformidade da utilização prevista com as normas legais e regulamentares que fixam os usos e utilizações admissíveis, podendo contemplar utilizações mistas.
 
-2 - No caso dos pedidos de autorização de utilização, de alteração de utilização ou de alguma informação constante de licença de utilização que já tenha sido emitida, que não sejam precedidos de operações urbanísticas sujeitas a controlo prévio, a autorização de utilização de edifícios ou suas frações autónomas destina-se a verificar a conformidade da utilização prevista com as normas legais e regulamentares que fixam os usos e utilizações admissíveis, bem como a idoneidade do edifício ou sua fração autónoma para o fim pretendido, podendo contemplar utilizações mistas.
+> Nota: [Artigo 5.º, Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421) O presente artigo foi repristinado pelo artigo 5.º do Decreto-Lei n.º 108/2026, de 29 de maio, tendo-lhe sido dada uma nova redação.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-10-01.
 
 > Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
 
