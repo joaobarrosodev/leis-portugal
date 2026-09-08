@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Trabalhadores](artigo-0011.md)
 
+[Artigo 11.º-A — Complemento de disponibilidade](artigo-0011-a.md)
+
 [Artigo 12.º — Regime transitório aplicável aos atuais trabalhadores da Direção-Geral do Património Cultural e das Direções Regionais de Cultura](artigo-0012.md)
 
 [Artigo 13.º — Atos de gestão transitórios](artigo-0013.md)
