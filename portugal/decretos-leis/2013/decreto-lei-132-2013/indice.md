@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Competências](artigo-0003.md)
 
-[Artigo 4.º — Estrutura e funcionamento](artigo-0004.md)
+[Artigo 4.º — Estrutura e funcionamento do Conselho Nacional da Cultura](artigo-0004.md)
 
 [Artigo 5.º — Competências dos presidentes das secções especializadas](artigo-0005.md)
 
@@ -36,7 +36,9 @@
 
 [Artigo 17.º — Secções especializadas](artigo-0017.md)
 
-[Artigo 18.º — Secção do livro e das bibliotecas](artigo-0018.md)
+[Artigo 17.º-A — Entidades que integram as secções especializadas](artigo-0017-a.md)
+
+[Artigo 18.º — Secção do livro, dos arquivos e das bibliotecas](artigo-0018.md)
 
 [Artigo 19.º — Secção dos arquivos](artigo-0019.md)
 
@@ -51,6 +53,8 @@
 [Artigo 24.º — Secção das artes](artigo-0024.md)
 
 [Artigo 25.º — Secção de tauromaquia](artigo-0025.md)
+
+[Artigo 25.º-A — Secção para o mecenato cultural](artigo-0025-a.md)
 
 [Artigo 26.º — Designação de personalidades de reconhecido mérito](artigo-0026.md)
 

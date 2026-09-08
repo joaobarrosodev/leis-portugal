@@ -12,7 +12,7 @@ d) Por um representante da Associação Nacional de Municípios Portugueses;
 
 e) Pelo bastonário da Ordem dos Médicos Veterinários ou por um representante por ele designado;
 
-f) Por um representante do Sindicato Nacional dos Toureiros Portugueses;
+f) Por um representante da Associação Nacional dos Toureiros;
 
 g) Por um representante da Associação Nacional de Grupos de Forcados;
 
@@ -40,4 +40,6 @@ d) Apreciar e debater as propostas legislativas ou regulamentares que lhe sejam 
 
 e) Favorecer o diálogo entre todos os agentes ligados ao sector e propor medidas que contribuam para uniformizar práticas e comportamentos que disciplinem e dignifiquem a atividade tauromáquica.
 
-3 - À indicação do representante previsto na alínea m) do n.º 1, aplica-se, se for o caso, o disposto nos n.os 2 a 5 do artigo 22.º
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

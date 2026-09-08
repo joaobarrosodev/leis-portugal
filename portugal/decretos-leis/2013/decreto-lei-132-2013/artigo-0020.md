@@ -20,17 +20,21 @@ h) Por um representante da Associação Nacional de Municípios Portugueses;
 
 i) Por um representante das universidades que ministram cursos de licenciatura, de mestrado, de pós-graduação ou de doutoramento, nas áreas da museologia e da conservação e restauro;
 
-j) Por um representante dos museus que integram a Rede Portuguesa de Museus;
+k) Por um representante dos institutos politécnicos que ministrem cursos nas áreas da museologia e da conservação e restauro;
 
-k) Por um representante da Comissão Nacional Portuguesa do Conselho Internacional de Museus;
+l) Por um representante dos museus que integram a Rede Portuguesa de Museus;
 
-l) Por um representante da Associação Portuguesa de Museologia;
+m) Por um representante da Comissão Nacional Portuguesa do Conselho Internacional de Museus;
 
-m) Por um representante da Conferência Episcopal Portuguesa;
+n) Por um representante da Associação Portuguesa de Museologia;
 
-n) Por um representante da Associação Profissional de Conservadores Restauradores de Portugal;
+o) Por um representante da Conferência Episcopal Portuguesa;
 
-o) Por um representante da Federação dos Amigos dos Museus de Portugal.
+p) Por um representante da Associação Profissional de Conservadores Restauradores de Portugal;
+
+q) Pelo presidente do conselho diretivo do Património Cultural, I. P.;
+
+r) Pelo diretor-geral do Livro, dos Arquivos e das Bibliotecas.
 
 2 - Compete à secção especializada permanente dos museus, da conservação e restauro e do património cultural móvel:
 
@@ -58,6 +62,12 @@ k) (Revogada.)
 
 l) Emitir parecer sobre a desclassificação como arquivo de interesse nacional e outros registos de inventários museológicos.
 
+m) Pronunciar-se sobre a desafetação de bens culturais do domínio público, nos termos da lei;
+
+n) Pronunciar-se sobre a credenciação de museus localizados em território nacional.
+
 3 - Os demais membros do conselho de administração da Museus e Monumentos de Portugal, E. P. E., têm assento na secção especializada dos museus, da conservação e restauro e do património cultural móvel, sem direito de voto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2023-835674294), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

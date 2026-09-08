@@ -29,3 +29,5 @@ c) Formular propostas sobre políticas de investimento no domínio dos arquivos 
 d) Estimular a cooperação entre os arquivos dos diversos organismos representados;
 
 e) Promover a cooperação entre arquivos e serviços de informação multimédia, com vista à cooperação internacional.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

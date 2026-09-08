@@ -2,9 +2,9 @@
 
 1 - São criadas as seguintes secções especializadas permanentes:
 
-a) Secção do livro e das bibliotecas;
+a) Secção do livro, dos arquivos e das bibliotecas;
 
-b) Secção dos arquivos;
+b) [Revogada.]
 
 c) Secção dos museus, da conservação e restauro e do património cultural móvel;
 
@@ -18,10 +18,16 @@ g) Secção das artes;
 
 h) Secção de tauromaquia.
 
+i) Secção do mecenato cultural.
+
 2 - Podem ser criadas as comissões de trabalho que se revelem necessárias para estudar matérias específicas no âmbito das competências das secções especializadas.
 
 3 - Os presidentes das secções especializadas permanentes podem designar um vice-presidente, de entre os restantes membros da secção.
 
 4 - Para as reuniões das secções especializadas podem, por iniciativa do respetivo presidente, ser convidados técnicos especialistas, personalidades ou representantes de entidades cuja participação seja considerada relevante face às matérias objeto da ordem de trabalhos, os quais não têm direito a voto.
+
+5 - Os membros das secções especializadas podem, excecionalmente, fazer-se representar por mandatário especificamente designado para a reunião em que não possam comparecer.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2023-835674294), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

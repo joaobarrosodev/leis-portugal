@@ -7,3 +7,5 @@
 a) Passa a integrar a secção especializada permanente do cinema e do audiovisual o administrador único da Cinemateca Portuguesa-Museu do Cinema, E.P.E, em substituição do diretor da Cinemateca Portuguesa-Museu do Cinema, I.P.;
 
 b) Passam a integrar a secção especializada permanente das artes o administrador único da Companhia Nacional de Bailado, E.P.E., e o administrador único do Teatro Nacional de São Carlos, E.P.E, em substituição do representante do Organismo de Produção Artística, E.P.E.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

@@ -2,7 +2,7 @@
 
 1 - A secção especializada permanente do cinema e do audiovisual é integrada:
 
-a) Pelo presidente do Instituto do Cinema e do Audiovisual, I.P., que preside;
+a) Pelo presidente do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), que preside;
 
 b) Pelo diretor da Cinemateca Portuguesa-Museu do Cinema, I.P.;
 
@@ -36,16 +36,40 @@ p) Por um representante dos técnicos do cinema e do audiovisual;
 
 q) Por um representante dos argumentistas.
 
-r) Por um representante da Federação Portuguesa de Escolas de Cinema e Audiovisual.
+s) Por um representante dos operadores de serviços audiovisuais a pedido;
 
-2 - Os representantes referidos no número anterior são escolhidos de entre as associações do setor, quando existam, ou de entre as entidades promotoras, nos demais casos.
+t) Por um representante de serviços de partilha de vídeos ou outras entidades não representadas nas restantes alíneas deste número e que liquidam e pagam taxa de exibição;
 
-3 - Havendo mais do que uma associação ou entidade do setor em causa, o representante é escolhido por comum acordo entre as mesmas.
+u) Por um representante dos pequenos distribuidores;
 
-4 - Não sendo possível o entendimento entre as entidades referidas no número anterior, é escolhido o representante da entidade com maior representatividade, aferida pelo maior número de associados ou, no caso dos festivais, pelo número de espectadores, com base na média das três últimas edições.
+v) Por um representante de associações de promoção nacional e internacional do setor ou da cultura e literacia cinematográfica;
 
-5 - Nos casos em que não exista associação representativa, cabe ao membro do Governo responsável pela área da cultura nomear o representante.
+w) Por um representante dos técnicos do cinema e do audiovisual;
 
-6 - Compete à secção especializada permanente do cinema e do audiovisual prestar apoio ao membro do Governo responsável pela área da cultura nas questões relativas à definição e ao desenvolvimento das políticas nacionais no âmbito da política cinematográfica e do audiovisual.
+x) Por um representante de associações de promoção da implementação de medidas de sustentabilidade social, económica e ambiental no setor do cinema e do audiovisual;
+
+y) Por um representante do Instituto do Turismo de Portugal, I. P.;
+
+z) Pelo diretor-geral das Artes.
+
+2 - [Revogado.]
+
+3 - [Revogado.]
+
+4 - [Revogado.]
+
+5 - [Revogado.]
+
+6 - Compete à secção especializada permanente do cinema e do audiovisual:
+
+a) Prestar apoio ao membro do Governo responsável pela área da cultura nas questões relativas à definição, realização e desenvolvimento da política cinematográfica e audiovisual, incluindo a relativa ao património cinematográfico e audiovisual, e à atuação dos serviços e organismos da área do cinema e audiovisual sob direção ou tutela do membro do Governo responsável pela área da cultura, sem prejuízo das atribuições e competências próprias dos organismos e seus órgãos;
+
+b) Participar no procedimento de constituição de listas de membros dos júris dos concursos do ICA, I. P., nos termos do artigo 14.º do Decreto-Lei n.º 25/2018, de 24 de abril;
+
+c) Pronunciar-se sobre o projeto de Plano Estratégico do ICA, I. P., nos termos do n.º 2 do artigo 3.º do Decreto-Lei n.º 25/2018, de 24 de abril;
+
+d) Exercer outras funções consultivas que lhe sejam atribuídas por lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.
 
 > Alterado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 25/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2018-115172414), em vigor a partir de 2018-04-25

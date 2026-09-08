@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Duração do mandato
 
-1 - Com exceção do presidente do plenário e dos presidentes das secções especializadas, que exercem os respetivos cargos por inerência, o mandato dos restantes elementos que integram o plenário ou as secções especializadas é de três anos, renovável por iguais períodos, com possibilidade de renúncia a todo o tempo.
+1 - Com exceção do presidente do plenário, dos presidentes das secções especializadas e dos demais membros que exercem os respetivos cargos por inerência, o mandato dos restantes elementos que integram o plenário ou as secções especializadas é de três anos, sem prejuízo da possibilidade de renúncia em qualquer momento.
 
 2 - Sempre que se verifique a cessação do exercício do cargo de direção superior nos serviços e organismos da área da cultura que integram diretamente ou se fazem representar no CNC, tanto no plenário como nas secções especializadas, é designado um novo representante, com a maior brevidade possível, de acordo com as seguintes regras:
 
@@ -9,3 +9,5 @@ a) No caso da vacatura do cargo de direção superior de 1.º grau, o novo repre
 b) No caso de se tratar de representante legal do presidente da secção especializada designado pelo membro do Governo responsável pela área da cultura, sob proposta do titular do cargo de direção superior cessante, cabe a este membro do Governo designar o novo substituto até à designação do novo titular do respetivo cargo de direção;
 
 c) As personalidades de reconhecido mérito designadas sob proposta do titular do cargo de direção superior cessante mantêm-se em funções até nova designação pelo membro do Governo responsável pela área da cultura, sob proposta do novo titular do cargo de direção superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

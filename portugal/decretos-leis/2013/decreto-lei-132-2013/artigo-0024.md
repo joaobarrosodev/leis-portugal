@@ -14,7 +14,7 @@ e) Por um representante do Teatro Nacional de São João, E.P.E.;
 
 f) Por um representante do Turismo de Portugal, I.P.;
 
-g) Por um representante do Ministério da Educação e Ciência;
+g) Por um representante da área governativa da educação;
 
 h) Por um representante da Associação Nacional de Municípios Portugueses;
 
@@ -22,13 +22,41 @@ i) Por um representante da Fundação de Serralves;
 
 j) Por um representante da Fundação Centro Cultural de Belém;
 
-k) Por um representante do Centro Português de Design;
+k) [Revogada.]
 
 l) Por um representante da Ordem dos Arquitetos;
 
-m) Por um representante da REDE - Associação de Estruturas para a Dança Contemporânea;
+m) [Revogada.]
 
-n) Por um representante da Associação Portuguesa de Galeristas de Arte.
+n) [Revogada.]
+
+o) Por um representante dos galeristas;
+
+p) Por um representante da Direção-Geral do Livro, dos Arquivos e das Bibliotecas;
+
+q) Pelos vice-presidentes das Comissões de Coordenação e Desenvolvimento Regional, I. P., com a área da cultura;
+
+r) Por um representante da Fundação Calouste Gulbenkian;
+
+s) Por um representante da Fundação Casa da Música;
+
+t) Por um representante de uma entidade representativa de músicos, artistas e editores;
+
+u) Por um representante de uma entidade representativa de autores e compositores;
+
+v) Por um representante das artes performativas;
+
+w) Por um representante das artes circenses;
+
+x) Por um representante de entidades representativas de promotores de festivais;
+
+y) Por um representante do Camões - Instituto de Cooperação e da Língua, I. P.;
+
+z) Por um representante de cada uma de duas entidades representativas do setor do design;
+
+aa) Por um representante de cada uma das entidades de gestão coletiva;
+
+bb) Por um representante da área da acessibilidade e inclusão cultural.
 
 2 - Compete à secção especializada permanente das artes:
 
@@ -37,3 +65,7 @@ a) Prestar apoio ao membro do Governo responsável pela área da cultura nas que
 b) Emitir pareceres e recomendações, por solicitação do membro do Governo responsável pela área da cultura ou do presidente da secção, em matérias da sua competência;
 
 c) Apresentar ao membro do Governo responsável pela área da cultura propostas de metodologias de apoio e políticas de investimento, no âmbito da sua competência.
+
+d) Participar no procedimento de constituição das comissões de apreciação das candidaturas aos apoios financeiros do Estado às artes visuais e performativas, nos termos do artigo 15.º do Decreto-Lei n.º 103/2017, de 24 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

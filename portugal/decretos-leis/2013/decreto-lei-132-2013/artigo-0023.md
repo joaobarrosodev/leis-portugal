@@ -6,11 +6,11 @@ a) Pelo diretor-geral do Gabinete de Estratégia, Planeamento e Avaliação Cult
 
 b) Pelo inspetor-geral das Atividades Culturais;
 
-c) Por um representante do Gabinete para os Meios de Comunicação Social;
+c) [Revogada.]
 
 d) Por um representante do Instituto Nacional da Propriedade Industrial, I.P.;
 
-e) Por um representante do Ministério da Justiça, com competências no domínio do registo de meios de comunicação social;
+e) [Revogada.]
 
 f) Por um representante da Procuradoria-Geral da República;
 
@@ -21,6 +21,16 @@ h) Por um representante de cada uma das associações de editores, livreiros, ed
 i) Por um representante da Associação Portuguesa de Imprensa;
 
 j) Por um representante dos operadores de distribuição de televisão.
+
+k) Por um representante da entidade da área governativa responsável pela área da comunicação social e dos media;
+
+l) Por um representante dos prestadores de serviços de partilha de conteúdos em linha;
+
+m) Por um representante da Entidade Reguladora para a Comunicação Social;
+
+n) Por um representante do setor da rádio;
+
+o) Por um representante da Autoridade Nacional de Comunicações.
 
 2 - Compete à secção especializada permanente dos direitos de autor e direitos conexos:
 
@@ -33,3 +43,5 @@ c) Emitir pareceres sobre ações de vigilância e fiscalização na área da de
 d) Emitir pareceres sobre quaisquer questões de direitos de autor e direitos conexos, que sejam suscitadas no decurso de reuniões comunitárias ou internacionais;
 
 e) Propor e recomendar a adoção de medidas visando o aperfeiçoamento, atualização e cumprimento da legislação sobre direito de autor e direitos conexos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

@@ -1,4 +1,4 @@
-###### Artigo 4.º — Estrutura e funcionamento
+###### Artigo 4.º — Estrutura e funcionamento do Conselho Nacional da Cultura
 
 1 - O CNC é um órgão colegial que funciona em plenário e em secções especializadas.
 
@@ -6,7 +6,7 @@
 
 3 - O plenário e as secções especializadas funcionam em sessões ordinárias ou extraordinárias.
 
-4 - O plenário e as secções especializadas são integrados por personalidades designadas por despacho do membro do Governo responsável pela área da cultura, no caso das segundas, sob proposta do respetivo presidente.
+4 - [Revogado.]
 
 5 - Sem prejuízo das secções especializadas criadas pelo presente decreto-lei, podem, por despacho do membro do Governo responsável pela área da cultura, ser criadas outras secções especializadas.
 
@@ -20,4 +20,8 @@
 
 10 - Sem prejuízo do disposto no número anterior, o membro do Governo responsável pela área da cultura pode, por sua iniciativa, convocar qualquer secção especializada.
 
-11 - O funcionamento do plenário e das secções especializadas obedece às regras previstas no Código do Procedimento Administrativo, no que respeita aos órgãos colegiais e, bem assim, ao disposto no presente decreto-lei.
+11 - Os representantes nomeados pelas entidades que integram o plenário e as secções especializadas não podem representar mais do que uma entidade.
+
+12 - O funcionamento do plenário e das secções especializadas obedece às regras previstas no Código do Procedimento Administrativo, no que respeita aos órgãos colegiais e, bem assim, ao disposto no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

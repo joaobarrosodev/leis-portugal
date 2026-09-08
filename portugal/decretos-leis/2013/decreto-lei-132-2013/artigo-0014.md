@@ -13,3 +13,13 @@ d) Formular propostas e apoiar o membro do Governo responsável pela área da cu
 e) Apoiar o membro do Governo responsável pela área da cultura na definição e planeamento das ações conjuntas que, por iniciativa própria ou interministerial, envolvam os serviços e organismos da área da cultura, tanto a nível nacional como internacional;
 
 f) Pronunciar-se sobre propostas de contratos-programa, parcerias público-privadas e demais acordos de colaboração ou de cooperação, nos diversos domínios de intervenção do Governo na área da cultura com repercussão de âmbito local e regional, sempre que o membro do Governo responsável pela área da cultura o solicite.
+
+g) Formular propostas de articulação entre os organismos e serviços tutelados pelo membro do Governo responsável pela área da cultura, no quadro das políticas por este definidas;
+
+h) Formular propostas que contribuam para o alinhamento dos planos de atividades e prioridades operacionais dos organismos sob tutela, em coerência com os objetivos de política pública para o setor;
+
+i) Formular propostas de coordenação interinstitucional e de reforço da eficácia da ação pública;
+
+j) Partilhar boas práticas de gestão e identificar constrangimentos comuns de natureza legal, financeira ou organizacional e formular propostas com soluções articuladas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.

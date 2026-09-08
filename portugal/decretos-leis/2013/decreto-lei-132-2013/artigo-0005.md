@@ -11,3 +11,7 @@ c) Presidir às reuniões das secções especializadas ou delegar essa competên
 d) Submeter a homologação do membro do Governo responsável pela área da cultura o regulamento da secção especializada a que preside, bem como qualquer deliberação dessa secção, desde que, por lei ou por outro ato normativo, a mesma revista carácter vinculativo;
 
 e) Zelar pelo rigoroso cumprimento das regras do Código do Procedimento Administrativo, no que respeita às regras de funcionamento dos órgãos colegiais.
+
+f) Submeter à homologação do membro do Governo responsável pela área da cultura, a cada três anos, a lista de entidades que integram a respetiva secção especializada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2026-1167595459), em vigor a partir de 2026-09-08.
