@@ -31,3 +31,13 @@ b) Manter o reconhecimento como entidade prestadora de serviços de aconselhamen
 3 - Os beneficiários dos apoios previstos na secção i devem, ainda, concluir a prestação de cada serviço de aconselhamento agrícola ou florestal no prazo de seis meses após a celebração do respetivo contrato de aconselhamento.
 
 4 - Os beneficiários dos apoios previstos na secção ii devem, ainda, apresentar o relatório final de execução até 90 dias seguidos após a conclusão do plano de ação, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente, estando o referido relatório sujeito a aprovação por esta entidade.
+
+5 - Para além do disposto nos números anteriores, os beneficiários devem manter os critérios de seleção que tenham contribuído para a pontuação da VGO, previstos no correspondente aviso para apresentação de candidaturas, nos termos e condições aprovados.
+
+6 - Em caso excecionais e devidamente justificados, o presidente da Comissão Diretiva da Autoridade de Gestão do PEPAC no continente pode autorizar a prorrogação do prazo previsto no n.º 4 do presente artigo.
+
+7 - Sem prejuízo do disposto no número anterior, o incumprimento da obrigação prevista no n.º 4 do presente artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+8 - Sem prejuízo do disposto no n.º 6 do artigo 22.º da presente portaria, o incumprimento do n.º 5 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-02-05.
