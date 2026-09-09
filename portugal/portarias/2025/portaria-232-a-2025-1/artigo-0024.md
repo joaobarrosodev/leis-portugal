@@ -34,13 +34,13 @@ a) Manter o reconhecimento como entidade prestadora de serviços de aconselhamen
 
 b) Apresentar relatórios anuais de progresso, até 31 de março de cada ano, em relação às atividades realizadas no ano anterior, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente.
 
-4 - Além do disposto nos n.<sup>os </sup>1 e 2, os beneficiários dos apoios constantes na secção ii da presente portaria são, ainda, obrigados a:
+4 - Além do disposto nos n.os 1 e 2, os beneficiários dos apoios constantes na secção ii da presente portaria são, ainda, obrigados a:
 
 a) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário exceto em situações devidamente justificadas em sede de pedido de pagamento;
 
 b) Apresentar relatórios anuais de progresso, até 30 de abril de cada ano, em relação às atividades realizadas no ano anterior, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente.
 
-5 - Além do disposto nos n.<sup>os </sup>1 e 2, os beneficiários dos apoios constantes na secção iii da presente portaria são, ainda, obrigados a:
+5 - Além do disposto nos n.os 1 e 2, os beneficiários dos apoios constantes na secção iii da presente portaria são, ainda, obrigados a:
 
 a) Cumprir os normativos legais em matéria de contratação pública relativamente à execução das atividades, quando aplicável;
 
@@ -50,6 +50,14 @@ c) Manter a autenticação como entidade reconhecedora de regante, até ao termo
 
 d) Apresentar relatórios anuais de progresso, até 31 de março de cada ano, em relação às atividades realizadas no ano anterior, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente.
 
-6 - Os relatórios previstos na alínea b) do n.º 2, na alínea b) do n.º 3, na alínea b) do n.º 4 e na alínea d) do n.º 5 do presente artigo estão sujeitos a aprovação pela autoridade de gestão do PEPAC no continente.
+6 - Para além do disposto nos números anteriores, os beneficiários devem manter os critérios de seleção que tenham contribuído para a pontuação da VGO, previstos no correspondente aviso para apresentação de candidaturas, nos termos e condições aprovados.
 
-7 - Em casos excecionais e devidamente justificados, o presidente da comissão diretiva da autoridade de gestão do PEPAC no continente pode autorizar a prorrogação dos prazos previstos na alínea b) do n.º 2, na alínea b) do n.º 3, na alínea b) do n.º 4 e da alínea d) do n.º 5.
+7 - Os relatórios previstos na alínea b) do n.º 2, na alínea b) do n.º 3, na alínea b) do n.º 4 e na alínea d) do n.º 5 do presente artigo estão sujeitos a aprovação pela autoridade de gestão do PEPAC no continente.
+
+8 - Em casos excecionais e devidamente justificados, o presidente da comissão diretiva da autoridade de gestão do PEPAC no continente pode autorizar a prorrogação dos prazos previstos na alínea b) do n.º 2, na alínea b) do n.º 3, na alínea b) do n.º 4 e da alínea d) do n.º 5.
+
+9 - Sem prejuízo do disposto no número anterior, incumprimento da obrigação prevista na alínea b) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+10 - Sem prejuízo do disposto no n.º 8 do artigo 27.º da presente portaria, o incumprimento do n.º 7 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 10.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-24.

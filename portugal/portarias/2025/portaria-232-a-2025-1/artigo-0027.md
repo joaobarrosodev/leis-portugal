@@ -12,10 +12,12 @@
 
 6 - Podem ser apresentados anualmente até quatro pedidos de pagamento, não incluindo o pedido a título de adiantamento, devendo cada pedido de pagamento representar, no mínimo, 10 % do montante da despesa pública aprovada.
 
-7 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias seguidos a contar da data de conclusão do plano de ação, sendo liquidado após a aprovação deste.
+7 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias seguidos a contar da data de conclusão do plano de ação, sendo liquidado após a aprovação do relatório referido na alínea b) do n.º 2 do artigo 24.º da presente portaria.
 
 8 - Em casos excecionais e devidamente justificados, o IFAP, I. P., pode autorizar a prorrogação do prazo estabelecido no número anterior.
 
-9 - O disposto nos n.<sup>os </sup>2 e 3 não é aplicável à forma de apoio prevista no artigo 9.º, no n.º 4 do artigo 14.º e no n.º 4 do artigo 19.º, todos da presente portaria.
+9 - O disposto nos n.os 2 e 3 não é aplicável à forma de apoio prevista no artigo 9.º, no n.º 4 do artigo 14.º e no n.º 4 do artigo 19.º, todos da presente portaria.
 
 10 - No ano do encerramento do PEPAC, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal da autoridade de gestão do PEPAC no continente, em www.pepacc.pt.
+
+> Alterado pelo/a Artigo 10.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-24.
