@@ -1,29 +1,35 @@
-## Anexo VI — Tipologia D 1.1.1.3, «Investimentos em diversificação, comércio e serviços associados»
+## Anexo VI — Tipologia D 1.1.1.3, ‘Investimentos em diversificação, comércio e serviços associados’
 
-Atividades económicas elegíveis CAE constantes do Decreto-Lei n.º 9/2025, de 12 de fevereiro
+Atividades económicas elegíveis CAE constantes do
+
+Decreto-Lei n.º 9/2025
+
+, de 12 de fevereiro
+
 [a que se refere a alínea b) do n.º 2 do artigo 23.º]
 
-| CAE(Rev. 4)Subclasse | Designação |
+| CAE (Rev. 4)<br>Subclasse | Designação |
 | --- | --- |
 | 01610 | Atividades de apoio à agricultura. |
 | 01620 | Atividades de apoio à produção animal. |
-| 01630 | Preparação de produtos agrícolas para venda. |
-| 01640 | Preparação e tratamento de sementes para propagação. |
+| 01631 | Preparação de produtos agrícolas para venda. |
+| 01632 | Preparação e tratamento de sementes para propagação. |
 | 01702 | Atividades dos serviços relacionados com caça e repovoamento cinegético. |
-| 08392 | Extração de sal-gema. |
+| 08932 | Extração de sal-gema. |
 | 10413 | Produção de óleos vegetais brutos (exceto azeite). |
 | 10420 | Fabricação de margarinas e de gorduras alimentares similares. |
 | 10520 | Fabricação de gelados e sorvetes. |
-| 10613 | Transformação de cereais e leguminosas, n.e. |
+| 10613 | Transformação de cereais e leguminosas, n. e. |
 | 10711 | Panificação. |
 | 10712 | Pastelaria fresca. |
 | 10720 | Fabricação de bolachas, biscoitos, tostas e pastelaria de conservação. |
 | 10730 | Fabricação de produtos à base de farinha. |
 | 10850 | Fabricação de refeições e pratos pré-cozinhados. |
-| 1089 | Fabricação de outros produtos alimentares, n.e. |
+| 1089 | Fabricação de outros produtos alimentares, n. e. |
 | 11011 | Fabricação de aguardentes preparadas. |
 | 11012 | Fabricação de aguardentes não preparadas. |
-| 13101 | Preparação e fiação de fibras do tipo algodão, lã, seda, linho e outras fibras têxteis (1). |
+| 11013 | Produção de licores e de outras bebidas destiladas. |
+| 13101 | Preparação e fiação de fibras do tipo algodão, lã, seda, linho e outras fibras têxteis; preparação e texturização de filamentos de sintéticos e artificiais (1). |
 | 13930 | Fabricação de tapetes e carpetes. |
 | 13941 | Fabricação de cordoaria. |
 | 14241 | Confeção de vestuário em couro. |
@@ -42,7 +48,7 @@ Atividades económicas elegíveis CAE constantes do Decreto-Lei n.º 9/2025, de 
 | 18140 | Encadernação e atividades relacionadas. |
 | 18200 | Reprodução de suportes gravados. |
 | 33110 | Reparação e manutenção de produtos metálicos. |
-| 33120 | Reparação e manutenção de máquinas e equipamentos. |
+| 33120 | Reparação e manutenção de máquinas. |
 | 33130 | Reparação e manutenção de equipamento eletrónico e ótico. |
 | 33140 | Reparação e manutenção de equipamento elétrico. |
 | 35122 | Produção de eletricidade de origem eólica. |
@@ -55,7 +61,8 @@ Atividades económicas elegíveis CAE constantes do Decreto-Lei n.º 9/2025, de 
 | 43310 | Estucagem. |
 | 43320 | Montagem de trabalhos de carpintaria e de caixilharia. |
 | 43340 | Pintura e colocação de vidros. |
-| 43910 | Atividades de colocação de coberturas. |
+| 43410 | Atividades de colocação de telhados e coberturas. |
+| 43910 | Atividades de alvenaria e assentamento de tijolos. |
 | 47112 | Comércio a retalho em outros estabelecimentos não especializados, com predominância de produtos alimentares, bebidas ou tabaco (1)(2). |
 | 47113 | Comércio a retalho não especializado, em bancas, feiras e unidades móveis de venda, de produtos alimentares, bebidas e tabaco (1)(2). |
 | 47210 | Comércio a retalho de frutas e produtos hortícolas (2). |
@@ -71,7 +78,7 @@ Atividades económicas elegíveis CAE constantes do Decreto-Lei n.º 9/2025, de 
 | 56111 | Restaurantes tipo tradicional. |
 | 56114 | Restaurantes típicos. |
 | 56116 | Confeção de refeições prontas a levar para casa. |
-| 56117 | Restaurantes, n.e. |
+| 56117 | Restaurantes, n. e. |
 | 56120 | Atividades de serviços de alimentação em meios móveis. |
 | 56210 | Fornecimento de refeições para eventos. |
 | 56301 | Cafés. |
@@ -96,19 +103,19 @@ Atividades económicas elegíveis CAE constantes do Decreto-Lei n.º 9/2025, de 
 | 74140 | Outras atividades especializadas de design. |
 | 74200 | Atividades fotográficas. |
 | 74300 | Atividades de tradução e interpretação. |
-| 79992 | Outras atividades de consultoria, científicas, técnicas e similares, diversas, n.e., exceto agentes de profissionais desportivos. |
-| 80090 | Atividades de segurança, n.e. |
+| 74992 | Outras atividades de consultoria, científicas, técnicas e similares, diversas, n. e., exceto agentes de profissionais desportivos. |
+| 80090 | Atividades de segurança, n. e. |
 | 81300 | Atividades de plantação e manutenção de jardins. |
 | 82300 | Organização de feiras, congressos e similares. |
 | 82922 | Outras atividades de embalagem. |
-| 82990 | Outras atividades de serviços de apoio prestados às empresas, n.e. |
-| 90010 | Atividades das artes do espetáculo. |
+| 82990 | Outras atividades de serviços de apoio aos negócios, n. e. |
+| 90200 | Atividades das artes do espetáculo. |
 | 90110 | Atividades de criação literária e de composição musical. |
 | 90120 | Atividades de criação de artes visuais. |
 | 90130 | Outras atividades de criação artística. |
 | 90390 | Outras atividades de apoio à criação artística e às artes do espetáculo. |
-| 91011 | Atividades das bibliotecas. |
-| 91020 | Atividades de museus e coleções. |
+| 91110 | Atividades das bibliotecas. |
+| 91210 | Atividades de museus e coleções. |
 | 91300 | Atividades de conservação, restauro e outras atividades de apoio ao património cultural. |
 | 93130 | Atividades dos centros de manutenção física. |
 | 93293 | Organização de atividades de animação turística. |
@@ -117,14 +124,26 @@ Atividades económicas elegíveis CAE constantes do Decreto-Lei n.º 9/2025, de 
 | 95101 | Reparação e manutenção de computadores e de equipamento periférico. |
 | 95310 | Reparação e manutenção de veículos automóveis. |
 | 95400 | Atividades de serviços de intermediação de reparação e manutenção de computadores, bens de uso pessoal e doméstico, e veículos automóveis e motociclos. |
+| 11050 | Fabricação de cerveja. |
+| 20152 | Fabricação de adubos orgânicos e organo-minerais. |
+| 20420 | Fabricação de perfumes, de cosméticos e de produtos de higiene. |
+| 20593 | Fabricação de óleos essenciais. |
+| 23411 | Olaria de barro. |
+| 31001 | Fabricação de mobiliário para escritório e comércio. |
+| 31002 | Fabricação de mobiliário de cozinha. |
+| 31004 | Fabricação de mobiliário de madeira para outros fins. |
+| 47750 | Comércio a retalho de produtos cosméticos e de higiene. |
+| 71120 | Atividades de engenharia e técnicas afins. |
+| 71200 | Atividades de ensaios e análises técnicas. |
+| 74992 | Outras atividades de consultoria, científicas, técnicas e similares, diversas, n. e., exceto agentes de profissionais desportivos. |
+| 75000 | Atividades veterinárias. |
+| 85591 | Formação profissional. |
+| 86950 | Atividades de fisioterapia. |
+| 86993 | Outras atividades de saúde humana, diversas, n. e. |
+| 96230 | Atividades de centros de bem-estar, saunas e banhos de vapor. |
 
-(
+(1) Apenas preparação e fiação de fibras naturais.
 
-1
+(2) Apenas as atividades que não sejam incluídas no conceito de cadeias curtas, com mais de um intermediário.
 
-) Apenas preparação e fiação de fibras naturais.
-(
-
-2
-
-) Apenas as atividades que não sejam incluídas no conceito de cadeias curtas, com mais de um intermediário.
+> Alterado pelo/a Anexo X do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2025-09-09, com efeitos a partir de 2025-05-31.

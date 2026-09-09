@@ -34,4 +34,8 @@ e) Deterem certificação de PME, quando aplicável.
 
 8 - A condição prevista na alínea c) do n.º 1 é cumprida, quando aplicável, com a apresentação de licença de utilização emitida pela respetiva Câmara Municipal, ou termo de responsabilidade subscrito pelo diretor de obra ou pelo diretor de fiscalização de obra, em que conste que a obra está concluída e que foi executada de acordo com o projeto, nos termos do artigo 62.º-A do RJUE, quando se trate apenas de atividade de comercialização.
 
+9 - O cumprimento do disposto no n.º 7 do presente artigo relativamente ao capital próprio deve ser comprovado no momento da apresentação do primeiro pedido de pagamento em, no mínimo, 12,5 % do custo total do investimento elegível, devendo a remanescente percentagem ser cumprida até à apresentação do último pedido de pagamento.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-31.
+
 > Alterado pelo/a Artigo 17.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2025-05-31.

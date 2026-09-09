@@ -1,4 +1,4 @@
-## Anexo XIII — Tipologia D 1.1.1.5, «Conservação e valorização do património rural, natural, cultural e gastronómico, incluindo Aldeias Inteligentes»
+## Anexo XIII — Tipologia D 1.1.1.5, ‘Conservação e valorização do património rural, natural, cultural e gastronómico, incluindo Aldeias Inteligentes’
 
 Despesas elegíveis e não elegíveis
 
@@ -10,7 +10,7 @@ São consideradas elegíveis as despesas relacionadas com as atividades a desenv
 
 1 - Estudos e elaboração do projeto, até ao limite de 5 % da despesa elegível total aprovada da operação;
 
-2 - Obras de recuperação e beneficiação e seu apetrechamento, incluindo obras e equipamentos.
+2 - Obras de recuperação e beneficiação e seu apetrechamento, incluindo novas construções e equipamentos.
 
 3 - Sinalética de itinerários paisagísticos, ambientais e agroturísticos;
 
@@ -24,7 +24,7 @@ São consideradas elegíveis as despesas relacionadas com as atividades a desenv
 
 8 - Consultoria em áreas específicas para apoio técnico na elaboração da estratégia de Aldeia Inteligente;
 
-9 - Formação enquadrável na temática «Territórios inteligentes e Aldeias Inteligentes»;
+9 - Formação enquadrável na temática ‘Territórios inteligentes e Aldeias Inteligentes’;
 
 10 - Deslocações e estadas a Aldeias Inteligentes no âmbito projetos de investimento enquadrados nas Aldeias Inteligentes.
 
@@ -41,3 +41,5 @@ Despesas não elegíveis
 15 - Custos relacionados com contratos de locação financeira, como a margem do locador, os custos de refinanciamento dos juros, as despesas gerais e os prémios de seguro.
 
 16 - Placas de toponímia.
+
+> Alterado pelo/a Anexo X do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2025-09-09, com efeitos a partir de 2025-05-31.

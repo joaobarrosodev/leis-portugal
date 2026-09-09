@@ -138,27 +138,27 @@
 
 [Anexo II — Tipologia D 1.1.1.1, «Pequenos investimentos nas explorações agrícolas»](anexo-ii/anexo.md)
 
-[Anexo III — Tipologia D 1.1.1.2, «Pequenos investimentos na bioeconomia e economia circular»](anexo-iii/anexo.md)
+[Anexo III — Tipologia D 1.1.1.2, ‘Pequenos investimentos na bioeconomia e economia circular’](anexo-iii/anexo.md)
 
-[Anexo IV — Tipologia D 1.1.1.2, «Pequenos investimentos na bioeconomia e economia circular»](anexo-iv/anexo.md)
+[Anexo IV — Tipologia D 1.1.1.2, ‘Pequenos investimentos na bioeconomia e economia circular’](anexo-iv/anexo.md)
 
 [Anexo V — Tipologia D 1.1.1.2, «Pequenos investimentos na bioeconomia e economia circular»](anexo-v/anexo.md)
 
-[Anexo VI — Tipologia D 1.1.1.3, «Investimentos em diversificação, comércio e serviços associados»](anexo-vi/anexo.md)
+[Anexo VI — Tipologia D 1.1.1.3, ‘Investimentos em diversificação, comércio e serviços associados’](anexo-vi/anexo.md)
 
-[Anexo VII — Tipologia D 1.1.1.3, «Investimentos em diversificação, comércio e serviços associados»](anexo-vii/anexo.md)
+[Anexo VII — Tipologia D 1.1.1.3, ‘Investimentos em diversificação, comércio e serviços associados’](anexo-vii/anexo.md)
 
 [Anexo VIII — Tipologia D 1.1.1.3, «Investimentos em diversificação, comércio e serviços associados»](anexo-viii/anexo.md)
 
-[Anexo IX — Tipologia D 1.1.1.4, «Inovação na comercialização, cadeias curtas e mercados locais»](anexo-ix/anexo.md)
+[Anexo IX — Tipologia D 1.1.1.4, ‘Inovação na comercialização, cadeias curtas e mercados locais’](anexo-ix/anexo.md)
 
 [Anexo X — Tipologia D 1.1.1.4, «Inovação na comercialização, cadeias curtas e mercados locais»](anexo-x/anexo.md)
 
-[Anexo XI — Tipologia D 1.1.1.4, «Inovação na comercialização, cadeias curtas e mercados locais»](anexo-xi/anexo.md)
+[Anexo XI — Tipologia D 1.1.1.4, ‘Inovação na comercialização, cadeias curtas e mercados locais’](anexo-xi/anexo.md)
 
 [Anexo XII — Tipologia D 1.1.1.4, «Inovação na comercialização, cadeias curtas e mercados locais»](anexo-xii/anexo.md)
 
-[Anexo XIII — Tipologia D 1.1.1.5, «Conservação e valorização do património rural, natural, cultural e gastronómico, incluindo Aldeias Inteligentes»](anexo-xiii/anexo.md)
+[Anexo XIII — Tipologia D 1.1.1.5, ‘Conservação e valorização do património rural, natural, cultural e gastronómico, incluindo Aldeias Inteligentes’](anexo-xiii/anexo.md)
 
 [Anexo XIV — Tipologia D 1.1.1.5, «Conservação e valorização do património rural, natural, cultural e gastronómico, incluindo aldeias inteligentes»](anexo-xiv/anexo.md)
 

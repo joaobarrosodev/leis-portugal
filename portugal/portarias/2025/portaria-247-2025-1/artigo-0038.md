@@ -30,6 +30,10 @@ e) Possuírem registo de declaração do beneficiário efetivo devidamente atual
 
 6 - A condições previstas nas alíneas a) e b) do n.º 2 não se aplicam aos candidatos que, até à data da apresentação da candidatura, não tenham desenvolvido qualquer atividade ou que detenham um regime de contabilidade simplificada, desde que se comprometam a suportar com capitais próprios o mínimo de 25 % do custo total do investimento.
 
-7 - No caso de candidaturas em parceria, todos os parceiros devem reunir as condições estabelecidas nos n.os 1 e 2, bem como apresentar o respetivo contrato de parceria.
+7 - No caso de candidaturas em parceria, todos os parceiros devem reunir as condições estabelecidas nos n.ºs 1 e 2, bem como apresentar o respetivo contrato de parceria.
+
+8 - O cumprimento do disposto no n.º 6 do presente artigo relativamente ao capital próprio deve ser comprovado no momento da apresentação do primeiro pedido de pagamento em, no mínimo, 12,5 % do custo total do investimento elegível, devendo a remanescente percentagem ser cumprida até à apresentação do último pedido de pagamento.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2026-09-09.
 
 > Alterado pelo/a Artigo 17.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2025-05-31.

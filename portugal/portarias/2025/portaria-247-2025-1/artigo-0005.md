@@ -28,7 +28,7 @@ l) «Empreendedorismo social de base comunitária», o processo de desenvolver e
 
 m) «Empreendimentos de turismo no espaço rural (TER)», os estabelecimentos que se destinam a prestar, em espaços rurais, serviços de alojamento a turistas, preservando, recuperando e valorizando o património arquitetónico, histórico, natural e paisagístico dos respetivos locais e regiões onde se situam, através da reconstrução, reabilitação ou ampliação de construções existentes, de modo a ser assegurada a sua integração na envolvente, conforme definido no Decreto-Lei n.º 39/2008, de 7 de março, na sua redação atual;
 
-n) «Empresa em dificuldade», a empresa relativamente à qual se verifica, pelo menos, uma das circunstâncias previstas no n.º 18 do artigo 2.º do Regulamento (UE) n.º 651/2014, de 16 de junho, na sua redação atual;
+n) ‘Empresa em dificuldade’, a empresa relativamente à qual se verifica, pelo menos, uma das circunstâncias previstas no n.º 18) do artigo 2.º do Regulamento (UE) n.º 651/2014, da Comissão, na sua redação atual, na aceção do n.º 59 do artigo 2.º do Regulamento (UE) 2022/2472, da Comissão;
 
 o) «Entidade gestora da parceria (EGP)», a entidade responsável pela gestão administrativa e executiva da parceria, designada pelos respetivos membros para a representar, submeter o termo de aceitação e apresentar os pedidos de pagamento;
 
@@ -65,3 +65,17 @@ dd) «Titular de uma exploração agrícola», o detentor, a qualquer título, d
 ee) «Transformação de produtos agrícolas», qualquer operação realizada sobre um produto agrícola de que resulte um produto que continua a ser um produto agrícola, com exceção das atividades realizadas em explorações agrícolas necessárias à preparação de um produto animal ou vegetal para a primeira venda;
 
 ff) «Vendas à distância», as vendas em que os bens são objeto de expedição pelo vendedor com destino aos adquirentes, nas quais se incluem, designadamente, as vendas pela Internet.
+
+gg) ‘Criação líquida de postos de trabalho’, o aumento líquido do número de trabalhadores a tempo inteiro, correspondente a 1800 h/ano, diretamente empregados na empresa, calculado pela diferença entre o número de trabalhadores da empresa no momento da apresentação do último pedido de pagamento e a média mensal do número de trabalhadores nos seis meses anteriores à data de apresentação da candidatura, a demonstrar através dos mapas de remunerações da segurança social, e desde que reúna cumulativamente as seguintes condições:
+
+i) Ter por base a celebração de contrato de trabalho escrito entre a empresa beneficiária e o trabalhador;
+
+ii) Os trabalhadores a contratar não terem tido vínculo laboral com a empresa beneficiária ou empresas parceiras ou associadas desta, durante os 12 meses anteriores à data de apresentação da candidatura;
+
+iii) Não corresponder a postos de trabalho de gerentes, administradores e ou sócios da empresa beneficiária, com exceção do autoemprego criado por beneficiários das prestações de desemprego, ou de gerentes remunerados em empresas novas, desde que a primeira despesa ocorra até 3 meses após a data da sua constituição;
+
+iv) Os postos de trabalho criados estarem diretamente associados ao desenvolvimento da operação objeto de apoio;
+
+v) Os postos de trabalho criados por uma operação só poderão ser validados para essa mesma operação.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-31.

@@ -1,4 +1,4 @@
-## Anexo VII — Tipologia D 1.1.1.3, «Investimentos em diversificação, comércio e serviços associados»
+## Anexo VII — Tipologia D 1.1.1.3, ‘Investimentos em diversificação, comércio e serviços associados’
 
 Despesas elegíveis e não elegíveis
 
@@ -8,7 +8,7 @@ Despesas elegíveis:
 
 São consideradas elegíveis as despesas relacionadas com as atividades a desenvolver, designadamente:
 
-1 - Elaboração de estudos e projetos de arquitetura e de engenharia associados ao investimento, desde que realizadas até seis meses antes da data de apresentação da candidatura, até ao limite de 5 % da despesa elegível total aprovada da operação;
+1 - Elaboração de estudos e projetos de arquitetura e de engenharia associados ao investimento, até ao limite de 5 % da despesa elegível total aprovada da operação;
 
 2 - Software aplicacional, propriedade industrial, planos de marketing e branding;
 
@@ -33,3 +33,5 @@ Despesas não elegíveis:
 11 - Equipamentos em estado de uso;
 
 12 - Trabalhos para a própria empresa.
+
+> Alterado pelo/a Anexo X do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2025-09-09, com efeitos a partir de 2025-05-31.

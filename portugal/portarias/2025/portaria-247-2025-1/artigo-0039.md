@@ -4,7 +4,7 @@
 
 a) Incidam na área geográfica correspondente ao território de intervenção do GAL;
 
-b) Tenham início após a data definida no aviso de apresentação das candidaturas;
+b) Não se encontrarem materialmente concluídas nem totalmente executadas, nos termos do disposto na alínea v) do artigo 5.º da presente portaria, à data da submissão da candidatura;
 
 c) Enquadrem-se na tipologia de ações prevista no artigo seguinte nas componentes «Conservação e valorização dos elementos patrimoniais», «Criação ou melhoria de infraestruturas de coletividades locais» e «Aldeias Inteligentes»;
 
@@ -43,3 +43,5 @@ f) Planeamento e desenvolvimento das atividades ou investimentos;
 g) Descrição dos recursos humanos, físicos e financeiros a afetar à iniciativa;
 
 h) Descrição das atividades de dinamização e respetivos meios de manutenção.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-31.

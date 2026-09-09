@@ -4,7 +4,7 @@
 
 a) Incidam na área geográfica correspondente ao território de intervenção do GAL;
 
-b) Tenham início após a data definida no aviso para a apresentação das candidaturas;
+b) Não se encontrarem materialmente concluídas nem totalmente executadas, nos termos do disposto na alínea v) do artigo 5.º da presente portaria, à data da submissão da candidatura;
 
 c) Apresentem coerência técnica;
 
@@ -24,4 +24,6 @@ b) Existência ou instalação, ao abrigo do investimento, de contadores de medi
 
 5 - Caso o investimento tenha incidência em massas de águas subterrâneas ou de superfície cujo estado tenha sido identificado como inferior a bom no plano de gestão de bacia hidrográfica por motivos ligados à quantidade de água, deve ser alcançada uma redução efetiva do consumo de água de 5 % que contribua para assegurar um bom estado dessas massas de água.
 
-6 - As condições previstas nos n.<sup>os </sup>3 e 4 não se aplicam a investimentos em instalações existentes que incidam unicamente na eficiência energética, a investimentos na criação de um reservatório nem a investimentos na utilização de água para reutilização que não tenham incidência em massas de águas subterrâneas ou de superfície.
+6 - As condições previstas nos n.os 3 e 4 não se aplicam a investimentos em instalações existentes que incidam unicamente na eficiência energética, a investimentos na criação de um reservatório nem a investimentos na utilização de água para reutilização que não tenham incidência em massas de águas subterrâneas ou de superfície.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-31.

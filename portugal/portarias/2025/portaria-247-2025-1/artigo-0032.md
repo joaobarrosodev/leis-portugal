@@ -30,4 +30,8 @@ c) Armazenamento e aquisição de pequenas estruturas de venda;
 
 d) Desenvolvimento de plataformas eletrónicas para vendas à distância e materiais promocionais;
 
-e) Criação ou modernização de infraestruturas nos espaços dos beneficiários referidos nas alíneas c) a f) do n.º 3 do artigo 29.º, tendo em vista o escoamento da produção local.
+e) Criação ou modernização de infraestruturas nos espaços dos beneficiários referidos nas alíneas c) a f) do n.º 3 do artigo 29.º, tendo em vista o escoamento da produção local;
+
+f) Serviços de apoio técnico a produtores agrícolas que comercializem em cadeias curtas de abastecimento agroalimentar.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2026-09-09.

@@ -18,12 +18,14 @@
 
 9 - Em casos excecionais e devidamente justificados, o IFAP, I. P., pode autorizar a prorrogação do prazo estabelecido no número anterior.
 
-10 - O disposto nos n.<sup>os </sup>2, 3, 6 e 7 não é aplicável aos projetos exclusivamente aprovados com custos unitários, sendo o número máximo de pedidos de pagamento definidos no respetivo aviso.
+10 - O disposto nos n.ºs 2, 3, 6 e 7 não é aplicável aos projetos exclusivamente aprovados com custos unitários, sendo o número máximo de pedidos de pagamento definidos no respetivo aviso.
 
-11 - Em alternativa ao adiantamento previsto no n.º 4, podem ser apresentados pedidos de pagamento a título de adiantamento contra fatura, relativos a despesas elegíveis faturadas e não pagas.
+11 - [Revogado.]
 
-12 - Os adiantamentos contra fatura são regularizados no prazo de 30 dias úteis após o seu recebimento, mediante a apresentação do comprovativo do pagamento integral da despesa.
+12 - [Revogado.]
 
-13 - Em caso de incumprimento do disposto no número anterior, a regularização dos adiantamentos contra fatura implica a reposição do valor adiantado, no prazo de 30 dias úteis, vencendo-se juros de mora desde a data do pagamento.
+13 - [Revogado.]
 
 14 - No ano do encerramento de PEPAC, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal da autoridade de gestão do PEPAC no continente, em www.pepacc.pt.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2026-09-09.

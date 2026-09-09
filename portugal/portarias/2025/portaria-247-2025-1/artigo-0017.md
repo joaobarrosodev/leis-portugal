@@ -6,7 +6,7 @@ a) Incidam na transformação de produtos agrícolas, cujo produto final resulta
 
 b) Incidam na área geográfica correspondente ao território de intervenção do GAL;
 
-c) Tenham início após a data definida no aviso para a apresentação das candidaturas;
+c) Não se encontrarem materialmente concluídas nem totalmente executadas, nos termos do disposto na alínea v) do artigo 5.º da presente portaria, à data da submissão da candidatura;
 
 d) Evidenciem viabilidade económica e financeira, medida através do valor atualizado líquido (VAL), tendo a atualização como referência a taxa de refinanciamento (REFI) do Banco Central Europeu, em vigor à data de início do período de apresentação de candidaturas do respetivo aviso;
 
@@ -17,3 +17,5 @@ f) Cumpram as disposições legais aplicáveis aos investimentos propostos, desi
 g) Não contemplem investimentos cuja decisão ainda se encontre pendente, ou que já tenham sido aprovados ou financiados ao abrigo do FEADER, bem como ao abrigo de outros fundos europeus, exceto nas situações em que tenha sido apresentada desistência.
 
 2 - A aplicabilidade do critério de elegibilidade previsto na alínea e) do número anterior do presente artigo pode ser dispensada nos termos a determinar por aviso para a apresentação de candidaturas.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-31.
