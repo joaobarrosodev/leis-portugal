@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2026-02-04 | Portaria n.º 58/2026/1 |
 | 2026-04-09 | Portaria n.º 154/2026/1 |
 | 2026-08-01 | Portaria n.º 320-C/2026/1 |
+| 2026-09-09 | Portaria n.º 426/2026/1 |

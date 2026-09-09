@@ -12,7 +12,7 @@ d) Conservar os documentos relativos à realização da operação, em suporte d
 
 e) Manter as condições legais necessárias ao exercício da atividade;
 
-f) Ter um sistema de contabilidade organizada ou simplificada, de acordo com o legalmente exigido;
+f) Comprovar a não interrupção da execução da operação por período superior a 90 dias seguidos através da apresentação de pedido de pagamento no mesmo prazo, não relevando para este efeito o pedido de pagamento a título de adiantamento;
 
 g) Dispor de um processo relativo à operação, preferencialmente em suporte digital, com toda a documentação relacionada com a mesma devidamente organizada, incluindo o suporte de um sistema de contabilidade para todas as transações referentes à operação;
 
@@ -56,6 +56,10 @@ n) Apresentar plano de prevenção, monitorização e contingência para situaç
 
 4 - Em casos excecionais e devidamente justificados, o presidente da Comissão Diretiva da Autoridade de Gestão do PEPAC no Continente pode autorizar a prorrogação dos prazos estabelecidos na alínea a), f) e g) do n.º 2 do presente artigo.
 
-5 - O incumprimento da obrigação prevista nas alíneas a) e f) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+5 - Sem prejuízo do disposto no número anterior, o incumprimento da obrigação prevista nas alíneas a) e f) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação
 
-6 - O incumprimento dos prazos de execução previstos no artigo seguinte constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+6 - Sem prejuízo do disposto no n.º 9 do artigo 25.º da presente portaria, o incumprimento do n.º 8 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+7 - O incumprimento dos prazos de execução previstos no artigo seguinte constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 12.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-07-15.
