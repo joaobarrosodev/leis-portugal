@@ -2,7 +2,7 @@
 
 1 - Podem beneficiar dos apoios previstos na presente portaria as operações que se enquadrem nos objetivos do artigo 2.º, que tenham um investimento total superior a 50 000 euros, e que reúnam as seguintes condições:
 
-a) Tenham início após a data definida no aviso para apresentação das candidaturas;
+a) Não se encontrarem materialmente concluídas nem totalmente executadas, nos termos do disposto na alínea d) do artigo 3.º da presente portaria, à data da submissão da candidatura;
 
 b) Evidenciem viabilidade económica e financeira, medida através do valor atualizado líquido (VAL), tendo a atualização como referência a taxa de refinanciamento (REFI) do Banco Central Europeu, em vigor à data de início de submissão de candidaturas constante do respetivo aviso para apresentação das candidaturas;
 
@@ -12,7 +12,7 @@ d) Cumpram as disposições legais aplicáveis aos investimentos propostos, desi
 
 e) Não contemplem investimentos cuja decisão ainda se encontre pendente, ou que já tenham sido aprovados ou financiados ao abrigo do FEADER, bem como ao abrigo de outros fundos europeus, exceto nas situações em que tenha sido apresentada desistência.
 
-2 - Para além dos critérios referidos no número anterior, as candidaturas apresentadas no âmbito da tipologia C 2.1.2 "Investimento agrícola para melhoria do desempenho ambiental", devem, ainda, reunir, quando aplicável, as seguintes condições:
+2 - Para além dos critérios referidos no número anterior, as candidaturas apresentadas no âmbito da tipologia C 2.1.2 «Investimento agrícola para melhoria do desempenho ambiental», devem, ainda, reunir, quando aplicável, as seguintes condições:
 
 a) Quanto a investimentos relacionados com o clima e energia, os mesmos devem:
 
@@ -42,7 +42,7 @@ ii) Promover o estado de conservação dos valores naturais de biodiversidade do
 
 d) Os investimentos no setor animal devem promover a melhoria do bem-estar animal.
 
-3 - O critério de elegibilidade previsto na alínea b) do n.º 1 não é aplicável a candidaturas relativas à tipologia C 2.1.2 "Investimento agrícola para melhoria do desempenho ambiental", nem aos investimentos complementares de natureza ambiental ou de melhoria das condições de segurança no trabalho, constantes de candidaturas apresentadas no âmbito da tipologia C 2.1.1 "Investimento Produtivo Agrícola - Modernização".
+3 - O critério de elegibilidade previsto na alínea b) do n.º 1 não é aplicável a candidaturas relativas à tipologia C 2.1.2 «Investimento agrícola para melhoria do desempenho ambiental», nem aos investimentos complementares de natureza ambiental ou de melhoria das condições de segurança no trabalho, constantes de candidaturas apresentadas no âmbito da tipologia C 2.1.1 «Investimento Produtivo Agrícola - Modernização».
 
 4 - A aplicabilidade do critério de elegibilidade previsto na alínea c) do n.º 1 pode ser dispensada nos termos a determinar por aviso para apresentação de candidaturas.
 
@@ -56,6 +56,8 @@ b) Existência ou instalação, ao abrigo do investimento, de contadores de medi
 
 7 - Caso o investimento tenha incidência em massas de águas subterrâneas ou de superfície cujo estado tenha sido identificado como inferior a bom no plano de gestão de bacia hidrográfica por motivos ligados à quantidade de água, deve ser alcançada uma redução efetiva do consumo de água de 5 % que contribua para assegurar um bom estado dessas massas de água.
 
-8 - As condições previstas nos n.<sup>os </sup>5 e 6 não se aplicam a investimentos em instalações existentes que incidam unicamente na eficiência energética, a investimentos na criação de um reservatório nem a investimentos na utilização de água para reutilização que não tenham incidência em massas de águas subterrâneas ou de superfície.
+8 - As condições previstas nos n.ºs 6 e 7 não se aplicam a investimentos em instalações existentes que incidam unicamente na eficiência energética, a investimentos na criação de um reservatório nem a investimentos na utilização de água para reutilização que não tenham incidência em massas de águas subterrâneas ou de superfície.
 
 9 - Nos territórios não abrangidos por Estratégias de Desenvolvimento Local, aprovadas no âmbito do Eixo D do PEPAC no continente, são admitidas operações com investimento total inferior a 50 000 euros e igual ou superior a 5000 euros.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2024-10-22.
