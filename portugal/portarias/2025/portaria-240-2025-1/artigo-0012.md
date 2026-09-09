@@ -24,7 +24,7 @@ j) Repor os montantes indevidamente recebidos e cumprir as sanções administrat
 
 2 - Além do disposto no artigo 13.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, referido no número anterior do presente artigo, os beneficiários dos apoios constantes na presente portaria são, ainda, obrigados a:
 
-a) Comprovar o início da execução física da operação no prazo definido para o efeito, através da apresentação, no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento;
+a) Comprovar o início da execução física da operação no prazo definido para o efeito, através da apresentação de pedido de pagamento no mesmo prazo, não relevando para este efeito o pedido de pagamento a título de adiantamento, sem prejuízo do disposto no n.º 5 do presente artigo;
 
 b) Cumprir os normativos legais em matéria de contratação pública relativamente à execução das operações, quando aplicável;
 
@@ -34,10 +34,18 @@ d) Manter a situação tributária e contributiva regularizada perante a adminis
 
 e) Não locar ou alienar os equipamentos, as plantações e as instalações cofinanciadas, durante o período de cinco anos a contar da liquidação do último pagamento, sem a prévia autorização da autoridade de gestão do PEPAC no continente;
 
-f) Não interromper a execução da operação por período superior a 90 dias seguidos;
+f) Comprovar a não interrupção da execução da operação por período superior a 90 dias seguidos através da apresentação de pedido de pagamento no mesmo prazo, não relevando para este efeito o pedido de pagamento a título de adiantamento, sem prejuízo do disposto no n.º 5 do presente artigo;
 
 g) Manter a titularidade das parcelas que intercetam o polígono de investimento e o respetivo registo atualizado no Sistema de Informação Parcelar, durante o período de cinco anos a contar da liquidação do último pagamento.
 
-3 - Em casos excecionais e devidamente justificados, o presidente da comissão diretiva da autoridade de gestão do PEPAC no continente pode autorizar a prorrogação das obrigações previstas nas alíneas a) e f) do n.º 2 do presente artigo.
+3 - Em casos excecionais e devidamente justificados, o presidente da comissão diretiva da autoridade de gestão do PEPAC no continente pode autorizar a prorrogação do prazo estabelecido nas alíneas a) e f) do n.º 2 do presente artigo.
 
-4 - O incumprimento da obrigação prevista na alínea f) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+4 - Sem prejuízo do disposto no número anterior, o incumprimento das obrigações previstas nas alíneas a) e f) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+5 - No caso de operação inteiramente sujeita a custos unitários, as obrigações previstas nas alíneas a) e f) do n.º 2 são comprovadas através da submissão de pedido de pagamento ou da apresentação de fotografia digital georreferenciada e datada, recolhida dentro do prazo definido ou através da apresentação de documento comprovativo a definir em normativo específico.
+
+6 - Sem prejuízo do disposto no n.º 9 do artigo 15.º da presente portaria, o incumprimento do n.º 8 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+7 - O incumprimento dos prazos de execução previstos no artigo seguinte constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-28.
