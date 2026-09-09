@@ -35,3 +35,13 @@ d) Apresentar relatórios anuais de progresso, até 28 de fevereiro de cada ano,
 e) Apresentar o relatório final de execução, até 90 dias seguidos após a conclusão do plano de ação, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente.
 
 3 - Os relatórios previstos no número anterior estão sujeitos a aprovação pela autoridade de gestão do PEPAC no continente.
+
+4 - Para além do disposto nos números anteriores, os beneficiários devem manter os critérios de seleção que tenham contribuído para a pontuação da VGO, previstos no correspondente aviso para apresentação de candidaturas, nos termos e condições aprovados.
+
+5 - Em caso excecionais e devidamente justificados, o presidente da Comissão Diretiva da Autoridade de Gestão do PEPAC no continente pode autorizar a prorrogação dos prazos previstos nas alíneas d) e e) do n.º 2 do presente artigo.
+
+6 - Sem prejuízo do disposto no número anterior, o incumprimento da obrigação prevista na alínea e) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+7 - Sem prejuízo do disposto no n.º 4 do artigo 16.º da presente portaria, o incumprimento do n.º 3 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 8.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2024-09-19.
