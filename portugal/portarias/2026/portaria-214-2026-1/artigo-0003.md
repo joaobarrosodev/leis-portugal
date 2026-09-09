@@ -16,12 +16,16 @@ f) «Exploração agrícola», o conjunto das unidades de produção utilizadas 
 
 g) «Fenómenos climatéricos adversos equiparáveis a catástrofes naturais», as condições meteorológicas desfavoráveis, como a geada, as tempestades, o granizo, o gelo, as chuvas fortes ou persistentes, as secas graves que afetam o potencial produtivo;
 
-h) «Organismos de quarentena ou outros regulados», praga ou doença para a qual é necessário adotar medidas a fim de prevenir a sua introdução e propagação na totalidade do território da União Europeia, ou que, não sendo de quarentena, estejam sujeitas a medidas oficiais de controlo;
+h) «Operações não concluídas materialmente nem totalmente executadas», todas as operações que apresentem uma execução física ou financeira igual ou inferior a 50 %;
 
-i) «Plano de ação», plano de contingência oficial que contém informações sobre o processo de tomada de decisão, os procedimentos e os protocolos a seguir, bem como os recursos a disponibilizar em caso de confirmação oficial ou suspeita da presença de um organismo de quarentena;
+i) «Organismos de quarentena ou outros regulados», praga ou doença para a qual é necessário adotar medidas a fim de prevenir a sua introdução e propagação na totalidade do território da União Europeia, ou que, não sendo de quarentena, estejam sujeitas a medidas oficiais de controlo;
 
-j) «Medida fitossanitária», ações determinadas pela autoridade nacional fitossanitária para prevenir, erradicar ou controlar um organismo de quarentena ou outros regulados;
+j) «Plano de ação», plano de contingência oficial que contém informações sobre o processo de tomada de decisão, os procedimentos e os protocolos a seguir, bem como os recursos a disponibilizar em caso de confirmação oficial ou suspeita da presença de um organismo de quarentena;
 
-k) «Poda sanitária», o processo de remoção de partes de plantas, nomeadamente lançamentos e pernadas secas, doentes, danificados ou infestados por pragas ou doenças, com o objetivo de melhorar a saúde da planta, prevenir a propagação e promover um crescimento equilibrado;
+k) «Medida fitossanitária», ações determinadas pela autoridade nacional fitossanitária para prevenir, erradicar ou controlar um organismo de quarentena ou outros regulados;
 
-l) «Potencial produtivo», os ativos fixos tangíveis e os ativos biológicos.
+l) «Poda sanitária», o processo de remoção de partes de plantas, nomeadamente lançamentos e pernadas secas, doentes, danificados ou infestados por pragas ou doenças, com o objetivo de melhorar a saúde da planta, prevenir a propagação e promover um crescimento equilibrado;
+
+m) «Potencial produtivo», os ativos fixos tangíveis e os ativos biológicos.
+
+> Alterado pelo/a Artigo 13.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2026-05-12.

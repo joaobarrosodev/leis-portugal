@@ -44,4 +44,8 @@ g) Manter a titularidade das parcelas que intercetam o polígono de investimento
 
 5 - No caso de operação inteiramente sujeita a custos unitários, as obrigações previstas nas alíneas a) e f) do n.º 2 são comprovadas através da submissão de pedido de pagamento ou da apresentação de fotografia digital georreferenciada e datada, recolhida dentro do prazo definido ou através da apresentação de documento comprovativo a definir em normativo específico.
 
-6 - O incumprimento dos prazos de execução previstos no artigo seguinte constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+6 - Sem prejuízo do disposto no n.º 9 do artigo 17.º da presente portaria, o incumprimento do n.º 8 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+7 - O incumprimento dos prazos de execução previstos no artigo seguinte constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 13.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2026-05-12.
