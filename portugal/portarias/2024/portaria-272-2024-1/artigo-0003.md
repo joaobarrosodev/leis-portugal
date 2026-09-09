@@ -6,6 +6,8 @@ a) "Contrato de parceria" o documento de constituição de uma parceria com ou s
 
 b) "Entidade gestora da parceria" a entidade responsável pela gestão administrativa e executiva da parceria, designada pelos respetivos membros para a representar, submeter o termo de aceitação e apresentar os pedidos de pagamento.
 
+c) “Operações não concluídas materialmente nem totalmente executadas”, todas as operações que apresentem uma execução física ou financeira igual ou inferior a 50 %;
+
 2 - No âmbito da tipologia conservação e melhoramento de recursos genéticos animais, entende-se por:
 
 a) "Avaliação genética" o conjunto de procedimentos baseados na utilização de registos genealógicos, genómicos e produtivos e em modelos matemáticos adequados e devidamente testados, com o objetivo de se estimar o valor genético dos animais para uma ou diversas características de interesse, segundo os métodos aprovados pela Direção-Geral de Alimentação e Veterinária (DGAV);
@@ -61,3 +63,5 @@ ii) "Partes de planta", estacas caulinares, estacas foliares e estacas radicular
 iii) "Unidades de sementes", pinhas, infrutescências, frutos e sementes destinadas à produção de plantas para arborização;
 
 iv) "Povoamento florestal", a área ocupada com árvores florestais com uma percentagem de coberto no mínimo de 10 %, que ocupa uma área no mínimo de 0,5 ha e largura não inferior a 20 m.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2024-10-22.
