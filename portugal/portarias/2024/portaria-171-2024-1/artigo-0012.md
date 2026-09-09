@@ -24,7 +24,7 @@ i) Repor os montantes indevidamente recebidos e cumprir as sanções administrat
 
 a) Comprovar a execução da operação, através da apresentação de pedido de pagamento, nos termos do n.º 2 do artigo 14.ºda presente portaria;
 
-b) Manter as condições de elegibilidade durante os três anos do período de compromisso;
+b) Manter as condições de elegibilidade da candidatura nos termos da alínea e) do n.º 2 do artigo 5.º da presente portaria, durante o período de três anos, com início após a data de assinatura do termo de aceitação;
 
 c) Partilhar com a Administração Pública os dados não pessoais relativos à atividade e à exploração apícola;
 
@@ -43,3 +43,9 @@ a) O número de colmeias instaladas é igual ou superior a 25 % dos apiários ob
 b) Os apiários recuperam a sua dimensão inicial, após o período de transumância.
 
 4 - A partilha de dados prevista na alínea c) do n.º 2 corresponde a dados relevantes para a promoção da digitalização da agricultura, que não se destinam a qualquer atividade de controlo ou fiscalização, sendo os mesmos estabelecidos em orientação técnica transversal da AGN.
+
+5 - Sem prejuízo do disposto no n.º 3 do artigo 14.º da presente portaria, o incumprimento da obrigação prevista na alínea a) do n.º 2 durante dois anos consecutivos constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+6 - O incumprimento do prazo de execução previsto no n.º 2 do artigo seguinte constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2024-06-25.

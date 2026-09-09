@@ -6,8 +6,6 @@ a) Contemplem, no mínimo, 10 colmeias por candidatura, sendo que cada apiário 
 
 b) Contemplem apiários georreferenciados no Sistema Nacional de Informação e Registo Animal (SNIRA);
 
-c) Respeitem uma distância mínima, entre apiários, de:
+c) [Revogada.]
 
-i) 400 m, para apiários entre 11 e 30 colmeias;
-
-ii) 800 m, para apiários entre 31 e 100 colmeias.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2027-01-01.
