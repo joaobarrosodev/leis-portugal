@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Assunção de compromissos
 
-1 - Até ao 5.º dia útil de cada mês, devem as entidades determinar os fundos disponíveis de acordo com o disposto no artigo 5.º do presente diploma.
+1 - Até ao 5.º dia útil de cada mês, deve a entidade coordenadora do programa proceder à fixação dos fundos disponíveis das entidades do programa, a partir da comunicação mensal da Entidade Orçamental, prevista no n.º 4 do artigo 5.º, dando indicação sobre o limite a considerar no que respeita às alíneas a), b) e d) do n.º 1 do artigo 5.º relativamente a cada programa.
 
 2 - Os compromissos assumidos não podem ultrapassar os fundos disponíveis.
 
@@ -16,7 +16,7 @@ c) Emitido um número de compromisso válido e sequencial que é refletido na or
 
 5 - O cumprimento do previsto no n.º 2 é verificado através das declarações eletrónicas das entidades, nos suportes informáticos relevantes, por parte das seguintes instituições:
 
-a) Direção-Geral do Orçamento (DGO), no subsector da administração central;
+a) Entidade Orçamental, no subsetor da administração central;
 
 b) Direções Regionais de Finanças que reportam à DGO, no subsector da administração regional;
 
@@ -27,3 +27,5 @@ d) Direção-Geral das Autarquias Locais (DGAL), no subsector da administração
 e) Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), no subsector da segurança social.
 
 6 - O incumprimento do disposto nos n.os 1 a 3 é comunicado pelas entidades referidas no número anterior aos membros do Governo responsáveis pela área das finanças e da respetiva tutela para efeitos de eventual auditoria, a cargo da Inspeção-Geral de Finanças ou da inspeção sectorial, em função da gravidade ou da materialidade da situação, e à DGO, para efeitos de publicação mensal da lista das entidades incumpridoras e da natureza do incumprimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 180/2026 - Diário da República n.º 175/2026, Série I de 2026-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2026-1168451281), em vigor a partir de 2026-09-10.
