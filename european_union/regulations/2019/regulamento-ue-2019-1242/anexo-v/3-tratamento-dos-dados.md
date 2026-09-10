@@ -32,7 +32,29 @@
 
 3.2.14. Modelo de resistência aerodinâmica;
 
-3.2.15. O ficheiro no formato de valores separados por vírgulas (CSV), com o mesmo nome do ficheiro de trabalho e com a extensão «.vsum», que contém os resultados agregados para cada simulação de perfil de exploração e carga útil.
+3.2.15. O ficheiro no formato de valores separados por vírgulas (CSV), com o mesmo nome do ficheiro de trabalho e com a extensão «.vsum», que contém os resultados agregados para cada simulação de perfil de exploração e carga útil;
+
+3.2.16. Ficheiro de informações do veículo (FIV);
+
+3.2.17. Nome e endereço do fabricante do motor de combustão interna;
+
+3.2.18. Marca (designação comercial do fabricante do motor de combustão interna);
+
+3.2.19. Nome e endereço do fabricante do sistema de máquina elétrica/IEPC/IHPC de tipo 1;
+
+3.2.20. Marca (designação comercial do fabricante do sistema de máquina elétrica/IEPC/IHPC de tipo 1);
+
+3.2.21. Nome e endereço do fabricante da pilha de combustível;
+
+3.2.22. Marca (designação comercial do fabricante da pilha de combustível);
+
+3.2.23. Nome e endereço do fabricante do sistema de armazenamento de energia elétrica;
+
+3.2.24. Marca (designação comercial do fabricante do sistema de armazenamento de energia elétrica);
+
+3.2.25. Coeficiente K (W/m^2^-K);
+
+3.2.26. Número do certificado de aprovação ADR para reboques EX/III.
 
 3.3. Se uma autoridade competente ou um fabricante detetar erros nos dados apresentados, deve comunicá-los sem demora à Comissão e à Agência Europeia do Ambiente, apresentando um relatório de comunicação de erros à Agência e enviando uma mensagem de correio eletrónico para os endereços referidos no ponto 1.1.
 

@@ -18,7 +18,7 @@ Em que:
 
 *PL5-LH* é o valor da carga útil média do subgrupo de veículos 5-LH, determinado de acordo com o ponto 2.5.1.
 
-| Subgrupo de veículos (*sg*) [(^1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0026) | Quilometragem anual AMsg (km) |
+| Subgrupo de veículos (*sg*) [(^1^)](http://publications.europa.eu/resource/cellar/23c9721d-abe9-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0026) | Quilometragem anual AMsg (km) |
 | --- | --- |
 | 53, 53v | 58 000 |
 | 54 | 58 000 |
@@ -49,7 +49,7 @@ Em que:
 | 16-EHC | 107 000 |
 | (^1^) Ver as definições no ponto 1.1. |  |
 
-| Subgrupo de veículos (sg) [(^*1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0027) | Quilometragem anual AMsg (km) |
+| Subgrupo de veículos (sg) [(^*1^)](http://publications.europa.eu/resource/cellar/23c9721d-abe9-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0027) | Quilometragem anual AMsg (km) |
 | --- | --- |
 | 31-LF | 60 000 |
 | 31-L1 | 60 000 |
@@ -69,7 +69,7 @@ Em que:
 | 39-FE | 60 000 |
 | (^*1^) Ver as definições no ponto 1.1. |  |
 
-| Subgrupo de veículos (sg) [(^*1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0028) | Quilometragem anual AMsg (km) |
+| Subgrupo de veículos (sg) [(^*1^)](http://publications.europa.eu/resource/cellar/23c9721d-abe9-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0028) | Quilometragem anual AMsg (km) |
 | --- | --- |
 | 111, 111V,112, 112V, 113 | 52 000 |
 | 121, 121V, 122, 122V, 123, 123V, 124, 124V, 125, 126, 131, 131v, 132, 132v, 133 | 77 000 |

@@ -1,6 +1,6 @@
 ### PARTE C: INTERVALOS DE VARIAÇÃO DOS VALORES DE RESISTÊNCIA AERODINÂMICA (CdxA) PARA EFEITOS DE PUBLICAÇÃO NOS TERMOS DO ARTIGO 13.º-C
 
-Para efeitos de disponibilização pública do valor CdxA especificado na entrada 23 nos termos do artigo 13.º-C, a Comissão utiliza os intervalos definidos no seguinte quadro, que contém o intervalo correspondente a cada valor CdxA:
+Para efeitos de disponibilização pública do valor CdxA constante do ficheiro de registos do fabricante, nos termos do artigo 13.º-C, a Comissão utiliza os intervalos definidos no seguinte quadro, que contém o intervalo correspondente a cada valor CdxA:
 
 | Intervalo | Valor do parâmetro CdxA [m2] |  |
 | --- | --- | --- |
