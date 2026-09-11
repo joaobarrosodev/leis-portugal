@@ -1,10 +1,12 @@
 ###### Artigo 21.º — Efeitos da decisão
 
-1 - A decisão de admissibilidade do pedido de proteção internacional determina a instrução do procedimento nos termos do previsto na secção III do capítulo III.
+1 - A decisão de aceitação do pedido determina a instrução do procedimento nos termos do previsto na secção iii do presente capítulo.
 
-2 - A decisão de não admissibilidade do pedido determina a notificação do requerente para abandono do país no prazo de 20 dias, caso se encontre em situação irregular.
+2 - A decisão de não aceitação do pedido determina a instauração, por parte da Polícia de Segurança Pública (PSP), de processo de afastamento coercivo nos termos previstos no regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional, aprovado pela Lei n.º 23/2007, de 4 de julho.
 
-3 - Caso o requerente não cumpra o disposto no número anterior, a AIMA, I. P., deve promover o processo com vista ao seu afastamento coercivo, nos termos previstos no regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional, aprovado pela Lei n.º 23/2007, de 4 de julho, na sua redação atual.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170).
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

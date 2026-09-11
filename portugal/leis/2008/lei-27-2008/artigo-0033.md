@@ -1,21 +1,25 @@
 ###### Artigo 33.º — Apresentação de um pedido subsequente
 
-1 - O requerente ao qual tenha sido negado o direito de proteção internacional pode, sem prejuízo do decurso dos prazos previstos para a respetiva impugnação jurisdicional, apresentar um pedido subsequente, sempre que disponha de novos elementos de prova que lhe permitam beneficiar daquele direito ou quando entenda que cessaram os motivos que fundamentaram a decisão de inadmissibilidade ou de recusa do pedido de proteção internacional.
+1 - O requerente cujo pedido de proteção internacional tenha sido objeto de uma decisão definitiva, independentemente de tal decisão ter sido proferida por outro Estado-Membro, pode apresentar um pedido subsequente.
 
 2 - O pedido subsequente é dirigido ao SEF e deve ser instruído com todos os documentos de prova que fundamentam a sua apresentação, podendo o SEF conceder ao requerente um prazo razoável para apresentar novos factos, informações ou elementos de prova.
 
-3 - O SEF informa o representante do ACNUR e o CPR enquanto organização não governamental que atue em seu nome da apresentação de pedido subsequente.
+3 - [Revogado.]
 
-4 - O SEF procede à apreciação preliminar do pedido no prazo máximo de 10 dias a contar da sua apresentação ou da data de apresentação dos elementos que, nos termos do n.º 2, tenham sido solicitados ao requerente.
+4 - A AIMA, IP, procede à apreciação preliminar do pedido, nos termos do n.º 3 do artigo 55.º do Regulamento (UE) 2024/1348, no prazo de 10 dias a contar da sua apresentação.
 
 5 - Quando da apreciação preliminar resultem indícios de que o requerente preenche as condições para beneficiar do direito de proteção internacional, o procedimento segue os termos previstos nos artigos 27.º e seguintes, podendo ser dispensada a realização de diligências de prova já produzidas no processo anterior que aproveitem ao requerente.
 
-6 - Caso se conclua que não foram apresentados novos elementos de prova o diretor nacional do SEF profere decisão de inadmissibilidade do pedido, notificando de imediato o requerente, numa língua que este compreenda ou seja razoável presumir que compreenda, dos motivos da decisão atendendo ao resultado da apreciação preliminar, bem como da possibilidade de impugnação jurisdicional, perante os tribunais administrativos, no prazo de quatro dias, com efeito suspensivo.
+6 - Caso se conclua que não foram apresentados novos elementos de prova, o conselho diretivo da AIMA, IP, profere decisão de não aceitação, por o pedido ser considerado inadmissível, notificando de imediato o requerente, numa língua que este compreenda ou seja razoável presumir que compreenda, dos motivos da decisão, bem como da possibilidade de impugnação judicial perante os tribunais administrativos, no prazo de cinco dias.
 
-7 - À impugnação jurisdicional referida no número anterior são aplicáveis a tramitação e os prazos previstos no artigo 110.º do Código de Processo nos Tribunais Administrativos, com exceção do disposto no respetivo n.º 3.
+7 - À impugnação judicial referida no número anterior são aplicáveis a tramitação e os prazos previstos no artigo 110.º do Código de Processo nos Tribunais Administrativos, com exceção do disposto no respetivo n.º 3.
 
-8 - O recurso jurisdicional das decisões respeitantes à impugnação jurisdicional referida no n.º 1 tem efeito meramente devolutivo.
+8 - O recurso judicial das decisões respeitantes à impugnação judicial referida no n.º 6 tem efeito meramente devolutivo.
 
-9 - Quando o requerente se encontre em território nacional, a notificação da decisão a que se refere o n.º 6 menciona ainda que deve abandonar o país no prazo de 20 dias, ficando sujeito ao regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional após o termo do referido prazo, salvo quando o requerente beneficie já de prazo mais favorável, por força do disposto na presente lei.
+9 - Quando o requerente se encontre em território nacional, a decisão é igualmente comunicada à PSP, para efeitos de instauração do respetivo processo de afastamento coercivo.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170).
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

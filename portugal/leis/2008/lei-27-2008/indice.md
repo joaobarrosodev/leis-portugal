@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 12.º — Efeitos do pedido de proteção internacional sobre infrações relativas à entrada no país](artigo-0012.md)
 
-[Artigo 13.º — Apresentação do pedido](artigo-0013.md)
+[Artigo 13.º — Acesso ao procedimento](artigo-0013.md)
 
 [Artigo 14.º — Comprovativo de apresentação do pedido e informações](artigo-0014.md)
 
@@ -48,29 +48,33 @@
 
 [Artigo 16.º — Declarações](artigo-0016.md)
 
-[Artigo 17.º — Transcrição ou relatório de declarações](artigo-0017.md)
+[Artigo 17.º — Relatório e gravação da prestação de declarações](artigo-0017.md)
 
-[Artigo 17.º-A — Garantias processuais especiais](artigo-0017-a.md)
+[Artigo 17-A — Requerentes com necessidades de garantias processuais e de acolhimento especiais](artigo-0017-a.md)
+
+[Artigo 17.º-B — Avaliação das necessidades processuais e de acolhimento especiais](artigo-0017-b.md)
 
 [Artigo 18.º — Apreciação do pedido](artigo-0018.md)
 
-[Artigo 19.º — Tramitação acelerada](artigo-0019.md)
+[Artigo 19.º — Procedimento de tramitação acelerada](artigo-0019.md)
 
-[Artigo 19.º-A — Pedidos inadmissíveis](artigo-0019-a.md)
+[Artigo 19-A — Pedidos inadmissíveis](artigo-0019-a.md)
 
 [Artigo 20.º — Competência para apreciar e decidir](artigo-0020.md)
 
 [Artigo 21.º — Efeitos da decisão](artigo-0021.md)
 
-[Artigo 22.º — Impugnação jurisdicional](artigo-0022.md)
+[Artigo 22.º — Impugnação judicial](artigo-0022.md)
 
 #### Secção II — Pedidos apresentados nos postos de fronteira
 
-[Artigo 23.º — Regime especial](artigo-0023.md)
+[Artigo 23.º — Procedimento de asilo na fronteira](artigo-0023.md)
+
+[Artigo 23.º-A — Monitorização do respeito pelos direitos fundamentais](artigo-0023-a.md)
 
 [Artigo 24.º — Apreciação do pedido e decisão](artigo-0024.md)
 
-[Artigo 25.º — Impugnação jurisdicional](artigo-0025.md)
+[Artigo 25.º — Impugnação judicial](artigo-0025.md)
 
 [Artigo 26.º — Efeitos do pedido e da decisão](artigo-0026.md)
 
@@ -84,7 +88,7 @@
 
 [Artigo 29.º — Decisão](artigo-0029.md)
 
-[Artigo 30.º — Impugnação jurisdicional](artigo-0030.md)
+[Artigo 30.º — Impugnação judicial](artigo-0030.md)
 
 [Artigo 31.º — Efeitos da decisão de recusa](artigo-0031.md)
 
@@ -96,27 +100,39 @@
 
 #### Secção V — Reinstalação de refugiados
 
-[Artigo 33.º-A — Apresentação de um pedido na sequência de uma decisão de afastamento](artigo-0033-a.md)
+[Artigo 33-A — Apresentação de um pedido na sequência de uma decisão de afastamento](artigo-0033-a.md)
 
 [Artigo 34.º — Aplicação extensiva](artigo-0034.md)
 
-#### Secção VI — Reinstalação de refugiados
+#### Secção VI — Reinstalação e admissão por motivos humanitários
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
 
-[Artigo 35.º — Pedido de reinstalação](artigo-0035.md)
+[Artigo 35.º — Reinstalação e admissão por motivos humanitários](artigo-0035.md)
 
-#### Secção VII — Regime de colocação ou manutenção em centro de instalação temporária
+#### Secção VII — Regime de detenção em centro de instalação temporária
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
 
-[Artigo 35.º-A — Colocação ou manutenção em centro de instalação temporária](artigo-0035-a.md)
+[Artigo 35-A — Detenção](artigo-0035-a.md)
 
-[Artigo 35.º-B — Condições de colocação ou manutenção em centro de instalação temporária](artigo-0035-b.md)
+[Artigo 35-B — Condições de detenção em centro de instalação temporária](artigo-0035-b.md)
 
-### Capítulo IV — Procedimento especial de determinação do Estado responsável pela análise do pedido de proteção internacional
+[Artigo 35.º-C — Detenção de requerentes com necessidades de acolhimento especiais](artigo-0035-c.md)
+
+### Capítulo IV — Determinação do Estado responsável e mecanismo de solidariedade
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
+
+#### Secção I — Procedimento especial de determinação do Estado responsável pela análise do pedido de proteção internacional
+
+> Aditado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 [Artigo 36.º — Determinação do Estado responsável](artigo-0036.md)
 
@@ -128,6 +144,22 @@
 
 [Artigo 40.º — Pedido de proteção internacional apresentado em outro Estado membro da União Europeia](artigo-0040.md)
 
+#### Secção II — Mecanismo de solidariedade
+
+> Aditado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
+
+[Artigo 40.º-A — Mecanismo de solidariedade](artigo-0040-a.md)
+
+[Artigo 40.º-B — Reserva anual de solidariedade](artigo-0040-b.md)
+
+[Artigo 40.º-C — Recolocação noutro Estado-Membro](artigo-0040-c.md)
+
+[Artigo 40.º-D — Recolocação em território nacional](artigo-0040-d.md)
+
+[Artigo 40.º-E — Assunção da responsabilidade por Portugal](artigo-0040-e.md)
+
+[Artigo 40.º-F — Pedido de assunção da responsabilidade a outro Estado-Membro](artigo-0040-f.md)
+
 ### Capítulo V — Perda do direito de protecção internacional
 
 [Artigo 41.º — Causas de cessação, revogação, supressão ou recusa de renovação do direito de protecção internacional](artigo-0041.md)
@@ -136,7 +168,7 @@
 
 [Artigo 43.º — Competência para declarar a perda do direito de proteção internacional e o afastamento do território nacional](artigo-0043.md)
 
-[Artigo 44.º — Impugnação jurisdicional](artigo-0044.md)
+[Artigo 44.º — Impugnação judicial](artigo-0044.md)
 
 [Artigo 45.º — Comunicações](artigo-0045.md)
 
@@ -164,7 +196,7 @@
 
 [Artigo 54.º — Direito ao trabalho](artigo-0054.md)
 
-[Artigo 55.º — Programas e medidas de emprego e formação profissional](artigo-0055.md)
+[Artigo 55.º — Cursos de línguas, de educação cívica e de formação vocacional](artigo-0055.md)
 
 #### Secção III — Condições materiais de acolhimento e cuidados de saúde
 
@@ -174,15 +206,19 @@
 
 [Artigo 58.º — Montantes dos subsídios](artigo-0058.md)
 
-[Artigo 59.º — Garantias suplementares em matéria de alojamento](artigo-0059.md)
+[Artigo 59.º — Disposições em matéria de condições materiais de acolhimento](artigo-0059.md)
 
 #### Secção IV — Redução ou cessação do benefício das condições de acolhimento
 
 [Artigo 60.º — Redução e cessação do benefício das condições de acolhimento](artigo-0060.md)
 
-#### Secção V — Garantias de eficácia do sistema de acolhimento
+#### Secção V — Sistema nacional de acolhimento de requerentes e beneficiários de proteção internacional
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 [Artigo 61.º — Competências](artigo-0061.md)
+
+[Artigo 61.º-A — Financiamento das respostas de acolhimento](artigo-0061-a.md)
 
 [Artigo 62.º — Pessoal e recursos](artigo-0062.md)
 
@@ -196,7 +232,7 @@
 
 [Artigo 66.º — Informação](artigo-0066.md)
 
-[Artigo 67.º — Título de residência](artigo-0067.md)
+[Artigo 67.º — Autorização de residência](artigo-0067.md)
 
 [Artigo 68.º — Preservação da unidade familiar](artigo-0068.md)
 
@@ -234,7 +270,11 @@
 
 [Artigo 83.º — Formação e confidencialidade](artigo-0083.md)
 
+[Artigo 83.º-A — Proteção de dados](artigo-0083-a.md)
+
 [Artigo 84.º — Gratuitidade e urgência dos processos](artigo-0084.md)
+
+[Artigo 84.º-A — Contagem de prazos](artigo-0084-a.md)
 
 [Artigo 85.º — Simplificação, desmaterialização e identificação](artigo-0085.md)
 

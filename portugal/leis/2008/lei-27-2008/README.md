@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-08-26 | Lei n.º 18/2022 |
 | 2023-08-11 | Lei n.º 41/2023 |
 | 2023-10-29 | Lei n.º 53/2023 e mais 1 ato |
+| 2026-09-11 | Lei n.º 62/2026 |

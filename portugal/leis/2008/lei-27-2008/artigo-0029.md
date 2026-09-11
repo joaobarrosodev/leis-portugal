@@ -10,7 +10,9 @@
 
 5 - O membro do Governo responsável pela área das migrações decide no prazo de oito dias a contar da data da apresentação da proposta referida no número anterior.
 
-6 - A AIMA, I. P., notifica a decisão proferida ao requerente, numa língua que este compreenda ou seja razoável presumir que compreenda, com menção do direito que lhe assiste nos termos do artigo seguinte, e comunica-a ao representante do ACNUR ou ao CPR enquanto organização não governamental que atue em seu nome, desde que o requerente tenha dado o seu consentimento.
+6 - A AIMA, IP, notifica a decisão proferida ao requerente, numa língua que este compreenda ou seja razoável presumir que compreenda, com menção do direito que lhe assiste nos termos do artigo seguinte.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170).
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

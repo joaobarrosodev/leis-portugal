@@ -10,13 +10,23 @@
 
 5 - A prestação de declarações só pode ser dispensada:
 
-a) Se já existirem condições para decidir favoravelmente sobre o estatuto de refugiado com base nos elementos de prova disponíveis;
+a) Se já existirem condições para decidir favoravelmente sobre o estatuto de refugiado ou de proteção subsidiária com base nos elementos de prova disponíveis;
 
-b) Se o requerente for considerado inapto ou incapaz para o efeito devido a circunstâncias duradouras, alheias à sua vontade;
+b) Se o requerente for considerado inapto ou incapaz para o efeito devido a circunstâncias permanentes, alheias à sua vontade;
 
 c) (Revogada.)
 
+d) Se for considerado que o pedido de proteção internacional não é inadmissível com base nos elementos de prova disponíveis;
+
+e) Se, no caso de um pedido subsequente, a apreciação preliminar a que se refere o n.º 4 do artigo 33.º for efetuada com base numa declaração apresentada por escrito;
+
+f) Se o órgão de decisão considerar o pedido de proteção internacional inadmissível nos termos da alínea b) do n.º 1 do artigo 19.º-A.
+
 6 - Quando não houver lugar à prestação de declarações nos termos do número anterior, a AIMA, I. P., providencia para que o requerente ou a pessoa a cargo comuniquem, por qualquer meio, outras informações.
+
+7 - Sem prejuízo do disposto nos números anteriores, e desde que tenham sido envidados esforços suficientes para garantir que o requerente tenha oportunidade de realizar uma entrevista pessoal, o facto de esta não ter lugar não impede o órgão de decisão de decidir quanto ao pedido de proteção internacional.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

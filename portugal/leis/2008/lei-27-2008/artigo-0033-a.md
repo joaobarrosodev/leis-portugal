@@ -1,4 +1,4 @@
-###### Artigo 33.º-A — Apresentação de um pedido na sequência de uma decisão de afastamento
+###### Artigo 33-A — Apresentação de um pedido na sequência de uma decisão de afastamento
 
 1 - Ao estrangeiro ou apátrida que, após ter sido sujeito a processo de afastamento coercivo ou de expulsão judicial, apresente pedido de proteção internacional são aplicáveis as regras do presente artigo.
 
@@ -15,5 +15,7 @@
 7 - À impugnação jurisdicional referida no número anterior são aplicáveis a tramitação e os prazos previstos no artigo 110.º do Código de Processo nos Tribunais Administrativos, com exceção do disposto no respetivo n.º 3.
 
 8 - O recurso jurisdicional das decisões respeitantes à impugnação referida no n.º 6 tem efeito meramente devolutivo.
+
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

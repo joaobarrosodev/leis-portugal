@@ -1,12 +1,14 @@
 ###### Artigo 54.º — Direito ao trabalho
 
-1 - Aos requerentes de asilo ou de proteção subsidiária é assegurado o acesso ao mercado de trabalho, nos termos da lei geral, cessando a aplicação do regime de apoio social previsto no artigo 56.º quando seja demonstrado que o requerente e respetivos membros da família dispõem de meios suficientes para permitir a sua subsistência.
+1 - Aos requerentes de proteção internacional é assegurado o acesso ao mercado de trabalho após decisão de aceitação do respetivo pedido, nos termos da lei geral, cessando a aplicação do regime de apoio social previsto no artigo 56.º quando seja demonstrado que o requerente e respetivos membros da família dispõem de meios suficientes para permitir a sua subsistência.
 
 2 - (Revogado.)
 
 3 - (Revogado.)
 
-4 - Nos casos de impugnação jurisdicional de decisão de recusa de proteção internacional, o direito de acesso ao mercado de trabalho mantém-se até à prolação da respetiva sentença que julgue improcedente o pedido.
+4 - O requerente que tenha direito a prestações da segurança social beneficia de igualdade de tratamento em relação aos cidadãos nacionais.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
