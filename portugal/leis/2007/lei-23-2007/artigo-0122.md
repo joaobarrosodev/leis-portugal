@@ -22,7 +22,7 @@ i) Que, tendo perdido a nacionalidade portuguesa, hajam permanecido no territór
 
 j) Que não se tenham ausentado do território nacional e cujo direito de residência tenha caducado;
 
-k) Que tenham filhos menores residentes em Portugal ou com nacionalidade portuguesa sobre os quais exerçam efetivamente as responsabilidades parentais e a quem assegurem o sustento e a educação;
+k) Que tenham filhos menores com nacionalidade portuguesa, que residam em território nacional, sobre os quais exerçam efetivamente as responsabilidades parentais e a quem assegurem o sustento e a educação;
 
 l) Que sejam agentes diplomáticos e consulares ou respetivos cônjuges, ascendentes e descendentes a cargo e tenham estado acreditados em Portugal durante um período não inferior a três anos;
 
@@ -55,6 +55,8 @@ s) As crianças e jovens acolhidos em instituição pública, cooperativa, socia
 8 - Sem prejuízo das regras em matéria de reagrupamento familiar, a concessão de autorização de residência nos termos da alínea g) do n.º 1 é extensível a cidadão estrangeiro que acompanhe o requerente na qualidade de acompanhante ou cuidador informal, podendo ser solicitada em simultâneo.
 
 > Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 

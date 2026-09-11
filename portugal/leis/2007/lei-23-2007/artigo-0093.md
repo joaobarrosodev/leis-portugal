@@ -4,7 +4,9 @@
 
 2 - A autorização de residência concedida a estagiários é válida por seis meses, pela duração do programa de estágio, acrescida de um período de três meses, caso esta seja inferior a seis meses, ou por dois anos no caso de estágio de longa duração, podendo neste caso ser renovada uma vez pelo período remanescente do programa de estágio.
 
-3 - Pode ser concedida autorização de residência ao estagiário que não seja titular de visto de residência emitido nos termos do artigo 62.º se tiver entrado e permaneça legalmente em território nacional e cumpra o previsto no presente artigo.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 

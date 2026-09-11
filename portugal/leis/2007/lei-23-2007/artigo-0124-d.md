@@ -1,10 +1,6 @@
 ###### Artigo 124.º-D — Procedimentos, garantias processuais e acesso a informação
 
-1 - O pedido de concessão ou de renovação de autorização de residência para transferência dentro da empresa ao abrigo da presente subsecção é apresentado pelo nacional de Estado terceiro ou pela empresa de acolhimento:
-
-a) No caso de pedidos de concessão, junto dos serviços descentralizados da AIMA, I. P., da sua área de residência;
-
-b) No caso de pedidos de renovação, junto dos serviços do IRN, I. P., a designar pelo presidente do conselho diretivo, exceto quando o pedido for apresentado na Região Autónoma da Madeira, caso em que é apresentado junto dos serviços regionais competentes para prosseguir as atribuições transferidas pelo Decreto-Lei n.º 247/2003, de 8 de outubro, sem prejuízo das especificidades regionais a introduzir em diploma regional adequado.
+1 - O pedido de concessão ou renovação de autorização de residência para transferência dentro da empresa ao abrigo da presente subsecção é apresentado pelo nacional de Estado terceiro ou pela empresa de acolhimento junto dos serviços descentralizados da AIMA, IP.
 
 2 - No momento do pedido é disponibilizada informação ao requerente sobre a entrada e permanência em território nacional e a documentação legalmente exigida no âmbito dos procedimentos previstos na presente subsecção, bem como sobre os direitos, deveres e garantias de que é titular, incluindo, se for caso disso, os membros da sua família.
 
@@ -23,6 +19,8 @@ b) No caso de pedidos de renovação, junto dos serviços do IRN, I. P., a desig
 9 - A decisão de cancelamento da autorização de residência emitida ao abrigo da presente subsecção é igualmente notificada por escrito, à empresa de acolhimento, com indicação dos seus fundamentos.
 
 10 - O titular de autorização de residência para transferência dentro da mesma empresa notifica a AIMA, I. P., de qualquer alteração das condições de concessão estabelecidas no artigo 124.º-B, no prazo de 15 dias.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

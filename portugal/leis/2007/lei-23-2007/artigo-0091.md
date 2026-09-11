@@ -14,7 +14,7 @@ d) Em como está abrangido pelo Serviço Nacional de Saúde ou dispõe de seguro
 
 3 - A autorização de residência concedida a estudantes do ensino superior abrangidos por programas da União Europeia ou multilaterais que incluam medidas de mobilidade, ou por um acordo entre duas ou mais instituições do ensino superior, é de dois anos ou tem a duração do programa de estudos se for inferior, podendo ser de um ano no caso de não se encontrarem reunidas à data da concessão as condições do n.º 4 do artigo 62.º
 
-4 - Pode ser concedida autorização de residência ao estudante de ensino superior que não seja titular de visto de residência emitido nos termos do artigo 62.º, desde que tenha entrado legalmente em território nacional e preencha as demais condições estabelecidas no presente artigo.
+4 - [Revogado.]
 
 5 - O estudante do ensino superior admitido em instituição do ensino superior aprovada para efeitos de aplicação da presente lei nos termos de portaria dos membros do Governo responsáveis pelas áreas das migrações, do ensino superior e da modernização administrativa está dispensado da apresentação de documentos comprovativos do pagamento de propinas e de meios de subsistência.
 
@@ -23,6 +23,8 @@ d) Em como está abrangido pelo Serviço Nacional de Saúde ou dispõe de seguro
 7 - A aprovação deve ser cancelada ou não renovada sempre que a instituição de ensino superior deixe de exercer atividade em território nacional, tenha obtido a aprovação de forma fraudulenta ou admita estudantes do ensino superior de forma fraudulenta ou negligente.
 
 8 - O membro do Governo responsável pela área da ciência e ensino superior mantém junto da AIMA, I. P., uma lista atualizada das instituições de ensino superior aprovadas para efeitos do disposto na presente lei.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

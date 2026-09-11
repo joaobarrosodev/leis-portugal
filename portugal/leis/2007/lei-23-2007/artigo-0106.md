@@ -18,7 +18,7 @@ b) Saúde pública, devem ser tomadas em consideração doenças definidas nos i
 
 4 - O indeferimento do pedido apresentado por refugiado não pode ter por fundamento único a falta de documentos comprovativos da relação familiar.
 
-5 - Do indeferimento do pedido é enviada cópia, com os respetivos fundamentos, ao ACIDI, I. P., e ao Conselho Consultivo, sem prejuízo das normas aplicáveis em matéria de proteção de dados pessoais.
+5 - [Revogado.]
 
 6 - A decisão de indeferimento é notificada ao requerente com indicação dos seus fundamentos, dela devendo constar o direito de impugnação judicial e o respectivo prazo.
 
@@ -27,6 +27,8 @@ b) Saúde pública, devem ser tomadas em consideração doenças definidas nos i
 8 - Quando os membros da família já se encontrem em território nacional e a decisão de indeferimento se fundamente exclusivamente no incumprimento das condições estabelecidas na alínea a) do n.º 1 a impugnação judicial tem efeito suspensivo.
 
 > Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 

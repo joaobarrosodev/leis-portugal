@@ -1,24 +1,10 @@
-###### Artigo 81.º — Pedido de autorização de residência
+###### Artigo 81.º-A — Pedido de renovação de autorização de residência
 
-1 - O pedido de autorização de residência pode ser formulado pelo interessado ou pelo representante legal e deve ser apresentado junto da AIMA, I. P., sem prejuízo do incluído nos regimes especiais constantes dos instrumentos previstos no n.º 1 do artigo 5.º
+1 - O pedido de renovação de autorização de residência pode ser formulado pelo interessado ou pelo representante legal e é apresentado junto dos serviços da AIMA, IP.
 
-2 - O pedido pode ser extensivo aos menores a cargo do requerente.
+2 - No caso dos pedidos formulados na Região Autónoma da Madeira, o pedido é apresentado junto dos serviços regionais competentes para prosseguir as atribuições transferidas pelo Decreto-Lei n.º 247/2003, de 8 de outubro, sem prejuízo das especificidades regionais a introduzir em diploma regional adequado.
 
-3 - O pedido de autorização ou de renovação de residência é indeferido sempre que:
-
-a) Exista indicação de proibição de entrada e de permanência no SIS;
-
-b) O requerente tenha sido condenado em Portugal por sentença com trânsito em julgado em pena de prisão superior a 1 ano, ainda que esta não tenha sido cumprida, ou tenha sofrido mais de uma condenação em idêntica pena, ainda que a sua execução tenha sido suspensa; ou
-
-c) A informação da UCFE prevista na alínea b) do n.º 2 do artigo 82.º conclua pela existência de razões de segurança interna, de ordem pública ou de prevenção da imigração ilegal e da criminalidade conexa que não admitam a concessão ou renovação de autorização de residência.
-
-4 - Na pendência do pedido de autorização de residência, por causa não imputável ao requerente, o titular do visto de residência pode exercer uma atividade profissional nos termos da lei.
-
-5 - O requerente de uma autorização de residência pode solicitar simultaneamente o reagrupamento familiar.
-
-6 - [Revogado.]
-
-7 - [Revogado.]
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37-A/2024 - Diário da República n.º 106/2024, Suplemento, Série I de 2024-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979), em vigor a partir de 2024-06-04
 

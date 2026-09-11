@@ -20,7 +20,11 @@ e) Quando exigível, apresentem declaração da ordem profissional respectiva de
 
 5 - (Revogado.)
 
+6 - O titular de autorização de residência para exercício de atividade profissional independente pode alterar a natureza da atividade mediante comunicação à AIMA, IP, sem necessidade de emissão de novo título.
+
 > Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 

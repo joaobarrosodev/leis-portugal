@@ -12,7 +12,11 @@ c) Por razões de interesse público decorrentes do exercício de uma actividade
 
 3 - As decisões do membro do Governo responsável pela área das migrações sobre os pedidos de autorização de residência que sejam formulados ao abrigo do regime excecional previsto no presente artigo devem ser devidamente fundamentadas.
 
+4 - No procedimento de concessão de autorização de residência temporária previsto no n.º 1, podem ser aproveitadas as declarações prestadas pelo requerente no âmbito de qualquer procedimento anterior que tenha corrido termos junto da AIMA, IP.
+
 > Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 

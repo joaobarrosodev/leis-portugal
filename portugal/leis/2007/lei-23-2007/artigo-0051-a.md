@@ -6,11 +6,11 @@ a) Seja titular de contrato de trabalho ou promessa de contrato de trabalho vál
 
 b) Tenha proteção adequada na eventualidade de doença, em moldes idênticos aos dos cidadãos nacionais, ou de seguro de saúde, quando existirem períodos em que não beneficie de cobertura deste tipo, nem de prestações correspondentes ao exercício profissional ou em resultado do trabalho a realizar, bem como seguro de acidentes de trabalho disponibilizado pelo empregador;
 
-c) Disponha de alojamento condigno, mediante contrato de arrendamento ou equivalente, podendo o alojamento também ser disponibilizado pelo empregador nos termos dos n.os 3 e 4 do artigo 56.º-D;
+c) Disponha de alojamento condigno, mediante contrato de arrendamento ou equivalente, podendo o alojamento também ser disponibilizado pelo empregador nos termos dos n.ºs 3 e 4 do artigo 56.º-D;
 
 d) Em caso de profissão regulamentada, preencha as condições previstas na legislação nacional para o respetivo exercício;
 
-e) Seja titular de título de transporte válido que assegure o seu regresso ao país de origem.
+e) [Revogada.]
 
 2 - No campo de observações da vinheta do visto deve ser feita menção de que este é emitido para efeitos de trabalho sazonal.
 
@@ -19,5 +19,7 @@ e) Seja titular de título de transporte válido que assegure o seu regresso ao 
 4 - O indeferimento de visto de curta duração para trabalho sazonal obedece ao disposto no Código Comunitário de Vistos.
 
 5 - O membro do Governo responsável pela área do emprego estabelece, após consulta aos parceiros sociais, a lista de setores do emprego onde existe trabalho sazonal tal como definido na alínea cc) do artigo 3.º, devendo a mesma ser comunicada à Comissão Europeia.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26

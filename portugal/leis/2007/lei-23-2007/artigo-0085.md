@@ -22,11 +22,13 @@ b) Sendo titular de uma autorização de residência permanente, 24 meses seguid
 
 4 - Não é cancelada a autorização de residência aos cidadãos que estejam ausentes por períodos superiores aos previstos no n.º 2, quando comprovem que durante a sua ausência de território nacional desenvolveram atividade profissional ou empresarial ou de natureza cultural ou social.
 
-5 - O cancelamento da autorização de residência deve ser notificado ao interessado e comunicado, por via electrónica, ao ACIDI, I. P., e ao Conselho Consultivo com indicação dos fundamentos da decisão e implica a apreensão do correspondente título.
+5 - O cancelamento da autorização de residência é notificado ao interessado, com indicação dos fundamentos da decisão, e implica a apreensão do respetivo título.
 
 6 - É competente para o cancelamento da autorização de residência o membro do Governo responsável pela área das migrações, com faculdade de delegação no conselho diretivo da AIMA, I. P.
 
 7 - A decisão de cancelamento é susceptível de impugnação judicial, com efeito meramente devolutivo, perante os tribunais administrativos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 44.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 

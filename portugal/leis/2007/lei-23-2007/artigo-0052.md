@@ -16,7 +16,7 @@ f) Disponha de seguro de viagem;
 
 g) Disponha de autorização parental ou documento equivalente, quando o requerente for menor de idade e durante o período de estada não esteja acompanhado por quem exerce as responsabilidades parentais ou responsabilidades no âmbito do maior acompanhado.
 
-2 - Para a concessão de visto de estada temporária, de visto para procura de trabalho qualificado e de visto de curta duração é ainda exigido título de transporte que assegure o seu regresso.
+2 - Para a concessão de visto de estada temporária, de visto para procura de trabalho qualificado e de visto de curta duração é ainda exigido título de transporte que assegure o seu regresso, com a exceção dos requerentes de visto de curta duração para trabalho sazonal ou estada temporária para o mesmo fim.
 
 3 - É recusado visto de residência ou de estada temporária ao nacional de Estado terceiro que tenha sido condenado por crime que, em Portugal, seja punível com pena privativa de liberdade de duração superior a um ano, ainda que esta não tenha sido cumprida ou a sua execução tenha sido suspensa.
 
@@ -37,6 +37,8 @@ g) Disponha de autorização parental ou documento equivalente, quando o requere
 11 - O período referido no número anterior pode ser superior, até ao limite de 7 anos, quando se verifique existir ameaça grave para a ordem pública, a segurança pública ou a segurança nacional e ponderando o previsto no n.º 2 do artigo 144.º
 
 > Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 

@@ -18,11 +18,13 @@ d) Não tenham sido condenados em pena ou penas que, isolada ou cumulativamente,
 
 5 - Não é renovada a autorização de residência a qualquer cidadão estrangeiro declarado contumaz, enquanto o mesmo não fizer prova de que tal declaração caducou.
 
-6 - No caso de indeferimento do pedido deve ser enviada cópia da decisão, com os respetivos fundamentos, ao ACM, I. P., e ao Conselho para as Migrações.
+6 - [Revogado.]
 
 7 - O recibo do pedido de renovação de autorização de residência produz os mesmos efeitos do título de residência durante um prazo de 60 dias, renovável.
 
-8 - A AIMA, I. P., e o Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), podem celebrar protocolos com as autarquias locais, bem como os órgãos e serviços das regiões autónomas e outros órgãos da Administração Pública, com vista a facilitar e simplificar os procedimentos de receção e encaminhamento de pedidos de renovação de autorização de residência e respetivos títulos.
+8 - A AIMA, IP, pode celebrar protocolos com as autarquias locais, bem como com os órgãos e serviços das regiões autónomas e outros órgãos da Administração Pública, com vista a facilitar e simplificar os procedimentos de receção e encaminhamento de pedidos de renovação de autorização de residência e respetivos títulos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

@@ -144,6 +144,38 @@
 
 [Artigo 40.º-B — Afastamento da presunção de não preenchimento das condições de duração da estada autorizada](artigo-0040-b.md)
 
+##### Subsecção III — Procedimento de regresso na fronteira
+
+> Aditado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
+
+[Artigo 40.º-C — Sujeição ao procedimento de regresso na fronteira](artigo-0040-c.md)
+
+[Artigo 40.º-D — Prazos e execução do regresso na fronteira](artigo-0040-d.md)
+
+[Artigo 40.º-E — Recusa de entrada no âmbito do procedimento de regresso na fronteira](artigo-0040-e.md)
+
+[Artigo 40.º-F — Competência](artigo-0040-f.md)
+
+##### Subsecção IV — Triagem
+
+> Aditado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
+
+[Artigo 40.º-G — Aplicabilidade da triagem](artigo-0040-g.md)
+
+[Artigo 40.º-H — Objetivo da triagem](artigo-0040-h.md)
+
+[Artigo 40.º-I — Direitos e deveres durante o processo de triagem](artigo-0040-i.md)
+
+[Artigo 40.º-J — Triagem de menores](artigo-0040-j.md)
+
+[Artigo 40.º-K — Autoridades nacionais competentes](artigo-0040-k.md)
+
+[Artigo 40.º-L — Procedimentos](artigo-0040-l.md)
+
+[Artigo 40.º-M — Permanência durante a triagem](artigo-0040-m.md)
+
+[Artigo 40.º-N — Monitorização do respeito pelos direitos fundamentais](artigo-0040-n.md)
+
 ### Capítulo III — Obrigações das transportadoras
 
 [Artigo 41.º — Responsabilidade das transportadoras](artigo-0041.md)
@@ -282,9 +314,9 @@
 
 [Artigo 80.º — Concessão e renovação de autorização de residência permanente](artigo-0080.md)
 
-[Artigo 81.º — Pedido de autorização de residência](artigo-0081-a.md)
+[Artigo 81.º-A — Pedido de renovação de autorização de residência](artigo-0081-a.md)
 
-[Artigo 81.º-A — Pedido de renovação de autorização de residência](artigo-0081.md)
+[Artigo 81.º — Pedido de autorização de residência](artigo-0081.md)
 
 [Artigo 82.º — Instrução, decisão e notificação](artigo-0082.md)
 
@@ -300,11 +332,11 @@
 
 [Artigo 87.º-A — Autorização de residência para cidadãos da Comunidade dos Países de Língua Portuguesa](artigo-0087-a.md)
 
+[Artigo 87.º-B — Tutela jurisdicional](artigo-0087-b.md)
+
 #### Secção II — Autorização de residência
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
-
-[Artigo 87.º-B — Tutela jurisdicional](artigo-0087-b.md)
 
 ##### Subsecção I — Autorização de residência para exercício de atividade profissional
 
@@ -518,7 +550,7 @@
 
 [Artigo 137.º — Afastamento coercivo de residentes de longa duração num Estado membro da União Europeia](artigo-0137.md)
 
-[Artigo 138.º — Abandono voluntário do território nacional](artigo-0138.md)
+[Artigo 138.º — Dever de abandono do território nacional](artigo-0138.md)
 
 [Artigo 139.º — Apoio ao regresso voluntário](artigo-0139.md)
 
@@ -532,7 +564,9 @@
 
 [Artigo 144.º — Prazo e âmbito territorial do dever de abandono e da interdição de entrada e de permanência](artigo-0144.md)
 
-#### Secção II — Afastamento coercivo determinado por autoridade administrativa
+#### Secção II — Afastamento coercivo determinado por autoridade policial
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
@@ -675,6 +709,8 @@
 [Artigo 198.º-B — Apoio ao cidadão nacional de país terceiro cuja atividade foi utilizada ilegalmente](artigo-0198-b.md)
 
 [Artigo 198.º-C — Inspeções](artigo-0198-c.md)
+
+[Artigo 198.º-D — Responsabilidade sancionatória dos empregadores dos trabalhadores sazonais](artigo-0198-d.md)
 
 [Artigo 199.º — Falta de apresentação de documento de viagem](artigo-0199.md)
 
