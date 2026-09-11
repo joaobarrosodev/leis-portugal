@@ -250,7 +250,7 @@
 
 [Artigo 98.º — (Modo como vota cada eleitor)](artigo-0098.md)
 
-[Artigo 99.º — Voto dos deficientes](artigo-0099.md)
+[Artigo 99.º — Voto dos eleitores com deficiência](artigo-0099.md)
 
 [Artigo 100.º — (Voto em branco ou nulo)](artigo-0100.md)
 
