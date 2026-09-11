@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Instalação dos centros](artigo-0005.md)
 
+[Artigo 5.º-A — Regime dos centros de instalação temporária](artigo-0005-a.md)
+
 [Artigo 6.º — Iniciativa de criação](artigo-0006.md)
 
 [Artigo 7.º — Direito subsidiário](artigo-0007.md)

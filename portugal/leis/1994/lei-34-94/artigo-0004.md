@@ -6,4 +6,6 @@
 
 3 - Considera-se zona internacional do porto ou aeroporto, para efeitos de controlo documental e aplicação dos números anteriores, a zona compreendida entre os pontos de embarque e desembarque e o local onde forem instalados os pontos de controlo documental de pessoas.
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
+
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

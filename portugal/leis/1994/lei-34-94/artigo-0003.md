@@ -8,4 +8,6 @@ b) Desobediência a decisão judicial de apresentação periódica;
 
 c) Necessidade de assegurar a comparência perante a autoridade judicial.
 
-2 - A instalação, sempre que determinada, manter-se-á até à concessão de visto de permanência ou da autorização de residência, ou à execução da decisão da expulsão ou ao reembarque do estrangeiro, não podendo exceder o período de dois meses, e deve ser judicialmente reapreciada ao fim de cada período de oito dias.
+2 - A instalação, sempre que determinada, mantém-se até à concessão de visto de permanência ou de autorização de residência, ou até à execução da decisão de expulsão ou ao reembarque do estrangeiro, devendo ser judicialmente reapreciada ao fim de cada período de 30 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 62/2026 - Diário da República n.º 176/2026, Série I de 2026-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170), em vigor a partir de 2026-09-11.
