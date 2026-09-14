@@ -346,7 +346,7 @@
 
 [Artigo 127.º — Remunerações de funcionários](anexo/artigo-0127.md)
 
-[Artigo 128.º — Acesso](anexo/artigo-0128.md)
+[Artigo 128 — Acesso](anexo/artigo-0128.md)
 
 [Artigo 129.º — Actuais inspectores e secretários de inspecção do Conselho dos Oficiais de Justiça](anexo/artigo-0129.md)
 

@@ -7,3 +7,5 @@
 3 - O despacho que autorizar a substituição é publicado no Diário da República.
 
 4 - O tempo de serviço prestado em regime de substituição releva para a contagem de antiguidade na categoria de origem.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 181/2026 - Diário da República n.º 175/2026, Série I de 2026-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2026-1168451282), em vigor a partir de 2026-09-14.
