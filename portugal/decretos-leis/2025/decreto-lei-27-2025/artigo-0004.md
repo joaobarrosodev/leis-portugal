@@ -12,6 +12,8 @@ b) O secretário de justiça.
 
 4 - As comissões de serviço previstas nos números anteriores iniciam-se na data fixada no despacho de designação e terminam em 31 de agosto do terceiro ano subsequente.
 
-5 - A comissão de serviço pode ser renovada por iguais períodos, por decisão do diretor-geral da Administração da Justiça, tendo em conta os resultados evidenciados no respetivo exercício.
+5 - [Revogado].
 
 6 - As competências dos titulares dos cargos de secretário de tribunal superior e de secretário de justiça são as que constam do anexo ii ao presente decreto-lei e do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 181/2026 - Diário da República n.º 175/2026, Série I de 2026-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2026-1168451282), em vigor a partir de 2026-09-14.

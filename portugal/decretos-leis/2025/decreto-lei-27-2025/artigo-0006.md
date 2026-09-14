@@ -16,6 +16,8 @@ c) Apoio técnico à coordenação e direção da investigação e da prevençã
 
 d) Execução de ações e medidas relativas à gestão, organização e funcionamento dos tribunais.
 
-3 - O disposto nos números anteriores não exclui o dever de os oficiais de justiça realizarem trabalho fora do horário de funcionamento das secretarias que decorra da lei, nomeadamente o serviço de turno e o que resulte do cumprimento das regras relativas a eleições, aplicando-se a estes casos as disposições relativas a trabalho suplementar da LTFP.
+3 - O disposto nos números anteriores não exclui o dever de os oficiais de justiça realizarem trabalho suplementar, nos termos previstos na LTFP, bem como outro trabalho a exercer fora do horário de funcionamento das secretarias que decorra da lei, nomeadamente o serviço de turno e o que resulte do cumprimento das regras relativas a eleições, aplicando-se a estes casos as disposições relativas a trabalho suplementar da LTFP.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 181/2026 - Diário da República n.º 175/2026, Série I de 2026-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2026-1168451282), em vigor a partir de 2026-09-14.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85-A/2025 - Diário da República n.º 123/2025, Suplemento, Série I de 2025-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2025-923131697), em vigor a partir de 2025-07-01, produz efeitos a partir de 2025-04-19

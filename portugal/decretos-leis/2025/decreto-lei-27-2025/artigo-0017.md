@@ -6,7 +6,7 @@
 
 3 - Na transição para a nova carreira, os trabalhadores são reposicionados na posição remuneratória, correspondente ao nível remuneratório superior, mais próximo do montante correspondente à soma da remuneração base atual acrescida do suplemento de recuperação processual (SRP × 12 : 14) das tabelas remuneratórias previstas nos anexos iii e iv do presente decreto-lei.
 
-4 - (Revogado.)
+4 - Quando do reposicionamento referido no número anterior resultar um acréscimo remuneratório inferior a € 28,00, o trabalhador é reposicionado na posição remuneratória seguinte.
 
 5 - Os trabalhadores cujo nível remuneratório mais próximo do montante referido no número anterior seja o 13 ou 15 da tabela remuneratória única são reposicionados nas respetivas posições remuneratórias transitórias constantes do anexo iv ao presente decreto-lei e do qual faz parte integrante.
 
@@ -26,6 +26,8 @@ b) Em 1 de janeiro de 2027, os trabalhadores posicionados no nível remuneratór
 
 9 - Os trabalhadores que na transição, nos termos do n.º 2, são reposicionados no nível remuneratório 18 são novamente reposicionados, a 1 de janeiro de 2027, no nível remuneratório 21, correspondente à segunda posição remuneratória da tabela remuneratória prevista no n.º 2 do artigo 7.º
 
-10 - Para os trabalhadores reposicionados nos termos dos n.<sup>os </sup>7 a 9, o tempo de serviço decorrido até 31 de dezembro de 2026 não releva para efeitos de futura alteração do seu posicionamento remuneratório.
+10 - Para os trabalhadores reposicionados nos termos dos n.os 7 a 9, o tempo de serviço decorrido até 31 de dezembro de 2026 não releva para efeitos de futura alteração do seu posicionamento remuneratório.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 181/2026 - Diário da República n.º 175/2026, Série I de 2026-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2026-1168451282), em vigor a partir de 2026-09-14.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85-A/2025 - Diário da República n.º 123/2025, Suplemento, Série I de 2025-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2025-923131697), em vigor a partir de 2025-07-01, produz efeitos a partir de 2025-04-19
