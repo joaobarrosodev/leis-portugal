@@ -8,7 +8,19 @@ Manda o Conselho da Revolução, pelo Chefe do Estado-Maior-General das Forças 
 
 3.º A composição desta Representação Militar Nacional é a seguinte:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1981/11/26600/30553056.pdf)
+| Cargo (a) | Contra-almirante/Major-General | Capitão-de-Mar-e-Guerra/Coronel | Capitão-de-Fragata/Tenente-Coronel | Sargentos | Praças |
+| --- | --- | --- | --- | --- | --- |
+| Chefe da Representação Militar: | 1 | - | - | - | - |
+| Subchefe da Representação Militar | - | 1 | - | - | - |
+| Adjunto do Representante | - | - | 2 | - | - |
+| Amanuense | - | - | - | 2 | - |
+| Auxiliares | - | - | - | - | 2 |
+| Totais | 1 | 1 | 2 | 2 | 2 |
+| Total |  | 8 |  |  |  |
+
+(a) As descrições dos cargos serão elaboradas de acordo com normas aprovadas no âmbito do EMGFA.
+
+> Alterado pelo/a [Portaria n.º 395/2026/2](https://diariodarepublica.pt/dr/detalhe/portaria/395-2026-1170050271), publicado em 2026-09-15.
 
 4.º Esta portaria produz efeitos a partir de 5 de Agosto de 1981.
 
