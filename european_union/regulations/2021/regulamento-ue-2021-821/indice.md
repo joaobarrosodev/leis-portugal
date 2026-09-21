@@ -314,26 +314,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento Delegado (UE) 2015/2446 da Comissão, de 28 de julho de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, com regras pormenorizadas relativamente a determinadas disposições do Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2015/2446 da Comissão, de 28 de julho de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, com regras pormenorizadas relativamente a determinadas disposições do Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (CE) nº 515/97 do Conselho, de 13 de março de 1997, relativo à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correta aplicação das regulamentações aduaneira e agrícola (JO L 82 de 22.3.1997, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) nº 515/97 do Conselho, de 13 de março de 1997, relativo à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correta aplicação das regulamentações aduaneira e agrícola (JO L 82 de 22.3.1997, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
+> ([^3^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0004)) [https://www.australiagroup.net/](https://www.australiagroup.net/)
+> ([^4^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0004)) [https://www.australiagroup.net/](https://www.australiagroup.net/)
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0005)) [http://mtcr.info/](http://mtcr.info/)
+> ([^5^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0005)) [http://mtcr.info/](http://mtcr.info/)
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0006)) [http://www.nuclearsuppliersgroup.org/](http://www.nuclearsuppliersgroup.org/)
+> ([^6^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0006)) [http://www.nuclearsuppliersgroup.org/](http://www.nuclearsuppliersgroup.org/)
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0007)) [http://www.wassenaar.org/](http://www.wassenaar.org/)
+> ([^7^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0007)) [http://www.wassenaar.org/](http://www.wassenaar.org/)
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0008)) [https://www.opcw.org/chemical-weapons-convention](https://www.opcw.org/chemical-weapons-convention).
+> ([^8^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0008)) [https://www.opcw.org/chemical-weapons-convention](https://www.opcw.org/chemical-weapons-convention).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Lista Militar Comum da União Europeia (equipamento abrangido pela Posição Comum 2008/944/PESC do Conselho que define regras comuns aplicáveis ao controlo das exportações de tecnologia e equipamento militares).
+> ([^9^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Lista Militar Comum da União Europeia (equipamento abrangido pela Posição Comum 2008/944/PESC do Conselho que define regras comuns aplicáveis ao controlo das exportações de tecnologia e equipamento militares).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
+> ([^10^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
+> ([^11^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0015)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.
+> ([^12^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#src.E0015)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.

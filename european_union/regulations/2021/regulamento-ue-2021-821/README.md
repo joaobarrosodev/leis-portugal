@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-12-16 | REGULAMENTO DELEGADO (UE) 2023/2616 |
 | 2024-11-08 | REGULAMENTO DELEGADO (UE) 2024/2547 |
 | 2025-11-15 | REGULAMENTO DELEGADO (UE) 2025/2003 |
+| 2026-09-21 | M8 |

@@ -522,7 +522,7 @@ b. "Precisão" de posicionamento igual ou inferior a (melhor que) 5 arc/s.
 
 2B201 Máquinas-ferramentas ou qualquer combinação das mesmas diferentes das especificadas em 2B001 para remoção ou corte de metais ou de materiais cerâmicos ou "compósitos" que, de acordo com as especificações técnicas do fabricante, possam ser equipadas com dispositivos eletrónicos para "controlo de contorno" simultâneo em dois ou mais eixos:
 
-*Os níveis de precisão de posicionamento declarada derivados de medições efetuadas de acordo com a norma ISO 230-2:1988* ([^10^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#E0010)) *ou com equivalentes nacionais podem ser utilizados para cada modelo de máquina-ferramenta, se disponibilizados às autoridades nacionais e por elas aceites, em alternativa aos ensaios individuais. Determinação da precisão de posicionamento declarada:*
+*Os níveis de precisão de posicionamento declarada derivados de medições efetuadas de acordo com a norma ISO 230-2:1988* ([^10^](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0010)) *ou com equivalentes nacionais podem ser utilizados para cada modelo de máquina-ferramenta, se disponibilizados às autoridades nacionais e por elas aceites, em alternativa aos ensaios individuais. Determinação da precisão de posicionamento declarada:*
 
 a. *Selecionam-se cinco máquinas de um modelo a avaliar;*
 
@@ -1286,7 +1286,7 @@ g. "Tecnologia", não especificada noutro local, para o "desenvolvimento" ou a "
 
 *Para efeitos de 2E503g, os 'sistemas de revestimento' consistem em uma ou mais camadas (por exemplo, camada de ligação, intercamada, camada de acabamento) de material depositado no substrato.*
 
-| 1. Processo de revestimento [(^1^)](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#E0011) | 2. Substrato | 3. Revestimento resultante |
+| 1. Processo de revestimento [(^1^)](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0011) | 2. Substrato | 3. Revestimento resultante |
 | --- | --- | --- |
 | A. Deposição química em fase vapor (CVD) | "Superligas" | Aluminetos para tubulações internas |
 |  | Materiais cerâmicos (19) e vidros de pequena dilatação (14) | Silicietos Carbonetos Camadas dielétricas (15) Diamante Carbono diamante (17) |

@@ -26,7 +26,7 @@ Radar de "espetro alargado" (6) — Ver "Espetro de radar alargado".
 
 "Estabilidade" (7) — Desvio-padrão (1 sigma) da variação de um determinado parâmetro em relação ao seu valor calibrado, medido em condições térmicas estáveis. Pode ser expressa em função do tempo.
 
-"Estado (não) Parte na Convenção sobre as Armas Químicas" (1) — Estado para o qual a Convenção sobre a Proibição do Desenvolvimento, Produção, Armazenagem e Utilização de Armas Químicas e sobre a sua Destruição (não) entrou em vigor. (Ver [www.opcw.org](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/www.opcw.org) )
+"Estado (não) Parte na Convenção sobre as Armas Químicas" (1) — Estado para o qual a Convenção sobre a Proibição do Desenvolvimento, Produção, Armazenagem e Utilização de Armas Químicas e sobre a sua Destruição (não) entrou em vigor. (Ver [www.opcw.org](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/www.opcw.org) )
 
 "Modo estacionário" (9) — Condições de funcionamento do motor caso os parâmetros do motor como impulso/potência, rpm e outros não apresentem flutuações apreciáveis quando a temperatura ambiente e a pressão na abertura de admissão do motor permanecem constantes.
 

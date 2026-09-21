@@ -14,7 +14,7 @@ A presente autorização de exportação é válida em todos os Estados-Membros 
 | 9. Utilizador final (se diferente do destinatário) | 10. Estado-Membro onde se encontram ou virão a encontrar aos produtos | Código |  |  |
 | 11. Estado-Membro previsto para o regime de exportação aduaneiro | Código |  |  |  |
 | 1 | 12. País de destino final | Código |  |  |
-| 13. Descrição dos produtos [(^1^)](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#E0013) | 14. País de origem | Código^2^ |  |  |
+| 13. Descrição dos produtos [(^1^)](http://publications.europa.eu/resource/cellar/14ce2965-b119-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0013) | 14. País de origem | Código^2^ |  |  |
 | 15. Código do Sistema Harmonizado ou Nomenclatura Combinada (se aplicável, com 8 dígitos; número CAS, se disponível) | 16. Lista de controlo n.º (para produtos incluídos na lista) |  |  |  |
 | 17. Moeda e valor | 18. Quantidade dos produtos |  |  |  |
 | 19. Utilização final | 20. Data do contrato (se aplicável) | 21. Regime aduaneiro de exportação |  |  |
