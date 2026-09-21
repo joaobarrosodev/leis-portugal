@@ -30,7 +30,11 @@
 
 [Artigo 14.º — Estabelecimentos prisionais](artigo-0014.md)
 
+[Artigo 14.º-A — Cargo de diretor adjunto de estabelecimento prisional](artigo-0014-a.md)
+
 [Artigo 15.º — Delegações regionais de reinserção](artigo-0015.md)
+
+[Artigo 15.º-A — Cargos de coordenação nas áreas da reintegração social, vigilância eletrónica e centros educativos](artigo-0015-a.md)
 
 [Artigo 16.º — Provimento de dirigentes de unidades orgânicas dos serviços centrais](artigo-0016.md)
 
@@ -38,11 +42,15 @@
 
 [Artigo 18.º — Provimento de diretor de estabelecimento prisional](artigo-0018.md)
 
-[Artigo 19.º — Adjuntos do diretor de estabelecimento prisional](artigo-0019.md)
+[Artigo 19 — Provimento no cargo de diretor adjunto de estabelecimento prisional](artigo-0019.md)
 
 [Artigo 20.º — Provimento de diretor de delegação regional de reinserção](artigo-0020.md)
 
 [Artigo 21.º — Provimento de diretor de núcleo de apoio técnico](artigo-0021.md)
+
+[Artigo 21.º-A — Provimento no cargo de coordenador de equipa e de centro educativo](artigo-0021-a.md)
+
+[Artigo 21.º-B — Remuneração dos cargos de coordenador de equipa e de centro educativo](artigo-0021-b.md)
 
 [Artigo 22.º — Estatuto remuneratório dos chefes de equipas multidisciplinares](artigo-0022.md)
 
@@ -53,6 +61,10 @@
 [Artigo 25.º — Salvaguarda de direitos](artigo-0025.md)
 
 [Artigo 26.º — Remunerações](artigo-0026.md)
+
+[Artigo 26.º-A — Suplemento remuneratório pelo risco associado ao exercício de cargos dirigentes](artigo-0026-a.md)
+
+[Artigo 26.º-B — Suplemento remuneratório pelo risco associado ao exercício de funções por trabalhadores das carreiras especiais e gerais](artigo-0026-b.md)
 
 [Artigo 27.º — Despesas de representação](artigo-0027.md)
 
