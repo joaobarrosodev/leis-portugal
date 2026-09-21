@@ -7,3 +7,5 @@
 3 - Excepcionalmente, poderão ser designados para o exercício das funções de coordenação funcionários com, pelo menos, quatro anos em carreira, para cujo provimento seja legalmente exigível a posse de uma licenciatura.
 
 4 - O tempo de serviço nas funções de coordenador de equipa conta, para todos os efeitos legais, como se prestado no lugar de origem.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 187/2026 - Diário da República n.º 180/2026, Série I de 2026-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2026-1171382774), em vigor a partir de 2026-09-21, com efeitos a partir de 2025-07-01.

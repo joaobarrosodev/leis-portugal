@@ -7,3 +7,5 @@
 3 - Após a cessação das funções que justificaram a atribuição de residência, a casa de função é obrigatoriamente desocupada, sob pena de despejo pelo Instituto ou pela autoridade policial, nos termos da legislação aplicável.
 
 4 - Sem prejuízo do direito ao subsídio de refeição, nos termos legais, é permitido o fornecimento gratuito de refeições confeccionadas para os menores ao pessoal afecto ao serviço de cozinha e copa, bem como ao pessoal técnico-operativo de reinserção social quando, por exigência do serviço, o respectivo trabalho nos centros educativos coincida com o das refeições.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 187/2026 - Diário da República n.º 180/2026, Série I de 2026-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2026-1171382774), em vigor a partir de 2026-09-21, com efeitos a partir de 2025-07-01.

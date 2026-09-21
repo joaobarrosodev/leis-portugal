@@ -164,7 +164,7 @@
 
 [Artigo 58.º — Quadro de pessoal](artigo-0058.md)
 
-[Artigo 59.º — Regimes de pessoal](artigo-0059.md)
+[Artigo 59 — Regimes de pessoal](artigo-0059.md)
 
 [Artigo 60.º — Coordenador](artigo-0060.md)
 
