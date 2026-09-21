@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-05-01 | leis-portugal (ato por identificar) |
 | 2007-05-01 | Decreto-Lei n.º 125/2007 |
 | 2012-10-01 | Decreto-Lei n.º 215/2012 |
+| 2026-09-21 | Decreto-Lei n.º 186/2026 |

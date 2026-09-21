@@ -25,3 +25,5 @@ c) Exame psicológico de selecção.
 5 - Por despacho fundamentado do director-geral dos Serviços Prisionais, podem ser dispensados da prestação de provas de conhecimentos, sendo-lhes neste caso atribuída nota máxima no respectivo método de selecção, funcionários detentores de grau de doutoramento em domínios relacionados com o conteúdo funcional da carreira, bem como os que tenham exercido funções de director-geral ou de subdirector-geral, pelo período de três anos, sem prejuízo de licenciatura adequada.
 
 6 - O Ministro da Justiça determina, por despacho, e a título exemplificativo, quais as áreas cujas licenciaturas são adequadas ao ingresso na carreira.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 186/2026 - Diário da República n.º 180/2026, Série I de 2026-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2026-1171382773), em vigor a partir de 2026-09-21, com efeitos a partir de 2025-07-01.

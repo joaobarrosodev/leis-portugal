@@ -1,6 +1,6 @@
 # Decreto-Lei n.º 351/99
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Carreira de administração prisional](artigo-0001.md)
 

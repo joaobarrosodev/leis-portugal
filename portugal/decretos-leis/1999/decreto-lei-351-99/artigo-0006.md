@@ -7,3 +7,5 @@
 3 - Os funcionários oriundos de corpos especiais ingressam na categoria menos elevada que integre escalão a que corresponda índice com remuneração base igual ou, na falta de coincidência, índice com remuneração base superior mais aproximada.
 
 4 - Os funcionários que tenham obtido no curso classificação positiva inferior a Bom podem submeter-se a novo processo de recrutamento, com dispensa de frequência do curso, se o requererem, sem prejuízo da submissão às provas finais de avaliação.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 186/2026 - Diário da República n.º 180/2026, Série I de 2026-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2026-1171382773), em vigor a partir de 2026-09-21, com efeitos a partir de 2025-07-01.
