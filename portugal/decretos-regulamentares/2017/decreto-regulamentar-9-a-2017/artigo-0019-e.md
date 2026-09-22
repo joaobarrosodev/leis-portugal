@@ -14,11 +14,13 @@ b) Se do pedido e dos documentos juntos não constarem os elementos de identific
 
 5 - Em face dos fundamentos alegados na impugnação, pode ser reparada a decisão de indeferir liminarmente o pedido, mediante despacho fundamentado que ordene o prosseguimento do procedimento, do qual é notificado o impugnante.
 
-6 - Não sendo reparada a decisão, o titular da última inscrição é notificado do processo de justificação e da impugnação deduzida, nos termos do artigo 19.º-I.
+6 - Não sendo reparada a decisão, o titular da última inscrição é notificado do processo de justificação e da decisão à impugnação deduzida, nos termos do artigo 19.º-I.
 
 7 - Sendo apresentada oposição ao pedido de justificação, o procedimento é declarado findo, podendo os interessados recorrer aos meios judiciais.
 
 8 - Se não for deduzida oposição, o processo é remetido ao tribunal para que seja decidida a impugnação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 

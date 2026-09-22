@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Início do procedimento](artigo-0002.md)
 
-[Artigo 3.º — Processo de representação gráfica georreferenciada apresentado por via eletrónica](artigo-0003.md)
+[Artigo 3.º — Procedimento de representação gráfica georreferenciada apresentado por via eletrónica](artigo-0003.md)
 
 [Artigo 4.º — Validação da representação gráfica georreferenciada](artigo-0004.md)
 
@@ -28,7 +28,7 @@
 
 [Artigo 10.º — Prédios confinantes](artigo-0010.md)
 
-[Artigo 11.º — Georreferenciação de prédios](artigo-0011.md)
+[Artigo 11.º — Georreferenciação de prédios por entidades públicas](artigo-0011.md)
 
 [Artigo 12.º — Promoção oficiosa](artigo-0012.md)
 
@@ -46,7 +46,7 @@
 
 [Artigo 15.º — Comissão administrativa de interesses](artigo-0015.md)
 
-[Artigo 16.º — Procedimento](artigo-0016.md)
+[Artigo 16.º — Procedimento de conciliação administrativa](artigo-0016.md)
 
 ### Capítulo IV — Procedimento especial de registo de prédio rústico e misto e procedimento especial de justificação de prédio rústico e misto
 

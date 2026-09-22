@@ -1,12 +1,12 @@
 ###### Artigo 13.º-A — Retificação da geometria da representação gráfica georreferenciada e cancelamento da representação gráfica georreferenciada
 
-1 - A retificação da RGG é da responsabilidade do promotor ou do interessado, quando não seja o promotor, sempre que ocorram alterações dos limites do prédio georreferenciado ou quando tenha ocorrido erro na delimitação do polígono.
+1 - A retificação da RGG com reserva de geometria é da responsabilidade do promotor ou do interessado, quando não seja o promotor, sempre que ocorram alterações dos limites do prédio georreferenciado ou quando tenha ocorrido erro na delimitação do polígono.
 
-2 - O procedimento de RGG pode ser retificado quanto à geometria do prédio, designadamente quando:
+2 - O procedimento de RGG com reserva de geometria pode ser retificado quanto à geometria do prédio, designadamente quando:
 
-a) Haja necessidade de efetuar ajustes automáticos de acertos de estremas;
+a) [Revogada.]
 
-b) O interessado declare nova classificação dos vértices;
+b) [Revogada.]
 
 c) Ocorra, nos termos da lei, a transmissão onerosa ou gratuita de parte de prédio cadastrado indiviso que tenha por efeito ou resultado uma divisão, com ou sem aumento dos comproprietários;
 
@@ -30,9 +30,25 @@ e) Acordo resultante do procedimento de conciliação administrativa;
 
 f) Erro manifesto na localização administrativa do prédio.
 
-5 - O cancelamento da RGG é realizado pelo técnico habilitado, mediante a apresentação de declaração de cancelamento, conforme modelo constante do anexo iv ao presente decreto regulamentar e do qual faz parte integrante, submetida no BUPi para o efeito.
+5 - O cancelamento da RGG validada com reserva de geometria é efetuado oficiosamente, designadamente:
 
-6 - As RGG com natureza de cadastro, nos termos do n.º 3 do artigo 5.º da Lei n.º 78/2017, de 17 de agosto, na sua redação atual, não são suscetíveis de retificação ou cancelamento, sendo as respetivas geometrias alteradas no âmbito das operações de conservação de cadastro previstas no Regime Jurídico de Cadastro Predial, aprovado pelo Decreto-Lei n.º 72/2023, de 23 de agosto.
+a) Quando a RGG violar algum dos atos legislativos previstos nas alíneas a) a d) do número anterior, e tal resultar do despacho do conservador de registos;
+
+b) Nos casos previstos nos n.os 5 e 6 do artigo 7.º-D da Lei n.º 65/2019, de 23 de agosto;
+
+c) Quando o registo predial for recusado com fundamento nas alíneas b) e d) do n.º 1 do artigo 69.º do Código do Registo Predial, e tenha tido por base o procedimento previsto no artigo 7.º-D da Lei n.º 65/2019, de 23 de agosto;
+
+d) Quando o procedimento especial de justificação for indeferido, indeferido liminarmente ou declarado findo e tenha tido por base o procedimento previsto no artigo 7.º-D da Lei n.º 65/2019, de 23 de agosto;
+
+e) Nos casos de desanexação ou de anexação;
+
+f) Quando se verifique que a RGG foi validada relativamente a bem, direito, instalação, construção, equipamento, infraestrutura ou plantação implantada, existente ou exercida em terreno pertencente a prédio alheio, que não constitua prédio autónomo suscetível de identificação cadastral.
+
+6 - O cancelamento da RGG é realizado pelo técnico habilitado, mediante a apresentação de declaração de cancelamento, conforme modelo a aprovar por despacho do Centro de Coordenação Técnica, disponível no sítio institucional do BUPi, que deve ser assinada preferencialmente por via eletrónica.
+
+7 - As RGG com natureza de cadastro, nos termos do n.º 3 do artigo 5.º da Lei n.º 78/2017, de 17 de agosto, na sua redação atual, não são suscetíveis de retificação ou cancelamento, sendo as respetivas geometrias alteradas no âmbito das operações de conservação de cadastro previstas no Regime Jurídico de Cadastro Predial, aprovado pelo Decreto-Lei n.º 72/2023, de 23 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 

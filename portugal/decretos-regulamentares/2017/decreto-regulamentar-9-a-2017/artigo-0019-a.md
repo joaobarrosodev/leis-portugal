@@ -6,9 +6,11 @@
 
 3 - O interessado que se arrogue, com exclusão de outrem, titular do direito de propriedade, e não disponha de documento comprovativo do seu direito, pode obter a primeira inscrição por via do procedimento especial de justificação, sem prejuízo do cumprimento de disposições legais e regulamentares aplicáveis e em vigor.
 
-4 - Relativamente a prédios descritos no registo com inscrição de aquisição, reconhecimento ou mera posse, a falta de intervenção do respetivo titular, exigida pelo n.º 2 do artigo 34.º do Código de Registo Predial, pode ser suprida mediante decisão proferida no âmbito do procedimento especial de justificação desde que do procedimento resulte a realização do primeiro registo de aquisição após a realização da RGG.
+4 - Relativamente a prédios descritos no registo com inscrição de aquisição, reconhecimento ou mera posse, a falta de intervenção do respetivo titular, exigida pelo n.º 4 do artigo 34.º do Código de Registo Predial, pode ser suprida mediante decisão proferida no âmbito do procedimento especial de justificação, desde que do procedimento resulte a realização do primeiro registo de aquisição após a realização da RGG.
 
 5 - Na situação prevista no número anterior, a usucapião implica novo trato sucessivo a partir do titular do direito assim justificado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 

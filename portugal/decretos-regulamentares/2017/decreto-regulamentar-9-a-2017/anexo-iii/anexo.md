@@ -10,4 +10,6 @@ Data
 
 Assinatura do técnico habilitado
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02

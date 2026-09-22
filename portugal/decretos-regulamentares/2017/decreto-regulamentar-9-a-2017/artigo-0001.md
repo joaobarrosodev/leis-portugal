@@ -6,7 +6,7 @@ a) As especificações técnicas a observar na elaboração da representação g
 
 b) Os termos e condições do registo de técnicos habilitados no Balcão Único do Prédio (BUPi);
 
-c) O procedimento administrativo de RGG;
+c) O procedimento de RGG;
 
 d) O procedimento de conciliação administrativa;
 
@@ -25,6 +25,8 @@ j) A instalação, condições de funcionamento, interoperabilidade e funcionali
 k) A metodologia de identificação do domínio público;
 
 l) Os termos da efetivação da promoção oficiosa da RGG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 

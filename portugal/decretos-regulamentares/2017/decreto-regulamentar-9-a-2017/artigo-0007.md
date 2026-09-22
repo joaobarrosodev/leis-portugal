@@ -16,9 +16,11 @@ ce = 4.(Pi).área/perímetro(elevado a 2')]0,1[
 
 7 - O disposto nos n.os 4 e 6 é igualmente aplicável às situações em que existam lacunas entre polígonos.
 
-8 - Sempre que o titular declare que não conhece ou que não lhe é possível determinar algum dos limites do prédio, o técnico habilitado classifica o vértice associado a essa declaração como incerto, sendo as linhas poligonais definidas pelo vértice incerto representadas de forma distinta.
+8 - (Revogado).
 
-9 - A classificação do vértice prevista no número anterior pode ser alterada por declaração do interessado.
+9 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 

@@ -16,7 +16,7 @@ e) Consultar os processos de RGG e respetivos estados;
 
 f) Submeter os formulários e documentos necessários ao procedimento de RGG e aos procedimentos de registo de prédio rústico e misto;
 
-g) Promover os procedimentos de registo de prédio rústico e misto;
+g) Promover os procedimentos especiais de registo e de justificação de prédio rústico e misto e o procedimento especial de anexação de prédios rústicos;
 
 h) Editar e gerir processos de RGG;
 
@@ -36,15 +36,17 @@ n) Gerir comunicações entre os diferentes perfis no âmbito dos processos no B
 
 a) A informação resultante da RGG, os seus atributos, especificações técnicas e confrontações;
 
-b) Os processos de trabalho abertos no âmbito dos procedimentos previstos na Lei n.º 78/2017, de 17 de agosto, na sua redação atual, e na Lei n.º 65/2019, de 23 de agosto, na sua redação atual, e a correspondente informação do seu promotor e dos prédios em questão;
+b) Os procedimentos abertos realizados no âmbito da Lei n.º 78/2017, de 17 de agosto, e da Lei n.º 65/2019, de 23 de agosto, e a correspondente informação do seu promotor e dos prédios em questão;
 
 c) O NIP e as demais chaves setoriais que permitem garantir a orquestração de processos de interoperabilidade.
 
 d) Outra informação considerada relevante.
 
-4 - O BUPi disponibiliza toda a informação necessária para a sua correta utilização, nomeadamente um manual de apoio e uma área com perguntas frequentes.
+4 - O sítio institucional do BUPi disponibiliza toda a informação necessária para a sua correta utilização, nomeadamente um manual de apoio e uma área com perguntas frequentes.
 
 5 - Todos os dados e metadados são guardados em repositórios de informação acessíveis às várias entidades envolvidas, em respeito pelo regime legal de proteção e tratamento de dados pessoais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 

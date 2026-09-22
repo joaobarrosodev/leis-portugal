@@ -6,9 +6,11 @@
 
 3 - As alterações efetuadas aos prédios descritos após o início da partilha de informação prevista no artigo 27.º da Lei n.º 78/2017, de 17 de agosto, são comunicadas às entidades envolvidas, através de identificação do NIP.
 
-4 - As comunicações efetuadas nos termos do número anterior são feitas através de um serviço disponibilizado na Plataforma de Interoperabilidade da Administração Pública relativa a toda a informação relevante.
+4 - As comunicações efetuadas nos termos do número anterior são feitas através de um serviço disponibilizado na Plataforma de Interoperabilidade da Administração Pública relativa a toda a informação relevante, exceto quando ocorram entre sistemas de informação da responsabilidade do IRN, I. P.
 
 5 - A comunicação prevista no número anterior, quando respeite à substituição do artigo matricial de prédio descrito, sem alteração de qualquer outro elemento da descrição predial, determina a atualização oficiosa da respetiva descrição.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 8/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-2026-1172217158), em vigor a partir de 2026-09-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 
