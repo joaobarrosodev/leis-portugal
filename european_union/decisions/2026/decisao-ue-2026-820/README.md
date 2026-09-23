@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2026-05-07 | DECISÃO DE EXECUÇÃO (UE) 2026/1038 |
 | 2026-06-12 | DECISÃO DE EXECUÇÃO (UE) 2026/1330 |
 | 2026-07-28 | DECISÃO DE EXECUÇÃO (UE) 2026/1839 |
+| 2026-09-23 | DECISÃO DE EXECUÇÃO (UE) 2026/2148 |
