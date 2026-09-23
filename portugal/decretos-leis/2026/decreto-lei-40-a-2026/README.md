@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2026-03-21 | leis-portugal (ato por identificar) |
 | 2026-07-11 | Decreto-Lei n.º 140/2026 |
+| 2026-09-23 | Decreto-Lei n.º 191/2026 |
