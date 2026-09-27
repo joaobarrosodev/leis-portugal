@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-06-11 | Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005 |
 | 2022-05-28 | DIRETIVA (UE) 2019/2161 |
+| 2026-09-27 | DIRETIVA (UE) 2024/825 |

@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros estabelecem as regras relativas às sanções aplicáveis em caso de violação das disposições nacionais adotadas nos termos da presente diretiva e tomam todas as medidas necessárias para garantir a sua aplicação. As sanções previstas devem ser efetivas, proporcionadas e dissuasivas.
 
-2. Os Estados-Membros asseguram que, na aplicação de uma sanção, são tidos em conta, sempre que for caso disso, os seguintes critérios não exaustivos e indicativos:
+2.
+
+Os Estados-Membros asseguram que, na aplicação de uma sanção, são tidos em conta, sempre que for caso disso, os seguintes critérios não exaustivos e indicativos:
 
 a) a natureza, gravidade, dimensão e duração da infração cometida;
 
@@ -12,11 +14,13 @@ c) as eventuais infrações cometidas anteriormente pelo profissional em causa;
 
 d) os benefícios financeiros obtidos ou os prejuízos evitados pelo profissional em virtude da infração cometida, se os dados em causa estiverem disponíveis;
 
-e) as sanções impostas ao profissional pela mesma infração noutros Estados-Membros, em situações transfronteiriças caso a informação sobre essas sanções esteja disponível através do mecanismo estabelecido pelo Regulamento (UE) 2017/2394 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0003));
+e) as sanções impostas ao profissional pela mesma infração noutros Estados-Membros, em situações transfronteiriças caso a informação sobre essas sanções esteja disponível através do mecanismo estabelecido pelo Regulamento (UE) 2017/2394 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/16caab8e-3e51-11f1-814f-01aa75ed71a1.0018.03/DOC_1#E0006));
 
 f) qualquer outro fator agravante ou atenuante aplicável às circunstâncias do caso concreto.
 
-3. Os Estados-Membros asseguram que, aquando da aplicação de sanções nos termos do artigo 21.º do Regulamento (UE) 2017/2394, essas sanções contemplam a possibilidade de aplicar coimas por meio de procedimentos administrativos ou de intentar uma ação judicial para a aplicação de coimas, ou ambas, sendo o montante máximo dessas coimas de, pelo menos, 4% do volume de negócios anual do profissional no(s) Estado(s)-Membro(s) em causa. Sem prejuízo desse regulamento, os Estados-Membros podem, por razões de natureza constitucional a nível nacional, restringir a aplicação de coimas:
+3.
+
+Os Estados-Membros asseguram que, aquando da aplicação de sanções nos termos do artigo 21.º do Regulamento (UE) 2017/2394, essas sanções contemplam a possibilidade de aplicar coimas por meio de procedimentos administrativos ou de intentar uma ação judicial para a aplicação de coimas, ou ambas, sendo o montante máximo dessas coimas de, pelo menos, 4% do volume de negócios anual do profissional no(s) Estado(s)-Membro(s) em causa. Sem prejuízo desse regulamento, os Estados-Membros podem, por razões de natureza constitucional a nível nacional, restringir a aplicação de coimas:
 
 a) às infrações aos artigos 6.º, 7.º, 8.º e 9.º e ao anexo I da presente diretiva; e
 

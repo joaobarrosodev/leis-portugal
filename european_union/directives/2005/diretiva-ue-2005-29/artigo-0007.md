@@ -6,7 +6,9 @@
 
 3. Quando o meio utilizado para comunicar a prática comercial impuser limitações de espaço ou de tempo, essas limitações e quaisquer medidas tomadas pelo profissional para disponibilizar a informação aos consumidores por outros meios serão tomadas em conta ao decidir-se se foi omitida informação.
 
-4. No caso de existir um convite a contratar, são consideradas substanciais, se não se puderem depreender do contexto, as informações seguintes:
+4.
+
+No caso de existir um convite a contratar, são consideradas substanciais, se não se puderem depreender do contexto, as informações seguintes:
 
 a) As características principais do produto, na medida adequada ao meio e ao produto;
 
@@ -20,8 +22,10 @@ e) Para os produtos e transacções que impliquem um direito de retractação ou
 
 f) Para os produtos oferecidos nos mercados em linha, se o terceiro que oferece os produtos é ou não um profissional, com base nas declarações prestadas por esse terceiro ao prestador do mercado em linha.
 
-4-A. No caso de os consumidores terem a possibilidade de procurar produtos oferecidos por diferentes profissionais ou por consumidores com base numa pesquisa sob a forma de palavra-chave, frase ou outros dados, independentemente do local onde as transações se venham finalmente a realizar, são consideradas substanciais as informações gerais, disponibilizadas numa secção específica da interface em linha que seja direta e facilmente acessível a partir da página onde os resultados da pesquisa são apresentados, sobre os principais parâmetros que determinam a classificação dos produtos apresentados ao consumidor em resultado da pesquisa e a importância relativa desses parâmetros em comparação com outros parâmetros. O presente número não se aplica a fornecedores de motores de pesquisa em linha, na aceção do artigo 2.º, ponto 6, do Regulamento (UE) 2019/1150 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0002)).
+4-A. No caso de os consumidores terem a possibilidade de procurar produtos oferecidos por diferentes profissionais ou por consumidores com base numa pesquisa sob a forma de palavra-chave, frase ou outros dados, independentemente do local onde as transações se venham finalmente a realizar, são consideradas substanciais as informações gerais, disponibilizadas numa secção específica da interface em linha que seja direta e facilmente acessível a partir da página onde os resultados da pesquisa são apresentados, sobre os principais parâmetros que determinam a classificação dos produtos apresentados ao consumidor em resultado da pesquisa e a importância relativa desses parâmetros em comparação com outros parâmetros. O presente número não se aplica a fornecedores de motores de pesquisa em linha, na aceção do artigo 2.º, ponto 6, do Regulamento (UE) 2019/1150 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/16caab8e-3e51-11f1-814f-01aa75ed71a1.0018.03/DOC_1#E0005)).
 
 5. São considerados substanciais os requisitos de informação estabelecidos pela legislação comunitária relativamente às comunicações comerciais, incluindo a publicidade ou o *marketing*, cuja lista não exaustiva, consta do anexo II.
 
 6. Caso um profissional disponibilize o acesso a avaliações de produtos efetuadas por consumidores, é considerada substancial a informação sobre se e de que forma esse profissional garante que as avaliações publicadas são efetuadas por consumidores que efetivamente utilizaram ou adquiriram o produto.
+
+7. Quando um profissional presta um serviço que compara produtos e presta ao consumidor informações sobre características ambientais ou sociais ou sobre aspetos de circularidade, como a durabilidade, a reparabilidade ou a reciclabilidade, dos produtos ou fornecedores desses produtos, são consideradas substanciais as informações sobre o método de comparação, os produtos objeto da comparação e os fornecedores desses produtos, bem como as medidas em vigor para manter essas informações atualizadas.

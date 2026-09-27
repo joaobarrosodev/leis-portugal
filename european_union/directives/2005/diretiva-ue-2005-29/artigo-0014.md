@@ -20,7 +20,7 @@ A presente directiva tem por objectivo proteger os profissionais contra a public
 
 1. No que se refere à comparação, a publicidade comparativa é autorizada, quando se reúnam as seguintes condições:
 
-a) Não seja enganosa na acepção do n.º 2 do artigo 2.º, do artigo 3.º e do n.º 1 do artigo 7.º da presente directiva ou dos artigos 6.º e 7.º da Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno ([^*1^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0004));
+a) Não seja enganosa na acepção do n.º 2 do artigo 2.º, do artigo 3.º e do n.º 1 do artigo 7.º da presente directiva ou dos artigos 6.º e 7.º da Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno ([^7^](http://publications.europa.eu/resource/cellar/16caab8e-3e51-11f1-814f-01aa75ed71a1.0018.03/DOC_1#E0007));
 
 b) Compare bens ou serviços que respondem às mesmas necessidades ou têm os mesmos objectivos;
 
