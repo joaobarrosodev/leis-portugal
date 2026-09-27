@@ -1,6 +1,8 @@
 ###### Artigo 6.º — Requisitos de informação dos contratos celebrados à distância e dos contratos celebrados fora do estabelecimento comercial
 
-1. Antes de o consumidor ficar vinculado por um contrato à distância ou celebrado fora do estabelecimento comercial ou por uma proposta correspondente, o profissional faculta ao consumidor, de forma clara e compreensível, as seguintes informações:
+1.
+
+Antes de o consumidor ficar vinculado por um contrato à distância ou celebrado fora do estabelecimento comercial ou por uma proposta correspondente, o profissional faculta ao consumidor, de forma clara e compreensível, as seguintes informações:
 
 a) Características principais dos bens ou serviços, na medida adequada ao suporte utilizado e aos bens e serviços em causa;
 
@@ -16,9 +18,9 @@ e-A) Se aplicável, que o preço foi personalizado com base numa decisão automa
 
 f) Custo da utilização do meio de comunicação à distância para a celebração do contrato, sempre que esse custo for calculado numa base diferente da tarifa de base;
 
-g) Modalidades de pagamento, de entrega, de execução, a data-limite em que o profissional se compromete a entregar os bens ou a prestar os serviços, bem como, se for caso disso, o sistema de tratamento de reclamações do profissional;
+g) Modalidades de pagamento, modalidades de entrega, incluindo opções de entrega respeitadoras do ambiente se disponíveis, modalidades de execução, a data-limite em que o profissional se compromete a entregar os bens ou a prestar os serviços, bem como, se for caso disso, o sistema de tratamento de reclamações do profissional;
 
-h) Sempre que exista um direito de retractação, as condições, o prazo e o procedimento de exercício desse direito nos termos do artigo 11.º, n.º 1, bem como modelo de formulário de retractação apresentado no anexo I, Parte B;
+h) Sempre que exista um direito de retratação, as condições, o prazo e o procedimento de exercício desse direito nos termos do artigo 11.º, n.º 1, bem como o modelo de formulário de retratação apresentado no anexo I, Parte B, e, se aplicável, as informações sobre a existência e a localização da função de retratação referida no artigo 11.º-A;
 
 i) Se aplicável, a indicação de que o consumidor tem de suportar os custos da devolução dos bens em caso de retractação e, no caso dos contratos à distância, se os bens, pela sua natureza, não puderem ser devolvidos normalmente pelo correio, os custos da devolução dos bens;
 
@@ -26,7 +28,13 @@ j) Sempre que o consumidor exercer o direito de retractação após ter apresent
 
 k) Sempre que não se aplique o direito de retractação nos termos do artigo 16.º, a informação de que o consumidor não beneficia de um direito de retractação ou, se for caso disso, as circunstâncias em que o consumidor perde o seu direito de retractação;
 
-l) Aviso da existência de uma garantia legal de conformidade dos bens, conteúdos digitais e serviços digitais;
+l) Aviso da existência da garantia legal de conformidade dos bens e dos seus principais elementos, incluindo a sua duração mínima de dois anos conforme previsto na Diretiva (UE) 2019/771, apresentado de forma bem visível, utilizando o aviso harmonizado a que se refere o artigo 22.º-A da presente diretiva;
+
+l-A) Caso o produtor ofereça ao consumidor uma garantia comercial de durabilidade sem custos adicionais, que cubra a totalidade do bem e com uma duração superior a dois anos, e disponibilize essas informações ao profissional, as informações de que o referido bem beneficia dessa garantia, a sua duração e um aviso da existência da garantia legal de conformidade, de forma bem visível, utilizando o rótulo harmonizado referido no artigo 22.º-A;
+
+l-B) Aviso da existência de uma garantia legal de conformidade dos conteúdos e serviços digitais;
+
+l-C) Para bens com elementos digitais, para conteúdos digitais e para serviços digitais, sempre que o produtor, o fornecedor ou o prestador de serviços disponibilize essa informação ao profissional, o período mínimo, expresso por um período de tempo ou mediante referência a uma data, durante o qual o produtor, o fornecedor ou o prestador de serviços disponibiliza atualizações de *software*;
 
 m) Se aplicável, a existência e condições de assistência pós-venda, de serviços pós-venda e de garantias comerciais;
 
@@ -42,7 +50,11 @@ r) Se aplicável, funcionalidade dos bens com elementos digitais, conteúdos dig
 
 s) Se aplicável, qualquer compatibilidade e interoperabilidade relevante dos bens com elementos digitais, dos conteúdos digitais e serviços digitais de que o profissional tenha ou possa razoavelmente ter conhecimento, se for caso disso;
 
-t) Se aplicável, possibilidade de acesso a um mecanismo extrajudicial de reclamação e recurso a que o profissional esteja submetido e o modo de acesso ao mesmo.
+t) Se aplicável, possibilidade de acesso a um mecanismo extrajudicial de reclamação e recurso a que o profissional esteja submetido e o modo de acesso ao mesmo;
+
+u) Se aplicável, a pontuação de reparabilidade dos bens;
+
+v) Se a alínea u) não for aplicável e desde que o produtor disponibilize essas informações ao profissional, informações sobre a disponibilidade, o custo estimado e o procedimento de encomenda de peças sobresselentes necessárias para manter a conformidade dos bens, sobre a disponibilidade de um manual de reparação e manutenção, bem como sobre as restrições à reparação.
 
 2. O n.º 1 aplica-se igualmente aos contratos de fornecimento de água, gás ou electricidade, caso não sejam postos à venda em volume ou quantidade limitados, e ao aquecimento urbano ou aos conteúdos digitais que não sejam fornecidos num suporte material.
 

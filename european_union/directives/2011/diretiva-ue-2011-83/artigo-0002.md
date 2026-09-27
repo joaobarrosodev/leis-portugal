@@ -6,11 +6,11 @@ Para efeitos da presente directiva, entende-se por:
 
 2) «Profissional»: qualquer pessoa singular ou colectiva, pública ou privada, que, nos contratos abrangidos pela presente directiva, actue, incluindo através de outra pessoa que actue em seu nome ou por sua conta, no âmbito da sua actividade comercial, industrial, artesanal ou profissional;
 
-3) «Bem»: um bem na aceção do artigo 2.º, ponto 5, da Diretiva (UE) 2019/771 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0001));
+3) «Bem»: um bem na aceção do artigo 2.º, ponto 5, da Diretiva (UE) 2019/771 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0020.03/DOC_1#E0001));
 
 4) «Bem produzido segundo as especificações do consumidor»: qualquer bem que não seja pré-fabricado e para o qual seja indispensável uma escolha ou decisão individual por parte do consumidor;
 
-4-A) «Dados pessoais»: os dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0002));
+4-A) «Dados pessoais»: os dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0020.03/DOC_1#E0002));
 
 5) «Contrato de compra e venda»: qualquer contrato ao abrigo do qual o profissional transfere ou se compromete a transferir a propriedade dos bens para o consumidor, incluindo qualquer contrato que tenha por objeto simultaneamente bens e serviços;
 
@@ -36,13 +36,23 @@ b) Quaisquer instalações móveis de venda a retalho onde o profissional exerç
 
 10) «Suporte duradouro»: qualquer instrumento que possibilite ao consumidor ou ao profissional armazenar informações que lhe sejam pessoalmente dirigidas, de uma forma que, no futuro, lhe permita aceder às mesmas durante um período de tempo adaptado aos fins a que as informações se destinam e que possibilite a reprodução inalterada das informações armazenadas;
 
-11) «Conteúdo digital»: conteúdo digital na aceção do artigo 2.º, ponto 1, da Diretiva (UE) 2019/770 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0003));
+11) «Conteúdo digital»: conteúdo digital na aceção do artigo 2.º, ponto 1, da Diretiva (UE) 2019/770 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0020.03/DOC_1#E0003));
 
 12) «Serviço financeiro»: qualquer serviço bancário, de crédito, de seguros, de pensão individual, de investimento ou de pagamento;
 
 13) «Hasta pública»: método de venda em que os bens ou serviços são oferecidos pelo profissional aos consumidores, que comparecem ou podem comparecer pessoalmente no local, através de um procedimento de licitação transparente dirigido por um leiloeiro, e em que o adjudicatário é obrigado a comprar os bens ou serviços;
 
 14) «Garantia comercial»: qualquer compromisso assumido pelo profissional ou pelo produtor (o «garante») perante o consumidor, para além das suas obrigações legais no tocante à garantia de conformidade, de reembolsar o preço pago, substituir, reparar ou ocupar-se de qualquer modo de um bem, no caso de este não ser conforme com as especificações ou qualquer outro elemento não relacionado com a conformidade estabelecidos na declaração de garantia ou na respectiva publicidade divulgada aquando ou antes da celebração do contrato;
+
+14-A) «Garantia comercial de durabilidade», a garantia comercial de durabilidade de um produtor referida no artigo 17.º da Diretiva (UE) 2019/771, nos termos da qual o produtor é diretamente responsável perante o consumidor durante todo o período de garantia comercial de durabilidade pela reparação ou substituição dos bens nos termos do artigo 14.º da Diretiva (UE) 2019/771, sempre que os bens não mantenham a sua durabilidade;
+
+14-B) «Durabilidade», a durabilidade na aceção do artigo 2.º, ponto 13, da Diretiva (UE) 2019/771;
+
+14-C) «Produtor», um produtor na aceção do artigo 2.º, ponto 4, da Diretiva (UE) 2019/771;
+
+14-D) «Pontuação de reparabilidade», uma pontuação que exprime a capacidade de um bem para ser reparado, com base em requisitos harmonizados estabelecidos a nível da União;
+
+14-E) «Atualização de *software*», uma atualização gratuita, incluindo uma atualização de segurança, necessária para manter os bens com elementos digitais, conteúdos digitais e serviços digitais em conformidade com as Diretivas (UE) 2019/770 e (UE) 2019/771;
 
 15) «Contrato acessório»: contrato ao abrigo do qual o consumidor adquire bens ou serviços no âmbito de um contrato à distância ou de um contrato celebrado fora do estabelecimento comercial e estes bens ou serviços são fornecidos pelo profissional ou por um terceiro com base em acordo entre esse terceiro e o profissional;
 

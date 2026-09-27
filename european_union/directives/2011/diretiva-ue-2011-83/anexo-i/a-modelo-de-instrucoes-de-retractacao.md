@@ -1,4 +1,4 @@
-### A. Modelo de instruções de retractação
+#### A. Modelo de instruções de retractação
 
 Tem direito à retractação do presente contrato no prazo de 14 dias de calendário, sem necessidade de indicar qualquer motivo.
 
@@ -22,7 +22,7 @@ e) No caso de um contrato de entrega periódica de bens durante um determinado p
 
 2. Inserir aqui o seu nome, endereço geográfico, número de telefone e endereço de correio eletrónico.
 
-3. Se der ao consumidor a possibilidade de preencher e apresentar por via electrónica informação sobre a retractação do contrato através do seu sítio Internet, inserir o seguinte: «Dispõe também da possibilidade de preencher e apresentar por via electrónica o modelo de formulário de retractação ou qualquer outra declaração inequívoca de retractação através do nosso sítio Internet [inserir endereço Internet]. Se fizer uso dessa possibilidade, enviar-lhe-emos sem demora, num suporte duradouro (por exemplo, por correio electrónico), um aviso de recepção do pedido de retractação.».
+3. Se tiver a obrigação de assegurar uma função que permita ao consumidor exercer o direito de retratação do contrato celebrado em linha, inserir o seguinte: «Pode também exercer o seu direito de retratação em linha em [inserir endereço Internet ou outra explicação apropriada sobre onde se encontra a função de retratação]. Se utilizar esta funcionalidade em linha, enviar-lhe-emos, sem demora injustificada, um aviso de receção da retratação num suporte duradouro (por exemplo, por correio eletrónico), incluindo o respetivo conteúdo e a data e hora da sua apresentação.» Se der ao consumidor a possibilidade de preencher e apresentar por via eletrónica informação sobre a retratação do contrato através do seu sítio Internet, inserir o seguinte: «Dispõe também da possibilidade de preencher e apresentar por via eletrónica o modelo de formulário de retratação ou qualquer outra declaração inequívoca de retratação através do nosso sítio Internet [inserir endereço Internet]. Se fizer uso dessa possibilidade, enviar-lhe-emos sem demora, num suporte duradouro (por exemplo, por correio eletrónico), um aviso de receção do pedido de retratação.»
 
 4. No caso de um contrato de compra e venda em que não se tenha oferecido para recolher os bens em caso de retractação, inserir o seguinte: «Podemos reter o reembolso até termos recebido os bens devolvidos, ou até que apresente prova do envio dos bens, consoante o que ocorrer primeiro.».
 

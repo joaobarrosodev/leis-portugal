@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2018-07-01 | leis-portugal (ato por identificar) |
 | 2022-05-28 | DIRETIVA (UE) 2019/2161 |
+| 2026-09-27 | DIRETIVA (UE) 2023/2673 e mais 1 ato |

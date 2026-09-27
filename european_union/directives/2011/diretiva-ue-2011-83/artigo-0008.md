@@ -2,7 +2,7 @@
 
 1. Nos contratos celebrados à distância, o profissional fornece as informações previstas no artigo 6.º, n.º 1, ou disponibiliza essas informações ao consumidor de uma forma adequada aos meios de comunicação à distância utilizados, em linguagem simples e inteligível. Na medida em que essas informações sejam fornecidas em suporte duradouro, elas devem ser legíveis.
 
-2. Se um contrato celebrado à distância por via electrónica colocar o consumidor na obrigação de pagar, o profissional fornece ao consumidor, de forma clara e bem visível e imediatamente antes de o consumidor efectuar a encomenda, as informações previstas no artigo 6.º, n.º 1, alíneas a), e), o) e p).
+2. [**►M4**](http://publications.europa.eu/resource/celex/32024L0825) Se um contrato celebrado à distância por via eletrónica colocar o consumidor na obrigação de pagar, o profissional fornece ao consumidor, de forma clara e bem visível e imediatamente antes de o consumidor efetuar a encomenda, as informações previstas no artigo 6.º, n.º 1, alíneas a), e), l-A), o) e p).**◄**
 
 O profissional garante que, ao efectuar a encomenda, o consumidor reconheça explicitamente que a encomenda implica uma obrigação de pagamento. Se a realização de uma encomenda implicar a activação de um botão ou uma função semelhante, o botão ou a função semelhante é identificado de forma facilmente legível, apenas com a expressão «encomenda com obrigação de pagar» ou uma formulação correspondente inequívoca, que indique que a realização de uma encomenda implica a obrigação de pagar ao profissional. Se o profissional não respeitar o disposto no presente número, o consumidor não fica vinculado pelo contrato nem pela encomenda.
 
@@ -14,7 +14,9 @@ O profissional garante que, ao efectuar a encomenda, o consumidor reconheça exp
 
 6. Se um contrato à distância for celebrado por telefone, os Estados-Membros podem prever que o profissional tenha de confirmar a oferta ao consumidor, que só fica vinculado depois de ter assinado a oferta ou de ter enviado o seu consentimento por escrito. Os Estados-Membros podem igualmente exigir que essa confirmação seja efectuada num suporte duradouro.
 
-7. O profissional fornece ao consumidor a confirmação do contrato celebrado, num suporte duradouro, num prazo razoável após a celebração do contrato à distância, e o mais tardar aquando da entrega dos bens ou antes do início da execução do serviço. Essa confirmação inclui:
+7.
+
+O profissional fornece ao consumidor a confirmação do contrato celebrado, num suporte duradouro, num prazo razoável após a celebração do contrato à distância, e o mais tardar aquando da entrega dos bens ou antes do início da execução do serviço. Essa confirmação inclui:
 
 a) Toda as informação a que se refere o artigo 6.º, n.º 1, salvo se o profissional já tiver prestado essa informação ao consumidor em suporte duradouro antes da celebração do contrato à distância; e
 
