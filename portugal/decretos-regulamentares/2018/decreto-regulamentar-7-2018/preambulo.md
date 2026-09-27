@@ -1,7 +1,3 @@
-Decreto Regulamentar n.º 7/2018
-
-de 13 de julho
-
 O Decreto Regulamentar n.º 48/2012, de 22 de agosto, alterado pelo Decreto Regulamentar n.º 3/2015, de 15 de abril, aprovou a orgânica do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais (GPEARI) da área governativa das Finanças.
 
 Atendendo a que o principal objetivo do GPEARI é prestar aconselhamento técnico de apoio à tomada de decisão pela área de governação das Finanças, no âmbito das suas competências e com base na melhor e mais recente informação disponível, o GPEARI deve assumir-se como um referencial para a Administração Pública e produzir estudos com os mais elevados níveis de qualidade e de exigência, semelhantes aos demais gabinetes de estudos nacionais e internacionais.
@@ -15,3 +11,5 @@ Neste contexto, o presente decreto regulamentar representa um contributo para a 
 Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 24.º da Lei n.º 4/2004, de 15 de janeiro, na sua redação atual, e nos termos da alínea c) do artigo 199.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 193/2026 - Diário da República n.º 184/2026, Série I de 2026-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2026-1172319753), em vigor a partir de 2026-09-27, com efeitos a partir de 2026-10-01.

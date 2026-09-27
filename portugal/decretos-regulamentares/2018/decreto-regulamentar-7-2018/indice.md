@@ -1,6 +1,6 @@
 # Decreto Regulamentar n.º 7/2018
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 

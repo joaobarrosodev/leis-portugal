@@ -50,4 +50,6 @@ v) Elaborar o balanço social consolidado do Ministério;
 
 w) Assegurar o funcionamento do serviço de sugestões, iniciativas e reclamações do público, prestando os necessários esclarecimentos ou promovendo o respetivo encaminhamento para os serviços e organismos responsáveis
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 193/2026 - Diário da República n.º 184/2026, Série I de 2026-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2026-1172319753), em vigor a partir de 2026-09-27, com efeitos a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
