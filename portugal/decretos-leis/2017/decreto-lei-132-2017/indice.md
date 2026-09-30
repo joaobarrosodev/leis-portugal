@@ -68,6 +68,8 @@
 
 [Artigo 18.º — Requisitos dos itinerários](anexo/artigo-0018.md)
 
+[Artigo 18.º-A — Condições de circulação](anexo/artigo-0018-a.md)
+
 [Artigo 19.º — Transporte de material lenhoso](anexo/artigo-0019.md)
 
 ### Capítulo VI — Outras características relativas a dimensões e pesos

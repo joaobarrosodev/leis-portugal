@@ -32,7 +32,7 @@ c) Máquinas com motor de propulsão ou rebocáveis - 3,00 m.
 
 4 - Estabelece-se como altura máxima dos veículos, incluindo a carga:
 
-a) Veículos a motor e seus reboques - 4,00 m;
+a) Veículos a motor e seus reboques - 4,25 m;
 
 b) Veículos pesados de passageiros da classe I - 4,20 m;
 
@@ -63,5 +63,7 @@ b) A distância máxima medida paralelamente ao eixo longitudinal do conjunto ve
 9 - Se um veículo pesado de passageiros tiver instalado quaisquer acessórios amovíveis, o comprimento do veículo, incluindo aqueles acessórios, não deve exceder o comprimento máximo fixado no n.º 2.
 
 10 - Os veículos ou conjuntos de veículos que efetuam o transporte de contentores de 45 pés ou de caixas amovíveis de 45 pés, com ou sem carga, sem prejuízo do cumprimento do disposto no artigo 6.º, e na alínea a) do n.º 6 do presente artigo, quando aplicáveis, podem exceder em 150 mm os comprimentos máximos previstos no n.º 2 do presente artigo, desde que o transporte rodoviário do contentor ou caixa amovível em causa faça parte de uma operação de transporte intermodal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2026 - Diário da República n.º 187/2026, Série I de 2026-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2026-1173491824), em vigor a partir de 2026-09-30, com efeitos a partir de 2027-03-24.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2023-215980342), em vigor a partir de 2023-07-22

@@ -6,4 +6,6 @@
 
 3 - Quando, a partir de uma aproximação em linha reta, o veículo referido no número anterior entra na área circular descrita no n.º 1, nenhum dos seus elementos pode ultrapassar o plano vertical em mais de 0,60 m.
 
-4 - O raio interior previsto no n.º 1 deve ser de 2,00 m no caso dos conjuntos de veículos em configuração Euro-Modular.
+4 - Nos conjuntos de veículos em configuração Euro-Modular, os raios exterior e interior referidos no n.º 1 podem atingir os valores de 14,50 m e 6,5 m, respetivamente, desde que o itinerário utilizado assegure, comprovadamente, a sua compatibilidade geométrica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2026 - Diário da República n.º 187/2026, Série I de 2026-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2026-1173491824), em vigor a partir de 2026-09-30, com efeitos a partir de 2027-03-24.
