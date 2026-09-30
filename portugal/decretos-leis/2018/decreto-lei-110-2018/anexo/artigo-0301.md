@@ -11,3 +11,7 @@ c) As condições tradicionais, ou regulamentadas, do uso da denominação de or
 d) A assinatura ou a identificação eletrónica do requerente ou do seu mandatário.
 
 2 - À concessão do registo são aplicáveis, com as necessárias adaptações, os termos do processo de registo nacional de marca.
+
+> Nota: [Artigo 18.º, Decreto-Lei n.º 194/2026 - Diário da República n.º 187/2026, Série I de 2026-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2026-1173491823) O disposto neste artigo é aplicável aos pedidos de registo das indicações geográficas de produtos artesanais e industriais que tenham sido apresentados antes de 1 de dezembro de 2025, e que não tenham sido ainda objeto de decisão.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 194/2026 - Diário da República n.º 187/2026, Série I de 2026-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2026-1173491823), em vigor a partir de 2026-09-30.
