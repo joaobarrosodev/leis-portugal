@@ -28,6 +28,8 @@ d) Assegurar a manutenção, a calibração, o controlo metrológico e o normal 
 
 e) Assegurar que não sejam realizadas inspecções em número superior aos limites legais estabelecidos por inspector.
 
-3 - Para os efeitos do disposto no presente artigo, entende-se por «acreditação» a actividade efectuada pelo organismo nacional de acreditação na acepção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+3 - Para os efeitos do disposto no presente artigo, entende-se por «acreditação» a actividade efectuada pelo organismo nacional de acreditação na acepção dada pelo Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

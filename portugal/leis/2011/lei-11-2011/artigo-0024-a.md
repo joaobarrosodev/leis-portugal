@@ -20,4 +20,6 @@ ii) No prazo de cinco anos consecutivos, se verificar a aplicação de quatro sa
 
 3 - A entidade formadora cuja certificação tenha sido revogada fica interdita de requerer nova certificação pelo período de três anos, contados da data da revogação.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 139-E/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081), em vigor a partir de 2023-12-30, produz efeitos a partir de 2024-01-28

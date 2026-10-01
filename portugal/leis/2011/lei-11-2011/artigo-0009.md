@@ -32,4 +32,6 @@ a) Se a entidade gestora não assegurar a aprovação do centro de inspeção, n
 
 b) Se o pedido de acreditação, ou de alterações do âmbito de acreditação, não for concedido no prazo máximo de um ano contado a partir da data de início da actividade de inspecção ou após aprovação de alterações pelo IMT, I. P., salvo se tal acreditação não for obtida por motivos não imputáveis à entidade gestora.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

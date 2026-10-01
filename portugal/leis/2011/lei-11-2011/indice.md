@@ -10,6 +10,8 @@
 
 ### Capítulo II — Acesso e permanência na actividade de inspecção técnica de veículos
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
+
 [Artigo 3.º — Direito ao exercício da actividade de inspecção de veículos](artigo-0003.md)
 
 [Artigo 4.º — Acesso e permanência na actividade de inspecção](artigo-0004.md)
@@ -24,6 +26,8 @@
 
 ### Capítulo III — Regime do contrato de gestão
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
+
 [Artigo 9.º — Contrato](artigo-0009.md)
 
 [Artigo 10.º — Cessão da posição contratual ou subcontratação da gestão do centro de inspecção](artigo-0010.md)
@@ -33,6 +37,8 @@
 [Artigo 12.º — Cessação do contrato](artigo-0012.md)
 
 ### Capítulo IV — Funcionamento dos centros de inspecção
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
 
 [Artigo 13.º — Centros de inspecção](artigo-0013.md)
 
@@ -91,6 +97,8 @@
 [Artigo 20.º-K — Integração no Sistema Nacional de Qualificações e regulamentação](artigo-0020-k.md)
 
 ### Capítulo VI — Inspecção de veículos
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
 
 [Artigo 21.º — Tarifas](artigo-0021.md)
 

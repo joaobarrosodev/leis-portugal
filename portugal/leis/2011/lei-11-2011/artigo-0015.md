@@ -12,4 +12,6 @@
 
 6 - As entidades gestoras que, nos termos da presente lei, adquiram o direito ao exercício da actividade de inspecção de veículos não podem requerer a redução do âmbito da actividade ou a mudança de instalações dos novos centros de inspecção durante o período de duração do primeiro contrato.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

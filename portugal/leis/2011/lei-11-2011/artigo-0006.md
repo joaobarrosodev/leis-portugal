@@ -28,4 +28,6 @@ b) Não respeitarem os critérios e os limites referidos nos artigos 2.º e 5.º
 
 9 - O IMT, I. P., publicita e mantém actualizados no respectivo sítio da Internet o mapa dos centros de inspecção em funcionamento, os centros aprovados em cada concelho ao abrigo do artigo 14.º e as candidaturas em apreciação, num prazo máximo de vinte e quatro horas após a sua apresentação, com a respectiva data de entrada e localização proposta.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-02-24 | Decreto-Lei n.º 26/2013 |
 | 2023-01-17 | Decreto-Lei n.º 4-A/2023 |
 | 2023-12-30 | Decreto-Lei n.º 139-E/2023 |
+| 2026-10-01 | Decreto-Lei n.º 132/2026 |

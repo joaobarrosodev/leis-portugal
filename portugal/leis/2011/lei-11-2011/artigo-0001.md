@@ -1,9 +1,11 @@
 ###### Artigo 1.º — Objecto
 
-1 - A presente lei estabelece o regime jurídico de acesso e de permanência na actividade de inspecção técnica de veículos a motor e seus reboques e o regime de funcionamento dos centros de inspecção.
+1 - A presente lei estabelece:
 
-2 - Para os efeitos do disposto no número anterior, entende-se por:
+a) O regime jurídico de acesso e exercício da atividade dos profissionais que desempenham as funções de inspetores técnicos de veículos a motor e seus reboques, da profissão de inspeção técnica de veículos; e
 
-a) «Actividade de inspecção» o conjunto de acções e de procedimentos necessários ao controlo técnico e de segurança dos veículos a motor e seus reboques, com observância das disposições técnicas e regulamentares aplicáveis;
+b) O regime de certificação das entidades formadoras que pretendam exercer a atividade de formação.
 
-b) «Centro de inspecção técnica de veículos» ou «centro de inspecção» o estabelecimento constituído pelo conjunto formado pelo terreno, edifício, área de estacionamento, equipamentos e meios técnicos onde é exercida a actividade de inspecção técnica de veículos.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 132/2026 - Diário da República n.º 127/2026, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618), em vigor a partir de 2026-10-01.
