@@ -12,4 +12,6 @@ d) (Revogada.)
 
 e) Aplicar o regime especial previsto no artigo seguinte, independentemente do valor do contrato.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02

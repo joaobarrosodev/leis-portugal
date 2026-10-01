@@ -9,3 +9,5 @@ a) Resultem de uma impossibilidade temporária de liquidez, comprovada por termo
 b) Não excedam, em conjunto, (euro) 25 000.
 
 3 - Caso seja adjudicada uma proposta apresentada por concorrente com a situação contributiva ou tributária não regularizada nos termos do número anterior, a entidade adjudicante deve reter a totalidade do montante em dívida e proceder ao seu depósito à ordem da Segurança Social ou da Administração Tributária e Aduaneira, consoante o caso, na proporção dos respetivos créditos, ficando afastado, no demais, o disposto no artigo 31.º-A do regime da administração financeira do Estado e no artigo 198.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
