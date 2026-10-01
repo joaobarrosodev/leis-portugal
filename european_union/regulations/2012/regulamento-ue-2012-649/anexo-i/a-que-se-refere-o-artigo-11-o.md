@@ -2,7 +2,7 @@
 
 Esta lista inclui os produtos químicos passíveis de notificação PIC. Não inclui produtos químicos já sujeitos ao procedimento PIC, que constam da parte 3 do presente anexo.
 
-| Produto químico | N.º CAS | N.º CE | Código NC [(^*3^)](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0024) | Categoria [(^*1^)](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0022) | Limitação de utilização [(^*2^)](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0023) |
+| Produto químico | N.º CAS | N.º CE | Código NC [(^*3^)](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0024) | Categoria [(^*1^)](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0022) | Limitação de utilização [(^*2^)](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0023) |
 | --- | --- | --- | --- | --- | --- |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
 | 1-Bromopropano (brometo de *n*-propilo) | 106-94-5 | 203-445-0 | ex 2903 69 19 | i | sr |
@@ -14,13 +14,25 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Ácido 1,2-benzenodicarboxílico, ésteres dialquílicos C6-10 ou diésteres mistos decílicos e hexílicos e octílicos | 68648-93-1 68515-51-5 | 272-013-1 271-094-0 | ex 3824 99 92 | i | sr |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | 1,3-Dicloropropeno | 542-75-6 | 208-826-5 | ex 2903 29 00 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| 2-(2H-Benzotriazol-2-il)-4-(terc-butil)-6-(sec-butil)fenol (UV-350) | 36437-37-3 | 253-037-1 | ex 2933 99 80 | i | sr |
+| 2-(2H-Benzotriazol-2-il)-4,6-di-terc-pentilfenol (UV-328) | 25973-55-1 | 247-384-8 | ex 2933 99 80 | i | sr |
+| 2-Benzotriazol-2-il-4,6-di-terc-butilfenol (UV-320) | 3846-71-7 | 223-346-6 | ex 2933 99 80 | i | sr |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | 2-Naftilamina (naftalen-2-amina) e seus sais | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | ex 2921 45 00 | i | b |
 | Ácido 2-naftiloxiacético | 120-23-0 | 204-380-0 | ex 2918 99 90 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| 2,4-Di-terc-butil-6-(5-clorobenzotriazol-2-il)fenol (UV-327) | 3864-99-1 | 223-383-8 | ex 2933 99 50 | i | sr |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | 2,4-Dinitrotolueno (2,4-DNT) | 121-14-2 | 204-450-0 | ex 2904 20 00 | i | sr |
 | 3-decen-2-ona | 10519-33-2 | 234-059-0 | ex 2914 19 90 | p | b |
 | 4-Aminobifenilo (bifenil-4-amina) e seus sais | 92-67-1 2113-61-3 e outros | 202-177-1 e outros | ex 2921 49 00 | i | b |
 | 4-Nitrobifenilo | 92-92-3 | 202-204-7 | ex 2904 20 00 | i | b |
 | 4,4'-Diaminodifenilmetano (MDA) | 101-77-9 | 202-974-4 | ex 2921 59 90 | i | sr |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Álcool de 4,4’-bis(dimetilamino)-4"-(metilamino)tritil *[com ≥ 0,1 % de cetona de Michler (n.º CE 202-027-5) ou base de Michler (n.º CE 202-959-2)]* | 561-41-1 | 209-218-2 | ex 2922 19 00 | i | sr |
+| 5-sec-Butil-2-(2,4-dimetilciclo-hex-3-en-1-il)-5-metil-1,3-dioxano [1], 5-sec-butil-2-(4,6-dimetilciclo-hex-3-en-1-il)-5-metil-1,3-dioxano [2] *que abrangem qualquer dos estereoisómeros individuais de [1] e [2] ou qualquer combinação de ambos* | 117933-89-8 676367-06-9 676367-05-8 343934-04-3 676367-09-2 343934-05-4 676367-04-7 676367-08-1 676367-03-6 676367-07-0 676367-02-5 1781250-06-3 — e outros | — — — — — — — — — — — — 413-720-9 e outros | ex 2932 99 00 | i | sr |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | 5-terc-butil-2,4,6-trinitro-m-xileno | 81-15-2 | 201-329-4 | ex 2904 20 00 | i | sr |
 | Acefato | 30560-19-1 | 250-241-2 | ex 2930 90 98 | p | b |
 | Acetocloro | 34256-82-1 | 251-899-3 | ex 2924 29 70 | p | b |
@@ -64,16 +76,17 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Bromoxinil e seus ésteres butirílicos, heptanoílicos e octanoílicos | 1689-84-5 3861-41-4 56634-95-8 1689-99-2 | 216-882-7 223-374-9 260-300-4 216-885-3 | ex 2926 90 70 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Butralina | 33629-47-9 | 251-607-4 | ex 2921 49 00 | p | b |
-| Cádmio e seus compostos | 7440-43-9 e outros | 231-152-8 e outros | ex 81 12 e outros | i | sr |
+| Cádmio e seus compostos | 7440-43-9 e outros | 231-152-8 e outros | ex 8112 e outros | i | sr |
 | Cadusafos | 95465-99-9 |  | ex 2930 90 98 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Fosforeto de cálcio | 1305-99-3 | 215-142-0 | ex 2853 90 90 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Carbaril | 63-25-2 | 200-555-0 | ex 2924 29 70 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Carbendazime | 10605-21-7 | 234-232-0 | ex 2933 99 80 2933 99 80 | p | b |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
 | Carbetamida | 16118-49-3 | 240-286-6 | ex 2924 29 70 | p | b |
-| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
-| Carbossulfão | 55285-14-8 | 259-565-9 | ex 2932 99 00 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) ————— |  |  |  |  |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
 | Carboxina | 5234-68-4 | 226-031-1 | ex 2934 99 90 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
@@ -114,6 +127,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Ciproconazol | 94361-06-5 |  | ex 2933 99 80 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | d-Aletrina | 231937-89-6 |  | ex 2916 20 00 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Dechlorane plus «Dechlorane plus» inclui o seu isómero *sin* e o seu isómero *anti* | 13560-89-9 135821-03-3 135821-74-8 | 236-948-9 | ex 2903 89 70 | i | sr |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Desmedifame | 13684-56-5 | 237-198-5 | ex 2924 29 70 | p | b |
 | Pentóxido de diarsénio | 1303-28-2 | 215-116-9 | ex 2811 29 90 | i | sr |
@@ -143,6 +158,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Diquato, incluindo dibrometo de diquato | 2764-72-9 85-00-7 | 220-433-0 201-579-4 | ex 2933 99 80 | p | b |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
 | Diurão | 330-54-1 | 206-354-4 | ex 2924 21 00 | p | sr |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Dodemorfe, incluindo o acetato de dodemorfe | 1593-77-7 31717-87-0 | 216-474-9 250-778-2 | ex 2934 99 90 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | DPX KE 459 (flupirsulfurão-metilo) | 150315-10-9 144740-54-5 |  | ex 2935 90 90 | p | b |
 | Empentrina | 54406-48-3 | 259-154-4 | ex 2916 20 00 | p | b |
@@ -174,6 +191,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Fenoxicarbe | 72490-01-8 | 276-696-7 | ex 2924 29 70 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Fenepropimorfe | 67564-91-4 | 266-719-9 | ex 2934 99 90 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Fenepirazamina | 473798-59-3 |  | ex 2933 19 90 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Fentião | 55-38-9 | 200-231-9 | ex 2930 90 98 | p | sr |
 | Acetato de fentina | 900-95-8 | 212-984-0 | ex 2931 90 00 | p | b |
@@ -181,6 +200,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Ferbame | 14484-64-1 | 238-484-2 | ex 2930 20 00 | p | b |
 | Fipronil | 120068-37-3 | 424-610-5 | ex 2933 19 90 | p | sr |
 | Flufenoxurão | 101463-69-8 | 417-680-3 | ex 2924 21 00 | p | sr |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Flumetralina | 62924-70-3 |  | ex 2921 43 00 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Flusilazol | 85509-19-9 |  | ex 2933 99 80 | p | b |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
@@ -217,16 +238,22 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Mepanipirime | 110235-47-7 | 432-140-7 | ex 2933 59 95 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Mercúrio | 7439-97-6 | 231-106-7 | ex 2805 40 | i | sr |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Metaflumizona | 139968-49-3 |  | ex 2928 00 90 | p | b |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Metiocarbe | 2032-65-7 | 217-991-2 | ex 2930 90 98 | p | b |
 | Metomil | 16752-77-5 | 240-815-0 | ex 2930 90 98 | p | b |
 | Brometo de metilo | 74-83-9 | 200-813-2 | ex 2903 61 00 | p | b |
-| Paratião-metilo [()](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0025) | 298-00-0 | 206-050-1 | ex 2920 11 00 | p | b |
+| Paratião-metilo [()](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0025) | 298-00-0 | 206-050-1 | ex 2920 11 00 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Ditiocianato de metileno | 6317-18-6 | 228-652-3 | ex 2930 90 98 | p | b |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
 | Metossulame | 139528-85-1 | 410-240-1 | ex 2935 90 30 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Metirame | 9006-42-2 |  | ex 3808 92 30 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Metribuzina | 21087-64-9 | 244-209-7 | ex 2933 69 80 | p | b |
+| [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Molinato | 2212-67-1 | 218-661-0 | ex 2933 99 80 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Monometildibromodifenilmetano; Denominação comercial: DBBT | 99688-47-8 | 401-210-1 | ex 2903 99 80 | i | b |
@@ -268,6 +295,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Fosmete | 732-11-6 | 211-987-4 | ex 2930 90 98 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Picoxistrobina | 117428-22-5 |  | ex 2933 39 99 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Cloridrato de poli-hexametileno biguanida PHMB (1600; 1,8) | 27083-27-8 32289-58-0 |  |  | p | sr |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R1656) |  |  |  |  |  |
 | Procloraz | 67747-09-5 | 266-994-5 | ex 2933 29 90 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
@@ -284,11 +313,17 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Propisocloro | 86763-47-5 |  | ex 2924 29 70 | p | b |
 | Pimetrozina | 123312-89-0 |  | ex 2933 69 80 | p | b |
 | Pirazofos | 13457-18-6 | 236-656-1 | ex 2933 59 95 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Piridalil | 179101-81-6 |  | ex 2933 39 99 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Quinoclamina | 2797-51-5 | 220-529-2 | ex 2922 39 00 | p | b |
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Quinoxifena | 124495-18-7 |  | ex 2933 49 90 | p | b |
 | Quintozeno | 82-68-8 | 201-435-0 | ex 2904 99 00 | p | b |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Produtos da reação de 1,3,4-tiadiazolidina-2,5-ditiona, formaldeído e 4-heptilfenol, ramificados e lineares (RP-HP) *[com ≥ 0,1 % (m/m) de 4-heptilfenol, ramificado e linear (4-HPbl)]* | 93925-00-9 1471311-26-8 e outros | 300-298-5 e outros | ex 3811 29 00 | i | sr |
+| Massa de reação de 10-etil-4,4-dioctil-7-oxo-8-oxa-3,5-ditia-4-estanatetradecanoato de 2-etil-hexilo e 10-etil-4-[[2-[(2-etil-hexil)oxi]-2-oxoetil]tio]-4-octil-7-oxo-8-oxa-3,5-ditia-4-estanatetradecanoato de 2-etil-hexilo (massa de reação de DOTE e MOTE) | 64685-81-0 |  | ex 2930 90 95 | i | sr |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Rotenona | 83-79-4 | 201-501-9 | ex 2932 99 00 | p | sr |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Silver copper zeolite | 130328-19-7 |  | ex 2843 29 00 | p | b |
@@ -337,6 +372,9 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Compostos triorganoestânicos, exceto compostos de tributilestanho |  |  | ex 2931 90 00 e outros | p | sr |
 | Fosfato de tris(2-cloroetilo) | 115-96-8 | 204-118-5 | ex 2919 90 00 | i | sr |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |  |  |  |
+| Tritossulfurão | 142469-14-5 |  | ex 2935 90 90 | p | b |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |  |  |  |
 | Vinclozolina | 50471-44-8 | 256-599-6 | ex 2934 99 90 | p | b |
 | [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |  |  |  |
 | Warfarina | 81-81-2 | 201-377-6 | ex 2932 20 90 | p | b |

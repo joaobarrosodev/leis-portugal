@@ -12,7 +12,7 @@ b) O fornecimento de informações a outras Partes e a outros países, diretamen
 
 3.
 
-No respeitante à transmissão de informações nos termos do presente regulamento, e sem prejuízo da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^13^](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0013)), não são consideradas confidenciais pelo menos as seguintes informações:
+No respeitante à transmissão de informações nos termos do presente regulamento, e sem prejuízo da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^13^](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0013)), não são consideradas confidenciais pelo menos as seguintes informações:
 
 a) Informações previstas nos Anexos II e IV;
 

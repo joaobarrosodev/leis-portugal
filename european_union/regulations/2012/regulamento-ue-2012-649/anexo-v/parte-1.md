@@ -1,6 +1,6 @@
 #### PARTE 1
 
-Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes ([^15^](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0029)), nos termos da mesma Convenção
+Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes ([^15^](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0029)), nos termos da mesma Convenção
 
 | Descrição do(s) produto(s) químico(s)/artigo(s) sujeito(s) a proibição de exportação | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |  |
 | --- | --- | --- |
@@ -41,3 +41,8 @@ Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de E
 | Éter heptabromodifenílico | N.º CE 273-031-2 e outros N.º CAS 68928-80-3 e outros Código NC ex 2909 30 38 |  |
 | Éter decabromodifenílico | N.º CE 214-604-9 e outros N.º CAS 1163-19-5 e outros Código NC ex 2909 30 38 |  |
 |  | Toxafeno | N.º CE 232-283-3 N.º CAS 8001-35-2 Código NC ex 3808 59 00 |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1278) |  |  |
+| A proibição de exportação não se aplica às exportações de UV-328: — Em artigos abrangidos pela derrogação prevista na parte A, ponto 2 — entrada relativa ao UV-328 — do anexo I do Regulamento (UE) 2019/1021; — Em concentrações iguais ou inferiores ao valor-limite fixado no ponto 1 — entrada relativa ao UV-328 — do anexo I do Regulamento (UE) 2019/1021, para efeitos do artigo 4.º, n.º 1, alínea b), desse regulamento. | 2-(2H-Benzotriazol-2-il)-4,6-di-terc-pentilfenol (UV-328) | N.º CE 247-384-8 N.º CAS 25973-55-1 Código NC ex 2933 99 80 |
+| A proibição de exportação não se aplica às exportações de Dechlorane Plus: — Abrangidas pela derrogação prevista na parte A, ponto 2 — entrada relativa ao Dechlorane Plus — do anexo I do Regulamento (UE) 2019/1021; — Em concentrações iguais ou inferiores ao valor-limite fixado no ponto 1 — entrada relativa ao Dechlorane Plus — do anexo I do Regulamento (UE) 2019/1021, para efeitos do artigo 4.º, n.º 1, alínea b), desse regulamento. | Dechlorane Plus «Dechlorane Plus» inclui o seu isómero *sin* e o seu isómero *anti* | N.º CE 236-948-9 N.^os^ CAS 13560-89-9, 135821-03-3, 135821-74-8 Código NC ex 2903 89 70 |
+| A proibição de exportação não se aplica às exportações de metoxicloro em concentrações iguais ou inferiores ao valor-limite fixado na entrada relativa ao metoxicloro no anexo I do Regulamento (UE) 2019/1021, para efeitos do artigo 4.º, n.º 1, alínea b), desse regulamento. | Metoxicloro Por «metoxicloro» entende-se qualquer possível isómero de dimetoxidifeniltricloroetano ou qualquer combinação destes. | N.º CE 200-779-9 N.^os^ CAS 72-43-5, 30667-99-3, 76733-77-2, 255065-25-9, 255065-26-0, 59424-81-6, 1348358-72-4 e outros Código NC ex 2909 30 90. |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |

@@ -2,7 +2,7 @@
 
 Produtos químicos diversos dos poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes, nos termos da mesma Convenção
 
-| N.º | Descrição do(s) produto(s) químico(s)/artigo(s) sujeito(s)a proibição de exportação [(^*1^)](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0030) | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |
+| N.º | Descrição do(s) produto(s) químico(s)/artigo(s) sujeito(s)a proibição de exportação [(^*1^)](http://publications.europa.eu/resource/cellar/00f69255-abdc-11f1-b9e5-01aa75ed71a1.0020.02/DOC_1#E0030) | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |
 | --- | --- | --- |
 | 1 | Sabões cosméticos com mercúrio. | Códigos NC ex 3401 11 00, ex 3401 19 00, ex 3401 20 10, ex 3401 20 90, ex 3401 30 00 |
 | 2 | Mercúrio metálico e misturas de mercúrio metálico com outras substâncias, incluindo ligas de mercúrio, com teor ponderal de mercúrio de, pelo menos, 95%. | N.º CAS 7439-97-6 N.º CE 231-106-7 Código NC ex 2805 40 |
