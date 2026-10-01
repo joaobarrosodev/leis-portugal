@@ -42,4 +42,6 @@ f) Fiscalizar a aplicação das leis e regulamentos e demais normas aplicáveis 
 
 7 - O IMT, I. P., procede à publicação, na sua página eletrónica, das sanções aplicadas no âmbito dos procedimentos a que se refere o número anterior.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 179/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15

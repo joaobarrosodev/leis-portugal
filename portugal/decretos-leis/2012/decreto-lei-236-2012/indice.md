@@ -1,6 +1,6 @@
 # Decreto-Lei n.º 236/2012
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 

@@ -120,6 +120,8 @@ f) Regulamentar a atividade das entidades que atuam no setor marítimo-portuári
 
 8 - O IMT, I. P., pode estabelecer relações de cooperação ou associação, no âmbito das suas atribuições, com outras entidades, públicas ou privadas, nacionais ou estrangeiras, nomeadamente no quadro da União Europeia, desde que isso não implique delegação ou partilha das suas atribuições e competências.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 179/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2016 - Diário da República n.º 225/2016, Série I de 2016-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2016-75784268), em vigor a partir de 2016-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15

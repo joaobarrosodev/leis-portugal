@@ -10,4 +10,6 @@
 
 5 - São ainda utilizadores do sistema quaisquer entidades que venham a solicitar e obter autorização ao IMT, I.P., tendo em vista a respetiva utilização, desde que esta não extravase as finalidades do sistema e o regime previsto no Decreto-Lei n.º 112/2009, de 18 de maio, alterado pela Lei n.º 46/2010, de 7 de setembro.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 179/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15
