@@ -22,4 +22,6 @@ c) A informação adequada sobre a utilização apropriada das diferentes mistur
 
 8 - A referência, em legislação anterior a este decreto-lei, a misturas de biocombustíveis com derivados de petróleo com concentrações de biocombustíveis superiores a 5 % em volume deve entender-se como dizendo respeito a concentrações de biocombustíveis superiores a 10 % em volume de bioetanol ou superiores a 7 % em volume de FAME.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 188/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2026-1172217155), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01

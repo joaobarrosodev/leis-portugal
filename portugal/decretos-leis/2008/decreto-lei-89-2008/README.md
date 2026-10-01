@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-01 | Decreto-Lei n.º 142/2010 |
 | 2015-10-01 | Decreto-Lei n.º 214-E/2015 |
 | 2018-01-01 | Decreto-Lei n.º 152-C/2017 |
+| 2026-10-01 | Decreto-Lei n.º 188/2026 |

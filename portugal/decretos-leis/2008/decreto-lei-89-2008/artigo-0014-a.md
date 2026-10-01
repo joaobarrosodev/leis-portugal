@@ -46,6 +46,8 @@ b) À captura e utilização de carbono para fins de transporte.
 
 12 - A ECS envia posteriormente esta informação à DGEG que comunica esses dados à Comissão Europeia.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 188/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2026-1172217155), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01

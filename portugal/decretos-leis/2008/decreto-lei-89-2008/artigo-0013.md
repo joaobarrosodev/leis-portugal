@@ -8,15 +8,17 @@
 
 4 - A entidade fiscalizadora especializada para o setor energético, envia à DGEG as informações resultantes dos controlos efetuados durante cada trimestre, até ao final do trimestre seguinte.
 
-5 - A entidade fiscalizadora especializada para o setor energético, comunica no prazo de 10 dias após a confirmação laboratorial, à autoridade de Segurança Alimentar e Económica (ASAE) as infrações detetadas relativas às especificações constantes do presente decreto-lei.
+5 - (Revogado.)
 
-6 - A entidade fiscalizadora especializada para o setor energético informa a DGEG, da conclusão dos processos abertos na sequência do número anterior bem como sobre as sanções e coimas aplicadas.
+6 - A entidade fiscalizadora especializada para o setor energético informa a DGEG da conclusão dos processos de contraordenação abertos na sequência de infrações detetadas relativas às especificações constantes do presente decreto-lei, bem como das sanções e coimas aplicadas.
 
 7 - Os agentes económicos que introduzam no mercado, ou comercializem, gasolina ou combustível para motores de ignição por compressão informam a DGEG, sempre que solicitados, sobre os programas e métodos de controlo utilizados para cumprimento das especificações aplicáveis.
 
 8 - As entidades exploradoras das instalações sujeitas a controlo de qualidade nos termos do presente decreto-lei ficam obrigadas a autorizar o acesso às suas instalações dos trabalhadores da entidade fiscalizadora especializada para o setor energético, devidamente identificados, bem como a apoiar e permitir a recolha de amostras dos combustíveis nas quantidades tecnicamente exigidas, sem prejuízo das competências próprias de outras entidades com competências de fiscalização.
 
 9 - O disposto no número anterior aplica-se igualmente aos trabalhadores, devidamente identificados, das entidades que tenham sido contratadas pela entidade fiscalizadora especializada para o setor energético, para efetuar as recolhas de amostras mencionadas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 188/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2026-1172217155), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
 

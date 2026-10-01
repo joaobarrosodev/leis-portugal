@@ -4,4 +4,6 @@
 
 2 - O previsto no número anterior é precedido de autorização da Comissão Europeia, à qual são fornecidos os dados ambientais relevantes relativos à aglomeração ou zona em causa, bem como a previsão dos efeitos das medidas propostas no ambiente.
 
-3 - As características mais rigorosas a que devem obedecer a gasolina ou o combustível para motores de ignição por compressão, bem como a definição das zonas específicas a que se refere o n.º 1, são estabelecidas, com respeito pelo n.º 2, por portaria conjunta dos membros do Governo responsáveis pelas áreas do ambiente, da energia e da saúde, tendo em conta a legislação aplicável, designadamente o Decreto-Lei n.º 276/99, de 23 de Julho.
+3 - As características mais rigorosas a que devem obedecer a gasolina ou o combustível para motores de ignição por compressão, bem como a definição das zonas específicas a que se refere o n.º 1, são estabelecidas, com respeito pelo n.º 2, por portaria dos membros do Governo responsáveis pelas áreas da saúde, do ambiente e da energia, tendo em conta a legislação aplicável, designadamente o Decreto-Lei n.º 102/2010, de 23 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 188/2026 - Diário da República n.º 183/2026, Série I de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2026-1172217155), em vigor a partir de 2026-10-01.
