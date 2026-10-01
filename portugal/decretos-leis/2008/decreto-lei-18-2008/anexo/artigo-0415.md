@@ -2,10 +2,12 @@
 
 Constituem direitos do concessionário:
 
-a) Explorar, em regime de exclusivo, a obra pública ou o serviço público concedidos;
+a) Explorar a obra pública ou o serviço concedidos;
 
 b) Receber a retribuição prevista no contrato;
 
 c) Utilizar, nos termos da lei e do contrato, os bens do domínio público necessários ao desenvolvimento das actividades concedidas;
 
 d) Quaisquer outros previstos na lei ou no contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.

@@ -6,6 +6,8 @@
 
 3 - O disposto no n.º 1 não se aplica aos trabalhadores com contrato a termo de substituição celebrado nas situações previstas nas alíneas a) a d) do n.º 2 do artigo 140.º do Código do Trabalho.
 
-4 - O disposto nos n.os 1 e 2 não se aplica a trabalhadores que executem tarefas ocasionais ou serviços específicos e não duradouros no âmbito da execução da concessão.
+4 - O disposto nos n.ºs 1 e 2 não se aplica a trabalhadores que executem tarefas ocasionais ou serviços específicos e não duradouros, ou serviços que pela sua própria natureza sejam habitualmente realizados por profissionais liberais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02

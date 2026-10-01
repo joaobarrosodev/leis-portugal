@@ -8,11 +8,13 @@
 
 4 - Quando o caderno de encargos admita condições contratuais alternativas nos termos do disposto no n.º 1, proposta base é aquela que não as apresenta.
 
-5 - Os aspectos do caderno de encargos relativamente aos quais sejam admitidas alternativas para efeitos da apresentação de propostas variantes devem corresponder a factores ou subfactores de densificação do critério de adjudicação da proposta economicamente mais vantajosa.
+5 - Os aspetos de execução do contrato constantes do caderno de encargos relativamente aos quais sejam admitidas alternativas para efeitos da apresentação de propostas variantes devem corresponder a fatores ou subfatores de densificação do critério de adjudicação.
 
 6 - A exclusão da proposta base implica necessariamente a exclusão das propostas variantes apresentadas pelo mesmo concorrente.
 
 7 - Nos casos em que o programa do procedimento não permita a apresentação de propostas variantes, cada concorrente só pode apresentar uma única proposta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

@@ -1,3 +1,5 @@
 ###### Artigo 12.º — Extensão do âmbito da contratação nos sectores da água, da energia, dos transportes e dos serviços postais
 
-À formação dos contratos a celebrar pelas entidades adjudicantes referidas no n.º 2 do artigo 2.º que exerçam uma ou várias actividades nos sectores da água, da energia, dos transportes e dos serviços postais são aplicáveis as regras especiais previstas no presente Código relativas à formação dos contratos a celebrar pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, desde que esses contratos digam directa e principalmente respeito a uma ou a várias dessas actividades.
+À formação dos contratos a celebrar pelas entidades adjudicantes referidas no n.º 2 do artigo 2.º que exerçam uma ou várias atividades nos setores da água, da energia, dos transportes e dos serviços postais são aplicáveis as regras especiais previstas no presente Código relativas à formação dos contratos a celebrar pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, desde que esses contratos sejam celebrados no âmbito do exercício de uma ou de várias dessas atividades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.

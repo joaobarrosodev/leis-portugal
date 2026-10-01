@@ -14,7 +14,9 @@ b) Contratos de serviços subsidiados diretamente em mais de 50 % do respetivo p
 
 3 - A formação de contratos celebrados por entidades não previstas no artigo 2.º e no artigo 7.º, que sejam financiados com recurso a subsídios sujeitos a reembolso de pelo menos 85 % do seu valor, fica excecionada do disposto no n.º 1.
 
-4 - Sem prejuízo do disposto no número anterior, à formação dos contratos aí previstos aplicam-se os princípios gerais da contratação pública, em especial, da concorrência, da imparcialidade, da igualdade, da boa administração, da transparência, da legalidade, da proporcionalidade, da boa-fé e da publicidade.
+4 - [Revogado.]
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

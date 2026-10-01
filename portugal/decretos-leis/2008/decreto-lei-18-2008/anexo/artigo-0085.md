@@ -1,9 +1,11 @@
 ###### Artigo 85.º — Notificação da apresentação dos documentos de habilitação
 
-1 - O órgão competente para a decisão de contratar notifica em simultâneo todos os concorrentes da apresentação dos documentos de habilitação pelo adjudicatário, indicando o dia em que ocorreu essa apresentação.
+1 - O órgão competente para a decisão de contratar notifica em simultâneo todos os concorrentes cujas propostas não tenham sido excluídas da habilitação do adjudicatário para contratar, indicando, se for o caso, o dia em que ocorreu a apresentação dos documentos comprovativos pelo adjudicatário.
 
-2 - O prazo fixado para a apresentação dos documentos de habilitação pode ser prorrogado, por uma única vez, por solicitação do adjudicatário formulada ao órgão competente para a decisão de contratar, por um período não superior a cinco dias.
+2 - O prazo fixado para a apresentação dos documentos de habilitação pode ser prorrogado, por solicitação do adjudicatário formulada ao órgão competente para a decisão de contratar, por um período não superior a cinco dias.
 
-3 - Os documentos de habilitação apresentados pelo adjudicatário devem ser disponibilizados, para consulta de todos os concorrentes, em plataforma electrónica utilizada pela entidade adjudicante.
+3 - Os documentos de habilitação devem ser disponibilizados, para consulta de todos os concorrentes cujas propostas não tenham sido excluídas, em plataforma eletrónica utilizada pela entidade adjudicante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20

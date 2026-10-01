@@ -6,8 +6,10 @@
 
 3 - Sempre que na proposta sejam indicados vários preços, em caso de qualquer divergência entre eles, prevalecem sempre, para todos os efeitos, os preços parciais, unitários ou não, mais decompostos.
 
-4 - No caso de se tratar de procedimento de formação de contrato de empreitada ou de concessão de obras públicas, o concorrente deve indicar na proposta os preços parciais dos trabalhos que se propõe executar correspondentes às habilitações contidas nos alvarás ou nos certificados de empreiteiro de obras públicas, ou nas declarações emitidas pelo Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., nos termos da portaria referida no n.º 2 do artigo 81.º
+4 - [Revogado.]
 
-5 - O disposto no número anterior é aplicável aos agrupamentos concorrentes, devendo estes, para o efeito, indicar na proposta os preços parciais dos trabalhos que cada um dos seus membros se propõe executar.
+5 - [Revogado.]
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

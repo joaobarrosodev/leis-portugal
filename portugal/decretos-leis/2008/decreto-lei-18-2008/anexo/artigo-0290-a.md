@@ -12,7 +12,9 @@
 
 6 - Em casos excecionais, devidamente fundamentados, o contraente público pode contratualizar a gestão do contrato com um terceiro.
 
-7 - Antes do início de funções o gestor de contrato subscreve a declaração de inexistência de conflitos de interesse, conforme modelo previsto no anexo xiii ao presente Código.
+7 - O gestor do contrato está obrigado a atuar de forma imparcial, sendo-lhe aplicável o disposto nos artigos 69.º a 76.º do Código do Procedimento Administrativo e não pode encontrar-se em situação de conflito de interesses tal como identificada no n.º 4 do artigo 1.º-A do presente Código.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

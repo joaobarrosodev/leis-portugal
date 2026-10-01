@@ -8,12 +8,14 @@ b) Consideração adequada das necessidades específicas das diferentes categori
 
 c) Envolvimento e capacitação dos utilizadores e inovação.
 
-2 - A modalidade do critério de adjudicação a utilizar é a prevista na alínea a) do n.º 1 do artigo 74.º, tendo em conta fatores de qualidade e sustentabilidade para os serviços sociais.
+2 - [Revogado.]
 
-3 - Podem também ser utilizados como critérios, para a aquisição dos serviços abrangidos pela presente secção, fatores como:
+3 - No caso de a entidade adjudicante utilizar a modalidade do critério de adjudicação prevista na alínea a) do n.º 1 do artigo 74.º, podem ser utilizados fatores como:
 
 a) A qualidade e humanidade dos cuidados a prestar, avaliada através de histórico de satisfação, entrevistas ou qualidade da descrição dos cuidados na proposta;
 
 b) Os indicadores ou níveis estimados de impacto social positivo a obter com a execução do contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

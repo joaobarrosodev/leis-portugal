@@ -12,7 +12,7 @@ d) Concurso limitado por prévia qualificação;
 
 e) Procedimento de negociação;
 
-f) Diálogo concorrencial.
+f) Diálogo concorrencial;
 
 g) Parceria para a inovação.
 
@@ -22,12 +22,14 @@ a) Empreitada de obras públicas;
 
 b) Concessão de obras públicas;
 
-c) Concessão de serviços públicos;
+c) Concessão de serviços;
 
 d) Locação ou aquisição de bens móveis;
 
 e) Aquisição de serviços;
 
 f) Sociedade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

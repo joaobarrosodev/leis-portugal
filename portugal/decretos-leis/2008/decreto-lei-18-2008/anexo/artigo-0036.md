@@ -1,10 +1,12 @@
 ###### Artigo 36.º — Decisão de contratar e decisão de autorização da despesa
 
-1 - O procedimento de formação de qualquer contrato inicia-se com a decisão de contratar, a qual deve ser fundamentada e cabe ao órgão competente para autorizar a despesa inerente ao contrato a celebrar, podendo essa decisão estar implícita nesta última.
+1 - O procedimento de formação de qualquer contrato inicia-se com a decisão de contratar, a qual deve ser fundamentada e cabe ao órgão competente para autorizar a despesa inerente ao contrato a celebrar.
 
 2 - Quando o contrato a celebrar não implique o pagamento de um preço pela entidade adjudicante, a decisão de contratar cabe ao órgão desta que for competente para o efeito nos termos da respectiva lei orgânica ou dos seus estatutos.
 
-3 - Quando o valor do contrato for igual ou superior a (euro) 5 000 000 ou, no caso de parceria para a inovação, a (euro) 2 500 000, a fundamentação prevista no n.º 1 deve basear-se numa avaliação de custo-benefício e deve conter, quando aplicável:
+3 - A decisão de contratar deve ter em consideração critérios de economicidade e qualidade, de modo a permitir alcançar o resultado mais vantajoso para a satisfação das necessidades da entidade adjudicante e, quando tal se revele adequado, prosseguir objetivos de desenvolvimento sustentável, de inovação e de responsabilidade social.
+
+4 - Quando o valor estimado do contrato for igual ou superior a 5 000 000 € ou, no caso de parceria para a inovação, a 2 500 000 €, a fundamentação prevista no n.º 1 deve basear-se numa avaliação de custo-benefício e deve conter, quando aplicável:
 
 a) A identificação do tipo de beneficiários do contrato a celebrar;
 
@@ -20,11 +22,13 @@ f) O impacto previsível para a melhoria da organização;
 
 g) O impacto previsível no desenvolvimento ou na reconversão do país ou da região coberta pelo investimento.
 
-4 - O disposto no número anterior não é aplicável aos procedimentos de formação de contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus, à promoção da habitação pública ou de custos controlados, ou que tenham por objeto a conservação, manutenção e reabilitação de imóveis, infraestruturas e equipamentos ou a aquisição de bens ou serviços essenciais de uso corrente.
+5 - O disposto no número anterior não é aplicável aos procedimentos de formação de contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus, à promoção da habitação pública ou de custos controlados, ou que tenham por objeto a conservação, manutenção e reabilitação de imóveis, infraestruturas e equipamentos ou a aquisição de bens ou serviços essenciais de uso corrente.
 
-5 - As peças do procedimento devem identificar todos os pareceres prévios, licenciamentos e autorizações necessárias que possam condicionar o procedimento e a execução do contrato.
+6 - As peças do procedimento devem identificar todos os pareceres prévios, licenciamentos e autorizações necessárias que possam condicionar o procedimento e a execução do contrato.
 
-6 - O disposto nos números anteriores não prejudica a aplicação de regimes especiais.
+7 - O disposto nos números anteriores não prejudica a aplicação de regimes especiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

@@ -2,7 +2,7 @@
 
 Constituem direitos do concedente, a exercer nos termos e condições do contrato ou da lei e com os efeitos que destes resultem:
 
-a) Estabelecer as tarifas mínimas e máximas pela utilização das obras públicas ou dos serviços públicos;
+a) Estabelecer as tarifas mínimas e máximas pela utilização das obras públicas ou dos serviços concedidos;
 
 b) Sequestrar a concessão;
 
@@ -11,3 +11,5 @@ c) Resgatar a concessão;
 d) Exigir a partilha equitativa do acréscimo de benefícios financeiros, nos termos do disposto no artigo 341.º;
 
 e) Quaisquer outros previstos na lei ou no contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.

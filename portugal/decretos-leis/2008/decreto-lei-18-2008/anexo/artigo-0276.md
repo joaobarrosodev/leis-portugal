@@ -20,6 +20,8 @@ c) O adjudicatário seja membro do agrupamento que apresentou a proposta adjudic
 
 7 - Quando, por qualquer motivo, as peças do procedimento não sejam disponibilizadas no prazo máximo de três dias a contar da data da sua solicitação, o prazo fixado para a apresentação das candidaturas ou das propostas deve ser prorrogado, a pedido dos interessados, por período, no mínimo, equivalente ao do atraso verificado.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
+
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Retificado pelo/a [Declaração de Retificação n.º 42/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878), em vigor a partir de 2018-01-01

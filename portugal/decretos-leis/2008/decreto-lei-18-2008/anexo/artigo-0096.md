@@ -16,7 +16,7 @@ f) Os ajustamentos aceites pelo adjudicatário;
 
 g) A referência à caução prestada pelo adjudicatário;
 
-h) Se for o caso, a classificação orçamental da dotação por onde será satisfeita a despesa inerente ao contrato, a realizar no ano económico da celebração do mesmo ou, no caso de tal despesa se realizar em mais de um ano económico, a indicação da disposição legal habilitante ou do plano plurianual legalmente aprovado de que o contrato em causa constitui execução ou ainda do instrumento, legalmente previsto, que autoriza aquela repartição de despesa.
+h) Se for o caso, a classificação orçamental da dotação por onde será satisfeita a despesa inerente ao contrato, a realizar no ano económico da celebração do mesmo ou, no caso de tal despesa se realizar em mais de um ano económico, a indicação da disposição legal habilitante ou do plano plurianual legalmente aprovado de que o contrato em causa constitui execução ou ainda do instrumento, legalmente previsto, que autoriza aquela repartição de despesa;
 
 i) A identificação do gestor do contrato em nome da entidade adjudicante, nos termos do artigo 290.º-A;
 
@@ -36,12 +36,14 @@ e) Os esclarecimentos sobre a proposta adjudicada prestados pelo adjudicatário.
 
 3 - Sempre que a entidade adjudicante considere conveniente, o clausulado do contrato pode também incluir uma reprodução do caderno de encargos completada por todos os elementos resultantes dos documentos referidos nas alíneas a), b), d) e e) do número anterior.
 
-4 - A entidade adjudicante pode excluir expressamente do contrato os termos ou condições constantes da proposta adjudicada que se reportem a aspectos da execução do contrato não regulados pelo caderno de encargos e que não sejam considerados estritamente necessários a essa execução ou sejam considerados desproporcionados.
+4 - [Revogado.]
 
 5 - Em caso de divergência entre os documentos referidos no n.º 2, a prevalência é determinada pela ordem pela qual são indicados nesse número.
 
 6 - Em caso de divergência entre os documentos referidos no n.º 2 e o clausulado do contrato, prevalecem os primeiros, salvo quanto aos ajustamentos propostos de acordo com o disposto no artigo 99.º e aceites pelo adjudicatário nos termos do disposto no artigo 101.º
 
 7 - São nulos os contratos a que falte algum dos elementos essenciais referidos nas alíneas a) a i) do n.º 1, salvo se os mesmos constarem dos documentos identificados no n.º 2.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

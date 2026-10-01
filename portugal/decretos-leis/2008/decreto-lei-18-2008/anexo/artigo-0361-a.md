@@ -6,4 +6,8 @@
 
 3 - Em quaisquer situações em que se verifique a necessidade de o plano de trabalhos em vigor ser alterado, por facto não imputável ao empreiteiro e que se mostre devidamente justificado, deve este apresentar um plano de pagamentos adaptado ao novo plano de trabalhos, devendo o dono da obra pronunciar-se sobre a revisão do plano de pagamentos no prazo indicado no n.º 5 do artigo anterior, equivalendo o silêncio a aceitação.
 
+4 - O disposto no presente artigo não se aplica nos casos previstos no n.º 2 do artigo 43.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
+
 > Aditado pelo/a Artigo 22.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20

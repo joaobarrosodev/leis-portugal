@@ -6,9 +6,11 @@
 
 3 - Quando as retificações ou a aceitação de erros ou de omissões das peças do procedimento referidas no artigo 50.º, independentemente do momento da sua comunicação, implicarem alterações de aspetos fundamentais das peças do procedimento, o prazo fixado para a apresentação das propostas deve ser prorrogado, no mínimo, por período equivalente ao tempo decorrido desde o início daquele prazo até à comunicação das retificações ou à publicitação da decisão de aceitação de erros ou de omissões.
 
-4 - A pedido fundamentado de qualquer interessado que tenha adquirido as peças do procedimento, o prazo fixado para a apresentação das propostas pode ser prorrogado pelo período considerado adequado, o qual aproveita a todos os interessados.
+4 - A pedido fundamentado de qualquer interessado, o prazo fixado para a apresentação das propostas pode ser prorrogado pelo período considerado adequado, o qual aproveita a todos os interessados.
 
-5 - As decisões de prorrogação nos termos do disposto nos números anteriores cabem ao órgão competente para a decisão de contratar e devem ser juntas às peças do procedimento e notificadas a todos os interessados que as tenham adquirido, publicando-se imediatamente aviso daquelas decisões, nos termos do disposto no n.º 1 do artigo 130.º, nos n.os 1 a 3 do artigo 131.º, no n.º 1 do artigo 167.º, no artigo 197.º e no artigo 208.º
+5 - As decisões de prorrogação nos termos do disposto nos números anteriores cabem ao órgão competente para a decisão de contratar e devem ser juntas às peças do procedimento, publicando-se imediatamente aviso daquelas decisões, nos termos do disposto no n.º 1 do artigo 130.º, nos n.os 1 e 3 do artigo 131.º, no n.º 1 do artigo 167.º, no artigo 197.º e no artigo 208.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

@@ -4,17 +4,19 @@
 
 2 - Juntamente com a notificação da decisão de adjudicação, o órgão competente para a decisão de contratar deve notificar o adjudicatário para:
 
-a) Apresentar os documentos de habilitação exigidos nos termos do disposto no artigo 81.º;
+a) Apresentar os documentos de habilitação previstos no artigo 81.º cuja obtenção oficiosa não seja possível nos termos do seu n.º 10;
 
 b) Prestar caução, se esta for devida, indicando expressamente o seu valor;
 
-c) Confirmar no prazo para o efeito fixado, se for o caso, os compromissos assumidos por terceiras entidades relativos a atributos ou a termos ou condições da proposta adjudicada.
+c) Confirmar no prazo para o efeito fixado, se for o caso, os compromissos assumidos por terceiras entidades relativos a atributos ou a termos ou condições da proposta adjudicada;
 
 d) Se pronunciar sobre a minuta de contrato, quando este for reduzido a escrito;
 
 e) Confirmar no prazo para o efeito fixado, se for o caso, a constituição da sociedade comercial, de acordo com os requisitos fixados nas peças do procedimento e os termos da proposta adjudicada.
 
 3 - As notificações referidas nos números anteriores devem ser acompanhadas do relatório final de análise das propostas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

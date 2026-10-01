@@ -1,14 +1,12 @@
 ###### Artigo 314.º — Consequências
 
-1 - O cocontratante tem direito à reposição do equilíbrio financeiro, nos termos do artigo 282.º, quando:
+1 - A modificação gera, para o cocontratante, o direito à reposição do equilíbrio financeiro do contrato, nos termos previstos no artigo 282.º
 
-a) A alteração anormal e imprevisível das circunstâncias a que se refere a alínea b) do artigo 312.º seja imputável a decisão do contraente público, adotada fora do exercício dos seus poderes de conformação da relação contratual, que se repercuta de modo específico na situação contratual do cocontratante; ou
+2 - [Revogado.]
 
-b) O contrato seja modificado por razões de interesse público, nos termos da alínea c) do artigo 312.º
+3 - [Revogado.]
 
-2 - Os demais casos de alteração anormal e imprevisível das circunstâncias conferem direito à modificação do contrato ou a uma compensação financeira, segundo critérios de equidade.
-
-3 - (Revogado.)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

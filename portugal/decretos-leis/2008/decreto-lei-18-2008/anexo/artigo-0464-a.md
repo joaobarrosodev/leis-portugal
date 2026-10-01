@@ -1,4 +1,4 @@
-###### Artigo 464.º-A — Proibição de participação decorrente de incumprimento contratual
+###### Artigo 464-A — Proibição de participação decorrente de incumprimento contratual
 
 1 - Pode ser aplicada sanção de proibição de participação em procedimentos de formação de contratos públicos, pelo prazo de um ano, às entidades que se encontrem em qualquer das seguintes situações:
 
@@ -9,6 +9,8 @@ b) Incumprimento contratual que tenha sido objeto de duas resoluções sancionat
 2 - Para efeitos do disposto no número anterior, os contraentes públicos devem comunicar ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., as situações aí referidas, no prazo de 10 dias a contar da sua ocorrência.
 
 3 - A aplicação da sanção referida no presente artigo cabe ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., e é objeto de publicitação no portal dos contratos públicos.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

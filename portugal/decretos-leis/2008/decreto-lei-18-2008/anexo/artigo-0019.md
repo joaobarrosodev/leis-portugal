@@ -2,13 +2,17 @@
 
 Para a celebração de contratos de empreitadas de obras públicas pode adotar-se um dos seguintes procedimentos:
 
-a) Concurso público ou concurso limitado por prévia qualificação, com publicação de anúncio no Jornal Oficial da União Europeia, qualquer que seja o valor do contrato;
+a) Concurso público ou concurso limitado por prévia qualificação, com publicação de anúncio no Jornal Oficial da União Europeia, qualquer que seja o valor estimado do contrato;
 
-b) Concurso público ou concurso limitado por prévia qualificação, sem publicação de anúncio no Jornal Oficial da União Europeia, quando o valor do contrato seja inferior ao limiar referido na alínea a) do n.º 3 do artigo 474.º;
+b) Concurso público ou concurso limitado por prévia qualificação, sem publicação de anúncio no Jornal Oficial da União Europeia, quando o valor estimado do contrato seja inferior ao limiar referido na alínea a) do n.º 3 do artigo 474.º;
 
-c) Consulta prévia, com convite a pelo menos três entidades, quando o valor do contrato for inferior a (euro) 150 000;
+c) Consulta prévia, quando o valor estimado do contrato for inferior a 1 000 000 €;
 
-d) Ajuste direto, quando o valor do contrato for inferior a (euro) 30 000.
+d) Ajuste direto, quando o valor estimado do contrato for inferior a 150 000 €.
+
+> Nota: [Artigo 7.º, Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779) Os valores atualizados constantes das alíneas c) e d) do presente artigo e das alíneas c) e d) do n.º 1 do artigo 20.º, aplicam-se aos procedimentos iniciados a partir de 1 de outubro de 2026, devendo o cálculo previsto no n.º 2 do artigo 113.º, ter em consideração o valor acumulado dos contratos celebrados no ano económico em curso e nos dois anos económicos anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

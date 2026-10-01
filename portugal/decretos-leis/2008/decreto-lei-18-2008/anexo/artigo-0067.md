@@ -8,6 +8,10 @@
 
 4 - O júri pode ser dispensado nos procedimentos em que seja apresentada apenas uma proposta.
 
-5 - Antes do início de funções, os membros do júri e todos os demais intervenientes no processo de avaliação de propostas, designadamente peritos, subscrevem declaração de inexistência de conflitos de interesses, conforme modelo previsto no anexo xiii ao presente Código e que dele faz parte integrante.
+5 - Os membros do júri e todos os demais intervenientes no processo de análise e avaliação de propostas, designadamente peritos e consultores, estão obrigados a atuar de forma imparcial, não podendo estar em situação de conflitos de interesses, tal como identificada no n.º 4 do artigo 1.º-A.
+
+6 - É aplicável aos sujeitos referidos no número anterior o disposto nos artigos 69.º a 76.º do Código do Procedimento Administrativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

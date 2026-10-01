@@ -1,11 +1,13 @@
 ###### Artigo 409.º — Exercício de poderes e prerrogativas de autoridade
 
-1 - As entidades adjudicantes podem conceder a execução ou a concepção e execução de obras públicas ou a gestão de serviços públicos.
+1 - As entidades adjudicantes podem conceder a execução ou a conceção e execução de obras públicas, bem como gestão e exploração de serviços, incluindo serviços públicos.
 
-2 - Mediante estipulação contratual, o concessionário pode exercer os seguintes poderes e prerrogativas de autoridade:
+2 - Mediante estipulação contratual, o concessionário pode ser autorizado a exercer os seguintes poderes e prerrogativas de autoridade:
 
 a) Expropriação por utilidade pública;
 
-b) Utilização, protecção e gestão das infra-estruturas afectas ao serviço público;
+b) Utilização, proteção e gestão das infraestruturas afetas aos serviços concedidos;
 
 c) Licenciamento e concessão, nos termos da legislação aplicável à utilização do domínio público, da ocupação ou do exercício de qualquer actividade nos terrenos, edificações e outras infra-estruturas que lhe estejam afectas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.

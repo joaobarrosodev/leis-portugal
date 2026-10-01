@@ -1,4 +1,4 @@
-###### Artigo 410.º-A — Valor do contrato de concessão
+###### Artigo 410-A — Valor do contrato de concessão
 
 1 - O valor de um contrato de concessão corresponde ao total do volume de negócios do concessionário gerado ao longo da duração do contrato, sem IVA, conforme estipulado no contrato, em contrapartida das obras e dos serviços que foram objeto da concessão, bem como dos fornecimentos relacionados com tais obras e serviços.
 
@@ -17,5 +17,7 @@ e) A receita da venda de ativos que façam parte do estabelecimento da concessã
 f) O valor de todos os fornecimentos e serviços postos à disposição do concessionário pelas entidades adjudicantes, desde que sejam necessários à execução das obras ou à prestação dos serviços;
 
 g) Os prémios ou pagamentos a candidatos ou proponentes.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

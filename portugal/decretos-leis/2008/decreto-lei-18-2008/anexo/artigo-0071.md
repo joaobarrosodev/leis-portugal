@@ -16,11 +16,13 @@ c) À originalidade da obra, dos bens ou dos serviços propostos;
 
 d) Às específicas condições de trabalho de que beneficia o concorrente;
 
-e) À possibilidade de obtenção de um auxílio de Estado pelo concorrente, desde que legalmente concedido.
+e) À possibilidade de obtenção de um auxílio de Estado pelo concorrente, desde que legalmente concedido;
 
 f) À verificação da decomposição do respetivo preço, por meio de documentos comprovativos dos preços unitários incorporados no mesmo, nomeadamente folhas de pagamento e declarações de fornecedores, que atestem a conformidade dos preços apresentados e demonstrem a sua racionalidade económica;
 
-g) Ao cumprimento das obrigações decorrentes da legislação em matéria ambiental, social e laboral, referidas no n.º 2 do artigo 1.º-A.
+g) Ao cumprimento das obrigações decorrentes da legislação em matéria ambiental, social e laboral, referidas no n.º 4 do artigo 1.º-B.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

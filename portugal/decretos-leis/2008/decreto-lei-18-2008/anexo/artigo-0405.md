@@ -18,11 +18,15 @@ g) Se ocorrerem desvios ao plano de trabalhos nos termos do disposto no n.º 3 d
 
 h) Se não foram corrigidos os defeitos detetados no período de garantia da obra ou se não for repetida a execução da obra com defeito ou substituídos os equipamentos defeituosos, nos termos do disposto no artigo 397.º
 
-2 - Em caso de resolução, o dono da obra deve informar o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., e, no caso previsto na alínea a) do número anterior, a Autoridade para as Condições de Trabalho.
+2 - Em caso de resolução, o dono da obra deve informar, no prazo de 10 dias após ato de resolução se tornar inimpugnável, o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., para publicitação de tal facto na área pública do portal dos contratos públicos, e, no caso previsto na alínea a) do número anterior, a Autoridade para as Condições de Trabalho.
 
 3 - O Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., sendo o caso, dá conhecimento da resolução do contrato à entidade que comprova a inscrição na lista oficial de empreiteiros aprovados do país de que seja nacional ou no qual se situe o estabelecimento principal do empreiteiro.
 
 4 - O disposto nos números anteriores não prejudica a aplicação das sanções que se mostrem devidas nos termos da legislação que regula o exercício da atividade de construção.
+
+5 - Resolvido o contrato, o dono da obra toma logo, com a assistência do empreiteiro, posse administrativa da obra.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20.
 

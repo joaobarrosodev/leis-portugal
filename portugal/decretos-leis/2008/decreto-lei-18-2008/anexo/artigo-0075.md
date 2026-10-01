@@ -20,7 +20,7 @@ g) Promoção da inovação ou de emprego científico ou qualificado na execuç�
 
 h) Promoção de atividades culturais e dinamização de património cultural;
 
-i) Promoção do cumprimento do disposto no Código do Trabalho e convenções coletivas de trabalho, quando aplicáveis.
+i) [Revogada.]
 
 3 - Sem prejuízo do disposto na alínea b) do número anterior, os fatores e subfatores não podem dizer respeito, direta ou indiretamente, a situações, qualidades, características ou outros elementos de facto relativos aos concorrentes.
 
@@ -47,6 +47,8 @@ e) Custos imputados a externalidades ambientais ligadas ao bem, serviço ou obra
 9 - A metodologia referida no número anterior, quando for aplicada para o cálculo dos custos referidos na alínea e) do n.º 7, deve basear-se também em regras objetivamente verificáveis e não discriminatórias, permitindo que os dados a fornecer pelos concorrentes sejam por estes obtidos mediante esforço razoável.
 
 10 - Caso seja obrigatória, por força do Direito da União Europeia, a utilização de uma metodologia comum para o cálculo dos custos do ciclo de vida, a mesma deve ser aplicada.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-10-02
 

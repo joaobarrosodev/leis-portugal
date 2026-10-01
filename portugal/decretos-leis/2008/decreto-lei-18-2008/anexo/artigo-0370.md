@@ -1,22 +1,16 @@
 ###### Artigo 370.º — Trabalhos complementares
 
-1 - São trabalhos complementares aqueles cuja espécie ou quantidade não esteja prevista no contrato e cuja realização se revele necessária para a sua execução.
+1 - São trabalhos complementares os trabalhos executados ao abrigo de uma modificação do contrato de empreitada, nos termos da alínea c) do n.º 1 do artigo 312.º
 
-2 - O dono da obra pode ordenar a execução de trabalhos complementares ao empreiteiro caso a mudança do cocontratante:
+2 - [Revogado.]
 
-a) Não seja viável por razões económicas ou técnicas, designadamente em função da necessidade de assegurar a permutabilidade ou interoperabilidade com equipamentos, serviços ou instalações existentes; e
+3 - [Revogado.]
 
-b) Seja altamente inconveniente ou provoque um aumento considerável de custos para o dono da obra;
+4 - [Revogado.]
 
-c) (Revogada);
+5 - [Revogado.]
 
-d) (Revogada);
-
-3 - (Revogado).
-
-4 - O valor dos trabalhos complementares não pode exceder, de forma acumulada, 50 % do preço contratual inicial.
-
-5 - (Revogado.)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
 

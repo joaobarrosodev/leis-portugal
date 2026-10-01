@@ -6,7 +6,7 @@ a) A executar num país terceiro, desde que tal execução não implique a explo
 
 b) A celebrar por uma entidade adjudicante cuja atividade esteja diretamente exposta à concorrência em mercado de acesso não limitado, desde que tal seja reconhecido pela Comissão Europeia, a pedido da República Portuguesa, da entidade adjudicante em causa ou por iniciativa da própria Comissão Europeia, nos termos do disposto no artigo 34.º da Diretiva n.º 2014/25/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014;
 
-c) A celebrar entre uma entidade adjudicante abrangida pelas alíneas a) ou b) do n.º 2 do artigo 2.º e uma empresa sua associada ou uma entidade abrangida pela alínea d) do mesmo número da qual aquela entidade adjudicante faça parte;
+c) A celebrar entre uma entidade adjudicante abrangida pela alínea a) do n.º 2 do artigo 2.º e uma empresa sua associada ou uma entidade abrangida pela alínea d) do mesmo número da qual aquela entidade adjudicante faça parte;
 
 d) A celebrar entre uma entidade adjudicante abrangida pela alínea d) do n.º 2 do artigo 2.º e uma entidade abrangida pelas alíneas a) ou b) do mesmo número ou uma empresa associada a esta última;
 
@@ -23,6 +23,8 @@ f) A celebrar entre uma entidade adjudicante abrangida pela alínea c) do n.º 1
 5 - Se, devido à reorganização das suas atividades, o volume de negócios ou a medida alternativa baseada na atividade referida no número anterior não estiverem disponíveis para os três anos anteriores, ou já não forem relevantes, basta demonstrar que as atividades projetadas para os próximos anos cumprem o disposto no n.º 3.
 
 6 - Quando as obras, os bens móveis ou os serviços sejam, respetivamente, realizadas, fornecidos ou prestados à entidade adjudicante por mais do que uma empresa associada, a percentagem referida no n.º 3 é calculada tendo em conta o volume total de negócios, em matéria de obras, de bens móveis ou de serviços, de todas as empresas associadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

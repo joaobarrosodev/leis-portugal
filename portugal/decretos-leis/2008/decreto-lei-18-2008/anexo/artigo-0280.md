@@ -12,9 +12,11 @@ d) Contratos que a lei submeta, ou que admita que sejam submetidos, a um procedi
 
 2 - Sem prejuízo do disposto no número seguinte, as disposições do presente título só se aplicam quando o tipo contratual em questão não afaste, pela sua natureza, as razões justificativas da disciplina em causa.
 
-3 - As disposições do presente título relativas à invalidade, limites à modificação objetiva, cessão da posição contratual e subcontratação são aplicáveis, com as devidas adaptações e sem prejuízo do disposto em lei especial, a todos os contratos públicos, independentemente da sua qualificação como contratos administrativos nos termos do n.º 1.
+3 - As disposições do presente título relativas à invalidade, limites à modificação objetiva, cessão da posição contratual e subcontratação são aplicáveis, com as devidas adaptações e sem prejuízo do disposto em lei especial, a todos os contratos públicos a cuja formação seja aplicável a parte ii do presente Código, independentemente da sua qualificação como contratos administrativos nos termos do n.º 1.
 
 4 - Em tudo quanto não estiver regulado no presente Código ou em lei especial, ou não resultar da aplicação dos princípios gerais de direito administrativo, é subsidiariamente aplicável à execução dos contratos administrativos, com as necessárias adaptações, o direito civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

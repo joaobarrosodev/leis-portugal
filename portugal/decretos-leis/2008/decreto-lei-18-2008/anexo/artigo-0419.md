@@ -1,4 +1,4 @@
-###### Artigo 419.º — Bens afectos à concessão
+###### Artigo 419.º — Estabelecimento da concessão
 
 1 - À concessão corresponde um estabelecimento, que integra os bens móveis e imóveis afectos àquela e os direitos e obrigações destinados à realização do interesse público subjacente à celebração do contrato.
 
@@ -13,3 +13,5 @@
 6 - Tratando-se de bens abrangidos, nos termos do contrato, por cláusula de transferência, à respectiva alienação ou oneração é aplicável o disposto no n.º 4.
 
 7 - O concessionário pode tomar de aluguer, por locação financeira ou por figuras contratuais afins bens e equipamentos a afectar à concessão desde que seja reservado ao concedente o direito de, mediante contrapartida, aceder ao uso desses bens e suceder na respectiva posição contratual em caso de sequestro, resgate ou resolução da concessão, não devendo, em qualquer caso, o prazo de vigência do respectivo contrato exceder o prazo de vigência do contrato de concessão a que diga respeito.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.

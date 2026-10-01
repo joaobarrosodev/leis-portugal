@@ -14,11 +14,11 @@ a) No caso da formação de um contrato de aquisição ou locação de bens móv
 
 b) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual não seja superior ao previsto nos termos da alínea b) do n.º 3 e n.º 5 do artigo 474.º, mediante:
 
-i) Declaração da entidade convidada de aceitação do conteúdo do caderno de encargos do acordo-quadro, elaborada em conformidade com o modelo constante do anexo i ao presente Código;
+i) [Revogada.]
 
 ii) Documento que contenha versão simplificada dos atributos da proposta, de acordo com os quais a entidade convidada se dispõe a contratar, incluindo os aspetos da execução do contrato aos quais a entidade adjudicante pretende que a entidade convidada se vincule;
 
-c) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual seja superior ao previsto nos termos da alínea b) do n.º 3 e n.º 5 do artigo 474.º, mediante declaração da entidade convidada de aceitação do conteúdo do caderno de encargos do acordo-quadro, elaborada em conformidade com o modelo constante do anexo i ao presente Código.
+c) [Revogada.]
 
 4 - Nos casos previstos na alínea a) do número anterior em que a entidade adjudicante demonstre os requisitos do n.º 1, a adjudicação pode ser feita pelo órgão competente para a decisão de contratar, diretamente sobre a fatura pró-forma ou documento equivalente apresentado pela entidade convidada.
 
@@ -33,6 +33,8 @@ a) A decisão de contratar ao abrigo do acordo-quadro deve ser tomada em simult�
 b) A apresentação das declarações e dos documentos previstos no n.º 3 do presente artigo, nos casos em que permita à entidade adjudicante demonstrar os requisitos do n.º 1, determina não haver lugar a adjudicação ao abrigo do acordo-quadro, aplicando-se o disposto no n.º 2 do artigo 79.º
 
 8 - As entidades cocontratantes ao abrigo do acordo-quadro respetivo não podem apresentar as declarações e os documentos previstos no n.º 3.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Retificado pelo/a [Declaração de Retificação n.º 36-A/2017 - Diário da República n.º 209/2017, 2º Suplemento, Série I de 2017-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-a-2017-114132971), em vigor a partir de 2018-01-01
 

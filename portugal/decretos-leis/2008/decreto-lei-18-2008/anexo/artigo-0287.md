@@ -8,19 +8,27 @@ a) Não seja proibida por lei;
 
 b) Não lese direitos e interesses legalmente protegidos de terceiros; e
 
-c) Não impeça, restrinja ou falseie a concorrência garantida pelo disposto no presente Código relativamente à de formação do contrato.
+c) Não impeça, restrinja ou falseie a concorrência garantida pelo disposto no presente Código relativamente à formação do contrato, não podendo ser anterior:
+
+i) Quando tenha sido adotado o procedimento de ajuste direto, à data da decisão de contratar ou de autorização da respetiva despesa, consoante a que ocorra em último lugar; ou
+
+ii) Quando tenha sido adotado procedimento com publicação no Jornal Oficial da União Europeia, ao termo do prazo previsto na alínea a) do n.º 1 do artigo 104.º; ou
+
+iii) Quando tenha sido adotado qualquer outro procedimento previsto na parte ii, à data da decisão de adjudicação.
 
 3 - O contrato que constitui situações subjectivas passivas para terceiros ou do qual resultem efeitos modificativos, impeditivos ou extintivos de direitos de terceiros só se torna eficaz nessa parte mediante consentimento dos titulares dos direitos ou obrigações visados.
 
 4 - Exceptuam-se do disposto no número anterior as cláusulas contratuais de efeito normativo, cuja eficácia depende de publicidade conferida segundo as formalidades aplicáveis aos regulamentos do contraente público.
 
-5 - (Revogado).
+5 - [Revogado.]
 
-6 - (Revogado).
+6 - [Revogado.]
 
-7 - (Revogado).
+7 - [Revogado.]
 
-8 - (Revogado).
+8 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 26.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

@@ -22,7 +22,9 @@ b) Ao referido na alínea b) do n.º 4 do artigo 474.º, no caso de se tratar de
 
 6 - No caso de se tratar da adjudicação de contratos de concessão, devem ainda ser publicados os anúncios conforme os modelos aplicáveis referidos nos artigos 32.º e 33.º da Diretiva n.º 2014/23/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 
-7 - Nas situações em que a publicitação do concurso tenha sido efetuada sob a forma de anúncio de pré-informação, ou de anúncio periódico indicativo, e a entidade adjudicante tenha decidido não celebrar mais contratos durante o período abrangido por esse anúncio, o anúncio da adjudicação do contrato deve conter uma indicação específica nesse sentido.
+7 - Nas situações em que a publicitação do concurso tenha sido efetuada sob a forma de anúncio de pré-informação, ou de anúncio periódico indicativo, e a entidade adjudicante tenha decidido não celebrar mais contratos durante o período abrangido por esse anúncio, o anúncio da adjudicação deve conter uma indicação específica nesse sentido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

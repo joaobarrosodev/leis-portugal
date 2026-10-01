@@ -6,11 +6,13 @@
 
 3 - Quando, em contratos que não impliquem o pagamento de um preço pela entidade adjudicante, for exigida a prestação de caução, o valor desta não pode ser superior a 2 % do montante correspondente à utilidade económica imediata do contrato para a entidade adjudicante.
 
-4 - Quando o contrato previr renovações, o valor da caução tem por referência o preço do seu período de vigência inicial e cada renovação deve ser condicionada à prestação de nova caução, que terá por referência o preço de cada um dos respetivos períodos de vigência.
+4 - Quando o contrato previr prorrogações, o valor da caução tem por referência o preço do seu período de vigência inicial e cada prorrogação deve ser condicionada à prestação de nova caução, que terá por referência o preço de cada um dos respetivos períodos de vigência.
 
-5 - No caso de contratos de execução duradoura superior a cinco anos, o valor de referência para a aplicação das percentagens referidas nos n.os 1 e 2 limita-se ao primeiro terço da duração do contrato.
+5 - No caso de contratos de execução duradoura superior a cinco anos, o valor de referência para a aplicação das percentagens referidas nos n.ºs 1 e 2 limita-se ao primeiro terço da duração do contrato.
 
-6 - Na falta de fixação, o valor da caução previsto nos n.os 1 e 2 é de 5 % ou de 10 % do preço contratual, respetivamente.
+6 - Na falta de fixação, o valor da caução previsto nos n.ºs 1 e 2 é de 5 % ou de 10 % do preço contratual, respetivamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

@@ -6,10 +6,16 @@
 
 3 - O anúncio referido no número anterior ou um resumo dos seus elementos mais importantes pode ser posteriormente divulgado por qualquer outro meio considerado conveniente, nomeadamente através da sua publicação em plataforma electrónica utilizada pela entidade adjudicante.
 
-4 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio do sistema de qualificação, conforme modelo constante do anexo vii ao Regulamento de Execução (UE) n.º 2015/1986, da Comissão, de 11 de novembro de 2015.
+4 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio do sistema de qualificação, formulário-tipo «Concurso» constante do
 
-5 - Quando o sistema de qualificação tiver uma duração superior a três anos, os anúncios previstos nos n.os 2 e 4 devem ser republicados anualmente.
+Regulamento de Execução (UE) 2019/1780
 
-6 - Aos anúncios previstos nos números anteriores é aplicável, com as necessárias adaptações, o disposto nos n.os 5 a 7 do artigo 131.º
+da Comissão, de 23 de setembro de 2019.
+
+5 - Quando o sistema de qualificação tiver uma duração superior a três anos, os anúncios previstos nos n.ºs 2 e 4 devem ser republicados anualmente.
+
+6 - Aos anúncios previstos nos números anteriores é aplicável, com as necessárias adaptações, o disposto nos n.ºs 5 a 7 do artigo 131.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

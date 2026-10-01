@@ -2,9 +2,11 @@
 
 1 - A celebração de quaisquer contratos na sequência de consulta prévia ou ajuste direto deve ser publicitada, pela entidade adjudicante, no portal dos contratos públicos através de uma ficha conforme modelo constante de portaria dos membros do Governo responsáveis pelas áreas das finanças e das obras públicas.
 
-2 - (Revogado.)
+2 - [Revogado.]
 
-3 - A publicitação referida no n.º 1 é condição de eficácia do respetivo contrato, independentemente da sua redução ou não a escrito, nomeadamente para efeitos de quaisquer pagamentos.
+3 - A publicitação referida no n.º 1 é condição de eficácia do respetivo contrato para efeitos de quaisquer pagamentos, independentemente da sua redução ou não a escrito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

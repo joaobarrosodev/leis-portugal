@@ -6,7 +6,7 @@ a) A entidade adjudicante exerça, direta ou indiretamente, sobre a atividade da
 
 b) A entidade controlada desenvolva mais de 80 % da sua atividade no desempenho de funções que lhe foram confiadas pela entidade adjudicante ou entidades adjudicantes que a controlam, ou por outra ou outras entidades controladas por aquela ou aquelas entidades adjudicantes, consoante se trate de controlo isolado ou conjunto;
 
-c) Não haja participação direta de capital privado na pessoa coletiva controlada, com exceção de formas de participação de capital privado sem poderes de controlo e sem bloqueio eventualmente exigidas por disposições especiais, em conformidade com os Tratados da União Europeia, e que não exerçam influência decisiva na pessoa coletiva controlada.
+c) Não haja participação direta de capital privado na pessoa coletiva controlada.
 
 2 - É igualmente aplicável o disposto no número anterior aos contratos adjudicados por uma entidade adjudicante a outras pessoas coletivas controladas pela mesma entidade adjudicante, bem como aos contratos adjudicados por uma entidade adjudicante à entidade adjudicante que a controla.
 
@@ -29,6 +29,10 @@ b) A cooperação é regida exclusivamente por considerações de interesse púb
 c) As entidades adjudicantes não exercem no mercado livre 20 % ou mais das atividades abrangidas pelo contrato de cooperação.
 
 6 - Para efeitos do apuramento das percentagens previstas na alínea b) do n.º 1 e na alínea c) do número anterior, deve ser tido em conta o volume médio total de negócios, ou uma medida alternativa adequada, baseada na atividade, tais como os custos suportados pela pessoa coletiva em causa no que diz respeito a serviços, fornecimentos ou obras, nos três anos anteriores ou, quando não tenha três anos de atividade concluídos, a projeção de atividades a desenvolver.
+
+7 - A celebração dos contratos a que se referem os números anteriores fica sujeita aos princípios gerais da atividade administrativa e deve ser publicitada no portal dos contratos públicos, nos termos definidos em portaria dos membros do Governo responsáveis pelas áreas das finanças e das obras públicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
