@@ -18,7 +18,7 @@
 
 #### Secção II — Princípios da contratação
 
-[Artigo 6.º — Princípios da igualdade, não discriminação, concorrência e transparência](artigo-0006.md)
+[Artigo 6.º — Princípios](artigo-0006.md)
 
 [Artigo 7.º — Contratos reservados](artigo-0007.md)
 
@@ -209,3 +209,5 @@
 [Artigo 77.º — Norma revogatória](artigo-0077.md)
 
 [Artigo 78.º — Entrada em vigor](artigo-0078.md)
+
+[Assinatura](assinatura.md)
