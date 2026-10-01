@@ -24,7 +24,7 @@ j) Emitir recomendações sobre a conceção, desenho e alteração dos contrato
 
 k) Definir os requisitos gerais base para a caracterização das situações em que se justifica a previsão ou imposição de obrigações de serviço público, e a contratualização de serviços de transporte público de passageiros, incluindo cabotagem insular, no quadro da legislação nacional e da União Europeia aplicável;
 
-l) Definir as regras necessárias à aplicação de normas e resoluções emanadas dos organismos internacionais de normalização técnica, na vertente económica dos setores regulados;
+l) Definir as regras necessárias à aplicação de normas e resoluções emanadas dos organismos internacionais de normalização técnica, na vertente económica dos setores regulados e de segurança ferroviária e de outros sistemas guiados;
 
 m) Promover a defesa dos direitos e interesses dos consumidores e utentes em relação aos preços, aos serviços e respetiva qualidade;
 
@@ -70,7 +70,11 @@ g) Garantir a participação dos utilizadores na gestão de qualidade das infrae
 
 h) Definir e aprovar a regulamentação aplicável ao sistema de identificação eletrónica de veículos para cobrança de portagens, constituído pelos sistemas, normas e procedimentos técnicos que sustentam o processamento da informação sobre os eventos de tráfego e sobre a deteção do dispositivo eletrónico instalado nos veículos, recolhida a partir de equipamentos de identificação ou deteção eletrónica, utilizados pelas Estradas de Portugal, S.A, as concessionárias ou as subconcessionárias, os distribuidores e importadores dos dispositivos eletrónicos de veículos, bem como as entidades de cobrança das taxas de portagem;
 
-i) Mediar, na qualidade de órgão de conciliação, nos termos do artigo 10.º da Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0750" title="Link para Decisão da Comunidade Europeia">2009/750/CE</a>, da Comissão, de 6 de outubro de 2009, as relações entre as concessionárias ou operadoras de cobrança de portagens de infraestruturas rodoviárias localizadas em território nacional e os fornecedores do serviço eletrónico europeu de portagem, com contrato celebrado ou em fase de negociação, assegurando que as condições contratuais impostas não são discriminatórias e refletem corretamente os custos e riscos incorridos pelas partes no contrato, em respeito do direito da União Europeia em vigor;
+i) Mediar, na qualidade de órgão de conciliação, nos termos do artigo 10.º da Decisão n.º
+
+2009/750/CE
+
+, da Comissão, de 6 de outubro de 2009, as relações entre as concessionárias ou operadoras de cobrança de portagens de infraestruturas rodoviárias localizadas em território nacional e os fornecedores do serviço eletrónico europeu de portagem, com contrato celebrado ou em fase de negociação, assegurando que as condições contratuais impostas não são discriminatórias e refletem corretamente os custos e riscos incorridos pelas partes no contrato, em respeito do direito da União Europeia em vigor;
 
 j) Assegurar e monitorizar a defesa dos direitos e interesses dos utentes;
 
@@ -80,13 +84,13 @@ l) Exercer as funções de autoridade de normalização em matéria de infraestr
 
 m) Exercer as demais funções previstas noutros instrumentos legais ou contratuais, designadamente nos contratos de concessão e subconcessão da infraestrutura rodoviária.
 
-3 - São atribuições da AMT em matéria de regulação ferroviária, de gestores de infraestruturas e dos operadores de transporte ferroviário:
+3 - São atribuições da AMT em matéria de regulação e segurança ferroviária, de gestores de infraestruturas e dos operadores de transporte ferroviário:
 
 a) Atuar como instância de recurso para as matérias do diretório de rede;
 
 b) Regular o acesso à infraestrutura, de modo a que seja livre e não discriminatório, impondo condições de acesso, bem como o inerente processo de aceitação de operadores;
 
-c) Regular a atualização, modernização e harmonização da regulamentação técnica do sistema ferroviário;
+c) Regular a atualização, modernização e harmonização da regulamentação técnica e de segurança do sistema ferroviário;
 
 d) Definir regras e atribuir prioridades para repartição da capacidade da infraestrutura ferroviária, arbitrando e decidindo em caso de conflito;
 
@@ -101,6 +105,10 @@ h) Apreciar e decidir sobre reclamações dos operadores em relação ao gestor 
 i) Colaborar com a Autoridade da Concorrência e, em particular, proceder à identificação de comportamentos de empresas e entidades sujeitas aos seus poderes de regulação que sejam suscetíveis de infringir o disposto no regime jurídico da concorrência;
 
 j) Exercer, na qualidade de entidade reguladora ferroviária, os poderes de representação que, como tal, lhe estão consagrados nos termos da legislação da União Europeia aplicável.
+
+k) Assegurar o exercício das competências de autoridade nacional de segurança ferroviária, nos termos da legislação da União Europeia e nacional aplicáveis;
+
+l) Acompanhar e avaliar a gestão da segurança da infraestrutura ferroviária, nos termos da lei, nomeadamente na elaboração de Planos Nacionais de Segurança Ferroviária.
 
 4 - São atribuições da AMT em matéria relativa ao setor dos portos comerciais e dos transportes marítimos e fluviais:
 
@@ -131,3 +139,5 @@ l) Regular a atividade da cabotagem insular, no quadro dos requisitos e obrigaç
 5 - No exercício das suas atribuições, incluindo de natureza regulamentar, deve a AMT procurar a mais adequada composição dos interesses públicos em presença, realizando para o efeito, designadamente, as análises de impacto relevantes, de modo a avaliar o custo-benefício económico-financeiro e social das medidas ou soluções a adotar.
 
 6 - O disposto nas alíneas e), f) e i) do n.º 4 não se aplica nas Regiões Autónomas dos Açores e da Madeira.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 179/2026 - Diário da República n.º 173/2026, Série I de 2026-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), em vigor a partir de 2026-10-01.
