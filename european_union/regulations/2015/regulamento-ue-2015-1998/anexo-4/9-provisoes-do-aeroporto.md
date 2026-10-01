@@ -18,7 +18,7 @@
 
 9.1.2.2. O rastreio das provisões do aeroporto deve ser ainda sujeito às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-9.1.2.3. Devem ser aplicados os seguintes meios ou métodos de rastreio, individualmente ou em combinação: a) Inspeção visual; b) Revista manual; c) Equipamento de raios X; d) Equipamento SDE; e) Equipamento DVE em combinação com a alínea a); [▼M16](http://publications.europa.eu/resource/celex/32023R0566) f) Cães detetores de explosivos em combinação com a alínea a); [▼M16](http://publications.europa.eu/resource/celex/32023R0566) g) Equipamento DVEX aplicado em conformidade com as disposições pertinentes constantes do apêndice 6-J e em combinação com a alínea a). [▼B](http://publications.europa.eu/resource/celex/32015R1998) Se o operador responsável pelo rastreio não conseguir determinar se o objeto contém ou não artigos proibidos, deve recusá-lo ou repetir o rastreio até obter um resultado satisfatório.
+9.1.2.3. Devem ser aplicados os seguintes meios ou métodos de rastreio, individualmente ou em combinação: a) Inspeção visual; b) Revista manual; [▼M20](http://publications.europa.eu/resource/celex/32026R0449) c) Equipamento de raios X aplicado em conformidade com o apêndice 6-J do anexo da Decisão de Execução C(2015) 8005; [▼B](http://publications.europa.eu/resource/celex/32015R1998) d) Equipamento SDE; [▼M20](http://publications.europa.eu/resource/celex/32026R0449) e) Equipamento de deteção de vestígios de explosivos (DVE) aplicado em conformidade com o apêndice 6-J do anexo da Decisão de Execução C(2015) 8005 e em combinação com a alínea a) do presente ponto; [▼M16](http://publications.europa.eu/resource/celex/32023R0566) f) Cães detetores de explosivos em combinação com a alínea a); [▼M20](http://publications.europa.eu/resource/celex/32026R0449) g) Equipamento de deteção de vapores de explosivos (DVEX) aplicado em conformidade com o apêndice 6-J do anexo da Decisão de Execução C(2015) 8005 e em combinação com a alínea a) do presente ponto. [▼B](http://publications.europa.eu/resource/celex/32015R1998) Se o operador responsável pelo rastreio não conseguir determinar se o objeto contém ou não artigos proibidos, deve recusá-lo ou repetir o rastreio até obter um resultado satisfatório.
 
 9.1.2.4. As provisões constituídas por objetos, tal como definidos no ponto 6.0.9, cuja natureza, embalagem ou recipiente possam prejudicar significativamente ou impedir a deteção de artigos proibidos ou a análise do material, da substância ou dos objetos neles contidos durante a aplicação do disposto nos apêndices 6-J e 12-H do anexo da Decisão de Execução C(2015) 8005, só podem ser aceites como provisões do aeroporto pelo operador aeroportuário recetor ou pelo fornecedor reconhecido, consoante o caso, numa das seguintes condições: a) Têm origem num fornecedor conhecido; b) Quando autorizado pela autoridade competente e notificado à Comissão, são objeto de uma combinação de rastreio e outros controlos de segurança adequados, tal como definidos pela autoridade competente. O disposto no primeiro parágrafo, alínea b), é aplicável até 31 de dezembro de 2027.
 
@@ -66,7 +66,7 @@ As disposições específicas relativas à proteção das provisões do aeroport
 
 9.3.3. As disposições específicas relativas às disposições adicionais de segurança para as provisões de líquidos, aerossóis e géis e de sacos invioláveis são estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0026)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0026)) e com os respetivos atos de execução,
 
 Declaro que:
 
@@ -106,7 +106,7 @@ Data:
 
 Assinatura:
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0027)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0027)) e com os respetivos atos de execução,
 
 Declaro que:
 

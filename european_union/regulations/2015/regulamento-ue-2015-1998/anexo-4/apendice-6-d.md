@@ -1,6 +1,6 @@
 #### APÊNDICE 6-D
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil ([^19^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0022)) e respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil ([^19^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0022)) e respetivos atos de execução,
 
 Declaro que,
 
@@ -20,7 +20,7 @@ b) Quaisquer grandes alterações previstas, como sejam alterações processuais
 
 — [nome da empresa] comunicará a [nome da autoridade competente] qualquer violação grave da segurança e qualquer situação suspeita que possa ser relevante para a segurança da carga aérea ou do correio aéreo, designadamente qualquer tentativa de ocultar artigos proibidos nas remessas ou interferência com o transporte seguro, ou ambos;
 
-— [nome da empresa] assegurará que todo o pessoal competente recebe formação em conformidade com o capítulo 11 do anexo do Regulamento de Execução (UE) 2015/1998 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0023)) e tem conhecimento das suas responsabilidades em matéria de segurança, ao abrigo do programa de segurança da empresa;
+— [nome da empresa] assegurará que todo o pessoal competente recebe formação em conformidade com o capítulo 11 do anexo do Regulamento de Execução (UE) 2015/1998 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0023)) e tem conhecimento das suas responsabilidades em matéria de segurança, ao abrigo do programa de segurança da empresa;
 
 — [nome da empresa] informará a/o [nome da autoridade competente] no caso de:
 

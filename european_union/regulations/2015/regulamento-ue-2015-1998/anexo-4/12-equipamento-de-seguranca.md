@@ -252,7 +252,7 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.9.2.4. Uma equipa cinotécnica para deteção de explosivos certificada para detetar materiais explosivos utilizando o método de deteção remota de cheiro a explosivos apenas pode ser utilizada no rastreio de carga e em mais nenhum outro domínio incluído na norma 2.
 
-12.9.2.5. Um CDE utilizado na deteção de materiais explosivos será marcado mediante a implantação de um *transponder* ([^29^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0032)) que permita a sua identificação única.
+12.9.2.5. Um CDE utilizado na deteção de materiais explosivos será marcado mediante a implantação de um *transponder* ([^29^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0032)) que permita a sua identificação única.
 
 12.9.2.6. No exercício da sua função de deteção de explosivos, um CDE deve sempre ser acompanhado pelo tratador que tenha sido certificado para com ele trabalhar.
 
@@ -328,7 +328,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^30^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0033)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0034)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^30^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0033)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0034)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -432,7 +432,7 @@ A autoridade ou autoridades competentes que prestam apoio ao destacamento de equ
 
 …
 
-Para a identificação das seguintes funções ([^32^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0035)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+Para a identificação das seguintes funções ([^32^](http://publications.europa.eu/resource/cellar/c83f3d36-a0dd-11f1-b25c-01aa75ed71a1.0019.02/DOC_1#E0035)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
 
 Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
 
