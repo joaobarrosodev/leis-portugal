@@ -1,9 +1,13 @@
 ###### Artigo 2.º — Prorrogação excecional de licenças
 
-1 - As licenças atribuídas no âmbito dos procedimentos de seleção de prestadores de serviços de assistência em escala ao abrigo do Despacho n.º 14886-A/2013, publicado no Diário da República, 2.ª série, n.º 222, de 15 de novembro, na sua redação atual, nos aeroportos Francisco Sá Carneiro (Porto), Gago Coutinho (Faro) e Humberto Delgado (Lisboa), válidas à data de entrada em vigor do presente decreto-lei, são prorrogadas até 19 de novembro de 2025, ou até à data da atribuição das novas licenças ao novo prestador de serviços a selecionar, em sequência do concurso público lançado para o efeito, consoante o que ocorrer primeiro.
+1 - As licenças atribuídas no âmbito dos procedimentos de seleção de prestadores de serviços de assistência em escala ao abrigo do Despacho n.º 14886-A/2013, publicado no Diário da República, 2.ª série, n.º 222, de 15 de novembro de 2013, nos Aeroportos Francisco Sá Carneiro, no Porto, Gago Coutinho, em Faro, e Humberto Delgado, em Lisboa, podem ser prorrogadas por período total não superior a dois anos, contados a partir de 26 de outubro de 2026, mediante despacho fundamentado do membro do Governo responsável pela área das infraestruturas, em caso de não conclusão do procedimento de atribuição das novas licenças, de suspensão da respetiva eficácia ou de não conclusão da transição operacional para os novos prestadores em termos que garantam continuidade e a segurança da operação aeroportuária.
 
-2 - Caso o procedimento de atribuição das novas licenças não seja concluído no prazo referido no número anterior, o período de prorrogação pode ser novamente estendido, até ao limite de 1 ano, mediante despacho do membro do Governo responsável pela área das infraestruturas e habitação.
+2 - O prazo de eventuais prorrogações, efetuadas ao abrigo do disposto no número anterior, deve ser determinado segundo critérios de proporcionalidade, não podendo cada prorrogação efetuada exceder o tempo que se estime estritamente necessário à extinção do facto que a fundamentou.
 
-3 - Não são devidas quaisquer taxas pela prorrogação das licenças a que se refere o número anterior.
+3 - As licenças prorrogadas ao abrigo do disposto no n.º 1 cessam na data em que as novas licenças produzam efeitos e se encontre assegurada a continuidade e segurança da operação aeroportuária, mediante declaração do membro do Governo responsável pela área das infraestruturas, após ouvidos a Autoridade Nacional da Aviação Civil e a empresa concessionária nos aeroportos referidos.
+
+4 - Não são devidas quaisquer taxas pela prorrogação das licenças determinada ao abrigo do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2026 - Diário da República n.º 191/2026, Série I de 2026-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2026-1176351843), em vigor a partir de 2026-10-02, com efeitos a partir de 2026-10-25.
 
 > Alterado pelo/a Artigo 165.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
