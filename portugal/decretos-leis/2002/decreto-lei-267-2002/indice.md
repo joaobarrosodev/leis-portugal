@@ -14,11 +14,11 @@
 
 [Artigo 4.º — Requisitos para o licenciamento](artigo-0004.md)
 
-[Artigo 5.º — Licenciamento municipal](artigo-0005.md)
+[Artigo 5 — Licenciamento municipal](artigo-0005.md)
 
 [Artigo 6.º — Licenciamento pela administração central](artigo-0006.md)
 
-[Artigo 7.º — Processo de licenciamento](artigo-0007.md)
+[Artigo 7.º — Procedimento de licenciamento](artigo-0007.md)
 
 [Artigo 8.º — Pedido de licenciamento](artigo-0008.md)
 
@@ -28,7 +28,7 @@
 
 [Artigo 11.º — Pareceres condicionantes](artigo-0011.md)
 
-[Artigo 12.º — Vistorias](artigo-0012.md)
+[Artigo 12 — Vistorias](artigo-0012.md)
 
 [Artigo 13.º — Aprovação do projecto](artigo-0013.md)
 
@@ -98,8 +98,8 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I](anexo-i/anexo.md)
+[Anexo I — Instalações cujo licenciamento é competência da Direção-Geral de Energia e Geologia](anexo-i/anexo.md)
 
-[Anexo II — Instalações de armazenamento de produtos derivados do petróleo cujo licenciamento é competência das DRE - alínea b) do n.º 2 do artigo 6.º](anexo-ii/anexo.md)
+[Anexo II — Instalações com licenciamento simplificado ou não sujeitas a licenciamento](anexo-ii/anexo.md)
 
 [Anexo III — Instalações com licenciamento simplificado ou não sujeitas a licenciamento](anexo-iii/anexo.md)

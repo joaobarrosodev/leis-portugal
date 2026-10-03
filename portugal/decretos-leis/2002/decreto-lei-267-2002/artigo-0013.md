@@ -16,7 +16,11 @@
 
 8 - No caso de não execução da obra no prazo fixado nos termos do n.º 2, a decisão de aprovação do projeto caduca, sem prejuízo de eventual prorrogação do referido prazo pela entidade licenciadora, na sequência de pedido fundamentado apresentado antes do respetivo termo pelo interessado.
 
-9 - A declaração da caducidade prevista no número anterior deve ser precedida de audiência do interessado, nos termos dos artigos 100.º e seguintes do CPA.
+9 - O pedido de prorrogação do prazo, referido no número anterior, está sujeito ao pagamento de uma taxa.
+
+10 - A declaração de caducidade prevista no n.º 8 é precedida de audiência do interessado, nos termos dos artigos 121.º e seguintes do CPA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 198/2026 - Diário da República n.º 192/2026, Série I de 2026-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2026-1176760741), em vigor a partir de 2026-10-03.
 
 > Alterado pelo/a Artigo 63.º do/a [Lei n.º 15/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/15-2015-66528824), em vigor a partir de 2015-03-18
 
