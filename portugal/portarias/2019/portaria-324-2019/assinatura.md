@@ -1,0 +1,1 @@
+O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão, em 30 de agosto de 2019. - A Secretária de Estado do Turismo, Ana Manuel Jerónimo Lopes Correia Mendes Godinho, em 2 de setembro de 2019. - A Secretária de Estado da Segurança Social, Cláudia Sofia de Almeida Gaspar Joaquim, em 30 de agosto de 2019.
