@@ -8,8 +8,8 @@ Alcances e resoluções para os elementos numéricos incluídos no aviso de cinz
 | --- | --- | --- | --- | --- |
 | 1 | Elevação de topo: | FT (pés) | 000-27 000 | 1 |
 |  |  | M | 000-8 100 | 1 |
-| 2 | Número do aviso: | para VA (índice) [(^1^)](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0051) | 000-2 000 | 1 |
-|  |  | para TC (índice) [(^1^)](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0051) | 00-99 | 1 |
+| 2 | Número do aviso: | para VA (índice) [(^1^)](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0053) | 000-2 000 | 1 |
+|  |  | para TC (índice) [(^1^)](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0053) | 00-99 | 1 |
 | 3 | Vento máximo à superfície: | KT | 00-99 | 1 |
 | 4 | Pressão no centro: | hPa | 850-1 050 | 1 |
 | 5 | Velocidade do vento à superfície: | KT | 30-99 | 1 |

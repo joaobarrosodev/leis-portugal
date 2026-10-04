@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, são aplicáveis as definições constantes do anexo I e as seguintes definições:
 
-1) as definições que constam do artigo 2.º do Regulamento (CE) n.º 549/2004 e do artigo 3.º do Regulamento (CE) n.º 216/2008, com exceção da definição de «certificado» constante do artigo 2.º, n.º 15, do Regulamento (CE) n.º 549/2004, entendendo-se por;
+1) as definições que constam do artigo 2.º do Regulamento (UE) 2024/2803 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0001)) e do artigo 3.º do Regulamento (UE) 2018/1139, do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 2) «prestador ATM/ANS», pessoa singular ou coletiva que preste quaisquer serviços ATM/ANS, conforme definidos no artigo 3.º, n.º 5, do Regulamento (UE) 2018/1139, individualmente ou agrupadamente, em relação ao tráfego aéreo geral;
 

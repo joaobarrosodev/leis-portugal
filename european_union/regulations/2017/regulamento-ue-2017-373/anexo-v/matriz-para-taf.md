@@ -32,11 +32,11 @@
 | Variações significativas da velocidade (C) | G[P]nn[n] |  |  |  |  |
 | Unidades de medida (M) | KT |  |  |  |  |
 | 10 | Visibilidade (M) | Visibilidade prevalecente (M) | nnnn | C A V O K |  |
-| 11 | Tempo (C) | Intensidade do fenómeno meteorológico (C) [(^1^)](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0020) | – *ou* + | — |  |
+| 11 | Tempo (C) | Intensidade do fenómeno meteorológico (C) [(^1^)](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0022) | – *ou* + | — |  |
 | Características e tipo do fenómeno meteorológico (C) | DZ *ou* RA *ou* SN *ou* SG *ou* PL *ou* DS *ou* SS *ou* FZDZ *ou* FZRA *ou* SHGR *ou* SHGS *ou* SHRA *ou* SHSN *ou* TSGR *ou* TSGS *ou* TSRA *ou* TSSN | FG *ou* BR *ou* SA *ou* DU *ou* HZ *ou* FU *ou* VA *ou* SQ *ou* PO *ou* FC *ou* TS *ou* BCFG *ou* BLDU *ou* BLSA *ou* BLSN *ou* DRDU *ou* DRSA *ou* DRSN *ou* FZFG *ou* MIFG *ou* PRFG |  |  |  |
-| 12 | Nuvens (M) [(^2^)](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0021) | Quantidade de nuvens e altura da base ou visibilidade vertical (M) | FEWnnn *ou* SCTnnn *ou* BKNnnn *ou* OVCnnn | VVnnn *ou* VV/// | N S C |
+| 12 | Nuvens (M) [(^2^)](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0023) | Quantidade de nuvens e altura da base ou visibilidade vertical (M) | FEWnnn *ou* SCTnnn *ou* BKNnnn *ou* OVCnnn | VVnnn *ou* VV/// | N S C |
 | Tipo de nuvens (C) | CB *ou* TCU | — |  |  |  |
-| 13 | Temperatura (O) [(^3^)](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0022) | Nome do elemento (M) | TX |  |  |
+| 13 | Temperatura (O) [(^3^)](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0024) | Nome do elemento (M) | TX |  |  |
 | Temperatura máxima (M) | [M]nn/ |  |  |  |  |
 | Dia e hora de ocorrência da temperatura máxima (M) | nnnnZ |  |  |  |  |
 | Nome do elemento (M) | TN |  |  |  |  |

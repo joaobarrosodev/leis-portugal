@@ -54,9 +54,21 @@ c) Quando os procedimentos aprovados a que se refere a alínea b) não são adeq
 
 3) Não deve utilizar o desvio antes da sua aprovação pela autoridade competente.
 
-a) As atividades contratadas incluem todas as atividades abrangidas pelas operações do prestador de serviços, em conformidade com os termos do certificado, que sejam realizadas por outras organizações, elas próprias certificadas para o exercício dessas atividades ou, caso não estejam certificadas, que exerçam a sua atividade ao abrigo da supervisão do prestador de serviços. O prestador de serviços deve assegurar que, ao proceder à contratação ou à compra de qualquer parte da sua atividade a organizações externas, a atividade, o sistema ou o componente objeto de contrato ou de aquisição, esteja em conformidade com os requisitos aplicáveis.
+a) Os prestadores de serviços podem contratar atividades a organizações externas, se necessário, para apoiar as suas operações.
 
-b) Quando um prestador de serviços contrata parte da sua atividade a uma organização não certificada nos termos do presente regulamento para realizar essa atividade, esse prestador deve assegurar que a organização contratada trabalha sob a sua supervisão. O prestador de serviços deve garantir o acesso da autoridade competente à organização contratada para verificar a conformidade permanente com os requisitos aplicáveis ao abrigo do presente regulamento.
+b) Sem prejuízo do disposto no artigo 7.º, n.º 4, do Regulamento (UE) 2024/2803, um prestador de serviços deve assegurar que as atividades incluídas nos serviços ATM/ANS abrangidas pela definição constante do artigo 3.º, ponto 5), do Regulamento (UE) 2018/1139 às quais são aplicáveis requisitos específicos estabelecidos nos anexos III a XIII em conformidade com o presente regulamento só sejam contratadas a uma organização titular de um certificado que inclua o(s) termo(s) de aprovação pertinente(s) ou que tenha apresentado uma declaração, consoante o caso.
+
+c) As atividades auxiliares podem ser contratadas a uma organização que não seja titular de um certificado nem tenha apresentado uma declaração.
+
+d) As atividades auxiliares só podem ser contratadas se tiver sido determinado que qualquer impacto na prestação dos serviços pode ser gerido de forma eficaz.
+
+e) O prestador de serviços deve acompanhar regularmente o desempenho das atividades por si contratadas.
+
+a) Esse pessoal e esse equipamento estão plenamente integrados no seu sistema funcional e de gestão e que é mantido o controlo operacional;
+
+b) A responsabilidade pela atividade continua a caber inteiramente ao prestador de serviços;
+
+c) É celebrado um contrato formal para o efeito.
 
 a) O prestador de serviços nomeia um administrador responsável, com poderes para assegurar o financiamento e a realização de todas as atividades de acordo com os requisitos aplicáveis. Ao administrador responsável caberá estabelecer e manter um sistema de gestão eficaz.
 

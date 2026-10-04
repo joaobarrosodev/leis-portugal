@@ -50,6 +50,12 @@ Para efeitos dos anexos II a XIII, são aplicáveis as seguintes definições, e
 
 24) «Altitude», a distância vertical entre um nível, um ponto ou um objeto equiparado a um ponto e o nível médio do mar;
 
+24-A) «Atividades auxiliares», para efeitos do ponto ATM/ANS.OR.B.015 do anexo III, as atividades que apoiam ou permitem a prestação de serviços ATM/ANS e:
+
+a) Não são abrangidas pela definição constante do artigo 3.º, ponto 5), do Regulamento (UE) 2018/1139; ou
+
+b) Às quais não sejam aplicáveis, ao abrigo do presente regulamento, requisitos específicos estabelecidos nos anexos III a XIII;
+
 25) «Centro de controlo de área (ACC)», órgão que presta serviços de controlo de tráfego aéreo aos voos controlados nas áreas de controlo sob a sua jurisdição;
 
 26) «Previsão de área para voos a baixa altitude», uma previsão de fenómenos meteorológicos para uma região de informação de voo ou subárea, emitida para abranger o nível abaixo do nível de voo 100 (ou abaixo do nível de voo 150 em zonas montanhosas, ou acima, se necessário);
@@ -62,7 +68,7 @@ Para efeitos dos anexos II a XIII, são aplicáveis as seguintes definições, e
 
 30) «Funções da rede ATM», as funções desempenhadas pelo gestor da rede, em conformidade com o Regulamento (UE) n.º 677/2011;
 
-30-A) «Equipamento ATM/ANS», componentes ATM/ANS na aceção do artigo 3.º, n.º 6, do Regulamento (UE) 2018/1139, e sistemas ATM/ANS na aceção do artigo 3.º, n.º 7, do mesmo regulamento, excluindo os componentes de bordo sujeitos ao Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0002));
+30-A) «Equipamento ATM/ANS», componentes ATM/ANS na aceção do artigo 3.º, n.º 6, do Regulamento (UE) 2018/1139, e sistemas ATM/ANS na aceção do artigo 3.º, n.º 7, do mesmo regulamento, excluindo os componentes de bordo sujeitos ao Regulamento (UE) n.º 748/2012 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 31) «Auditoria», um processo sistemático, independente e documentado para obter provas e avaliá-las objetivamente, a fim de determinar em que medida os requisitos estão a ser cumpridos;
 
@@ -220,7 +226,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 1) Estabelece as ações a executar num sistema funcional ou impõe restrições à sua utilização operacional com vista a restabelecer a segurança sempre que existam elementos de prova de que a segurança da aviação pode, de outro modo, ficar comprometida; ou
 
-2) Estabelece as ações a executar em equipamento ATM/ANS sujeito à declaração de conformidade emitida em conformidade com o artigo 6.º do Regulamento Delegado (UE) 2023/1768 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0003)) para fazer face a uma situação insegura que tenha sido identificada e restabelecer o desempenho e a interoperabilidade desse equipamento ATM/ANS sempre que existam elementos de prova de que a segurança, o desempenho ou a interoperabilidade desse equipamento específico podem, de outro modo, ficar comprometidos;
+2) Estabelece as ações a executar em equipamento ATM/ANS sujeito à declaração de conformidade emitida em conformidade com o artigo 6.º do Regulamento Delegado (UE) 2023/1768 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/e2688f6d-bc1e-11f1-81de-01aa75ed71a1.0020.02/DOC_1#E0005)) para fazer face a uma situação insegura que tenha sido identificada e restabelecer o desempenho e a interoperabilidade desse equipamento ATM/ANS sempre que existam elementos de prova de que a segurança, o desempenho ou a interoperabilidade desse equipamento específico podem, de outro modo, ficar comprometidos;
 
 89) «Sistema de gestão da segurança (SMS)», a abordagem sistemática da gestão da segurança incluindo as estruturas organizativas, as responsabilidades, as políticas e os procedimentos necessários;
 
