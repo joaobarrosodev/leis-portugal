@@ -47,5 +47,3 @@
 [Artigo 17.º — Recuperação de pagamentos indevidos](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
-
-[Assinatura](assinatura.md)
