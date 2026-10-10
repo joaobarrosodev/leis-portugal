@@ -1,8 +1,10 @@
-Resolução do Conselho de Ministros n.º 46-B/2021
+1 - Criar a Estrutura de Missão ‘Recuperar Portugal’, adiante designada por ‘Recuperar Portugal’, enquanto entidade responsável:
 
-Sumário: Cria a Estrutura de Missão «Recuperar Portugal».
+a) Pela coordenação técnica e pela coordenação de gestão da execução do Plano de Recuperação e Resiliência (PRR);
 
-1 - Criar a Estrutura de Missão ‘Recuperar Portugal’, adiante designada por ‘Recuperar Portugal’, enquanto entidade responsável pela coordenação técnica e pela coordenação de gestão da execução do Plano de Recuperação e Resiliência (PRR), bem como pela coordenação da execução e acompanhamento de investimentos cujo financiamento tenha tido origem no PRR e tenha sido objeto de reprogramação.
+b) Pela coordenação da execução e acompanhamento de investimentos cujo financiamento tenha tido origem no PRR, que necessitem de mais tempo para a sua realização e tenha sido objeto de reprogramação;
+
+c) Pela coordenação técnica e pela coordenação de gestão da execução e do encerramento do PRR.
 
 2 - Determinar que a «Recuperar Portugal» fica na dependência do membro do Governo responsável pela área do planeamento, com possibilidade de delegação.
 
@@ -14,7 +16,7 @@ b) Acompanhar a execução das reformas e investimentos do PRR, assegurando a co
 
 c) Fornecer apoio técnico às equipas das áreas governativas coordenadoras das reformas e investimentos do PRR e aos beneficiários diretos e intermediários, nomeadamente através da disponibilização de orientações técnicas que assegurem uma mais eficaz e eficiente execução dos investimentos e reformas do PRR;
 
-d) Assegurar, em articulação com a Agência para o Desenvolvimento e Coesão, I. P., e com o Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais do Ministério das Finanças (GPEARI), a interação e os contactos com a Comissão Europeia durante o período de execução do PRR;
+d) Assegurar, em articulação com a Agência para o Desenvolvimento e Coesão, I. P., e com o Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais do Ministério das Finanças (GPEARI), a interação os contactos com a Comissão Europeia durante a execução e o encerramento do PRR;
 
 e) Preparar e submeter à Comissão Europeia os pedidos de desembolso dos financiamentos do PRR semestrais, recolhendo, junto das entidades competentes, as informações necessárias;
 
@@ -32,7 +34,15 @@ h) Implementar um sistema de gestão e controlo interno, suportado em modelos ad
 
 i) Adotar medidas antifraude eficazes e proporcionais, tendo em conta os riscos identificados;
 
-j) Praticar todos os atos necessários à prossecução da missão que lhe é conferida e à concretização dos objetivos fixados, incluindo a coordenação da execução e acompanhamento de investimentos cujo financiamento tenha tido origem no PRR e tenha sido objeto de reprogramação, bem como o exercício das competências que lhe venham a ser delegadas.
+j) Praticar todos os atos necessários à prossecução da missão que lhe é conferida e à concretização dos objetivos fixados, incluindo a coordenação da execução e acompanhamento de investimentos cujo financiamento tenha tido origem no PRR e tenha sido objeto de reprogramação, bem como o exercício das competências que lhe venham a ser delegadas;
+
+k) Coordenar a fase de encerramento do PRR, incluindo a preparação e submissão do último pedido de pagamento, a organização do encerramento dos investimentos e reformas, a elaboração do relatório final do PRR, o cumprimento das obrigação de reporte, resposta às verificações, controlos, auditorias e inquéritos da Comissão Europeia, do Tribunal de Contas Europeu, do Organismo Europeu de Luta Antifraude (OLAF) e, quando aplicável, da Procuradoria Europeia (EPPO), bem como a realização das verificações de gestão e controlo previstas na regulamentação específica dos sistemas de incentivos e dos instrumentos financeiros do PRR;
+
+l) Assegurar, após a submissão do último pedido de pagamento, o reporte contínuo de irregularidades, designadamente através do Sistema de Gestão de Irregularidades (IMS) e, quando aplicável, da plataforma EU Send, bem como a comunicação, sem demora e sem sujeição a limite temporal, ao OLAF e à EPPO de quaisquer suspeitas de fraude ou de corrupção;
+
+m) Exercer as funções de ponto de contacto único nacional junto da Comissão Europeia, do Tribunal de Contas Europeu, do OLAF e da EPPO, em articulação com as entidades nacionais competentes, para efeitos de reporte, verificações, controlos, auditorias e inquéritos relativos ao PRR, incluindo a coordenação do acesso a locais, instalações, dados, documentos e beneficiários;
+
+n) Assegurar a conservação, integridade, segurança e acessibilidade dos dados e documentos relacionados, direta ou indiretamente, com a execução e o encerramento do PRR, designadamente os previstos no artigo 22.º do Regulamento (UE) 2021/241, do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, até, pelo menos, 31 de dezembro de 2031, e a sua disponibilização, quando solicitado, às entidades referidas na alínea k).
 
 4 - Determinar que a ‘Recuperar Portugal’ é dirigida por 1 presidente, 1 vice-presidente e 4 coordenadores de equipas de projeto, podendo o presidente designar até 5 chefes de equipas das unidades de suporte e 14 chefes de núcleo.
 
@@ -100,8 +110,20 @@ b) Têm direito a ajudas de custo e de deslocação, nos termos previstos nas di
 
 26 - Determinar que a «Recuperar Portugal» apresenta um relatório final da atividade desenvolvida e dos resultados alcançados no término do seu mandato.
 
-27 - Estabelecer que o mandato da ‘Recuperar Portugal’ tem duração até 31 de dezembro de 2027, podendo ser prorrogado, mediante decisão fundamentada, por resolução do Conselho de Ministros, tendo em conta o grau de cumprimento dos objetivos da ‘Recuperar Portugal’, aferidos em função da apresentação do relatório final previsto no número anterior.
+27 - Estabelecer que o mandato da ‘Recuperar Portugal’ tem duração até 31 de dezembro de 2028, podendo ser prorrogado, mediante decisão fundamentada, por resolução do Conselho de Ministros, tendo em conta o grau de cumprimento dos objetivos da ‘Recuperar Portugal’, aferido em função do relatório final previsto no número anterior, o estado do processo de encerramento do MRR e do PRR e a subsistência de obrigações de resposta a auditorias, controlos e investigações, de comunicação de irregularidades e de conservação de dados.
 
 28 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
 > Nota: [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718) produz efeitos a 1 de setembro de 2022, com exceção da alteração introduzida no n.º 25 da presente Resolução do conselho de Ministros, que produz efeitos a 28 de maio de 2022 e sem prejuízo dos atos praticados pela Agência para o Desenvolvimento e Coesão, I. P., no âmbito do apoio logístico à «Recuperar Portugal» até 19 de outubro de 2022.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 196/2026 - Diário da República n.º 196/2026, Série I de 2026-10-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/196-2026-1178585148), em vigor a partir de 2026-10-10.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 54-A/2025 - Diário da República n.º 53/2025, Suplemento, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/54-a-2025-911312182), em vigor a partir de 2025-03-18
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 127/2024 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/127-2024-888585881), em vigor a partir de 2024-09-24
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 183/2023 - Diário da República n.º 246/2023, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/183-2023-812826249), em vigor a partir de 2023-12-23
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718), em vigor a partir de 2022-10-19
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 169/2021 - Diário da República n.º 239/2021, Série I de 2021-12-13](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2021-175780028), em vigor a partir de 2021-12-14
