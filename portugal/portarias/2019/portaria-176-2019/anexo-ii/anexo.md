@@ -116,4 +116,6 @@ f) Aos demais conceitos dos coeficientes de qualidade e conforto (Cq) previstos 
 
 8 - O valor mediano das rendas por metro quadrado corresponde ao último valor divulgado pelo Instituto Nacional de Estatística, I. P., para a unidade territorial de menor escala disponível em que se localiza o alojamento (freguesia, concelho ou NUTS III).
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 454/2026/1 - Diário da República n.º 198/2026, Série I de 2026-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/454-2026-1179722108), em vigor a partir de 2026-10-14, com efeitos a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 53/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/53-2024-852994097), em vigor a partir de 2024-02-20.
