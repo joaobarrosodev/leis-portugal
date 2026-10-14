@@ -44,6 +44,8 @@ a) Confirmação expressa, por parte dos candidatos, da veracidade e atualidade 
 
 b) Autorização dos candidatos à entidade gestora para confirmar, junto das entidades emitentes dos documentos comprovativos apresentados, os dados indicados nesses documentos e no registo da candidatura respeitantes aos próprios ou aos dependentes a seu cargo (menores e maiores acompanhados).
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 454/2026/1 - Diário da República n.º 198/2026, Série I de 2026-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/454-2026-1179722108), em vigor a partir de 2026-10-14, com efeitos a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 52/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/52-2024-852994096), em vigor a partir de 2024-02-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/40-2021-158052100), em vigor a partir de 2021-02-23
