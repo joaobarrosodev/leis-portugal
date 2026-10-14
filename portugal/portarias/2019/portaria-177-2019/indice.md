@@ -1,6 +1,6 @@
 # Portaria n.º 177/2019
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 

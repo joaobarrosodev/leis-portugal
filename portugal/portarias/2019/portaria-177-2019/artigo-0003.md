@@ -21,3 +21,5 @@ iii) Ateste ter sido informado que pode retirar a autorização prevista na suba
 f) Declaração a assinar por todos os candidatos que confirme as informações constantes das alíneas a) e c) e a ausência de indícios de incumprimento das condições estabelecidas no artigo anterior.
 
 2 - O modelo de ficha do alojamento é definido pelo IHRU, I. P.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 454/2026/1 - Diário da República n.º 198/2026, Série I de 2026-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/454-2026-1179722108), em vigor a partir de 2026-10-14, com efeitos a partir de 2026-09-01.

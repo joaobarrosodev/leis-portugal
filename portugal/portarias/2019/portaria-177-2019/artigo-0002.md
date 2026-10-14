@@ -18,4 +18,6 @@ v) Não devem existir anomalias aparentes que constituam risco para a segurança
 
 c) Quando se trate de «parte de habitação», além dos requisitos definidos na subalínea ii) da alínea anterior, o quarto deve ter acesso através de espaço de circulação, sala ou cozinha.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 454/2026/1 - Diário da República n.º 198/2026, Série I de 2026-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/454-2026-1179722108), em vigor a partir de 2026-10-14, com efeitos a partir de 2026-09-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 59/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/59-2024-852994103), em vigor a partir de 2024-02-20
