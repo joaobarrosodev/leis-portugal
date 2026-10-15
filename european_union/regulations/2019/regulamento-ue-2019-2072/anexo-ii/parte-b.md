@@ -5,6 +5,9 @@
 | Pragas de quarentena e respetivos códigos atribuídos pela OEPP |  |
 | **1.** **Bactérias** |  |
 | 1. | *Clavibacter sepedonicus* (Spieckermann e Kottho) Nouioui *et al*. [CORBSE] |
+| [▼M28](http://publications.europa.eu/resource/celex/32026R0826) |  |
+| 1.1 | *Ralstonia pseudosolanacearum* Safni *et al*. [RALSPS] |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) |  |
 | 2. | *Ralstonia solanacearum* (Smith) Yabuuchi *et al*. Emend. Safni *et al.* [RALSSL] |
 | 3. | *Xylella fastidiosa* (Wells *et al*.) [XYLEFA] |
 | **2.** **Fungos e oomicetas** |  |
@@ -29,6 +32,9 @@
 | 3. | *Globodera rostochiensis* (Wollenweber) Behrens [HETDRO] |
 | 4. | *Meloidogyne chitwoodi* Golden *et al*. [MELGCH] |
 | 5. | *Meloidogyne fallax* Karssen [MELGFA] |
+| [▼M31](http://publications.europa.eu/resource/celex/32026R1433) |  |
+| 6. | *Meloidogyne graminicola* (Golden & Birchfield) [MELGGC] |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) |  |
 | **6.** **Vírus, viroides e fitoplasmas** |  |
 | 1. | *Grapevine flavescence dorée phytoplasma* [PHYP64] |
 | 2. | *Tomato leaf curl New Delhi virus* [TOLCND] |

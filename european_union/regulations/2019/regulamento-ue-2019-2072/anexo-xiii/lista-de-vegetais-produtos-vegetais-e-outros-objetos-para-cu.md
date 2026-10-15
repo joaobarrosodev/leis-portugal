@@ -4,6 +4,8 @@
 
 2. Vegetais, com exceção de frutos e sementes de *Choisya* Kunth, *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf., e os seus híbridos, *Casimiroa* La Llave, *Clausena* Burm. f., *Murraya* J. Koenig ex L., *Vepris* Comm., *Zanthoxylum* L. e *Vitis* L.
 
+2.1. Rizomas de *Curcuma longa* L. e *Zingiber officinale* Roscoe, como referido no ponto 11.2 do anexo VIII.
+
 3. Frutos de *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. e seus híbridos, com folhas e pedúnculos.
 
 4. Madeira, quando:

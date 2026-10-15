@@ -24,7 +24,7 @@ Os vegetais para plantação, com exceção de sementes, originários de países
 
 Além das medidas estabelecidas no quadro 1, a autoridade competente deve realizar inspeções oficiais para assegurar que a presença das RNQP nos vegetais em crescimento não excede os limiares estabelecidos no quadro 2.
 
-|  | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiar para os vegetais em crescimento para batata-semente pré-base [(^1^)](http://publications.europa.eu/resource/cellar/788afc39-640e-11f1-9b18-01aa75ed71a1.0019.02/DOC_2#E0002) | Limiar para os vegetais em crescimento para batata-semente base | Limiar para os vegetais em crescimento para batata-semente certificada |  |
+|  | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiar para os vegetais em crescimento para batata-semente pré-base [(^1^)](http://publications.europa.eu/resource/cellar/7c3a0700-95b6-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0002) | Limiar para os vegetais em crescimento para batata-semente base | Limiar para os vegetais em crescimento para batata-semente certificada |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | PBTC | PB |  |  |  |  |  |
 | 1. | Pé negro (*Dickeya* Samson *et al*. spp.; *Pectobacterium* Waldee emend. Hauben *et al*. spp.) | *Solanum tuberosum* L. | 0 % | 0 % | 1,0 % | 4,0 % |
