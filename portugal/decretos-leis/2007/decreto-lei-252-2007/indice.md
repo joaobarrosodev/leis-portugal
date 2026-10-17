@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Benefícios adicionais](artigo-0002.md)
 
+[Artigo 2.º-A — Garantias do utente](artigo-0002-a.md)
+
 [Artigo 3.º — Condições para a atribuição dos benefícios adicionais](artigo-0003.md)
 
 [Artigo 4.º — Obrigações dos beneficiários](artigo-0004.md)

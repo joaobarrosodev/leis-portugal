@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-07-05 | Decreto-Lei n.º 252/2007 |
 | 2020-11-04 | Decreto-Lei n.º 94/2020 |
 | 2024-06-01 | Decreto-Lei n.º 37/2024 |
+| 2026-10-17 | Decreto-Lei n.º 169/2026 |
