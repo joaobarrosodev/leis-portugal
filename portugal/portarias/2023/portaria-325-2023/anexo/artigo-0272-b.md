@@ -6,9 +6,11 @@ a) Projetos no âmbito do sistema educativo e formativo, desde o pré-escolar ao
 
 b) Projetos promotores da igualdade remuneratória entre mulheres e homens, que desenvolvam práticas de prevenção e correção das assimetrias remuneratórias entre mulheres e homens, nomeadamente através da adoção de sistemas de transparência salarial e avaliação das componentes remuneratórias, isenta de enviesamento de género, aplicáveis a entidades dos setores público, privado e da economia social, e que visem, designadamente, a promoção da transparência salarial e a certificação no sistema de gestão remuneratória em matéria de igualdade;
 
-c) Ações que promovam a recolha, produção e disseminação de informação atualizada sobre os usos do tempo de mulheres e de homens, em particular no que respeita à distribuição do trabalho pago e do trabalho não pago de cuidado, que contribuam para o diagnóstico, monitorização e fundamentação das políticas públicas de conciliação da vida profissional, pessoal e familiar;
+c) [Revogada.]
 
 d) Projetos que promovam a capacitação das mulheres e contribuam para o reforço do seu acesso a cargos de direção e administração.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 460/2026/1 - Diário da República n.º 202/2026, Série I de 2026-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/460-2026-1182082474), em vigor a partir de 2026-10-20, com efeitos a partir de 2025-07-16.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 86/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922), em vigor a partir de 2026-02-21
 

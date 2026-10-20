@@ -510,6 +510,8 @@
 
 [Artigo 149.º — Modalidades de apresentação de candidaturas](anexo/artigo-0149.md)
 
+[Artigo 149.º-A — Receitas](anexo/artigo-0149-a.md)
+
 #### Secção VII — Centros para o empreendedorismo de impacto
 
 [Artigo 150.º — Âmbito e objetivos](anexo/artigo-0150.md)
@@ -521,6 +523,8 @@
 [Artigo 153.º — Beneficiários](anexo/artigo-0153.md)
 
 [Artigo 154.º — Modalidades de apresentação de candidaturas](anexo/artigo-0154.md)
+
+[Artigo 154.º-A — Receitas](anexo/artigo-0154-a.md)
 
 #### Secção VIII — Planos de Ação (Inter)Municipais para a Inclusão Ativa de Grupos Vulneráveis
 

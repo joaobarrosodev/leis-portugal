@@ -1,6 +1,6 @@
 ###### Artigo 118.º-P — Beneficiários
 
-Podem aceder aos apoios a conceder no âmbito desta tipologia de operação as seguintes entidades:
+Podem aceder aos apoios a conceder, no âmbito da presente tipologia de operação, as seguintes entidades:
 
 a) Centros de Formação de AE e ENA;
 
@@ -20,7 +20,11 @@ h) Instituições de ensino superior;
 
 i) Associações profissionais ou científicas sem fins lucrativos;
 
-j) Associações sindicais.
+j) Associações sindicais;
+
+k) Associações sem fins lucrativos de âmbito nacional representativas das entidades proprietárias de escolas profissionais privadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 460/2026/1 - Diário da República n.º 202/2026, Série I de 2026-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/460-2026-1182082474), em vigor a partir de 2026-10-20, com efeitos a partir de 2025-07-16.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
 

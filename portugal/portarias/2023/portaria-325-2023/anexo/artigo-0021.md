@@ -12,9 +12,9 @@ c) No caso de custos comuns, identificar, para cada operação, a chave de imput
 
 d) Elaborar e submeter à autoridade de gestão a listagem de todas as despesas pagas por rubrica dos pedidos de reembolso e de saldo final.
 
-3 - No caso em que as operações apenas parcialmente são apoiadas na forma de custos reais, o disposto no número anterior aplica-se à parte da operação apoiada de acordo com esta forma.
+3 - No âmbito das operações apoiadas na forma de custos reais, os beneficiários ficam igualmente obrigados a submeter à apreciação e validação, por um contabilista certificado (CC) ou por um revisor oficial de contas (ROC), a prestação final de contas.
 
-4 - Os beneficiários ficam obrigados a submeter à apreciação e validação, por um contabilista certificado (CC) ou por um revisor oficial de contas (ROC), os pedidos de reembolso e a prestação final de contas, devendo o CC ou o ROC atestar, no encerramento da operação, a regularidade das operações contabilísticas.
+4 - No caso em que as operações apenas parcialmente são apoiadas na forma de custos reais, o disposto nos números anteriores aplica-se à parte da operação apoiada de acordo com esta forma.
 
 5 - Quando os beneficiários sejam entidades da Administração Pública, a obrigação prevista no número anterior é assumida pelo responsável financeiro designado pela respetiva entidade.
 
@@ -25,3 +25,5 @@ d) Elaborar e submeter à autoridade de gestão a listagem de todas as despesas 
 8 - Os beneficiários ficam obrigados a entregar às autoridades de gestão, aos organismos intermédios e aos organismos responsáveis pela certificação e controlo, quando solicitado, os documentos originais que integrem o processo contabilístico, sem prejuízo da confidencialidade exigível.
 
 9 - Nos avisos para apresentação de candidaturas podem ainda ser fixadas outras regras e elementos a contemplar no processo contabilístico, nomeadamente em função das especificidades de cada tipologia de operação e forma ou metodologia de financiamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 460/2026/1 - Diário da República n.º 202/2026, Série I de 2026-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/460-2026-1182082474), em vigor a partir de 2026-10-20, com efeitos a partir de 2023-10-31.
