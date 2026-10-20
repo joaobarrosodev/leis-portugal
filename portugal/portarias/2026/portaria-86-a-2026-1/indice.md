@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Cumulação de apoios](artigo-0006.md)
 
-[Artigo 7.º — Custos elegíveis](artigo-0007.md)
+[Artigo 7.º — Prejuízos elegíveis](artigo-0007.md)
 
 [Artigo 8.º — Dotação e financiamento](artigo-0008.md)
 
