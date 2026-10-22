@@ -34,7 +34,7 @@ a) Manter o reconhecimento como entidade prestadora de serviços de aconselhamen
 
 b) Apresentar relatórios anuais de progresso, até 31 de março de cada ano, em relação às atividades realizadas no ano anterior, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente.
 
-4 - Além do disposto nos n.os 1 e 2, os beneficiários dos apoios constantes na secção ii da presente portaria são, ainda, obrigados a:
+4 - Para além do disposto nos n.ºs 1 e 2, os beneficiários dos apoios constantes na secção ii e na secção iv da presente portaria são, ainda, obrigados a:
 
 a) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário exceto em situações devidamente justificadas em sede de pedido de pagamento;
 
@@ -59,5 +59,7 @@ d) Apresentar relatórios anuais de progresso, até 31 de março de cada ano, em
 9 - Sem prejuízo do disposto no número anterior, incumprimento da obrigação prevista na alínea b) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
 
 10 - Sem prejuízo do disposto no n.º 8 do artigo 27.º da presente portaria, o incumprimento do n.º 7 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.
 
 > Alterado pelo/a Artigo 10.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-24.

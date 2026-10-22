@@ -50,6 +50,20 @@
 
 [Artigo 19.º — Forma, nível e limite do apoio](artigo-0019.md)
 
+#### Secção IV — PROMOÇÃO DE PRÁTICAS DE AGRICULTURA DE PRECISÃO
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.
+
+[Artigo 19.º-A — Beneficiários](artigo-0019-a.md)
+
+[Artigo 19.º-B — Critérios de elegibilidade dos beneficiários](artigo-0019-b.md)
+
+[Artigo 19.º-C — Critérios de elegibilidade das operações](artigo-0019-c.md)
+
+[Artigo 19.º-D — Critérios de seleção das candidaturas](artigo-0019-d.md)
+
+[Artigo 19.º-E — Forma, nível e limite do apoio](artigo-0019-e.md)
+
 ### Capítulo III — PROCEDIMENTO
 
 [Artigo 20.º — Apresentação das candidaturas](artigo-0020.md)

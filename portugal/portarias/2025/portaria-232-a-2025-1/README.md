@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2026-08-01 | leis-portugal (ato por identificar) |
 | 2026-09-09 | Portaria n.º 426/2026/1 |
+| 2026-10-22 | Portaria n.º 463/2026/1 |
