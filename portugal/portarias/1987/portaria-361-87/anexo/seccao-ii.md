@@ -37,3 +37,5 @@ i) Responder e responsabilizar-se perante o CA pela correcta utilização das ve
 j) Presidir às reuniões do CTP.
 
 3 - O pessoal a admitir pelo Centro nos termos da alínea d) do número anterior será preferencialmente seleccionado através da rede dos centros de emprego do primeiro outorgante.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 466/2026/1 - Diário da República n.º 206/2026, Série I de 2026-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/466-2026-1184835234), em vigor a partir de 2026-10-24.

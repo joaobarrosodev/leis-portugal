@@ -85,3 +85,5 @@ Receitas e despesas
 4 - As importâncias pagas pelas entidades referidas na cláusula III a título de inscrição nos cursos integram a comparticipação dos segundos outorgantes.
 
 5 - As receitas provenientes da venda de produtos ou da prestação de serviços constituem receitas do Centro, que serão deduzidas na devida proporção da comparticipação dos outorgantes referida no n.º 2.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 466/2026/1 - Diário da República n.º 206/2026, Série I de 2026-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/466-2026-1184835234), em vigor a partir de 2026-10-24.

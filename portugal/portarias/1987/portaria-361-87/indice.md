@@ -1,6 +1,6 @@
 # Portaria n.º 361/87
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Anexo — Adaptação do protocolo que criou o centro de formação profissional para o sector eléctrico e electrónico](anexo/anexo.md)
 

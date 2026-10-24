@@ -54,4 +54,6 @@ Homologo.
 
 23 de Fevereiro de 1987. - Luís Fernando Mira Amaral.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 466/2026/1 - Diário da República n.º 206/2026, Série I de 2026-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/466-2026-1184835234), em vigor a partir de 2026-10-24.
+
 > Alterado pelo/a Anexo I do/a [Portaria n.º 157/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/157-2011-276803), em vigor a partir de 2011-04-14

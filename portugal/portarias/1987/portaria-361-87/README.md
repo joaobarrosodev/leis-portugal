@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-04-30 | Portaria n.º 361/87 |
 | 2011-04-14 | Portaria n.º 157/2011 |
 | 2023-09-05 | Portaria n.º 273/2023 |
+| 2026-10-24 | Portaria n.º 466/2026/1 |

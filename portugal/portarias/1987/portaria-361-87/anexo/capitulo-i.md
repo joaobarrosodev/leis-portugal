@@ -40,6 +40,8 @@ Sede e delegações
 
 O Centro tem a sua sede em Lisboa e pode criar as delegações que se mostrarem comprovadamente necessárias.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 466/2026/1 - Diário da República n.º 206/2026, Série I de 2026-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/466-2026-1184835234), em vigor a partir de 2026-10-24.
+
 > Alterado pelo/a Anexo I do/a [Portaria n.º 273/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/portaria/273-2023-221225703), em vigor a partir de 2023-09-05, produz efeitos a partir de 2020-12-28
 
 > Retificado pelo/a [Declaração de Rectificação n.º 13/2011 - Diário da República n.º 97/2011, Série I de 2011-05-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-2011-287660), produz efeitos a partir de 2011-04-14
