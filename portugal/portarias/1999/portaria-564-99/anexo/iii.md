@@ -6,4 +6,6 @@
 
 3 - O CRPG presta ainda o apoio técnico às entidades empregadoras, privadas e públicas, no âmbito da informação, sensibilização e capacitação técnica para adotarem uma estratégia de gestão inclusiva de recursos humanos, no âmbito da manutenção do emprego e retorno ao trabalho das pessoas com incapacidades adquiridas na sequência de doenças e acidentes, e da contratação de pessoas com deficiências e incapacidades.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 469/2026/1 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/469-2026-1186535404), em vigor a partir de 2026-10-28.
+
 > Alterado pelo/a ANEXO do/a [Portaria n.º 195/2023 - Diário da República n.º 132/2023, Série I de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/195-2023-215375651), em vigor a partir de 2023-07-11

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-07-27 | Portaria n.º 564/99 |
 | 2023-07-11 | leis-portugal (ato por identificar) |
+| 2026-10-28 | Portaria n.º 469/2026/1 |
