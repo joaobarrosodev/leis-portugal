@@ -48,13 +48,17 @@ b) Acompanhar as medidas de informação, comunicação e de promoção de uma m
 
 c) Acompanhar os progressos na implementação do PRR, designadamente através da produção de relatórios, podendo para o efeito reunir com beneficiários diretos, intermediários ou finais, e propor recomendações de melhoria dos mecanismos de implementação e execução;
 
-d) Emitir parecer sobre os relatórios semestrais ou anuais de monitorização apresentados pela estrutura de missão ‘Recuperar Portugal’ no prazo máximo de 30 dias consecutivos a contar da data da sua receção, podendo efetuar recomendações;
+d) Emitir parecer sobre os relatórios semestrais e anuais de monitorização e sobre o relatório final do PRR, apresentados pela estrutura de missão «Recuperar Portugal», no prazo máximo de 30 dias consecutivos a contar da data da sua receção, podendo efetuar recomendações;
 
-e) Analisar os relatórios de avaliação de resultados e de impacto do PRR.
+e) [Revogada.]
 
 6 - O presidente da CNA pode convidar a participar nas reuniões, sempre que tal se justifique, especialistas ou personalidades de reconhecido mérito, em função das matérias agendadas na qualidade de observadores, sempre que tal se justifique.
 
 7 - O apoio logístico e administrativo decorrente do funcionamento da CNA é assegurado pela estrutura de missão «Recuperar Portugal».
+
+8 - A CNA extingue-se com a emissão do parecer sobre o relatório final do PRR a que se refere a alínea d) do n.º 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 206-A/2026 - Diário da República n.º 210/2026, Suplemento, Série I de 2026-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-a-2026-1188732999), em vigor a partir de 2026-10-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2024 - Diário da República n.º 174/2024, Série I de 2024-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2024-887175450), em vigor a partir de 2024-09-10
 

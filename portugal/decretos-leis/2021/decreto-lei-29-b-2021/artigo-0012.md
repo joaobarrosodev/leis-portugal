@@ -14,6 +14,10 @@
 
 7 - A estrutura de missão «Recuperar Portugal» disponibiliza aos beneficiários intermediários no Sistema de Informação do PRR os dados transmitidos por outras entidades coordenadoras e gestoras de fundos europeus, permitindo o cruzamento e análise de dados, tendo em vista mitigar o risco de duplo financiamento nas operações que se encontrem em fase de decisão de aprovação ou de execução.
 
+8 - A Agência, I. P., mantém a sua intervenção nas análises sistemáticas enquanto forem necessários os controlos ex post relativos ao risco de duplo financiamento previstos no n.º 7 do artigo 7.º, sem prejuízo das competências da Inspeção-Geral de Finanças, enquanto Autoridade de Auditoria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 206-A/2026 - Diário da República n.º 210/2026, Suplemento, Série I de 2026-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-a-2026-1188732999), em vigor a partir de 2026-10-30.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2024 - Diário da República n.º 174/2024, Série I de 2024-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2024-887175450), em vigor a partir de 2024-09-10.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2023-216055961), em vigor a partir de 2023-07-25.

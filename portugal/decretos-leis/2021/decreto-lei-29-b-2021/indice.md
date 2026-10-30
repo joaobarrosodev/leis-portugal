@@ -28,6 +28,8 @@
 
 [Artigo 12.º — Duplo financiamento](artigo-0012.md)
 
+[Artigo 12.º-A — Encerramento do PRR, controlos ex post e conservação de dados](artigo-0012-a.md)
+
 [Artigo 13.º — Regiões Autónomas](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)

@@ -6,19 +6,21 @@
 
 a) Coordenar a execução das reformas e investimentos do PRR, assegurando a prossecução dos seus objetivos estratégicos e promovendo a monitorização e a concretização dos objetivos operacionais através de marcos e de metas;
 
-b) Assegurar, em articulação com a Agência, I. P., e com o GPEARI, a interação e os contactos com a Comissão Europeia durante o período de execução do PRR;
+b) Assegurar, em articulação com a Agência, I. P., e com o GPEARI, a interação e os contactos com a Comissão Europeia durante a execução e o encerramento do PRR;
 
 c) Fornecer apoio técnico às equipas das áreas governativas responsáveis e entidades executoras das reformas e investimentos do PRR, disponibilizando orientações técnicas que assegurem a sua execução mais eficaz e eficiente;
 
 d) Preparar e submeter à Comissão Europeia, nos termos do Regulamento (UE) 2021/241, os pedidos de desembolso dos financiamentos do PRR semestrais, recolhendo, junto das entidades competentes, as informações necessárias;
 
-e) Elaborar os relatórios anuais e semestrais, bem como os outros documentos e informações necessárias para dar cumprimento às obrigações de reporte à Comissão Europeia fixadas no Regulamento (UE) 2021/241, e responder às solicitações da Comissão Interministerial, da CNA e da CAC;
+e) Elaborar os relatórios semestrais e anuais e o relatório final do PRR, bem como os documentos e informações necessários ao cumprimento das obrigações de reporte previstas no Regulamento (UE) 2021/241, do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, e nos demais instrumentos jurídicos aplicáveis, tendo em conta a Comunicação da Comissão C (2026) 2647 final, de 30 de abril de 2026, e responder às solicitações da Comissão Interministerial, da CNA e da CAC;
 
 f) Implementar um sistema de gestão e controlo interno, suportado em modelos adequados de monitorização e informação, que previna, detete e reporte situações de irregularidades assegurando a prevenção da duplicação de ajudas, de risco de conflito de interesses, de corrupção e de fraude, e que permita a adoção, sempre que necessário, das medidas corretivas oportunas e adequadas;
 
 g) Adotar medidas antifraude eficazes e proporcionadas, tendo em conta os riscos identificados;
 
-h) Promover a avaliação dos resultados do PRR, articulando com a Agência, I. P., o GPEARI e o Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública, no âmbito das respetivas competências.
+h) Promover a avaliação dos resultados do PRR, articulando com a Agência, I. P., o GPEARI e o Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública, no âmbito das respetivas competências;
+
+i) Coordenar a fase de encerramento do PRR, nos termos das orientações estabelecidas pela Comissão Europeia, e assegurar o cumprimento das obrigações previstas no artigo 12.º-A.
 
 3 - A remuneração dos técnicos superiores da estrutura de missão «Recuperar Portugal» pode ser fixada até ao nível 70 da tabela remuneratória única dos trabalhadores que exercem funções públicas, consoante a experiência e conhecimento dos respetivos elementos, nos termos fixados na resolução do Conselho de Ministros referida no n.º 1.
 
@@ -26,7 +28,7 @@ h) Promover a avaliação dos resultados do PRR, articulando com a Agência, I. 
 
 5 - O disposto nos n.ºs 3 e 4 é aplicável, com as necessárias adaptações, aos trabalhadores inseridos nas carreiras de assistente técnico e de assistente operacional contratados para exercer funções na estrutura de missão «Recuperar Portugal».
 
-6 - Quando os trabalhadores que exercem funções nos programas operacionais sejam recrutados para o exercício de funções na estrutura de missão «Recuperar Portugal», mantêm o direito ao suplemento remuneratório, nos termos em que o venham auferindo, ao abrigo do disposto nos n.ºs 3 a 7 do artigo 9.º do Decreto-Lei n.º 34/2018, de 15 de maio, na sua redação atual.
+6 - Quando os trabalhadores que exercem funções nos programas operacionais sejam recrutados para o exercício de funções na estrutura de missão 'Recuperar Portugal', mantêm o direito ao suplemento remuneratório, nos termos em que o venham auferindo, ao abrigo do disposto nos n.ºs 3 a 7 do artigo 9.º do Decreto-Lei n.º 34/2018, de 15 de maio, na sua redação atual.
 
 7 - Para as funções de apoio aos trabalhos da CNA pode ser designado, por despacho do membro do Governo responsável pela área do planeamento e nos termos previstos na resolução do Conselho de Ministros referida no n.º 1, um técnico superior da estrutura de missão «Recuperar Portugal» com equiparação para efeitos remuneratórios a dirigente superior de 2.º grau.
 
@@ -39,6 +41,10 @@ b) «Rede de articulação funcional - Investimentos PRR», que integra os dirig
 9 - Em função da matéria, as redes de articulação funcional referidas no número anterior podem integrar outras entidades ou peritos, na qualidade de observadores, a convite do seu coordenador, sendo as suas regras de funcionamento definidas por regulamento interno.
 
 10 - Aos membros das redes de articulação funcional referidas no n.º 8 e aos representantes de entidades ou peritos referidos no número anterior não é devida qualquer remuneração.
+
+11 - A resolução do Conselho de Ministros referida no n.º 1 define a organização e a duração do mandato da estrutura de missão «Recuperar Portugal», bem como as regras aplicáveis à transição para a fase de encerramento do PRR.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 206-A/2026 - Diário da República n.º 210/2026, Suplemento, Série I de 2026-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-a-2026-1188732999), em vigor a partir de 2026-10-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2024 - Diário da República n.º 174/2024, Série I de 2024-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2024-887175450), em vigor a partir de 2024-09-10.
 
