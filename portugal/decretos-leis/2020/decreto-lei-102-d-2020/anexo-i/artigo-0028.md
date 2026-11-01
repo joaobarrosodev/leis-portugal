@@ -18,8 +18,10 @@ b) Elementos que justifiquem a taxa de incorporação de material reciclado nos 
 
 7 - Os materiais reciclados referidos no n.º 5 devem ser certificados pelas entidades competentes, nacionais ou europeias, de acordo com a legislação em vigor, podendo ser apresentada em alternativa documentação comprovativa, que ateste de forma fundamentada a incorporação de reciclados.
 
-8 - Para efeitos do disposto no n.º 5 são igualmente considerados os resíduos valorizados em obra.
+8 - Para efeitos do disposto no n.º 5 são considerados os resíduos valorizados em obra, aos quais não é aplicável o disposto no número anterior.
 
 9 - Caso não seja possível a utilização de matérias prevista no n.º 5, o Plano de Prevenção e Gestão de RCD (PPGRCD) deve referir expressamente esta impossibilidade acompanhada da respetiva justificação técnica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

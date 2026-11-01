@@ -1,6 +1,6 @@
 ###### Artigo 32.º — Acordos voluntários para a promoção da recolha e valorização dos resíduos
 
-1 - A ANR pode celebrar acordos voluntários com produtores ou detentores de resíduos, produtores de produtos, associações, entidades da economia social ou outras entidades que contribuam para a implementação da política de resíduos e transição para uma economia circular.
+1 - A ANR pode celebrar, em estrito respeito pelas regras da concorrência, acordos voluntários com produtores ou detentores de resíduos, produtores de produtos, associações, entidades da economia social ou outras entidades que contribuam para a implementação da política de resíduos e transição para uma economia circular.
 
 2 - A manifestação de interesse na formalização de acordo voluntário junto da ANR, deve incluir os seguintes elementos necessários à caracterização do fluxo e subsequente tomada de decisão:
 
@@ -21,3 +21,5 @@ e) A metodologia de monitorização do sistema de gestão a adotar.
 5 - O acordo voluntário estabelece os objetivos a alcançar e os termos da sua implementação e resolução, nomeadamente no que se refere às regras aplicáveis à gestão dos resíduos abrangidos.
 
 6 - O disposto no n.º 1 não se verifica sempre que exista legislação específica que assegure a gestão do fluxo em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.

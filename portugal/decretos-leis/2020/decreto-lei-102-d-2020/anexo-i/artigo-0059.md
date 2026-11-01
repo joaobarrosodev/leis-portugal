@@ -20,13 +20,21 @@ a) Operações de valorização de resíduos;
 
 b) Operações de eliminação de resíduos não perigosos efetuadas pelo seu produtor no local de produção.
 
-7 - Consideram-se isentas de licenciamento, nos termos do presente capítulo, as atividades de criação artística (CAE 90030) bem como as atividades artesanais que envolvam resíduos não perigosos.
+7 - Consideram-se isentas de licenciamento, nos termos do presente capítulo:
 
-8 - São ainda isentas de licenciamento as atividades de tratamento de resíduos realizadas a título experimental, quando efetuadas por instituições do Sistema Científico e Tecnológico Nacional, referidas no artigo 3.º do Decreto-Lei n.º 57/2016, de 29 de agosto, por um período máximo de um ano.
+a) As atividades de criação artística bem como as atividades artesanais que envolvam resíduos não perigosos a definir pela ANR em Nota Técnica a publicar no seu sítio na Internet;
+
+b) A valorização energética de resíduos em instalações com potência térmica nominal inferior a 1 MW, não abrangidas pelo disposto no capítulo iv do Decreto-Lei n.º 127/2013, de 30 de agosto, e que estejam excluídas do âmbito de aplicação do Decreto-Lei n.º 39/2018, de 11 de junho.
+
+8 - São, ainda, isentas de licenciamento as atividades de tratamento de resíduos realizadas a título experimental, quando acompanhadas por instituições do Sistema Científico e Tecnológico Nacional, referidas no artigo 14.º do Decreto-Lei n.º 63/2019, de 16 de maio, por um período máximo de um ano.
 
 9 - As atividades de tratamento de resíduos referidas no número anterior são sujeitas a comunicação de informação nos termos a definir no sítio da ANR na Internet.
 
 10 - A isenção de licenciamento não é aplicável, caso a ANR ou ARR considerem que a operação em causa tem consequências negativas no ambiente ou na saúde, ou que carece de validação por outras entidades com competência na matéria.
+
+11 - As atividades de tratamento de resíduos isentas de licenciamento, no âmbito dos n.os 6 e 7, são sujeitas a dever de informação pelo operador de tratamento de resíduos, a definir no sítio na Internet da ANR.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 

@@ -56,9 +56,15 @@ c) 15 p.p., se tiver sido incorporado mais de 60/prct. de resíduos de origem na
 
 18 - Por despacho do membro do Governo responsável pela área do ambiente, sob proposta da ANR, pode ser concedida uma isenção anual ao pagamento da TGR, nos casos em que os resíduos são submetidos à operação de valorização energética classificada com o código R 1 na indústria.
 
-19 - Caso o município demonstre o cumprimento dos objetivos assumidos no plano municipal aprovado pela ANR, o valor da TGR cobrado corresponde aos valores definidos nos n.os 4 e 5 do artigo 110.º para o ano anterior.
+19 - O cumprimento dos objetivos do plano municipal aprovado pela ANR determina a aplicação de uma redução ao valor da TGR a cobrar aos municípios, nos seguintes termos:
+
+a) Quando o município demonstre o cumprimento integral dos objetivos, não há lugar à atualização anual definida pelo despacho previsto no n.º 5 do artigo 110.º, sendo cobrado o valor da TGR definido para o ano anterior;
+
+b) Quando o município demonstre o cumprimento entre 75 % e 100 % dos objetivos, a atualização anual definida pelo despacho previsto no n.º 5 do artigo 110.º é reduzida em 25 %.
 
 20 - O montante da TGR referente às quantidades de biorresíduos recolhidas seletivamente pelos municípios que sejam encaminhados para operações sujeitas a TGR não pode ser repercutido pelos sistemas de gestão de resíduos urbanos municipais ou multimunicipais aos municípios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 

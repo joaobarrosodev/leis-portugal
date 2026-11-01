@@ -2,7 +2,7 @@
 
 1 - A CAGER constitui uma entidade de consulta técnica, funcionando junto da ANR, à qual compete, nomeadamente:
 
-a) Preparar decisões ou dar parecer, quando solicitada, sobre todas as questões relacionadas com a gestão de resíduos;
+a) Preparar o apoio à decisão da ANR ou emitir parecer, quando solicitada, sobre as matérias relacionadas com a gestão de resíduos;
 
 b) Acompanhar a execução e a revisão dos planos de gestão de resíduos;
 
@@ -12,12 +12,14 @@ d) Acompanhar o funcionamento do mercado de resíduos e auxiliar a ANR a disponi
 
 e) Auxiliar a ANR na disponibilização de informação técnica fiável relacionada com produtos fabricados com materiais reciclados através de uma base de dados online;
 
-f) Assegurar a definição, regulamentação e supervisão dos mecanismos de alocação e compensação entre as entidades gestoras dos fluxos específicos de resíduos, nos termos previstos no regime unificado de fluxos específicos de resíduos, aprovado pelo Decreto-Lei n.º 152-D/2017, de 11 de dezembro, na sua redação atual.
+f) [Revogada.]
 
 2 - Podem ser constituídos, no âmbito da CAGER, grupos de trabalho e comissões de acompanhamento de gestão em função dos tipos de resíduos e das operações de gestão de resíduos.
 
 3 - A participação na CAGER não é remunerada.
 
 4 - A estrutura, composição e funcionamento da CAGER são fixados em portaria dos membros do Governo responsáveis pelas áreas da economia e do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

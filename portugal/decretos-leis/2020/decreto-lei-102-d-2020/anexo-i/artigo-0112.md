@@ -4,43 +4,11 @@
 
 2 - As entidades responsáveis por sistemas integrados de gestão de fluxos específicos de resíduos asseguram a repercussão da TGR nas prestações financeiras cobradas aos produtores dos produtos aderentes.
 
-3 - A TGR referida neste artigo é liquidada anualmente e é determinada pela soma de um valor mínimo e sujeita a um fator de aumento progressivo de acordo com a seguinte fórmula:
+3 - [Revogado.]
 
-TGR = VM + a x TGR EG x (delta)
+4 - A TGR referida no presente artigo é liquidada anualmente a partir do exercício referente ao ano de 2025, de acordo com a seguinte fórmula de cálculo:
 
-em que:
-
-«TGR» corresponde ao valor de TGR a pagar pela entidade;
-
-«VM» corresponde:
-
-a) No caso dos sistemas integrados, ao seguinte valor mínimo a pagar de acordo com os rendimentos provenientes das vendas e serviços prestados obtidos pelas entidades gestoras resultantes da sua atividade:
-
-i) (euro) 25 000 para rendimentos superiores a (euro) 15 000 000;
-
-ii) (euro) 15 000 para rendimentos entre (euro) 500 000 e (euro) 15 000 000;
-
-iii) (euro) 8000 para rendimentos inferiores a (euro) 500 000;
-
-b) No caso dos sistemas individuais, a (euro) 1000;
-
-«a» corresponde ao fator de aumento progressivo, nos seguintes termos:
-
-a) 1 para primeiro ano de vigência da licença;
-
-b) 1,2 para o segundo ano de vigência da licença;
-
-c) 1,4 para o terceiro e quarto ano de vigência da licença;
-
-d) 1,6 para o quinto ano e seguintes de vigência da licença, se aplicável);
-
-«TGR EG» corresponde a 30 % do valor base da TGR definido no n.º 4 do artigo 110.º por cada tonelada de resíduo que represente um desvio às metas definidas nas licenças das entidades responsáveis por sistemas integrados ou individuais de gestão de fluxos específicos de resíduos;
-
-«(delta)» corresponde ao desvio em relação ao cumprimento da meta (t).
-
-4 - A partir do exercício referente ao ano de 2025, a fórmula de cálculo da TGR prevista no número anterior é a seguinte:
-
-TGR = TGR EG × (delta)
+TGR = TGR EG × δ
 
 em que:
 
@@ -48,10 +16,14 @@ em que:
 
 ‘TGR EG’ corresponde ao custo médio incorrido, em cada fluxo específico, pelas entidades responsáveis por sistemas integrados ou individuais, no ano da liquidação, por recolher ou recolher e tratar cada tonelada de resíduo;
 
-‘(delta)’ corresponde ao desvio em relação ao cumprimento da meta (t).
+‘δ’ corresponde ao desvio em relação ao cumprimento da meta (t).
 
 5 - A repercussão junto dos produtores do produto da TGR relativa ao desvio das metas estabelecidas na licença ou na autorização tem de explicitar a sua natureza.
 
 6 - Uma entidade gestora não pode ser penalizada por apresentar um desempenho de recolha superior a 100 %, devendo as metas que incidem nestas quantidades ser calculadas com o limite estabelecido.
+
+7 - Para efeitos do cumprimento do n.º 4, os custos médios incorridos e a respetiva metodologia de cálculo são fixados por portaria do membro do Governo responsável pela área do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

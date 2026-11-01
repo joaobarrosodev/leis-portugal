@@ -14,7 +14,7 @@ d) Informação relativa à incorporação de materiais reciclados ou de produto
 
 e) A referência aos métodos de acondicionamento e triagem de RCD na obra ou em local afeto à mesma, devendo, caso a triagem não esteja prevista, ser apresentada fundamentação da sua impossibilidade;
 
-f) A estimativa da quantidade dos RCD a produzir, da fração a reciclar ou a sujeitar a outras formas de valorização, na própria obra ou noutros destinos, e a sua identificação, bem como da quantidade a eliminar, com identificação do respetivo código LER, bem como, em caso de contaminação do solo, informação relativa à gestão dos solos contaminados.
+f) Com base na auditoria de pré-demolição, a estimativa da quantidade dos RCD a produzir, da fração a reciclar ou a sujeitar a outras formas de valorização, na própria obra ou noutros destinos, a sua identificação e a quantidade a eliminar, com o respetivo código LER, bem como, em caso de contaminação do solo, a informação relativa à gestão dos solos contaminados.
 
 3 - Compete ao dono da obra a elaboração do PPGRCD, salvo quando o contrato ou as peças do procedimento pré-contratual estabeleçam a responsabilidade do empreiteiro pela sua elaboração, ainda que sujeita a aprovação do dono da obra.
 
@@ -28,12 +28,16 @@ c) A aplicação em obra de uma metodologia de triagem de RCD ou, nos casos em q
 
 d) A manutenção dos RCD em obra pelo mínimo tempo possível, de acordo com o princípio da proteção da saúde humana e do ambiente.
 
-5 - O PPGRCD pode ser alterado pelo dono da obra na fase de execução, sob proposta do produtor de RCD, ou, no caso de empreitadas de conceção ou construção, pelo adjudicatário, com a autorização do dono da obra, desde que a alteração seja devidamente fundamentada.
+5 - O PPGRCD pode ser alterado pelo dono da obra na fase de execução, sob proposta do empreiteiro, ou, no caso de empreitadas de conceção ou construção, pelo adjudicatário, com a autorização do dono da obra, desde que a alteração seja devidamente fundamentada.
 
 6 - O PPGRCD deve estar disponível no local da obra para efeitos de fiscalização pelas entidades competentes e ser do conhecimento de todos os intervenientes na execução da obra.
 
 7 - A ANR disponibiliza no seu sítio na Internet um modelo de plano de prevenção e gestão de RCD que pode ser adaptado à tipologia de obra.
 
 8 - A correta execução do PPGRCD condiciona os atos administrativos associados à receção da obra nos termos previstos no CCP.
+
+9 - O PPGRCD, deve ser assinado pelo autor, com a identificação das responsabilidades associadas, em observância das orientações e das boas práticas definidas pela ANR.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

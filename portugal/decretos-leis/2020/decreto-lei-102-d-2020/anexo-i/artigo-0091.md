@@ -12,7 +12,7 @@ d) A substância ou objeto cumprir os requisitos relevantes como produto em mat�
 
 2 - Na ausência de critérios definidos pela União Europeia, para efeitos da aplicação do disposto no número anterior, a ANR pode definir, para substâncias ou objetos específicos, após consulta prévia dos operadores económicos, critérios pormenorizados que garantam o cumprimento das condições a verificar para que estes sejam considerados subprodutos e notifica a Comissão dos referidos critérios em conformidade com a Diretiva (UE) 2015/1535, do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, nos casos em que essa Diretiva assim o exija.
 
-3 - A verificação do cumprimento dos critérios referidos no presente artigo é assegurada pelos laboratórios colaborativos, reconhecidos pela Fundação para a Ciência e Tecnologia, I. P. (FCT, I. P.), ou centros tecnológicos que atuem no âmbito do processo produtivo da substância ou objeto em causa.
+3 - A verificação do cumprimento dos critérios referidos no presente artigo é assegurada pelos laboratórios colaborativos, reconhecidos pela Agência para a Investigação e Inovação, E. P. E. (AI2, E. P. E.) ou centros de tecnologia e inovação que atuem no âmbito do processo produtivo da substância ou objeto em causa.
 
 4 - Caso estejam reunidas as condições previstas nos números anteriores, o produtor da substância ou objeto, individualmente ou através de associação representativa do setor, declara no SIRER a qualificação da mesma como subproduto, juntando os documentos comprovativos do cumprimento das referidas condições.
 
@@ -28,11 +28,13 @@ d) A substância ou objeto cumprir os requisitos relevantes como produto em mat�
 
 10 - A ANR publicita no seu sítio na Internet os critérios referidos no n.º 2, bem como o registo atualizado de subprodutos.
 
-11 - Pode ser autorizada pela ANR, mediante requerimento das entidades interessadas, a constituição de espaços de experimentação e de inovação para testar a utilização de subprodutos previamente à aplicação do procedimento de qualificação de substâncias ou objetos como subprodutos, desde que constituída com os laboratórios colaborativos reconhecidos pela FCT, I. P., ou centros tecnológicos que atuem no âmbito do processo produtivo do subproduto.
+11 - Pode ser autorizada pela ANR, mediante requerimento das entidades interessadas, a constituição de espaços de experimentação e de inovação para testar a utilização de subprodutos previamente à aplicação do procedimento de qualificação de substâncias ou objetos como subprodutos, desde que constituída com os laboratórios colaborativos reconhecidos pela AI2, E. P. E., ou centros de tecnologia e inovação que atuem no âmbito do processo produtivo do subproduto.
 
 12 - O requerimento referido no número anterior é apreciado pela ANR, no prazo de 45 dias.
 
 13 - Os subprodutos qualificados como tal segundo critérios nacionais provenientes de outros países da União Europeia podem ser qualificados como subprodutos em Portugal desde que cumpram os mesmos critérios estabelecidos a nível nacional e desde que o mesmo subproduto classificado como tal a nível nacional possa ser considerado subproduto nesses países.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 

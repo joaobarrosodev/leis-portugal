@@ -10,13 +10,13 @@ c) «Armazenagem preliminar», a deposição controlada de resíduos em instala�
 
 d) «Biorresíduos», os resíduos biodegradáveis de jardins e parques, os resíduos alimentares e de cozinha das habitações, dos escritórios, dos restaurantes, dos grossistas, das cantinas, das unidades de catering e retalho e os resíduos similares das unidades de transformação de alimentos;
 
-e) «Centro de recolha de resíduos», o local onde os resíduos são depositados e onde se procede à armazenagem e/ou triagem preliminares desses resíduos para posterior encaminhamento para tratamento;
+e) «Centro de recolha de resíduos», o local onde os resíduos são depositados e onde se procede exclusivamente à armazenagem e/ou triagem preliminares desses resíduos para posterior encaminhamento para tratamento;
 
 f) «Comerciante de resíduos», qualquer pessoa singular ou coletiva que intervenha a título principal na compra e subsequente venda de resíduos, mesmo que não tome a posse física dos resíduos;
 
 g) «Corretor de resíduos», qualquer pessoa singular ou coletiva que organize a valorização ou eliminação de resíduos por conta de outrem, mesmo que não tome a posse física dos resíduos;
 
-h) «Demolição seletiva», a sequenciação das atividades de demolição para permitir a separação e a seleção dos materiais de construção;
+h) «Demolição e/ou desconstrução seletiva», a sequenciação das atividades de desconstrução para permitir a separação e a seleção dos resíduos de construção e demolição (RCD) por materiais de construção;
 
 i) «Detentor», o produtor de resíduos ou a pessoa singular ou coletiva que tenha resíduos, pelo menos, na sua simples detenção, nos termos do artigo 1253.º do Código Civil, aprovado em anexo ao Decreto-Lei n.º 47344/66, de 25 de novembro, na sua redação atual;
 
@@ -38,7 +38,7 @@ q) «Passivo ambiental», a situação de degradação ambiental resultante da l
 
 r) «Plano», o estudo integrado dos elementos que regulam as ações de intervenção, identificando os objetivos a alcançar, as atividades a realizar, as competências e atribuições dos agentes envolvidos e os meios necessários à concretização das ações previstas;
 
-s) «Ponto de recolha», o local onde se procede à receção e à armazenagem preliminar de resíduos como parte do processo de recolha;
+s) «Ponto de recolha», o local onde se procede exclusivamente à receção e à armazenagem preliminar de resíduos como parte do processo de recolha;
 
 t) «Preparação para reutilização», as operações de valorização que consistem no controlo, limpeza ou reparação, mediante as quais os produtos ou os componentes de produtos que se tenham tornado resíduos são preparados para serem reutilizados, sem qualquer outro tipo de pré-processamento;
 
@@ -94,7 +94,7 @@ ll) «Responsável técnico ambiental», o técnico designado pelo operador, com
 
 mm) «Reutilização», qualquer operação mediante a qual produtos ou componentes que não sejam resíduos são utilizados novamente para o mesmo fim para que foram concebidos;
 
-nn) «Transferência», o transporte de resíduos com vista à valorização ou à eliminação que se efetue ou esteja previsto:
+nn) «Transferência», um transporte de resíduos destinados a valorização ou eliminação na aceção do n.º 25 do artigo 3.º do Regulamento MTR:
 
 i) Entre dois países;
 
@@ -147,6 +147,8 @@ h) Resíduos da indústria;
 i) Resíduos do comércio grossista; e
 
 j) Resíduos de outras atividades não previstos na subalínea ii) da alínea ee) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2025 - Diário da República n.º 98/2025, Série I de 2025-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2025-918999081), em vigor a partir de 2025-05-23
 

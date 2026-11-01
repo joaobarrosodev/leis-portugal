@@ -16,8 +16,14 @@
 
 8 - As normas para a correta remoção dos materiais contendo amianto e para o acondicionamento dos RCD resultantes dessa remoção, para o seu transporte e gestão, são aprovadas por portaria dos membros do governo responsáveis pelas áreas do ambiente, da saúde, do trabalho e dos transportes.
 
-9 - Os produtores e os operadores de gestão de RCD devem cumprir as disposições legais aplicáveis aos fluxos específicos de resíduos contidos nos RCD, designadamente os relativos aos resíduos de embalagens, de equipamentos elétricos e eletrónicos, óleos usados e pneus usados, bem como a legislação aplicável a resíduos contendo PCB, tal como definidos na alínea a) do artigo 2.º do Decreto-Lei n.º 277/99, de 23 de julho, na sua redação atual.
+9 - A recolha e gestão de RCD contendo amianto, provenientes de obras particulares isentas de licenciamento e não sujeitas a comunicação prévia, nos termos do Regime Jurídico da Urbanização e Edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, (RJUE), podem ser asseguradas pelo sistema municipal responsável pela recolha dos resíduos urbanos, nos termos da portaria referida no número anterior, mediante a definição de uma tarifa específica aplicável a esse serviço.
 
-10 - No caso de demolição ou renovação de edifícios ou infraestruturas de obras públicas, os produtores de RCD promovem uma auditoria de pré-demolição.
+10 - Os produtores e os operadores de gestão de RCD devem cumprir as disposições legais aplicáveis aos fluxos específicos de resíduos contidos nos RCD, designadamente os relativos aos resíduos de embalagens, de equipamentos elétricos e eletrónicos, óleos usados e pneus usados, bem como a legislação aplicável a resíduos contendo PCB, tal como definidos na alínea a) do artigo 2.º do Decreto-Lei n.º 277/99, de 23 de julho, na sua redação atual.
+
+11 - No caso de demolição ou renovação de edifícios ou infraestruturas de obras públicas, os produtores de RCD promovem uma auditoria de pré-demolição.
+
+12 - A auditoria referida no número anterior é realizada nos termos e condições estabelecidos em Nota Técnica aprovada pela ANR, de acordo com requisitos técnicos, ambientais, de saúde humana e de segurança.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

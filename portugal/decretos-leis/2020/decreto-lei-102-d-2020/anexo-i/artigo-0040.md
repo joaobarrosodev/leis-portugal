@@ -1,17 +1,19 @@
-###### Artigo 40.º — Procedimento para as transferências de resíduos com origem em território nacional
+###### Artigo 40.º — Procedimento para as transferências de resíduos envolvendo Portugal
 
-1 - Sem prejuízo do disposto no Regulamento MTR, para efeitos de instrução do procedimento de notificação de transferência de resíduos com origem em território nacional, o notificador submete à ANR os documentos e informações constantes dos anexos i-A, i-B e ii do mesmo Regulamento.
+1 - As informações e documentos referidos no n.º 1 do artigo 27.º do Regulamento MTR são apresentados e trocados por meios eletrónicos, através da plataforma do sistema central, prevista no n.º 3 do mesmo artigo.
 
-2 - O notificador deve indicar, no campo 1 do anexo i-A e 3 do anexo i-B referidos no número anterior o seu número de registo no SIRER, nos termos do disposto no presente regime.
+2 - O acesso ao sistema central da Comissão Europeia referido no artigo 27.º do Regulamento MTR, por parte dos operadores portugueses e da própria autoridade competente, é efetuado através da interface gráfica de utilizador (IGU).
 
-3 - O cumprimento das obrigações de reporte do notificador, destinatário e instalação de valorização ou eliminação para com a ANR nos termos do disposto nos artigos 15.º e 16.º do Regulamento MTR, designadamente de informação prévia com até três dias de antecedência do início efetivo da transferência de resíduos, de confirmação da sua receção, e de confirmação da eliminação ou valorização intermédia e/ou final, é efetuado através do SIRER.
+3 - A ANR, enquanto autoridade competente, pode a qualquer momento alterar o modo de acesso ao sistema central da Comissão Europeia, identificado no n.º 2.
 
-4 - Para efeitos das transferências abrangidas pelos n.os 2 e 4 do artigo 3.º do Regulamento MTR, sujeitas aos requisitos processuais do artigo 18.º do mesmo, os resíduos são acompanhados do documento constante do anexo vii do Regulamento MTR, devidamente preenchido e previamente submetido através do SIRER.
+4 - Na instrução do procedimento de notificação de transferência de resíduos com origem, destino ou trânsito pelo território nacional o notificador apresenta os documentos e informações constantes no Regulamento MTR, bem como outros solicitados pela ANR, enquanto autoridade competente.
 
-5 - No caso das transferências abrangidas pelo número anterior, deve ser ainda previamente submetida através do SIRER cópia do contrato referido no n.º 2 do artigo 18.º do Regulamento MTR.
+5 - No caso de transferências com origem em Portugal, o notificador e a pessoa que trata da transferência, conforme definido nos n.os 6 e 7 do artigo 3.º do Regulamento MTR, devem estar sob jurisdição nacional do país de origem, com domicílio fiscal em Portugal.
 
 6 - (Revogado.)
 
-7 - Na impossibilidade de funcionamento da plataforma eletrónica sobre a qual funciona o SIRER, a ANR disponibiliza meios alternativos que possibilitem as submissões previstas nos números anteriores, cuja utilização tem de ser previamente autorizada pela ANR.
+7 - No caso de transferências com destino a Portugal, o destinatário, conforme definido no n.º 5 do artigo 3.º do Regulamento MTR, deve estar sob jurisdição nacional do país de destino, com domicílio fiscal em Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

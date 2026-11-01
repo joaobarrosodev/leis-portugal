@@ -78,7 +78,7 @@
 
 [Artigo 10.º — Âmbito da gestão dos resíduos urbanos](anexo-i/artigo-0010.md)
 
-[Artigo 11.º — Recolha complementar de resíduos](anexo-i/artigo-0011.md)
+[Artigo 11.º — Recolha, transporte e tratamento complementar de resíduos](anexo-i/artigo-0011.md)
 
 [Artigo 12.º — Responsabilidade alargada do produtor](anexo-i/artigo-0012.md)
 
@@ -158,7 +158,7 @@
 
 [Artigo 39.º — Autoridade competente](anexo-i/artigo-0039.md)
 
-[Artigo 40.º — Procedimento para as transferências de resíduos com origem em território nacional](anexo-i/artigo-0040.md)
+[Artigo 40.º — Procedimento para as transferências de resíduos envolvendo Portugal](anexo-i/artigo-0040.md)
 
 [Artigo 41.º — Procedimento para as transferências de resíduos em trânsito ou com destino a território nacional](anexo-i/artigo-0041.md)
 
@@ -328,7 +328,7 @@
 
 [Artigo 106.º — Tarifas dos serviços públicos de gestão de resíduos urbanos](anexo-i/artigo-0106.md)
 
-[Artigo 107.º — Tarifa de resíduos urbanos cobrada pelos sistemas municipais ou multimunicipais](anexo-i/artigo-0107.md)
+[Artigo 107.º — Tarifa de resíduos urbanos cobrada pelos sistemas municipais](anexo-i/artigo-0107.md)
 
 [Artigo 107.º-A — Tarifa social automatizada nos resíduos urbanos](anexo-i/artigo-0107-a.md)
 

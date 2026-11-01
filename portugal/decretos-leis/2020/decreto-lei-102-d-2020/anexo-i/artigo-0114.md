@@ -1,42 +1,22 @@
 ###### Artigo 114.º — Distribuição do produto da Taxa de Gestão de Resíduos
 
-1 - O produto da TGR abrangida pelo artigo 111.º é afeto nos seguintes termos:
+1 - O produto da TGR abrangida pelo artigo 111.º é afeto à IGAMAOT, GNR, PSP, ARR e ANR, tendo como base o montante da receita atribuído no ano anterior, e atualizado anualmente de acordo com a taxa de variação média anual do índice de preços ao consumidor.
 
-a) 5 % a favor da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT);
+2 - O produto da TGR abrangida pelo artigo 112.º é afeto à IGAMAOT e ANR, tendo como base o montante da receita atribuído no ano anterior, e atualizado anualmente de acordo com a taxa de variação média anual do índice de preços ao consumidor.
 
-b) 3 % a favor da Guarda Nacional Republicana (GNR);
+3 - O montante remanescente da distribuição do produto da TGR prevista nos números anteriores é transferido para o Fundo Ambiental, com o objetivo de apoiar projetos de gestão de resíduos e economia circular, nos termos do artigo seguinte.
 
-c) 2 % a favor da Polícia de Segurança Pública (PSP);
+4 - As receitas provenientes da TGR são consignadas ao financiamento de projetos de gestão de resíduos que visem o cumprimento dos objetivos e metas previstos no presente regime jurídico e demais instrumentos aprovados pela ANR.
 
-d) 30 % a favor da entidade licenciadora da operação de tratamento de resíduos em causa ou, no caso de se tratar de licenciamento de aterros destinados à deposição de resíduos não perigosos, diretamente a favor da ARR territorialmente responsável;
+5 - O membro do Governo responsável pela área do ambiente adota, através de despacho, medidas destinadas a aumentar a transparência e o escrutínio da utilização das receitas da TGR.
 
-e) 30 % a favor dos municípios, nos termos do artigo seguinte;
+6 - A ANR elabora um relatório anual, para o qual, as entidades reportam obrigatoriamente a informação requerida até 31 de março para ser publicado até 30 de junho de cada ano, onde conste a atribuição desagregada, por ações, objetivos e destinatários, das receitas geradas pela TGR e dos projetos de gestão de resíduos aprovados no âmbito do artigo seguinte.
 
-f) 30 % a favor da ANR.
+7 - A soma do produto afeto à IGAMAOT, GNR, PSP, ARR e ANR nos termos dos n.os 1 e 2 não pode, em cada exercício, exceder 40 % da receita total anual da TGR, sendo os montantes a atribuir ajustados proporcionalmente sempre que necessário, de modo a assegurar que o montante a transferir ao Fundo Ambiental, nos termos do n.º 3 e do artigo seguinte, corresponda a, pelo menos, 60 % daquela receita.
 
-2 - O produto da TGR abrangida pelo artigo 112.º é afeto nos seguintes termos:
+> Nota: [Artigo 7.º, Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402) O disposto nos n.os 1 a 6 do presente artigo 114.º, produz efeitos a 1 de janeiro de 2026. O disposto no n.º 7 do presente artigo.º do RGGR, produz efeitos a 1 de janeiro de 2027
 
-a) 5 % a favor da IGAMAOT;
-
-b) 35 % a favor do Fundo Ambiental;
-
-c) O remanescente a favor da ANR.
-
-3 - Com exceção das referidas na alínea e) do n.º 1 e na alínea b) do número anterior, as receitas anuais provenientes da TGR referida no artigo 111.º ficam, ao abrigo da alínea f) do n.º 2 do artigo 16.º da Lei n.º 151/2015, de 11 de setembro, na sua redação atual, consignadas:
-
-a) Ao Fundo Ambiental, em 35 % do valor global arrecadado pela ANR; e
-
-b) Às despesas com o financiamento de atividades da ANR, da IGAMAOT, da GNR e da PSP ou das entidades licenciadoras das instalações, conforme aplicável, que contribuam para o cumprimento desses objetivos.
-
-c) Às despesas com o financiamento de iniciativas dos municípios que visem o aumento da eficiência do setor dos resíduos, a criação e manutenção de novos fluxos de resíduos - como é o caso dos biorresíduos -, ou a implementação de modelos de recolha seletiva mais eficientes.
-
-4 - (Revogado.)
-
-5 - As receitas previstas na alínea a) do n.º 3, afetas ao Fundo Ambiental, que, por motivo não diretamente imputável aos municípios, designadamente por falta de apresentação de candidaturas, não sejam distribuídas no âmbito de avisos por parte do Fundo Ambiental, revertem, anualmente, a favor dos municípios, devendo os mesmos repercutir integralmente essa diferença na redução das tarifas e prestações financeiras cobradas.
-
-6 - É devolvido aos municípios, para aplicação em projetos que promovam o aumento da recolha seletiva e tratamento na origem de biorresíduos, o montante resultante da diferença de aumento da TGR, através do Fundo Ambiental.
-
-7 - O Governo adota medidas que permitam aumentar a transparência e o escrutínio da utilização das receitas da TGR, nomeadamente através da publicação obrigatória, até 30 de junho de cada ano, de um relatório anual onde conste a atribuição desagregada, por ações, objetivos e destinatários, das receitas geradas pela TGR.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 

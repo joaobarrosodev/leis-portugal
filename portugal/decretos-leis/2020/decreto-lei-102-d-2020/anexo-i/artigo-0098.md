@@ -12,7 +12,7 @@ iii) As pessoas singulares ou coletivas responsáveis por estabelecimentos que p
 
 b) Os produtores de subprodutos, de produtos ou materiais resultantes da aplicação de mecanismos de desclassificação de resíduos, bem como intervenientes em operações de preparação para reutilização;
 
-c) As pessoas singulares ou coletivas que procedam à recolha de resíduos perigosos a título profissional;
+c) As pessoas singulares ou coletivas que procedam à recolha de resíduos;
 
 d) Os operadores que efetuam tratamento de resíduos, mesmo que isentos de licenciamento;
 
@@ -20,7 +20,7 @@ e) As entidades responsáveis pelos sistemas municipais e multimunicipais de ges
 
 f) As pessoas singulares ou coletivas que estabeleçam acordos voluntários com a ANR, de acordo com as especificações desses acordos;
 
-g) As entidades que têm obrigação de reporte de movimentos transfronteiriços de resíduos no âmbito dos artigos 40.º e 41.º;
+g) [Revogada.]
 
 h) As entidades responsáveis por sistemas de gestão integrados e individuais, bem como os operadores económicos que se corresponsabilizem pela gestão de fluxos específicos de resíduos, nos termos da legislação relativa a fluxos específicos de resíduos, abrangidos ou não pela responsabilidade alargada do produtor;
 
@@ -30,10 +30,12 @@ j) Os produtores de produtos, os embaladores, bem como os fornecedores de embala
 
 k) As pessoas singulares ou coletivas que procedam ao transporte de resíduos perigosos a título profissional, quando encaminhados para uma operação de tratamento de resíduos;
 
-l) As pessoas singulares ou coletivas que procedam à recolha de resíduos não perigosos nos termos das normas técnicas previstas no n.º 4 do artigo 35.º;
+l) [Revogada.]
 
 m) As pessoas singulares ou coletivas que desenvolvam atividade para a qual seja necessária a recolha de dados no domínio da prevenção de resíduos, incluindo a contabilização do desperdício alimentar ou a reutilização.
 
 2 - A ANR pode isentar as entidades referidas no número anterior da obrigação de submissão de dados quando estes possam ser obtidos por outra via.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2026 - Diário da República n.º 208/2026, Série I de 2026-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2026-1186535402), em vigor a partir de 2026-11-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
