@@ -18,8 +18,6 @@
 
 [Artigo 8.º — Diarreia viral bovina (DVB)](artigo-0008.md)
 
-[Artigo 9.º — Infeção pelo vírus da febre catarral ovina (serótipos 1-24) (infeção pelo VFCO)](artigo-0009.md)
-
 [Artigo 10.º — Infestação por Varroa spp.](artigo-0010.md)
 
 [Artigo 11.º — Infeção pelo vírus da doença de Newcastle](artigo-0011.md)
@@ -145,18 +143,6 @@
 ### PARTE II
 
 [Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a DVB](anexo-vii/estados-membros-ou-respetivas-zonas-com-um-programa-de-errad.md)
-
-## ANEXO VIII
-
-### INFEÇÃO PELO VÍRUS DA FEBRE CATARRAL OVINA (VFCO)
-
-### PARTE I
-
-[Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VFCO](anexo-viii/estados-membros-ou-respetivas-zonas-com-o-estatuto-de-indemn.md)
-
-### PARTE II
-
-[Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a infeção pelo VFCO](anexo-viii/estados-membros-ou-respetivas-zonas-com-um-programa-de-errad.md)
 
 ## ANEXO IX
 
@@ -330,4 +316,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4ee628c2-a635-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^1^](http://publications.europa.eu/resource/cellar/5bde3e22-b6a0-11f1-81de-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.

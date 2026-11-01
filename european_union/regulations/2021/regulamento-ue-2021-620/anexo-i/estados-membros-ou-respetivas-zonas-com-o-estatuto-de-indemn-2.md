@@ -1,6 +1,6 @@
 #### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção por Brucella abortus, B. melitensis e B. suis em populações de ovinos e caprinos
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/4ee628c2-a635-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0003) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/5bde3e22-b6a0-11f1-81de-01aa75ed71a1.0021.02/DOC_1#E0003) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |
