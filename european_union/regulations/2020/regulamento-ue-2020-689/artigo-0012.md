@@ -12,9 +12,7 @@ c) Os requisitos específicos da doença estabelecidos:
 
 i) nos artigos 16.º a 31.º relativamente à infeção por *Brucella abortus, B. melitensis* e *B. suis*, à infeção pelo CMTB, à LEB, à RIB/VPI, à infeção pelo VDA e à DVB,
 
-ii) nos artigos 32.º a 36.º relativamente à infeção pelo vírus da raiva (VRAI),
-
-iii) nos artigos 37.º a 45.º relativamente à infeção pelo VFCO.
+ii) nos artigos 32.º a 36.º relativamente à infeção pelo vírus da raiva (VRAI).
 
 2. A autoridade competente pode incluir no programa de erradicação medidas coordenadas a aplicar na sua fronteira terrestre ou costeira comum com outros Estados-Membros ou países terceiros, a fim de assegurar a consecução dos objetivos do programa e garantir que os seus resultados perdurem.
 

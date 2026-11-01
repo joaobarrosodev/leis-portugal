@@ -10,16 +10,6 @@ ii) a vigilância da doença cumpre os requisitos estabelecidos no artigo 3.º, 
 
 iii) Os operadores cumprem as obrigações relativas a medidas de bioproteção estabelecidas no artigo 10.º do Regulamento (UE) 2016/429,
 
-iv) as medidas de controlo de doenças pertinentes para a doença em caso de suspeita ou confirmação dessa doença respeitam os requisitos estabelecidos:
-
-— nos artigos 21.º a 31.º, para a infeção por *Brucella abortus, B. melitensis* e *B. suis*, a infeção pelo CMTB, a LEB, a RIB/VPI, a infeção pelo VDA e a DVB,
-
-— nos artigos 35.º e 36.º, para a infeção pelo VRAI,
-
-— nos artigos 41.º e 42.º, para a infeção pelo VFCO,
-
-— nos artigos 55.º a 65.º, para a SHV, a NHI, a infeção por *Marteilia refringens*, a infeção por *Bonamia exitiosa*, a infeção por *Bonamia ostreae* e a infeção pelo VSMB,
-
 v) os estabelecimentos estão registados ou aprovados, conforme relevante para o tipo de estabelecimento,
 
 vi) a identificação dos animais da população animal visada e a rastreabilidade dos produtos germinais foram garantidas, conforme relevante para o tipo de animal,

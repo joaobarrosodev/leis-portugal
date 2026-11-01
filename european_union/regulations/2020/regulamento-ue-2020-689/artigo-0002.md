@@ -34,10 +34,6 @@ Para efeitos do presente regulamento, entende-se por:
 
 16) «Furão», um animal detido da espécie *Mustela putorius furo*;
 
-17) «Área sazonalmente indemne de VFCO», todo o território de um Estado-Membro ou respetiva zona em que a autoridade competente estabeleceu um estatuto temporário de indemnidade da infeção pelo vírus da febre catarral ovina (serótipos 1-24) («infeção pelo VFCO») em conformidade com o artigo 40.º, n.º 3, com base num período livre de vetores e na demonstração da ausência da doença em espécies animais listadas;
-
-18) «Estabelecimento protegido de vetores», uma parte ou todas as instalações de um estabelecimento que estão protegidas contra ataques de *Culicoides* através de meios físicos e de gestão adequados, ao qual foi concedido um estatuto de estabelecimento protegido de vetores pela autoridade competente em conformidade com o artigo 44.º;
-
 19) «Navio-tanque», uma embarcação utilizada na indústria da aquicultura que dispõe de um reservatório ou um tanque para armazenagem e transporte de peixes vivos em água;
 
 20) «Vazio sanitário», para efeitos de gestão de doenças, uma operação em que um estabelecimento é esvaziado de animais de aquicultura de espécies listadas e, se possível, de água;
@@ -59,8 +55,6 @@ Para efeitos do presente regulamento, entende-se por:
 28) «Oócitos», as fases haploides da ootidogénese, incluindo oócitos secundários e óvulos;
 
 29) «Embrião», o estádio inicial de desenvolvimento de um animal sempre que for possível a sua transferência para uma fêmea recetora;
-
-30) «Período livre de vetores», numa área definida, o período de inatividade de *Culicoides*, determinado em conformidade com o anexo V, parte II, capítulo 1, secção 5;
 
 31) «Abelha-comum», um animal da espécie *Apis mellifera*;
 

@@ -1,6 +1,6 @@
 #### INFEÇÃO PELO VÍRUS DA RAIVA
 
-1. Para efeitos dos programas de erradicação para a infeção pelo vírus da raiva (VRAI), a vacinação antirrábica apenas deve ser realizada em animais de companhia que estejam identificados e deve cumprir os requisitos estabelecidos no anexo III do Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0014)).
+1. Para efeitos dos programas de erradicação para a infeção pelo vírus da raiva (VRAI), a vacinação antirrábica apenas deve ser realizada em animais de companhia que estejam identificados e deve cumprir os requisitos estabelecidos no anexo III do Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/449e4619-c720-11f1-a77b-01aa75ed71a1.0019.02/DOC_1#E0014)).
 
 2. Para efeitos dos programas de erradicação para a infeção pelo VRAI, a vacinação antirrábica de animais detidos, com exceção dos referidos no primeiro parágrafo, deve ser baseada nos riscos e realizada com o objetivo de proteger os seres humanos da exposição ao vírus da raiva, utilizando vacinas que cumpram os requisitos estabelecidos no anexo III, ponto 1, alíneas a) e b), do Regulamento (UE) n.º 576/2013.
 

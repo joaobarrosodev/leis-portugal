@@ -16,8 +16,6 @@ f) No anexo IV, parte VI, capítulo 2, secção 1, no que respeita ao estatuto d
 
 g) No anexo V, parte I, capítulo 2, secção 1, no que respeita ao estatuto de indemne de infeção pelo VRAI;
 
-h) No anexo V, parte II, capítulo 4, secção 1, no que respeita ao estatuto de indemne de infeção pelo VFCO;
-
 i) No anexo V, parte III, secção 1, no que respeita ao estatuto de indemne de infestação por *Varroa* spp.;
 
 j) No anexo V, parte IV, secção 1, no que respeita ao estatuto de indemne de infeção pelo vírus da doença de Newcastle sem vacinação;
