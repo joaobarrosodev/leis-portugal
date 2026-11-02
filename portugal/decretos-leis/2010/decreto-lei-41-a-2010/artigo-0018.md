@@ -8,4 +8,6 @@ b) 20 % para a entidade fiscalizadora, excepto quando esta não disponha da facu
 
 c) 60 % para o Estado.
 
-2 - A afectação do produto das coimas aplicadas, por força da aplicação do n.º 2 do artigo 4.º, constitui receita própria das Regiões Autónomas.
+2 - A afectação do produto das coimas aplicadas, por força da aplicação do artigo 23.º, constitui receita própria das Regiões Autónomas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2010 - Diário da República n.º 123/2010, Série I de 2010-06-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2010-334921), produz efeitos a partir de 2010-05-04

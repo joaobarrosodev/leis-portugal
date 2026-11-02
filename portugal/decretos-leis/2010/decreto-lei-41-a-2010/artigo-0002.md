@@ -10,6 +10,10 @@ c) «Mercadorias perigosas» quaisquer matérias, objectos, soluções ou mistur
 
 d) «RID» o regulamento relativo ao transporte internacional ferroviário de mercadorias perigosas, constante do apêndice C da Convenção Relativa aos Transportes Internacionais Ferroviários (COTIF), concluída em Vilnius em 3 de Junho de 1999, e que foi aprovada para adesão pelo Decreto n.º 3/2004, de 25 de Março;
 
-e) «Vagão» qualquer veículo ferroviário desprovido de meios de tracção, apto a circular com as suas próprias rodas sobre vias férreas e destinado a transportar mercadorias;
+e) «Unidade de transporte», automóvel ao qual não está atrelado nenhum reboque nem semirreboque ou um conjunto de veículos constituído por um automóvel e reboque ou semirreboque;
 
-f) «Veículo» qualquer veículo a motor destinado a circular na via pública, tendo, pelo menos, quatro rodas e uma velocidade máxima de projecto superior a 25 km/h, bem como quaisquer reboques, à excepção dos veículos que se deslocam sobre carris, das máquinas móveis e dos tractores agrícolas e florestais, desde que não atinjam uma velocidade superior a 40 km/h ao transportarem mercadorias perigosas.
+f) «Vagão» qualquer veículo ferroviário desprovido de meios de tracção, apto a circular com as suas próprias rodas sobre vias férreas e destinado a transportar mercadorias;
+
+g) «Veículo» qualquer veículo a motor destinado a circular na via pública, tendo, pelo menos, quatro rodas e uma velocidade máxima de projecto superior a 25 km/h, bem como quaisquer reboques, à excepção dos veículos que se deslocam sobre carris, das máquinas móveis e dos tractores agrícolas e florestais, desde que não atinjam uma velocidade superior a 40 km/h ao transportarem mercadorias perigosas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 204/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2026-1184326800), em vigor a partir de 2026-11-02.
