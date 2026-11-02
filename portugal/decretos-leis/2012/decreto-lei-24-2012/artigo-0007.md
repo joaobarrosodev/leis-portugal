@@ -14,9 +14,9 @@ d) A presença simultânea de vários agentes químicos perigosos;
 
 e) As condições de trabalho que impliquem a presença desses agentes, incluindo a sua quantidade;
 
-f) Os valores limite estabelecidos nos anexos i, ii e iii;
+f) Os valores-limite estabelecidos nos anexos i e iii;
 
-g) Os valores limite de exposição profissional a agentes cancerígenos ou mutagénicos e ao amianto, estabelecidos em legislação especial;
+g) Os valores-limite de exposição profissional a agentes cancerígenos, mutagénicos, substâncias tóxicas para a reprodução e ao amianto, estabelecidos em legislação especial;
 
 h) O efeito das medidas de prevenção implementadas ou a implementar;
 
@@ -39,5 +39,7 @@ c) O resultado da vigilância da saúde justificar a necessidade de nova avalia�
 7 - O exercício de actividades que envolva agentes químicos perigosos só pode ser iniciado após avaliação de riscos e execução das medidas preventivas adequadas.
 
 8 - Constitui contra-ordenação muito grave a violação do disposto no n.º 2 e contra-ordenação grave a violação do disposto nos n.os 3 a 6.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01

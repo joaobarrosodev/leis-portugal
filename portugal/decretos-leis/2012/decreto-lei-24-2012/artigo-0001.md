@@ -1,13 +1,73 @@
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma consolida as prescrições mínimas em matéria de protecção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho e transpõe para a ordem interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0161" title="Link para Directiva da Comunidade Europeia">2009/161/UE</a>, da Comissão, de 17 de Dezembro de 2009, que estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998, e altera a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0039" title="Link para Directiva da Comunidade Europeia">2000/39/CE</a>, de 8 de Junho de 2000.
+1 - O presente diploma consolida as prescrições mínimas em matéria de protecção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho e transpõe para a ordem interna a Directiva n.º
+
+2009/161/UE
+
+, da Comissão, de 17 de Dezembro de 2009, que estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Directiva n.º
+
+98/24/CE
+
+, do Conselho, de 7 de Abril de 1998, e altera a Directiva n.º
+
+2000/39/CE
+
+, de 8 de Junho de 2000.
 
 2 - O presente diploma respeita a transposição já efectuada das seguintes directivas:
 
-a) Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0322" title="Link para Directiva da Comunidade Europeia">91/322/CEE</a>, da Comissão, de 29 de Maio de 1991, relativa ao estabelecimento de valores limite com carácter indicativo por meio da aplicação da Directiva n.º <a href="eurlex.asp?ano=1980&id=380L1107" title="Link para Directiva da Comunidade Europeia">80/1107/CEE</a>, do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho;
+a) Directiva n.º
 
-b) Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998, relativa à protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
+91/322/CEE
 
-c) Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0039" title="Link para Directiva da Comunidade Europeia">2000/39/CE</a>, da Comissão, de 8 de Junho de 2000, relativa ao estabelecimento de uma primeira lista de valores limite de exposição profissional indicativos para execução da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998;
+, da Comissão, de 29 de Maio de 1991, relativa ao estabelecimento de valores limite com carácter indicativo por meio da aplicação da Directiva n.º
 
-d) Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0015" title="Link para Directiva da Comunidade Europeia">2006/15/CE</a>, da Comissão, de 7 de Fevereiro de 2006, que estabelece uma segunda lista de valores limite de exposição profissional indicativos para execução da Directiva <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998, e altera as Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0322" title="Link para Directiva da Comunidade Europeia">91/322/CEE</a>, da Comissão, de 29 de Maio de 1991, e <a href="eurlex.asp?ano=2000&id=300L0039" title="Link para Directiva da Comunidade Europeia">2000/39/CE</a>, da Comissão, de 8 de Junho de 2000.
+80/1107/CEE
+
+, do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho;
+
+b) Directiva n.º
+
+98/24/CE
+
+, do Conselho, de 7 de Abril de 1998, relativa à protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
+
+c) Directiva n.º
+
+2000/39/CE
+
+, da Comissão, de 8 de Junho de 2000, relativa ao estabelecimento de uma primeira lista de valores limite de exposição profissional indicativos para execução da Directiva n.º
+
+98/24/CE
+
+, do Conselho, de 7 de Abril de 1998;
+
+d) Directiva n.º
+
+2006/15/CE
+
+, da Comissão, de 7 de Fevereiro de 2006, que estabelece uma segunda lista de valores limite de exposição profissional indicativos para execução da Directiva
+
+98/24/CE
+
+, do Conselho, de 7 de Abril de 1998, e altera as Directivas n.os
+
+91/322/CEE
+
+, da Comissão, de 29 de Maio de 1991, e
+
+2000/39/CE
+
+, da Comissão, de 8 de Junho de 2000.
+
+3 - O presente diploma integra, ainda, total ou parcialmente, as alterações legislativas que resultam da transposição das seguintes diretivas:
+
+a) Diretiva 2014/27/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas 92/58/CEE, 92/85/CEE, 94/33/CE e 98/24/CE do Conselho e a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, a fim de as adaptar ao Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+
+b) Diretiva (UE) 2017/164 da Comissão, de 31 de janeiro de 2017, que estabelece uma quarta lista de valores-limite de exposição profissional indicativos nos termos da Diretiva 98/24/CE do Conselho e que altera as Diretivas 91/322/CEE, 2000/39/CE e 2009/161/CE;
+
+c) Diretiva (UE) 2019/1831 da Comissão de 24 de outubro de 2019 que estabelece uma quinta lista de valores-limite de exposição profissional indicativos nos termos da Diretiva 98/24/CE do Conselho e que altera a Diretiva 2000/39/CE da Comissão;
+
+d) Diretiva (UE) 2024/869 do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho e a Diretiva 98/24/CE do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.

@@ -18,6 +18,8 @@ c) As instalações, o equipamento e as máquinas ou equipamentos de prevenção
 
 d) Os efeitos de explosões sejam reduzidos ou sejam adoptadas medidas para reduzir a pressão;
 
-e) A emissão de poeiras e fumos contendo chumbo seja reduzida ao mínimo.
+e) A emissão de poeiras e fumos contendo agentes químicos perigosos seja reduzida ao mínimo.
 
 4 - Constitui contra-ordenação muito grave a violação do disposto no presente artigo.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.

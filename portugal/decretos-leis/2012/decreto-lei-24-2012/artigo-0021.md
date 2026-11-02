@@ -11,3 +11,5 @@
 5 - Os trabalhadores que se encontrem nas situações previstas nos números anteriores, bem como o empregador, podem solicitar a qualquer momento a revisão das taxas de plumbémia.
 
 6 - Constitui contra-ordenação muito grave a violação do disposto nos n.os 1, 2 e 4.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.

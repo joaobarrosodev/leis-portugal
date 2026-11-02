@@ -19,3 +19,5 @@ b) Se a concentração referida na alínea anterior ultrapassar o valor limite, 
 5 - Quando na execução de trabalhos seja previsível a ultrapassagem do valor limite de exposição profissional obrigatório e não seja possível a aplicação de medidas técnicas para o reduzir, o empregador adopta as medidas de protecção adequadas, devendo consultar os trabalhadores e os seus representantes para a segurança e saúde antes de iniciar os referidos trabalhos.
 
 6 - Constitui contra-ordenação muito grave a violação do disposto nos n.os 1, 2 e 5.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.

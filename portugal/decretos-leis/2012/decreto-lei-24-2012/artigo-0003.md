@@ -12,9 +12,9 @@ i) Qualquer agente químico que preencha os critérios para ser classificado com
 
 ii) Qualquer agente químico que, embora não preencha os critérios para ser classificado como perigoso nos termos da subalínea anterior, possa, devido às suas propriedades físico-químicas, químicas ou toxicológicas e à forma como é utilizado ou está presente no local de trabalho, apresentar riscos para a segurança e a saúde dos trabalhadores, incluindo qualquer agente químico que esteja sujeito a um valor limite de exposição profissional estabelecido no presente diploma;
 
-d) «Chumbo», chumbo metálico e respectivos compostos iónicos;
+d) (Revogada.)
 
-e) «Concentração de chumbo no ar», grandeza que exprime a quantidade de chumbo existente no ar dos locais de trabalho, expressa em miligrama por metro cúbico (mg/m3) e obtida por medição da concentração do chumbo no ar, ponderada em função do tempo;
+e) (Revogada.)
 
 f) «Produtos intermédios», as substâncias que se formam no decurso de uma reacção química, que são convertidas e, por conseguinte, desaparecem antes do final da reacção ou do processo;
 
@@ -29,5 +29,7 @@ j) «Valor limite de exposição profissional indicativo», o valor da concentra
 l) «Valor limite de exposição profissional obrigatório», o limite da concentração média ponderada de um agente químico presente no ar do local de trabalho, na zona de respiração de um trabalhador, em relação a um período de referência determinado, sem prejuízo de especificação em contrário, que não deve ser ultrapassado em condições normais de funcionamento;
 
 m) «Vigilância da saúde», a avaliação do estado de saúde do trabalhador relacionada com a exposição a agentes químicos específicos no local de trabalho.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01

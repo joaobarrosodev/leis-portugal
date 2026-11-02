@@ -43,3 +43,5 @@ b) A taxa individual de plumbémia não seja superior a 40 (mi)g/100 ml.
 12 - O médico responsável pela vigilância da saúde deve ter acesso a todos os dados informativos que se tornem necessários para a avaliação da exposição dos trabalhadores ao chumbo, incluindo os resultados do controlo da concentração de chumbo no ar.
 
 13 - Constitui contra-ordenação grave a violação do disposto nos n.os 5 a 11.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.

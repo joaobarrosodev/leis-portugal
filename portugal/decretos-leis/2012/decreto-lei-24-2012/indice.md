@@ -64,7 +64,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Valor limite de exposição profissional obrigatório](anexo-i/anexo.md)
+[Anexo I — Valor-limite de exposição profissional obrigatório](anexo-i/anexo.md)
 
 [Anexo II — Valor limite biológico obrigatório](anexo-ii/anexo.md)
 

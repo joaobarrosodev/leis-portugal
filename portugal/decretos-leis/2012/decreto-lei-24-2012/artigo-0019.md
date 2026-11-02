@@ -9,3 +9,5 @@ a) A exposição profissional do trabalhador ao chumbo for inferior a 0,1 mg/m3 
 b) A taxa individual de plumbémia em qualquer trabalhador exposto não ultrapasse 60 (mi)g/100 ml de sangue.
 
 3 - Constitui contra-ordenação muito grave a violação do disposto no presente artigo.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
