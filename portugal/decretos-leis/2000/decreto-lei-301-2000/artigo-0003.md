@@ -18,7 +18,7 @@ g) «Valor-limite biológico», o limite de concentração no meio biológico ad
 
 h) «Vigilância da saúde», o exame de um trabalhador com o objetivo de determinar o seu estado de saúde relacionado com a exposição, no local de trabalho, a agentes cancerígenos, mutagénicos específicos ou a substâncias tóxicas para a reprodução específicas.
 
-2 - São ainda considerados como cancerígenos as substâncias, as misturas, os trabalhos e os processos seguintes:
+2 - São ainda considerados como agentes cancerígenos ou mutagénicos as substâncias, as misturas, os trabalhos e os processos seguintes:
 
 a) Fabrico de auramina;
 
@@ -30,13 +30,15 @@ d) Processo de ácido forte durante o fabrico do álcool isopropílico;
 
 e) Trabalhos que impliquem a exposição a poeira de madeira de folhosas;
 
-f) As substâncias ou as misturas que se libertem nos processos referidos nas alíneas anteriores.
+f) As substâncias ou as misturas que se libertem nos processos referidos nas alíneas anteriores;
 
 g) Trabalhos que impliquem a exposição a poeira sílica cristalina respirável resultante de um processo de trabalho;
 
 h) Trabalhos que impliquem a exposição cutânea a óleos minerais, que tenham sido previamente utilizados em motores de combustão interna, para lubrificar e arrefecer as peças móveis dentro do motor;
 
 i) Trabalhos que impliquem a exposição a emissões de gases de escape dos motores diesel.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03
 

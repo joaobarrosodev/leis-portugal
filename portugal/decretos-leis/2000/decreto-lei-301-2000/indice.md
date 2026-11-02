@@ -2,9 +2,21 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I — Objeto e âmbito de aplicação
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
+
+### Capítulo II — Exposição a agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
@@ -30,6 +42,8 @@
 
 [Artigo 12.º-A — Valores-limite biológicos e medidas de vigilância médica](artigo-0012-a.md)
 
+[Artigo 12.º-B — Ultrapassagem do valor-limite biológico](artigo-0012-b.md)
+
 [Artigo 13.º — Formação dos trabalhadores](artigo-0013.md)
 
 [Artigo 14.º — Informação dos trabalhadores](artigo-0014.md)
@@ -41,6 +55,18 @@
 [Artigo 17.º — Conservação de registos e arquivos](artigo-0017.md)
 
 [Artigo 17.º-A — Orientações práticas](artigo-0017-a.md)
+
+#### Secção II — Exposição ao chumbo e seus compostos inorgânicos
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
+
+[Artigo 17.º-B — Vigilância da saúde do trabalhador exposto ao chumbo e seus compostos inorgânicos](artigo-0017-b.md)
+
+[Artigo 17.º-C — Níveis de alerta de exposição ao chumbo e seus compostos inorgânicos](artigo-0017-c.md)
+
+### Capítulo III — Disposições finais
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
 [Artigo 18.º — Contra-ordenações](artigo-0018.md)
 
@@ -54,6 +80,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Valores limite de exposição profissional](anexo-i/anexo.md)
+[Anexo I — Valores-limite de exposição profissional](anexo-i/anexo.md)
 
-[Anexo II — Valores-limite biológicos e medidas de vigilância da saúde](anexo-ii/anexo.md)
+[Anexo II — Valores-limite biológicos](anexo-ii/anexo.md)

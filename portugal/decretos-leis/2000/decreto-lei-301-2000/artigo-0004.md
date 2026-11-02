@@ -4,7 +4,7 @@
 
 a) A natureza, o grau e o tempo de exposição ao agente cancerígeno, mutagénico ou a substância tóxica para a reprodução;
 
-b) A concentração do agente cancerígeno, mutagénico ou da substância tóxica para a reprodução na atmosfera do local de trabalho, considerando os valores-limite de exposição profissional constantes do anexo i ao presente decreto-lei, de acordo com as normas e especificações técnicas na área da segurança e saúde no trabalho relativas, nomeadamente, a metodologias, procedimentos e critérios de amostragem, no âmbito do sistema português da qualidade;
+b) A concentração do agente cancerígeno, mutagénico ou da substância tóxica para a reprodução na atmosfera do local de trabalho, considerando os valores-limite de exposição profissional constantes do anexo i ao presente decreto-lei, de acordo com métodos publicados em bibliografia técnica ou normas aplicáveis à área da segurança e saúde no trabalho, implementados e validados por laboratórios de ensaio de acordo com os requisitos definidos no âmbito do sistema português da qualidade.
 
 2 - A avaliação do risco deve ser repetida de três em três meses:
 
@@ -26,10 +26,12 @@ d) Atender às informações relativas à segurança e saúde constantes da resp
 
 e) Ter em conta o estado de saúde do trabalhador exposto e as suas características individuais;
 
-f) Considerar as recomendações dos organismos competentes no domínio da segurança e da saúde no trabalho.
+f) Considerar as recomendações dos organismos competentes no domínio da segurança e da saúde no trabalho;
 
 g) Considerar a possibilidade de não existir um nível seguro de exposição às substâncias referidas no n.º 5 do artigo 5.º, para efeitos de adoção pelo empregador de medidas adequadas para garantir a saúde dos trabalhadores;
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03

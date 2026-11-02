@@ -27,3 +27,5 @@ l) Instalação de dispositivos para situações de emergência susceptíveis de
 m) Meios que permitam a armazenagem, o manuseamento e o transporte sem risco, nomeadamente mediante a utilização de recipientes herméticos e rotulados de forma distinta, clara e visível;
 
 n) Meios seguros de recolha, armazenagem e remoção dos resíduos pelos trabalhadores, incluindo a utilização de recipientes herméticos e rotulados de forma distinta, clara e visível, de modo a não constituírem fonte de contaminação dos trabalhadores e dos locais de trabalho, que atendam às disposições legais sobre resíduos e proteção do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2025 - Diário da República n.º 86/2025, Série I de 2025-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2025-916914752), em vigor a partir de 2025-06-02
