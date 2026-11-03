@@ -80,9 +80,11 @@ ll) Desenvolver, no âmbito da sua atuação, a articulação com o Centro de Es
 
 mm) Proceder à apreciação preliminar de questões técnico-jurídicas de natureza substantiva ou processual, e consequente remessa para o Centro Jurídico do Estado acompanhado de todas as informações e documentação que se revelem necessárias para o efeito, bem como aquelas que sejam solicitadas por este serviço.
 
-2 - A ApC, I. P., pode assumir a função de beneficiário intermédio de fundos nacionais e europeus, mediante contratualização com as autoridades responsáveis pela execução desses fundos em Portugal, passando a ser globalmente responsável pela implementação física e financeira dos projetos inscritos nos contratos celebrados.
+2 - A ApC, I. P., pode assumir a função de organismo intermédio de fundos nacionais e europeus, mediante contratualização com as autoridades responsáveis pela execução desses fundos em Portugal, passando a ser globalmente responsável pela implementação física e financeira dos projetos inscritos nos contratos celebrados.
 
 3 - A ApC, I. P., pode estabelecer mecanismos de articulação com outras entidades públicas e privadas, designadamente com outros fundos públicos ou privados nacionais, europeus ou internacionais, relacionados com o desenvolvimento de políticas ambientais e de transição climática para a prossecução dos objetivos do desenvolvimento sustentável.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
 
