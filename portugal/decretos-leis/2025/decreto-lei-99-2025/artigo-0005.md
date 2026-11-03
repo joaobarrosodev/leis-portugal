@@ -12,7 +12,7 @@ i) Apoio ao funcionamento das atividades do Conselho Científico-Pedagógico da 
 
 ii) Serviço de consultoria jurídica e contencioso, que transita para o CEJURE;
 
-d) Da DGEstE, em matéria de coordenação, acompanhamento e apoio à organização e funcionamento das escolas, da gestão e validação das ofertas formativas e educativas, da constituição de grupos e turmas, da segurança escolar, do desporto escolar e da celebração de contratos de financiamento no âmbito do Estatuto do Ensino Particular e Cooperativo de nível não superior, aprovado em anexo ao Decreto-Lei n.º 152/2013, de 4 de novembro, na sua redação atual, designadamente no que respeita a contratos de patrocínio e contratos de cooperação, no âmbito da rede de oferta de cursos profissionais e de cursos de educação e formação a entidades privadas;
+d) Da DGEstE, exceto nas matérias que transitam para o EduQA, I. P., para o CEJURE e para as CCDR, I. P.;
 
 e) Da Direção-Geral de Educação (DGE), em matéria de desporto escolar, nos termos do decreto-lei que procede à sua extinção;
 
@@ -22,7 +22,7 @@ g) Da Agência Nacional Erasmus+ Educação e Formação, em matéria de acompan
 
 2 - A ESPAP, I. P., sucede nas atribuições e competências, bem como nos direitos e obrigações, do IGeFE, I. P., nas matérias de gestão centralizada do processamento das remunerações e abonos devidos aos trabalhadores dos órgãos, serviços e organismos do MECI, incluindo o pessoal docente e técnico das escolas, e de aquisição de bens e serviços que não sejam específicos da atividade do MECI, aqui sucedendo igualmente nas respetivas posições contratuais.
 
-3 - O EduQA, I. P., sucede nas atribuições e competências, bem como nos direitos e obrigações e nas posições contratuais, da DGAE em matéria de apoio ao funcionamento das atividades do CCPFC.
+3 - O EduQA, I. P., sucede nas atribuições e competências, bem como nos direitos e obrigações e nas posições contratuais, da DGAE, em matéria de apoio ao funcionamento das atividades do CCPFC, e da DGEstE, em matéria de apreciação dos recursos das decisões sobre os pedidos de revisão relativos à avaliação das aprendizagens.
 
 4 - A DGEPA sucede nas atribuições e competências, bem como nos direitos e obrigações e nas posições contratuais, do IGeFE, I. P., em matéria das atividades de entidade coordenadora dos programas orçamentais do MECI.
 
@@ -43,5 +43,9 @@ e) Acompanhar a organização e funcionamento das escolas, em articulação com 
 f) Planear as redes de dupla certificação para jovens, de ofertas educativas para adultos e dos centros especializados em qualificação escolar de adultos, sem prejuízo da supervisão estratégica e da definição de orientações por parte do Instituto de Educação, Qualidade e Avaliação, I. P., e os demais serviços da área governativa da educação, ciência e inovação.
 
 7 - O presente decreto-lei constitui, para todos os efeitos legais, incluindo o de registo, título bastante para as transmissões de direitos e obrigações nele previstos, ficando as mesmas isentas do pagamento de quaisquer taxas ou emolumentos.
+
+> Nota: [Artigo 13.º, Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897) Os recursos das decisões sobre os pedidos de revisão relativos à avaliação das aprendizagens apresentados a órgão ou entidade distintos do referido no n.º 3 do presente artigo, na redação que lhe é dada pelo Decreto-Lei n.º 207/2026, de 2 de novembro, são enviados oficiosamente ao EduQA, I. P., disso se notificando o particular. Nestes casos considera-se a data da apresentação inicial do requerimento para efeitos da sua tempestividade.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03, com efeitos a partir de 2026-07-01.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 117/2025 - Diário da República n.º 214/2025, Série I de 2025-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2025-944410938), em vigor a partir de 2025-11-06

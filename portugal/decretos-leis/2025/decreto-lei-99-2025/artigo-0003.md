@@ -6,10 +6,12 @@ a) O IGeFE, I. P., sendo as suas atribuições integradas, nos termos do present
 
 b) A DGAE, sendo as suas atribuições integradas, nos termos do presente capítulo, na AGSE, I. P., no Centro Jurídico do Estado (CEJURE), e no Instituto de Educação, Qualidade e Avaliação, I. P. (EduQA, I. P.);
 
-c) A DGEstE, sendo as suas atribuições integradas, nos termos do presente capítulo, na AGSE, I. P., no CEJURE e nas Comissões de Coordenação e Desenvolvimento Regional, I. P. (CCDR, I. P.).
+c) A DGEstE, sendo as suas atribuições integradas, nos termos do presente capítulo, na AGSE, I. P., no EduQA, I. P., no CEJURE e nas Comissões de Coordenação e Desenvolvimento Regional, I. P. (CCDR, I. P.).
 
 2 - No âmbito dos processos de extinção por fusão e de reestruturação, o presente capítulo:
 
 a) Estabelece os serviços e organismos integradores no âmbito da transferência das atribuições e competências;
 
 b) Regula o procedimento de reafetação de trabalhadores.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897).
