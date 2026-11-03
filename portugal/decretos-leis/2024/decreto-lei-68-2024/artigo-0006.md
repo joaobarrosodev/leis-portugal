@@ -34,7 +34,11 @@ iii) Recorram à forma de cooperativa para alcançar indevidamente benefícios f
 
 l) Iniciar, junto do serviço de registo competente, o procedimento de dissolução das cooperativas cuja atividade não coincida com o objeto expresso nos estatutos;
 
-m) Exercer as demais competências que lhe sejam conferidas por lei, por regulamento ou que nele sejam delegadas ou subdelegadas.
+m) Dar conhecimento ao Conselho de Consultores de informações, designadamente de carácter jurisprudencial, decorrentes da prática do exercício do patrocínio judiciário desenvolvido pelo CEJURE ou obtidas no âmbito da REJURIS, com relevância para a eventual propositura de determinações vinculativas relativas ao exercício da função jurídica dos órgãos da Administração do Estado;
+
+n) Dirigir o exercício do patrocínio judiciário a cargo do CEJURE, através da emissão de determinações concretas e de determinações de carácter genérico, com força vinculativa no âmbito do CEJURE, sobre questões jurídicas de direito nacional relevantes para a determinação de posições que devem ser defendidas em juízo perante os tribunais nacionais, no âmbito do exercício do patrocínio judiciário, e que não estejam cometidas à Direção-Geral de Direito Europeu e Internacional (DGDEI);
+
+o) Propor a homologação das determinações vinculativas a que se refere o artigo 4.º-B.
 
 3 - Compete, ainda, ao diretor do CEJURE, no âmbito da REJURIS:
 
@@ -46,20 +50,22 @@ c) Decidir sobre a criação de comissões especializadas no âmbito da REJURIS;
 
 d) Definir o procedimento, o calendário e o modelo para a identificação, por parte dos membros da REJURIS, dos recursos humanos com competências jurídicas e respetivas áreas de especialização integrados em cada serviço, e apresentar, anualmente, ao membro do Governo que exerce o poder de direção sobre o CEJURE, essa informação atualizada;
 
-e) Promover a harmonização de entendimentos e procedimentos na administração direta do Estado, nos termos do artigo 18.º;
+e) Assegurar a observância pelos serviços da administração direta e indireta do Estado das determinações vinculativas contidas em documentos elaborados pelo CEJURE;
 
-f) Difundir, pelos membros da REJURIS, os seguintes elementos:
+f) Difundir, pelos membros da REJURIS, os seguintes elementos com relevância para o exercício da função jurídica nos órgãos e serviços integrados na administração direta do Estado:
 
-i) Circulares de harmonização de entendimentos e procedimentos, nos termos do artigo 18.º, bem como outras orientações, diretrizes, recomendações, manuais de procedimento, guias de boas práticas, minutas e demais documentos padronizados;
+i) Orientações, recomendações, manuais de procedimento, guias de boas práticas, minutas e demais documentos padronizados;
 
 ii) Relatórios de monitorização e de avaliação sobre a harmonização de entendimentos, procedimentos e boas práticas;
 
-iii) Notícias de ações de formação especializada e de novidades jurisprudenciais, doutrinais e bibliográficas de que tenha conhecimento ou que lhe sejam transmitidas pelos membros da REJURIS, com relevância para o exercício da função jurídica nos órgãos e serviços integrados na administração direta do Estado.
+iii) Notícias de ações de formação especializada e de novidades jurisprudenciais, doutrinais e bibliográficas de que tenha conhecimento ou que lhe sejam transmitidas pelos membros da REJURIS.
 
 4 - O diretor do CEJURE pode delegar, ou subdelegar, competências nos subdiretores.
 
 5 - O diretor é substituído, nas suas faltas e impedimentos, pelo subdiretor que indique.
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596) A alteração às alíneas j) a l) do n.º 2 do presente artigo produz efeitos à data em que opere a exoneração da participação do Estado na CASES, nos termos no n.º 3 da Resolução do Conselho de Ministros n.º 16/2026, de 3 de fevereiro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.

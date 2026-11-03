@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O CEJURE tem por missão prestar apoio jurídico, consultoria, assessoria e aconselhamento jurídicos ao Conselho de Ministros, aos membros do Governo, e aos serviços e entidades da Administração Pública central, bem como proceder à sua representação em juízo, perante qualquer tribunal, incluindo nas jurisdições constitucional, de contas e arbitral, sem prejuízo das atribuições da Direção-Geral de Direito Europeu e Internacional e do Ministério Público.
+1 - O CEJURE tem por missão prestar apoio jurídico, consultoria, assessoria e aconselhamento jurídicos ao Conselho de Ministros, aos membros do Governo, e aos serviços e entidades da Administração Pública central, bem como proceder à sua representação em juízo, perante qualquer tribunal, incluindo nas jurisdições constitucional, de contas e arbitral, sem prejuízo das atribuições da Direção-Geral de Direito Europeu e Internacional (DGDEI) e do Ministério Público.
 
 2 - O CEJURE prossegue as seguintes atribuições:
 
@@ -75,6 +75,8 @@ x) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regula
 5 - A avaliação do grau de complexidade e posterior remessa dos processos judiciais e de consulta jurídica entre o CEJURE e os serviços jurídicos setoriais cabe à direção do CEJURE.
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596) A alteração às alíneas r) a w) do n.º 2 do presente artigo produz efeitos à data em que opere a exoneração da participação do Estado na CASES, nos termos no n.º 3 da Resolução do Conselho de Ministros n.º 16/2026, de 3 de fevereiro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.
 

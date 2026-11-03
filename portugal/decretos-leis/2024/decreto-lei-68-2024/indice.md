@@ -12,6 +12,10 @@
 
 [Artigo 4.º — Arbitragem interna](artigo-0004.md)
 
+[Artigo 4.º-A — Patrocínio judiciário](artigo-0004-a.md)
+
+[Artigo 4.º-B — Determinações com força vinculativa](artigo-0004-b.md)
+
 ### Capítulo II — ORGANIZAÇÃO
 
 [Artigo 5.º — Organização interna](artigo-0005.md)
@@ -34,7 +38,19 @@
 
 [Artigo 14.º — Estágios](artigo-0014.md)
 
-### Capítulo III — RELAÇÃO COM OUTRAS ENTIDADES E ORGANISMOS
+### Capítulo III — CONSELHO DE CONSULTORES
+
+> Aditado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
+
+[Artigo 14.º-A — Composição e estatuto](artigo-0014-a.md)
+
+[Artigo 14.º-B — Competência](artigo-0014-b.md)
+
+[Artigo 14.º-C — Funcionamento](artigo-0014-c.md)
+
+### Capítulo IV — RELAÇÃO COM OUTRAS ENTIDADES E ORGANISMOS
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 [Artigo 15.º — Contratação externa de serviços jurídicos](artigo-0015.md)
 
@@ -46,7 +62,9 @@
 
 [Artigo 18.º-A — Cooperação com outras entidades](artigo-0018-a.md)
 
-### Capítulo IV — RECURSOS
+### Capítulo V — RECURSOS
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 [Artigo 19.º — Receitas](artigo-0019.md)
 
@@ -54,7 +72,9 @@
 
 [Artigo 21.º — Apoio administrativo e tecnológico](artigo-0021.md)
 
-### Capítulo V — DISPOSIÇÕES COMPLEMENTARES, TRANSITÓRIAS E FINAIS
+### Capítulo VI — DISPOSIÇÕES COMPLEMENTARES, TRANSITÓRIAS E FINAIS
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 [Artigo 22.º — Alteração ao Decreto-Lei n.º 148/2000, de 19 de julho](artigo-0022.md)
 
