@@ -24,6 +24,8 @@
 
 [Artigo 9.º — Estatuto dos membros do conselho diretivo](artigo-0009.md)
 
+[Artigo 9.º-A — Cargos dirigentes intermédios](artigo-0009-a.md)
+
 [Artigo 10.º — Receitas](artigo-0010.md)
 
 [Artigo 11.º — Despesas](artigo-0011.md)
