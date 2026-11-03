@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-08-21 | Lei n.º 55-C/2025 |
 | 2025-10-28 | Decreto-Lei n.º 116-A/2025 |
 | 2025-12-05 | Decreto-Lei n.º 126/2025 |
+| 2026-11-03 | Decreto-Lei n.º 207/2026 |
