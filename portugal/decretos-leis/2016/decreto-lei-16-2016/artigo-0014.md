@@ -2,7 +2,7 @@
 
 1 - O Fundo dispõe de um fiscal único, o qual é responsável pelo controlo da legalidade e da regularidade da sua gestão financeira e patrimonial.
 
-2 - O fiscal único é designado para um mandato de cinco anos, renovável uma única vez, por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar, o qual fixa os termos do exercício da função e a respetiva remuneração.
+2 - O fiscal único é designado para um mandato de cinco anos, renovável uma única vez, por despacho dos membros do Governo responsáveis pelas áreas das finanças, do ambiente e do mar, o qual fixa os termos do exercício da função e a respetiva remuneração.
 
 3 - Compete ao fiscal único:
 
@@ -17,6 +17,8 @@ d) Pronunciar-se sobre qualquer outra matéria no domínio da gestão económica
 4 - O fiscal único exerce as suas funções com independência técnica e funcional e no estrito respeito dos deveres de imparcialidade, isenção e sigilo sobre os factos de que tenha conhecimento no exercício ou por causa dessas funções.
 
 5 - No caso de cessação do mandato o fiscal único mantém-se no exercício de funções até à efetiva substituição ou à declaração ministerial de cessação de funções.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 207/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897), em vigor a partir de 2026-11-03.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2023 - Diário da República n.º 162/2023, Série I de 2023-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2023-220172308), em vigor a partir de 2023-08-23
 
