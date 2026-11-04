@@ -8,11 +8,13 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
+[Artigo 2.º-A — Sistema Nacional de Apoio à Inclusão](artigo-0002-a.md)
+
 [Artigo 3.º — Princípios orientadores](artigo-0003.md)
 
-[Artigo 4.º — Participação dos pais ou encarregados de educação](artigo-0004.md)
+[Artigo 4.º — Participação dos pais ou encarregados de educação e das crianças e jovens](artigo-0004.md)
 
-[Artigo 5.º — Linhas de atuação para a inclusão](artigo-0005.md)
+[Artigo 5.º — Estrutura e linhas de atuação para a inclusão](artigo-0005.md)
 
 ### Capítulo II — Medidas de suporte à aprendizagem e à inclusão
 
@@ -30,7 +32,7 @@
 
 [Artigo 11.º — Identificação dos recursos específicos](artigo-0011.md)
 
-[Artigo 12.º — Equipa multidisciplinar de apoio à educação inclusiva](artigo-0012.md)
+[Artigo 12.º — Equipa Multidisciplinar de Apoio à Educação Inclusiva](artigo-0012.md)
 
 [Artigo 13.º — Centro de apoio à aprendizagem](artigo-0013.md)
 
@@ -38,9 +40,9 @@
 
 [Artigo 15.º — Escolas de referência para a educação bilingue](artigo-0015.md)
 
-[Artigo 16.º — Escolas de referência para a intervenção precoce na infância](artigo-0016.md)
+[Artigo 16.º — Escolas de suporte ao Sistema Nacional de Apoio à Inclusão](artigo-0016.md)
 
-[Artigo 17.º — Centros de recursos de tecnologias de informação e comunicação](artigo-0017.md)
+[Artigo 17.º — Centros de Competências para a Acessibilidade e a Inclusão](artigo-0017.md)
 
 [Artigo 18.º — Centros de recursos para a inclusão](artigo-0018.md)
 
@@ -48,17 +50,19 @@
 
 ### Capítulo IV — Determinação da necessidade de medidas de suporte à aprendizagem e à inclusão
 
-[Artigo 20.º — Processo de identificação da necessidade de medidas](artigo-0020.md)
+[Artigo 20.º — Identificação e análise da necessidade de medidas](artigo-0020.md)
 
-[Artigo 21.º — Relatório técnico-pedagógico](artigo-0021.md)
+[Artigo 20.º-A — Gestão de apoio à inclusão](artigo-0020-a.md)
 
-[Artigo 22.º — Aprovação do relatório técnico-pedagógico](artigo-0022.md)
+[Artigo 21.º — Plano de Desenvolvimento Integral](artigo-0021.md)
+
+[Artigo 22.º — Aprovação do Plano de Desenvolvimento Integral](artigo-0022.md)
 
 [Artigo 23.º — Identificação da necessidade de frequência de áreas curriculares específicas](artigo-0023.md)
 
 [Artigo 24.º — Programa educativo individual](artigo-0024.md)
 
-[Artigo 25.º — Plano individual de transição](artigo-0025.md)
+[Artigo 25.º — Transição para a vida pós-escolar](artigo-0025.md)
 
 [Artigo 26.º — Confidencialidade e proteção dos dados](artigo-0026.md)
 
@@ -84,7 +88,7 @@
 
 [Artigo 35.º — Constituição das equipas multidisciplinares de apoio à educação inclusiva](artigo-0035.md)
 
-[Artigo 36.º — Acolhimento de valências](artigo-0036.md)
+[Artigo 36.º — Salvaguarda de direitos](artigo-0036.md)
 
 [Artigo 37.º — Regulamentação](artigo-0037.md)
 

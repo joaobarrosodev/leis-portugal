@@ -1,12 +1,12 @@
 ###### Artigo 28.º — Adaptações ao processo de avaliação
 
-1 - As escolas devem assegurar a todos os alunos o direito à participação no processo de avaliação.
+1 - As escolas devem assegurar a todas as crianças e jovens o direito à participação no processo de avaliação, em condições de equidade.
 
 2 - Constituem adaptações ao processo de avaliação:
 
 a) A diversificação dos instrumentos de recolha de informação, tais como, inquéritos, entrevistas, registos vídeo ou áudio;
 
-b) Os enunciados em formatos acessíveis, nomeadamente braille, tabelas e mapas em relevo, daisy, digital;
+b) Os enunciados em formatos acessíveis, nomeadamente, braille, tabelas e mapas em relevo, digitais, com ou sem figuras;
 
 c) A interpretação em LGP;
 
@@ -22,11 +22,15 @@ h) A utilização de sala separada;
 
 i) As pausas vigiadas;
 
-j) O código de identificação de cores nos enunciados.
+j) O código de identificação de cores nos enunciados;
 
-3 - As adaptações ao processo de avaliação interna são da competência da escola, sem prejuízo da obrigatoriedade de publicitar os resultados dessa avaliação nos momentos definidos pela escola para todos os alunos.
+k) A utilização de instrumentos de apoio à aplicação de critérios de classificação de provas para as crianças e jovens com dislexia ou perturbação específica da linguagem, conforme previsto no Regulamento das Provas de Avaliação Externa e das Provas de Equivalência à Frequência dos Ensinos Básico e Secundário;
 
-4 - No ensino básico, as adaptações ao processo de avaliação externa são da competência da escola, devendo ser fundamentadas, constar do processo do aluno e ser comunicadas ao Júri Nacional de Exames.
+l) A prestação à distância, por meios eletrónicos, das provas de aptidão profissional, por autorização da escola, mediante proposta da EMAEI aprovada pelo conselho pedagógico.
+
+3 - As adaptações ao processo de avaliação interna são da competência da escola, sem prejuízo da obrigatoriedade de publicitar os resultados dessa avaliação nos momentos definidos pela escola para as crianças e jovens.
+
+4 - No ensino básico, as adaptações ao processo de avaliação externa são da competência da escola, devendo ser fundamentadas, constar do processo individual da criança ou jovem e ser comunicadas ao Júri Nacional de Exames.
 
 5 - No ensino secundário, é da competência da escola decidir fundamentadamente e comunicar ao Júri Nacional de Exames as seguintes adaptações ao processo de avaliação externa:
 
@@ -54,9 +58,15 @@ b) O acompanhamento por um docente;
 
 c) A utilização de instrumentos de apoio à aplicação de critérios de classificação de provas para alunos com dislexia ou perturbação específica da linguagem, conforme previsto no Regulamento das provas de avaliação externa;
 
-d) A utilização de tempo suplementar.
+d) A utilização de tempo suplementar;
 
-7 - As adaptações ao processo de avaliação externa devem constar do processo do aluno.
+e) A realização de provas digitais, com ou sem figuras;
+
+f) A realização de provas ampliadas.
+
+7 - As adaptações ao processo de avaliação externa devem constar do processo individual da criança ou jovem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 208/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2026-1190370815), em vigor a partir de 2026-11-04, com efeitos a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2023 - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2023-216154388), em vigor a partir de 2023-07-26
 

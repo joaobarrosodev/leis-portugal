@@ -17,3 +17,5 @@ c) Estratégias para a transição entre ciclos e níveis de educação e ensino
 5 - O programa educativo individual e o plano individual de intervenção precoce são complementares, devendo ser garantida a necessária coerência, articulação e comunicação entre ambos.
 
 6 - O programa educativo individual e o plano de saúde individual são complementares no caso de crianças com necessidades de saúde especiais, devendo ser garantida a necessária coerência, articulação e comunicação entre ambos.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 208/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2026-1190370815), em vigor a partir de 2026-11-04, com efeitos a partir de 2027-01-01.

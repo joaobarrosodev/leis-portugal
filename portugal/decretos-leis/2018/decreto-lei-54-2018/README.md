@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-07-06 | Decreto-Lei n.º 54/2018 |
 | 2019-09-14 | Declaração de Retificação n.º 47/2019 e mais 1 ato |
 | 2023-07-26 | Decreto-Lei n.º 62/2023 |
+| 2026-11-04 | Decreto-Lei n.º 208/2026 |
