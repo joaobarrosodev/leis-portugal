@@ -62,4 +62,8 @@ b) Para os técnicos especializados para o exercício de funções não docentes
 
 18 - Os candidatos colocados ao abrigo da contratação de escola que tenham sido opositores à reserva de recrutamento e cuja colocação caduque podem regressar ao concurso referido no artigo 37.º para efeitos de nova colocação.
 
+> Nota: [Artigo 28.º, Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816) Mantém-se em vigor disposições do presente artigo relativas à contratação de técnicos especializados.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

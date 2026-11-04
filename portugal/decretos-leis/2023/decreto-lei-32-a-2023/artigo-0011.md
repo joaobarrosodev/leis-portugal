@@ -17,3 +17,5 @@ iii) Com o número de dias de serviço docente ou equiparado prestado anteriorme
 3 - Para efeitos de aplicação do presente artigo, é contado como tempo de serviço o prestado pelos docentes em regime de contrato de trabalho em funções públicas a termo resolutivo, ainda que não satisfaça a verificação do requisito do tempo mínimo exigido para a avaliação de desempenho.
 
 4 - À graduação profissional dos docentes com contrato de trabalho em funções públicas por tempo indeterminado, com formação especializada em educação especial, ao abrigo do disposto na alínea a) do n.º 1 do artigo 56.º do ECD, é aplicado o disposto no n.º 1, relevando para o efeito, a classificação profissional da graduação obtida no curso de especialização, sendo considerado o dia 1 de setembro do ano civil em que o docente concluiu a formação especializada, nos termos da Portaria n.º 212/2009, de 23 de fevereiro.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

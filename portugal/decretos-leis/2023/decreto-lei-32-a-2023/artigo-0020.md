@@ -7,3 +7,5 @@
 3 - As vagas que excedam as necessidades permanentes dos respetivos AE/EnA e dos QZP não são objeto de recuperação nos termos do n.º 1.
 
 4 - Os candidatos aos concursos interno e externo podem indicar, de entre as suas preferências, os quadros de AE/EnA e QZP em que pretendem ser colocados, independentemente de naqueles existirem vagas a ocupar à data de abertura do concurso.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

@@ -13,3 +13,5 @@ c) No terceiro momento, as entidades responsáveis procedem a nova validação c
 3 - O processo de validação é realizado exclusivamente em formato eletrónico.
 
 4 - A não validação de um dado da candidatura nos termos da alínea c) do n.º 2 por parte das entidades de validação determina a exclusão do candidato nas listas provisórias.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

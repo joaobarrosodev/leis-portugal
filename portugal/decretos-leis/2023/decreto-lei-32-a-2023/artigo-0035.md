@@ -11,3 +11,5 @@
 5 - A ordenação dos candidatos à contratação inicial a que se refere o n.º 2 é feita de acordo com as prioridades fixadas para o concurso externo, com a respetiva graduação nos termos do artigo 11.º e tendo em conta as preferências indicadas.
 
 6 - Os verbetes contendo a transcrição informática das preferências manifestadas são disponibilizados aos candidatos por via eletrónica.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

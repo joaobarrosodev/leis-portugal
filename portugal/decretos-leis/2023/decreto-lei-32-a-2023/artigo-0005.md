@@ -29,3 +29,5 @@ iv) Contratação de escola.
 7 - A satisfação de necessidades temporárias é assegurada pela colocação de docentes candidatos à mobilidade interna e pela contratação a termo resolutivo.
 
 8 - A satisfação de necessidades temporárias, quando assegurada pelos concursos de contratação inicial, de reserva de recrutamento e de contratação de escola, com celebração de contrato de trabalho em funções públicas a termo resolutivo, tem por limite máximo o termo do ano escolar.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

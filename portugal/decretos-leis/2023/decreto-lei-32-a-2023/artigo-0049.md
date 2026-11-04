@@ -17,3 +17,5 @@ b) Com o resultado da divisão por 365, com arredondamento às milésimas, do re
 i) Do número de dias de serviço docente ou equiparado, contado a partir do dia 1 de setembro do ano civil em que o docente obteve a dispensa da profissionalização, para o grupo de docência a que é opositor, até ao dia 31 de agosto do ano imediatamente anterior ao da data da abertura do concurso;
 
 ii) Com o número de dias de serviço docente ou equiparado prestado anteriormente à obtenção da dispensa da profissionalização, ponderado pelo fator 0,5, com arredondamento às milésimas.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

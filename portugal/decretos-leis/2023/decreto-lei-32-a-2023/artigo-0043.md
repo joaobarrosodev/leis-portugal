@@ -25,3 +25,5 @@ e) Estabelecimentos do ensino português no estrangeiro, incluindo ainda o exerc
 f) Estabelecimentos de ensino particular ou cooperativo com contrato de associação.
 
 3 - Para o preenchimento das vagas a que se refere o n.º 1, é aplicável o disposto no artigo 7.º sendo os docentes ordenados na prioridade prevista na alínea a) do n.º 3 do artigo 10.º, sem prejuízo do artigo 54.º .
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

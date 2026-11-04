@@ -7,3 +7,5 @@
 3 - Não são admitidas alterações aos campos da candidatura eletrónica que impliquem a redefinição da opção de candidatura inicialmente manifestada e que configurem uma nova candidatura.
 
 4 - Os campos não alteráveis constam do aviso de abertura do concurso.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

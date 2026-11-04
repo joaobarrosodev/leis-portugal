@@ -27,3 +27,5 @@ c) Estabelecimentos do ensino superior público;
 d) Estabelecimentos ou instituições de ensino dependentes ou sob a tutela de outros ministérios que tenham protocolo com o Ministério da Educação;
 
 e) Estabelecimentos do ensino português no estrangeiro, incluindo ainda o exercício de funções docentes como agentes da cooperação portuguesa nos termos do correspondente estatuto jurídico.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

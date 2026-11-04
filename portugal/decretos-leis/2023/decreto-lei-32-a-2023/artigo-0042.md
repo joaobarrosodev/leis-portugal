@@ -39,3 +39,5 @@ e) Concordância expressa das partes.
 14 - Os contratos de trabalho em funções públicas e as renovações são outorgados pelo(s) órgão(s) de direção do(s) AE/EnA em representação do Estado.
 
 15 - Os modelos destinados à celebração do contrato de trabalho em funções públicas e à renovação são aprovados pela DGAE, estando disponibilizados na respetiva aplicação informática.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

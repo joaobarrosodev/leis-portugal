@@ -39,3 +39,5 @@ d) A ordenação dos candidatos obedece à regra da graduação profissional.
 10 - Ao concurso previsto no número anterior aplica-se o disposto nos n.os 3 e 4 do artigo 6.º, no n.º 1, nas alíneas a), b) e c) do n.º 2, no n.º 3 e nos n.os 5 a 7 do artigo 7.º, nos artigos 11.º a 13.º, nos n.os 1 e 4 do artigo 14.º e nos artigos 15.º, 16.º, 18.º, 46.º e 47.º, com exceção das normas referentes a listas de não colocação.
 
 11 - Nos procedimentos de reserva de recrutamento e de contratação de escola, a realizar no ano de 2023/2024, aplica-se o previsto no n.º 6 do artigo 38.º e na alínea b) do n.º 2 do artigo 39.º
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

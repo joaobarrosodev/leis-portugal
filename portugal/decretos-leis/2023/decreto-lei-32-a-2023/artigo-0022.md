@@ -11,3 +11,5 @@ c) Docentes de carreira das Regiões Autónomas.
 2 - São opositores ao concurso interno os docentes sem componente letiva.
 
 3 - Os docentes na situação de licença sem remuneração de longa duração podem candidatar-se ao concurso interno desde que tenham requerido o regresso ao AE/EnA de origem ou ao QZP até ao final do mês de fevereiro do ano escolar anterior àquele em que pretendem regressar e tenham sido informados de inexistência de vaga.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

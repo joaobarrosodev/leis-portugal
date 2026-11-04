@@ -7,3 +7,5 @@
 3 - A denúncia do contrato de trabalho pelo candidato no decurso do período experimental impede o seu regresso à reserva de recrutamento, bem como outra colocação no mesmo AE/EnA nesse ano escolar e obsta à mudança de índice nos termos previstos nos n.os 2 e 4 do artigo anterior.
 
 4 - A denúncia do contrato de trabalho pelo candidato fora do período experimental impede a celebração de qualquer outro contrato de trabalho ao abrigo do presente decreto-lei no mesmo ano escolar.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.

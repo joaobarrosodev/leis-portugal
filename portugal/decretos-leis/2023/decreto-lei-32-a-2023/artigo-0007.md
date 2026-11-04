@@ -37,3 +37,5 @@ c) A apresentação da fotocópia simples da declaração emitida pela entidade 
 11 - O número de candidato de acesso aos formulários eletrónicos obtido na primeira candidatura mantém-se inalterado para efeitos de candidatura a concursos em anos subsequentes.
 
 12 - A falta de habilitação determina a exclusão da candidatura ou a nulidade da colocação e do subsequente vínculo de emprego público, a declarar pelo diretor-geral da DGAE.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 209/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816), em vigor a partir de 2026-11-04.
