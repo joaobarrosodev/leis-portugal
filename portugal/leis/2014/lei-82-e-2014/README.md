@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2026-01-01 | Lei n.º 73-A/2025 |
 | 2026-05-25 | Decreto-Lei n.º 97/2026 |
 | 2026-06-08 | Lei n.º 26/2026 |
+| 2026-11-05 | Decreto-Lei n.º 212/2026 |
