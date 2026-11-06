@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-07-03 | Decreto Legislativo Regional n.º 2/2025/M |
 | 2025-07-29 | Decreto Legislativo Regional n.º 3/2025/M |
 | 2025-12-31 | Decreto Legislativo Regional n.º 8/2025/M |
+| 2026-11-06 | Decreto Legislativo Regional n.º 17/2026/M |
