@@ -18,7 +18,7 @@ b) Nos casos de sujeitos passivos já registados e abrangidos pelo regime normal
 
 5 - Os sujeitos passivos abrangidos pela alínea b) do n.º 1 que tenham obtido, no ano civil anterior, um volume de negócios igual ou superior a 650 000 €, devem apresentar a declaração a que se refere o artigo 32.º durante o mês de janeiro seguinte, ficando obrigados ao envio da declaração periódica mensal a partir de 1 de janeiro do ano da sua apresentação.
 
-6 - O disposto na alínea b) do n.º 1 não é aplicável aos sujeitos passivos que tenham exercido a opção prevista no n.º 8 do artigo 27.º e aos inscritos no registo de reembolso mensal previsto no n.º 8 do artigo 22.º
+6 - O disposto na alínea b) do n.º 1 não é aplicável aos sujeitos passivos que tenham exercido a opção prevista no n.º 8 do artigo 27.º, aos inscritos no registo de reembolso mensal previsto no n.º 8 do artigo 22.º, não sendo igualmente aplicável aos que realizem transmissões de combustíveis, designadamente de gasolina, gasóleo e petróleo carburante.
 
 7 - Para efeitos do n.º 1, sempre que o volume de negócios respeitar a uma fracção do ano, é convertido num volume de negócios anual correspondente.
 
@@ -27,6 +27,8 @@ b) Nos casos de sujeitos passivos já registados e abrangidos pelo regime normal
 9 - Para efeitos do disposto no n.º 1, consideram-se cumpridos os prazos aí previstos desde que a data da sua transmissão tenha ocorrido até ao termo desses prazos.
 
 10 - As declarações periódicas, nos termos da alínea a) do n.º 1, relativas ao mês de junho, e nos termos da alínea b) do n.º 1, relativas ao segundo trimestre, devem ser enviadas até 20 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238), em vigor a partir de 2026-11-06.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 

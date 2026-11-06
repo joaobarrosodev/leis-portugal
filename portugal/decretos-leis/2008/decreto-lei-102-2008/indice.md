@@ -250,6 +250,12 @@
 
 [Artigo 75.º — Exclusão dos regimes especiais](anexo-iv/artigo-0075.md)
 
+[Artigo 75.º-A — Inversão do sujeito passivo aplicável à cadeia de fornecimento de combustíveis sujeitos a impostos especiais de consumo](anexo-iv/artigo-0075-a.md)
+
+[Artigo 75.º-B — Obrigações de faturação e de comunicação](anexo-iv/artigo-0075-b.md)
+
+[Artigo 75.º-C — Disposições complementares](anexo-iv/artigo-0075-c.md)
+
 #### Secção V — Disposições comuns
 
 [Artigo 76.º — Centralização da escrita](anexo-iv/artigo-0076.md)
