@@ -288,7 +288,7 @@
 
 [Artigo 98.º — Constituição de entrepostos fiscais](anexo/artigo-0098.md)
 
-[Artigo 99.º — Obrigações do destinatário registado e do destinatário registado temporário](anexo/artigo-0099.md)
+[Artigo 99.º — Obrigações do destinatário registado, do destinatário registado temporário e do destinatário certificado](anexo/artigo-0099.md)
 
 [Artigo 100.º — Circulação](anexo/artigo-0100.md)
 
