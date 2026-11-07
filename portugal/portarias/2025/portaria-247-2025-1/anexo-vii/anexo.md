@@ -22,7 +22,7 @@ São consideradas elegíveis as despesas relacionadas com as atividades a desenv
 
 7 - Outro tipo de despesas associadas a investimentos intangíveis indispensáveis à prossecução dos objetivos do projeto;
 
-8 - As despesas de elaboração e acompanhamento da candidatura, limitadas a 2 %, da despesa elegível apurada na análise.
+8 - As despesas de elaboração e acompanhamento da candidatura, limitadas a 2 %, da despesa elegível apurada na análise;
 
 Despesas não elegíveis:
 
@@ -32,6 +32,10 @@ Despesas não elegíveis:
 
 11 - Equipamentos em estado de uso;
 
-12 - Trabalhos para a própria empresa.
+12 - Trabalhos para a própria empresa;
+
+13 - IVA.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 496/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/496-2026-1192107482), em vigor a partir de 2026-11-07, com efeitos a partir de 2025-05-31.
 
 > Alterado pelo/a Anexo X do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2025-09-09, com efeitos a partir de 2025-05-31.

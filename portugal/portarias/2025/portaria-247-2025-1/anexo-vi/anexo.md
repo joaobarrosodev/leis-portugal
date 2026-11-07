@@ -135,15 +135,15 @@ Decreto-Lei n.º 9/2025
 | 47750 | Comércio a retalho de produtos cosméticos e de higiene. |
 | 71120 | Atividades de engenharia e técnicas afins. |
 | 71200 | Atividades de ensaios e análises técnicas. |
-| 74992 | Outras atividades de consultoria, científicas, técnicas e similares, diversas, n. e., exceto agentes de profissionais desportivos. |
 | 75000 | Atividades veterinárias. |
 | 85591 | Formação profissional. |
 | 86950 | Atividades de fisioterapia. |
 | 86993 | Outras atividades de saúde humana, diversas, n. e. |
 | 96230 | Atividades de centros de bem-estar, saunas e banhos de vapor. |
+| 25992 | Fabricação de outros produtos metálicos diversos, n.e. |
+| (1) Apenas preparação e fiação de fibras naturais. |  |
+| (2) Apenas as atividades que não sejam incluídas no conceito de cadeias curtas, com mais de um intermediário. |  |
 
-(1) Apenas preparação e fiação de fibras naturais.
-
-(2) Apenas as atividades que não sejam incluídas no conceito de cadeias curtas, com mais de um intermediário.
+> Alterado pelo/a Anexo I do/a [Portaria n.º 496/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/496-2026-1192107482), em vigor a partir de 2026-11-07, com efeitos a partir de 2025-05-31.
 
 > Alterado pelo/a Anexo X do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2025-09-09, com efeitos a partir de 2025-05-31.
