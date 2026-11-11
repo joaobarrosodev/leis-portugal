@@ -7,3 +7,5 @@
 3 - Os apoios referidos nos números anteriores serão atribuídos por despacho do membro do Governo Regional que tutele o Serviço e publicados na 2.ª série do Jornal Oficial.
 
 4 - A competência referida no número anterior pode ser delegada.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.

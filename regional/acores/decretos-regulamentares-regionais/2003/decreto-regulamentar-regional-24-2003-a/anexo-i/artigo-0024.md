@@ -39,3 +39,5 @@ q) Colaborar na execução das competências dos outros serviços do SRPCBA.
 2 - A estrutura operacional será desenvolvida por portaria do membro do Governo Regional que tutele a protecção civil.
 
 3 - De acordo com a estrutura referida no número anterior, poderão ser nomeados coordenadores.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.

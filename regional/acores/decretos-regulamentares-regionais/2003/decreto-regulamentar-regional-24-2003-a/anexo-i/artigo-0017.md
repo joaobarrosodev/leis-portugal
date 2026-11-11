@@ -49,3 +49,5 @@ u) Desenvolver e gerir os meios informáticos, em articulação com os demais se
 3 - O SAG articula-se funcionalmente com os serviços de apoio técnico e de apoio instrumental da secretaria regional que tutela o SRPCBA.
 
 4 - O SAG compreende a Secção Administrativa e Financeira (SAF).
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.

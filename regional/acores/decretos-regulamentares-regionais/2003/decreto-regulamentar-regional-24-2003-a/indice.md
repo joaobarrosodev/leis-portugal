@@ -1,6 +1,6 @@
 # Decreto Regulamentar Regional n.º 24/2003/A
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -12,13 +12,19 @@
 
 ## Anexo I — Orgânica do Serviço Regional de Protecção Civil e Bombeiros dos Açores
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
+
 ### Capítulo I — Natureza e atribuições
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
 
 [Artigo 1.º — Natureza](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Atribuições](anexo-i/artigo-0002.md)
 
 ### Capítulo II — Serviços regional e municipais de protecção civil
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
 
 [Artigo 3.º — Estrutura](anexo-i/artigo-0003.md)
 
@@ -30,7 +36,11 @@
 
 ### Capítulo III — Órgãos, serviços e competências
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
+
 #### Secção I — Órgãos
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
 
 [Artigo 7.º — Órgãos do Serviço Regional](anexo-i/artigo-0007.md)
 
@@ -52,7 +62,11 @@
 
 #### Secção II — Serviços
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
+
 ##### Subsecção I — Serviços centrais
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
 
 [Artigo 16.º — Estrutura](anexo-i/artigo-0016.md)
 
@@ -76,6 +90,8 @@
 
 ##### Subsecção II — Unidades desconcentradas
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
+
 [Artigo 26.º — Delegados](anexo-i/artigo-0026.md)
 
 [Artigo 27.º — Competências dos delegados](anexo-i/artigo-0027.md)
@@ -86,6 +102,8 @@
 
 ##### Subsecção III — Centro de Formação
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
+
 [Artigo 30.º — Caracterização](anexo-i/artigo-0030.md)
 
 [Artigo 31.º — Articulação funcional](anexo-i/artigo-0031.md)
@@ -93,6 +111,8 @@
 [Artigo 32.º — Delegação de competências](anexo-i/artigo-0032.md)
 
 ### Capítulo IV — Do pessoal do SRPCBA
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
 
 [Artigo 33.º — Quadro de pessoal](anexo-i/artigo-0033.md)
 
@@ -115,6 +135,8 @@
 [Artigo 42.º — Trabalho por turnos](anexo-i/artigo-0042.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
 
 [Artigo 43.º — Símbolo](anexo-i/artigo-0043.md)
 

@@ -15,3 +15,5 @@ d) Conceber, programar e realizar acções de formação e aperfeiçoamento prof
 e) Conceber, programar e realizar acções de formação e aperfeiçoamento profissional no âmbito da prestação de cuidados de saúde em situação de emergência.
 
 3 - Sempre que tal se justifique ou seja solicitado, poderá o CF promover acções de formação em domínios conexos ou complementares ao da actividade do SRPCBA.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.

@@ -1,5 +1,3 @@
-Decreto Regulamentar Regional n.º 24/2003/A
-
 O Decreto Legislativo Regional n.º 7/99/A, de 19 de Março, reformulou e aperfeiçoou o enquadramento orgânico da protecção civil e bombeiros dos Açores, preconizando, no seu artigo 22.º, que as matérias respeitantes à organização, funcionamento, quadros de pessoal e respectivo estatuto dos serviços de protecção civil e suas estruturas inspectivas, bem como as suas atribuições e competências seriam aprovadas, mediante decreto regulamentar regional, de acordo com o que dispõe o n.º 5 do artigo 17.º da Lei n.º 113/91, de 29 de Agosto.
 
 As experiências recentes de sujeição a fenómenos que comportam riscos naturais e riscos industriais e tecnológicos, conjugadas com a descontinuidade do território, determinaram a reorganização da estrutura de prevenção e intervenção do Serviço Regional de Protecção Civil e Bombeiros dos Açores (SRPCBA).
@@ -23,3 +21,5 @@ Por outro lado, valoriza-se, no âmbito de um serviço eficaz de protecção civ
 Foi ouvida a Federação de Bombeiros da Região Autónoma dos Açores.
 
 Assim, em execução do disposto no artigo 22.º do Decreto Legislativo Regional n.º 7/99/A, de 19 de Março, alterado pelos Decretos Legislativos Regionais n.os 25/2000/A, de 9 de Agosto, e 15/2002/A, de 30 de Abril, e nos termos da alínea d) do n.º 1 do artigo 227.º da Constituição e da alínea o) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional decreta o seguinte:
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 23/2026/A - Diário da República n.º 218/2026, Série I de 2026-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2026-1193730363), em vigor a partir de 2026-11-11.
