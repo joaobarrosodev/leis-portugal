@@ -22,6 +22,8 @@
 
 [Artigo 6.º — Definição](artigo-0006.md)
 
+[Artigo 6.º-A — Entrada em serviço de históricos que se encontrem em exploração](artigo-0006-a.md)
+
 [Artigo 7.º — Alterações de instalações](artigo-0007.md)
 
 #### Secção III — Exploração das instalações
