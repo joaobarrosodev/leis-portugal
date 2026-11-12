@@ -5,3 +5,5 @@
 2 - As empresas referidas no número anterior dispõem de 12 meses para se adaptarem ao regime previsto no Decreto-Lei n.º 270/2003, de 28 de Outubro, alterado pelo presente decreto-lei.
 
 3 - Cabe ao IMTT, por meio de recomendação, instrução ou regulamento, determinar o modo pelo qual se fará a necessária adaptação ao regime legal.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 215/2026 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2026-1194495725), em vigor a partir de 2026-11-12.
