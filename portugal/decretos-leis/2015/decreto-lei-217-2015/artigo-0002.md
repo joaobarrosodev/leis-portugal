@@ -28,8 +28,14 @@ b) Cujas funções essenciais sejam exercidas por um organismo não controlado p
 
 10 - O disposto no número anterior aplica-se ainda que as redes referidas sejam também utilizadas para serviços de transporte de mercadorias.
 
-11 - O serviço de transporte ferroviário de passageiros realizado com fins exclusivamente turísticos ou históricos está excluído do âmbito de aplicação do presente decreto-lei, sem prejuízo do dever de cumprimento, pelos seus veículos, das regras e regulamentos nacionais de segurança especificamente definidos pelo Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), destinados a garantir uma circulação segura, nos termos do disposto no n.º 5 do artigo 4.º do Decreto-Lei n.º 270/2003, de 28 de outubro, na sua redação atual.
+11 - O serviço de transporte ferroviário de passageiros realizado com fins exclusivamente turísticos ou históricos está excluído do âmbito de aplicação do presente decreto-lei, sem prejuízo do dever de cumprimento, pelos seus veículos, das regras e regulamentos nacionais de segurança especificamente definidos pela AMT enquanto autoridade nacional de segurança ferroviária, destinados a garantir uma circulação segura, nos termos do disposto no n.º 5 do artigo 4.º do
 
-12 - Sem prejuízo do disposto nos números anteriores, podem ser impostos às empresas ferroviárias requisitos de acesso à atividade e utilizações das infraestruturas ferroviárias excluídas do âmbito de aplicação do presente decreto-lei, por deliberação do IMT, I. P., de acordo com as regras de acesso à atividade, de âmbito nacional ou europeu, aplicáveis.
+Decreto-Lei n.º 270/2003
+
+, de 28 de outubro.
+
+12 - Sem prejuízo do disposto nos números anteriores, podem ser impostos às empresas ferroviárias requisitos de acesso à atividade e utilizações das infraestruturas ferroviárias excluídas do âmbito de aplicação do presente decreto-lei, por deliberação da AMT enquanto autoridade nacional de segurança ferroviária, de acordo com as regras de acesso à atividade, de âmbito nacional ou europeu.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 215/2026 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2026-1194495725), em vigor a partir de 2026-11-12.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

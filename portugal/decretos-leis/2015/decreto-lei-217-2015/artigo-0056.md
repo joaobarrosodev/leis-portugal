@@ -28,11 +28,11 @@ j) Ao cumprimento dos requisitos, incluindo os relativos a conflitos de interess
 
 4 - A AMT deve cooperar com o IMT, I. P., relativamente às matérias de segurança ferroviária e de acesso à atividade de transporte ferroviário.
 
-5 - A AMT e o IMT, I. P., devem assegurar, em conjunto, um quadro de partilha de informações e de cooperação destinado a evitar efeitos adversos na concorrência ou na segurança do mercado ferroviário, devendo esse quadro incluir um mecanismo que permita que:
+5 - A AMT e o IMT, I. P., devem assegurar, em conjunto, um quadro de partilha de informações e de cooperação destinado a evitar efeitos adversos na concorrência, devendo esse quadro incluir um mecanismo que permita que:
 
-a) A AMT apresente recomendações ao IMT, I. P., em matérias relacionadas com segurança e o acesso à atividade que possam afetar a concorrência no mercado ferroviário;
+a) A AMT apresente recomendações ao IMT, I. P., em matérias relacionadas com o acesso à atividade e segurança ferroviária que possam afetar a concorrência no mercado ferroviário;
 
-b) O IMT, I. P., apresente recomendações à AMT sobre questões que afetem a segurança.
+b) O IMT, I. P., apresente recomendações à AMT sobre questões que afetem o acesso à atividade.
 
 6 - Sem prejuízo da independência da AMT e do IMT, I. P., no âmbito das respetivas atribuições e competências, cada entidade, antes de adotar as suas decisões, deve examinar as recomendações referidas no número anterior, devendo fundamentar em caso de discordância.
 
@@ -71,5 +71,7 @@ b) O IMT, I. P., apresente recomendações à AMT sobre questões que afetem a s
 23 - Cabe à AMT verificar os acordos de cooperação previstos no n.º 6 do artigo 7.º-C.
 
 24 - A AMT deve definir as regras e princípios subjacentes à tomada das decisões para as quais seja competente ao abrigo do presente decreto-lei, através de regulamento ou deliberação.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 215/2026 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2026-1194495725), em vigor a partir de 2026-11-12.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01.

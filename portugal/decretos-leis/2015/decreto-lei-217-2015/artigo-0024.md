@@ -45,3 +45,7 @@ m) Desrespeito pela empresa dos acordos aplicáveis ao transporte internacional 
 9 - Sem prejuízo dos casos comprovadamente urgentes, os atos de suspensão ou revogação de licenças estão sujeitos à tramitação prevista no Código de Procedimento Administrativo.
 
 10 - A emissão, a suspensão, a alteração ou a revogação de uma licença deve ser comunicada imediatamente à Agência Ferroviária Europeia.
+
+11 - No exercício de competências previstas no presente artigo, o IMT, I. P., articula-se com a AMT enquanto autoridade nacional de segurança ferroviária.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 215/2026 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2026-1194495725), em vigor a partir de 2026-11-12.
