@@ -4,7 +4,7 @@
 
 Polo de captação de Água das Casas
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Água Travessa
 
@@ -20,11 +20,13 @@ Poço e Dreno
 
 Polo de captação de Amoreira
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Arrancada
 
-Dreno(ver documento original)
+Dreno
+
+(ver documento original)
 
 Polo de captação de Arreciadas
 
@@ -72,7 +74,7 @@ LRS2
 
 Polo de captação de Casal das Mansas
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Chaminé
 
@@ -88,19 +90,19 @@ SL1
 
 Polo de captação de Esteveira
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Lampreia
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Martinchel
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Matagosa
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Pego
 
@@ -114,7 +116,7 @@ AC1
 
 AC2
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de S. Macário
 
@@ -180,13 +182,13 @@ FD2
 
 Polo de captação de Vale de Açor
 
-(Revogado.)
+[Revogado.]
 
 Polo de captação de Abrantes
 
-JK5
+[Revogado.]
 
-(ver documento original)
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 511/2026/1 - Diário da República n.º 225/2026, Série I de 2026-11-19](https://diariodarepublica.pt/dr/detalhe/portaria/511-2026-1196568808), em vigor a partir de 2026-11-20.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 294/2025/1 - Diário da República n.º 171/2025, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/294-2025-934278893), em vigor a partir de 2025-09-06
 

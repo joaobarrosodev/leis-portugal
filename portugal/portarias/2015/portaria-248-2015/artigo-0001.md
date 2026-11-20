@@ -56,9 +56,11 @@ z) FD2 do polo de captação de Vale das Mós;
 
 aa) [Revogada.]
 
-bb) JK5 do polo de captação de Abrantes.
+bb) [Revogada.]
 
 2 - As coordenadas das captações referidas no número anterior constam do anexo i à presente portaria, que dela faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 511/2026/1 - Diário da República n.º 225/2026, Série I de 2026-11-19](https://diariodarepublica.pt/dr/detalhe/portaria/511-2026-1196568808), em vigor a partir de 2026-11-20.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 294/2025/1 - Diário da República n.º 171/2025, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/294-2025-934278893), em vigor a partir de 2025-09-06.
 

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-08-17 | Portaria n.º 248/2015 |
 | 2023-08-12 | Portaria n.º 259/2023 |
 | 2025-09-06 | Portaria n.º 294/2025/1 |
+| 2026-11-20 | Portaria n.º 511/2026/1 |

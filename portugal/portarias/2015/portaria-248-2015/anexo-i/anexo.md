@@ -44,7 +44,9 @@
 | Dreno 5 | -6235,9 | -27223,9 |  |
 | Vale das Mós | FD2 | 6235,9 | -35662,7 |
 | Vale de Açor | [Revogado.] | [Revogado.] | [Revogado.] |
-| Abrantes | JK5 | -6703,4 | -21898,0 |
+| Abrantes | [Revogado.] | [Revogado.] | [Revogado.] |
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 511/2026/1 - Diário da República n.º 225/2026, Série I de 2026-11-19](https://diariodarepublica.pt/dr/detalhe/portaria/511-2026-1196568808), em vigor a partir de 2026-11-20.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 294/2025/1 - Diário da República n.º 171/2025, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/294-2025-934278893), em vigor a partir de 2025-09-06.
 
