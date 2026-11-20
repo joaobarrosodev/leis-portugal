@@ -1,46 +1,42 @@
 ###### Artigo 9.º — Proibições na zona de protecção à estrada
 
-1 - É proibida a construção, estabelecimento ou implantação de:
+1 - Nas áreas incluídas na zona de proteção à estrada é proibida a construção, estabelecimento ou implantação de:
 
-a) Vedações de alvenaria, betão ou materiais semelhantes e muros que sirvam de suporte ou revestimento de terrenos sobranceiros nas zonas de visibilidade ou a menos de 2 m das bermas da estrada, valetas ou lancis da estrada.
+a) Vedações, construções e muros que sirvam de suporte ou revestimento de terrenos sobranceiros nas zonas de visibilidade ou a menos de 2 m das bermas da estrada, valetas ou lancis da estrada;
 
-A altura destas vedações não poderá exceder 0,90 m acima do terreno natural, podendo ser encimadas por rede ou grade de ferro com mais de 0,50 m em terrenos de nível ou inferior à plataforma da estrada. Quando os taludes tiverem 0,90 m ou mais, apenas se permite vedação em rede ou grade com soco;
+b) [Revogada.]
 
-b) Edifícios para habitação ou quaisquer construções simples, ainda que removíveis, numa faixa de terreno com a largura de 5 m para cada lado do limite da zona da estrada, excepto nos casos das estradas regionais classificadas como via expresso, em que a referida faixa terá a largura de 7 m e as classificadas como via rápida, em que a referida faixa terá a largura de 10 m;
-
-c) Instalações de carácter industrial ou comercial, nomeadamente fábricas, oficinas, armazéns, restaurantes, hotéis e congéneres, igrejas, recintos de espectáculo, matadouros e quartéis de bombeiros, numa faixa com a largura de 8 m do limite da zona da estrada, excepto nos casos das estradas regionais classificadas como via expresso, em que a referida faixa terá a largura de 12 m e as classificadas como via rápida, em que a referida faixa terá a largura de 20 m;
+c) [Revogada.]
 
 d) Edifícios ou outros obstáculos, independentemente da sua natureza, localizados em pontos de interesse panorâmico, entendendo-se como tais os locais que proporcionam um ângulo de visão alargado, dentro de uma área delimitada pelo eixo da estrada e por uma linha situada a 50 m daquele para cada lado e nas zonas de visibilidade, excepto se a cimalha construtiva do edifício ou o ponto mais alto do obstáculo ficarem 1 m abaixo do ponto mais baixo da rasante;
 
 e) Depósitos de sucata e de materiais ou objectos com mau aspecto, incluindo veículos automóveis inutilizados, contentores, desde que visíveis da estrada, salvo se se tratar de local expressamente preparado e autorizado para o efeito;
 
-f) Depósitos de materiais para venda, nomeadamente madeiras, carros ou máquinas, numa faixa com a largura de 8 m do limite da zona da estrada, excepto nos casos das estradas regionais classificadas como via expresso, em que a referida faixa terá a largura de 12 m e as classificadas como via rápida, em que a referida faixa terá a largura de 20 m, sendo ainda, para além da distância mínima referida, a visibilidade reduzida por sebe e arranjo paisagístico adequado;
+f) [Revogada.]
 
-g) Depósitos de lixos ou entulhos desde que visíveis da estrada, excepto se se tratar de local expressamente preparado e autorizado para o efeito;
+h) Exposição e venda de quaisquer artigos ou produtos, exceto quando realizadas em locais dotados de zona de estacionamento permitido ou de parque de estacionamento, desde que a respetiva ocupação não prejudique o uso público viário, não comprometa as condições de circulação e de segurança rodoviária, não afete a visibilidade do trânsito, nem a estabilidade, conservação e gestão da infraestrutura rodoviária;
 
-h) Exposição e venda, designadamente de artigos regionais ou produtos agrícolas, numa faixa com a largura de 8 m do limite da zona da estrada, excepto nos casos das estradas regionais classificadas como via expresso, em que a referida faixa terá a largura de 12 m e as classificadas como via rápida, em que a referida faixa terá a largura de 20 m, salvo se existir local adequado com parque privativo de modo que o estacionamento de veículos se verifique fora da zona da estrada e seja servido por acessos que respeitem o disposto no presente diploma;
+i) Plantação de árvores ou arbustos nas zonas de visibilidade ou a menos de 2 m do limite da zona da estrada, salvo se a Direção Regional de Estradas, designadamente por razões de segurança ou de ordem estética e ornamental, promover a arborização da estrada ou autorizar que a mesma se faça a distância inferior;
 
-i) Plantação de árvores ou arbustos nas zonas de visibilidade ou a menos de 2 m do limite da zona da estrada, salvo se a Secretaria Regional do Equipamento Social e Ambiente, designadamente por razões de segurança ou de ordem estética e ornamental, promover a arborização da estrada ou autorizar que a mesma se faça a distância inferior;
+j) Alterações do terreno natural por meio de aterros ou escavações nas zonas de visibilidade ou a menos de 20 m do limite da zona da estrada, salvo se devidamente licenciadas pelas entidades competentes, após parecer prévio favorável da Direção Regional de Estradas;
 
-j) Alterações do terreno natural por meio de aterros ou escavações nas zonas de visibilidade ou a menos de 50 m do limite da zona da estrada, salvo se devidamente licenciadas, após parecer favorável da Secretaria Regional do Equipamento Social e Ambiente;
-
-l) Tabuletas, anúncios, reclamos ou quaisquer objectos de publicidade, com ou sem carácter comercial, nas zonas de visibilidade ou a menos de 100 m do limite da zona da estrada, salvo se colocados nas paredes dos próprios edifícios e nunca a menos de 2 m do limite da plataforma da estrada. Exceptuam-se as tabuletas destinadas a identificar instalações públicas ou particulares de interesse geral, desde que autorizadas pela Direcção Regional de Estradas.
+l) Tabuletas, anúncios, reclamos ou quaisquer objetos de publicidade, com ou sem carácter comercial, nas zonas de visibilidade ou a menos de 50 m do limite da zona da estrada no caso das estradas regionais classificadas como via rápida ou via expresso, ou a menos de 20 m do limite da zona da estrada no caso das demais estradas regionais, salvo se colocados nas paredes dos próprios edifícios ou quando se trate de tabuletas destinadas a identificar instalações públicas ou particulares de interesse geral, desde que autorizadas pela Direção Regional de Estradas.
 
 2 - A distância das construções ao limite da zona da estrada mede-se pela parte mais saliente daquelas como escadas, varandas, beirais ou partes semelhantes.
 
-3 - É ainda proibida:
+3 - Na zona de proteção à estrada é ainda proibida:
 
-a) A incidência de focos luminosos que possam prejudicar ou pôr em perigo o trânsito;
+a) A escavação ou qualquer tipo de atividade que prejudique ou ponha em risco a estabilidade das áreas envolventes às fundações de muros de suporte ou outro tipo de infraestruturas da estrada;
 
-b) A produção de fumo proveniente de queimadas, gases tóxicos ou maus cheiros que possam prejudicar ou pôr em perigo o trânsito;
+b) A incidência de focos luminosos que possam prejudicar ou pôr em perigo o trânsito;
 
-c) A instalação de símbolos ou inscrições de carácter fúnebre, visíveis da estrada.
+c) A produção de fumo proveniente de queimadas, gases tóxicos ou maus cheiros que possam prejudicar ou pôr em perigo o trânsito;
 
-4 - A proibição a que se refere o n.º 1 do presente artigo não abrange:
+d) A instalação de símbolos ou inscrições de carácter fúnebre, visíveis da estrada.
 
-a) O estabelecimento de sebes vivas, desde que sejam mantidas aparadas, com a altura máxima de 0,90 m, a distância não inferior a 1 m da zona da estrada, e a construção ou estabelecimento, a título precário, de vedações de fácil remoção, em rede ou fio de arame liso, as quais poderão ser implantadas em soco de alvenaria ou betão, com altura não superior a 0,30 m acima do terreno natural, sempre que daí não resulte qualquer inconveniente para a estrada e com uma altura não superior a 1,40 m acima do terreno natural.
+4 - A proibição prevista no n.º 1 não abrange as seguintes situações, desde que precedidas de parecer prévio favorável da Direção Regional de Estradas:
 
-Tais vedações poderão ser mandadas retirar a todo o tempo, pela Direcção Regional de Estradas, mediante notificação aos proprietários respectivos e sem que lhes seja reconhecido direito a indemnização;
+a) O estabelecimento de sebes vivas, desde que sejam mantidas aparadas, com a altura máxima de 0,90 m e a construção ou estabelecimento, a título precário, de vedações de fácil remoção, em rede ou fio de arame liso, com uma altura não superior a 2 m acima do terreno natural, ambas a distância não inferior a 1 m da zona da estrada, sempre que daí não resulte qualquer inconveniente para a estrada, podendo as sebes vivas e vedações ser mandadas retirar a todo o tempo, pela Direção Regional de Estradas, mediante notificação aos respetivos proprietários e sem que lhes seja reconhecido direito a indemnização;
 
 b) As construções a efectuar à margem de estradas regionais quando atravessem centros populacionais, definidos como urbanos em plano municipal de ordenamento do território ou quando existam alinhamentos definidos aos quais essas construções deverão ficar subordinadas;
 
@@ -48,7 +44,9 @@ c) As construções que comprovadamente se destinem a solucionar problemas socia
 
 d) As construções à margem de estradas regionais, que condicionalismos especiais decorrentes de limitações geológicas e orográficas obriguem à respectiva implantação fora dos limites estabelecidos no n.º 1, desde que sustentados em estudo geológico específico elaborado por técnico habilitado da especialidade.
 
-5 - (Revogado.)
+e) As edificações cuja implantação seja anterior a 5 de setembro de 1993, comprovada pela câmara municipal territorialmente competente com base em elementos cartográficos ou outros meios de registo idóneos, e desde que as ampliações ou alterações posteriores de que tenham sido objeto não tenham agravado os afastamentos ou as condições de segurança da estrada regional.
+
+5 - [Revogado.]
 
 6 - A zona de visibilidade referida no n.º 1 do presente artigo é a zona de visibilidade no interior das concordâncias das ligações ou cruzamentos de estradas regionais entre si ou com vias municipais ou particulares e é limitada por uma linha que se obtém da seguinte maneira:
 
@@ -60,7 +58,9 @@ c) Pela projecção assim determinada traça-se uma recta igualmente inclinada s
 
 d) Quando se trate de concordâncias estabelecidas com raio superior aos indicados no n.º 2 do artigo 7.º deste diploma, é da curva traçada com esse raio que se partirá para obter a linha limite da zona de visibilidade.
 
-7 - (Revogado.)
+7 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 19/2026/M - Diário da República n.º 225/2026, Série I de 2026-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2026-1196568819), em vigor a partir de 2026-11-20.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 41/2012/M - Diário da República n.º 251/2012, Série I de 2012-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2012-190386), em vigor a partir de 2012-12-29.
 

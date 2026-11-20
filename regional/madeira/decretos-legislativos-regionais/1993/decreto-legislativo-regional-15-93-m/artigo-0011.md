@@ -14,6 +14,8 @@ e) Obrigarem-se os proprietários a não exigir indemnização, no caso de futur
 
 2 - Não carecem de autorização, nos termos do presente diploma, as obras de simples conservação, reparação ou limpeza.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 19/2026/M - Diário da República n.º 225/2026, Série I de 2026-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2026-1196568819), em vigor a partir de 2026-11-20.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 41/2012/M - Diário da República n.º 251/2012, Série I de 2012-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2012-190386), em vigor a partir de 2012-12-29.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 25/2010/M - Diário da República n.º 252/2010, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2010-306634), em vigor a partir de 2010-12-31.

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-07-05 | leis-portugal (ato por identificar) |
 | 2010-12-31 | Decreto Legislativo Regional n.º 25/2010/M |
 | 2012-12-29 | Decreto Legislativo Regional n.º 41/2012/M |
+| 2026-11-20 | Decreto Legislativo Regional n.º 19/2026/M |

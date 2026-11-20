@@ -4,9 +4,9 @@
 
 a) Pela ocupação do subsolo da zona da estrada, por cada metro de extensão de canalização ou aqueduto;
 
-b) Pela ocupação temporária de parte da zona da estrada com construções, abrigos móveis ou andaimes, por metro quadrado, em cada mês ou fracção;
+b) Pela ocupação temporária de parte da zona da estrada com construções ou abrigos móveis, por metro quadrado, em cada mês ou fração;
 
-c) Pela passagem de águas de rega pelas valetas da estrada ou em canalizações ao longo da estrada, por cada metro de extensão;
+c) [Revogada.]
 
 d) Pelos passadiços ou atravessamentos no espaço aéreo da estrada, por cada metro;
 
@@ -18,19 +18,23 @@ g) Pela construção, ampliação ou modificação de edifícios, por cada metro
 
 h) Pelo estabelecimento de muros ou vedações de carácter não removível, por cada metro de extensão;
 
-i) Pela implantação temporária de mastros para embandeiramento ou ornamentação, por cada mastro;
+i) [Revogada.]
 
-j) Pela implantação de tabuletas ou objectos de publicidade, por cada metro quadrado ou fracção;
+j) [Revogada.]
 
 l) Pelo estabelecimento ou ampliação de postos de combustível por cada bomba abastecedora de combustível.
 
-2 - O valor das taxas a aplicar será fixado anualmente por portaria conjunta do Vice-Presidente do Governo Regional e do Secretário Regional do Plano e Finanças.
+2 - O valor das taxas a aplicar será fixado anualmente por portaria conjunta dos membros do Governo Regional responsáveis pelas áreas das finanças e das estradas regionais.
 
-3 - São isentas de qualquer taxa:
+3 - Estão isentas de taxas:
 
-a) As obras de igrejas, escolas, hospitais e estabelecimentos de beneficência ou de interesse público;
+a) As obras relativas a edifícios públicos, designadamente escolas, hospitais e estabelecimentos de beneficência, bem como outras consideradas de interesse público;
 
 b) Canalizações de águas e esgotos respeitantes a serviços públicos.
+
+c) Redes técnicas de eletricidade e telecomunicações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 19/2026/M - Diário da República n.º 225/2026, Série I de 2026-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2026-1196568819), em vigor a partir de 2026-11-20.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 41/2012/M - Diário da República n.º 251/2012, Série I de 2012-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2012-190386), em vigor a partir de 2012-12-29.
 

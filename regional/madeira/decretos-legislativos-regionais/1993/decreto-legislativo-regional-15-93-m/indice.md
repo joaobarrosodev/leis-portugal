@@ -14,7 +14,7 @@
 
 ### Capítulo II — Regime aplicável à zona da estrada
 
-[Artigo 5.º — Proibições](artigo-0005.md)
+[Artigo 5.º — Proibições na zona da estrada](artigo-0005.md)
 
 [Artigo 6.º — Obrigações dos proprietários confinantes com a zona da estrada](artigo-0006.md)
 
@@ -36,7 +36,7 @@
 
 ### Capítulo IV — Disposições finais
 
-[Artigo 14.º — Condições de licença, autorização ou parecer](artigo-0014.md)
+[Artigo 14.º — Condições da autorização ou parecer prévio](artigo-0014.md)
 
 [Artigo 15.º — Forma e prazo](artigo-0015.md)
 
@@ -45,6 +45,8 @@
 [Artigo 17.º — Nulidade](artigo-0017.md)
 
 [Artigo 18.º — Excepção](artigo-0018.md)
+
+[Artigo 18.º-A — Acesso a prédios particulares](artigo-0018-a.md)
 
 [Artigo 19.º — Contra-ordenações](artigo-0019.md)
 
