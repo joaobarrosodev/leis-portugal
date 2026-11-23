@@ -1,0 +1,3 @@
+###### Artigo 2.º — Enquadramento estratégico
+
+As Grandes Opções para 2025-2029 concretizam a visão e as estratégias de desenvolvimento definidas no Programa do XXV Governo Constitucional, respondendo a um exigente e complexo enquadramento nacional e internacional, nomeadamente uma conjuntura económica global caracterizada por uma incerteza acentuada em resultado de tensões comerciais, com impacto nas decisões de política monetária na Europa, e um cenário de crescente instabilidade geopolítica, marcado pela persistência de conflitos armados na Ucrânia e no Médio Oriente e pela profunda reconfiguração da arquitetura de segurança europeia.
