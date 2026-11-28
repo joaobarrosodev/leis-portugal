@@ -9,3 +9,5 @@
 4 - Os especialistas referidos nos números anteriores gozam férias, preferencialmente, no período das férias judiciais.
 
 5 - A cessação das comissões de serviço referidas nos n.os 1 e 2 não confere o direito a qualquer indemnização.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 196/2026 - Diário da República n.º 189/2026, Série I de 2026-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2026-1174343372), em vigor a partir de 2026-11-28.
