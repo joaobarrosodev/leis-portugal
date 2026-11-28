@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-28",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 461302,
+    "documents": 461317,
     "sources_registered": 5,
     "sources_operational": 4,
-    "validated_documents": 461302
+    "validated_documents": 461317
   },
   "by_jurisdiction": {
-    "european_union": 55305,
-    "portugal": 374102,
+    "european_union": 55312,
+    "portugal": 374110,
     "regional": 31895
   },
   "by_document_type": {
@@ -39,10 +39,10 @@
     "contrato-extrato": 25,
     "convenio": 2,
     "decisao": 3,
-    "decision": 21116,
+    "decision": 21119,
     "declaracao": 25765,
     "declaracao-extrato": 21,
-    "declaracao-retificacao": 17450,
+    "declaracao-retificacao": 17452,
     "declaracao-retificacao-extrato": 8,
     "decreto": 47478,
     "decreto-aprovacao-constituicao": 1,
@@ -71,7 +71,7 @@
     "despacho-regional": 1,
     "despacho-reitoral": 1,
     "diploma-legislativo-colonial": 3,
-    "directive": 4189,
+    "directive": 4190,
     "diretiva": 53,
     "edital": 39378,
     "edital-extrato": 2,
@@ -101,7 +101,7 @@
     "parecer": 8,
     "parecer-conselho-estado": 20,
     "parecer-extrato": 2,
-    "portaria": 114844,
+    "portaria": 114850,
     "portaria-extrato": 24,
     "recomendacao": 1,
     "rectificacao": 636,
@@ -112,7 +112,7 @@
     "regulamento-cmvm": 198,
     "regulamento-extracto": 2,
     "regulamento-extrato": 5,
-    "regulation": 30000,
+    "regulation": 30003,
     "relatorio": 1,
     "resolucao": 15239,
     "resolucao-assembleia-legislativa-regional": 1873,
@@ -126,8 +126,8 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 405997,
-    "eurlex-cellar": 55305
+    "dre": 406005,
+    "eurlex-cellar": 55312
   },
   "by_year": {
     "1833": 2,
@@ -287,43 +287,43 @@
     "2023": 11126,
     "2024": 11262,
     "2025": 11467,
-    "2026": 9402
+    "2026": 9417
   },
   "by_territory": {
     "acores": 28326,
     "madeira": 3569,
-    "nacional": 429407
+    "nacional": 429422
   },
   "by_version_kind": {
     "consolidated": 14795,
-    "original": 445263,
+    "original": 445278,
     "translation": 1244
   },
   "by_legal_status": {
-    "in_force": 203372,
+    "in_force": 203379,
     "not_in_force": 38842,
     "partially_in_force": 790,
     "repealed": 15202,
-    "unknown": 203096
+    "unknown": 203104
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 461301
+    "recolha_direta": 461316
   },
   "by_text_quality": {
     "metadados": 27323,
     "pdf": 76532,
-    "texto": 357447
+    "texto": 357462
   },
   "with_version_history": 11070,
   "relationships_by_type": {
     "amended_by": 171575,
-    "amends": 36579,
-    "based_on": 77262,
+    "amends": 36589,
+    "based_on": 77270,
     "cited_by": 29334,
-    "cites": 996209,
+    "cites": 996301,
     "corrected_by": 27247,
-    "corrects": 826,
+    "corrects": 828,
     "implicitly_repeals": 8160,
     "interpreted_by": 9670,
     "repealed_by": 47194,
@@ -334,7 +334,7 @@
     "transposes": 2536
   },
   "by_validation_status": {
-    "validated": 461302
+    "validated": 461317
   },
   "documents_listed": false,
   "documents": []
