@@ -9,7 +9,7 @@ import pytest
 
 from conftest import record_dict
 from leis_portugal.cli import main
-from leis_portugal.domain.record import LegalRecord
+from leis_portugal.domain.record import LegalRecord, Publication
 from leis_portugal.errors import StorageError
 from leis_portugal.infrastructure.manual_texts import MANUAL_NOTE_PREFIX, body_sha256, load_manual_texts
 from leis_portugal.infrastructure.repository import Acervo
@@ -114,10 +114,57 @@ def test_um_registo_sem_texto_na_fonte_fica_com_o_transcrito_e_sem_a_nota_de_fal
     assert not any(note.startswith("Fonte sem texto:") for note in saved.notes)
 
 
+def test_os_metadados_que_o_pdf_da_substituem_os_do_registo(repo_root: Path):
+    pdf = "https://files.diariodarepublica.pt/1s/1958/03/05500/01530154.pdf"
+    _manual(repo_root, metadados={
+        "official_date": "1958-03-17", "publication.pages": "153 - 154", "publication.pdf_url": pdf,
+        "derived_material.notes": "Metadados da lista do dia; texto do PDF.", "validation.warnings": ["Página vazia no DRE."],
+    })
+    acervo = Acervo(repo_root)
+
+    def listed() -> LegalRecord:
+        record = _record()
+        record.publication = Publication(gazette="Diário da República", pdf_url="https://files.diariodarepublica.pt/numero-completo.pdf")
+        return record
+
+    assert (listed().official_date, listed().publication.pages) == (None, None)
+    path = acervo.save(listed(), ERRADO).path
+    saved, _ = acervo.read(path)
+    assert (saved.official_date, saved.publication.pages, saved.publication.pdf_url) == ("1958-03-17", "153 - 154", pdf)
+    assert saved.derived_material.notes == "Metadados da lista do dia; texto do PDF."
+    assert saved.validation.warnings == ["Página vazia no DRE."]
+    # Uma nova recolha, sem estes metadados na fonte, não os tira.
+    assert acervo.save(listed(), ERRADO).action == "unchanged"
+
+    # Sem bloco de publicação no registo, não há onde pôr a página: erro, em vez de a perder.
+    with pytest.raises(StorageError, match="não tem `publication`"):
+        Acervo(repo_root).save(_record(), ERRADO)
+
+
+@pytest.mark.parametrize(("metadados", "erro"), [
+    ({"legal_status": "in_force"}, "metadado não previsto: legal_status"),
+    ({"official_date": "17/03/1958"}, "official_date mal escrita"),
+    ({"publication.pages": 153}, "publication.pages com o tipo errado"),
+    ({"validation.warnings": "um aviso"}, "validation.warnings com o tipo errado"),
+    (["official_date"], "`metadados` não é um objeto"),
+])
+def test_metadados_fora_do_previsto_sao_um_erro(repo_root: Path, metadados, erro: str):
+    _manual(repo_root, metadados=metadados)
+    with pytest.raises(StorageError, match=erro):
+        load_manual_texts(repo_root)
+
+
 def test_a_lista_do_repositorio_esta_inteira():
     """`reports/textos-manuais.jsonl` tal como está no repositório: entradas completas e textos com o sha256 conferido."""
     root = Path(__file__).resolve().parents[1]
     texts = load_manual_texts(root)
     assert {"pt:dre:304721:por", "pt:dre:158052097:por", "pt:dre:158146136:por", "pt:dre:158146137:por"} <= set(texts)
     assert all(text.body.startswith("# ") for text in texts.values())
+    # Os três decretos de 2021 levam do PDF a data de assinatura, a página e o PDF do próprio decreto.
+    for record_id in ("pt:dre:158052097:por", "pt:dre:158146136:por", "pt:dre:158146137:por"):
+        text = texts[record_id]
+        assert text.metadados["publication.pdf_url"] == text.pdf_url
+        assert text.metadados["publication.pages"] == f"{text.paginas} - {text.paginas}"
+        day = int(text.metadados["official_date"][8:])
+        assert f"Assinado em {day} de fevereiro de 2021." in text.body
 
