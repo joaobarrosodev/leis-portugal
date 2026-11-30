@@ -6,6 +6,7 @@ import sys
 from datetime import date
 
 from leis_portugal.cli.output import acervo, progress, read_failures, warn, write_failures
+from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
 from leis_portugal.services import eu_translation
@@ -135,7 +136,20 @@ def collect_dre(args) -> int:
     repository = acervo(args)
     service = DreIngestion(repository, with_relations=not args.no_relations, with_subjects=not args.no_subjects)
     if args.ref:
-        result = service.ingest(args.ref)
+        try:
+            result = service.ingest(args.ref)
+        except NoSourceText as exc:
+            # Como em --missing e na recolha por datas: se o DRE não tem o texto nem o PDF, um registo
+            # novo fica só com os metadados, e um que já existe mantém o seu texto e ganha a nota.
+            existing = repository.index().get(exc.record_id) if exc.record_id else None
+            saved = service.keep_without_text(exc)
+            if saved is not None:
+                print(f"sem texto na fonte, só metadados: {repository.relative(saved.path)}")
+            elif existing is not None:
+                print(f"sem texto na fonte, mantém-se o texto anterior: {repository.relative(existing)}")
+            else:
+                raise
+            return 0
         print(f"{result.action}: {repository.relative(result.path)}")
         return 0
     if args.imported:
