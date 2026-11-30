@@ -642,7 +642,7 @@ def sem_artigos_abertos(indice: Path, hoje: str) -> tuple[list[dict], list[dict]
         c[0] += 1
         if ate is None or ate == "":
             c[1] += 1
-            if not revogado(inicio, notas or "", hoje):
+            if not revogado(inicio, notas or "", hoje, texto_inteiro=False):
                 c[2] += 1
                 if notas and (por_produzir := revogacao_por_produzir_efeitos(notas, hoje)):
                     c[3] += 1

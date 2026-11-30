@@ -29,7 +29,8 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from rag.fontes import RAIZ, efeitos_da_revogacao, revogado
+from rag.fontes import _REVOGADO as _TEXTO_REVOGADO
+from rag.fontes import RAIZ, efeitos_da_revogacao, revogado, revogado_por_prova, texto_revogado
 
 
 PASTA = Path(__file__).resolve().parent / "perguntas_artigo"
@@ -224,7 +225,6 @@ def bloco_de(documento: str, chave: str) -> Bloco | None:
 
 
 _DATA_NOTA = re.compile(r"em vigor a partir de (\d{4}-\d{2}-\d{2})|de (\d{4}-\d{2}-\d{2})\]")
-_TEXTO_REVOGADO = re.compile(r"^\(?\s*revogad[oa]", re.I)
 
 
 def revogado_agora(texto: str, notas: str, hoje: str | None = None) -> bool:
@@ -233,7 +233,7 @@ def revogado_agora(texto: str, notas: str, hoje: str | None = None) -> bool:
     `rag.fontes.revogado` basta-lhe uma nota "Revogado pelo/a …", mas os artigos 1064.º a 1113.º do
     Código Civil têm a revogação de 1990 ou 2006 e, depois, "Aditado/Alterado pela Lei n.º 6/2006"
     ou por leis seguintes: estão em vigor. Uma revogação que só produz efeitos depois de `hoje` ainda não conta."""
-    if _TEXTO_REVOGADO.match(texto.strip()):
+    if texto_revogado(texto):
         return True
     hoje = hoje or date.today().isoformat()
     notas = "\n".join(n for n in notas.splitlines() if not (_TEXTO_REVOGADO.match(n.strip()) and (efeitos_da_revogacao(n) or "") > hoje))
@@ -261,7 +261,7 @@ def artigos_do_ambito(indice: Path, blocos: tuple[Bloco, ...] = AMBITO) -> list[
                 "SELECT chave, parte, epigrafe, texto, notas FROM pedacos WHERE documento = ? AND parte = ? AND ate IS NULL ORDER BY id",
                 (b.documento, b.parte),
             ):
-                if bloco_de(b.documento, chave) is not b or revogado_agora(texto, notas or ""):
+                if bloco_de(b.documento, chave) is not b or revogado_agora(texto, notas or "") or revogado_por_prova(b.documento, chave):
                     continue
                 saida.append({"documento": b.documento, "chave": chave, "titulo": titulo[0] if titulo else "", "parte": parte,
                               "epigrafe": epigrafe, "texto": texto, "sha": _sha(texto)})

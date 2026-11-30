@@ -1552,3 +1552,24 @@ como na fase 1 (as normas julgadas de diplomas que passam de blocos a artigos po
 | 24 casos novos (`casos3`), fluxo inteiro (30/11) | 73 de 93 nos 8 primeiros; certas 21 de 24, erradas 0; os avisos das contas dos prazos não mudam nada (7 de 7 com e sem) |
 
 A app 0.1.1 recusa casos concretos por instrução. Com os artigos certos, o raciocínio chega lá. O que faltava era a pesquisa: partir o caso em consultas jurídicas leva as certas de 5 para 31 em 39. Tudo foi feito pelo mesmo modelo e sem jurista. Com o Sonnet (tarde de 26/11), a análise com os artigos do Opus quase não perde (30 certas), mas o caso partido pelo Sonnet perde 13 essenciais e fica em 22: partir o caso é o passo que pede o modelo melhor. O passo está em `rag/caso.py`, fora da app.
+
+## Artigos revogados: o que a leitura conta (30/11/2026)
+
+A pesquisa decide se um artigo está revogado quando responde (`rag.fontes.revogado`), com o texto e as notas do pedaço. Não há campo no índice. Desde 30/11 conta também:
+
+- a marca entre parênteses retos («[Revogado].», «[Revogado.]», «[Revogado]»), que o DRE usa nas republicações;
+- o artigo em que todos os números, alíneas ou parágrafos são só a marca;
+- `consolidacao/auditoria/revogados-por-prova.jsonl`: 37 artigos que o DRE dá como alterados depois da revogação e que continuam revogados (por exemplo o Código Penal, arts. 236.º a 239.º, 241.º e 242.º), lidos por dois leitores às cegas. Lê-se da pasta do índice, como a `vigencia-revista.jsonl`, ou do repositório. **Ao publicar no HF, copiar o ficheiro para a pasta do índice.**
+
+Deixa de contar a nota «Revogado pelo/a …, publicado em …» dos nossos consolidados quando o texto do artigo não diz «(Revogado.)»: a consolidação escreve essa nota também numa revogação de um só número.
+
+O leitor de artigos (`avaliacao/comum.py`) deixou de juntar ao artigo anterior as notas dos títulos de secção. Isto só entra com a reconstrução.
+
+**Números:**
+- **no índice de 27/11:** 376 pedaços em vigor passam a revogados e 115 deixam de o ser;
+- **nos consolidados do `data/`:** +170 e −190 artigos;
+- **perguntas por artigo:** saíram 62 perguntas de 18 artigos revogados.
+
+**Medição:** não foi feita com `rag.avaliar`, e tem de entrar na medição da próxima reconstrução.
+
+Pormenor em `reports/revogacoes-por-ler-no-indice.md`.
