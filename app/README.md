@@ -10,6 +10,8 @@ A página de perguntas (`rag/web.py` e `rag/pagina/`) numa janela própria, empa
 2. **Descarregar os dados:** o índice pronto (`rag/dados.py`), com barra de progresso e retoma, e os modelos de pesquisa da primeira vez. As atualizações fazem-se nas Definições.
 3. **Perguntar e avaliar:** como o `./perguntar`, com as fontes, os avisos, a jurisprudência e "Está certo?".
 
+**A pesquisa, desde a 0.1.2** (`rag.pesquisa.abrir`): o reranker lê também as perguntas de leigo de cada artigo, que vêm no índice, e dá a cada texto uma nota que não depende dos outros candidatos. Sem chave, a aplicação diz «não sei» quando a nota do melhor artigo fica abaixo de 3,5; com chave, o limiar é 1 e é a IA que lê os artigos e recusa. Num índice sem perguntas por artigo, o limiar sem chave é 3, como na 0.1.1. Os números estão no [`rag/README.md`](../rag/README.md), «Aplicação 0.1.2: o que se ligou».
+
 Tudo fica na pasta da aplicação: `~/Library/Application Support/Leis de Portugal` no Mac e `%APPDATA%\Leis de Portugal` no Windows. Nas variáveis do sistema não se mexe.
 
 ## Construir
@@ -84,7 +86,7 @@ O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.ym
 ## Lançar uma versão nova
 
 1. Subir a versão em `app/leis-portugal.spec` (`CFBundleShortVersionString`) e no site (`pages/index.html`, no cabeçalho e no rodapé).
-2. Pôr a etiqueta e enviá-la: `git tag -a app-v0.1.1 -m "…" && git push origin app-v0.1.1`.
+2. Pôr a etiqueta e enviá-la: `git tag -a app-v0.1.2 -m "…" && git push origin app-v0.1.2`.
 3. O workflow constrói as duas versões e publica a Release, marcada como «última»; o site descarrega sempre a última (`releases/latest/download/…`).
    - A Release dos dados (`exportacao.yml`) cria-se com `--latest=false`. Se outra Release ficar como «última», os botões do site dão 404, como aconteceu de 27/11 a 30/11/2026. Repõe-se com `gh release edit app-vX.Y.Z --latest`.
 4. Confirmar os tamanhos dos `.zip` e, se mudaram, acertá-los na caixa de descarga do site.
