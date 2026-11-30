@@ -96,3 +96,21 @@ def test_periodo_nao_transfere_o_termo():
     assert fim(date(2025, 3, 1), 1, "anos", regime="civil") == date(2026, 3, 2)
     # caso2-trab-01: dois anos de responsabilidade solidária depois de 1/12/2026: 1/12/2028, feriado, fica
     assert fim(date(2026, 12, 1), 2, "anos", regime="periodo") == date(2028, 12, 1)
+
+
+def test_avisos_de_prudencia():
+    # prescrição em juízo que acabaria em férias: a data prudente é a de antes, menos 5 dias da citação
+    r = contar(Conta("Prescrição do direito de indemnização", date(2026, 12, 25), 3, "anos", "civil_em_juizo", artigo="498.º CC"))
+    [aviso] = prazos.avisos(r)
+    assert "CC 323.º" in aviso and "20/12/2029" in aviso and "25/12/2029" in aviso
+    # prazo em juízo que passou para depois das férias: a data de antes
+    r = contar(Conta("Ação de impugnação do despedimento", date(2026, 10, 31), 60, regime="civil_em_juizo"))
+    assert any("30/12/2026" in a for a in prazos.avisos(r))
+    # reclamação de créditos contada do anúncio sem dilação
+    r = contar(Conta("Reclamação de créditos desde o anúncio no Citius", date(2026, 10, 2), 30, regime="processual_urgente"))
+    assert prazos.avisos(r) == [prazos.AVISO_DILACAO]
+    assert prazos.avisos(contar(Conta("idem desde o anúncio", date(2026, 10, 2), 30, regime="processual_urgente", dilacao=5))) == []
+    # sem nada a avisar
+    assert prazos.avisos(contar(Conta("Pagamento", date(2026, 10, 2), 30))) == []
+    t = prazos.texto([r], date(2026, 11, 26))
+    assert "Atenção:" in t and "Atenção:" not in prazos.texto([r], date(2026, 11, 26), com_avisos=False)

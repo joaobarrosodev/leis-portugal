@@ -35,6 +35,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--indice", type=Path)
     parser.add_argument("--nome", default="casos-completar")
     parser.add_argument("--casos", type=Path, default=RAIZ / "avaliacao" / "casos" / "casos.jsonl")
+    parser.add_argument("--sem-avisos", action="store_true", help="As contas sem os avisos de prudência (rag.prazos.avisos), para medir o efeito deles.")
     args = parser.parse_args(argv)
     from rag.modelos import Reranker
 
@@ -49,7 +50,7 @@ def main(argv: list[str] | None = None) -> int:
         novos = caso_mod.completar(pesquisa, set(ja), falta, e["data_referencia"]) if falta else []
         saida = saidas.get(id_, {})
         pedidas = [c for c in map(prazos_mod.de_json, saida.get("contas") or [] if isinstance(saida.get("contas"), list) else []) if c]
-        contas = caso_mod.contas_feitas(pedidas[: caso_mod.MAXIMO_CONTAS], e["data_referencia"])
+        contas = caso_mod.contas_feitas(pedidas[: caso_mod.MAXIMO_CONTAS], e["data_referencia"], com_avisos=not args.sem_avisos)
         ess = [(x["documento"], x["artigo"]) for x in casos[id_]["resposta"]["artigos_essenciais"]]
         depois = ja + [(r.documento, r.chave) for r in novos]
         linhas.append({"id": id_, "falta": falta, "acrescentados": [r.rotulo for r in novos], "contas_pedidas": len(pedidas),

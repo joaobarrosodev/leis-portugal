@@ -191,7 +191,7 @@ def mensagem(pedido: str, data: str, artigos: list[Resultado], contas: str = "",
     return f"Data de referência: {data}\n\nArtigos:\n\n{contexto(artigos)}{blocos}\n\n{quem}:\n{pedido}"
 
 
-def contas_feitas(contas: list[prazos_mod.Conta], data: str) -> str:
+def contas_feitas(contas: list[prazos_mod.Conta], data: str, *, com_avisos: bool = True) -> str:
     """As contas pedidas pelo LLM, feitas, no texto que a 2.ª análise recebe; vazio se não houver nenhuma válida."""
     feitas = []
     for c in contas:
@@ -199,7 +199,7 @@ def contas_feitas(contas: list[prazos_mod.Conta], data: str) -> str:
             feitas.append(prazos_mod.contar(c))
         except ValueError:
             continue
-    return prazos_mod.texto(feitas, date.fromisoformat(data)) if feitas else ""
+    return prazos_mod.texto(feitas, date.fromisoformat(data), com_avisos=com_avisos) if feitas else ""
 
 
 @dataclass

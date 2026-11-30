@@ -28,7 +28,8 @@ Não conta feriados municipais nem tolerâncias de ponto, e isso vai escrito em 
 from __future__ import annotations
 
 import calendar
-from dataclasses import dataclass
+import re
+from dataclasses import dataclass, replace
 from datetime import date, timedelta
 from functools import cache
 
@@ -227,12 +228,44 @@ def de_json(d: dict) -> Conta | None:
                  " ".join(str(d.get("artigo") or "").split())[:100])
 
 
-def texto(contados: list[Contado], referencia: date) -> str:
-    """As contas para dar ao LLM na 2.ª análise, uma por linha."""
+_PRESCRICAO = re.compile(r"prescri", re.I)
+_PUBLICACAO = re.compile(r"an[úu]ncio|edita(?:l|is)|publica[çc]|cita[çc]|citad", re.I)
+AVISO_DILACAO = ("Confirma se há dilação antes deste prazo: na citação (CPC 245.º) e nos editais e anúncios da insolvência, "
+                 "5 dias contados da publicação do anúncio (CIRE 37.º, n.os 7 e 8). A dilação conta-se com o prazo (CPC 142.º).")
+
+
+def avisos(r: Contado) -> list[str]:
+    """Avisos de prudência sobre uma conta, com regras gerais (não decidem o caso; dizem o que confirmar):
+    - na prescrição, a data prudente: sem passar o fim para depois das férias judiciais e com os 5 dias que a citação
+      pode demorar (CC 323.º, n.º 2);
+    - num prazo em juízo que passou para depois das férias judiciais, a data de antes, que é a prudente;
+    - num prazo do processo que corre de uma publicação ou citação, sem dilação, confirmar a dilação."""
+    c, saida = r.conta, []
+    sobre = f"{c.o_que} {c.artigo}"
+    if _PRESCRICAO.search(sobre) and c.regime in ("civil", "civil_em_juizo"):
+        sem_passagem = contar(replace(c, regime="periodo"))
+        prudente = sem_passagem.fim - timedelta(days=5)
+        saida.append(f"Prescrição: interrompe-se com a citação, e só se tem por interrompida 5 dias depois de a pedir se ela "
+                     f"se atrasar sem culpa de quem a pediu (CC 323.º, n.os 1 e 2). Data prudente para propor a ação: até "
+                     f"{prudente:%d/%m/%Y}, 5 dias antes de {sem_passagem.fim:%d/%m/%Y}, sem contar com a passagem do fim para "
+                     "dia útil nem para depois das férias judiciais.")
+    elif c.regime == "civil_em_juizo":
+        sem_ferias = contar(replace(c, regime="civil"))
+        if sem_ferias.fim < r.fim:
+            saida.append(f"O fim passou para {r.fim:%d/%m/%Y} por o ato ser em juízo e o prazo acabar em férias judiciais "
+                         f"(CC 279.º, e)). A data prudente é {sem_ferias.fim:%d/%m/%Y}.")
+    if c.regime in ("processual", "processual_urgente") and not c.dilacao and _PUBLICACAO.search(sobre):
+        saida.append(AVISO_DILACAO)
+    return saida
+
+
+def texto(contados: list[Contado], referencia: date, *, com_avisos: bool = True) -> str:
+    """As contas para dar ao LLM na 2.ª análise, uma por linha, com os avisos de prudência de cada uma."""
     linhas = []
     for n, r in enumerate(contados, 1):
         c = r.conta
         estado = "já passou" if r.passou(referencia) else "ainda não passou"
         linhas.append(f"({n}) {c.o_que or 'prazo'} [{c.artigo}]: termina a {r.fim:%d/%m/%Y}, {estado} a {referencia:%d/%m/%Y}. "
-                      f"Conta ({c.regime}): " + "; ".join(r.passos) + ".")
+                      f"Conta ({c.regime}): " + "; ".join(r.passos) + "."
+                      + "".join(f" Atenção: {a}" for a in (avisos(r) if com_avisos else [])))
     return "\n".join(linhas + [AVISO]) if linhas else ""
