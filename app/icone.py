@@ -1,4 +1,5 @@
-"""O ícone da aplicação (app/icone.png, .icns e .ico), no estilo da imagem do projeto.
+"""O ícone da aplicação (app/icone.png, .icns e .ico) e a versão pequena do site (pages/icone-pequeno.png),
+no estilo da imagem do projeto.
 
     python app/icone.py
 
@@ -13,6 +14,8 @@ from PIL import Image, ImageDraw, ImageFilter
 
 PASTA = Path(__file__).resolve().parent
 L = 1024
+# O site mostra o ícone com 44 a 72 px: 144 chega para ecrãs de densidade dupla e pesa uma fração do original.
+PEQUENO = 144
 VERDE, VERDE_ESCURO = (15, 61, 46), (10, 44, 33)
 PAPEL, CINZA, ROSA = (247, 242, 231), (201, 193, 176), (216, 183, 176)
 VERMELHO, VERDE_NOVO, OURO = (200, 16, 46), (120, 190, 150), (217, 164, 65)
@@ -48,12 +51,17 @@ def desenhar() -> Image.Image:
     return img
 
 
+def pequeno(img: Image.Image) -> Image.Image:
+    return img.resize((PEQUENO, PEQUENO), Image.LANCZOS)
+
+
 def main() -> None:
     img = desenhar()
     img.save(PASTA / "icone.png")
     img.save(PASTA / "icone.ico", sizes=[(16, 16), (32, 32), (48, 48), (64, 64), (128, 128), (256, 256)])
     img.save(PASTA / "icone.icns")
-    print("app/icone.png, icone.ico e icone.icns")
+    pequeno(img).save(PASTA.parent / "pages" / "icone-pequeno.png", optimize=True)
+    print("app/icone.png, icone.ico, icone.icns e pages/icone-pequeno.png")
 
 
 if __name__ == "__main__":

@@ -12,6 +12,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - As falhas de acesso (`motivo: erro_de_acesso`) do TC e da CNPD levam o campo novo `desde` (AAAA-MM-DD): o primeiro dia seguido em que a fonte não respondeu.
 - `collect tc --access-grace DIAS`: uma falha de acesso só dá código de saída 1 quando dura há DIAS dias seguidos ou mais. A atualização diária usa 7.
 - A linha final destes comandos diz quantas falhas não são coisa a tratar: «falhas: 4 (lacunas da fonte já conferidas: 4)».
+- `collect dre --missing`: quando o mesmo identificador do DRE vem nos sitemaps com mais de uma chave e a primeira devolve o registo vazio, tenta as outras, pela ordem dos sitemaps (antes, só tentava a primeira). A falha, se nenhuma servir, continua com o primeiro caminho, e a nota mantém-se. A linha «A recolher» diz quantos têm outra chave.
 - `collect dre --ref` de um diploma de que o DRE não tem texto nem PDF grava o registo só com os metadados, como `--missing` e a recolha por datas (antes, dava erro e não gravava nada).
 
 ### Diplomas com a página vazia no DRE: registo só com os dados da lista do dia (novo)
