@@ -3,7 +3,7 @@ name: Testes
 on:
   push:
     branches: [main]
-    paths: ["src/**", "tests/**", "rag/**", "avaliacao/comum.py", "config/**", "schemas/**", "pyproject.toml", ".github/workflows/testes.yml", "pages/**", "reports/COBERTURA.md", "COMUNICACAO.md", ".github/social-preview.py"]
+    paths: ["src/**", "tests/**", "rag/**", "avaliacao/comum.py", "config/**", "schemas/**", "pyproject.toml", ".github/workflows/testes.yml", "mcp/**", "pages/**", "reports/COBERTURA.md", "COMUNICACAO.md", ".github/social-preview.py"]
   pull_request:
 
 jobs:
@@ -12,7 +12,8 @@ jobs:
     timeout-minutes: 15
     steps:
       # Só o código (incluindo o protótipo de perguntas em rag/, que tests/test_rag.py importa), a
-      # configuração e os testes: o acervo (data/) não é necessário. O site (pages/), o relatório da
+      # configuração e os testes: o acervo (data/) não é necessário. O servidor MCP (mcp/) é para o
+      # tests/test_mcp.py, que o carrega ao ser importado. O site (pages/), o relatório da
       # cobertura, o COMUNICACAO.md e o script da imagem de partilha são para o tests/test_site.py, que
       # confere as contagens publicadas.
       - uses: actions/checkout@v4
@@ -28,6 +29,7 @@ jobs:
             pyproject.toml
             README.md
             LICENSE
+            mcp
             pages
             reports/COBERTURA.md
             COMUNICACAO.md

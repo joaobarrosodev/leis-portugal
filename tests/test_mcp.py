@@ -11,6 +11,8 @@ import pytest
 
 
 RAIZ = Path(__file__).resolve().parents[1]
+if not (RAIZ / "mcp" / "servidor.py").exists():
+    pytest.skip("mcp/ não está nesta cópia", allow_module_level=True)
 _spec = importlib.util.spec_from_file_location("servidor_mcp", RAIZ / "mcp" / "servidor.py")
 servidor = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(servidor)  # type: ignore[union-attr]

@@ -14,6 +14,7 @@ from leis_portugal.errors import StorageError
 from leis_portugal.infrastructure.manual_texts import MANUAL_NOTE_PREFIX, body_sha256, load_manual_texts
 from leis_portugal.infrastructure.repository import Acervo
 
+
 ERRADO = "# Decreto-Lei n.º 41561\n\n[Decreto-Lei n.º 41560](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41560-1958-304720)\n\nArtigo 1.º O artigo 84.º do Código Administrativo passa a ter a seguinte redacção:\n"
 CERTO = "# Decreto-Lei n.º 41561\n\nArtigo 1.º São isentos de toda e qualquer contribuição, taxa ou imposto.\n"
 

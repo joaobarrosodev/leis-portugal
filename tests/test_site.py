@@ -16,6 +16,8 @@ import pytest
 
 RAIZ = Path(__file__).resolve().parents[1]
 PAGINAS = RAIZ / "pages"
+if not (PAGINAS / "index.html").exists() or not (RAIZ / "reports" / "COBERTURA.md").exists():
+    pytest.skip("pages/ ou reports/COBERTURA.md não estão nesta cópia", allow_module_level=True)
 ENDERECO = "https://joaobarrosodev.github.io/leis-portugal/"
 # Um número pode ficar até 2 % abaixo do relatório antes de o teste falhar: o acervo cresce todos os dias e
 # não se quer um teste a falhar a cada milhar. Acima do relatório, só o arredondamento.
