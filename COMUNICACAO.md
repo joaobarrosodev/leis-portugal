@@ -75,6 +75,71 @@ Isto é a leitura que o projeto faz da lei, não um parecer.
 
 > Protótipo. Medido com juízes de IA às cegas, sem revisão de jurista. Não substitui um advogado nem a consulta do Diário da República.
 
+## Textos para listas e diretórios
+
+Para inscrever o projeto em portais de dados abertos e em listas de servidores MCP. Quem submete é quem mantém o projeto: criar contas e falar em nome do projeto com outras entidades não se delega ([`COMO-DECIDIMOS.md`](COMO-DECIDIMOS.md#o-que-precisa-de-quem-mantém-o-projeto)). As contagens seguem a tabela de cima, e o [`tests/test_site.py`](tests/test_site.py) confere-as.
+
+### Portal de dados abertos (dados.gov.pt)
+
+Só a legislação. As decisões do Tribunal Constitucional e da CNPD ficam de fora, porque as condições de reutilização delas são mais apertadas ([`REUTILIZACAO.md`](REUTILIZACAO.md)). Os nomes dos campos são os habituais num portal destes; confirmar no formulário.
+
+| Campo | Texto |
+|---|---|
+| Título | Leis de Portugal: legislação portuguesa e da União Europeia em formato aberto |
+| Sigla | leis-portugal |
+| Etiquetas | legislacao, diario-da-republica, direito, uniao-europeia, eur-lex, dados-abertos, markdown |
+| Licença | As condições de cada fonte oficial, com a ligação para o [`REUTILIZACAO.md`](REUTILIZACAO.md). O código é MIT, mas a licença MIT não se aplica aos textos. |
+| Frequência de atualização | Diária |
+| Cobertura temporal | De 1833 até hoje |
+| Cobertura espacial | Portugal |
+| Página | https://joaobarrosodev.github.io/leis-portugal/dados/ |
+
+Descrição:
+
+> Legislação portuguesa e da União Europeia num repositório público e gratuito, com um ficheiro Markdown por diploma e os metadados em YAML. Tem mais de 460 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, parte da 2.ª Série, legislação regional dos Açores e da Madeira e cerca de 55 mil atos da União Europeia.
+>
+> Cada registo liga à fonte oficial. Os diplomas estão ligados entre si por cerca de 1,4 milhões de relações (alterações, revogações, citações, transposições), e cerca de 10 mil têm o histórico de versões, para se ler a lei como estava numa data. Atualiza-se todos os dias a partir do Diário da República Eletrónico e do EUR-Lex.
+>
+> Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto de cerca de 77 mil diplomas que só existem em PDF digitalizado. Os textos não têm valor oficial: a versão que faz fé é a do Diário da República. Não é aconselhamento jurídico.
+
+Recursos a juntar:
+
+| Recurso | Formato | Endereço |
+|---|---|---|
+| Repositório com o texto de todos os diplomas | Markdown com YAML | https://github.com/joaobarrosodev/leis-portugal |
+| Exportações: catálogo, metadados e relações | JSONL, Parquet, SQLite | https://github.com/joaobarrosodev/leis-portugal/releases |
+| Índice de pesquisa por artigo | SQLite com FTS5 | https://huggingface.co/datasets/joaobarrosodev/leis-portugal-indice |
+
+### Lista de servidores MCP (awesome-mcp-servers)
+
+A lista [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers) está em inglês, por isso a entrada também. Vai na secção «Legal», por ordem alfabética. Os símbolos são os da legenda da lista: Python, serviço local, macOS e Linux.
+
+```markdown
+- [joaobarrosodev/leis-portugal](https://github.com/joaobarrosodev/leis-portugal) 🐍 🏠 🍎 🐧 - Portuguese and EU legislation from the official sources (Diário da República, EUR-Lex): search articles as in force on a given date, read an article with the dates of each wording, follow amendments and repeals between acts, and count legal deadlines. Runs locally on a downloadable index, with no API key. Legal information, not legal advice.
+```
+
+Título do pedido: `Add joaobarrosodev/leis-portugal (Portuguese and EU legislation)`.
+
+Descrição do pedido:
+
+> Adds leis-portugal to the Legal section. It is an MCP server (stdio, Python, in the `mcp/` folder of the repository) over an open collection of Portuguese and EU legislation taken from the official sources. Tools: `pesquisar` (article search as in force on a date), `ler_artigo`, `diploma`, `relacoes` and `contar_prazo`. Setup guide: https://joaobarrosodev.github.io/leis-portugal/mcp/
+
+Antes de abrir o pedido, ler as regras de contribuição da lista. A 30/11/2026 pediam que o pedido trouxesse uma ligação para a ficha do servidor em glama.ai, e conferiam-na antes de aceitar. Isso obriga a inscrever primeiro o servidor nesse diretório, que é uma conta noutro serviço.
+
+### Descrição curta, para outros diretórios
+
+Em português, o servidor MCP:
+
+> Servidor MCP que liga a legislação portuguesa e da União Europeia ao Claude, ao Cursor e a outros clientes: pesquisa por artigo na data pedida, com a ligação à fonte oficial. Corre no computador de quem o usa. Não é aconselhamento jurídico.
+
+Em inglês, o servidor MCP:
+
+> MCP server for Portuguese and EU legislation: article-level search as in force on a given date, with links to the official source. Runs locally, with no API key. Legal information, not legal advice.
+
+Em inglês, os dados:
+
+> Portuguese and EU legislation as open data: one Markdown file per act with YAML metadata, more than 460,000 records (Diário da República, Series I since 1833, nearly complete), links between acts and version history. Updated daily from the official sources. The texts have no official value.
+
 ## Imagem de partilha
 
 [`.github/social-preview.png`](.github/social-preview.png) (1280×640) é a imagem que aparece quando se partilha o link do repositório. Põe-se à mão no GitHub, em Settings → General → Social preview. Gera-se com `python .github/social-preview.py`: se os números do README mudarem, atualizam-se no script e gera-se outra vez.

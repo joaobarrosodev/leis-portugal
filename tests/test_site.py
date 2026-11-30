@@ -86,8 +86,11 @@ def test_contagens_na_imagem_de_partilha_e_no_comunicacao(cobertura):
     comunicacao = (RAIZ / "COMUNICACAO.md").read_text(encoding="utf-8")
     totais = re.findall(r"[Mm]ais de (\d+ mil) (?:diplomas e atos|registos)", comunicacao)
     assert len(totais) >= 3
+    totais += [f"{milhares} mil" for milhares in re.findall(r"more than (\d+),000 records", comunicacao)]  # os textos em inglês
     for escrito in totais:
         _confere(escrito, cobertura["total"], "COMUNICACAO.md (total)", arredondado=False)
+    for escrito in re.findall(r"[Cc]erca de (\d+ mil) diplomas que só existem em PDF", comunicacao):
+        _confere(escrito, cobertura["so-pdf"], "COMUNICACAO.md (só PDF)")
     for escrito in re.findall(r"[Cc]erca de (\d+ mil) atos da (?:UE|União Europeia)", comunicacao):
         _confere(escrito, cobertura["uniao-europeia"], "COMUNICACAO.md (UE)")
     for escrito in re.findall(r"[Cc]erca de ([\d,]+ milhões) de relações", comunicacao):
