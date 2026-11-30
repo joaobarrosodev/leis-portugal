@@ -21,9 +21,7 @@
 <meta name="color-scheme" content="light dark">
 <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
 <link rel="icon" href="icone.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fontes/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 <!-- Dados estruturados para os motores de pesquisa. Sem o número da versão, para não haver mais um sítio a atualizar. -->
 <script type="application/ld+json">
@@ -158,14 +156,15 @@
       <h2 class="epigrafe">O que tem lá dentro</h2>
       <p>Recolhido das fontes oficiais, ligado a elas e atualizado todos os dias:</p>
       <div class="acervo">
-        <div><b>374 mil</b><span>registos nacionais; a 1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série</span></div>
-        <div><b>55 mil</b><span>atos da União Europeia, 96% dos que estão em vigor</span></div>
-        <div><b>32 mil</b><span>registos regionais dos Açores e da Madeira</span></div>
+        <div><b data-conta="portugal">374 mil</b><span>registos nacionais; a 1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série</span></div>
+        <div><b data-conta="uniao-europeia">55 mil</b><span>atos da União Europeia, 96% dos que estão em vigor</span></div>
+        <div><b data-conta="regional">32 mil</b><span>registos regionais dos Açores e da Madeira</span></div>
         <div><b>10 mil</b><span>diplomas com o histórico de versões</span></div>
         <div><b>2,6 mil</b><span>com o texto em vigor consolidado pelo projeto, sem valor oficial</span></div>
-        <div><b>1,4 milhões</b><span>de relações: alterações, revogações, citações, transposições</span></div>
+        <div><b data-conta="relacoes">1,4 milhões</b><span>de relações: alterações, revogações, citações, transposições</span></div>
       </div>
-      <p style="margin-top:18px">Os dados estão todos num repositório público: vê <a href="dados/">como usar a legislação portuguesa em dados abertos</a>. Quem já usa o Claude ou o Cursor pode ligar-lhes a legislação pelo <a href="mcp/">servidor MCP</a>, sem a aplicação.</p>
+      <p style="margin-top:18px"><strong>O que falta:</strong> a legislação local, parte da 2.ª Série e o texto de cerca de <span data-conta="so-pdf">77 mil</span> diplomas que só existem em PDF digitalizado, sobretudo anteriores a 1960. Não é a legislação toda.</p>
+      <p>Os dados estão todos num repositório público: vê <a href="dados/">como usar a legislação portuguesa em dados abertos</a>. Quem já usa o Claude ou o Cursor pode ligar-lhes a legislação pelo <a href="mcp/">servidor MCP</a>, sem a aplicação.</p>
     </div>
     <aside class="lado nota-margem"><span class="mono">Fontes</span>Diário da República Eletrónico e EUR-Lex. Há também mais de 29 mil acórdãos do Tribunal Constitucional, numa coleção separada. Valores aproximados, de novembro de 2026.</aside>
   </section>
@@ -194,7 +193,7 @@
         </div>
       </div>
     </div>
-    <aside class="lado nota-margem"><span class="mono">Ler assim</span>"No pior caso" é o limite inferior com 95% de confiança. "Responde a" é a parte das perguntas a que o sistema responde; nas outras diz "não sei". O método está no <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/rag/README.md">relatório</a>.</aside>
+    <aside class="lado nota-margem"><span class="mono">Quando foi medido</span>A tabela é de 12 de novembro de 2026. Desde então o índice mudou e a pesquisa foi medida outra vez a cada versão, mas estes valores, com as respostas julgadas, não foram refeitos.<br><br><span class="mono">Ler assim</span>"No pior caso" é o limite inferior com 95% de confiança. "Responde a" é a parte das perguntas a que o sistema responde; nas outras diz "não sei". O método está no <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/rag/README.md">relatório</a>.</aside>
   </section>
 
   <section class="artigo linha" id="ia">

@@ -2,11 +2,11 @@
 
 Textos prontos para apresentar o projeto (redes sociais, apresentações, candidaturas, imprensa), com números que estão medidos. Para mudar um número, confirma-o primeiro na fonte indicada; se não estiver medido, não entra.
 
-Números de 12 de novembro de 2026.
+Contagens do acervo de 29 de novembro de 2026 ([`reports/COBERTURA.md`](reports/COBERTURA.md)). Números da qualidade das respostas de 12 de novembro de 2026.
 
 ## Numa frase
 
-> A legislação portuguesa em formato aberto: mais de 360 mil diplomas e atos, ligados às fontes oficiais e atualizados todos os dias.
+> A legislação portuguesa em formato aberto: mais de 460 mil diplomas e atos, ligados às fontes oficiais e atualizados todos os dias.
 
 ## Ligações
 
@@ -20,9 +20,9 @@ Números de 12 de novembro de 2026.
 
 ## Em três parágrafos (apresentação, candidatura)
 
-> O leis-portugal é um projeto open-source que reúne a legislação portuguesa num repositório público, em texto legível por pessoas e por máquinas. Tem mais de 360 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, legislação regional dos Açores e da Madeira, cerca de 54 mil atos da União Europeia e mais de 29 mil acórdãos do Tribunal Constitucional. Atualiza-se todos os dias a partir das fontes oficiais.
+> O leis-portugal é um projeto open-source que reúne a legislação portuguesa num repositório público, em texto legível por pessoas e por máquinas. Tem mais de 460 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, legislação regional dos Açores e da Madeira, cerca de 55 mil atos da União Europeia e mais de 29 mil acórdãos do Tribunal Constitucional. Atualiza-se todos os dias a partir das fontes oficiais.
 >
-> Além do texto publicado, o projeto liga os diplomas entre si (cerca de um milhão de relações de alteração, revogação e citação) e guarda as versões, para se poder ler a lei como estava numa data. Nos diplomas alterados que o Diário da República não consolida, produz o texto em vigor, verificado às cegas e marcado como sem valor oficial.
+> Além do texto publicado, o projeto liga os diplomas entre si (cerca de 1,4 milhões de relações de alteração, revogação e citação) e guarda as versões, para se poder ler a lei como estava numa data. Nos diplomas alterados que o Diário da República não consolida, produz o texto em vigor, verificado às cegas e marcado como sem valor oficial.
 >
 > Por cima destes dados há um protótipo de perguntas. Quando responde, acerta em cerca de 95% das vezes. Responde a mais de 8 em cada 10 perguntas e, nas restantes, diz que não sabe em vez de inventar. Cita sempre a lei e o artigo, na redação em vigor. É um protótipo e não substitui um advogado. A aplicação para Mac e Windows descarrega-se em joaobarrosodev.github.io/leis-portugal.
 
@@ -30,11 +30,11 @@ Números de 12 de novembro de 2026.
 
 | Frase | Fonte |
 |---|---|
-| Mais de 360 mil diplomas e atos | [README](README.md#o-que-já-existe-novembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
+| Mais de 460 mil diplomas e atos | [README](README.md#o-que-já-existe-novembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
 | 1.ª Série do Diário da República desde 1833, praticamente completa | [README](README.md#cobertura-e-progresso) |
-| Cerca de 54 mil atos da UE (96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
+| Cerca de 55 mil atos da UE (96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
 | Mais de 29 mil acórdãos do Tribunal Constitucional (1983–2026) | [README](README.md#cobertura-e-progresso) |
-| Cerca de um milhão de relações entre diplomas | [README](README.md#o-que-já-existe-novembro-de-2026) |
+| Cerca de 1,4 milhões de relações entre diplomas | [README](README.md#o-que-já-existe-novembro-de-2026) |
 | Atualização diária, automática | [README](README.md#atualização-automática) |
 | Quando responde, acerta em cerca de 95% | [`rag/README.md`](rag/README.md), teste de 530 perguntas e 281 em linguagem comum |
 | Responde a mais de 8 em cada 10 perguntas | idem (83% no teste, 89% em linguagem comum) |
@@ -47,7 +47,7 @@ Números de 12 de novembro de 2026.
 |---|---|---|
 | "Responde a 95% das perguntas de um advogado" | Os 95% contam só as perguntas a que responde. Não foi testado com perguntas de advogados e nenhum jurista reviu as respostas. | "Quando responde, acerta em cerca de 95%" |
 | "Substitui um advogado", "aconselhamento jurídico", "consulta jurídica", "advogado virtual", "analisa o teu caso", "diz-te o que fazer" | Promover atos de advogados sem estar autorizado é contraordenação (Lei n.º 10/2024, art. 12.º); ver a secção abaixo. A aplicação não analisa casos, e o fluxo de caso do repositório é experimental. No modo público, só explica a lei. | "Ajuda a encontrar o que diz a lei, com o artigo e a fonte" |
-| "Toda a legislação portuguesa" | Falta legislação local, parte da 2.ª Série e o texto de cerca de 70 mil diplomas antigos que só existem em PDF digitalizado. | "Praticamente toda a 1.ª Série desde 1833" |
+| "Toda a legislação portuguesa" | Falta legislação local, parte da 2.ª Série e o texto de cerca de 77 mil diplomas antigos que só existem em PDF digitalizado. | "Praticamente toda a 1.ª Série desde 1833" |
 | "Texto oficial" ou "versão oficial" | O texto em vigor produzido pelo projeto não tem valor oficial. A fonte oficial é o Diário da República. | "Com ligação à fonte oficial" |
 | "Validado por juristas" | As respostas foram julgadas por modelos de IA, às cegas, e não por juristas. | "Medido às cegas" |
 | "Sem erros" ou "100%" | Nenhuma medição dá 100% em perguntas novas, e a conversão automática pode ter erros. | O número medido, com a ressalva |

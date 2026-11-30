@@ -3,8 +3,8 @@
     python .github/social-preview.py
 
 Grava .github/social-preview.png (1280×640). Precisa do Pillow e do numpy e das
-fontes Baskerville e Avenir Next do macOS. Os números vêm do README; confirmar
-antes de gerar outra vez.
+fontes Baskerville e Avenir Next do macOS. Os números vêm do reports/COBERTURA.md
+(o tests/test_site.py confere-os); o do Tribunal Constitucional vem do README.
 """
 
 from pathlib import Path
@@ -167,10 +167,10 @@ def main():
     cor_peq = tuple(int(c * 0.62 + v * 0.38) for c, v in zip(PAPEL, VERDE))
     nx = x
     for grande, pequeno in [
-        ("360 mil", "diplomas e atos"),
+        ("461 mil", "diplomas e atos"),
         ("1833", "até hoje"),
         ("29 mil", "acórdãos do TC"),
-        ("54 mil", "atos da UE"),
+        ("55 mil", "atos da UE"),
     ]:
         d.text((nx, s(512)), grande, font=serif(44), fill=PAPEL)
         d.text((nx, s(560)), pequeno, font=sans_medio(15), fill=cor_peq)
