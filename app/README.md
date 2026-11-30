@@ -68,7 +68,15 @@ Os deltas dão o mesmo índice que uma reconstrução de raiz. Isso é testado n
 
 ## Site
 
-`pages/index.html` é a página de descarga, publicada pelo workflow `.github/workflows/site.yml` no GitHub Pages. É preciso ativar uma vez: Settings → Pages → Source: GitHub Actions. Os botões apontam para os ficheiros da última Release.
+O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.yml` no GitHub Pages. É preciso ativar uma vez: Settings → Pages → Source: GitHub Actions.
+
+- **`index.html`** é a página de descarga da aplicação. Os botões apontam para os ficheiros da última Release.
+- **`dados/index.html`** apresenta os dados abertos, e **`mcp/index.html`** o servidor MCP. Existem para o site ser encontrado por quem procura essas duas coisas, e não só a aplicação.
+- **`estilo.css` e `site.js`** são comuns às três páginas.
+- **`sitemap.xml`** tem uma entrada por página. Uma página nova junta-se lá, e leva o seu `<title>`, a sua descrição e o seu `rel="canonical"`.
+- **Contagens do acervo** (página inicial e `dados/`): vêm do [`reports/COBERTURA.md`](../reports/COBERTURA.md). A página dos dados diz a data das contagens no cabeçalho.
+- **Dados estruturados:** cada página tem um bloco `application/ld+json` (a aplicação, o conjunto de dados, o código do servidor). Não levam o número da versão, para não haver mais um sítio a atualizar em cada lançamento.
+- **Motores de pesquisa:** o site não tem `robots.txt` porque, num endereço `github.io/leis-portugal`, só conta o da raiz do domínio. O sitemap entrega-se à mão no Google Search Console e no Bing Webmaster Tools.
 
 ## Lançar uma versão nova
 

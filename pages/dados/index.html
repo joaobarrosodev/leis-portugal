@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legislação portuguesa em dados abertos · Leis de Portugal</title>
+<meta name="description" content="A legislação portuguesa e da União Europeia em dados abertos: um ficheiro Markdown por diploma, com metadados, relações e versões. Gratuito, no GitHub.">
+<link rel="canonical" href="https://joaobarrosodev.github.io/leis-portugal/dados/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Leis de Portugal">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:url" content="https://joaobarrosodev.github.io/leis-portugal/dados/">
+<meta property="og:title" content="Legislação portuguesa em dados abertos">
+<meta property="og:description" content="Um ficheiro Markdown por diploma, com metadados em YAML, relações entre diplomas e histórico de versões. Gratuito, no GitHub.">
+<meta property="og:image" content="https://joaobarrosodev.github.io/leis-portugal/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Leis de Portugal: a legislação portuguesa em formato aberto, ligada às fontes oficiais e atualizada todos os dias">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://joaobarrosodev.github.io/leis-portugal/social-preview.png">
+<meta name="color-scheme" content="light dark">
+<script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
+<link rel="icon" href="../icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+<!-- Dados estruturados: o conjunto de dados (para a pesquisa de conjuntos de dados) e o caminho da página. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://joaobarrosodev.github.io/leis-portugal/dados/#dados",
+      "name": "Leis de Portugal: legislação portuguesa e da União Europeia em dados abertos",
+      "alternateName": "leis-portugal",
+      "description": "Legislação portuguesa (1.ª Série do Diário da República desde 1833 e parte da 2.ª Série), legislação regional dos Açores e da Madeira e atos da União Europeia, com um ficheiro Markdown por diploma, metadados em YAML, relações entre diplomas (alterações, revogações, citações, transposições) e histórico de versões. Recolhido das fontes oficiais e atualizado todos os dias. Os textos não têm valor oficial.",
+      "url": "https://joaobarrosodev.github.io/leis-portugal/dados/",
+      "sameAs": "https://github.com/joaobarrosodev/leis-portugal",
+      "inLanguage": "pt-PT",
+      "isAccessibleForFree": true,
+      "license": "https://github.com/joaobarrosodev/leis-portugal/blob/main/REUTILIZACAO.md",
+      "keywords": ["legislação portuguesa", "Diário da República", "leis de Portugal", "direito da União Europeia", "dados abertos", "legislação consolidada", "Markdown", "RAG"],
+      "temporalCoverage": "1833/..",
+      "spatialCoverage": { "@type": "Place", "name": "Portugal" },
+      "creator": { "@type": "Organization", "name": "leis-portugal", "url": "https://github.com/joaobarrosodev/leis-portugal" },
+      "isBasedOn": ["https://diariodarepublica.pt/", "https://eur-lex.europa.eu/"],
+      "distribution": [
+        { "@type": "DataDownload", "name": "Repositório (Markdown com metadados em YAML)", "encodingFormat": "text/markdown", "contentUrl": "https://github.com/joaobarrosodev/leis-portugal" },
+        { "@type": "DataDownload", "name": "Exportações (catálogo JSONL, Parquet e SQLite)", "encodingFormat": ["application/jsonl", "application/vnd.apache.parquet", "application/vnd.sqlite3"], "contentUrl": "https://github.com/joaobarrosodev/leis-portugal/releases" },
+        { "@type": "DataDownload", "name": "Índice de pesquisa por artigo (SQLite com FTS5)", "encodingFormat": "application/vnd.sqlite3", "contentUrl": "https://huggingface.co/datasets/joaobarrosodev/leis-portugal-indice" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Leis de Portugal", "item": "https://joaobarrosodev.github.io/leis-portugal/" },
+        { "@type": "ListItem", "position": 2, "name": "Dados abertos", "item": "https://joaobarrosodev.github.io/leis-portugal/dados/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+<div class="folha">
+
+  <header class="cabecalho">
+    <div class="faixa-topo">
+      <span class="mono maiusculas">Open source · Dados abertos · Gratuito</span>
+      <nav aria-label="Páginas">
+        <a class="botao-nav" href="../">Aplicação</a>
+        <a class="botao-nav" href="./" aria-current="page">Dados abertos</a>
+        <a class="botao-nav" href="../mcp/">Servidor MCP</a>
+        <a class="botao-nav" href="https://github.com/joaobarrosodev/leis-portugal">GitHub ↗</a>
+        <button class="botao-nav" type="button" id="tema" aria-pressed="false">◐ <span>Modo escuro</span></button>
+      </nav>
+    </div>
+    <div class="titulo-gazeta">
+      <a class="marca" href="../">Leis de <em>Portugal</em></a>
+      <img src="../icone.png" alt="">
+    </div>
+    <div class="edicao mono maiusculas">
+      <span>Dados abertos</span>
+      <span>Contagens de 29 de novembro de 2026</span>
+    </div>
+  </header>
+
+  <main id="conteudo">
+  <section class="abertura linha">
+    <div class="margem"><p class="rotulo mono maiusculas">Sumário</p></div>
+    <div class="texto">
+      <h1 class="titulo-pagina">Legislação portuguesa em dados abertos</h1>
+      <p class="sumario">Um ficheiro por diploma, <em>legível por pessoas e por máquinas</em>, ligado à fonte oficial e atualizado todos os dias.</p>
+      <p>O repositório reúne a legislação portuguesa desde 1833, a legislação regional dos Açores e da Madeira e o direito da União Europeia em vigor. É público e gratuito, e serve para pesquisa, investigação, jornalismo de dados e aplicações de inteligência artificial.</p>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="acervo">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>1.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">O que tem lá dentro</h2>
+      <div class="acervo">
+        <div><b>461 mil</b><span>registos de legislação, recolhidos das fontes oficiais</span></div>
+        <div><b>374 mil</b><span>nacionais; a 1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série</span></div>
+        <div><b>55 mil</b><span>atos da União Europeia, 96% dos que estão em vigor</span></div>
+        <div><b>32 mil</b><span>regionais, dos Açores e da Madeira</span></div>
+        <div><b>1,4 milhões</b><span>de relações: alterações, revogações, citações, transposições</span></div>
+        <div><b>10 mil</b><span>diplomas com o histórico de versões, para ler a lei numa data</span></div>
+      </div>
+      <p style="margin-top:18px">Nem todos os registos têm o texto: cerca de 357 mil têm texto pesquisável, 77 mil só o PDF oficial (sobretudo digitalizações anteriores a 1960) e 27 mil só os metadados, porque a fonte não tem mais.</p>
+      <p>Mais de 2,6 mil diplomas que o Diário da República dá como alterados, mas não consolida, têm aqui o texto em vigor, consolidado pelo projeto e marcado como sem valor oficial.</p>
+    </div>
+    <aside class="lado nota-margem"><span class="mono">De onde vêm os números</span>Do relatório <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/reports/COBERTURA.md">COBERTURA.md</a>, gerado a partir dos próprios ficheiros. Valores arredondados. Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto dos diplomas que só existem digitalizados.</aside>
+  </section>
+
+  <section class="artigo linha" id="formato">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>2.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">O formato de cada diploma</h2>
+      <p>Cada registo é um ficheiro Markdown autónomo. Os metadados vêm no cabeçalho, em YAML, e são validados por um <a href="https://github.com/joaobarrosodev/leis-portugal/tree/main/schemas">esquema JSON</a>. Exemplo resumido de um registo real:</p>
+<pre><code>---
+id: pt:dre:494543:por
+title: Decreto-Lei n.º 140/2009
+document_type: decreto-lei
+official_number: 140/2009
+publication_date: '2009-06-15'
+legal_status: in_force
+version: {kind: consolidated, consolidation_date: '2024-11-22'}
+identifiers:
+  eli: https://data.dre.pt/eli/dec-lei/140/2009/p/cons/20241122/pt/html
+source: {id: dre, official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2009-494543}
+relationships:
+- type: amended_by
+  target: pt:dre:897548401:por
+  date: '2024-11-22'
+---
+
+# Decreto-Lei n.º 140/2009
+
+###### Artigo 1.º — Objecto e âmbito de aplicação</code></pre>
+      <ol class="numeros">
+        <li>Cada artigo fica num cabeçalho <code>###### Artigo N.º — Epígrafe</code>. Para dividir o texto por artigo, basta cortar nesses cabeçalhos.</li>
+        <li>O <code>id</code> (<code>pt:dre:…</code>, <code>eu:celex:…</code>) é o identificador estável, e o <code>official_url</code> é a ligação à fonte oficial.</li>
+        <li>O <code>legal_status</code> diz se o diploma está em vigor, e as <code>relationships</code> dizem o que o altera, revoga ou transpõe.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="obter">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>3.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">Como obter os dados</h2>
+      <ol class="numeros">
+        <li><strong>O repositório inteiro,</strong> com o texto de todos os diplomas. São 11 a 13 GB:
+<pre><code>git clone https://github.com/joaobarrosodev/leis-portugal.git</code></pre>
+        </li>
+        <li><strong>Só as tabelas,</strong> nas <a href="https://github.com/joaobarrosodev/leis-portugal/releases">exportações publicadas no GitHub</a> (as versões com o nome «Exportação do acervo»). Trazem os metadados de todos os registos e as relações, sem o texto:
+          <ol class="alineas">
+            <li><code>catalogo.jsonl.gz</code>, uma linha por registo, com cerca de 12 MB;</li>
+            <li><code>documentos.parquet</code> e <code>relacoes.parquet</code>;</li>
+            <li><code>leis-portugal.sqlite.gz</code>.</li>
+          </ol>
+        </li>
+        <li><strong>O índice de pesquisa por artigo,</strong> em SQLite com FTS5, no <a href="https://huggingface.co/datasets/joaobarrosodev/leis-portugal-indice">Hugging Face</a>. É o que a <a href="../">aplicação</a> e o <a href="../mcp/">servidor MCP</a> usam.</li>
+      </ol>
+    </div>
+    <aside class="lado nota-margem"><span class="mono">Só alguns ficheiros</span>O catálogo traz o caminho de cada ficheiro. Serve para escolher os diplomas que interessam e descarregar só esses, com <code>git sparse-checkout</code> ou pelo endereço de cada ficheiro.</aside>
+  </section>
+
+  <section class="artigo linha" id="exemplos">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>4.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">Exemplos de uso</h2>
+      <p>Na linha de comandos, com o <a href="https://github.com/BurntSushi/ripgrep">ripgrep</a>:</p>
+<pre><code># diplomas que falam de teletrabalho
+rg -l -i "teletrabalho" data/portugal/leis/
+
+# um artigo do Código do Trabalho
+rg -A3 "^###### Artigo 351.º" data/portugal/leis/2009/lei-7-2009.md</code></pre>
+      <p>Em Python, com os metadados de cada ficheiro:</p>
+<pre><code>import pathlib, yaml
+
+for f in pathlib.Path("data/portugal/decretos-leis/2024").glob("*.md"):
+    meta = yaml.safe_load(f.read_text(encoding="utf-8").split("---")[1])
+    if meta["legal_status"] == "in_force":
+        print(meta["id"], meta["title"], meta["publication_date"])</code></pre>
+      <p>Em SQL, sobre as exportações: que diplomas portugueses se ligam ao Regulamento Geral sobre a Proteção de Dados?</p>
+<pre><code>import duckdb
+
+duckdb.sql("""
+    SELECT d.title, r.type, r.date
+    FROM 'relacoes.parquet' r JOIN 'documentos.parquet' d ON d.id = r.source_id
+    WHERE r.target_id = 'eu:celex:32016R0679:por'
+""").show()</code></pre>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="limites">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>5.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">O que convém saber antes de usar</h2>
+      <ol class="numeros">
+        <li>O texto é uma conversão para Markdown e não tem valor oficial. A versão que faz fé é a do Diário da República e, no direito da União, a do Jornal Oficial.</li>
+        <li>O estado de vigência é desconhecido (<code>unknown</code>) em cerca de 203 mil dos 461 mil registos, sobretudo diplomas antigos e da 2.ª Série, porque a fonte não o diz. Numa aplicação, trata <code>unknown</code> como «verificar», e não como «em vigor».</li>
+        <li>Para indexar só os registos com texto, filtra por <code>text_quality = 'texto'</code>.</li>
+        <li>O conteúdo não constitui aconselhamento jurídico.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="reutilizacao">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>6.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">Licença e reutilização</h2>
+      <ol class="numeros">
+        <li>O código, os esquemas e a documentação são publicados sob a licença MIT.</li>
+        <li>Os textos legais seguem as condições de cada fonte oficial, e cada registo traz as suas no bloco <code>reuse</code>. A legislação do Diário da República e do EUR-Lex pode ser reutilizada com a indicação da fonte.</li>
+        <li>As decisões do Tribunal Constitucional e da CNPD, que estão em coleções separadas, têm condições mais apertadas.</li>
+        <li>O pormenor está nas <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/REUTILIZACAO.md">condições de reutilização</a>.</li>
+      </ol>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="rodape mono">
+    <span>Leis de Portugal · Dados abertos</span>
+    <nav>
+      <a href="../">Aplicação</a>
+      <a href="../mcp/">Servidor MCP</a>
+      <a href="https://github.com/joaobarrosodev/leis-portugal">GitHub</a>
+      <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/reports/COBERTURA.md">Cobertura</a>
+      <a href="https://diariodarepublica.pt/">Diário da República</a>
+    </nav>
+  </footer>
+</div>
+
+<script src="../site.js" defer></script>
+</body>
+</html>
