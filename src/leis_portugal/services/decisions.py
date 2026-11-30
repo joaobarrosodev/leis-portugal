@@ -9,13 +9,14 @@ from __future__ import annotations
 import re
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 
 from leis_portugal.domain.record import Relationship
 from leis_portugal.errors import LeisPortugalError
 from leis_portugal.infrastructure.markdown import read_record_id
 from leis_portugal.infrastructure.repository import CASE_LAW_SCOPE, ENTITIES_SCOPE, Acervo, SavePolicy, WriteResult
-from leis_portugal.services.common import Progress, failure, silent
+from leis_portugal.services.common import ACCESS_FAILURE, Progress, failure, silent
 from leis_portugal.sources import cnpd, tc
 
 
@@ -73,7 +74,8 @@ def _read_failures(path: Path | None) -> list[dict[str, str]]:
 
 class _Ingestion:
     def __init__(
-        self, acervo: Acervo, *, refresh: bool = False, only: set[str] | None = None, failures_path: Path | None = None
+        self, acervo: Acervo, *, refresh: bool = False, only: set[str] | None = None, failures_path: Path | None = None,
+        today: date | None = None,
     ) -> None:
         self.acervo = acervo
         self.refresh = refresh
@@ -83,11 +85,24 @@ class _Ingestion:
         # A lista de falhas acumula entre recolhas: uma recolha só de um ano (a diária)
         # não apaga as falhas dos outros anos nem as notas acrescentadas à mão.
         self._previous = _read_failures(failures_path)
+        self._earlier = {_failure_key(item): item for item in self._previous}
+        self._today = (today or date.today()).isoformat()
         self._attempted: set[tuple[str, str]] = set()
         self._known: set[str] = set()
 
     def _attempt(self, key: str, value: str) -> None:
         self._attempted.add((key, value))
+
+    def _fail(self, summary: DecisionRunSummary, key: str, value: str, exc: LeisPortugalError) -> None:
+        item = failure(key, value, exc)
+        earlier = self._earlier.get((key, value), {})
+        # Falhou de novo: mantém os campos acrescentados (p. ex. "nota") e atualiza o motivo.
+        item.update({k: v for k, v in earlier.items() if k not in item and k != "desde"})
+        if item["motivo"] == ACCESS_FAILURE:
+            # Desde quando a fonte não responde, sem interrupção: a atualização diária só dá a
+            # falha de acesso como coisa a tratar quando dura (`--access-grace`).
+            item["desde"] = (earlier.get("desde") if earlier.get("motivo") == ACCESS_FAILURE else None) or self._today
+        summary.failures.append(item)
 
     def _save(self, document) -> WriteResult:
         record = document.record
@@ -98,17 +113,11 @@ class _Ingestion:
             return
         import json
 
-        previous = {_failure_key(item): item for item in self._previous}
-        current = []
-        for item in summary.failures:
-            earlier = previous.get(_failure_key(item), {})
-            # Falhou de novo: mantém os campos acrescentados (p. ex. "nota") e atualiza o motivo.
-            current.append({**{k: v for k, v in earlier.items() if k not in ("motivo", "error")}, **item})
         retried = self._attempted | {("id", record_id) for record_id in self._known}
-        kept = [item for key, item in previous.items() if key not in retried]
+        kept = [item for key, item in self._earlier.items() if key not in retried]
         self.failures_path.parent.mkdir(parents=True, exist_ok=True)
         self.failures_path.write_text(
-            "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in kept + current), encoding="utf-8"
+            "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in kept + summary.failures), encoding="utf-8"
         )
 
     def _run(
@@ -141,7 +150,7 @@ class _Ingestion:
             try:
                 result = collect(item)
             except LeisPortugalError as exc:
-                summary.failures.append(failure("id", record_id, exc))
+                self._fail(summary, "id", record_id, exc)
                 progress(f"{label} {record_id}: falha: {exc}")
                 continue
             summary.results.append(result)
@@ -174,7 +183,7 @@ class CnpdIngestion(_Ingestion):
                 try:
                     listed = self.client.listing(decision_type, year)
                 except LeisPortugalError as exc:
-                    summary.failures.append(failure("listagem", f"{slug}:{year}", exc))
+                    self._fail(summary, "listagem", f"{slug}:{year}", exc)
                     progress(f"CNPD {decision_type.label} {year}: falha na listagem: {exc}")
                     continue
                 if not listed:
@@ -230,7 +239,7 @@ class TcIngestion(_Ingestion):
             try:
                 listed = self.client.listing(year, collection)
             except LeisPortugalError as exc:
-                summary.failures.append(failure("listagem", str(year), exc))
+                self._fail(summary, "listagem", str(year), exc)
                 progress(f"{label} {year}: falha na listagem: {exc}")
                 continue
             progress(f"{label} {year}: {len(listed)} na listagem")

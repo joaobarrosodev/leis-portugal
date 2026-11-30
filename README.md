@@ -470,9 +470,9 @@ O workflow [`.github/workflows/atualizacao-diaria.yml`](.github/workflows/atuali
 5. `leis-portugal validate` — se a validação falhar, nada é publicado.
 6. `leis-portugal reports` — cobertura e progresso.
 
-As listas de falhas do TC e da CNPD (`reports/tc_failures.jsonl`, `reports/cnpd_failures.jsonl`) acumulam entre recolhas: uma recolha de dois anos só substitui as entradas desses anos, e uma página que volta a falhar mantém a nota que lhe foi acrescentada.
+As listas de falhas do TC e da CNPD (`reports/tc_failures.jsonl`, `reports/cnpd_failures.jsonl`) acumulam entre recolhas: uma recolha de dois anos só substitui as entradas desses anos, e uma página que volta a falhar mantém a nota que lhe foi acrescentada. Uma entrada com `nota` é uma lacuna da fonte já conferida à mão, como uma página do Tribunal sem texto ou uma ficha que o DRE devolve vazia (`reports/dre_missing_failures.jsonl`): a recolha volta a tentar o documento todos os dias, mas a falha já não dá código de saída 1. Uma falha nova fica sem nota, e a execução fica a vermelho até alguém a conferir. As falhas de acesso do TC e da CNPD levam `desde`, o primeiro dia seguido em que a fonte não respondeu.
 
-As alterações são publicadas no `main` num commit "Atualização diária: DRE, EUR-Lex, TC e CNPD de AAAA-MM-DD" feito por `github-actions[bot]`. Se uma das recolhas falhar (por exemplo, depois de um deploy do DRE), o que foi recolhido e validado é publicado na mesma e a execução fica marcada como falhada.
+As alterações são publicadas no `main` num commit "Atualização diária: DRE, EUR-Lex, TC e CNPD de AAAA-MM-DD" feito por `github-actions[bot]`. Se uma das recolhas tiver uma falha a tratar (por exemplo, depois de um deploy do DRE), o que foi recolhido e validado é publicado na mesma e a execução fica marcada como falhada. Não são falhas a tratar as lacunas da fonte já conferidas, nem o site do Tribunal Constitucional a recusar a ligação aos servidores do GitHub (8 das 17 execuções de 13 a 29/11/2026, no máximo 3 dias seguidos): com `collect tc --access-grace 7`, a recusa fica como aviso na execução e só passa a falha ao 8.º dia seguido. A recolha seguinte traz o que ficou por recolher.
 
 Para recuperar dias em falta, execute o workflow manualmente em *Actions → Atualização diária → Run workflow* com as datas `from` e `to`. Localmente:
 

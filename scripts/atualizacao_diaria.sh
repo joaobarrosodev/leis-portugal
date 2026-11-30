@@ -9,8 +9,14 @@
 #
 # Códigos de saída:
 #   0  tudo correu bem
-#   1  alguma recolha falhou, mas o acervo é válido (pode ser publicado)
+#   1  alguma recolha tem uma falha a tratar, mas o acervo é válido (pode ser publicado)
 #   2  a validação falhou (não publicar)
+#
+# Não são falhas a tratar (ficam no registo e em reports/, sem pôr a execução a vermelho):
+#   - um documento que a fonte lista mas não tem (página do TC sem texto, ficha vazia no DRE),
+#     depois de conferido à mão: a entrada em reports/*_failures.jsonl tem uma "nota";
+#   - o site do TC a recusar a ligação aos servidores do GitHub, enquanto não durar
+#     TC_ACCESS_GRACE dias seguidos (fica um aviso na execução). Ver o PENDENTE.md.
 set -uo pipefail
 
 yesterday() {
@@ -61,8 +67,12 @@ run leis-portugal collect eurlex --from "$FROM" --to "$TO" --workers 4
 # anos e recolhe-se só o que ainda não está no acervo.
 FROM_YEAR=$(( 10#${FROM:0:4} - 1 ))
 TO_YEAR=$(( 10#${TO:0:4} ))
-run leis-portugal collect tc --from-year "$FROM_YEAR" --to-year "$TO_YEAR"
-run leis-portugal collect tc --sumarias --from-year "$FROM_YEAR" --to-year "$TO_YEAR"
+# O site do TC recusa a ligação («Connection refused») em parte dos dias, na execução inteira:
+# 8 das 17 execuções de 13 a 29/11/2026, no máximo 3 dias seguidos. Nada se perde, porque a
+# recolha seguinte traz o que ficou por recolher; só é falha quando passa de uma semana.
+TC_ACCESS_GRACE=7
+run leis-portugal collect tc --from-year "$FROM_YEAR" --to-year "$TO_YEAR" --access-grace "$TC_ACCESS_GRACE"
+run leis-portugal collect tc --sumarias --from-year "$FROM_YEAR" --to-year "$TO_YEAR" --access-grace "$TC_ACCESS_GRACE"
 run leis-portugal collect cnpd --from-year "$FROM_YEAR" --to-year "$TO_YEAR"
 run leis-portugal link
 
