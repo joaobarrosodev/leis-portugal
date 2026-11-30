@@ -1,0 +1,528 @@
+{
+ "resumo": {
+  "casos": 24,
+  "com_falta": 24,
+  "completados": 24,
+  "consultas_em_falta": 75,
+  "artigos_acrescentados": 147,
+  "contas_pedidas": 41,
+  "casos_com_contas": 21,
+  "essenciais": 93,
+  "essenciais_antes": 76,
+  "essenciais_depois": 84,
+  "casos_com_todos_antes": 12,
+  "casos_com_todos_depois": 16
+ },
+ "casos": [
+  {
+   "id": "caso3-trab-01",
+   "falta": [
+    "Código do Trabalho faltas injustificadas efeitos perda de retribuição e infração disciplinar",
+    "Código do Trabalho valor das coimas por contraordenação grave escalões segundo o volume de negócios",
+    "Autoridade para as Condições do Trabalho competência para receber queixa do trabalhador e instaurar contraordenação"
+   ],
+   "acrescentados": [
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 256.º — Efeitos de falta injustificada",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 554.º — Valores das coimas",
+    "Decreto-Lei n.º 108/2018, de 2018-12-03 › Artigo 185.º-B — Instrução e decisão dos processos de contraordenações laborais",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 255.º — Efeitos de falta justificada",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 555.º — Outros valores de coimas",
+    "Decreto-Lei n.º 16/2019, de 2019-01-22 › Artigo 26.º — Processamento das contraordenações"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Prazo do empregador para comunicar por escrito a decisão ou a intenção de recusa do horário flexível [CT, 57.º, n.os 3 e 8, a)]: termina a 21/09/2026, já passou a 26/11/2026. Conta (civil): 20 dias a contar de 01/09/2026, sem contar esse dia: 21/09/2026.\n(2) Duração do horário flexível pedido, a partir de 1/10/2026 [CT, 57.º, n.º 1, a)]: termina a 30/09/2028, ainda não passou a 26/11/2026. Conta (periodo): 2 anos a contar de 30/09/2026, sem contar esse dia: 30/09/2028; é um período, e não um prazo para um ato: o termo não passa para dia útil.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 2,
+   "antes": 2,
+   "depois": 2
+  },
+  {
+   "id": "caso3-trab-02",
+   "falta": [
+    "Código do Trabalho justa causa de resolução do contrato pelo trabalhador violação culposa de garantias legais",
+    "Código do Trabalho indemnização devida pelo trabalhador ao empregador por falta de cumprimento do aviso prévio",
+    "Código do Trabalho créditos na cessação do contrato férias e subsídios proporcionais"
+   ],
+   "acrescentados": [
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 394.º — Justa causa de resolução",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 401.º — Denúncia sem aviso prévio",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 245.º — Efeitos da cessação do contrato de trabalho no direito a férias",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 351.º — Noção de justa causa de despedimento",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 114.º — Denúncia do contrato durante o período experimental",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 337.º — Prescrição e prova de crédito"
+   ],
+   "contas_pedidas": 3,
+   "contas": "(1) Antecedência mínima da comunicação de transferência definitiva (efeitos só depois deste termo) [CT, 196.º, n.º 1]: termina a 11/11/2026, já passou a 26/11/2026. Conta (civil): 30 dias a contar de 12/10/2026, sem contar esse dia: 11/11/2026.\n(2) Resolução do contrato, contando da carta de transferência (leitura mais restritiva) [CT, 395.º, n.º 1]: termina a 11/11/2026, já passou a 26/11/2026. Conta (civil): 30 dias a contar de 12/10/2026, sem contar esse dia: 11/11/2026.\n(3) Resolução do contrato, contando do início da transferência e da recusa de reembolso [CT, 395.º, n.º 1]: termina a 02/12/2026, ainda não passou a 26/11/2026. Conta (civil): 30 dias a contar de 02/11/2026, sem contar esse dia: 02/12/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 3,
+   "antes": 3,
+   "depois": 3
+  },
+  {
+   "id": "caso3-trab-03",
+   "falta": [
+    "Código de Processo do Trabalho ação de impugnação de despedimento não comunicado por escrito forma de processo comum",
+    "Código do Trabalho prazo de caducidade da ação de impugnação de despedimento verbal",
+    "Código do Trabalho créditos na cessação do contrato férias vencidas e proporcionais subsídios de férias e de Natal"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 480/99, de 1999-11-09 › Anexo — CÓDIGO DE PROCESSO DO TRABALHO › Artigo 21.º — Espécies",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 388.º — Apreciação judicial do despedimento colectivo",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 245.º — Efeitos da cessação do contrato de trabalho no direito a férias",
+    "Decreto-Lei n.º 480/99, de 1999-11-09 › Anexo — CÓDIGO DE PROCESSO DO TRABALHO › Artigo 156.º — Contestação",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 357.º — Decisão de despedimento por facto imputável ao trabalhador",
+    "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 263.º — Subsídio de Natal"
+   ],
+   "contas_pedidas": 4,
+   "contas": "(1) Requerer a suspensão preventiva do despedimento [CT, 386.º]: termina a 08/10/2026, já passou a 26/11/2026. Conta (uteis): 5 dias úteis a partir do dia seguinte a 30/09/2026, sem sábados, domingos e feriados.\n(2) Prazo de 60 dias para a oposição ao despedimento (só para o formulário) [CT, 387.º, n.º 2]: termina a 30/11/2026, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 60 dias a contar de 30/09/2026, sem contar esse dia: 29/11/2026; o termo, 29/11/2026, cai em domingo, feriado ou férias judiciais, por ser ato em juízo: primeiro dia útil (CC 279.º, e)): 30/11/2026.\n(3) Propor a ação sem dedução dos salários desde o despedimento [CT, 390.º, n.º 2, b)]: termina a 30/10/2026, já passou a 26/11/2026. Conta (civil_em_juizo): 30 dias a contar de 30/09/2026, sem contar esse dia: 30/10/2026.\n(4) Prescrição dos créditos emergentes do contrato [CT, 337.º, n.º 1]: termina a 30/09/2027, ainda não passou a 26/11/2026. Conta (civil): 1 anos a contar de 30/09/2026, sem contar esse dia: 30/09/2027. Atenção: Prescrição: interrompe-se com a citação, e só se tem por interrompida 5 dias depois de a pedir se ela se atrasar sem culpa de quem a pediu (CC 323.º, n.os 1 e 2). Data prudente para propor a ação: até 25/09/2027, 5 dias antes de 30/09/2027, sem contar com a passagem do fim para dia útil nem para depois das férias judiciais.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 5,
+   "depois": 5
+  },
+  {
+   "id": "caso3-arr-01",
+   "falta": [
+    "Novo Regime do Arrendamento Urbano forma das comunicações entre senhorio e arrendatário carta registada com aviso de receção"
+   ],
+   "acrescentados": [
+    "Lei n.º 6/2006, de 2006-02-27 › Artigo 9.º — Forma da comunicação",
+    "Decreto-Lei n.º 278/93, de 1993-08-10 › Artigo 89.º — [...]"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Comunicação ao senhorio da transmissão do arrendamento por morte [CC, 1107.º, n.º 1]: termina a 03/11/2026, já passou a 26/11/2026. Conta (civil): 3 meses a contar de 03/08/2026, sem contar esse dia: 03/11/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 3,
+   "antes": 3,
+   "depois": 3
+  },
+  {
+   "id": "caso3-arr-02",
+   "falta": [
+    "Código de Processo Civil suspensão de deliberações da assembleia de condóminos procedimento cautelar prazo",
+    "Código de Processo Civil legitimidade passiva do condomínio na ação de anulação de deliberações"
+   ],
+   "acrescentados": [
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 383.º — Suspensão das deliberações da assembleia de condóminos",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 380.º — Pressupostos e formalidades",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 382.º — Inversão do contencioso"
+   ],
+   "contas_pedidas": 3,
+   "contas": "(1) Exigir ao administrador a convocação de assembleia extraordinária (condómino ausente) [CC, 1433.º, n.º 2]: termina a 31/10/2026, já passou a 26/11/2026. Conta (civil): 10 dias a contar de 21/10/2026, sem contar esse dia: 31/10/2026.\n(2) Sujeitar a deliberação a centro de arbitragem [CC, 1433.º, n.º 3]: termina a 20/11/2026, já passou a 26/11/2026. Conta (civil): 30 dias a contar de 21/10/2026, sem contar esse dia: 20/11/2026.\n(3) Propor a ação de anulação da deliberação [CC, 1433.º, n.º 4]: termina a 14/12/2026, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 60 dias a contar de 14/10/2026, sem contar esse dia: 13/12/2026; o termo, 13/12/2026, cai em domingo, feriado ou férias judiciais, por ser ato em juízo: primeiro dia útil (CC 279.º, e)): 14/12/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 3,
+   "antes": 2,
+   "depois": 2
+  },
+  {
+   "id": "caso3-arr-03",
+   "falta": [
+    "Código do Registo Predial registo da ação de preferência sobre imóvel",
+    "Código de Processo Civil ação de preferência legitimidade passiva do alienante e do adquirente litisconsórcio",
+    "Acórdão do Tribunal Constitucional sobre o direito de preferência do arrendatário no Código Civil norma declarada inconstitucional"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 224/84, de 1984-07-06 › Anexo — CÓDIGO DO REGISTO PREDIAL › Artigo 8.º-A — Obrigatoriedade do registo",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 316.º — Âmbito",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 421.º — (Eficácia real)",
+    "Decreto-Lei n.º 224/84, de 1984-07-06 › Anexo — CÓDIGO DO REGISTO PREDIAL › Artigo 2.º — (Factos sujeitos a registo)",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 1037.º — Exercício da preferência quando a alienação já tenha sido efetuada e o direito caiba a várias pessoas",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1381.º — (Casos em que não existe o direito de preferência)"
+   ],
+   "contas_pedidas": 3,
+   "contas": "(1) Propor a ação de preferência, contando do conhecimento dos elementos essenciais (2/9/2026) [CC, 1410.º, n.º 1]: termina a 02/03/2027, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 6 meses a contar de 02/09/2026, sem contar esse dia: 02/03/2027.\n(2) Propor a ação de preferência, se se contar da carta de 15/7/2026 (leitura restritiva) [CC, 1410.º, n.º 1]: termina a 15/01/2027, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 6 meses a contar de 15/07/2026, sem contar esse dia: 15/01/2027.\n(3) Depositar o preço, na hipótese de a ação ser proposta a 9/12/2026 [CC, 1410.º, n.º 1]: termina a 04/01/2027, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 15 dias valem 2 semana(s) (CC 279.º, d)); 2 semanas a contar de 09/12/2026, sem contar esse dia: 23/12/2026; o termo, 23/12/2026, cai em domingo, feriado ou férias judiciais, por ser ato em juízo: primeiro dia útil (CC 279.º, e)): 04/01/2027. Atenção: O fim passou para 04/01/2027 por o ato ser em juízo e o prazo acabar em férias judiciais (CC 279.º, e)). A data prudente é 23/12/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 2,
+   "antes": 2,
+   "depois": 2
+  },
+  {
+   "id": "caso3-cons-01",
+   "falta": [
+    "Código Civil responsabilidade do devedor pela falta culposa de cumprimento obrigação de indemnizar",
+    "Código Civil juros de mora nas obrigações pecuniárias",
+    "Decreto-Lei 17/2018 norma revogatória do regime anterior das agências de viagens e turismo"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 801.º — (Impossibilidade culposa)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 806.º — (Obrigações pecuniárias)",
+    "Decreto-Lei n.º 17/2018, de 2018-03-08 › Artigo 10.º — Livre prestação de serviços",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 798.º — (Responsabilidade do devedor)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 829.º-A — (Sanção pecuniária compulsória)",
+    "Decreto-Lei n.º 17/2018, de 2018-03-08 › Artigo 4.º — Exclusividade"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Reembolso integral pela agência após a rescisão de 20/11/2026 [DL 17/2018, 27.º, n.º 5]: termina a 04/12/2026, ainda não passou a 26/11/2026. Conta (civil): 14 dias a contar de 20/11/2026, sem contar esse dia: 04/12/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 2,
+   "antes": 1,
+   "depois": 1
+  },
+  {
+   "id": "caso3-cons-02",
+   "falta": [
+    "Código Civil contrato-promessa de compra e venda de edifício reconhecimento presencial das assinaturas certificação da licença de utilização",
+    "Código Civil prazo ordinário de prescrição dos créditos por incumprimento do contrato-promessa",
+    "Código Civil perda do interesse do credor e interpelação admonitória incumprimento definitivo"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 410.º — (Regime aplicável)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 309.º — (Prazo ordinário)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 808.º — (Perda do interesse do credor ou recusa do cumprimento)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 375.º — (Reconhecimento notarial)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 317.º — (Prescrição de dois anos)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 780.º — (Perda do benefício do prazo)"
+   ],
+   "contas_pedidas": 0,
+   "contas": "",
+   "essenciais": 4,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-cons-03",
+   "falta": [
+    "Decreto-Lei 84/2021 âmbito de aplicação compra e venda de bens entre profissional e consumidor",
+    "Decreto-Lei 84/2021 resolução do contrato pelo consumidor reembolso do preço prazo e devolução dos bens",
+    "Decreto-Lei 84/2021 prazo de garantia e presunção de falta de conformidade existente à data da entrega"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 3.º — Âmbito de aplicação",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 20.º — Resolução do contrato de compra e venda",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 13.º — Ónus da prova",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 22.º — Conformidade dos bens imóveis",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 36.º — Obrigações do profissional em caso de resolução",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 23.º — Responsabilidade do profissional"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Período do direito de rejeição: a falta de conformidade tem de se manifestar até ao seu termo [DL 84/2021, 16.º]: termina a 03/12/2026, ainda não passou a 26/11/2026. Conta (periodo): 30 dias a contar de 03/11/2026, sem contar esse dia: 03/12/2026; é um período, e não um prazo para um ato: o termo não passa para dia útil.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 4,
+   "antes": 1,
+   "depois": 4
+  },
+  {
+   "id": "caso3-fam-01",
+   "falta": [
+    "Regime Geral do Processo Tutelar Cível decisões provisórias e cautelares no processo de alteração da regulação",
+    "Convenção da Haia aspetos civis do rapto internacional de crianças deslocação ou retenção ilícita violação do direito de custódia",
+    "Regime Geral do Processo Tutelar Cível competência territorial residência da criança"
+   ],
+   "acrescentados": [
+    "Lei n.º 141/2015, de 2015-09-08 › Anexo — (a que se refere o artigo 2.º) › Artigo 28.º — Decisões provisórias e cautelares",
+    "Decreto do Governo n.º 33/83, de 1983-05-11 › Artigo 3.º",
+    "Lei n.º 141/2015, de 2015-09-08 › Anexo — (a que se refere o artigo 2.º) › Artigo 9.º — Competência territorial",
+    "Lei n.º 141/2015, de 2015-09-08 › Anexo — (a que se refere o artigo 2.º) › Artigo 32.º — Recursos",
+    "Aviso n.º 210/94, de 1994-08-23",
+    "Lei n.º 143/2015, de 2015-09-08 › Anexo — Regime Jurídico do Processo de Adoção › Artigo 30.º — Competência territorial"
+   ],
+   "contas_pedidas": 0,
+   "contas": "",
+   "essenciais": 3,
+   "antes": 2,
+   "depois": 2
+  },
+  {
+   "id": "caso3-fam-02",
+   "falta": [
+    "Código de Processo Civil, data em que se considera feita a citação por carta registada com aviso de receção assinado pelo próprio citando",
+    "Código de Processo Civil, dilação do prazo de defesa do citado que reside na área da comarca onde corre a execução",
+    "Código de Processo Civil, prática do ato nos três dias úteis seguintes ao termo do prazo mediante pagamento de multa",
+    "Código de Processo Civil, prazo para deduzir embargos de terceiro a contar da diligência ou do conhecimento da ofensa"
+   ],
+   "acrescentados": [
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 230.º — Data e valor da citação por via postal",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 245.º — Dilação",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 139.º — Modalidades do prazo",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 344.º — Dedução dos embargos",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 228.º — Citação de pessoa singular por via postal",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 242.º — Contagem do prazo para a defesa",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 156.º — Prazo para os atos dos magistrados",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 350.º — Embargos de terceiro com função preventiva"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Requerer a separação de bens após a citação do cônjuge do executado [740.º, n.º 1, do CPC]: termina a 30/11/2026, ainda não passou a 26/11/2026. Conta (processual): 20 dias contínuos desde o dia seguinte a 09/11/2026; o termo, 29/11/2026, cai em dia em que tribunais ou serviços estão fechados: 1.º dia útil seguinte (CPC 138.º, n.º 2; CPA 87.º, f)): 30/11/2026. Atenção: Confirma se há dilação antes deste prazo: na citação (CPC 245.º) e nos editais e anúncios da insolvência, 5 dias contados da publicação do anúncio (CIRE 37.º, n.os 7 e 8). A dilação conta-se com o prazo (CPC 142.º).\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-fam-03",
+   "falta": [
+    "Código Civil, abertura da sucessão no momento da morte do seu autor e lugar do último domicílio",
+    "Código Civil, partilha da herança entre filhos na sucessão legítima e direito de acrescer entre coerdeiros",
+    "Código Civil, exclusão da administração pelos pais dos bens que o filho menor herdou em sucessão de que o progenitor foi afastado por indignidade"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2031.º — (Momento e lugar)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2139.º — (Regras gerais)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1888.º — (Exclusão da administração)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2032.º — (Chamamento de herdeiros e legatários)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2142.º — (Regras gerais)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1900.º — (Fim da administração)"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Ação de declaração de indignidade: dois anos desde a abertura da sucessão [2036.º, n.º 1, do CC]: termina a 03/02/2027, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 2 anos a contar de 03/02/2025, sem contar esse dia: 03/02/2027.\n(2) Ação de declaração de indignidade: um ano desde a condenação transitada [2036.º, n.º 1, do CC]: termina a 15/05/2026, já passou a 26/11/2026. Conta (civil_em_juizo): 1 anos a contar de 15/05/2025, sem contar esse dia: 15/05/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 5,
+   "depois": 5
+  },
+  {
+   "id": "caso3-resp-01",
+   "falta": [
+    "Código Civil, prazo de prescrição do direito de indemnização por responsabilidade civil extracontratual a contar do conhecimento do direito",
+    "seguro obrigatório de responsabilidade civil automóvel, prazos da seguradora para peritagem e comunicação da proposta razoável por danos materiais",
+    "seguro obrigatório de responsabilidade civil automóvel, indemnização pela privação do uso do veículo imobilizado"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 498.º — (Prescrição)",
+    "Decreto-Lei n.º 26/2025, de 2025-03-20 › ANEXO — (a que se refere o artigo 6.º) › Artigo 37.º — Diligência e prontidão da empresa de seguros na regularização dos sinistros que envolvam danos corporais",
+    "Decreto-Lei n.º 26/2025, de 2025-03-20 › ANEXO — (a que se refere o artigo 6.º) › Artigo 49.º — Âmbito material",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 482.º — (Prescrição)",
+    "Decreto-Lei n.º 26/2025, de 2025-03-20 › ANEXO — (a que se refere o artigo 6.º) › Artigo 15.º — Pessoas cuja responsabilidade é garantida"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Pagamento da indemnização pela seguradora, contado da proposta de 20/10 (início discutível) [43.º, n.º 1, do regime anexo ao DL 26/2025]: termina a 30/10/2026, já passou a 26/11/2026. Conta (uteis): 8 dias úteis a partir do dia seguinte a 20/10/2026, sem sábados, domingos e feriados.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 4,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-resp-02",
+   "falta": [
+    "Código Civil, princípio geral da responsabilidade civil por factos ilícitos, culpa e danos indemnizáveis",
+    "seguro obrigatório de responsabilidade civil automóvel, capital mínimo obrigatório por sinistro para danos corporais",
+    "Código Civil, interrupção da prescrição pela citação e citação requerida cinco dias antes do termo do prazo",
+    "Código Penal, prescrição do procedimento criminal por ofensa à integridade física por negligência e condução em estado de embriaguez"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 483.º — (Princípio geral)",
+    "Decreto-Lei n.º 26/2025, de 2025-03-20 › ANEXO — (a que se refere o artigo 6.º) › Artigo 49.º — Âmbito material",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 323.º — (Interrupção promovida pelo titular)",
+    "Decreto-Lei n.º 48/95, de 1995-03-15 › Anexo — CÓDIGO PENAL › Artigo 148.º — Ofensa à integridade física por negligência",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 998.º — (Responsabilidade por factos ilícitos)",
+    "Acórdão n.º 3/2004, de 2004-05-13",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 327.º — (Duração da interrupção)",
+    "Decreto-Lei n.º 48/95, de 1995-03-15 › Anexo — CÓDIGO PENAL › Artigo 292.º — Condução de veículo em estado de embriaguez ou sob a influência de estupefacientes ou substâncias psicotrópicas"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Prescrição do direito de indemnização da passageira [498.º, n.º 1, do CC]: termina a 21/06/2028, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 3 anos a contar de 21/06/2025, sem contar esse dia: 21/06/2028. Atenção: Prescrição: interrompe-se com a citação, e só se tem por interrompida 5 dias depois de a pedir se ela se atrasar sem culpa de quem a pediu (CC 323.º, n.os 1 e 2). Data prudente para propor a ação: até 16/06/2028, 5 dias antes de 21/06/2028, sem contar com a passagem do fim para dia útil nem para depois das férias judiciais.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 3,
+   "depois": 3
+  },
+  {
+   "id": "caso3-resp-03",
+   "falta": [
+    "responsabilidade civil do produtor, prazo de prescrição do direito ao ressarcimento a contar do conhecimento do dano, do defeito e do produtor",
+    "Decreto-Lei 84/2021 venda de bens de consumo, prazo de garantia e presunção de falta de conformidade de bens móveis",
+    "Decreto-Lei 84/2021 venda de bens de consumo, direitos do consumidor à reposição, redução do preço ou resolução e prazo para os exercer",
+    "Código Civil, princípio geral da responsabilidade civil por factos ilícitos e ónus da prova da culpa"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 383/89, de 1989-11-06 › Artigo 11.º — Prescrição",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 13.º — Ónus da prova",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 24.º — Direitos do consumidor",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 344.º — (Inversão do ónus da prova)",
+    "Directiva 85/374/CEE do Conselho, de 25 de Julho de 1985, de 1985-08-07 › Artigo 10.º",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 1.º — Objeto",
+    "Decreto-Lei n.º 84/2021, de 2021-10-18 › Artigo 15.º — Direitos do consumidor",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 998.º — (Responsabilidade por factos ilícitos)"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Caducidade do direito ao ressarcimento contra o produtor (limite máximo: a colocação em circulação é anterior à compra) [12.º do DL 383/89]: termina a 10/03/2035, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 10 anos a contar de 10/03/2025, sem contar esse dia: 10/03/2035.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 4,
+   "depois": 5
+  },
+  {
+   "id": "caso3-emp-01",
+   "falta": [
+    "Código das Sociedades Comerciais, perda de metade do capital social e dever dos gerentes de convocar a assembleia geral",
+    "Lei Geral Tributária, responsabilidade subsidiária dos gerentes por dívidas tributárias da sociedade",
+    "Código Penal, crimes de insolvência dolosa e insolvência negligente",
+    "Regime Geral das Infrações Tributárias, abuso de confiança fiscal e contra a segurança social por falta de entrega de IVA e contribuições"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 35.º — Perda de metade do capital",
+    "Decreto-Lei n.º 398/98, de 1998-12-17 › Anexo — Lei geral tributária › Artigo 24.º — Responsabilidade dos membros de corpos sociais e responsáveis técnicos",
+    "Decreto-Lei n.º 48/95, de 1995-03-15 › Anexo — CÓDIGO PENAL › Artigo 228.º — Insolvência negligente",
+    "Lei n.º 15/2001, de 2001-06-05 › Anexo — REGIME GERAL DAS INFRACÇÕES TRIBUTÁRIAS › Artigo 107.º — Abuso de confiança contra a segurança social",
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 523.º — Violação do dever de convocar ou requerer a convocação da assembleia geral em caso de perda grave do capital social",
+    "Decreto-Lei n.º 398/98, de 1998-12-17 › Anexo — Lei geral tributária › Artigo 23.º — Responsabilidade tributária subsidiária",
+    "Decreto-Lei n.º 48/95, de 1995-03-15 › Anexo — CÓDIGO PENAL › Artigo 227.º — Insolvência dolosa",
+    "Lei n.º 15/2001, de 2001-06-05 › Anexo — REGIME GERAL DAS INFRACÇÕES TRIBUTÁRIAS › Artigo 1.º — Âmbito de aplicação"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Presunção inilidível de conhecimento da insolvência (início do incumprimento assumido a 30/4/2026) [18.º, n.º 3, do CIRE]: termina a 30/07/2026, já passou a 26/11/2026. Conta (periodo): 3 meses a contar de 30/04/2026, sem contar esse dia: 30/07/2026; é um período, e não um prazo para um ato: o termo não passa para dia útil.\n(2) Dever de apresentação à insolvência [18.º, n.º 1, do CIRE]: termina a 01/09/2026, já passou a 26/11/2026. Conta (civil_em_juizo): 30 dias a contar de 30/07/2026, sem contar esse dia: 29/08/2026; o termo, 29/08/2026, cai em domingo, feriado ou férias judiciais, por ser ato em juízo: primeiro dia útil (CC 279.º, e)): 01/09/2026. Atenção: O fim passou para 01/09/2026 por o ato ser em juízo e o prazo acabar em férias judiciais (CC 279.º, e)). A data prudente é 29/08/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 4,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-emp-02",
+   "falta": [
+    "Código da Insolvência e da Recuperação de Empresas, publicidade da sentença declaratória, anúncio no portal Citius e notificação aos sócios",
+    "Código de Processo Civil, prática do ato nos três dias úteis seguintes ao termo do prazo mediante pagamento de multa",
+    "Código de Processo Civil, continuidade dos prazos processuais e suspensão nas férias judiciais salvo processos urgentes"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 37.º — Notificação da sentença e citação",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 139.º — Modalidades do prazo",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 138.º — Regra da continuidade dos prazos",
+    "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 44.º — Notificação da sentença de indeferimento do pedido",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 156.º — Prazo para os atos dos magistrados",
+    "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 275.º — Regime da suspensão"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Embargos à sentença declaratória da insolvência, contados do anúncio [40.º, n.º 2, do CIRE]: termina a 23/11/2026, já passou a 26/11/2026. Conta (processual_urgente): 5 dias sem suspensão em férias a contar de 18/11/2026, sem contar esse dia: 23/11/2026. Atenção: Confirma se há dilação antes deste prazo: na citação (CPC 245.º) e nos editais e anúncios da insolvência, 5 dias contados da publicação do anúncio (CIRE 37.º, n.os 7 e 8). A dilação conta-se com o prazo (CPC 142.º).\n(2) Recurso da sentença declaratória da insolvência, contado do anúncio [638.º, n.º 1, do CPC e 9.º, n.º 1, do CIRE]: termina a 03/12/2026, ainda não passou a 26/11/2026. Conta (processual_urgente): 15 dias sem suspensão em férias a contar de 18/11/2026, sem contar esse dia: 03/12/2026. Atenção: Confirma se há dilação antes deste prazo: na citação (CPC 245.º) e nos editais e anúncios da insolvência, 5 dias contados da publicação do anúncio (CIRE 37.º, n.os 7 e 8). A dilação conta-se com o prazo (CPC 142.º).\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 3,
+   "depois": 5
+  },
+  {
+   "id": "caso3-emp-03",
+   "falta": [
+    "Código das Sociedades Comerciais, prazo de prescrição da responsabilidade dos gerentes para com os credores sociais",
+    "Código da Insolvência e da Recuperação de Empresas, legitimidade dos credores para as ações de responsabilidade após o encerramento do processo",
+    "Código das Sociedades Comerciais, separação do património da sociedade unipessoal por quotas e do sócio único"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 174.º — (Prescrição)",
+    "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 230.º — Quando se encerra o processo",
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 270.º-E — Decisões do sócio",
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 72.º — (Responsabilidade de membros da administração para com a sociedade)",
+    "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 233.º — Efeitos do encerramento",
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 270.º-D — Pluralidade de sócios"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Alegações para qualificação da insolvência como culposa [188.º, n.º 1, do CIRE]: termina a 18/12/2026, ainda não passou a 26/11/2026. Conta (processual_urgente): 15 dias sem suspensão em férias a contar de 03/12/2026, sem contar esse dia: 18/12/2026.\n(2) Alegações no incidente limitado de qualificação (só se a sentença declarou insuficiência da massa) [191.º, n.º 1, al. a), do CIRE]: termina a 19/11/2026, já passou a 26/11/2026. Conta (processual_urgente): 45 dias sem suspensão em férias a contar de 05/10/2026, sem contar esse dia: 19/11/2026.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 4,
+   "antes": 3,
+   "depois": 3
+  },
+  {
+   "id": "caso3-adm-01",
+   "falta": [
+    "Código do IRS, prazos de reinvestimento antes e depois da alienação e de afetação do novo imóvel a habitação própria e permanente",
+    "Código do IRS, reinvestimento parcial do valor de realização e exclusão proporcional dos ganhos",
+    "Código do IRS, reinvestimento em construção, ampliação ou melhoramento de imóvel para habitação própria e permanente",
+    "Código do IRS, coeficientes de correção monetária do valor de aquisição de imóveis e englobamento das mais-valias imobiliárias"
+   ],
+   "acrescentados": [
+    "Lei n.º 82-E/2014, de 2014-12-31 › Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares › Artigo 44.º — Valor de realização",
+    "Lei n.º 82-E/2014, de 2014-12-31 › Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares › Artigo 78.º-G — Declaração de despesas e encargos",
+    "Lei n.º 82-E/2014, de 2014-12-31 › Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares › Artigo 50.º — Correção monetária",
+    "Lei n.º 82-E/2014, de 2014-12-31 › Artigo 17.º — Produção de efeitos",
+    "Lei n.º 82-E/2014, de 2014-12-31 › Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares › Artigo 5.º — Rendimentos da categoria E",
+    "Lei n.º 82-E/2014, de 2014-12-31 › Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares › Artigo 65.º — Bases para o apuramento, fixação",
+    "Lei n.º 82-E/2014, de 2014-12-31 › Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares › Artigo 22.º — Englobamento"
+   ],
+   "contas_pedidas": 1,
+   "contas": "(1) Reinvestimento do valor de realização (24 meses indicados pelo advogado; confirmar no n.º 6 do 10.º) [10.º, n.º 5, al. a), e n.º 6 do CIRS]: termina a 15/03/2027, ainda não passou a 26/11/2026. Conta (civil): 24 meses a contar de 15/03/2025, sem contar esse dia: 15/03/2027.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 2,
+   "antes": 2,
+   "depois": 2
+  },
+  {
+   "id": "caso3-adm-02",
+   "falta": [
+    "Código de Processo nos Tribunais Administrativos, contagem dos prazos de impugnação segundo o Código de Processo Civil e férias judiciais",
+    "Código dos Contratos Públicos, contagem dos prazos no procedimento de formação e na impugnação administrativa",
+    "Código dos Contratos Públicos, exclusão de propostas com preço anormalmente baixo sem esclarecimentos justificativos",
+    "Código dos Contratos Públicos, prazo mínimo entre a notificação da adjudicação e a celebração do contrato"
+   ],
+   "acrescentados": [
+    "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 58.º — Prazos",
+    "Decreto-Lei n.º 18/2008, de 2008-01-29 › Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS › Artigo 267.º — Direito aplicável",
+    "Decreto-Lei n.º 18/2008, de 2008-01-29 › Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS › Artigo 122.º — Relatório preliminar",
+    "Decreto-Lei n.º 18/2008, de 2008-01-29 › Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS › Artigo 104.º — Outorga do contrato",
+    "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 59.º — Início dos prazos de impugnação",
+    "Decreto-Lei n.º 18/2008, de 2008-01-29 › Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS › Artigo 470.º — Contagem dos prazos na fase de formação dos contratos",
+    "Decreto-Lei n.º 18/2008, de 2008-01-29 › Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS › Artigo 146.º — Relatório preliminar",
+    "Decreto-Lei n.º 18/2008, de 2008-01-29 › Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS › Artigo 107.º — Informações sobre o procedimento"
+   ],
+   "contas_pedidas": 3,
+   "contas": "(1) Ação de contencioso pré-contratual contra a adjudicação [101.º do CPTA]: termina a 02/12/2026, ainda não passou a 26/11/2026. Conta (processual): 1 meses contínuos desde o dia seguinte a 02/11/2026.\n(2) Ação com efeito suspensivo automático [103.º-A, n.º 1, do CPTA]: termina a 16/11/2026, já passou a 26/11/2026. Conta (uteis): 10 dias úteis a partir do dia seguinte a 02/11/2026, sem sábados, domingos e feriados.\n(3) Impugnação administrativa da adjudicação [270.º do CCP]: termina a 09/11/2026, já passou a 26/11/2026. Conta (uteis): 5 dias úteis a partir do dia seguinte a 02/11/2026, sem sábados, domingos e feriados.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 4,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-adm-03",
+   "falta": [
+    "regime geral do ilícito de mera ordenação social suspensão e interrupção da prescrição do procedimento contraordenacional",
+    "Código Penal pressupostos da suspensão da execução da pena de prisão",
+    "Código da Estrada contraordenações graves utilização de aparelhos radiotelefónicos durante a marcha do veículo"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 66/2015, de 2015-04-29 › Anexo I — (a que se refere o artigo 2.º) › Artigo 76.º — Prescrição do procedimento",
+    "Decreto-Lei n.º 48/95, de 1995-03-15 › Anexo — CÓDIGO PENAL › Artigo 50.º — Pressupostos e duração",
+    "Lei n.º 72/2013, de 2013-09-03 › Anexo — CÓDIGO DA ESTRADA › Artigo 145.º — Contraordenações graves",
+    "Jurisprudência n.º 2/2002, de 2002-03-05",
+    "Decreto-Lei n.º 48/95, de 1995-03-15 › Anexo — CÓDIGO PENAL › Artigo 51.º — Deveres",
+    "Lei n.º 72/2013, de 2013-09-03 › Anexo — CÓDIGO DA ESTRADA › Artigo 80.º — Poluição sonora"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Prescrição do procedimento contraordenacional rodoviário [188.º, n.º 1, do Código da Estrada]: termina a 14/03/2027, ainda não passou a 26/11/2026. Conta (periodo): 2 anos a contar de 14/03/2025, sem contar esse dia: 14/03/2027; é um período, e não um prazo para um ato: o termo não passa para dia útil.\n(2) Defesa, pagamento voluntário pelo mínimo e requerimento de suspensão da inibição [175.º, n.º 2, e 172.º, n.º 2, do Código da Estrada]: termina a 30/11/2026, ainda não passou a 26/11/2026. Conta (uteis): 15 dias úteis a partir do dia seguinte a 09/11/2026, sem sábados, domingos e feriados.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-adm-04",
+   "falta": [
+    "Código de Processo nos Tribunais Administrativos prazo de impugnação de atos administrativos anuláveis na ação administrativa",
+    "Código dos Regimes Contributivos da Segurança Social situação contributiva regularizada acordo de pagamento em prestações",
+    "regime jurídico das autarquias locais apoios municipais a associações fiscalização e restituição de quantias indevidamente recebidas"
+   ],
+   "acrescentados": [
+    "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 58.º — Prazos",
+    "Lei n.º 110/2009, de 2009-09-16 › Anexo — CÓDIGO DOS REGIMES CONTRIBUTIVOS DO SISTEMA PREVIDENCIAL DE SEGURANÇA SOCIAL › Artigo 208.º — Situação contributiva regularizada",
+    "Portaria n.º 142-B/2021, de 2021-07-08 › Artigo 6.º — Fiscalização",
+    "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 59.º — Início dos prazos de impugnação",
+    "Lei n.º 110/2009, de 2009-09-16 › Anexo — CÓDIGO DOS REGIMES CONTRIBUTIVOS DO SISTEMA PREVIDENCIAL DE SEGURANÇA SOCIAL › Artigo 219.º — Efeitos da regularização da situação contributiva dos trabalhadores independentes e beneficiários do seguro social voluntário",
+    "Portaria n.º 323/2017, de 2017-10-26 › Artigo 17.º — Recuperação de pagamentos indevidos"
+   ],
+   "contas_pedidas": 3,
+   "contas": "(1) Prazo de anulação administrativa de ato constitutivo de direitos [168.º, n.º 2, do CPA]: termina a 04/09/2026, já passou a 26/11/2026. Conta (periodo): 1 anos a contar de 04/09/2025, sem contar esse dia: 04/09/2026; é um período, e não um prazo para um ato: o termo não passa para dia útil.\n(2) Prazo máximo de anulação nos casos excecionais [168.º, n.º 4, do CPA]: termina a 04/09/2030, ainda não passou a 26/11/2026. Conta (periodo): 5 anos a contar de 04/09/2025, sem contar esse dia: 04/09/2030; é um período, e não um prazo para um ato: o termo não passa para dia útil.\n(3) Pronúncia em audiência prévia (notificação presumida a 16/11/2026) [122.º, n.º 1, 113.º, n.º 1, e 87.º do CPA]: termina a 30/11/2026, ainda não passou a 26/11/2026. Conta (uteis): 10 dias úteis a partir do dia seguinte a 16/11/2026, sem sábados, domingos e feriados.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 5,
+   "antes": 4,
+   "depois": 5
+  },
+  {
+   "id": "caso3-trab-04",
+   "falta": [
+    "Código das Sociedades Comerciais vinculação da sociedade por quotas pelos atos dos gerentes perante terceiros",
+    "Código Civil prescrição de direitos reconhecidos em sentença ou título executivo prazo após interrupção",
+    "Código Civil cômputo do termo regras de contagem dos prazos fixados em anos"
+   ],
+   "acrescentados": [
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 260.º — Vinculação da sociedade",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 311.º — (Direitos reconhecidos em sentença ou título executivo)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 279.º — (Cômputo do termo)",
+    "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 261.º — (Funcionamento da gerência plural)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 530.º — (Prescrição)",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 296.º — (Contagem dos prazos)"
+   ],
+   "contas_pedidas": 2,
+   "contas": "(1) Prescrição inicial dos créditos laborais (interrompida a 10/03/2026) [337.º, n.º 1, do Código do Trabalho]: termina a 31/07/2026, já passou a 26/11/2026. Conta (civil): 1 anos a contar de 31/07/2025, sem contar esse dia: 31/07/2026. Atenção: Prescrição: interrompe-se com a citação, e só se tem por interrompida 5 dias depois de a pedir se ela se atrasar sem culpa de quem a pediu (CC 323.º, n.os 1 e 2). Data prudente para propor a ação: até 26/07/2026, 5 dias antes de 31/07/2026, sem contar com a passagem do fim para dia útil nem para depois das férias judiciais.\n(2) Novo prazo de prescrição após o reconhecimento; propor a ação pelo menos cinco dias antes do termo [337.º, n.º 1, do Código do Trabalho; 325.º, 326.º e 323.º, n.º 2, do Código Civil]: termina a 10/03/2027, ainda não passou a 26/11/2026. Conta (civil_em_juizo): 1 anos a contar de 10/03/2026, sem contar esse dia: 10/03/2027. Atenção: Prescrição: interrompe-se com a citação, e só se tem por interrompida 5 dias depois de a pedir se ela se atrasar sem culpa de quem a pediu (CC 323.º, n.os 1 e 2). Data prudente para propor a ação: até 05/03/2027, 5 dias antes de 10/03/2027, sem contar com a passagem do fim para dia útil nem para depois das férias judiciais.\nNão conta feriados municipais nem tolerâncias de ponto.",
+   "essenciais": 4,
+   "antes": 4,
+   "depois": 4
+  },
+  {
+   "id": "caso3-fam-04",
+   "falta": [
+    "Regime Geral do Processo Tutelar Cível legitimidade para requerer providências tutelares cíveis de convívio da criança com ascendentes",
+    "Regime Geral do Processo Tutelar Cível tramitação conferência e regime provisório na regulação dos convívios com irmãos e ascendentes",
+    "Código Civil exercício das responsabilidades parentais em caso de divórcio separação ou rutura da união de facto"
+   ],
+   "acrescentados": [
+    "Lei n.º 141/2015, de 2015-09-08 › Anexo — (a que se refere o artigo 2.º) › Artigo 3.º — Providências tutelares cíveis",
+    "Lei n.º 84/95, de 1995-08-31 › Artigo 1887.º-A — Convívio com irmãos e ascendentes",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1906.º — Exercício das responsabilidades parentais em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento",
+    "Lei n.º 147/99, de 1999-09-01 › Anexo — Lei de protecção de crianças e jovens em perigo › Artigo 75.º — Requerimento de providências tutelares cíveis",
+    "Lei n.º 147/99, de 1999-09-01 › Anexo — Lei de protecção de crianças e jovens em perigo › Artigo 112.º-A — Acordo tutelar cível",
+    "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1909.º — (Separação de facto)"
+   ],
+   "contas_pedidas": 0,
+   "contas": "",
+   "essenciais": 5,
+   "antes": 3,
+   "depois": 4
+  }
+ ]
+}

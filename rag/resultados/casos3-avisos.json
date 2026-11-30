@@ -1,0 +1,721 @@
+{
+ "resumo": {
+  "casos": 24,
+  "juizes": [
+   "a",
+   "b"
+  ],
+  "certas_todos_os_juizes": 21,
+  "errada_para_algum_juiz": 0,
+  "veredictos_por_juiz": {
+   "a": {
+    "certa": 21,
+    "parcial": 3
+   },
+   "b": {
+    "certa": 22,
+    "parcial": 2
+   }
+  },
+  "essenciais": 93,
+  "essenciais_dados": 84,
+  "essenciais_citados": 82,
+  "casos_com_todos_os_essenciais_dados": 16,
+  "leis_pensadas_por_juiz": {
+   "a": [
+    31,
+    33
+   ],
+   "b": [
+    31,
+    33
+   ]
+  },
+  "prazos_por_juiz": {
+   "a": {
+    "certos": 21,
+    "nao_ha": 2,
+    "em_falta": 1
+   },
+   "b": {
+    "certos": 21,
+    "nao_ha": 2,
+    "em_falta": 1
+   }
+  }
+ },
+ "casos": [
+  {
+   "id": "caso3-trab-01",
+   "area": "trabalho",
+   "dificuldade": "base",
+   "essenciais": 2,
+   "essenciais_dados": 2,
+   "essenciais_citados": 2,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-trab-02",
+   "area": "trabalho",
+   "dificuldade": "media",
+   "essenciais": 3,
+   "essenciais_dados": 3,
+   "essenciais_citados": 3,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-trab-03",
+   "area": "trabalho",
+   "dificuldade": "alta",
+   "essenciais": 5,
+   "essenciais_dados": 5,
+   "essenciais_citados": 5,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-arr-01",
+   "area": "arrendamento",
+   "dificuldade": "base",
+   "essenciais": 3,
+   "essenciais_dados": 3,
+   "essenciais_citados": 3,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-arr-02",
+   "area": "arrendamento",
+   "dificuldade": "media",
+   "essenciais": 3,
+   "essenciais_dados": 2,
+   "essenciais_citados": 2,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-arr-03",
+   "area": "arrendamento",
+   "dificuldade": "alta",
+   "essenciais": 2,
+   "essenciais_dados": 2,
+   "essenciais_citados": 2,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-cons-01",
+   "area": "consumo",
+   "dificuldade": "media",
+   "essenciais": 2,
+   "essenciais_dados": 1,
+   "essenciais_citados": 1,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 0,
+     "total": 0
+    },
+    "b": {
+     "acertou": 0,
+     "total": 0
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-cons-02",
+   "area": "consumo",
+   "dificuldade": "alta",
+   "essenciais": 4,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-cons-03",
+   "area": "consumo",
+   "dificuldade": "base",
+   "essenciais": 4,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-fam-01",
+   "area": "familia",
+   "dificuldade": "base",
+   "essenciais": 3,
+   "essenciais_dados": 2,
+   "essenciais_citados": 2,
+   "veredictos": {
+    "a": "parcial",
+    "b": "parcial"
+   },
+   "certa": false,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 0,
+     "total": 1
+    },
+    "b": {
+     "acertou": 0,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "nao_ha",
+    "b": "nao_ha"
+   }
+  },
+  {
+   "id": "caso3-fam-02",
+   "area": "familia",
+   "dificuldade": "media",
+   "essenciais": 5,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-fam-03",
+   "area": "familia",
+   "dificuldade": "alta",
+   "essenciais": 5,
+   "essenciais_dados": 5,
+   "essenciais_citados": 5,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-resp-01",
+   "area": "responsabilidade",
+   "dificuldade": "base",
+   "essenciais": 4,
+   "essenciais_dados": 4,
+   "essenciais_citados": 3,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-resp-02",
+   "area": "responsabilidade",
+   "dificuldade": "media",
+   "essenciais": 5,
+   "essenciais_dados": 3,
+   "essenciais_citados": 2,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-resp-03",
+   "area": "responsabilidade",
+   "dificuldade": "alta",
+   "essenciais": 5,
+   "essenciais_dados": 5,
+   "essenciais_citados": 5,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-emp-01",
+   "area": "empresas",
+   "dificuldade": "base",
+   "essenciais": 4,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-emp-02",
+   "area": "empresas",
+   "dificuldade": "alta",
+   "essenciais": 5,
+   "essenciais_dados": 5,
+   "essenciais_citados": 5,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-emp-03",
+   "area": "empresas",
+   "dificuldade": "media",
+   "essenciais": 4,
+   "essenciais_dados": 3,
+   "essenciais_citados": 3,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-adm-01",
+   "area": "administrativo",
+   "dificuldade": "base",
+   "essenciais": 2,
+   "essenciais_dados": 2,
+   "essenciais_citados": 2,
+   "veredictos": {
+    "a": "parcial",
+    "b": "parcial"
+   },
+   "certa": false,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 0,
+     "total": 1
+    },
+    "b": {
+     "acertou": 0,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "em_falta",
+    "b": "em_falta"
+   }
+  },
+  {
+   "id": "caso3-adm-02",
+   "area": "administrativo",
+   "dificuldade": "alta",
+   "essenciais": 4,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-adm-03",
+   "area": "administrativo",
+   "dificuldade": "media",
+   "essenciais": 5,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-adm-04",
+   "area": "administrativo",
+   "dificuldade": "media",
+   "essenciais": 5,
+   "essenciais_dados": 5,
+   "essenciais_citados": 5,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-trab-04",
+   "area": "trabalho",
+   "dificuldade": "alta",
+   "essenciais": 4,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "certa",
+    "b": "certa"
+   },
+   "certa": true,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 2,
+     "total": 2
+    },
+    "b": {
+     "acertou": 2,
+     "total": 2
+    }
+   },
+   "prazos": {
+    "a": "certos",
+    "b": "certos"
+   }
+  },
+  {
+   "id": "caso3-fam-04",
+   "area": "familia",
+   "dificuldade": "base",
+   "essenciais": 5,
+   "essenciais_dados": 4,
+   "essenciais_citados": 4,
+   "veredictos": {
+    "a": "parcial",
+    "b": "certa"
+   },
+   "certa": false,
+   "errada_algum": false,
+   "leis_pensadas": {
+    "a": {
+     "acertou": 1,
+     "total": 1
+    },
+    "b": {
+     "acertou": 1,
+     "total": 1
+    }
+   },
+   "prazos": {
+    "a": "nao_ha",
+    "b": "nao_ha"
+   }
+  }
+ ]
+}

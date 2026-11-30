@@ -261,6 +261,44 @@ Ficheiros: `resultados/contas/` (39), `resultados/casos2-contas/` (16), `prazos-
 
 Os ficheiros estão em `resultados/simples/`, e os números em `rag/resultados/casos-simples-fluxo.json`, `casos-simples-contas.json` e `casos-simples-llm.json`.
 
+### Casos novos: o fluxo inteiro e os avisos dos prazos (30/11/2026)
+
+**Para que serve.** O `casos2` já tinha servido para confirmar duas mudanças, por isso passou a conjunto de desenho. O `casos3` tem 24 casos novos para confirmar o fluxo como está hoje e os avisos de prudência das contas dos prazos (`rag.prazos.avisos`), que entraram depois das últimas medições:
+- na prescrição, a data prudente sem a passagem do fim para dia útil nem para depois das férias, 5 dias antes (CC 323.º, n.º 2);
+- num prazo civil contado em juízo que passa as férias judiciais, a data de antes;
+- num prazo processual contado de um anúncio, de uma citação edital ou de uma publicação, sem dilação, o pedido para a ver.
+
+**Como se fez:**
+- Quatro subagentes Opus escreveram os casos às cegas, sem ver a mudança nem os casos antigos, só os temas, para não os repetir. Passaram a verificação mecânica (0 erros) e dois revisores adversariais; 8 foram corrigidos (`casos3.jsonl`).
+- As consultas de cada caso foram escritas por um Opus com as regras de `rag/CASO-PARTIR.md` (`decomposicao-casos3/`).
+- Depois correu o fluxo profissional inteiro: a pesquisa, a 1.ª análise, os artigos em falta, as contas, a 2.ª análise e os mesmos dois juízes.
+- Para os avisos, o `completar.py` correu duas vezes, com e sem `--sem-avisos`. Os avisos só mudam o que entra na 2.ª análise em 7 dos 24 casos. Nesses 7 correu uma 2.ª análise sem os avisos, julgada pelos mesmos dois tipos de juiz.
+
+| 24 casos novos | |
+|---|--:|
+| Essenciais nos 8 primeiros (de 93) | 73 (78 %; nos 55, 79 %) |
+| Casos com todos os essenciais nos 8 primeiros | 12 |
+| Essenciais no contexto, antes e depois dos artigos em falta | 76 → 84 |
+| Casos com todos os essenciais no contexto, antes e depois | 12 → 16 |
+| Contas pedidas | 41, em 21 casos |
+| **Certas (os 2 juízes)** | **21** |
+| Erradas para algum juiz | 0 |
+| Prazos errados ou em falta, juiz a / juiz b | 1 / 1 |
+
+- **Confirma o fluxo em casos que ninguém viu:** 21 de 24 certas e nenhuma errada (nos 55 de desenho, 49 a 51).
+- **As 3 parciais:**
+  - `caso3-adm-01`: os dois artigos essenciais estavam no contexto, mas a análise não confirma o prazo de 36 meses do reinvestimento nem a exclusão proporcional, e deixa o advogado a contar com 24 meses. É um erro de raciocínio, não de pesquisa. É o prazo em falta dos dois juízes.
+  - `caso3-fam-01` e `caso3-fam-04`: falta um essencial no contexto (o 44.º e o 17.º do RGPTC). A análise não pede a resolução do diferendo, ou não afirma a legitimidade dos avós.
+- **Os avisos não mudam nada que se veja:** nos 7 casos em que mudam a entrada, ficam 7 certas com e sem eles. As análises sem avisos já tratavam a dilação. A data prudente ou o 323.º do CC aparecem em 2 das 7 análises com o aviso e em 2 das 7 sem ele. Ficam no código, porque não pioram e só acrescentam uma linha à conta.
+- **Ressalvas:**
+  - 24 casos são poucos;
+  - quem escreveu, quem respondeu e quem julgou é Opus, e nenhum jurista reviu nada;
+  - a comparação dos avisos são 7 casos e uma corrida de cada lado;
+  - agora que serviu, o `casos3` passa a conjunto de desenho;
+  - não é número para dizer em público.
+
+Os ficheiros estão em `resultados/casos3/` e `resultados/casos3-sem-avisos/`. Os números estão em `rag/resultados/`: `casos3-fluxo.json` (pesquisa), `casos3-completar.json` e `casos3-completar-sem-avisos.json`, `casos3-avisos.json` (juízes) e `casos3-sem-avisos.json` (juízes nos 7).
+
 **O que isto quer dizer.** Com os artigos certos à frente, o raciocínio chega lá em quase todos os casos (com a ressalva acima). Com a pesquisa de hoje, chega em 5 de 39. Partir o caso em consultas jurídicas, com o código e o vocabulário da lei, leva a 31 de 39. As questões do advogado sozinhas não chegam, porque não trazem o código e perdem a narrativa. O que falta, por ordem:
 1. Fazer do passo de partir o caso uma peça do sistema e medi-la também com outro modelo. A peça está em `rag/caso.py` (26/11/2026), com as regras em `rag/CASO-PARTIR.md` e `rag/CASO-ANALISE.md`, as mesmas desta medição. O `medir.py --decomposicao` passou a usar essa pesquisa. As consultas escritas pelo Sonnet e pelo Haiku estão medidas na secção «A peça do sistema e outro modelo».
 2. Garantir os artigos dos prazos e das formalidades, onde estão as erradas. Feito em parte com a 2.ª volta (secção acima): 10 → 14 de 16 certas nos casos novos. A conta dos prazos é agora feita pelo sistema (`rag/prazos.py`, secção acima). Os erros de prazos descem de 4 para 2 nos 55 casos, mas uma conta mal pedida (sem a dilação, por exemplo) continua errada.
@@ -280,6 +318,7 @@ O modo público não foi medido. Existe por causa do regime da consulta jurídic
 
 - `casos.jsonl`: os 39 casos.
 - `casos2.jsonl`: os 16 casos novos, para confirmar mudanças desenhadas nos 39.
+- `casos3.jsonl`: 24 casos novos (30/11/2026), para confirmar o fluxo e os avisos dos prazos.
 - `completar.py`: a 2.ª volta por lotes (os artigos que a análise disse que faltavam, e as contas dos prazos).
 - `prazos-referencia.jsonl`: os prazos das referências passados a contas, para verificar `rag/prazos.py`.
 - `REGRAS.md`: como se escrevem e o que não se pode abrir.
