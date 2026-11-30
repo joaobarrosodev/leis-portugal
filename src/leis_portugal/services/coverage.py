@@ -47,6 +47,9 @@ class TypeCoverage:
     listed: int = 0
     present: int = 0
     missing: list[str] = field(default_factory=list)
+    # Caminho em falta -> outros caminhos do mesmo identificador do DRE, pela ordem dos
+    # sitemaps. Tentam-se se o primeiro devolver o registo vazio (`collect dre --missing`).
+    alternatives: dict[str, list[str]] = field(default_factory=dict)
 
     def as_dict(self) -> dict[str, Any]:
         return {
@@ -75,23 +78,35 @@ def sitemap_coverage(
     if types is not None:
         files = [item for item in files if registry.resolve(item.family).slug in types]
     present = acervo.index()
-    seen: set[str] = set()
+    # Identificador do DRE -> o primeiro caminho e a entrada onde contou. O mesmo identificador
+    # pode vir com outra chave (p. ex. `regimento/0-2010-31944875` e `regimento/1-2010-31944875`):
+    # conta uma vez, e as outras chaves ficam como alternativas, se o documento estiver em falta.
+    seen: dict[str, tuple[str, TypeCoverage]] = {}
     coverage: dict[str, TypeCoverage] = {}
     for documents in read_sitemaps(client, files, progress=progress):
         for document in documents:
             document_type = registry.resolve(document.tipo)
-            if not document_type.known or document.dre_id in seen or (types is not None and document_type.slug not in types):
+            if not document_type.known or (types is not None and document_type.slug not in types):
                 continue
-            seen.add(document.dre_id)
+            if document.dre_id in seen:
+                first, counted = seen[document.dre_id]
+                others = counted.alternatives.get(first)
+                if others is not None and document.ref != first and document.ref not in others:
+                    others.append(document.ref)
+                continue
             entry = coverage.setdefault(
                 document_type.slug,
                 TypeCoverage(document_type.slug, document_type.label, optional=document_type.slug in registry.sitemap_optional),
             )
+            seen[document.dre_id] = (document.ref, entry)
             entry.listed += 1
             if pt_record_id(document.dre_id) in present:
                 entry.present += 1
             else:
                 entry.missing.append(document.ref)
+                entry.alternatives[document.ref] = []
+    for entry in coverage.values():
+        entry.alternatives = {ref: others for ref, others in entry.alternatives.items() if others}
     return sorted(coverage.values(), key=lambda entry: (registry.order(entry.slug), entry.slug))
 
 
