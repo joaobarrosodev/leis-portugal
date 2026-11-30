@@ -23,7 +23,7 @@ legal_status: unknown
 notes:
 - 'Entidade: Assembleia Autónoma da Madeira - Assembleia Legislativa - 5.ª Comissão Especializada Permanente de Saúde e Assuntos
   Sociais'
-- 'Fonte sem texto: o PDF da CNPD não tem camada de texto (digitalização); falta OCR.'
+- 'Fonte sem documento: a ligação da CNPD devolve a página «não foi encontrado» em vez do PDF.'
 language: por
 version:
   kind: original
@@ -73,10 +73,10 @@ validation:
   status: validated
   checked_at: '2026-11-12T02:57:36Z'
   warnings:
-  - Sem texto extraído do PDF.
+  - Documento em falta na fonte.
   errors: []
 ---
 
 # Parecer da CNPD n.º 7/2019
 
-O texto não foi extraído do PDF oficial: [https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121657](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121657).
+A CNPD não tem o documento: a ligação oficial devolve «não foi encontrado» ([https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121657](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121657)).
