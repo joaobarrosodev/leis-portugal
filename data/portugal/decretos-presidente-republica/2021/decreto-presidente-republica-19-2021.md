@@ -13,7 +13,7 @@ issuing_authority:
 - Presidência da República
 proposing_entity: null
 official_number: 19/2021
-official_date: null
+official_date: '2021-02-16'
 publication_date: '2021-02-23'
 publication:
   gazette: Diário da República
@@ -21,8 +21,8 @@ publication:
   number: '37'
   series: I
   supplement: null
-  pages: null
-  pdf_url: https://files.diariodarepublica.pt/gratuitos/1s/2021/02/03700.pdf
+  pages: 3 - 3
+  pdf_url: https://files.diariodarepublica.pt/1s/2021/02/03700/0000300003.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
@@ -76,13 +76,13 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a entrada do diploma na lista do dia do DRE (JSON, chaves ordenadas). O
-    PDF é o do número completo do Diário da República, não só o deste diploma.'
+  notes: Metadados da lista do dia do DRE (o SHA-256 identifica essa entrada, em JSON com as chaves ordenadas), menos a data
+    de assinatura, a página e o PDF, que vêm do PDF oficial do decreto, como o texto.
 validation:
   status: validated
   checked_at: '2026-11-30T13:21:46Z'
   warnings:
-  - Página do diploma vazia no DRE; registo só com os dados da lista do dia.
+  - 'Página do diploma vazia no DRE: metadados da lista do dia e do PDF oficial; texto transcrito do PDF.'
   errors: []
 ---
 
