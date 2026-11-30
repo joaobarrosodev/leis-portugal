@@ -75,6 +75,37 @@ def failure(key: str, value: str, exc: BaseException) -> dict[str, str]:
     return {key: value, "motivo": failure_reason(exc), "error": f"{type(exc).__name__}: {exc}"}
 
 
+ACCESS_FAILURE = "erro_de_acesso"
+
+
+def confirmed_gap(item: dict) -> bool:
+    """Lacuna da fonte conferida à mão: a entrada da lista de falhas tem uma `nota`.
+
+    A recolha volta a tentar o documento (a fonte pode vir a publicá-lo), mas a falha já
+    não é coisa a tratar: não conta para o código de saída."""
+    return bool(str(item.get("nota") or "").strip())
+
+
+def within_access_grace(item: dict, *, days: int, today: date) -> bool:
+    """Falha de acesso que dura há menos de `days` dias seguidos (o campo `desde`)."""
+    if days <= 0 or item.get("motivo") != ACCESS_FAILURE:
+        return False
+    try:
+        since = date.fromisoformat(str(item.get("desde") or ""))
+    except ValueError:
+        return False
+    return (today - since).days < days
+
+
+def failures_to_treat(failures: list[dict], *, access_grace: int = 0, today: date | None = None) -> list[dict]:
+    """As falhas que pedem atenção: nem lacunas conferidas, nem falhas de acesso dentro da tolerância."""
+    today = today or date.today()
+    return [
+        item for item in failures
+        if not confirmed_gap(item) and not within_access_grace(item, days=access_grace, today=today)
+    ]
+
+
 def note_source_gap(acervo: Acervo, exc: NoSourceText, text: str, *, path: Path | None = None) -> bool:
     """Escreve no registo (se existir) que a fonte não tem o texto."""
     path = path or (acervo.index().get(exc.record_id) if exc.record_id else None)

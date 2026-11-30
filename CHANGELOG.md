@@ -4,6 +4,16 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-11-30
+
+### Falhas da recolha: o que conta para o código de saída
+- Em `reports/tc_failures.jsonl`, `reports/tc_sumarias_failures.jsonl`, `reports/cnpd_failures.jsonl` e `reports/dre_missing_failures.jsonl`, uma entrada com `nota` é uma lacuna da fonte conferida à mão. `collect tc`, `collect cnpd` e `collect dre --missing` voltam a tentar o documento, mas a falha deixa de dar código de saída 1.
+- `collect dre --missing` passa a manter a `nota` de uma referência que volta a falhar (antes, perdia-a).
+- As falhas de acesso (`motivo: erro_de_acesso`) do TC e da CNPD levam o campo novo `desde` (AAAA-MM-DD): o primeiro dia seguido em que a fonte não respondeu.
+- `collect tc --access-grace DIAS`: uma falha de acesso só dá código de saída 1 quando dura há DIAS dias seguidos ou mais. A atualização diária usa 7.
+- A linha final destes comandos diz quantas falhas não são coisa a tratar: «falhas: 4 (lacunas da fonte já conferidas: 4)».
+- `collect dre --ref` de um diploma de que o DRE não tem texto nem PDF grava o registo só com os metadados, como `--missing` e a recolha por datas (antes, dava erro e não gravava nada).
+
 ## 2026-11-23
 
 ### Textos transcritos do PDF oficial (novo)

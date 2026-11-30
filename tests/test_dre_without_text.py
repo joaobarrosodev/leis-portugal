@@ -110,3 +110,23 @@ def test_published_detail_without_text_by_date(repo_root: Path):
     summary = service.ingest_dates(*[__import__("datetime").date(2026, 10, 20)] * 2)
     assert [failure["motivo"] for failure in summary.failures] == ["sem_texto_na_fonte"]
     assert acervo.relative(summary.documents[0].path) == "data/portugal/decretos-leis/2026/decreto-lei-202-2026.md"
+
+
+def test_cli_ref_without_text_keeps_the_metadata_like_the_other_collections(repo_root: Path, monkeypatch, capsys):
+    """`collect dre --ref` de um diploma sem texto nem PDF (o Regimento n.º 1/2010, a 30/11/2026) dava erro."""
+    from leis_portugal.cli import main
+
+    details = {AZORES_REF: _azores(Texto="", URL_PDF="")}
+    monkeypatch.setattr("leis_portugal.cli.collect.DreIngestion", lambda acervo, **options: _service(acervo, details))
+    path = repo_root / "data" / "regional" / "acores" / "declaracoes-retificacao" / "2020" / "declaracao-retificacao-9-2020.md"
+
+    assert main(["--root", str(repo_root), "collect", "dre", "--ref", AZORES_REF]) == 0
+    assert "sem texto na fonte, só metadados: data/regional/acores/declaracoes-retificacao/2020/declaracao-retificacao-9-2020.md" in capsys.readouterr().out
+    metadata, _ = read_markdown_record(path)
+    assert metadata["notes"][-1].startswith("Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados")
+
+    # Segunda vez: o registo já existe e fica como está.
+    before = path.read_text(encoding="utf-8")
+    assert main(["--root", str(repo_root), "collect", "dre", "--ref", AZORES_REF]) == 0
+    assert "sem texto na fonte, mantém-se o texto anterior: data/regional/acores/" in capsys.readouterr().out
+    assert path.read_text(encoding="utf-8").split("---\n", 2)[2] == before.split("---\n", 2)[2]

@@ -2,14 +2,15 @@
 
 from __future__ import annotations
 
-import json
 import sys
 from datetime import date
 
-from leis_portugal.cli.output import acervo, progress, write_failures
+from leis_portugal.cli.output import acervo, progress, read_failures, warn, write_failures
+from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
 from leis_portugal.services import eu_translation
+from leis_portugal.services.common import confirmed_gap, failures_to_treat, within_access_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, TcIngestion, ids_without_text
 from leis_portugal.services.dre import DreIngestion, imported_references
@@ -123,6 +124,11 @@ def register(commands) -> None:
         "--sumarias", action="store_true",
         help="Recolher as decisões sumárias (desde 1998) em vez dos acórdãos; falhas em reports/tc_sumarias_failures.jsonl.",
     )
+    tc_parser.add_argument(
+        "--access-grace", type=int, default=0, metavar="DIAS",
+        help="Uma falha de acesso ao site só dá código de saída 1 quando dura há DIAS dias seguidos ou mais "
+        "(por omissão 0: conta logo). Na atualização diária, o site recusa por vezes a ligação aos servidores do GitHub.",
+    )
     tc_parser.set_defaults(handler=collect_tc)
 
 
@@ -130,7 +136,20 @@ def collect_dre(args) -> int:
     repository = acervo(args)
     service = DreIngestion(repository, with_relations=not args.no_relations, with_subjects=not args.no_subjects)
     if args.ref:
-        result = service.ingest(args.ref)
+        try:
+            result = service.ingest(args.ref)
+        except NoSourceText as exc:
+            # Como em --missing e na recolha por datas: se o DRE não tem o texto nem o PDF, um registo
+            # novo fica só com os metadados, e um que já existe mantém o seu texto e ganha a nota.
+            existing = repository.index().get(exc.record_id) if exc.record_id else None
+            saved = service.keep_without_text(exc)
+            if saved is not None:
+                print(f"sem texto na fonte, só metadados: {repository.relative(saved.path)}")
+            elif existing is not None:
+                print(f"sem texto na fonte, mantém-se o texto anterior: {repository.relative(existing)}")
+            else:
+                raise
+            return 0
         print(f"{result.action}: {repository.relative(result.path)}")
         return 0
     if args.imported:
@@ -210,28 +229,41 @@ def collect_missing(args, repository, service: DreIngestion) -> int:
     if args.dry_run or not refs:
         return 0
     summary = service.ingest_many(refs, workers=args.workers, progress=progress)
-    failures = summary.failures
-    if types is not None:
-        failures = _kept_failures(repository, types, refs, coverage) + failures
-    write_failures(repository.root / "reports" / "dre_missing_failures.jsonl", failures)
+    path = repository.root / "reports" / "dre_missing_failures.jsonl"
+    previous = read_failures(path)
+    # Uma falha que se repete mantém a nota que lhe foi acrescentada à mão (a lacuna do DRE já conferida).
+    notes = {item.get("ref"): item["nota"] for item in previous if item.get("nota")}
+    failures = [{**item, "nota": notes[item["ref"]]} if item.get("ref") in notes else item for item in summary.failures]
+    kept = _kept_failures(repository, previous, types, refs, coverage) if types is not None else []
+    write_failures(path, kept + failures)
     changed = sum(1 for result in summary.documents if result.changed)
-    print(f"Diplomas: {len(summary.documents)}; gravados: {changed}; ignorados: {len(summary.skipped)}; falhas: {len(summary.failures)}")
-    return 1 if summary.failures and not summary.documents else 0
+    to_treat = failures_to_treat(failures)
+    print(
+        f"Diplomas: {len(summary.documents)}; gravados: {changed}; ignorados: {len(summary.skipped)}; "
+        f"falhas: {len(failures)}{_failure_detail(len(failures) - len(to_treat))}"
+    )
+    return 1 if to_treat and not summary.documents else 0
 
 
-def _kept_failures(repository, types: set[str], attempted: list[str], coverage: list[TypeCoverage]) -> list[dict]:
+def _failure_detail(confirmed: int, tolerated: int = 0) -> str:
+    """O que, nas falhas, não é coisa a tratar (e por isso não conta para o código de saída)."""
+    parts = []
+    if confirmed:
+        parts.append(f"lacunas da fonte já conferidas: {confirmed}")
+    if tolerated:
+        parts.append(f"de acesso, dentro da tolerância: {tolerated}")
+    return f" ({'; '.join(parts)})" if parts else ""
+
+
+def _kept_failures(
+    repository, previous: list[dict], types: set[str], attempted: list[str], coverage: list[TypeCoverage]
+) -> list[dict]:
     """Com --types, as falhas do relatório anterior que esta recolha não substitui: as dos
     outros tipos e as dos pedidos ainda em falta que ficaram de fora (--limit)."""
-    path = repository.root / "reports" / "dre_missing_failures.jsonl"
-    if not path.exists():
-        return []
     tried = set(attempted)
     still_missing = {ref for entry in coverage for ref in entry.missing}
     kept = []
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if not line.strip():
-            continue
-        item = json.loads(line)
+    for item in previous:
         ref = item.get("ref", "")
         try:
             slug = repository.types.resolve(split_sitemap_ref(ref)[0]).slug
@@ -351,12 +383,24 @@ def collect_eurlex_consolidated(args) -> int:
     return 1 if summary.failures and not (summary.written or summary.unchanged) else 0
 
 
-def _decision_report(summary: DecisionRunSummary, label: str) -> int:
+def _decision_report(summary: DecisionRunSummary, label: str, *, access_grace: int = 0) -> int:
+    """Uma falha só conta para o código de saída se for coisa a tratar: nem uma lacuna da fonte já
+    conferida (com `nota` na lista de falhas), nem uma falha de acesso dentro da tolerância pedida."""
+    confirmed = [item for item in summary.failures if confirmed_gap(item)]
+    to_treat = failures_to_treat(summary.failures, access_grace=access_grace)
+    tolerated = len(summary.failures) - len(confirmed) - len(to_treat)
     print(
         f"{label}: {summary.listed} na listagem; já no acervo: {summary.skipped}; recolhidos: {len(summary.results)} "
         f"(gravados: {summary.changed}; sem texto: {summary.without_text}); falhas: {len(summary.failures)}"
+        f"{_failure_detail(len(confirmed), tolerated)}"
     )
-    return 1 if summary.failures and not summary.results else 0
+    if tolerated and not to_treat:
+        since = min(item["desde"] for item in summary.failures if within_access_grace(item, days=access_grace, today=date.today()))
+        warn(
+            f"{label}: a fonte não respondeu ({tolerated} falha(s) de acesso, desde {since}); "
+            f"só é dada como falha quando durar {access_grace} dias seguidos."
+        )
+    return 1 if to_treat and not summary.results else 0
 
 
 def collect_cnpd(args) -> int:
@@ -388,4 +432,4 @@ def collect_tc(args) -> int:
     years = list(range(args.to_year, from_year - 1, -1))
     summary = service.ingest(years=years, limit=args.limit, progress=progress, collection=collection)
     label = "Tribunal Constitucional (decisões sumárias)" if args.sumarias else "Tribunal Constitucional"
-    return _decision_report(summary, label)
+    return _decision_report(summary, label, access_grace=args.access_grace)

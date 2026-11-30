@@ -5,8 +5,13 @@ name: Atualização diária
 # valida o acervo e publica as alterações no main.
 on:
   schedule:
-    # 06:15 UTC: o Diário da República e o Jornal Oficial do dia anterior já estão completos.
-    - cron: "15 6 * * *"
+    # 01:23 UTC, já depois da meia-noite em Lisboa todo o ano: o Diário da República e o Jornal
+    # Oficial do dia anterior estão completos (medido a 30/11/2026: o suplemento mais tardio do DR
+    # saiu às 21:10 UTC e o último ato do JO entrou no CELLAR às 11:15 UTC, sempre do próprio dia).
+    # O GitHub arranca as execuções agendadas com horas de atraso (4h49 a 11h58 com o horário
+    # antigo, 06:15 UTC). O script recolhe «ontem em Lisboa» à hora a que arranca, por isso o
+    # arranque tem de ser antes da meia-noite seguinte: quanto mais cedo o horário, maior a folga.
+    - cron: "23 1 * * *"
   workflow_dispatch:
     inputs:
       from:

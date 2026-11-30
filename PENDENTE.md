@@ -222,6 +222,50 @@ O que estava proposto:
 - **Publicar.** O workflow `exportacao.yml` só corre à mão, e o índice de pesquisa já está no Hugging Face.
   - Decisão: correr o primeiro Release, e de quanto em quanto tempo correr os seguintes?
 
+## Atualização diária a vermelho: causas e correção (30/11)
+
+O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de 13 a 29/11 (a de 14/11 passou). São as execuções feitas desde que entraram na rotina o TC e a CNPD (12/11) e os cinco tipos da 2.ª Série (13/11). Os registos das 17 foram lidos (`gh run view <id> --log`). Há três causas, e nenhuma é um erro de leitura do código:
+
+- **O site do TC recusa a ligação aos servidores do GitHub** em 8 das 17 execuções (13, 16, 20, 21, 22, 25, 27 e 28/11; no máximo 3 seguidas).
+  - Registo (execução 46160550936, 28/11): «TC 2026: falha na listagem: Falha de acesso a https://www.tribunalconstitucional.pt/tc/acordaos/20260001-0100.html: … Failed to establish a new connection: [Errno 111] Connection refused».
+  - Nessas execuções falham as quatro listagens (acórdãos e sumárias, 2025 e 2026); nas outras nove não falha nenhuma. A recusa é da execução inteira, por isso repetir o pedido na mesma execução não resolve (o cliente já tenta 4 vezes em 14 s). Deste computador, as mesmas listagens responderam a 30/11.
+  - Não se perde nada: a recolha seguinte traz o que faltou (10, 16, 1, 24 e 3 acórdãos nas execuções de 17, 18, 19, 23 e 24/11).
+- **Quatro decisões sumárias sem texto na fonte** (191/2026, 726/2026, 10/2025 e 224/2025), tentadas todos os dias.
+  - Registo (46279356449, 29/11): «TC decisões sumárias 2026 pt:tc:decisao-sumaria:2026:191: falha: Página sem o texto do acórdão (sem secções WordSection nem Section).» e «…460 na listagem; já no acervo: 456; recolhidos: 0 …; falhas: 4».
+  - Conferido a 30/11: as páginas vêm com o bloco do texto (`#dsimport`) vazio. O mesmo nas outras 11 de `reports/tc_sumarias_failures.jsonl`, de anos que a rotina não relê.
+- **Um regulamento que o DRE lista no sitemap e devolve vazio** (Regulamento n.º 470-A/2015).
+  - Registo (46279356449): «[1/1] falha: /dr/detalhe/regulamento/470-a-2015-69901100: published_detail devolveu um registo vazio para /dr/detalhe/regulamento/470-a-2015-69901100.»
+  - Conferido a 30/11: o detalhe devolve a ficha por omissão (Id 0, datas 1900-01-01).
+- **Porque só ficava a vermelho em certos dias:** o comando só dava código 1 quando havia falhas e nada recolhido. As duas lacunas repetiam-se todos os dias, mas só contavam nos dias sem documentos novos. Foi por isso que a execução de 14/11 passou, com 14 sumárias e 6 documentos da 2.ª Série novos.
+
+**Decisão (30/11):** a execução só fica a vermelho quando há uma falha a tratar.
+- **Lacuna conferida:** uma entrada com `nota` nas listas de falhas (`reports/*_failures.jsonl`) é uma lacuna da fonte conferida à mão. A recolha volta a tentar o documento todos os dias (a fonte pode vir a publicá-lo), mas a falha não conta. Ficaram com nota as 15 decisões sumárias e o regulamento.
+  - Uma falha nova não tem nota: a execução fica a vermelho até alguém abrir a página, confirmar que é a fonte e escrever a nota. É de propósito. Se a nota se pusesse sozinha, uma mudança no HTML do Tribunal passava por «sem texto na fonte» sem ninguém ver.
+- **TC a recusar a ligação:** fica um aviso na execução e a data em `reports/tc_failures.jsonl` (campo `desde`). Só é falha ao 8.º dia seguido (`collect tc --access-grace 7`).
+  - O 7 não é uma medição. Vem de o máximo visto ser 3 dias seguidos, em 17 execuções, e de os acórdãos não terem urgência de um dia. Se o Tribunal passar a recusar sempre, vê-se ao fim de uma semana.
+- Testes em `tests/test_collect_failures_to_treat.py`. O comando real das sumárias, numa raiz temporária com os 456 registos de 2025 e 2026, deu código 1 com a lista do `main` e 0 com as notas.
+
+**Dias por recuperar: nenhum.** Nas 17 execuções, a recolha por data (`collect dre --from/--to` e `collect eurlex`) correu sem falhas, e todas publicaram (há o `HEAD -> main` em cada registo). O TC, a CNPD e a 2.ª Série não se recolhem por data. Na execução de 29/11 estavam completos, menos as lacunas: TC 2216 de 2216, sumárias 456 de 460, CNPD 148 de 148, 2.ª Série 109.721 de 109.722.
+
+**As outras 27 referências com «registo vazio» (conferidas a 30/11).** Em `reports/dre_missing_failures.jsonl` havia 28, com o regulamento. Todas devolvem a ficha por omissão (Id 0, datas 1900-01-01), e todas ficaram com `nota`:
+- **21 são chaves repetidas** de diplomas que o acervo tem com outro identificador do DRE. Exemplo: a Lei n.º 109-A/2001 está no sitemap como `…-229151` (vazia) e como `…-229150`, que é a do acervo. 15 são de março e abril de 2022.
+- **3 decretos do Presidente da República faltam no acervo:** os n.ºs 17/2021 (22/02/2021), 19/2021 e 20/2021 (23/02/2021). O DRE dá-os na lista do dia, com o sumário (uma exoneração e duas prorrogações de mandato), mas o detalhe vem vazio.
+  - Por decidir: gravar o registo só com o número, a data e o sumário da lista, como «fonte sem texto». Hoje, com o detalhe vazio, o documento não é gravado.
+- **1 é uma chave com o número errado:** `regimento/0-2010-31944875`. O mesmo identificador está em `regimento/1-2010-31944875`: o Regimento n.º 1/2010 do Conselho Coordenador do Sistema Educativo, do Jornal Oficial dos Açores (2.ª série, n.º 86/2010, de 05/05/2010). O DRE só tem os metadados, sem texto nem PDF, e o acervo não o tem.
+  - Causa: a cobertura pelos sitemaps (`services/coverage.py`) fica com a primeira chave de cada identificador. Quando essa falha, a segunda nunca é tentada.
+  - `collect dre --ref` dava erro num diploma sem texto nem PDF («sem texto e sem PDF no DRE»), ao contrário de `--missing` e da recolha por datas. **Corrigido a 30/11:** grava o registo só com os metadados, com teste. Numa raiz temporária, o comando real gravou `data/regional/acores/serie-ii/regimentos/2010/regimento-1-2010.md`.
+  - Por fazer, no checkout principal, depois de `git pull`: `leis-portugal collect dre --ref /dr/detalhe/regimento/1-2010-31944875`.
+- **3 só existem no sitemap:** o Decreto n.º 2069-D/1916, o Regulamento n.º 470-A/2015 e uma Declaração de Rectificação n.º 7/2022 (`…-180477395`). Não há outra chave com o mesmo número, e não se sabe se os diplomas existem. O acervo tem duas declarações n.º 7/2022, e a chave pode ser de uma delas.
+
+**Horário do workflow: passou das 06:15 para as 01:23 UTC (30/11).**
+- **O que se viu:** o GitHub arranca as execuções agendadas com horas de atraso. Nas 38 execuções de 23/10 a 29/11, o atraso foi de 4h49 a 11h58 (mediana 8h22), e cresceu: 5h59 de média nas primeiras 7, 10h37 nas últimas 7. A execução lançada à mão arrancou logo.
+- **Porque importa:** o script recolhe «ontem em Lisboa» à hora a que arranca. Se uma execução arrancar depois da meia-noite de Lisboa, recolhe o dia errado e o dia anterior fica por recolher. Com as 06:15, a folga era de 17h45 no inverno e 16h45 no verão; com as 01:23, é de 22h37 e 21h37.
+- **O dia anterior já está completo à 01:23 UTC** (medido a 30/11):
+  - Diário da República: os 45 PDF da 1.ª Série de 19/10 a 27/11 (30 números e 15 suplementos) têm a data de modificação do próprio dia. O mais tardio é um suplemento de 22/10, às 21:10 UTC.
+  - Jornal Oficial: os 273 atos de 19/10 a 27/11 (29 dias) entraram no CELLAR no próprio dia, o último às 11:15 UTC.
+  - Ressalvas: a data do PDF é a da última modificação, não a da primeira publicação. E um suplemento publicado depois da meia-noite com a data da véspera continuaria a escapar, a qualquer hora.
+- **O que não está medido:** se o atraso do GitHub é o mesmo de madrugada. Ver as horas de arranque ao fim de uma semana (`gh run list --workflow atualizacao-diaria.yml`). Também não se sabe se a hora muda a frequência das recusas do TC.
+
 ## Recolha do DRE por `--url` apaga a data do sitemap (27/11)
 
 - `collect dre-consolidated --url …` escreve `version_history.source_lastmod: null` e `source.source_modified_at: null`, porque a entrada não vem do sitemap.
