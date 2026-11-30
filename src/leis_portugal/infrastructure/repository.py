@@ -31,6 +31,10 @@ from leis_portugal.infrastructure.schema import SchemaValidator
 HISTORY_SUFFIX = ".versoes.json"
 HISTORY_BLOCKS_SUFFIX = ".versoes"
 PORTUGUESE_SCOPES = ("portugal", "regional")
+# Texto tirado por OCR do PDF oficial (`leis-portugal collect dre-ocr`).
+OCR_NOTE_PREFIX = "Texto obtido por OCR do PDF oficial"
+OCR_WARNING = "Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento."
+_PDF_ONLY_WARNING = "o registo liga apenas ao PDF oficial"
 EU_SCOPE = "european_union"
 _EU_DIRECTORIES = {"regulation": "regulations", "directive": "directives", "decision": "decisions", "treaty": "treaties"}
 # Coleções separadas da legislação (fora de `paths()` por omissão): decisões de entidades
@@ -288,6 +292,8 @@ class Acervo:
                 _preserve_derived(record, existing)
                 _preserve_timestamps(record, existing)
 
+            body = keep_ocr_text(record, body, existing, existing_body)
+
         # O texto transcrito do PDF oficial prevalece sobre o que a fonte serve (`reports/textos-manuais.jsonl`).
         body = apply_manual_text(record, body, self.manual_texts())
         if policy.enrich:
@@ -363,6 +369,26 @@ class Acervo:
 def _rename_key(data: dict[str, Any], old: str, new: str, value: Any) -> dict[str, Any]:
     """Cópia de `data` com `old` trocado por `new` (e `value`) na mesma posição."""
     return {new if key == old else key: value if key == old else item for key, item in data.items()}
+
+
+def keep_ocr_text(new: LegalRecord, body: str, existing: LegalRecord, existing_body: str) -> str:
+    """Quando a fonte volta a trazer só a ligação ao PDF e o registo já tem o texto do OCR, fica o texto
+    do OCR, com a nota, o aviso e o conteúdo-fonte (o PDF) que o acompanham."""
+    if not any(_PDF_ONLY_WARNING in warning for warning in new.validation.warnings):
+        return body
+    if not any(note.startswith(OCR_NOTE_PREFIX) for note in existing.notes):
+        return body
+    new.notes = [note for note in new.notes if not note.startswith(OCR_NOTE_PREFIX)] + [
+        note for note in existing.notes if note.startswith(OCR_NOTE_PREFIX)
+    ]
+    new.validation.warnings = [warning for warning in new.validation.warnings if _PDF_ONLY_WARNING not in warning]
+    if OCR_WARNING not in new.validation.warnings:
+        new.validation.warnings.append(OCR_WARNING)
+    new.integrity = existing.integrity
+    new.source.content_url = existing.source.content_url
+    new.derived_material = existing.derived_material
+    new.article_structure = existing.article_structure
+    return existing_body
 
 
 def _preserve_derived(new: LegalRecord, existing: LegalRecord) -> None:
