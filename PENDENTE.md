@@ -292,6 +292,26 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
 ## Defeitos de dados vistos nos casos de advogado (26/11)
 
 - **Lei n.º 24/96 (Lei de Defesa do Consumidor), art. 9.º-B «Entrega dos bens»:** no acervo aparece com o texto inteiro e `revogado: False`. Mas o DL 84/2021, art. 54.º, alínea a), revoga-o, e as notas do próprio artigo dizem isso. Foi encontrado por um dos subagentes que escreveram os casos novos (`caso2-cons-03`). É para a auditoria da camada 1 ver se a revogação por um diploma posterior não chegou ao artigo, e se há mais artigos da mesma lei no mesmo estado.
+  - **Resolvido a 30/11** (`reports/revogacoes-por-ler-no-indice.md`). O acervo e o índice estavam certos: o DRE guarda o texto antigo com a nota de revogação, e a pesquisa avisa «Artigo revogado». Quem dizia `revogado: False` era a ferramenta dos casos (`avaliacao/casos/artigo.py`), que só lê o texto e não vê os 34.776 artigos do DRE revogados só pela nota. A troca de uma linha ficou com a sessão dos casos.
+
+## Revogações por ler no índice (30/11)
+
+O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
+
+- **Feito (no `main`, com testes).** Nos 8.685 consolidados portugueses (220.997 artigos), a leitura do «revogado» passa a marcar mais 170 artigos e deixa de marcar 190:
+  - **mais 126 com a marca «[Revogado]»** (a leitura só via «(Revogado.)»), sobretudo em anexos de republicação;
+  - **mais 7 revogados número a número;**
+  - **mais 37 da lista por prova:** artigos que o DRE dá como alterados depois da revogação, mas que continuam revogados. Os 182 casos destes foram todos lidos por dois leitores às cegas: 37 revogados, 123 em vigor, 19 parciais e 3 em desacordo. Entre os 37 estão o Código Penal (arts. 236.º a 239.º, 241.º e 242.º) e 7 artigos do CPT. A lista está em `consolidacao/auditoria/revogados-por-prova.jsonl`;
+  - **menos 111 dos nossos consolidados:** a nota «Revogado pelo/a …, publicado em …» também se escreve quando só um número é revogado, e agora decide o texto;
+  - **menos 79 e mais 11 no leitor de artigos (`avaliacao/comum.py`):** as notas dos títulos de secção iam para o artigo anterior.
+  - **Perguntas:** saíram 62 perguntas de leigo de 18 artigos revogados (`rag/perguntas_artigo/`).
+- **No índice de 27/11, sem reconstrução:** com o código novo, 376 pedaços em vigor passam a revogados e 115 deixam de o ser.
+- **Falta:**
+  - **reconstrução do índice:** só ela leva a correção do leitor (sessão coordenadora, no Terminal);
+  - **medição:** depois da reconstrução, correr `python -m rag.avaliar` com esta mudança incluída. Não foi medida nas 1.298 perguntas; no detalhe da última medição, nenhum primeiro resultado está entre os pedaços que mudam;
+  - **publicação no HF:** copiar `revogados-por-prova.jsonl` para a pasta do índice, como a `vigencia-revista.jsonl`;
+  - **sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;
+  - **aplicação:** a nova leitura só chega a quem a usa com uma versão nova da aplicação, que é decisão do João.
 
 ## 4. OCR da CNPD: feito (15/11)
 
