@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Uma entrada por página do site. Ao criar uma página nova, junta-a aqui. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://joaobarrosodev.github.io/leis-portugal/</loc></url>
+  <url><loc>https://joaobarrosodev.github.io/leis-portugal/dados/</loc></url>
+  <url><loc>https://joaobarrosodev.github.io/leis-portugal/mcp/</loc></url>
+</urlset>
