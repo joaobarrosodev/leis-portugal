@@ -1,0 +1,29 @@
+name: Vigia do site
+
+# Confere todos os dias que o site publicado responde e que os botões de descarga chegam aos
+# ficheiros da aplicação. De 27/11 a 30/11/2026 os botões deram 404 sem ninguém dar por isso: a
+# Release dos dados tinha ficado como «última» e não tem os .zip da aplicação.
+# Uma Release criada por outro workflow não dispara este (o GitHub não encadeia eventos do
+# GITHUB_TOKEN), por isso a garantia é a execução diária; a de `release` apanha as feitas à mão.
+on:
+  schedule:
+    - cron: "47 7 * * *"
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            pages
+            scripts/vigia_site.sh
+          sparse-checkout-cone-mode: false
+      - name: Conferir as páginas e os botões de descarga
+        run: bash scripts/vigia_site.sh

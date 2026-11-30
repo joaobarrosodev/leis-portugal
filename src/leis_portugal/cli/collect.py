@@ -256,10 +256,12 @@ def collect_missing(args, repository, service: DreIngestion) -> int:
     refs = [ref for entry in coverage if args.all or types is not None or not entry.optional for ref in entry.missing]
     if args.limit:
         refs = refs[: args.limit]
-    print(f"A recolher: {len(refs)}")
+    alternatives = {ref: others for entry in coverage for ref, others in entry.alternatives.items()}
+    with_alternatives = sum(1 for ref in refs if ref in alternatives)
+    print(f"A recolher: {len(refs)}" + (f" ({with_alternatives} com outra chave no sitemap)" if with_alternatives else ""))
     if args.dry_run or not refs:
         return 0
-    summary = service.ingest_many(refs, workers=args.workers, progress=progress)
+    summary = service.ingest_many(refs, workers=args.workers, progress=progress, alternatives=alternatives)
     path = repository.root / "reports" / "dre_missing_failures.jsonl"
     previous = read_failures(path)
     # Uma falha que se repete mantém a nota que lhe foi acrescentada à mão (a lacuna do DRE já conferida).

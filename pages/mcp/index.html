@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://joaobarrosodev.github.io/leis-portugal/social-preview.png">
 <meta name="color-scheme" content="light dark">
 <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
-<link rel="icon" href="../icone.png">
+<link rel="icon" href="../icone-pequeno.png">
 <link rel="preload" href="../fontes/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css">
 <!-- Dados estruturados: o código do servidor e o caminho da página. -->
@@ -70,7 +70,7 @@
     </div>
     <div class="titulo-gazeta">
       <a class="marca" href="../">Leis de <em>Portugal</em></a>
-      <img src="../icone.png" alt="">
+      <img src="../icone-pequeno.png" alt="" width="144" height="144">
     </div>
     <div class="edicao mono maiusculas">
       <span>Servidor MCP</span>
@@ -91,10 +91,10 @@
   <section class="artigo linha" id="ferramentas">
     <div class="margem"><p class="numero-artigo mono">Artigo<b>1.º</b></p></div>
     <div class="texto">
-      <h2 class="epigrafe">O que o teu cliente passa a conseguir</h2>
-      <div class="rolar">
-        <table class="de-texto">
-          <thead><tr><th>Ferramenta</th><th>O que faz</th></tr></thead>
+      <h2 class="epigrafe" id="titulo-ferramentas">O que o teu cliente passa a conseguir</h2>
+      <div class="rolar" tabindex="0" role="region" aria-labelledby="titulo-ferramentas">
+        <table class="de-texto" aria-labelledby="titulo-ferramentas">
+          <thead><tr><th scope="col">Ferramenta</th><th scope="col">O que faz</th></tr></thead>
           <tbody>
             <tr><td><code>pesquisar</code></td><td>Os artigos mais próximos de uma pergunta, numa data, com os avisos de vigência: revogado, redação antiga, texto original.</td></tr>
             <tr><td><code>ler_artigo</code></td><td>O texto de um artigo, com as notas e as datas de cada redação.</td></tr>
@@ -112,7 +112,7 @@
     <div class="texto">
       <h2 class="epigrafe">Instalar</h2>
       <p>Precisas do git e do Python. No Terminal:</p>
-<pre><code>git clone --depth 1 --filter=blob:none --sparse https://github.com/joaobarrosodev/leis-portugal.git
+<pre tabindex="0"><code>git clone --depth 1 --filter=blob:none --sparse https://github.com/joaobarrosodev/leis-portugal.git
 cd leis-portugal
 git sparse-checkout set rag mcp avaliacao src
 python3 -m venv .venv &amp;&amp; .venv/bin/pip install -e '.[mcp]'
@@ -130,9 +130,9 @@ python3 -m venv .venv &amp;&amp; .venv/bin/pip install -e '.[mcp]'
     <div class="texto">
       <h2 class="epigrafe">Ligar ao cliente</h2>
       <p><strong>Claude Code:</strong></p>
-<pre><code>claude mcp add leis-portugal -e RAG_INDICE=$HOME/leis-portugal-indice -- $PWD/.venv/bin/python $PWD/mcp/servidor.py</code></pre>
+<pre tabindex="0"><code>claude mcp add leis-portugal -e RAG_INDICE=$HOME/leis-portugal-indice -- $PWD/.venv/bin/python $PWD/mcp/servidor.py</code></pre>
       <p><strong>Claude Desktop</strong> (<code>claude_desktop_config.json</code>) e <strong>Cursor</strong> (<code>.cursor/mcp.json</code>):</p>
-<pre><code>{
+<pre tabindex="0"><code>{
   "mcpServers": {
     "leis-portugal": {
       "command": "/caminho/para/leis-portugal/.venv/bin/python",
@@ -165,7 +165,7 @@ python3 -m venv .venv &amp;&amp; .venv/bin/pip install -e '.[mcp]'
 
   <footer class="rodape mono">
     <span>Leis de Portugal · Servidor MCP</span>
-    <nav>
+    <nav aria-label="Rodapé">
       <a href="../">Aplicação</a>
       <a href="../dados/">Dados abertos</a>
       <a href="https://github.com/joaobarrosodev/leis-portugal">GitHub</a>

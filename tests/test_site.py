@@ -138,3 +138,30 @@ def test_o_site_nao_faz_pedidos_a_terceiros():
         assert not carregados, f"{ficheiro.relative_to(RAIZ)} carrega de fora: {carregados}"
     for fonte in re.findall(r"url\((fontes/[^)]+)\)", (PAGINAS / "estilo.css").read_text(encoding="utf-8")):
         assert (PAGINAS / fonte).is_file(), fonte
+
+
+def test_ficheiros_locais_existem():
+    """O que as páginas carregam do próprio site existe em `pages/` (ou é copiado para lá pelo `site.yml`)."""
+    copiados = {"icone.png", "social-preview.png"}
+    for pagina in _paginas():
+        html = pagina.read_text(encoding="utf-8")
+        locais = re.findall(r'<(?:img|script)[^>]*\ssrc="([^":]+)"', html)
+        locais += re.findall(r'<link[^>]*rel="(?:icon|stylesheet|preload)"[^>]*href="([^":]+)"', html)
+        assert locais, pagina
+        for caminho in locais:
+            ficheiro = (pagina.parent / caminho).resolve()
+            assert ficheiro.is_file() or ficheiro.name in copiados, f"{pagina.relative_to(RAIZ)}: falta {caminho}"
+
+
+def test_acessibilidade_basica():
+    """O que a auditoria de 30/11/2026 corrigiu e não deve voltar atrás."""
+    for pagina in _paginas():
+        html = pagina.read_text(encoding="utf-8")
+        onde = str(pagina.relative_to(RAIZ))
+        assert not re.findall(r"<img(?![^>]*\salt=)[^>]*>", html), f"{onde}: imagem sem alt"
+        assert not re.findall(r"<nav(?![^>]*\saria-label=)[^>]*>", html), f"{onde}: navegação sem nome"
+        assert "<th>" not in html, f"{onde}: cabeçalho de tabela sem scope"
+        # Um bloco que rola na horizontal tem de receber o foco, senão quem usa o teclado não o percorre.
+        assert not re.findall(r"<pre(?![^>]*\stabindex=)[^>]*>", html), f"{onde}: <pre> sem tabindex"
+        assert not re.findall(r'<div class="rolar"(?![^>]*\stabindex=)[^>]*>', html), f"{onde}: .rolar sem tabindex"
+        assert not re.findall(r"<table(?![^>]*\saria-label)[^>]*>", html), f"{onde}: tabela sem nome"
