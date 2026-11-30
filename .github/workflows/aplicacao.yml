@@ -34,6 +34,9 @@ jobs:
             ficheiro: Leis-de-Portugal-windows.zip
     name: construir (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
+    # Uma construção leva 3 a 10 minutos (Intel é a mais lenta). Em 30/11/2026, um runner Intel
+    # ficou mais de 30 minutos parado no «Instalar»; sem limite, esperava-se 6 horas.
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
