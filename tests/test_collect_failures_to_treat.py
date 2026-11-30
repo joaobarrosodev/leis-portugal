@@ -104,6 +104,8 @@ def test_tc_refusing_the_connection_counts_at_once_without_the_grace(repo_root: 
 
 def test_tc_refusing_the_connection_is_tolerated_while_it_does_not_last(repo_root: Path, monkeypatch, capsys):
     _tc(monkeypatch, Refused)
+    # No CI esta variável existe, e o aviso sai como anotação (o teste seguinte).
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
     report = repo_root / "reports" / "tc_failures.jsonl"
     today = date.today()
 
