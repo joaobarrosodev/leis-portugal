@@ -5,9 +5,16 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "consolidacao"))
+import pytest
+
+
+PASTA = Path(__file__).resolve().parents[1] / "consolidacao"
+if not (PASTA / "texto_antigo.py").exists():
+    pytest.skip("consolidacao/ não está nesta cópia", allow_module_level=True)
+sys.path.insert(0, str(PASTA))
 
 import texto_antigo as t  # noqa: E402
+
 
 NOTA = "> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/x), publicado em 2007-02-27."
 

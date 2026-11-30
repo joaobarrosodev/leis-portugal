@@ -21,9 +21,7 @@
 <meta name="color-scheme" content="light dark">
 <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
 <link rel="icon" href="../icone.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../fontes/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css">
 <!-- Dados estruturados: o conjunto de dados (para a pesquisa de conjuntos de dados) e o caminho da página. -->
 <script type="application/ld+json">
@@ -103,14 +101,14 @@
     <div class="texto">
       <h2 class="epigrafe">O que tem lá dentro</h2>
       <div class="acervo">
-        <div><b>461 mil</b><span>registos de legislação, recolhidos das fontes oficiais</span></div>
-        <div><b>374 mil</b><span>nacionais; a 1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série</span></div>
-        <div><b>55 mil</b><span>atos da União Europeia, 96% dos que estão em vigor</span></div>
-        <div><b>32 mil</b><span>regionais, dos Açores e da Madeira</span></div>
-        <div><b>1,4 milhões</b><span>de relações: alterações, revogações, citações, transposições</span></div>
+        <div><b data-conta="total">461 mil</b><span>registos de legislação, recolhidos das fontes oficiais</span></div>
+        <div><b data-conta="portugal">374 mil</b><span>nacionais; a 1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série</span></div>
+        <div><b data-conta="uniao-europeia">55 mil</b><span>atos da União Europeia, 96% dos que estão em vigor</span></div>
+        <div><b data-conta="regional">32 mil</b><span>regionais, dos Açores e da Madeira</span></div>
+        <div><b data-conta="relacoes">1,4 milhões</b><span>de relações: alterações, revogações, citações, transposições</span></div>
         <div><b>10 mil</b><span>diplomas com o histórico de versões, para ler a lei numa data</span></div>
       </div>
-      <p style="margin-top:18px">Nem todos os registos têm o texto: cerca de 357 mil têm texto pesquisável, 77 mil só o PDF oficial (sobretudo digitalizações anteriores a 1960) e 27 mil só os metadados, porque a fonte não tem mais.</p>
+      <p style="margin-top:18px">Nem todos os registos têm o texto: cerca de <span data-conta="com-texto">357 mil</span> têm texto pesquisável, <span data-conta="so-pdf">77 mil</span> só o PDF oficial (sobretudo digitalizações anteriores a 1960) e <span data-conta="so-metadados">27 mil</span> só os metadados, porque a fonte não tem mais.</p>
       <p>Mais de 2,6 mil diplomas que o Diário da República dá como alterados, mas não consolida, têm aqui o texto em vigor, consolidado pelo projeto e marcado como sem valor oficial.</p>
     </div>
     <aside class="lado nota-margem"><span class="mono">De onde vêm os números</span>Do relatório <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/reports/COBERTURA.md">COBERTURA.md</a>, gerado a partir dos próprios ficheiros. Valores arredondados. Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto dos diplomas que só existem digitalizados.</aside>
@@ -204,7 +202,7 @@ duckdb.sql("""
       <h2 class="epigrafe">O que convém saber antes de usar</h2>
       <ol class="numeros">
         <li>O texto é uma conversão para Markdown e não tem valor oficial. A versão que faz fé é a do Diário da República e, no direito da União, a do Jornal Oficial.</li>
-        <li>O estado de vigência é desconhecido (<code>unknown</code>) em cerca de 203 mil dos 461 mil registos, sobretudo diplomas antigos e da 2.ª Série, porque a fonte não o diz. Numa aplicação, trata <code>unknown</code> como «verificar», e não como «em vigor».</li>
+        <li>O estado de vigência é desconhecido (<code>unknown</code>) em cerca de <span data-conta="vigencia-desconhecida">203 mil</span> dos <span data-conta="total">461 mil</span> registos, sobretudo diplomas antigos e da 2.ª Série, porque a fonte não o diz. Numa aplicação, trata <code>unknown</code> como «verificar», e não como «em vigor».</li>
         <li>Para indexar só os registos com texto, filtra por <code>text_quality = 'texto'</code>.</li>
         <li>O conteúdo não constitui aconselhamento jurídico.</li>
       </ol>

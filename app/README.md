@@ -74,7 +74,10 @@ O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.ym
 - **`dados/index.html`** apresenta os dados abertos, e **`mcp/index.html`** o servidor MCP. Existem para o site ser encontrado por quem procura essas duas coisas, e não só a aplicação.
 - **`estilo.css` e `site.js`** são comuns às três páginas.
 - **`sitemap.xml`** tem uma entrada por página. Uma página nova junta-se lá, e leva o seu `<title>`, a sua descrição e o seu `rel="canonical"`.
-- **Contagens do acervo** (página inicial e `dados/`): vêm do [`reports/COBERTURA.md`](../reports/COBERTURA.md). A página dos dados diz a data das contagens no cabeçalho.
+- **`fontes/`** tem as duas fontes do site (Newsreader e IBM Plex Mono, subconjunto latino) e as licenças. O site não carrega nada de terceiros: quem o visita não é comunicado a mais ninguém.
+- **Contagens do acervo** (página inicial e `dados/`): vêm do [`reports/COBERTURA.md`](../reports/COBERTURA.md) e levam o atributo `data-conta`. A página dos dados diz a data das contagens no cabeçalho.
+- **[`tests/test_site.py`](../tests/test_site.py)** confere essas contagens, as da imagem de partilha e as do `COMUNICACAO.md` com o relatório. Falha quando um número passa do real ou fica mais de 2 % para trás. Confere também o título, a descrição, o canonical e o sitemap de cada página, e que nada vem de fora.
+- **A tabela «Quanto acerta»** diz a data em que foi medida. Ao medir outra vez as respostas, mudam-se os valores e a data.
 - **Dados estruturados:** cada página tem um bloco `application/ld+json` (a aplicação, o conjunto de dados, o código do servidor). Não levam o número da versão, para não haver mais um sítio a atualizar em cada lançamento.
 - **Motores de pesquisa:** o site não tem `robots.txt` porque, num endereço `github.io/leis-portugal`, só conta o da raiz do domínio. O sitemap entrega-se à mão no Google Search Console e no Bing Webmaster Tools.
 
