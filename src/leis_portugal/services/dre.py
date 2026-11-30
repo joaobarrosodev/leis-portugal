@@ -85,6 +85,14 @@ class DreIngestion:
             return None
         return self.acervo.save(exc.document.record, exc.document.body, policy=PORTUGUESE_POLICY)
 
+    def ingest_listed(self, ref: str, day: date) -> WriteResult | None:
+        """Um diploma cuja página vem vazia no DRE, só com os dados da lista do Diário da
+        República de `day`. Devolve None, sem gravar, se o acervo já tem o diploma."""
+        document = self.source.collect_listed(ref, day.isoformat())
+        if document.record.id in self.acervo.index():
+            return None
+        return self.acervo.save(document.record, document.body, policy=PORTUGUESE_POLICY)
+
     def ingest_many(self, refs: list[str], *, workers: int = 1, progress: Progress = silent) -> DreRunSummary:
         """Vários diplomas em paralelo (uma sessão DRE por thread)."""
         summary = DreRunSummary()

@@ -14,6 +14,11 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - A linha final destes comandos diz quantas falhas não são coisa a tratar: «falhas: 4 (lacunas da fonte já conferidas: 4)».
 - `collect dre --ref` de um diploma de que o DRE não tem texto nem PDF grava o registo só com os metadados, como `--missing` e a recolha por datas (antes, dava erro e não gravava nada).
 
+### Diplomas com a página vazia no DRE: registo só com os dados da lista do dia (novo)
+- `collect dre --ref CAMINHO --listed-on AAAA-MM-DD`: se a página do diploma vier vazia no DRE, grava o registo só com o que a lista do Diário da República desse dia dá dele (número, data, emissor e sumário). Não substitui um registo que já exista, e só se usa à mão, diploma a diploma.
+- Estes registos não têm texto. Levam a nota «Fonte sem texto: a página deste diploma vem vazia no DRE; o registo tem só os dados da lista do Diário da República do dia», `legal_status: unknown`, e `publication.pages` e `identifiers.eli` vazios.
+- **Atenção a quem reutiliza:** nestes registos, `publication.pdf_url` é o PDF do número completo do Diário da República, não só o do diploma, e `source.official_url` é a página desse número. O `derived_material.notes` di-lo.
+
 ## 2026-11-23
 
 ### Textos transcritos do PDF oficial (novo)

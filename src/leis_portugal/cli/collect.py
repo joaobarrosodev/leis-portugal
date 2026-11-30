@@ -6,6 +6,7 @@ import sys
 from datetime import date
 
 from leis_portugal.cli.output import acervo, progress, read_failures, warn, write_failures
+from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
@@ -19,7 +20,7 @@ from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls
 from leis_portugal.sources import cnpd, tc
-from leis_portugal.sources.dre.client import DreApiError, DreClient, split_sitemap_ref
+from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
 
@@ -49,6 +50,11 @@ def register(commands) -> None:
     dre.add_argument(
         "--only-missing", action="store_true",
         help="Com --date ou --from: recolher só os diplomas listados que ainda não estão no acervo (para varrer muitos anos).",
+    )
+    dre.add_argument(
+        "--listed-on", type=date.fromisoformat, default=None, metavar="AAAA-MM-DD",
+        help="Com --ref: se a página do diploma vier vazia no DRE, gravá-lo só com os dados da lista do Diário da República "
+        "desse dia (número, data, emissor e sumário). Não substitui um registo que já exista.",
     )
     dre.set_defaults(handler=collect_dre)
 
@@ -135,6 +141,8 @@ def register(commands) -> None:
 def collect_dre(args) -> int:
     repository = acervo(args)
     service = DreIngestion(repository, with_relations=not args.no_relations, with_subjects=not args.no_subjects)
+    if args.listed_on is not None and not args.ref:
+        raise ValueError("--listed-on só se usa com --ref.")
     if args.ref:
         try:
             result = service.ingest(args.ref)
@@ -149,6 +157,16 @@ def collect_dre(args) -> int:
                 print(f"sem texto na fonte, mantém-se o texto anterior: {repository.relative(existing)}")
             else:
                 raise
+            return 0
+        except DreEmptyRecord:
+            if args.listed_on is None:
+                raise
+            saved = service.ingest_listed(args.ref, args.listed_on)
+            if saved is None:
+                existing = repository.index()[pt_record_id(dre_id_from_ref(args.ref))]
+                print(f"página vazia no DRE, o acervo já tem o diploma: {repository.relative(existing)}")
+            else:
+                print(f"página vazia no DRE, só os dados da lista de {args.listed_on.isoformat()}: {repository.relative(saved.path)}")
             return 0
         print(f"{result.action}: {repository.relative(result.path)}")
         return 0

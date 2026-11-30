@@ -37,6 +37,11 @@ from leis_portugal.sources.dre.html import DreHtmlConverter
 SOURCE_ID = "dre"
 SOURCE_NAME = "Diário da República Eletrónico"
 METADATA_ONLY_NOTE = "o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados"
+LISTED_ONLY_NOTE = (
+    "a página deste diploma vem vazia no DRE; o registo tem só os dados da lista do Diário da República do dia"
+    " (número, data, emissor e sumário)"
+)
+_RETRIEVAL_METHOD = "Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada"
 
 # O DRE guarda também o catálogo do Jornal Oficial dos Açores (`TipoConteudo`
 # "DiplomaLegacor"): legislação regional com a publicação de origem em
@@ -250,10 +255,7 @@ class DreMapper:
                 metadata_url=eli,
                 content_url=official_url,
                 retrieved_at=now,
-                retrieval_method=(
-                    "Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada"
-                    + ("; catálogo do Jornal Oficial dos Açores guardado pelo DRE" if regional else "")
-                ),
+                retrieval_method=_RETRIEVAL_METHOD + ("; catálogo do Jornal Oficial dos Açores guardado pelo DRE" if regional else ""),
             ),
             integrity=Integrity(source_sha256=sha256),
             provenance=Provenance(collector="leis-portugal DRE", generated_by="leis-portugal collect dre", generated_at=now),
@@ -275,3 +277,85 @@ class DreMapper:
             record.note_source_gap(METADATA_ONLY_NOTE, checked=now[:10])
             raise NoSourceText(f"{ref}: sem texto e sem PDF no DRE.", record_id=identifier, document=document)
         return document
+
+    def listed(self, item: dict[str, Any], *, issue: dict[str, Any], ref: str) -> SourceDocument:
+        """Um diploma só com o que a lista do dia dá dele: número, data, emissor e sumário, e o
+        número do Diário da República em que saiu (`issue`), com o PDF desse número completo.
+
+        Serve para os diplomas cuja página vem vazia no DRE. Não há texto: o registo leva a
+        nota «Fonte sem texto» e quem grava não o usa para substituir um registo que já exista."""
+        ref = (item.get("LinkSitemap") or ref).strip()
+        tipo, _ = split_sitemap_ref(ref)
+        dre_id = str(item.get("DbId") or "").strip()
+        if not dre_id.isdigit() or dre_id == "0":
+            dre_id = dre_id_from_ref(ref)
+        document_type = self.types.resolve(tipo)
+        official_number = (item.get("Numero") or "").strip() or None
+        issuers = [name for name in [(item.get("Emissor") or "").strip()] if name]
+        territory = self.types.territory_for(document_type=tipo, official_number=official_number, issuer=issuers[0] if issuers else None)
+        title = re.sub(r"\s+", " ", item.get("ConteudoTitle") or "").strip() or f"{document_type.label} n.º {official_number}"
+        publication_date = clean_date(item.get("DataPublicacao")) or clean_date(issue.get("DataPublicacao"))
+        issue_title = re.sub(r"\s+", " ", issue.get("Title") or "").strip() or None
+        issue_pdf = (issue.get("VersaoPDF") or "").strip() or None
+        issue_ref = (issue.get("LinkSitemap") or "").strip()
+        issue_url = f"{DRE_BASE_URL}{issue_ref or ref}"
+        where = issue_title or f"Diário da República de {publication_date}"
+        body = f"# {title}\n\n> A página deste diploma vem vazia no DRE; este registo tem só os dados da lista do dia ({where})."
+        if issue_pdf:
+            body += f" [Ver o PDF desse número do Diário da República]({issue_pdf})"
+        # O conteúdo oficial que fica identificado é a entrada do diploma na lista do dia.
+        content_bytes = json.dumps(item, ensure_ascii=False, sort_keys=True).encode("utf-8")
+        sha256 = hashlib.sha256(content_bytes).hexdigest()
+        warnings = ["Página do diploma vazia no DRE; registo só com os dados da lista do dia."]
+        now = utc_now()
+        identifier = pt_record_id(dre_id)
+        record = LegalRecord(
+            id=identifier,
+            title=title,
+            summary=re.sub(r"<[^>]+>", "", item.get("Sumario") or "").strip() or None,
+            jurisdiction="regional" if territory else "portugal",
+            territory=territory,
+            document_type=document_type.slug,
+            document_type_label=document_type.label,
+            issuing_authority=issuers,
+            proposing_entity=None,
+            official_number=official_number,
+            official_date=clean_date(item.get("DataAssinatura")),
+            publication_date=publication_date,
+            publication=Publication(
+                gazette="Diário da República",
+                reference=issue_title,
+                number=(issue.get("Numero") or "").strip() or None,
+                series="I",  # a lista do dia é a da 1.ª Série
+                supplement=None,
+                pages=None,
+                pdf_url=issue_pdf,
+            ),
+            legal_status=legal_status_from_dre(item.get("Vigencia")),
+            notes=[],
+            version=Version(kind="original", label="Texto publicado no Diário da República", language="por"),
+            identifiers=Identifiers(eli=None, dre=dre_id, dre_path=ref, internal=identifier),
+            source=Source(
+                id=SOURCE_ID,
+                name=SOURCE_NAME,
+                official_url=issue_url,
+                metadata_url=None,
+                content_url=issue_url,
+                retrieved_at=now,
+                retrieval_method=_RETRIEVAL_METHOD + "; lista do Diário da República do dia (a página do diploma vem vazia)",
+            ),
+            integrity=Integrity(source_sha256=sha256),
+            provenance=Provenance(collector="leis-portugal DRE", generated_by="leis-portugal collect dre", generated_at=now),
+            reuse=dre_reuse(),
+            subjects=[],
+            relationships=[],
+            article_structure=article_structure(body, method="Classes de parágrafo do TextoFormatado do DRE"),
+            derived_material=DerivedMaterial(
+                notes="Sem texto na fonte: o SHA-256 identifica a entrada do diploma na lista do dia do DRE (JSON, chaves ordenadas)."
+                + (" O PDF é o do número completo do Diário da República, não só o deste diploma." if issue_pdf else "")
+            ),
+            validation=Validation(checked_at=now, warnings=warnings),
+        )
+        record.note_source_gap(LISTED_ONLY_NOTE, checked=now[:10])
+        content = SourceContent(url=issue_url, content=content_bytes, media_type="application/json", sha256=sha256)
+        return SourceDocument(record=record, body=body, content=content, warnings=warnings)
