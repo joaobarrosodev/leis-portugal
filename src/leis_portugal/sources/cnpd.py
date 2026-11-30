@@ -9,6 +9,9 @@ from __future__ import annotations
 
 import html
 import re
+import shutil
+import subprocess
+import tempfile
 from dataclasses import dataclass
 from urllib.parse import urljoin
 
@@ -165,15 +168,45 @@ def summary_of(item: Listed) -> str | None:
     return " — ".join(parts) or None
 
 
+WORD_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"  # documento Word antigo (.doc, OLE)
+NOT_FOUND = re.compile(rb"n\xc3\xa3o foi encontrado|not found", re.I)
+
+
+def word_text(content: bytes) -> str | None:
+    """O texto de um documento Word (.doc) que a CNPD publica com o nome de PDF, com o `textutil` do macOS; `None` sem ele."""
+    tool = shutil.which("textutil")
+    if not tool:
+        return None
+    with tempfile.NamedTemporaryFile(suffix=".doc") as handle:
+        handle.write(content)
+        handle.flush()
+        try:
+            result = subprocess.run([tool, "-convert", "txt", "-stdout", handle.name], capture_output=True, timeout=120, check=True)
+        except (subprocess.SubprocessError, OSError):
+            return None
+    text = result.stdout.decode("utf-8", errors="replace").strip()
+    return text or None
+
+
+def missing_at_source(content: SourceContent) -> bool:
+    """A ligação da CNPD devolve a página «não foi encontrado» (HTML) em vez do documento."""
+    head = content.content[:200].lstrip().lower()
+    return (head.startswith(b"<!doctype html") or head.startswith(b"<html")) and bool(NOT_FOUND.search(content.content))
+
+
 def to_document(item: Listed, content: SourceContent) -> SourceDocument:
     decision_type = item.decision_type
     number = item.number
     title = f"{decision_type.label} da CNPD n.º {number}" if number else f"{decision_type.label} da CNPD ({item.heading or item.download_id})"
-    is_pdf = content.media_type == "application/pdf" or content.content[:4] == b"%PDF"
+    is_pdf = content.content[:4] == b"%PDF" or (content.media_type == "application/pdf" and not content.content.startswith(WORD_MAGIC))
     extracted = extract(content.content) if is_pdf else None
     text = extracted.text if extracted else None
     notes: list[str] = []
     warnings: list[str] = []
+    if not is_pdf and content.content.startswith(WORD_MAGIC):
+        text = word_text(content.content)
+        if text:
+            notes.append("Texto extraído do documento Word (.doc) que a CNPD publica com o nome de PDF.")
     if item.entity:
         notes.append(f"Entidade: {item.entity}")
     if extracted and extracted.ocr_pages:
@@ -186,6 +219,11 @@ def to_document(item: Listed, content: SourceContent) -> SourceDocument:
     if text:
         body = f"# {title}\n\n{reflow(text)}"
         official_date = signature_date(text, year=item.year)
+    elif missing_at_source(content):
+        body = f"# {title}\n\nA CNPD não tem o documento: a ligação oficial devolve «não foi encontrado» ([{item.url}]({item.url}))."
+        official_date = None
+        notes.append("Fonte sem documento: a ligação da CNPD devolve a página «não foi encontrado» em vez do PDF.")
+        warnings.append("Documento em falta na fonte.")
     else:
         body = f"# {title}\n\nO texto não foi extraído do PDF oficial: [{item.url}]({item.url})."
         official_date = None

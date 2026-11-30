@@ -157,6 +157,22 @@ def test_cnpd_scanned_pdf_keeps_metadata_and_says_the_text_is_missing(monkeypatc
     assert "https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/123269" in document.body
 
 
+def test_cnpd_link_that_returns_not_found_says_the_document_is_missing_at_source():
+    page = b"<!DOCTYPE html>\r\n<html lang=\"pt-PT\"><head><title>CNPD</title></head><body>O documento n\xc3\xa3o foi encontrado...</body></html>"
+    document = cnpd.to_document(_cnpd_item(), SourceContent(url="u", content=page, media_type="text/html", sha256="a" * 64))
+    assert any(note.startswith("Fonte sem documento:") for note in document.record.notes)
+    assert document.warnings == ["Documento em falta na fonte."]
+    assert "não foi encontrado" in document.body
+
+
+def test_cnpd_word_document_named_pdf_gets_its_text(monkeypatch):
+    monkeypatch.setattr(cnpd, "word_text", lambda _content: "AUTORIZAÇÃO N.º 9961/2011\nO Centro Clínico notificou.\nLisboa, 13 de setembro de 2011")
+    content = cnpd.WORD_MAGIC + b"resto"
+    document = cnpd.to_document(_cnpd_item(), SourceContent(url="u", content=content, media_type="application/pdf", sha256="a" * 64))
+    assert "O Centro Clínico notificou." in document.body
+    assert "Texto extraído do documento Word (.doc) que a CNPD publica com o nome de PDF." in document.record.notes
+
+
 def test_cnpd_partially_scanned_pdf_is_flagged_incomplete(monkeypatch):
     monkeypatch.setattr(cnpd, "extract", lambda _content: pdftext.PdfText(text="Texto da primeira página.", pages=3, empty_pages=2))
     document = cnpd.to_document(_cnpd_item(), SourceContent(url="u", content=b"%PDF", media_type="application/pdf", sha256="a" * 64))
