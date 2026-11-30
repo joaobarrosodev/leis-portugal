@@ -162,7 +162,9 @@ tbody tr:last-child td { border-bottom: 2px solid var(--regra); }
 .fecho p { margin: 0 0 6px; }
 .fecho .publique { font-style: italic; font-size: 26px; }
 .rodape { border-top: 3px double var(--regra); margin-top: 40px; padding: 18px 0 44px; color: var(--suave); display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.rodape nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.rodape nav { display: flex; gap: 2px 16px; flex-wrap: wrap; }
+/* Altura mínima para o dedo: as ligações do rodapé tinham 23 px. */
+.rodape nav a { display: inline-flex; align-items: center; min-height: 32px; }
 
 /* Uma só coluna: o número do artigo por cima do título, as notas dentro do texto, o mesmo
    espaço entre todas as secções. Mais fácil de seguir do que três colunas. */

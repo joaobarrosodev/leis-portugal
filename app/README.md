@@ -79,6 +79,10 @@ O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.ym
 - **[`tests/test_site.py`](../tests/test_site.py)** confere essas contagens, as da imagem de partilha e as do `COMUNICACAO.md` com o relatório. Falha quando um número passa do real ou fica mais de 2 % para trás. Confere também o título, a descrição, o canonical e o sitemap de cada página, e que nada vem de fora.
 - **A tabela «Quanto acerta»** diz a data em que foi medida. Ao medir outra vez as respostas, mudam-se os valores e a data.
 - **Dados estruturados:** cada página tem um bloco `application/ld+json` (a aplicação, o conjunto de dados, o código do servidor). Não levam o número da versão, para não haver mais um sítio a atualizar em cada lançamento.
+- **Ícone:** as páginas usam `pages/icone-pequeno.png` (144 px, 11 kB), que o `python app/icone.py` gera a partir do ícone da aplicação (1024 px, 72 kB).
+- **Acessibilidade (auditoria de 30/11/2026, à mão, nas três páginas):** nenhum texto abaixo do contraste 4,5:1 nos dois temas (n = 353 elementos de texto, a 375 px), e nenhuma página a transbordar a 375 nem a 320 px. Corrigido: as tabelas têm nome e `scope`, os blocos que rolam na horizontal (`<pre>`, `.rolar`) recebem o foco do teclado, a navegação do rodapé tem nome e as ligações dela passaram de 23 para 32 px de altura. O `tests/test_site.py` não deixa voltar atrás. Não foi testado com um leitor de ecrã.
+- **Peso de uma primeira visita à página inicial:** cerca de 315 kB, dos quais 273 kB são as duas fontes Newsreader (direita e itálica, variáveis). Reduzi-las pede fixar o eixo do tamanho ótico, o que muda o desenho dos títulos; não foi feito.
+- **Vigia:** o workflow `vigia-site.yml` corre o `scripts/vigia_site.sh` todos os dias. Falha se uma página do sitemap não responder ou se um botão de descarga não chegar ao ficheiro.
 - **Motores de pesquisa:** o site não tem `robots.txt` porque, num endereço `github.io/leis-portugal`, só conta o da raiz do domínio. O sitemap entrega-se à mão no Google Search Console e no Bing Webmaster Tools.
 
 ## Lançar uma versão nova
