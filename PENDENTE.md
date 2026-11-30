@@ -247,9 +247,23 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
 
 **Dias por recuperar: nenhum.** Nas 17 execuções, a recolha por data (`collect dre --from/--to` e `collect eurlex`) correu sem falhas, e todas publicaram (há o `HEAD -> main` em cada registo). O TC, a CNPD e a 2.ª Série não se recolhem por data. Na execução de 29/11 estavam completos, menos as lacunas: TC 2216 de 2216, sumárias 456 de 460, CNPD 148 de 148, 2.ª Série 109.721 de 109.722.
 
-**Fica por fazer:**
-- As outras 27 referências com «registo vazio» em `reports/dre_missing_failures.jsonl` (leis, portarias e resoluções, quase todas de 2022) não foram conferidas e não têm nota. A rotina não as tenta, porque só pede cinco tipos da 2.ª Série.
-- As execuções agendadas para as 06:15 UTC arrancaram entre as 11:04 e as 18:13 UTC (38 execuções, de 23/10 a 29/11). O README diz 06:15.
+**As outras 27 referências com «registo vazio» (conferidas a 30/11).** Em `reports/dre_missing_failures.jsonl` havia 28, com o regulamento. Todas devolvem a ficha por omissão (Id 0, datas 1900-01-01), e todas ficaram com `nota`:
+- **21 são chaves repetidas** de diplomas que o acervo tem com outro identificador do DRE. Exemplo: a Lei n.º 109-A/2001 está no sitemap como `…-229151` (vazia) e como `…-229150`, que é a do acervo. 15 são de março e abril de 2022.
+- **3 decretos do Presidente da República faltam no acervo:** os n.ºs 17/2021 (22/02/2021), 19/2021 e 20/2021 (23/02/2021). O DRE dá-os na lista do dia, com o sumário (uma exoneração e duas prorrogações de mandato), mas o detalhe vem vazio.
+  - Por decidir: gravar o registo só com o número, a data e o sumário da lista, como «fonte sem texto». Hoje, com o detalhe vazio, o documento não é gravado.
+- **1 é uma chave com o número errado:** `regimento/0-2010-31944875`. O mesmo identificador responde em `regimento/1-2010-31944875` (Regimento n.º 1/2010, de 05/05/2010), que o acervo não tem.
+  - Causa: a cobertura pelos sitemaps (`services/coverage.py`) fica com a primeira chave de cada identificador. Quando essa falha, a segunda nunca é tentada.
+  - Por fazer, no checkout principal: `leis-portugal collect dre --ref /dr/detalhe/regimento/1-2010-31944875`.
+- **3 só existem no sitemap:** o Decreto n.º 2069-D/1916, o Regulamento n.º 470-A/2015 e uma Declaração de Rectificação n.º 7/2022 (`…-180477395`). Não há outra chave com o mesmo número, e não se sabe se os diplomas existem. O acervo tem duas declarações n.º 7/2022, e a chave pode ser de uma delas.
+
+**Horário do workflow: passou das 06:15 para as 01:23 UTC (30/11).**
+- **O que se viu:** o GitHub arranca as execuções agendadas com horas de atraso. Nas 38 execuções de 23/10 a 29/11, o atraso foi de 4h49 a 11h58 (mediana 8h22), e cresceu: 5h59 de média nas primeiras 7, 10h37 nas últimas 7. A execução lançada à mão arrancou logo.
+- **Porque importa:** o script recolhe «ontem em Lisboa» à hora a que arranca. Se uma execução arrancar depois da meia-noite de Lisboa, recolhe o dia errado e o dia anterior fica por recolher. Com as 06:15, a folga era de 17h45 no inverno e 16h45 no verão; com as 01:23, é de 22h37 e 21h37.
+- **O dia anterior já está completo à 01:23 UTC** (medido a 30/11):
+  - Diário da República: os 45 PDF da 1.ª Série de 19/10 a 27/11 (30 números e 15 suplementos) têm a data de modificação do próprio dia. O mais tardio é um suplemento de 22/10, às 21:10 UTC.
+  - Jornal Oficial: os 273 atos de 19/10 a 27/11 (29 dias) entraram no CELLAR no próprio dia, o último às 11:15 UTC.
+  - Ressalvas: a data do PDF é a da última modificação, não a da primeira publicação. E um suplemento publicado depois da meia-noite com a data da véspera continuaria a escapar, a qualquer hora.
+- **O que não está medido:** se o atraso do GitHub é o mesmo de madrugada. Ver as horas de arranque ao fim de uma semana (`gh run list --workflow atualizacao-diaria.yml`). Também não se sabe se a hora muda a frequência das recusas do TC.
 
 ## Recolha do DRE por `--url` apaga a data do sitemap (27/11)
 

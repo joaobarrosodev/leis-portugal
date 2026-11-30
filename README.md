@@ -461,7 +461,7 @@ O fluxo de trabalho previsto é:
 
 ### GitHub Actions
 
-O workflow [`.github/workflows/atualizacao-diaria.yml`](.github/workflows/atualizacao-diaria.yml) corre todos os dias às 06:15 UTC e executa [`scripts/atualizacao_diaria.sh`](scripts/atualizacao_diaria.sh) para o dia anterior (hora de Lisboa):
+O workflow [`.github/workflows/atualizacao-diaria.yml`](.github/workflows/atualizacao-diaria.yml) está agendado para as 01:23 UTC de todos os dias (o GitHub arranca as execuções agendadas com horas de atraso) e executa [`scripts/atualizacao_diaria.sh`](scripts/atualizacao_diaria.sh) para o dia anterior (hora de Lisboa):
 
 1. `leis-portugal collect dre` — diplomas da 1.ª Série do Diário da República.
 2. `leis-portugal collect eurlex` — regulamentos, diretivas e decisões publicados no Jornal Oficial da UE.
