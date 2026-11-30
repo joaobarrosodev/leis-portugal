@@ -55,6 +55,67 @@ def test_estavel_reutiliza_as_notas_ja_calculadas():
     assert r.modelo.chamadas == antes + 1
 
 
+def test_limite_notas_esquece_as_notas_quando_passam_do_limite():
+    r = _reranker(True)
+    r.limite_notas = 2
+    r.pontuar("prazo?", TEXTOS)  # 3 notas guardadas: passa do limite
+    primeiras = r.pontuar("prazo?", TEXTOS)
+    assert len(r.notas) == 3
+    r.pontuar("outra pergunta?", TEXTOS[:1])  # esquece as 3 e guarda só a nova
+    assert list(r.notas) == [("outra pergunta?", TEXTOS[0])]
+    assert r.pontuar("prazo?", TEXTOS) == primeiras  # a nota não depende de estar guardada
+
+
+def test_sem_limite_as_medicoes_guardam_todas_as_notas():
+    r = _reranker(True)
+    for n in range(50):
+        r.pontuar(f"pergunta {n}?", TEXTOS)
+    assert len(r.notas) == 150
+
+
+# --- a pesquisa da aplicação (rag.pesquisa.abrir) e o limiar por omissão
+
+
+def test_abrir_com_o_reranker_cruzado_liga_as_notas_estaveis_e_as_perguntas(tmp_path, monkeypatch):
+    import sqlite3
+
+    from rag import modelos, pesquisa
+    from rag.indice import juntar_perguntas
+
+    from test_dados import _construir
+
+    indice = _construir(tmp_path / "i.sqlite", {"pt:a01": ("Lei n.º 1/2020", "prazos", [("", "1.º", "Prazo", "O prazo é de 30 dias.", "2020-01-01", None)], [])})
+    with sqlite3.connect(indice) as con:
+        juntar_perguntas(con, {("pt:a01", "1.º"): ["Até quando posso reclamar?"]})
+    criados = []
+
+    class RerankerFalso:
+        def __init__(self, tipo, **opcoes):
+            criados.append((tipo, opcoes))
+
+    monkeypatch.setattr(modelos, "Reranker", RerankerFalso)
+    p = pesquisa.abrir(indice, "cruzado")
+    assert criados == [("cruzado", {"estavel": True, "limite_notas": pesquisa.NOTAS_GUARDADAS})]
+    assert p.perguntas == {("pt:a01", "1.º"): "Até quando posso reclamar?"}
+    # Outro reranker, ou nenhum: como sempre foi (não se mediram com as perguntas).
+    assert pesquisa.abrir(indice, "denso").perguntas == {} and criados[-1] == ("denso", {})
+    sem = pesquisa.abrir(indice, "nenhum")
+    assert sem.reranker is None and sem.perguntas == {} and len(criados) == 2
+
+
+def test_limiar_por_omissao_sobe_para_3_5_so_com_perguntas_e_sem_llm():
+    from types import SimpleNamespace
+
+    from rag.resposta import LIMIAR_COM_LLM, LIMIAR_COM_PERGUNTAS, LIMIAR_PADRAO, limiar_por_omissao
+
+    com = SimpleNamespace(perguntas={("pt:a01", "1.º"): "Até quando posso reclamar?"})
+    sem = SimpleNamespace(perguntas={})
+    assert (LIMIAR_COM_LLM, LIMIAR_PADRAO, LIMIAR_COM_PERGUNTAS) == (1.0, 3.0, 3.5)
+    assert limiar_por_omissao(False, com) == 3.5
+    assert limiar_por_omissao(False, sem) == 3.0 and limiar_por_omissao(False) == 3.0  # índice sem perguntas por artigo
+    assert limiar_por_omissao(True, com) == 1.0 and limiar_por_omissao(True, sem) == 1.0
+
+
 # --- passagens: um artigo comprido vale pela melhor passagem, não só pelo início
 
 

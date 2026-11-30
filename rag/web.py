@@ -36,7 +36,7 @@ from pathlib import Path
 from rag import ambito as ambito_mod
 from rag import dados, definicoes, jurisprudencia, provedores, reescrita
 from rag.fontes import PASTA_INDICE
-from rag.resposta import LIMIAR_COM_LLM, LIMIAR_PADRAO, llm_disponivel, responder
+from rag.resposta import limiar_por_omissao, llm_disponivel, responder
 
 
 PAGINA = Path(__file__).resolve().parent / "pagina"
@@ -60,14 +60,9 @@ class Servico:
 
     def carregar(self) -> None:
         try:
-            from rag.pesquisa import Pesquisa
+            from rag.pesquisa import abrir
 
-            reranker = None
-            if self.tipo_reranker != "nenhum":
-                from rag.modelos import Reranker
-
-                reranker = Reranker(self.tipo_reranker)
-            self.pesquisa = Pesquisa(self.indice, reranker=reranker)
+            self.pesquisa = abrir(self.indice, self.tipo_reranker)
             self.estado = "pronto"
         except Exception as e:  # sem índice, sem modelos, índice de outra versão…
             self.estado, self.erro = "sem dados", str(e)
@@ -101,7 +96,7 @@ class Servico:
             raise RuntimeError("Os dados ainda não estão prontos." if self.estado == "a preparar" else f"Sem dados para pesquisar: {self.erro}")
         usar_llm = llm_disponivel()
         cruzado = self.tipo_reranker == "cruzado"
-        limiar = (LIMIAR_COM_LLM if usar_llm else LIMIAR_PADRAO) if cruzado else None
+        limiar = limiar_por_omissao(usar_llm, self.pesquisa) if cruzado else None
         with self._trinco:  # o reranker e a ligação ao índice servem uma pergunta de cada vez
             if usar_llm:
                 consulta = reescrita.pesquisar(self.pesquisa, pergunta, data, k=10)

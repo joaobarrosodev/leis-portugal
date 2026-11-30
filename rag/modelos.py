@@ -112,7 +112,9 @@ class Reranker:
     texto muda com os outros textos do mesmo lote (até 0,6 medido a 19/11/2026; `rag/README.md`,
     «Candidatos ao reranker e pesquisa semântica»). Com `estavel=True` cada texto é pontuado
     sozinho: a mesma pergunta e o mesmo texto dão sempre a mesma nota, que se pode guardar em
-    `notas` e reutilizar entre medições. Por omissão fica o lote de 16, o da aplicação 0.1.1.
+    `notas` e reutilizar entre medições. Por omissão fica o lote de 16, o da aplicação 0.1.1; a
+    aplicação liga-o desde a 0.1.2 (`rag.pesquisa.abrir`), com `limite_notas` para as notas guardadas
+    não crescerem sem fim (as medições não o usam: guardam todas).
 
     Com `passagens=True` (`pontuar_artigos`), um artigo comprido deixa de valer só pelo início: o
     reranker lê também as passagens seguintes e o artigo fica com a melhor nota. Diagnóstico de
@@ -124,6 +126,7 @@ class Reranker:
 
     # Valores de classe: um `Reranker` criado sem `__init__` (os testes) fica com o comportamento de sempre.
     estavel = False
+    limite_notas: int | None = None
     passagens = False
     passagens_artigo = PASSAGENS_ARTIGO
     passagens_pergunta = PASSAGENS_PERGUNTA
@@ -131,6 +134,7 @@ class Reranker:
     def __init__(
         self, tipo: str = "cruzado", *, maximo: int = 30, fios: int | None = None, estavel: bool = False,
         passagens: bool = False, passagens_artigo: int = PASSAGENS_ARTIGO, passagens_pergunta: int = PASSAGENS_PERGUNTA,
+        limite_notas: int | None = None,
     ):
         os.environ.setdefault("HF_HOME", str(PASTA_INDICE / "hf"))
         os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
@@ -140,6 +144,7 @@ class Reranker:
         self.tipo = tipo
         self.maximo = maximo
         self.estavel = estavel
+        self.limite_notas = limite_notas
         self.passagens = passagens
         self.passagens_artigo = passagens_artigo
         self.passagens_pergunta = passagens_pergunta
@@ -162,6 +167,8 @@ class Reranker:
         if self.tipo == "cruzado":
             if not self.estavel:
                 return [float(s) for s in self.modelo.rerank(pergunta, textos, batch_size=16)]
+            if self.limite_notas is not None and len(self.notas) > self.limite_notas:
+                self.notas.clear()  # a aplicação fica aberta dias: as notas guardadas não crescem sem fim
             falta = [t for t in dict.fromkeys(textos) if (pergunta, t) not in self.notas]
             if falta:
                 # batch_size=1: cada texto num lote só dele, e a nota não depende dos vizinhos.
