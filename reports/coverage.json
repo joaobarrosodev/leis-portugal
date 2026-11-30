@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 461317,
+    "documents": 461321,
     "sources_registered": 5,
     "sources_operational": 4,
-    "validated_documents": 461317
+    "validated_documents": 461321
   },
   "by_jurisdiction": {
     "european_union": 55312,
-    "portugal": 374110,
+    "portugal": 374114,
     "regional": 31895
   },
   "by_document_type": {
@@ -108,7 +108,7 @@
     "regimento": 21,
     "regimento-assembleia-republica": 6,
     "regimento-conselho-estado": 2,
-    "regulamento": 18899,
+    "regulamento": 18903,
     "regulamento-cmvm": 198,
     "regulamento-extracto": 2,
     "regulamento-extrato": 5,
@@ -126,7 +126,7 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 406005,
+    "dre": 406009,
     "eurlex-cellar": 55312
   },
   "by_year": {
@@ -287,16 +287,16 @@
     "2023": 11126,
     "2024": 11262,
     "2025": 11467,
-    "2026": 9417
+    "2026": 9421
   },
   "by_territory": {
     "acores": 28326,
     "madeira": 3569,
-    "nacional": 429422
+    "nacional": 429426
   },
   "by_version_kind": {
     "consolidated": 14795,
-    "original": 445278,
+    "original": 445282,
     "translation": 1244
   },
   "by_legal_status": {
@@ -304,16 +304,16 @@
     "not_in_force": 38842,
     "partially_in_force": 790,
     "repealed": 15202,
-    "unknown": 203104
+    "unknown": 203108
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 461316
+    "recolha_direta": 461320
   },
   "by_text_quality": {
     "metadados": 27323,
     "pdf": 76532,
-    "texto": 357462
+    "texto": 357466
   },
   "with_version_history": 11070,
   "relationships_by_type": {
@@ -334,7 +334,7 @@
     "transposes": 2536
   },
   "by_validation_status": {
-    "validated": 461317
+    "validated": 461321
   },
   "documents_listed": false,
   "documents": []
