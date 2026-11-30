@@ -37,7 +37,7 @@ version:
   consolidation_date: null
 identifiers:
   celex: null
-  eli: null
+  eli: https://data.dre.pt/eli/decpresrep/17/2021/02/22/p/dre/pt/html
   oj: null
   dre: '158052097'
   dre_path: /dr/detalhe/decreto-presidente-republica/17-2021-158052097
@@ -46,7 +46,7 @@ source:
   id: dre
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/diario-republica/36-2021-158052095
-  metadata_url: null
+  metadata_url: https://data.dre.pt/eli/decpresrep/17/2021/02/22/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/detalhe/diario-republica/36-2021-158052095
   consolidated_url: null
   retrieved_at: '2026-11-30T13:21:19Z'
@@ -77,12 +77,14 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Metadados da lista do dia do DRE (o SHA-256 identifica essa entrada, em JSON com as chaves ordenadas), menos a data
-    de assinatura, a página e o PDF, que vêm do PDF oficial do decreto, como o texto.
+    de assinatura, a página e o PDF, que vêm do PDF oficial do decreto, como o texto, e o ELI, que tem a forma dos outros
+    decretos do Presidente da República e que o DRE resolve para a página deste diploma.
 validation:
   status: validated
   checked_at: '2026-11-30T13:21:19Z'
   warnings:
-  - 'Página do diploma vazia no DRE: metadados da lista do dia e do PDF oficial; texto transcrito do PDF.'
+  - 'Página do diploma vazia no DRE: metadados da lista do dia, do PDF oficial e do ELI que o DRE resolve; texto transcrito
+    do PDF.'
   errors: []
 ---
 
