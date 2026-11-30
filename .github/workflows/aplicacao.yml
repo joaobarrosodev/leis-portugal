@@ -24,8 +24,12 @@ jobs:
           # precisa de um runner Intel. Etiqueta da documentação do GitHub (runners padrão para
           # repositórios públicos, 30/11/2026). Em Intel, o pip fica com o onnxruntime 1.23.2, a
           # última versão com wheel para macOS x86_64.
+          # O cryptography (pedido pelo google-auth) não tem wheel x86_64 desde a 49: o pip
+          # compilava-o com o OpenSSL do runner, e a aplicação levava um libcrypto que exige o
+          # macOS 26. A 48.0.1 tem wheel universal2 com o OpenSSL lá dentro (macOS 10.9 ou mais).
           - os: macos-26-intel
             ficheiro: Leis-de-Portugal-mac-intel.zip
+            restricoes: '"cryptography<49"'
           - os: windows-latest
             ficheiro: Leis-de-Portugal-windows.zip
     runs-on: ${{ matrix.os }}
@@ -46,7 +50,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar
-        run: python -m pip install -e ".[rag,app]"
+        run: python -m pip install -e ".[rag,app]" ${{ matrix.restricoes }}
       - name: Confirmar que tudo se importa
         run: python app/leis_portugal_app.py --verificar
       - name: Construir
@@ -54,8 +58,12 @@ jobs:
       - name: Arquitetura
         shell: bash
         run: |
-          python -c "import platform, onnxruntime; print('Python:', platform.machine(), '| onnxruntime:', onnxruntime.__version__)"
-          if [ "$RUNNER_OS" = macOS ]; then lipo -archs "dist/Leis de Portugal.app/Contents/MacOS/Leis de Portugal"; fi
+          python -c "import platform, onnxruntime, cryptography; print('Python:', platform.machine(), '| onnxruntime:', onnxruntime.__version__, '| cryptography:', cryptography.__version__)"
+      # Nenhuma biblioteca da .app pode exigir um macOS mais recente do que o 14 (Sonoma): o numpy
+      # e o onnxruntime já pedem o 14 e o 13.4. Uma compilada no runner pediria o macOS do runner.
+      - name: Confirmar o macOS mínimo
+        if: runner.os == 'macOS'
+        run: python app/macos_minimo.py "dist/Leis de Portugal.app" --maximo 14.0
       - name: Comprimir (macOS)
         if: runner.os == 'macOS'
         run: ditto -c -k --keepParent "dist/Leis de Portugal.app" "${{ matrix.ficheiro }}"
