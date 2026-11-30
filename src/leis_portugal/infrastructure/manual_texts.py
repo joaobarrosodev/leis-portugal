@@ -1,9 +1,12 @@
-"""Textos transcritos do PDF oficial para registos em que a fonte serve o texto de outro diploma.
+"""Textos transcritos do PDF oficial para registos em que a fonte serve o texto de outro diploma, ou nenhum.
 
 O DRE serve, nalguns registos, o texto do diploma vizinho: no 304721 (Decreto-Lei n.º 41561, de 1958) o
 `Texto` e o `TextoFormatado` são os do Decreto-Lei n.º 41560. A recolha copia o que vem. Para estes
 registos, o texto certo é transcrito do PDF oficial, conferido à vista, e fica em
 `reports/textos-manuais/`; a lista com a prova de cada um está em `reports/textos-manuais.jsonl`.
+
+O mesmo serve para os diplomas cuja página vem vazia no DRE (os Decretos do Presidente da República
+n.ºs 17, 19 e 20/2021): o registo vem só com os dados da lista do dia e o texto vem do PDF do diploma.
 
 `Acervo.write` e `Acervo.save` usam este texto em vez do que a recolha traz (ver `apply_manual_text`):
 uma nova recolha destes registos atualiza os metadados mas não volta a pôr o texto errado.
@@ -28,7 +31,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-from leis_portugal.domain.record import LegalRecord
+from leis_portugal.domain.record import SOURCE_GAP_PREFIX, LegalRecord
 from leis_portugal.errors import StorageError
 
 
@@ -100,11 +103,14 @@ def load_manual_texts(root: Path) -> dict[str, ManualText]:
 def apply_manual_text(record: LegalRecord, body: str, texts: dict[str, ManualText]) -> str:
     """O texto a gravar: o transcrito, se o registo estiver na lista; senão, o que veio.
 
-    Junta a nota de proveniência (uma só) e tira a relação `cites` para o diploma cujo texto a fonte serve."""
+    Junta a nota de proveniência (uma só) e tira a relação `cites` para o diploma cujo texto a fonte serve.
+    A nota «Fonte sem texto» sai: o registo passa a ter texto, e o motivo fica na nota de proveniência."""
     manual = texts.get(record.id)
     if manual is None:
         return body
-    record.notes = [note for note in record.notes if not note.startswith(MANUAL_NOTE_PREFIX)] + [manual.note()]
+    record.notes = [
+        note for note in record.notes if not note.startswith((MANUAL_NOTE_PREFIX, SOURCE_GAP_PREFIX))
+    ] + [manual.note()]
     if manual.texto_servido_pela_fonte:
         record.relationships = [
             relation for relation in record.relationships

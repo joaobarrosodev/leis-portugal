@@ -18,6 +18,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - `collect dre --ref CAMINHO --listed-on AAAA-MM-DD`: se a página do diploma vier vazia no DRE, grava o registo só com o que a lista do Diário da República desse dia dá dele (número, data, emissor e sumário). Não substitui um registo que já exista, e só se usa à mão, diploma a diploma.
 - Estes registos não têm texto. Levam a nota «Fonte sem texto: a página deste diploma vem vazia no DRE; o registo tem só os dados da lista do Diário da República do dia», `legal_status: unknown`, e `publication.pages` e `identifiers.eli` vazios.
 - **Atenção a quem reutiliza:** nestes registos, `publication.pdf_url` é o PDF do número completo do Diário da República, não só o do diploma, e `source.official_url` é a página desse número. O `derived_material.notes` di-lo.
+- Os três registos gravados assim (Decretos do Presidente da República n.ºs 17, 19 e 20/2021) têm o texto transcrito do PDF de cada decreto, conferido à vista, em `reports/textos-manuais/`. Um registo com texto transcrito deixa de ter a nota «Fonte sem texto»: o motivo fica na nota «Texto transcrito do PDF oficial».
 
 ## 2026-11-23
 

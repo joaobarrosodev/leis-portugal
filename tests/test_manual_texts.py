@@ -97,3 +97,27 @@ def test_um_texto_diferente_do_conferido_e_recusado(repo_root: Path):
     with pytest.raises(StorageError, match="faltam pdf_sha256"):
         load_manual_texts(repo_root)
     assert load_manual_texts(repo_root / "sem-lista") == {}
+
+
+def test_um_registo_sem_texto_na_fonte_fica_com_o_transcrito_e_sem_a_nota_de_falta(repo_root: Path):
+    """Os Decretos do Presidente da República n.ºs 17, 19 e 20/2021: página vazia no DRE, texto do PDF."""
+    _manual(repo_root, motivo="a página deste diploma vem vazia no DRE", texto_servido_pela_fonte=None)
+    record = _record()
+    record.note_source_gap("a página deste diploma vem vazia no DRE; o registo tem só os dados da lista", checked="2026-11-30")
+    record.notes.insert(0, "Outra nota, que fica.")
+    acervo = Acervo(repo_root)
+    path = acervo.save(record, "# Decreto-Lei n.º 41561\n\n> A página deste diploma vem vazia no DRE.\n").path
+    saved, body = acervo.read(path)
+    assert body.strip() == CERTO.strip()
+    assert len(saved.notes) == 2 and saved.notes[0] == "Outra nota, que fica."
+    assert saved.notes[1].startswith(f"{MANUAL_NOTE_PREFIX} (") and "a página deste diploma vem vazia no DRE." in saved.notes[1]
+    assert not any(note.startswith("Fonte sem texto:") for note in saved.notes)
+
+
+def test_a_lista_do_repositorio_esta_inteira():
+    """`reports/textos-manuais.jsonl` tal como está no repositório: entradas completas e textos com o sha256 conferido."""
+    root = Path(__file__).resolve().parents[1]
+    texts = load_manual_texts(root)
+    assert {"pt:dre:304721:por", "pt:dre:158052097:por", "pt:dre:158146136:por", "pt:dre:158146137:por"} <= set(texts)
+    assert all(text.body.startswith("# ") for text in texts.values())
+

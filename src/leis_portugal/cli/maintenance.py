@@ -20,7 +20,7 @@ def register(commands) -> None:
     commands.add_parser("validate", help="Validar o registo de fontes e todos os documentos em data/.").set_defaults(handler=validate)
     commands.add_parser(
         "textos-manuais",
-        help="Gravar nos registos os textos transcritos do PDF oficial (reports/textos-manuais.jsonl), onde a fonte serve o texto de outro diploma.",
+        help="Gravar nos registos os textos transcritos do PDF oficial (reports/textos-manuais.jsonl), onde a fonte serve o texto de outro diploma ou nenhum.",
     ).set_defaults(handler=manual_texts)
     commands.add_parser("reports", help="Gerar relatórios a partir dos registos existentes.").set_defaults(handler=reports)
     commands.add_parser("sources", help="Listar o estado registado das fontes.").set_defaults(handler=sources)
