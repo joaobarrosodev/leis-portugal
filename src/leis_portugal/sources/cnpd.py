@@ -169,6 +169,8 @@ def summary_of(item: Listed) -> str | None:
 
 
 WORD_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"  # documento Word antigo (.doc, OLE)
+# Códigos de campo do Word que o `textutil` deixa no texto (imagens e números de página).
+WORD_FIELD = re.compile(r"^[ \t]*(?:INCLUDEPICTURE|PAGE)\b.*$", re.M)
 NOT_FOUND = re.compile(rb"n\xc3\xa3o foi encontrado|not found", re.I)
 
 
@@ -184,7 +186,8 @@ def word_text(content: bytes) -> str | None:
             result = subprocess.run([tool, "-convert", "txt", "-stdout", handle.name], capture_output=True, timeout=120, check=True)
         except (subprocess.SubprocessError, OSError):
             return None
-    text = result.stdout.decode("utf-8", errors="replace").strip()
+    text = WORD_FIELD.sub("", result.stdout.decode("utf-8", errors="replace"))
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
     return text or None
 
 
