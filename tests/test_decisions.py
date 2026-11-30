@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -171,6 +172,13 @@ def test_cnpd_word_document_named_pdf_gets_its_text(monkeypatch):
     document = cnpd.to_document(_cnpd_item(), SourceContent(url="u", content=content, media_type="application/pdf", sha256="a" * 64))
     assert "O Centro Clínico notificou." in document.body
     assert "Texto extraído do documento Word (.doc) que a CNPD publica com o nome de PDF." in document.record.notes
+
+
+def test_cnpd_word_text_drops_word_field_codes(monkeypatch):
+    out = 'AUTORIZAÇÃO\n INCLUDEPICTURE  "cid:image001.png" \\* MERGEFORMATINET \nLuís (Presidente)\n\n\n\n\nPAGE  \n PAGE   \\* MERGEFORMAT 4\n'
+    monkeypatch.setattr(cnpd.shutil, "which", lambda _name: "/usr/bin/textutil")
+    monkeypatch.setattr(cnpd.subprocess, "run", lambda *a, **k: subprocess.CompletedProcess(a, 0, stdout=out.encode()))
+    assert cnpd.word_text(b"doc") == "AUTORIZAÇÃO\n\nLuís (Presidente)"
 
 
 def test_cnpd_partially_scanned_pdf_is_flagged_incomplete(monkeypatch):
