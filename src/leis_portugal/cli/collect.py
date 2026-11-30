@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | cnpd | tc"""
+"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc"""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
-from leis_portugal.services import eu_translation
+from leis_portugal.services import dre_ocr, eu_translation
 from leis_portugal.services.common import confirmed_gap, failures_to_treat, within_access_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, TcIngestion, ids_without_text
@@ -105,6 +105,19 @@ def register(commands) -> None:
     consolidated.add_argument("--limit", type=int, default=None, help="Recolher no máximo N diplomas.")
     consolidated.add_argument("--workers", type=int, default=2, help="Sessões DRE em paralelo (por omissão: 2).")
     consolidated.set_defaults(handler=collect_consolidated)
+
+    ocr_parser = sources.add_parser(
+        "dre-ocr", help="Texto por OCR dos diplomas que o DRE só tem em PDF (digitalizações; macOS, fora de um sandbox)."
+    )
+    ocr_parser.add_argument(
+        "--status", action="append", default=None,
+        help="Só os registos com este estado de vigência (repetível; p. ex. in_force); por omissão, todos.",
+    )
+    ocr_parser.add_argument("--paths", type=str, default=None, help="Ficheiro com os caminhos dos registos a tratar (um por linha).")
+    ocr_parser.add_argument("--limit", type=int, default=None, help="Tratar no máximo N registos.")
+    ocr_parser.add_argument("--workers", type=int, default=4, help="Descargas e OCR em paralelo (por omissão: 4).")
+    ocr_parser.add_argument("--retry-rejected", action="store_true", help=f"Tentar de novo os registos de {dre_ocr.REJECTED_FILE}.")
+    ocr_parser.set_defaults(handler=collect_dre_ocr)
 
     cnpd_parser = sources.add_parser("cnpd", help="Recolher decisões da CNPD (pareceres, deliberações, diretrizes, registos, autorizações...).")
     cnpd_parser.add_argument(
@@ -388,6 +401,29 @@ def collect_consolidated(args) -> int:
         f"inalterados: {summary.unchanged}; falhas: {len(summary.failures)}"
     )
     return 1 if summary.failures and not (summary.written or summary.created or summary.unchanged) else 0
+
+
+def collect_dre_ocr(args) -> int:
+    import os
+    from pathlib import Path
+
+    tool = os.environ.get("LEIS_PORTUGAL_PDFTEXT")
+    if not tool or not os.access(tool, os.X_OK):
+        print("Erro: falta o utilitário de OCR (compilar scripts/pdftext.swift e indicar o caminho em LEIS_PORTUGAL_PDFTEXT).", file=sys.stderr)
+        return 2
+    repository = acervo(args)
+    if args.paths:
+        paths = [repository.root / line.strip() for line in Path(args.paths).read_text(encoding="utf-8").splitlines() if line.strip()]
+    else:
+        paths = dre_ocr.candidates(repository, statuses=set(args.status) if args.status else None)
+    if args.limit is not None:
+        paths = paths[: args.limit]
+    summary = dre_ocr.run(repository, paths, tool=tool, workers=args.workers, retry_rejected=args.retry_rejected, progress=progress)
+    print(
+        f"Só com PDF: {summary.candidates}; com texto por OCR: {summary.written}; rejeitados: {len(summary.rejected)} "
+        f"({dre_ocr.REJECTED_FILE}); falhas: {len(summary.failures)}"
+    )
+    return 1 if summary.failures and not summary.written else 0
 
 
 def collect_eurlex_consolidated(args) -> int:
