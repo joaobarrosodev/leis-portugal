@@ -85,7 +85,8 @@ O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.ym
 
 1. Subir a versão em `app/leis-portugal.spec` (`CFBundleShortVersionString`) e no site (`pages/index.html`, no cabeçalho e no rodapé).
 2. Pôr a etiqueta e enviá-la: `git tag -a app-v0.1.1 -m "…" && git push origin app-v0.1.1`.
-3. O workflow constrói as duas versões e publica a Release; o site descarrega sempre a última (`releases/latest/download/…`).
+3. O workflow constrói as duas versões e publica a Release, marcada como «última»; o site descarrega sempre a última (`releases/latest/download/…`).
+   - A Release dos dados (`exportacao.yml`) cria-se com `--latest=false`. Se outra Release ficar como «última», os botões do site dão 404, como aconteceu de 27/11 a 30/11/2026. Repõe-se com `gh release edit app-vX.Y.Z --latest`.
 4. Confirmar os tamanhos dos `.zip` e, se mudaram, acertá-los na caixa de descarga do site.
 
 Não se repõe uma etiqueta já publicada: o GitHub passa a Release a rascunho. O workflow volta a publicá-la (`gh release edit --draft=false`), mas é melhor usar sempre uma etiqueta nova.
