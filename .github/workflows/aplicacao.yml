@@ -1,8 +1,8 @@
 name: Aplicação (Mac e Windows)
 
-# Constrói a aplicação Leis de Portugal com o PyInstaller (app/leis-portugal.spec) em macOS e
-# Windows. Com uma etiqueta app-v* (por exemplo app-v0.1.0), põe os ficheiros numa Release do
-# GitHub, que é de onde o site os descarrega. Sem etiqueta (à mão), deixa-os só como artefactos.
+# Constrói a aplicação Leis de Portugal com o PyInstaller (app/leis-portugal.spec) em macOS (chip
+# Apple e Intel) e Windows. Com uma etiqueta app-v* (por exemplo app-v0.1.0), põe os ficheiros
+# numa Release do GitHub, que é de onde o site os descarrega. Sem etiqueta (à mão), deixa-os só como artefactos.
 # A aplicação não é assinada: o macOS e o Windows avisam da primeira vez (ver COMO-USAR.md).
 on:
   push:
@@ -20,6 +20,12 @@ jobs:
         include:
           - os: macos-latest
             ficheiro: Leis-de-Portugal-mac.zip
+          # Macs com Intel: o PyInstaller constrói para a arquitetura do Python que corre, por isso
+          # precisa de um runner Intel. Etiqueta da documentação do GitHub (runners padrão para
+          # repositórios públicos, 30/11/2026). Em Intel, o pip fica com o onnxruntime 1.23.2, a
+          # última versão com wheel para macOS x86_64.
+          - os: macos-26-intel
+            ficheiro: Leis-de-Portugal-mac-intel.zip
           - os: windows-latest
             ficheiro: Leis-de-Portugal-windows.zip
     runs-on: ${{ matrix.os }}
@@ -45,6 +51,11 @@ jobs:
         run: python app/leis_portugal_app.py --verificar
       - name: Construir
         run: pyinstaller app/leis-portugal.spec --noconfirm
+      - name: Arquitetura
+        shell: bash
+        run: |
+          python -c "import platform, onnxruntime; print('Python:', platform.machine(), '| onnxruntime:', onnxruntime.__version__)"
+          if [ "$RUNNER_OS" = macOS ]; then lipo -archs "dist/Leis de Portugal.app/Contents/MacOS/Leis de Portugal"; fi
       - name: Comprimir (macOS)
         if: runner.os == 'macOS'
         run: ditto -c -k --keepParent "dist/Leis de Portugal.app" "${{ matrix.ficheiro }}"
