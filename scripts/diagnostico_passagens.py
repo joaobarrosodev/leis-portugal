@@ -119,7 +119,7 @@ def simular(pesquisa: Pesquisa, sim: Sim, perguntas_artigo: dict, x: dict, lista
         _, documento, chave, parte, epigrafe, texto, notas, ate, titulo, sumario = linhas[i]
         cabecalho = termos_mod.termos(f"{titulo} {(sumario or '')[:300]} {parte or ''} {epigrafe or ''}")
         das_perguntas = termos_mod.termos(perguntas_artigo.get((documento, chave), "")) if ate is None else []
-        prior = pesquisa._prior(documento, parte or "", revogado(texto[:40], notas or ""), pergunta=x["pergunta"]) if com_prior else 1.0
+        prior = pesquisa._prior(documento, parte or "", revogado(texto or "", notas or ""), pergunta=x["pergunta"]) if com_prior else 1.0
         melhor = 0.0
         for passagem in passagens(texto or ""):
             nota = sim.pontuar(uteis, cabecalho, termos_mod.termos(passagem) + das_perguntas) * prior

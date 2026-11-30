@@ -182,6 +182,9 @@ def _ler(texto: str) -> tuple[list[Artigo], list[tuple[str, str]], int]:
     a_espera: str | None = None
     aprovado: str | None = None  # o nome de um `## CÓDIGO …` à espera de ver se a numeração recomeça
     soltos = 0
+    # As notas do DRE logo a seguir a um título de divisão («#### Secção VII …») são desse título e não do artigo
+    # anterior: até 30/11/2026 o 1063.º do Código Civil levava as notas «Revogado»/«Alterado» da Secção VII.
+    notas_do_titulo = False
 
     def fechar() -> None:
         if atual is not None:
@@ -210,9 +213,11 @@ def _ler(texto: str) -> tuple[list[Artigo], list[tuple[str, str]], int]:
             aprovado = diploma.group(1).strip()
             continue
         if linha.startswith("#") and not linha.startswith("######"):
+            notas_do_titulo = True
             continue
         cabecalho = _cabecalho(linha)
         if cabecalho:
+            notas_do_titulo = False
             fechar()
             if a_espera is not None:
                 parte, a_espera = a_espera, None
@@ -234,8 +239,11 @@ def _ler(texto: str) -> tuple[list[Artigo], list[tuple[str, str]], int]:
             sem_artigo.append(linha)
             continue
         if _NOTA.match(linha):
-            atual.notas.append(linha[2:].strip())
+            if not notas_do_titulo:
+                atual.notas.append(linha[2:].strip())
             continue
+        if linha.strip():
+            notas_do_titulo = False
         linhas.append(_LIGACAO.sub(r"\1", linha))
     fechar()
     fechar_parte()
