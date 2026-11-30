@@ -27,8 +27,8 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: a página deste diploma vem vazia no DRE; o registo tem só os dados da lista do Diário da República do
-  dia (número, data, emissor e sumário) (verificado em 2026-11-30).'
+- 'Texto transcrito do PDF oficial (https://files.diariodarepublica.pt/1s/2021/02/03600/0000300003.pdf, p. 3), conferido em
+  2026-11-30: a página deste diploma vem vazia no DRE, que só o dá na lista do dia. Lista e prova em reports/textos-manuais.jsonl.'
 language: por
 version:
   kind: original
@@ -88,4 +88,20 @@ validation:
 
 # Decreto do Presidente da República n.º 17/2021
 
-> A página deste diploma vem vazia no DRE; este registo tem só os dados da lista do dia (Diário da República n.º 36/2021, de 22 de fevereiro de 2021). [Ver o PDF desse número do Diário da República](https://files.diariodarepublica.pt/gratuitos/1s/2021/02/03600.pdf)
+de 22 de fevereiro
+
+O Presidente da República decreta, nos termos do artigo 135.º, alínea a), da Constituição, o seguinte:
+
+É exonerada, sob proposta do Governo, a ministra plenipotenciária de 1.ª classe Maria Amélia Maio de Paiva do cargo de Embaixadora de Portugal em Maputo, com efeitos a partir de 8 de março de 2021.
+
+Assinado em 8 de fevereiro de 2021.
+
+Publique-se.
+
+O Presidente da República, Marcelo Rebelo de Sousa.
+
+Referendado em 15 de fevereiro de 2021.
+
+O Primeiro-Ministro, António Luís Santos da Costa. - O Ministro de Estado e dos Negócios Estrangeiros, Augusto Ernesto Santos Silva.
+
+113992405
