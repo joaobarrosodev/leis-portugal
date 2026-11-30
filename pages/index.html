@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://joaobarrosodev.github.io/leis-portugal/social-preview.png">
 <meta name="color-scheme" content="light dark">
 <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
-<link rel="icon" href="icone.png">
+<link rel="icon" href="icone-pequeno.png">
 <link rel="preload" href="fontes/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 <!-- Dados estruturados para os motores de pesquisa. Sem o número da versão, para não haver mais um sítio a atualizar. -->
@@ -75,7 +75,7 @@
     </div>
     <div class="titulo-gazeta">
       <h1>Leis de <em>Portugal</em></h1>
-      <img src="icone.png" alt="">
+      <img src="icone-pequeno.png" alt="" width="144" height="144">
     </div>
     <div class="edicao mono maiusculas">
       <span>Edição aberta · Série única</span>
@@ -178,10 +178,10 @@
         <li>Os valores foram medidos <strong>só com o Claude Opus 5.5</strong>, com quatro juízes de inteligência artificial às cegas e sem revisão de jurista. Ainda não foram medidos com perguntas de advogados.</li>
       </ol>
       <div class="anexo">
-        <p class="anexo-titulo mono">Quanto acerta, por tipo de pergunta</p>
-        <div class="rolar">
-          <table>
-            <thead><tr><th>Perguntas</th><th>Certas, quando responde</th><th>No pior caso</th><th>Responde a</th></tr></thead>
+        <p class="anexo-titulo mono" id="titulo-quanto-acerta">Quanto acerta, por tipo de pergunta</p>
+        <div class="rolar" tabindex="0" role="region" aria-labelledby="titulo-quanto-acerta">
+          <table aria-labelledby="titulo-quanto-acerta">
+            <thead><tr><th scope="col">Perguntas</th><th scope="col">Certas, quando responde</th><th scope="col">No pior caso</th><th scope="col">Responde a</th></tr></thead>
             <tbody>
               <tr><td>Portugal, bem escritas (530)</td><td>95%</td><td>93%</td><td>83%</td></tr>
               <tr><td>Portugal, como fala uma pessoa comum (281)</td><td>95%</td><td>92%</td><td>89%</td></tr>
@@ -260,7 +260,7 @@
 
   <footer class="rodape mono">
     <span>Leis de Portugal · Versão 0.1.2</span>
-    <nav>
+    <nav aria-label="Rodapé">
       <a href="dados/">Dados abertos</a>
       <a href="mcp/">Servidor MCP</a>
       <a href="https://github.com/joaobarrosodev/leis-portugal">GitHub</a>

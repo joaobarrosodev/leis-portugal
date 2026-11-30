@@ -34,7 +34,7 @@ from rag import ambito as ambito_mod
 from rag import referencias as refs_mod
 from rag import texto as termos_mod
 from rag import vigencia as vigencia_mod
-from rag.fontes import PASTA_INDICE, revogacao_por_produzir_efeitos, revogado
+from rag.fontes import PASTA_INDICE, revogacao_por_produzir_efeitos, revogado, revogado_por_prova
 
 
 PESOS_BM25 = (2.0, 1.0)  # cabeçalho (diploma, sumário, anexo, epígrafe), texto
@@ -397,14 +397,23 @@ class Pesquisa:
             desconto += RERANKER_ANTIGO
         return desconto
 
+    def _artigo_revogado(self, r: Resultado, data: str | None) -> bool:
+        """Revogado pelo texto ou pelas notas (`revogado`), ou pela lista de `revogados_por_prova` (só a redação atual)."""
+        return revogado(r.texto, r.notas, data) or (not r.ate and revogado_por_prova(r.documento, r.chave, data) is not None)
+
     def _info(self, ids: list[int], data: str | None = None) -> dict[int, tuple[str | None, str | None, str, str, bool]]:
         """(desde, ate, documento, parte, artigo revogado na data) de cada pedaço."""
         resultado = {}
         for n in range(0, len(ids), 900):
             lote = ids[n : n + 900]
-            sql = f"SELECT id, desde, ate, documento, parte, substr(texto, 1, 40), notas FROM pedacos WHERE id IN ({','.join('?' * len(lote))})"
-            for i, desde, ate, documento, parte, inicio, notas in self.con.execute(sql, lote):
-                resultado[i] = (desde, ate, documento, parte, revogado(inicio, notas or "", data))
+            # O texto inteiro só nos curtos: um artigo revogado número a número cabe nos 3000 caracteres.
+            sql = (f"SELECT id, desde, ate, documento, parte, chave, CASE WHEN length(texto) <= 3000 THEN texto ELSE substr(texto, 1, 40) END, "
+                   f"length(texto) <= 3000, notas FROM pedacos WHERE id IN ({','.join('?' * len(lote))})")
+            for i, desde, ate, documento, parte, chave, inicio, inteiro, notas in self.con.execute(sql, lote):
+                artigo_revogado = revogado(inicio or "", notas or "", data, texto_inteiro=bool(inteiro))
+                if not artigo_revogado and not ate:
+                    artigo_revogado = revogado_por_prova(documento, chave or "", data) is not None
+                resultado[i] = (desde, ate, documento, parte, artigo_revogado)
         return resultado
 
     # ------------------------------------------------------------------ pesquisa
@@ -511,12 +520,12 @@ class Pesquisa:
             resultados.sort(
                 key=lambda r: (
                     -min(r.nivel, 2),
-                    revogado(r.texto, r.notas, data),
+                    self._artigo_revogado(r, data),
                     -((r.reranker if r.reranker is not None else -1e9) - self._desconto_reranker(r, pergunta)),
                 )
             )
         else:
-            resultados.sort(key=lambda r: (-r.nivel, revogado(r.texto, r.notas, data), -r.pontuacao))
+            resultados.sort(key=lambda r: (-r.nivel, self._artigo_revogado(r, data), -r.pontuacao))
 
         unicos: list[Resultado] = []
         vistos: set[tuple[str, str]] = set()
@@ -678,6 +687,10 @@ class Pesquisa:
         if revogado(r.texto, r.notas, data):
             nota = next((n for n in r.notas.splitlines() if n.strip().lower().startswith("revogad")), "")
             r.avisos.append(f"Artigo revogado ({_sem_ligacoes(nota)})." if nota else "Artigo revogado.")
+        elif not r.ate and (prova := revogado_por_prova(r.documento, r.chave, data)):
+            # A nota mais recente do DRE é uma «Alterado» que não repôs o artigo (só mudou a sistemática).
+            r.avisos.append(f"Artigo revogado (revogado pelo/a {prova['revogado_por']}; a nota posterior do DRE "
+                            "não o repõe, segundo a leitura do leis-portugal).")
         elif por_produzir := revogacao_por_produzir_efeitos(r.notas or "", data):
             # A revogação já foi publicada mas ainda não produz efeitos: o artigo está em vigor, com data para acabar.
             r.avisos.append(f"Em vigor até à véspera de {por_produzir[0]}, data em que a revogação produz efeitos ({_sem_ligacoes(por_produzir[1])}).")

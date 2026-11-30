@@ -21,9 +21,11 @@ Cada linha do JSONL:
 - `conferido_em`: data (AAAA-MM-DD) em que o texto foi conferido com o PDF;
 - `corpo`: caminho do texto, relativo à raiz (`reports/textos-manuais/…md`), com o título `# …`;
 - `corpo_sha256`: sha256 do texto, para se notar qualquer mudança ao ficheiro;
-- `metadados` (opcional): metadados que a fonte não dá e o PDF dá, conferidos com o texto. Só os campos de
-  `METADATA_FIELDS`, com o nome que têm no registo: `official_date` (a data de assinatura), `publication.pages`,
-  `publication.pdf_url`, `derived_material.notes` e `validation.warnings`. Substituem os do registo a cada escrita.
+- `metadados` (opcional): metadados que a fonte não dá na recolha e que foram conferidos à mão, no PDF ou na
+  própria fonte. Só os campos de `METADATA_FIELDS`, com o nome que têm no registo: `official_date` (a data de
+  assinatura), `publication.pages`, `publication.pdf_url`, `identifiers.eli`, `source.metadata_url`,
+  `derived_material.notes` e `validation.warnings`. Substituem os do registo a cada escrita. A vigência
+  (`legal_status`) não entra: não se preenche à mão.
 """
 
 from __future__ import annotations
@@ -48,6 +50,8 @@ METADATA_FIELDS: dict[str, type] = {
     "official_date": str,
     "publication.pages": str,
     "publication.pdf_url": str,
+    "identifiers.eli": str,
+    "source.metadata_url": str,
     "derived_material.notes": str,
     "validation.warnings": list,
 }

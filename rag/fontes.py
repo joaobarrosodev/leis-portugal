@@ -6,6 +6,7 @@ parser da fase 3 estiver pronto, troca-se só esta função.
 
 from __future__ import annotations
 
+import functools
 import importlib.util
 import json
 import os
@@ -78,7 +79,32 @@ def acertar_fontes(perguntas: list[dict], raiz: Path = RAIZ) -> list[dict]:
     return perguntas
 
 
-_REVOGADO = re.compile(r"^\(?\s*revogad[oa]", re.I)
+# «(Revogado.)», «[Revogado].», «[Revogado.]» (o DRE usa as três formas), e as notas «Revogado pelo/a …».
+# Não conta um texto que começa por «> Revogado pelo/a …»: é a nota de outra unidade no início de um pedaço de
+# texto corrido (26 pedaços no índice de 27/11/2026), não a marca do artigo.
+_REVOGADO = re.compile(r"^[\s(\[*_—–-]*revogad[oa]", re.I)
+# Um número, alínea ou parágrafo que é só a marca: «2 - (Revogado.)», «b) (Revogada.)», «§ 1.º (Revogado.)», «3 - Revogado;».
+_PARAGRAFO_REVOGADO = re.compile(
+    r"^(?:§\s*\d+(?:\.?\s*º)?\.?|\d+(?:\.\d+)*(?:\.?\s*º)?\s*[-–.)]?|(?:[a-z]{1,2}|[ivxlcdm]+)\s*[).])?\s*\W*revogad[oa]s?\W*$", re.I)
+# As notas da consolidação do projeto acabam em «, publicado em AAAA-MM-DD.» (`consolidacao/aplicar.py`,
+# `consolidacao/revogacoes.py`); as do DRE dizem «… Série I de AAAA-MM-DD», nunca «publicado em».
+_NOTA_DO_PROJETO = re.compile(r", publicado em \d{4}-\d{2}-\d{2}")
+# Um artigo revogado número a número é curto; num texto maior não se procura (e não se lê o texto todo).
+_MAXIMO_TODOS_OS_NUMEROS = 3000
+
+
+def texto_revogado(texto: str, inteiro: bool = True) -> bool:
+    """O texto do artigo diz que ele está revogado: começa pela marca, ou todos os números, alíneas ou
+    parágrafos são só a marca («1 - (Revogado.)» e «2 - (Revogado.)»).
+
+    `inteiro=False` quando `texto` é só o começo do artigo (um `substr` no SQL): aí só conta a marca no
+    início, porque um corte certo no fim de um número revogado faria parecer revogado o que vem a seguir."""
+    texto = texto.strip()
+    if _REVOGADO.match(texto):
+        return True
+    if not inteiro or not texto or len(texto) > _MAXIMO_TODOS_OS_NUMEROS:
+        return False
+    return all(_PARAGRAFO_REVOGADO.match(p.strip()) for p in texto.splitlines() if p.strip())
 
 
 _PUBLICADO_EM = re.compile(r"Série [^,\]]*?de (\d{4}-\d{2}-\d{2})")
@@ -110,8 +136,8 @@ def revogacao_por_produzir_efeitos(notas: str, data: str) -> tuple[str, str] | N
     return min(futuras) if futuras else None
 
 
-def revogado(texto: str, notas: str, data: str | None = None) -> bool:
-    """O artigo está revogado: o texto é "(Revogado.)" ou uma nota diz "Revogado pelo/a …".
+def revogado(texto: str, notas: str, data: str | None = None, *, texto_inteiro: bool = True) -> bool:
+    """O artigo está revogado: o texto é "(Revogado.)" (`texto_revogado`) ou uma nota diz "Revogado pelo/a …".
 
     Nos consolidados do DRE, um artigo revogado fica muitas vezes com o texto antigo e só ganha a
     nota (p. ex. os do Código do Trabalho de 2003, revogados pela Lei n.º 7/2009). Conta a nota de
@@ -120,10 +146,15 @@ def revogado(texto: str, notas: str, data: str | None = None) -> bool:
 
     Com `data` (a da pergunta), uma revogação só conta a partir do dia em que produz efeitos
     (`efeitos_da_revogacao`): a Lei n.º 13/2003 foi revogada em agosto de 2026 com efeitos a 31 de dezembro.
-    Sem `data`, conta qualquer nota de revogação, como antes."""
-    if _REVOGADO.match(texto.strip()):
+    Sem `data`, conta qualquer nota de revogação, como antes.
+
+    Nos consolidados do projeto, a nota não chega: a consolidação põe «(Revogado.)» no texto do artigo
+    revogado, e deixa a mesma nota «Revogado pelo/a …, publicado em …» quando só revoga um número ou uma
+    alínea. Aí decide o texto. `texto_inteiro=False` quando `texto` é só o começo do artigo."""
+    if texto_revogado(texto, texto_inteiro):
         return True
     linhas = [n.strip() for n in notas.splitlines() if n.strip()]
+    linhas = [n for n in linhas if not (_REVOGADO.match(n) and _NOTA_DO_PROJETO.search(n))]
     if data is not None:
         linhas = [n for n in linhas if not (_REVOGADO.match(n) and (efeitos_da_revogacao(n) or "") > data)]
     revogacoes = [n for n in linhas if _REVOGADO.match(n)]
@@ -141,6 +172,33 @@ def revogado(texto: str, notas: str, data: str | None = None) -> bool:
         return True  # sem data não se sabe a ordem: fica revogado, como antes
     ultima_revogacao = max(datas_revogacao)
     return not any((d := data(n)) and d > ultima_revogacao for n in linhas if not _REVOGADO.match(n))
+
+
+REVOGADOS_POR_PROVA = "revogados-por-prova.jsonl"
+
+
+@functools.lru_cache(maxsize=1)
+def revogados_por_prova() -> dict[tuple[str, str], dict[str, Any]]:
+    """Artigos revogados que as notas do DRE dão como em vigor, com prova lida às cegas por dois leitores.
+
+    O DRE põe uma nota «Alterado pelo/a …» no artigo quando o diploma posterior só muda a sistemática à volta
+    dele (a secção, o título), e `revogado` lê essa nota como reposição (Código Penal, arts. 236.º, 241.º e 242.º;
+    `reports/revogacoes-por-ler-no-indice.md`). Uma linha por artigo: `documento`, `chave` (a do índice),
+    `revogado_por`, `efeitos` (AAAA-MM-DD ou null) e `prova`. Lê-se da pasta do índice ou, se lá não estiver,
+    de `consolidacao/auditoria/` (como `rag.vigencia`)."""
+    for candidato in (PASTA_INDICE / REVOGADOS_POR_PROVA, RAIZ / "consolidacao" / "auditoria" / REVOGADOS_POR_PROVA):
+        if candidato.exists():
+            linhas = (json.loads(linha) for linha in candidato.read_text(encoding="utf-8").splitlines() if linha.strip())
+            return {(r["documento"], r["chave"]): r for r in linhas}
+    return {}
+
+
+def revogado_por_prova(documento: str, chave: str, data: str | None = None) -> dict[str, Any] | None:
+    """A linha de `revogados_por_prova` deste artigo, se a revogação já produz efeitos em `data`."""
+    linha = revogados_por_prova().get((documento, chave))
+    if linha is None or (data is not None and (linha.get("efeitos") or "") > data):
+        return None
+    return linha
 
 
 def export_sqlite() -> Path:

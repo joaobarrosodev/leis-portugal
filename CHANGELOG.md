@@ -12,6 +12,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - As falhas de acesso (`motivo: erro_de_acesso`) do TC e da CNPD levam o campo novo `desde` (AAAA-MM-DD): o primeiro dia seguido em que a fonte não respondeu.
 - `collect tc --access-grace DIAS`: uma falha de acesso só dá código de saída 1 quando dura há DIAS dias seguidos ou mais. A atualização diária usa 7.
 - A linha final destes comandos diz quantas falhas não são coisa a tratar: «falhas: 4 (lacunas da fonte já conferidas: 4)».
+- `collect dre --missing`: quando o mesmo identificador do DRE vem nos sitemaps com mais de uma chave e a primeira devolve o registo vazio, tenta as outras, pela ordem dos sitemaps (antes, só tentava a primeira). A falha, se nenhuma servir, continua com o primeiro caminho, e a nota mantém-se. A linha «A recolher» diz quantos têm outra chave.
 - `collect dre --ref` de um diploma de que o DRE não tem texto nem PDF grava o registo só com os metadados, como `--missing` e a recolha por datas (antes, dava erro e não gravava nada).
 
 ### Diplomas com a página vazia no DRE: registo só com os dados da lista do dia (novo)
@@ -19,7 +20,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - Estes registos não têm texto. Levam a nota «Fonte sem texto: a página deste diploma vem vazia no DRE; o registo tem só os dados da lista do Diário da República do dia», `legal_status: unknown`, e `publication.pages` e `identifiers.eli` vazios.
 - **Atenção a quem reutiliza:** nestes registos, `publication.pdf_url` é o PDF do número completo do Diário da República, não só o do diploma, e `source.official_url` é a página desse número. O `derived_material.notes` di-lo. Deixa de ser assim quando o registo ganha os metadados do PDF do diploma (ponto seguinte).
 - Os três registos gravados assim (Decretos do Presidente da República n.ºs 17, 19 e 20/2021) têm o texto transcrito do PDF de cada decreto, conferido à vista, em `reports/textos-manuais/`. Um registo com texto transcrito deixa de ter a nota «Fonte sem texto»: o motivo fica na nota «Texto transcrito do PDF oficial».
-- `reports/textos-manuais.jsonl`: campo novo e opcional `metadados`, para o que o PDF dá e a fonte não. Só aceita `official_date`, `publication.pages`, `publication.pdf_url`, `derived_material.notes` e `validation.warnings`, que substituem os do registo a cada escrita. Os três decretos acima ficam com a data de assinatura, a página e o PDF do próprio decreto.
+- `reports/textos-manuais.jsonl`: campo novo e opcional `metadados`, para o que o PDF dá e a fonte não. Só aceita `official_date`, `publication.pages`, `publication.pdf_url`, `identifiers.eli`, `source.metadata_url`, `derived_material.notes` e `validation.warnings`, que substituem os do registo a cada escrita. Os três decretos acima ficam com a data de assinatura, a página e o PDF do próprio decreto, e com o ELI, que o DRE resolve para a página de cada um.
 
 ## 2026-11-23
 

@@ -118,6 +118,8 @@ def test_os_metadados_que_o_pdf_da_substituem_os_do_registo(repo_root: Path):
     pdf = "https://files.diariodarepublica.pt/1s/1958/03/05500/01530154.pdf"
     _manual(repo_root, metadados={
         "official_date": "1958-03-17", "publication.pages": "153 - 154", "publication.pdf_url": pdf,
+        "identifiers.eli": "https://data.dre.pt/eli/dec-lei/41561/1958/03/17/p/dre/pt/html",
+        "source.metadata_url": "https://data.dre.pt/eli/dec-lei/41561/1958/03/17/p/dre/pt/html",
         "derived_material.notes": "Metadados da lista do dia; texto do PDF.", "validation.warnings": ["Página vazia no DRE."],
     })
     acervo = Acervo(repo_root)
@@ -133,6 +135,7 @@ def test_os_metadados_que_o_pdf_da_substituem_os_do_registo(repo_root: Path):
     assert (saved.official_date, saved.publication.pages, saved.publication.pdf_url) == ("1958-03-17", "153 - 154", pdf)
     assert saved.derived_material.notes == "Metadados da lista do dia; texto do PDF."
     assert saved.validation.warnings == ["Página vazia no DRE."]
+    assert saved.identifiers.eli == saved.source.metadata_url == "https://data.dre.pt/eli/dec-lei/41561/1958/03/17/p/dre/pt/html"
     # Uma nova recolha, sem estes metadados na fonte, não os tira.
     assert acervo.save(listed(), ERRADO).action == "unchanged"
 
@@ -165,6 +168,9 @@ def test_a_lista_do_repositorio_esta_inteira():
         text = texts[record_id]
         assert text.metadados["publication.pdf_url"] == text.pdf_url
         assert text.metadados["publication.pages"] == f"{text.paginas} - {text.paginas}"
+        number = text.corpo.rsplit("-", 2)[1]
+        eli = f"https://data.dre.pt/eli/decpresrep/{number}/2021/02/{22 if number == '17' else 23}/p/dre/pt/html"
+        assert text.metadados["identifiers.eli"] == text.metadados["source.metadata_url"] == eli
         day = int(text.metadados["official_date"][8:])
         assert f"Assinado em {day} de fevereiro de 2021." in text.body
 
