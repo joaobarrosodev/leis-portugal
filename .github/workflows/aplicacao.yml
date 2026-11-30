@@ -32,6 +32,7 @@ jobs:
             restricoes: '"cryptography<49"'
           - os: windows-latest
             ficheiro: Leis-de-Portugal-windows.zip
+    name: construir (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
