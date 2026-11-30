@@ -64,7 +64,7 @@ Para o RAG fora do MCP, use o id de cada diploma como identificador e o `legal_s
 | Versões | ~10 mil diplomas e atos com o histórico de versões (`.versoes.json`) e consulta do texto numa data (`version-at`) |
 | Texto em vigor consolidado pelo leis-portugal | mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida: alterações aplicadas por regras ou por um LLM e verificadas às cegas por outro modelo; marcados como **sem valor oficial** (ver [`consolidacao/`](consolidacao/README.md)) |
 | Relações | ~1,42 milhões de relações registadas (alterações, revogações, retificações, citações, transposições), segundo a contagem em [`reports/COBERTURA.md`](reports/COBERTURA.md) |
-| Decisões (fora da legislação) | 122.223 decisões da CNPD, todas as do histórico de 1994 a 2026 (114.331 autorizações anteriores ao RGPD), 99,7 % com texto (36.197 delas por OCR das digitalizações; 311 continuam sem texto); 29.392 acórdãos do Tribunal Constitucional, todos os de 1983 a 2026 que têm texto no site, e 5.320 decisões sumárias de 1998 a 2026; 8.966 normas julgadas tiradas da decisão dos de 1983 a 2026, com 371 declarações de inconstitucionalidade com força obrigatória geral, ligadas ao diploma (precisão medida às cegas: 90 % em 2016–2026, 78 % antes de 2016) |
+| Decisões (fora da legislação) | 122.226 decisões da CNPD, todas as do histórico de 1994 a 2026 (114.331 autorizações anteriores ao RGPD), 99,7 % com texto (36.197 delas por OCR das digitalizações); das 310 sem texto, 308 não têm documento na própria CNPD (a ligação oficial devolve «não foi encontrado»); 29.392 acórdãos do Tribunal Constitucional, todos os de 1983 a 2026 que têm texto no site, e 5.320 decisões sumárias de 1998 a 2026; 8.966 normas julgadas tiradas da decisão dos de 1983 a 2026, com 371 declarações de inconstitucionalidade com força obrigatória geral, ligadas ao diploma (precisão medida às cegas: 90 % em 2016–2026, 78 % antes de 2016) |
 | Total | Mais de 618 mil documentos, entre legislação e decisões, ligados por ~1,42 milhões de relações |
 | Fontes operacionais | Diário da República Eletrónico (DRE), EUR-Lex/CELLAR, CNPD e Tribunal Constitucional |
 | Atualização | Diária, por GitHub Actions |
@@ -555,18 +555,18 @@ Cada tradução está marcada no próprio registo: `version.kind: translation`, 
 
 Os 4 atos cujo número oficial coincide com o de outro já gravado (decisões do BCE a que o CELLAR dá o ano do CELEX com o número do JO, por exemplo) ficam num caminho com o CELEX no nome, por exemplo `decisions/2014/decisao-ue-2014-541-32014d0034.md`. Contando os que já não estão em vigor, o repositório tem cerca de 55 mil atos da UE.
 
-**Decisões fora da legislação** (13/11/2026; coleções separadas em `data/entidades/` e `data/jurisprudencia/`, que não entram nos números acima):
+**Decisões fora da legislação** (CNPD conferida a 30/11/2026; coleções separadas em `data/entidades/` e `data/jurisprudencia/`, que não entram nos números acima):
 
 | CNPD, por tipo | No site | No repositório | Com texto |
 |---|--:|--:|--:|
-| Pareceres | 1.798 | 1.798 | 1.793 (99,7 %) |
+| Pareceres | 1.801 | 1.801 | 1.796 (99,7 %) |
 | Deliberações | 883 | 883 | 882 (99,9 %) |
 | Registos (anteriores ao RGPD) | 5.202 | 5.202 | 5.195 (99,9 %) |
 | Diretrizes e regulamentos | 9 | 9 | 9 |
-| Autorizações (anteriores ao RGPD) | 114.331 | 114.331 | 114.033 (99,7 %) |
-| **Total** | **122.223** | **122.223** | **121.912 (99,7 %)** |
+| Autorizações (anteriores ao RGPD) | 114.331 | 114.331 | 114.034 (99,7 %) |
+| **Total** | **122.226** | **122.226** | **121.916 (99,7 %)** |
 
-O texto de 36.197 decisões digitalizadas foi obtido por OCR do macOS (Vision) em 15/11/2026, com a nota «Texto obtido por OCR … pode ter erros de reconhecimento» em cada registo; numa amostra lida à mão o texto sai certo, com os cabeçalhos das páginas pelo meio. As 311 que continuam sem texto são PDF que o OCR não leu (páginas em branco ou ilegíveis).
+O texto de 36.197 decisões digitalizadas foi obtido por OCR do macOS (Vision) em 15/11/2026, com a nota «Texto obtido por OCR … pode ter erros de reconhecimento» em cada registo; numa amostra lida à mão o texto sai certo, com os cabeçalhos das páginas pelo meio. Das 310 que continuam sem texto, 308 não têm documento na fonte: a ligação oficial da CNPD devolve a página «não foi encontrado» em vez do PDF, e o registo di-lo («Documento em falta na fonte»). Só a CNPD as pode repor. As outras 2 são PDF em branco ou só com o cabeçalho (o registo 690/2009 e a autorização 204/2008). A autorização 9961/2011 é um documento Word que a CNPD publica com o nome de PDF; o texto vem do `textutil` do macOS (30/11/2026).
 
 O número no site é o que o histórico de decisões anuncia para cada ano e tipo; a recolha falha se a listagem não lhe chegar. Os registos sem texto são digitalizações sem camada de texto (num PDF verificado à mão: 3 páginas de imagem de uma fotocopiadora, nenhuma fonte). Ficam com os metadados, a entidade, o início do assunto e a ligação ao PDF oficial, e com a nota «Fonte sem texto»; `collect cnpd --without-text` volta a extraí-los, com OCR do macOS (Vision) quando corre fora de um sandbox.
 

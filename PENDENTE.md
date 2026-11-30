@@ -281,6 +281,8 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
 
 36.197 decisões com texto por OCR; ficam 311 sem texto. Validação sem erros e commit no main.
 
+A 30/11 refizeram-se as que ficaram sem texto: ficam 310, das quais 308 não têm documento na CNPD (a ligação devolve «não foi encontrado») e 2 são PDF em branco. Só a CNPD pode repor as 308.
+
 ## 5. À espera de terceiros
 
 - **TC e CNPD:** a resposta ao pedido de confirmação da reutilização, notificados a 12/11/2026.
