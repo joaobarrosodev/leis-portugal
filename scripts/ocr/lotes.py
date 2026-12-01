@@ -60,7 +60,8 @@ def claim(run: Path, size: int) -> str:
         finished = "FIM-PREPARAR" in (run.parent / "preparar.log").read_text(encoding="utf-8", errors="replace")
         if not ready or (len(ready) < size and not finished):
             return "FIM" if finished and not ready else "NADA"
-        path = lots / f"lote-{len(list(lots.glob('lote-*.jsonl'))) + 1:04d}.jsonl"
+        numbers = [int(lot.stem.split("-")[1]) for lot in lots.glob("lote-*.jsonl")]
+        path = lots / f"lote-{max(numbers, default=0) + 1:04d}.jsonl"
         path.write_text("".join(json.dumps(item, ensure_ascii=False) + "\n" for item in ready), encoding="utf-8")
         return str(path.resolve())
 
