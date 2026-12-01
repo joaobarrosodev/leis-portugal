@@ -485,7 +485,7 @@ def comparar_diploma(caminho: Path, nome: str, recolha: dict[str, Any], data: st
     return resumo, linhas
 
 
-def comparar(data: str) -> None:
+def comparar(data: str, saida: Path = SAIDA) -> None:
     pasta = CACHE / data
     resumos, todas = [], []
     for caminho, nome in DIPLOMAS:
@@ -504,12 +504,12 @@ def comparar(data: str) -> None:
         totais[campo] = sum(resumo[campo] for resumo in resumos)
     for campo in ("unidades_por_causa", "palavras_por_causa", "artigos_por_causa"):
         totais[campo] = {causa: sum(resumo[campo].get(causa, 0) for resumo in resumos) for causa in CAUSAS}
-    SAIDA.mkdir(parents=True, exist_ok=True)
-    (SAIDA / "resumo.json").write_text(
+    saida.mkdir(parents=True, exist_ok=True)
+    (saida / "resumo.json").write_text(
         json.dumps({"totais": totais, "causas": CAUSAS, "diplomas": resumos}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    with (SAIDA / "diferencas.jsonl").open("w", encoding="utf-8") as saida:
+    with (saida / "diferencas.jsonl").open("w", encoding="utf-8") as ficheiro:
         for linha in todas:
-            saida.write(json.dumps(linha, ensure_ascii=False) + "\n")
+            ficheiro.write(json.dumps(linha, ensure_ascii=False) + "\n")
     print(json.dumps(totais, ensure_ascii=False, indent=1))
 
 
@@ -521,11 +521,12 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("passo", choices=("recolher", "comparar"))
     parser.add_argument("--data", default=date.today().isoformat(), help="data do texto em vigor (por omissão, hoje)")
     parser.add_argument("--so", nargs="*", help="só estes ids (pt:dre:…:por)")
+    parser.add_argument("--saida", type=Path, default=SAIDA, help="pasta dos resultados do comparar (por omissão, reports/verificacao-dre)")
     args = parser.parse_args(argv)
     if args.passo == "recolher":
         recolher(args.data, set(args.so) if args.so else None)
     else:
-        comparar(args.data)
+        comparar(args.data, args.saida)
 
 
 if __name__ == "__main__":
