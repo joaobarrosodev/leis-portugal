@@ -124,7 +124,8 @@ Não se repõe uma etiqueta já publicada: o GitHub passa a Release a rascunho. 
   - a construção para Windows, incluindo o passo `--verificar` (as importações);
   - a construção para Mac com Intel (execução manual 46446004790, de 30/11/2026, sem etiqueta): o `--verificar` passa em x86_64, os 114 ficheiros Mach-O da `.app` são todos x86_64, e nenhum exige um macOS mais recente do que o 14.0;
   - a página da aplicação, percorrida com respostas simuladas (passo a passo, "não sei", resposta com fonte);
-  - os pedidos da página (`tests/test_web.py`) e a descarga dos dados a partir do Hugging Face.
+  - os pedidos da página (`tests/test_web.py`) e a descarga dos dados a partir do Hugging Face;
+  - o código da 0.1.2 (01/12/2026), fora do pacote: o `--verificar` sobre o índice descarregado do Hugging Face (versão `2026-11-27`), sem chaves, responde com o art. 88.º do Decreto-Lei n.º 433/82. A pesquisa da 0.1.2 foi medida sobre esse índice (`rag/README.md`, «Aplicação 0.1.2: o que se ligou»). A aplicação 0.1.2 empacotada ainda não foi construída nem aberta: só o é com a etiqueta.
 - **Não testado:**
   - a versão Intel num Mac com Intel: ninguém a abriu nem a correu. O macOS 14 como mínimo foi lido nos cabeçalhos, e não confirmado numa máquina com o macOS 14;
   - abrir a janela de facto (pywebview), no Mac e no Windows;

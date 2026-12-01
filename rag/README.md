@@ -77,7 +77,7 @@ Para fazer perguntas uma a uma (por exemplo, para alguém testar), na raiz do re
 ./perguntar
 ```
 
-Na primeira vez prepara tudo: o `.venv` com o extra `rag`, o export e o índice (~5 min). Depois abre as perguntas, com o reranker e o limiar 3. Mostra o artigo mais provável com os avisos e os outros artigos encontrados, e pergunta se está certo e, se não, o que se esperava. Tudo fica em `rag/resultados/privado/perguntas-testadas.jsonl` (fora do git), para as perguntas que falham entrarem no conjunto de avaliação. `./perguntar "a pergunta"` faz uma só; `./perguntar --reconstruir` refaz o export e o índice (por exemplo, depois de atualizar o acervo).
+Na primeira vez prepara tudo: o `.venv` com o extra `rag`, o export e o índice (~5 min). Depois abre as perguntas, com a pesquisa da aplicação: o reranker a ler as perguntas do artigo e o limiar 3,5 (3 num índice sem perguntas por artigo; «Aplicação 0.1.2: o que se ligou»). Mostra o artigo mais provável com os avisos e os outros artigos encontrados, e pergunta se está certo e, se não, o que se esperava. Tudo fica em `rag/resultados/privado/perguntas-testadas.jsonl` (fora do git), para as perguntas que falham entrarem no conjunto de avaliação. `./perguntar "a pergunta"` faz uma só; `./perguntar --reconstruir` refaz o export e o índice (por exemplo, depois de atualizar o acervo).
 
 - `rag.indice` precisa de `exports/leis-portugal.sqlite` (na raiz, ou na pasta principal quando se corre numa worktree; ou `RAG_EXPORT`). `--amostra N` faz um índice só com os diplomas da avaliação e mais N, em segundos.
 - Os regulamentos, deliberações, acordos coletivos de trabalho, editais e declarações que a recolha em massa da 2.ª Série trouxe a partir de 12/11/2026 (~90 mil) entram por omissão só pela referência: só aparecem quando a pergunta cita o ato (ver «Tipos novos»). Os destes tipos recolhidos antes, os que um diploma do acervo cita ou altera, entram como os outros. `python -m rag.indice --com-serie-ii` põe-nos também na pesquisa geral, e `--sem-serie-ii` deixa-os de fora (o critério é `fora_por_omissao` em `indice.py`: o tipo e a data `retrieved_at` do registo).
@@ -1251,6 +1251,63 @@ Pergunta a pergunta: 2 ganhos (reais) e 1 perda. A perda é uma «sem resposta»
 
 **Os três passos juntos** (do índice de 20/11 ao de 24/11): certas 634 → 640, reais 124 → 128, artigo certo em 1.º 767 → 781, no top 10 1.031 → 1.077, «sem resposta» respondidas 5 → 6 (a de cima). As normas julgadas do TC passam de 6.743 para 7.154 com o artigo encontrado e as interpretadas pelo STJ e pelo STA de 549 para 559, sem nenhuma perdida (`0b73deb5a3d`).
 
+## Aplicação 0.1.2: o que se ligou (01/12/2026)
+
+**O que muda na aplicação** (`rag.pesquisa.abrir`, usada pelo `rag/web.py` e pelo `./perguntar`):
+- o reranker lê também as perguntas de leigo do artigo (a C de «Última milha nas reais»);
+- as notas são estáveis: cada texto é pontuado sozinho e a nota não depende dos outros candidatos. As notas ficam guardadas para a mesma pergunta, até 20.000;
+- sem chave, o limiar do «não sei» passa de 3 para 3,5 (`LIMIAR_COM_PERGUNTAS`, decidido a 27/11). Com chave continua 1. Num índice sem a tabela das perguntas por artigo, o limiar sem chave volta a 3.
+
+**O índice publicado tem as perguntas.** A versão `2026-11-27` do Hugging Face, descarregada como a aplicação faz (`python -m rag.dados descarregar`), é igual linha a linha ao `dist/dados/publicado.sqlite`. Tem as perguntas de 14.453 artigos de 92 diplomas. Não traz a `vigencia-revista.jsonl` nem a `revogados-por-prova.jsonl`: o `rag.dados` não as envia nem as descarrega. Por isso a aplicação não dá os avisos de vigência revista nem conta como revogados os 37 artigos da lista por prova. A medição abaixo foi feita assim, como a aplicação corre.
+
+**Como se mediu:** sobre esse índice descarregado, sem LLM e com o código do main de 30/11 (que já tem as revogações por ler no índice, secção «Artigos revogados: o que a leitura conta»).
+
+**1. Nas 221 perguntas que não serviram para afinar** (as da UE e da 2.ª Série: 177 literais, 19 revogadas, 25 «sem resposta»; `app011-ue-s2` contra `app012-ue-s2`, as duas com o mesmo código):
+
+| | 0.1.1 | 0.1.2 |
+|---|--:|--:|
+| Certas | 189 | 189 |
+| Respondidas | 194 | 193 |
+| Erradas | 5 | 4 |
+| Artigo certo em 1.º | 190 | 190 |
+| «Sem resposta» respondidas | 0 de 25 | 0 de 25 |
+
+0 ganhos e 0 perdas. Uma literal que a 0.1.1 respondia mal passa a «não sei». Nenhum destes artigos tem perguntas por artigo: o que esta medição mostra é que os artigos com perguntas não passam à frente dos certos noutros diplomas. Não mostra o ganho.
+
+**2. Nas 1.298 perguntas do conjunto** (`app012` contra `app011-passo4`, a medição da 0.1.1 no mesmo índice; `rag.comparar --por-tipo`, resumo em `rag/resultados/app012-contra-app011.json`):
+
+| Tipo | n | Certas (0.1.1 → 0.1.2) | Respondidas | Artigo em 1.º | Nos 8 primeiros | Ganhos / perdas |
+|---|--:|--:|--:|--:|--:|--:|
+| Reais | 281 | 128 → 177 | 187 → 226 | 162 → 203 | 244 → 273 | 65 / 16 |
+| … das 136 que afinaram as regras | 136 | 77 → 90 | 106 → 110 | 91 → 101 | — | 23 / 10 |
+| … das 145 mais recentes | 145 | 51 → 87 | 81 → 116 | 71 → 102 | — | 42 / 6 |
+| Coloquiais | 281 | 25 → 116 | 34 → 146 | 113 → 191 | 196 → 238 | 95 / 4 |
+| Literais | 250 | 237 → 237 | 248 → 247 | 238 → 238 | 245 → 245 | 3 / 3 |
+| Temporais | 102 | 94 → 89 | 96 → 91 | 97 → 97 | 102 → 102 | 1 / 6 |
+| Revogadas | 55 | 55 → 55 | 55 → 55 | 55 → 55 | 55 → 55 | 0 / 0 |
+| Texto alterado | 99 | 74 → 73 | 95 → 93 | 85 → 85 | 93 → 94 | 1 / 2 |
+| Premissa errada | 50 | 28 → 37 | 43 → 44 | 32 → 40 | 48 → 49 | 10 / 1 |
+| Compostas (sem LLM não há certas) | 100 | 0 → 0 | 73 → 79 | — | 68 → 73 | — |
+| «Sem resposta» (respondidas por engano) | 80 | — | 6 → 5 | — | — | — |
+| **Total** | **1.298** | **641 → 784** | 837 → 986 | 782 → 909 | 1.051 → 1.129 | **175 / 32** |
+
+- **Reais:** mais 49 certas e menos 10 erradas. Das 65 ganhas, 40 eram «não sei» na 0.1.1.
+- **Erradas no total:** fora das compostas, 123 → 123: a 0.1.2 responde a mais 143 perguntas certas sem responder mal a mais nenhuma.
+- **As 32 perdas, pela causa imediata:**
+  - em 15, o artigo certo desce para o 2.º ou 3.º lugar (9 reais, 3 literais, 1 temporal, 1 de texto alterado, 1 coloquial);
+  - em 11, a 0.1.2 diz «não sei» com uma nota entre 3 e 3,5: com o limiar 3 respondiam certo (4 reais, 3 temporais, 3 coloquiais, 1 de texto alterado). É o custo do limiar 3,5;
+  - em 6, diz «não sei» com uma nota abaixo de 3: ao ler as perguntas, a nota do artigo desceu.
+- **O código das revogações de 30/11 não explica as perdas.** A `app011-passo4` é anterior a esse código. Por isso correu-se a configuração da 0.1.1 com o código de hoje nas 71 perguntas que mudaram: todas as perdas, e todas as mudanças fora das reais e das coloquiais (`app011-atrib-1` e `app011-atrib-2`). Em 70 dá o mesmo que a 0.1.1 de 27/11. A outra é um ganho de texto alterado, que vem do código. As perguntas que não mudaram não se repetiram: se o código mudou alguma delas num sentido e a configuração no outro, isso não se vê aqui.
+- **Com o limiar 3 em vez de 3,5** (a mesma pesquisa, nas reais): 182 certas em vez de 177, 56 erradas em vez de 49, e 7 «sem resposta» respondidas em vez de 5.
+
+**Ressalvas:**
+- O limiar 3,5 foi escolhido a 27/11 nas 281 reais e nas 80 «sem resposta» deste conjunto, e as 136 reais mais antigas afinaram as regras da pesquisa. Só as 221 perguntas da UE e da 2.ª Série são independentes, e nelas não há ganho nem perda.
+- As coloquiais foram escritas por sessões do Claude, como as perguntas dos artigos. Partilham vocabulário e o ganho nelas (25 → 116) está inflacionado. O número mais seguro é o das reais.
+- Uma corrida por configuração. Na 0.1.2 as notas não dependem do lote, por isso a mesma corrida dá o mesmo resultado. Na 0.1.1, que pontua em lotes de 16, o ruído é de cerca de 8 perguntas em 1.298.
+- Com chave não se mediu de novo. A medição de 20/11 (outro índice e o código de então) deu 249 certas em 257 respondidas nas reais, com o LLM e a pergunta reescrita. O limiar com chave não mudou.
+- O tempo não se mediu nesta máquina: estava carregada por outras sessões. A 20/11, a C levava cerca de 20 % mais tempo de pesquisa do que a 0.1.1 («Última milha nas reais»).
+- Nada disto foi revisto por um jurista: «certa» quer dizer que o artigo em 1.º é o da fonte da pergunta, com o texto em vigor na data.
+
 ## Próximos passos
 
 Por ordem de ganho esperado:
@@ -1571,6 +1628,6 @@ O leitor de artigos (`avaliacao/comum.py`) deixou de juntar ao artigo anterior a
 - **nos consolidados do `data/`:** +170 e −190 artigos;
 - **perguntas por artigo:** saíram 62 perguntas de 18 artigos revogados.
 
-**Medição:** não foi feita com `rag.avaliar`, e tem de entrar na medição da próxima reconstrução.
+**Medição:** com `rag.avaliar` só nas perguntas que mudaram da 0.1.1 para a 0.1.2, no índice de 27/11 (secção «Aplicação 0.1.2: o que se ligou»). Com a configuração da 0.1.1, o código novo muda o resultado de 1 delas (um ganho). O conjunto inteiro não se mediu com a configuração da 0.1.1 e o código novo. A leitura nova do `avaliacao/comum.py` só entra com a reconstrução e não está medida.
 
 Pormenor em `reports/revogacoes-por-ler-no-indice.md`.
