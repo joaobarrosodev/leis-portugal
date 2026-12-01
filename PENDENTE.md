@@ -348,7 +348,15 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
   - ressalvas: n = 63; quem corrige e quem verifica é o mesmo modelo, e pode ler mal a imagem da mesma maneira. Uma verificação por pessoas, ou por outro modelo, numa parte da amostra tiraria essa dúvida;
   - custo medido: cerca de 1,75 milhões de tokens para os 63 (≈ 28 mil por diploma, com a leitura das imagens), cerca de 10 minutos com 8 agentes em paralelo. Para os 10,5 mil: na ordem de 290 milhões de tokens e um dia e pouco com 8 em paralelo. Um modelo mais barato (Sonnet, Haiku) não foi medido.
   - os 63 textos corrigidos estão em `avaliacao/ocr-dre/textos-visao/` e os veredictos em `amostra-2026-12-01-visao.jsonl`.
-- **Por decidir (João):** correr a correção por visão nos 10,5 mil, com que modelo, e se antes se mede um modelo mais barato nos mesmos 63. Até lá, os 10,5 mil ficam com a ligação ao PDF.
+- **Sonnet nos mesmos 63 (1/12):** a mesma correção, verificada às cegas pelos mesmos verificadores (Opus). Resultado: 60/63 certos, 1 número errado («§ serventes» em vez de «8 serventes») e 1 corte errado (036: entra o «Art. 2.º» do diploma seguinte). Os verificadores e a comparação palavra a palavra com o texto do Opus apanharam também falhas de fidelidade que não chumbaram o diploma:
+  - frases de enquadramento suas no meio dos mapas (022);
+  - uma gralha do original corrigida («Avenida na Índia», 058);
+  - «Ministro» por «Ministério» e «procederá» por «proceder-se-á» (DL 35969);
+  - «Constituïção» onde o PDF tem «Constituição», em 2 diplomas.
+
+  Os 71 valores da 1.ª verificação estão no texto dos dois modelos. Gastou cerca de 1,49 milhões de tokens, contra 1,75 milhões do Opus; o preço por token é menor, mas não está medido aqui. Veredictos em `avaliacao/ocr-dre/amostra-2026-12-01-visao-sonnet.jsonl`.
+- **Recomendação:** o Opus. O Sonnet acerta quase sempre, mas falha da forma mais perigosa para um advogado: acrescenta texto que não está no diploma.
+- **Por decidir (João):** correr a correção por visão com o Opus nos 10,5 mil (na ordem de 290 milhões de tokens; um dia e pouco com 8 agentes em paralelo). Até lá, os 10,5 mil ficam com a ligação ao PDF.
 
 ## 4. OCR da CNPD: feito (15/11)
 
