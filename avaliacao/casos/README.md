@@ -299,6 +299,79 @@ Os ficheiros estão em `resultados/simples/`, e os números em `rag/resultados/c
 
 Os ficheiros estão em `resultados/casos3/` e `resultados/casos3-sem-avisos/`. Os números estão em `rag/resultados/`: `casos3-fluxo.json` (pesquisa), `casos3-completar.json` e `casos3-completar-sem-avisos.json`, `casos3-avisos.json` (juízes) e `casos3-sem-avisos.json` (juízes nos 7).
 
+### Conjunto de confirmação casos4: medição de base (1/12/2026)
+
+**Para que serve.** O `casos3` passou a conjunto de desenho. O `casos4` tem 24 casos novos que ninguém usou para afinar: é o conjunto de confirmação das próximas mudanças ao fluxo de caso. Esta é só a medição de base do fluxo como está, e o sistema não mudou com base nela.
+
+**Como se fez**, pelo método do `casos3`, sem o mudar:
+- **Escrita:** quatro subagentes Opus escreveram 6 casos cada, com as regras de [`REGRAS.md`](REGRAS.md). Seguiram a mesma distribuição do `casos3`:
+  - por área: trabalho, família e administrativo com 4 casos cada; arrendamento, consumo, responsabilidade e empresas com 3 cada;
+  - por dificuldade: 8 base, 8 média e 8 alta.
+- **Às cegas:** não viram o sistema, os casos antigos nem os resultados, só as perguntas dos 79 casos antigos, para não repetir os temas.
+- **Verificação:** 105 artigos essenciais. O `artigo.py verificar` dá 0 erros. Com a regra de revogação da pesquisa (notas à data de referência e lista por prova), nenhum dos 234 artigos citados está revogado.
+- **Revisão:** dois revisores adversariais Opus corrigiram 16 casos e deixaram 8 como estavam. Corrigiram, por exemplo:
+  - normas em falta (o 778.º do CC num mútuo «quando puder», o prazo convencional mais curto do 188.º do regime do contrato de seguro);
+  - um prazo que acabava num sábado em férias judiciais;
+  - um facto em falta na narrativa;
+  - excertos que não sustentavam o `para_que`;
+  - afirmações certas demais, que passaram para `fora_da_lei_escrita`.
+
+  Entraram 39 leis pensadas que não servem ou servem só em parte (`casos4.jsonl`).
+- **Consultas:** um Opus escreveu as consultas com as regras de `rag/CASO-PARTIR.md`, sem a referência (`decomposicao-casos4/`).
+- **Fluxo profissional inteiro:**
+  1. a pesquisa (`medir.py --decomposicao`, índice local de 27/11, só lido);
+  2. a 1.ª análise (3 lotes);
+  3. os artigos em falta e as contas (`completar.py`);
+  4. a 2.ª análise;
+  5. os dois juízes às cegas um do outro, «a» exigente e «b» cético (`INSTRUCOES-juiz.md`).
+
+| 24 casos (casos4) | |
+|---|--:|
+| Essenciais nos 8 primeiros (de 105) | 87 (83 %; no casos3, 78 %) |
+| Casos com todos os essenciais nos 8 primeiros | 11 |
+| Essenciais no contexto, antes e depois dos artigos em falta | 94 → 100 |
+| Casos com todos os essenciais no contexto, antes e depois | 14 → 19 |
+| Consultas em falta / artigos juntados | 79 / 149 (24 casos) |
+| Contas pedidas | 37, em 21 casos |
+| **Certas (os 2 juízes)** | **22** (intervalo de 95 %: 74 % a 98 %) |
+| Parciais (juiz a / juiz b) | 2 / 2 |
+| Erradas para algum juiz | 0 |
+| Prazos certos (juiz a / juiz b) | 22 / 22; os outros 2 casos não têm prazos |
+| Leis pensadas que não servem, assinaladas (juiz a / juiz b) | 37 / 36 de 39 |
+
+- **Por área, certas:** trabalho 4 de 4, família 4 de 4, administrativo 4 de 4, responsabilidade 3 de 3, empresas 3 de 3, arrendamento 2 de 3, consumo 2 de 3.
+- **Os juízes concordam** no veredicto dos 24 casos. Só divergem na contagem das leis pensadas do `caso4-adm-01`. O sistema diz que os três meses do CPTA «servem» em vez de «servem em parte», mas dá o motivo (a reclamação suspende o prazo). O juiz a conta-a como acertada e o juiz b não.
+- **As 2 parciais, para os dois juízes:**
+  - `caso4-arr-02`: acerta os vícios da denúncia para habitação da filha (menos de dois anos de propriedade, menos de seis meses de antecedência, o ano de renda). Quanto à proteção dos 65 anos, diz só que não encontrou o 26.º do NRAU. Não diz que esse artigo só rege contratos do tempo do RAU, e este é de 2015.
+  - `caso4-cons-01`: chega ao resultado certo pelo regime do direito real de habitação periódica (DL 275/93). Diz, porém, que a livre resolução do DL 24/2014 «serve em parte» e alargaria o prazo, quando o 2.º, n.º 3, i), desse decreto-lei exclui estes contratos. Esse artigo é essencial e não chegou ao contexto, nem com os artigos em falta.
+- **Um padrão, descrito e não corrigido:** as duas parciais são leis pensadas que não servem por uma norma de âmbito, de exclusão ou transitória. Nenhuma das duas normas chegou ao contexto (o 2.º do DL 24/2014 é essencial; o 26.º do NRAU é útil). Sem elas, a análise dá a lei pensada como servindo em parte, ou diz que não encontrou o artigo, em vez de pedir em `falta` o âmbito de aplicação do diploma. Os erros de prazos de conjuntos anteriores não aparecem aqui.
+- **Os 5 essenciais que faltam no contexto no fim:**
+  - o 92.º da Lei n.º 98/2009 (`trab-03`);
+  - o 14.º do NRAU (`arr-01`);
+  - o 2.º do DL 24/2014 (`cons-01`);
+  - o 17.º do DL 446/85 (`resp-03`);
+  - o 3.º da Lei n.º 35/2014 (`adm-02`).
+
+  Só o do `cons-01` custou o veredicto.
+- **O que os juízes deixaram nas notas, sem efeito no veredicto:**
+  - `caso4-resp-02`: o sistema põe o fim da prescrição a 1/9/2031, passando-o para depois das férias judiciais, e a referência a 4/8/2031. Os dois juízes acham a leitura da referência discutível. O sistema dá a data prudente de 29/7/2031, que serve nas duas leituras.
+  - `caso4-adm-04`: o fim do prazo para pedir a dispensa de garantia difere num dia (24/11 no sistema, 25/11 na referência), já passado nas duas contas.
+  - `caso4-emp-01`: o sistema dá o limiar das anónimas como 10 % (291.º do CSC) em vez do 1 % do 288.º, sem efeito na conclusão.
+- **Ressalvas:**
+  - 24 casos são poucos: 22 de 24 e os 21 de 24 do `casos3` estão dentro do acaso um do outro;
+  - quem escreveu, reviu, partiu, respondeu e julgou é tudo Opus, e nenhum jurista reviu nada; a referência pode ter erros que os juízes não viram (veja-se o `resp-02`);
+  - com 22 certas, sobra pouca margem para uma mudança mostrar ganho neste conjunto; uma perda vê-se melhor do que um ganho;
+  - na noite de 30/11 perderam-se os ficheiros temporários. A 1.ª análise que contou é uma 2.ª corrida, feita de novo a 1/12 com as mesmas entradas, e a pesquisa refeita deu as mesmas posições. A 1.ª corrida perdeu-se antes de qualquer julgamento, por isso não houve escolha entre corridas;
+  - não é número para dizer em público.
+
+Os ficheiros estão em `resultados/casos4/`:
+- `volta1-*`: a 1.ª análise;
+- `entradas-volta2/`: as entradas da 2.ª, com os artigos juntados e as contas;
+- `saida-*`: a 2.ª análise;
+- `juiz-lotes/`: os lotes e os veredictos.
+
+Os números estão em `rag/resultados/`: `casos4-fluxo.json` (pesquisa), `casos4-completar.json` e `casos4-juizes.json`.
+
 **O que isto quer dizer.** Com os artigos certos à frente, o raciocínio chega lá em quase todos os casos (com a ressalva acima). Com a pesquisa de hoje, chega em 5 de 39. Partir o caso em consultas jurídicas, com o código e o vocabulário da lei, leva a 31 de 39. As questões do advogado sozinhas não chegam, porque não trazem o código e perdem a narrativa. O que falta, por ordem:
 1. Fazer do passo de partir o caso uma peça do sistema e medi-la também com outro modelo. A peça está em `rag/caso.py` (26/11/2026), com as regras em `rag/CASO-PARTIR.md` e `rag/CASO-ANALISE.md`, as mesmas desta medição. O `medir.py --decomposicao` passou a usar essa pesquisa. As consultas escritas pelo Sonnet e pelo Haiku estão medidas na secção «A peça do sistema e outro modelo».
 2. Garantir os artigos dos prazos e das formalidades, onde estão as erradas. Feito em parte com a 2.ª volta (secção acima): 10 → 14 de 16 certas nos casos novos. A conta dos prazos é agora feita pelo sistema (`rag/prazos.py`, secção acima). Os erros de prazos descem de 4 para 2 nos 55 casos, mas uma conta mal pedida (sem a dilação, por exemplo) continua errada.
@@ -318,7 +391,8 @@ O modo público não foi medido. Existe por causa do regime da consulta jurídic
 
 - `casos.jsonl`: os 39 casos.
 - `casos2.jsonl`: os 16 casos novos, para confirmar mudanças desenhadas nos 39.
-- `casos3.jsonl`: 24 casos novos (30/11/2026), para confirmar o fluxo e os avisos dos prazos.
+- `casos3.jsonl`: 24 casos novos (30/11/2026), para confirmar o fluxo e os avisos dos prazos. Já serviu: é conjunto de desenho.
+- `casos4.jsonl`: 24 casos novos (1/12/2026), o **conjunto de confirmação** das próximas mudanças ao fluxo de caso. Não se afina nada com ele.
 - `completar.py`: a 2.ª volta por lotes (os artigos que a análise disse que faltavam, e as contas dos prazos).
 - `prazos-referencia.jsonl`: os prazos das referências passados a contas, para verificar `rag/prazos.py`.
 - `REGRAS.md`: como se escrevem e o que não se pode abrir.

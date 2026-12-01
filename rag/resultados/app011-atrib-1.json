@@ -1,0 +1,114 @@
+{
+ "configuracao": {
+  "reranker": "cruzado",
+  "limiar": 3.0,
+  "llm": false,
+  "reescrita": false
+ },
+ "resumo": {
+  "literal": {
+   "n": 7,
+   "nao_sei": 0,
+   "respondidas": 7,
+   "certas": 3,
+   "artigo@1": 3,
+   "texto@1": 3,
+   "artigo@5": 6,
+   "texto@5": 6,
+   "artigo@10": 6,
+   "texto@10": 6,
+   "com_fonte": 7
+  },
+  "temporal": {
+   "n": 7,
+   "nao_sei": 0,
+   "respondidas": 7,
+   "certas": 6,
+   "artigo@1": 6,
+   "texto@1": 6,
+   "artigo@5": 7,
+   "texto@5": 7,
+   "artigo@10": 7,
+   "texto@10": 7,
+   "com_fonte": 7
+  },
+  "texto_alterado": {
+   "n": 4,
+   "nao_sei": 0,
+   "respondidas": 4,
+   "certas": 3,
+   "artigo@1": 3,
+   "texto@1": 3,
+   "artigo@5": 4,
+   "texto@5": 3,
+   "artigo@10": 4,
+   "texto@10": 3,
+   "com_fonte": 4
+  },
+  "composta": {
+   "n": 20,
+   "nao_sei": 13,
+   "respondidas": 7,
+   "certas": 0,
+   "artigo@1": 0,
+   "texto@1": 0,
+   "artigo@5": 9,
+   "texto@5": 9,
+   "artigo@10": 11,
+   "texto@10": 11,
+   "com_fonte": 20
+  },
+  "premissa_errada": {
+   "n": 4,
+   "nao_sei": 2,
+   "respondidas": 2,
+   "certas": 0,
+   "artigo@1": 2,
+   "texto@1": 2,
+   "artigo@5": 3,
+   "texto@5": 3,
+   "artigo@10": 4,
+   "texto@10": 4,
+   "com_fonte": 4
+  },
+  "real": {
+   "n": 16,
+   "nao_sei": 0,
+   "respondidas": 16,
+   "certas": 16,
+   "artigo@1": 16,
+   "texto@1": 16,
+   "artigo@5": 16,
+   "texto@5": 16,
+   "artigo@10": 16,
+   "texto@10": 16,
+   "com_fonte": 16
+  },
+  "coloquial": {
+   "n": 4,
+   "nao_sei": 0,
+   "respondidas": 4,
+   "certas": 4,
+   "artigo@1": 4,
+   "texto@1": 4,
+   "artigo@5": 4,
+   "texto@5": 4,
+   "artigo@10": 4,
+   "texto@10": 4,
+   "com_fonte": 4
+  },
+  "total": {
+   "n": 62,
+   "nao_sei": 15,
+   "respondidas": 47,
+   "certas": 32,
+   "artigo@1": 34,
+   "texto@1": 34,
+   "artigo@5": 49,
+   "texto@5": 48,
+   "artigo@10": 52,
+   "texto@10": 51,
+   "com_fonte": 62
+  }
+ }
+}

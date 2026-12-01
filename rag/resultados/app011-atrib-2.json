@@ -1,0 +1,50 @@
+{
+ "configuracao": {
+  "reranker": "cruzado",
+  "limiar": 3.0,
+  "llm": false,
+  "reescrita": false
+ },
+ "resumo": {
+  "premissa_errada": {
+   "n": 8,
+   "nao_sei": 0,
+   "respondidas": 8,
+   "certas": 1,
+   "artigo@1": 1,
+   "texto@1": 1,
+   "artigo@5": 8,
+   "texto@5": 8,
+   "artigo@10": 8,
+   "texto@10": 8,
+   "com_fonte": 8
+  },
+  "sem_resposta": {
+   "n": 1,
+   "nao_sei": 0,
+   "respondidas": 1,
+   "certas": 0,
+   "certas_nao_sei": 0,
+   "artigo@1": 0,
+   "texto@1": 0,
+   "artigo@5": 0,
+   "texto@5": 0,
+   "artigo@10": 0,
+   "texto@10": 0,
+   "com_fonte": 0
+  },
+  "total": {
+   "n": 9,
+   "nao_sei": 0,
+   "respondidas": 9,
+   "certas": 1,
+   "artigo@1": 1,
+   "texto@1": 1,
+   "artigo@5": 8,
+   "texto@5": 8,
+   "artigo@10": 8,
+   "texto@10": 8,
+   "com_fonte": 8
+  }
+ }
+}

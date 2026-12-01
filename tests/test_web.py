@@ -110,6 +110,23 @@ def test_perguntar_sem_ia_da_o_artigo_e_a_avaliacao_fica_gravada(servico):
     assert pedir(servico, "POST", "/api/avaliar", {"id": r["id"], "certo": True})[1] == {"gravado": False}
 
 
+def test_sem_ia_o_limiar_e_3_5_quando_o_reranker_le_as_perguntas_do_artigo(servico):
+    class ComNota(PesquisaFalsa):
+        perguntas: dict = {}
+
+        def pesquisar(self, pergunta, data, k=10):
+            consulta = super().pesquisar(pergunta, data, k)
+            consulta.resultados[0].reranker = 3.2
+            return consulta
+
+    servico.tipo_reranker, servico.pesquisa = "cruzado", ComNota()
+    # Índice sem perguntas por artigo: o limiar de sempre (3), e 3,2 responde.
+    assert pedir(servico, "POST", "/api/perguntar", {"pergunta": "Qual o prazo?", "data": "2026-11-12"})[1]["responde"]
+    servico.pesquisa.perguntas = {("pt:doc", "1.º"): "Até quando posso reclamar?"}
+    r = pedir(servico, "POST", "/api/perguntar", {"pergunta": "Qual o prazo?", "data": "2026-11-12"})[1]
+    assert not r["responde"] and "3.5" in r["motivo"]
+
+
 def test_pergunta_vazia(servico):
     assert pedir(servico, "POST", "/api/perguntar", {"pergunta": "  "})[0] == 400
 

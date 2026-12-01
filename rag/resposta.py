@@ -24,10 +24,21 @@ from rag.pesquisa import Consulta, Resultado
 
 
 LIMIAR_PADRAO = 3.0  # do reranker, sem LLM: o artigo do topo é a resposta (rag/README.md)
+# Sem LLM e com o reranker a ler as perguntas do artigo (a aplicação desde a 0.1.2): com 3,5 as «sem resposta»
+# respondidas por engano voltam às 5 de antes das perguntas, por 4 certas a menos em 281 reais (rag/README.md,
+# «Última milha nas reais»). Só vale quando o índice tem perguntas por artigo; sem elas fica o 3.
+LIMIAR_COM_PERGUNTAS = 3.5
 # Com LLM, o LLM lê os artigos e recusa quando não respondem: entre 1 e 3, nas perguntas que o limiar 3
 # recusava, respondeu a 43 de 61 e 41 estavam certas para os quatro juízes (rag/README.md, `limiar1`).
 LIMIAR_COM_LLM = 1.0
 ARTIGOS_NO_CONTEXTO = 8
+
+
+def limiar_por_omissao(usar_llm: bool, pesquisa=None) -> float:
+    """O limiar do «não sei» com o reranker cruzado: 1 com LLM; sem LLM, 3,5 se o reranker lê as perguntas do artigo e 3 se não."""
+    if usar_llm:
+        return LIMIAR_COM_LLM
+    return LIMIAR_COM_PERGUNTAS if getattr(pesquisa, "perguntas", None) else LIMIAR_PADRAO
 
 # Modo estrito (por omissão): a fiabilidade conta mais do que responder a tudo. Não responde quando
 #  - o artigo citado é o texto original de um diploma alterado sem versão consolidada no acervo

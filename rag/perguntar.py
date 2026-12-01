@@ -8,7 +8,8 @@ na primeira vez). Diretamente:
 
 Mostra a resposta (sem chave da API, o artigo mais provável) com os avisos (revogado, texto
 original de um diploma alterado, redação antiga…) e os outros artigos encontrados. Usa o
-reranker quando o extra `rag` está instalado, com o limiar medido (3). No modo interativo
+reranker quando o extra `rag` está instalado, a ler as perguntas do artigo e com o limiar medido
+(3,5 sem LLM, 1 com LLM; `rag.pesquisa.abrir`). No modo interativo
 pergunta se a resposta está certa e, se não estiver, que artigo se esperava.
 
 Cada pergunta fica em `rag/resultados/privado/perguntas-testadas.jsonl` (fora do git), com a
@@ -29,8 +30,8 @@ from pathlib import Path
 
 from rag import jurisprudencia, reescrita
 from rag.fontes import RAIZ
-from rag.pesquisa import Consulta, Pesquisa
-from rag.resposta import LIMIAR_COM_LLM, LIMIAR_PADRAO, llm_disponivel, responder
+from rag.pesquisa import Consulta, abrir
+from rag.resposta import LIMIAR_COM_LLM, LIMIAR_COM_PERGUNTAS, LIMIAR_PADRAO, limiar_por_omissao, llm_disponivel, responder
 
 
 # A aplicação instalada grava na sua pasta de dados (RAG_REGISTO); o repositório, em rag/resultados/privado/.
@@ -130,22 +131,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data", default=date.today().isoformat(), help="Data de referência (AAAA-MM-DD; por omissão: hoje).")
     parser.add_argument("--indice", type=Path)
     parser.add_argument("--reranker", choices=("cruzado", "denso", "nenhum"), help="Por omissão, cruzado se o extra `rag` estiver instalado.")
-    parser.add_argument("--limiar", type=float, help=f"'Não sei' abaixo desta pontuação do reranker (por omissão: {LIMIAR_COM_LLM:g} com LLM, {LIMIAR_PADRAO:g} sem).")
+    parser.add_argument("--limiar", type=float, help=f"'Não sei' abaixo desta pontuação do reranker (por omissão: {LIMIAR_COM_LLM:g} com LLM; sem LLM, {LIMIAR_COM_PERGUNTAS:g}, ou {LIMIAR_PADRAO:g} num índice sem perguntas por artigo).")
     parser.add_argument("-k", type=int, default=4, help="Quantos artigos mostrar.")
     parser.add_argument("--sem-llm", action="store_true")
     parser.add_argument("--sem-reescrita", action="store_true", help="Com LLM, pesquisar pela pergunta tal como está, sem a reescrever numa consulta jurídica.")
     args = parser.parse_args(argv)
 
     tipo = args.reranker or ("cruzado" if importlib.util.find_spec("fastembed") else "nenhum")
-    reranker = None
     if tipo != "nenhum":
-        from rag.modelos import Reranker
-
         print("A carregar o modelo…", file=sys.stderr, flush=True)
-        reranker = Reranker(tipo)
-    pesquisa = Pesquisa(args.indice, reranker=reranker)
+    pesquisa = abrir(args.indice, tipo)
     usar_llm = llm_disponivel() and not args.sem_llm
-    limiar = args.limiar if args.limiar is not None else ((LIMIAR_COM_LLM if usar_llm else LIMIAR_PADRAO) if tipo == "cruzado" else None)
+    limiar = args.limiar if args.limiar is not None else (limiar_por_omissao(usar_llm, pesquisa) if tipo == "cruzado" else None)
     usar_reescrita = usar_llm and not args.sem_reescrita
 
     def uma(pergunta: str, interativo: bool) -> None:

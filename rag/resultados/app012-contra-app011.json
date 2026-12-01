@@ -1,0 +1,352 @@
+{
+ "tipo": "real",
+ "base": {
+  "nome": "app011-passo4",
+  "configuracao": {
+   "reranker": "cruzado",
+   "limiar": 3.0,
+   "llm": false,
+   "reescrita": false
+  },
+  "real": {
+   "n": 281,
+   "certas": 128,
+   "respondidas": 187,
+   "nao_sei": 94,
+   "erradas": 59,
+   "artigo@1": 162,
+   "artigo@8": 244
+  },
+  "sem_resposta": {
+   "n": 80,
+   "respondidas": 6
+  },
+  "premissa_errada": {
+   "n": 50,
+   "certas": 28,
+   "respondidas": 43,
+   "nao_sei": 7,
+   "erradas": 15,
+   "artigo@1": 32,
+   "artigo@8": 48
+  }
+ },
+ "variantes": {
+  "app012": {
+   "configuracao": {
+    "reranker": "cruzado",
+    "limiar": 3.5,
+    "llm": false,
+    "reescrita": false,
+    "reranker_com_perguntas": true,
+    "estavel": true
+   },
+   "real": {
+    "n": 281,
+    "certas": 177,
+    "respondidas": 226,
+    "nao_sei": 55,
+    "erradas": 49,
+    "artigo@1": 203,
+    "artigo@8": 273
+   },
+   "sem_resposta": {
+    "n": 80,
+    "respondidas": 5
+   },
+   "premissa_errada": {
+    "n": 50,
+    "certas": 37,
+    "respondidas": 44,
+    "nao_sei": 6,
+    "erradas": 7,
+    "artigo@1": 40,
+    "artigo@8": 49
+   },
+   "face_a_base": {
+    "em_1": {
+     "n": 162,
+     "certas_base": 128,
+     "certas": 133,
+     "ganhos": 21,
+     "perdas": 16,
+     "artigo@1": 146,
+     "artigo@8": 162
+    },
+    "de_2_a_8": {
+     "n": 82,
+     "certas_base": 0,
+     "certas": 38,
+     "ganhos": 38,
+     "perdas": 0,
+     "artigo@1": 43,
+     "artigo@8": 81
+    },
+    "fora_dos_8": {
+     "n": 37,
+     "certas_base": 0,
+     "certas": 6,
+     "ganhos": 6,
+     "perdas": 0,
+     "artigo@1": 14,
+     "artigo@8": 30
+    },
+    "total": {
+     "n": 281,
+     "certas_base": 128,
+     "certas": 177,
+     "ganhos": 65,
+     "perdas": 16,
+     "artigo@1": 203,
+     "artigo@8": 273
+    }
+   },
+   "limiares": {
+    "3": {
+     "real": {
+      "n": 281,
+      "certas": 182,
+      "respondidas": 238,
+      "nao_sei": 43,
+      "erradas": 56,
+      "artigo@1": 203,
+      "artigo@8": 273
+     },
+     "sem_resposta": {
+      "n": 80,
+      "respondidas": 7
+     },
+     "premissa_errada": {
+      "n": 50,
+      "certas": 37,
+      "respondidas": 44,
+      "nao_sei": 6,
+      "erradas": 7,
+      "artigo@1": 40,
+      "artigo@8": 49
+     },
+     "face_a_base": {
+      "em_1": {
+       "n": 162,
+       "certas_base": 128,
+       "certas": 137,
+       "ganhos": 23,
+       "perdas": 14,
+       "artigo@1": 146,
+       "artigo@8": 162
+      },
+      "de_2_a_8": {
+       "n": 82,
+       "certas_base": 0,
+       "certas": 39,
+       "ganhos": 39,
+       "perdas": 0,
+       "artigo@1": 43,
+       "artigo@8": 81
+      },
+      "fora_dos_8": {
+       "n": 37,
+       "certas_base": 0,
+       "certas": 6,
+       "ganhos": 6,
+       "perdas": 0,
+       "artigo@1": 14,
+       "artigo@8": 30
+      },
+      "total": {
+       "n": 281,
+       "certas_base": 128,
+       "certas": 182,
+       "ganhos": 68,
+       "perdas": 14,
+       "artigo@1": 203,
+       "artigo@8": 273
+      }
+     }
+    }
+   },
+   "por_tipo": {
+    "literal": {
+     "base": {
+      "n": 250,
+      "certas": 237,
+      "respondidas": 248,
+      "artigo@1": 238,
+      "artigo@8": 245
+     },
+     "variante": {
+      "n": 250,
+      "certas": 237,
+      "respondidas": 247,
+      "artigo@1": 238,
+      "artigo@8": 245
+     },
+     "ganhos": 3,
+     "perdas": 3
+    },
+    "temporal": {
+     "base": {
+      "n": 102,
+      "certas": 94,
+      "respondidas": 96,
+      "artigo@1": 97,
+      "artigo@8": 102
+     },
+     "variante": {
+      "n": 102,
+      "certas": 89,
+      "respondidas": 91,
+      "artigo@1": 97,
+      "artigo@8": 102
+     },
+     "ganhos": 1,
+     "perdas": 6
+    },
+    "revogada": {
+     "base": {
+      "n": 55,
+      "certas": 55,
+      "respondidas": 55,
+      "artigo@1": 55,
+      "artigo@8": 55
+     },
+     "variante": {
+      "n": 55,
+      "certas": 55,
+      "respondidas": 55,
+      "artigo@1": 55,
+      "artigo@8": 55
+     },
+     "ganhos": 0,
+     "perdas": 0
+    },
+    "sem_resposta": {
+     "base": {
+      "n": 80,
+      "certas": 74,
+      "respondidas": 6,
+      "artigo@1": 0,
+      "artigo@8": 0
+     },
+     "variante": {
+      "n": 80,
+      "certas": 75,
+      "respondidas": 5,
+      "artigo@1": 0,
+      "artigo@8": 0
+     },
+     "ganhos": 1,
+     "perdas": 0
+    },
+    "texto_alterado": {
+     "base": {
+      "n": 99,
+      "certas": 74,
+      "respondidas": 95,
+      "artigo@1": 85,
+      "artigo@8": 93
+     },
+     "variante": {
+      "n": 99,
+      "certas": 73,
+      "respondidas": 93,
+      "artigo@1": 85,
+      "artigo@8": 94
+     },
+     "ganhos": 1,
+     "perdas": 2
+    },
+    "composta": {
+     "base": {
+      "n": 100,
+      "certas": 0,
+      "respondidas": 73,
+      "artigo@1": 0,
+      "artigo@8": 68
+     },
+     "variante": {
+      "n": 100,
+      "certas": 0,
+      "respondidas": 79,
+      "artigo@1": 0,
+      "artigo@8": 73
+     },
+     "ganhos": 0,
+     "perdas": 0
+    },
+    "premissa_errada": {
+     "base": {
+      "n": 50,
+      "certas": 28,
+      "respondidas": 43,
+      "artigo@1": 32,
+      "artigo@8": 48
+     },
+     "variante": {
+      "n": 50,
+      "certas": 37,
+      "respondidas": 44,
+      "artigo@1": 40,
+      "artigo@8": 49
+     },
+     "ganhos": 10,
+     "perdas": 1
+    },
+    "real": {
+     "base": {
+      "n": 281,
+      "certas": 128,
+      "respondidas": 187,
+      "artigo@1": 162,
+      "artigo@8": 244
+     },
+     "variante": {
+      "n": 281,
+      "certas": 177,
+      "respondidas": 226,
+      "artigo@1": 203,
+      "artigo@8": 273
+     },
+     "ganhos": 65,
+     "perdas": 16
+    },
+    "coloquial": {
+     "base": {
+      "n": 281,
+      "certas": 25,
+      "respondidas": 34,
+      "artigo@1": 113,
+      "artigo@8": 196
+     },
+     "variante": {
+      "n": 281,
+      "certas": 116,
+      "respondidas": 146,
+      "artigo@1": 191,
+      "artigo@8": 238
+     },
+     "ganhos": 95,
+     "perdas": 4
+    },
+    "total": {
+     "base": {
+      "n": 1298,
+      "certas": 641,
+      "respondidas": 837,
+      "artigo@1": 782,
+      "artigo@8": 1051
+     },
+     "variante": {
+      "n": 1298,
+      "certas": 784,
+      "respondidas": 986,
+      "artigo@1": 909,
+      "artigo@8": 1129
+     },
+     "ganhos": 175,
+     "perdas": 32
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1114 @@
+{
+ "configuracao": {
+  "reranker": "cruzado",
+  "maximo": 30,
+  "llm": false,
+  "indice": "/Users/barroso/Documents/Seamless Doubt/leis-portugal/rag/indice/indice.sqlite"
+ },
+ "resumo": {
+  "decomposto": {
+   "casos": 24,
+   "artigos_essenciais": 105,
+   "artigos_top1": 20,
+   "artigos_top3": 56,
+   "artigos_top8": 78,
+   "artigos_top10": 80,
+   "artigos_top30": 90,
+   "casos_cobertos_top1": 0,
+   "casos_cobertos_top3": 2,
+   "casos_cobertos_top8": 7,
+   "casos_cobertos_top10": 8,
+   "casos_cobertos_top30": 11,
+   "casos_algum_top8": 24
+  },
+  "decomposto_com_artigos": {
+   "casos": 24,
+   "artigos_essenciais": 105,
+   "artigos_top1": 19,
+   "artigos_top3": 54,
+   "artigos_top8": 87,
+   "artigos_top10": 89,
+   "artigos_top30": 94,
+   "casos_cobertos_top1": 0,
+   "casos_cobertos_top3": 2,
+   "casos_cobertos_top8": 11,
+   "casos_cobertos_top10": 12,
+   "casos_cobertos_top30": 14,
+   "casos_algum_top8": 24
+  }
+ },
+ "por_area": {
+  "trabalho": {
+   "casos": 4,
+   "cobertos_top8_decomposto": 1,
+   "cobertos_top8_decomposto_com_artigos": 2
+  },
+  "arrendamento": {
+   "casos": 3,
+   "cobertos_top8_decomposto": 0,
+   "cobertos_top8_decomposto_com_artigos": 1
+  },
+  "consumo": {
+   "casos": 3,
+   "cobertos_top8_decomposto": 0,
+   "cobertos_top8_decomposto_com_artigos": 0
+  },
+  "familia": {
+   "casos": 4,
+   "cobertos_top8_decomposto": 2,
+   "cobertos_top8_decomposto_com_artigos": 4
+  },
+  "responsabilidade": {
+   "casos": 3,
+   "cobertos_top8_decomposto": 1,
+   "cobertos_top8_decomposto_com_artigos": 1
+  },
+  "empresas": {
+   "casos": 3,
+   "cobertos_top8_decomposto": 2,
+   "cobertos_top8_decomposto_com_artigos": 2
+  },
+  "administrativo": {
+   "casos": 4,
+   "cobertos_top8_decomposto": 1,
+   "cobertos_top8_decomposto_com_artigos": 1
+  }
+ },
+ "casos": [
+  {
+   "id": "caso4-trab-01",
+   "area": "trabalho",
+   "essenciais": [
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::43.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::65.º",
+    "Decreto-Lei n.º 91/2009 › 15.º",
+    "Decreto-Lei n.º 91/2009 › 31.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     33
+    ],
+    "topo": [
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 43.º — Licença parental exclusiva do pai",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 65.º — Regime de licenças, faltas e dispensas",
+     "Decreto-Lei n.º 91/2009, de 2009-04-09 › Artigo 15.º — Subsídio parental inicial exclusivo do pai",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 241.º — Marcação do período de férias",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 41.º — Períodos de licença parental exclusiva da mãe"
+    ],
+    "nota_topo": 6.341799259185791
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     33
+    ],
+    "topo": [
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 43.º — Licença parental exclusiva do pai",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 65.º — Regime de licenças, faltas e dispensas",
+     "Decreto-Lei n.º 91/2009, de 2009-04-09 › Artigo 15.º — Subsídio parental inicial exclusivo do pai",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 241.º — Marcação do período de férias",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 41.º — Períodos de licença parental exclusiva da mãe"
+    ],
+    "nota_topo": 2.9020559787750244
+   }
+  },
+  {
+   "id": "caso4-trab-02",
+   "area": "trabalho",
+   "essenciais": [
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::330.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::328.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::329.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     2,
+     3,
+     1
+    ],
+    "topo": [
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 329.º — Procedimento disciplinar e prescrição",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 330.º — Critério de decisão e aplicação de sanção disciplinar",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 328.º — Sanções disciplinares",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 357.º — Decisão de despedimento por facto imputável ao trabalhador",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 344.º — Caducidade de contrato de trabalho a termo certo"
+    ],
+    "nota_topo": 4.845014572143555
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     3,
+     1,
+     2
+    ],
+    "topo": [
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 328.º — Sanções disciplinares",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 329.º — Procedimento disciplinar e prescrição",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 330.º — Critério de decisão e aplicação de sanção disciplinar",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 357.º — Decisão de despedimento por facto imputável ao trabalhador",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 344.º — Caducidade de contrato de trabalho a termo certo"
+    ],
+    "nota_topo": 5.448986530303955
+   }
+  },
+  {
+   "id": "caso4-trab-03",
+   "area": "trabalho",
+   "essenciais": [
+    "Lei n.º 98/2009 › 14.º",
+    "Lei n.º 98/2009 › 18.º",
+    "Lei n.º 98/2009 › 79.º",
+    "Lei n.º 98/2009 › 179.º",
+    "Lei n.º 98/2009 › 92.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     8,
+     4,
+     5,
+     null
+    ],
+    "topo": [
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 14.º — Descaracterização do acidente",
+     "Acórdão do Supremo Tribunal de Justiça n.º 6/2013, de 2013-03-05",
+     "Acórdão do Supremo Tribunal de Justiça n.º 6/2013, de 2013-03-05",
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 79.º — Sistema e unidade de seguro",
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 179.º — Caducidade e prescrição"
+    ],
+    "nota_topo": 7.14876651763916
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     5,
+     11,
+     2,
+     8,
+     null
+    ],
+    "topo": [
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 147.º — Instrução do requerimento de pensão bonificada",
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 79.º — Sistema e unidade de seguro",
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 171.º — Acidente de trabalho",
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 178.º — Estatísticas",
+     "Lei n.º 98/2009, de 2009-09-04 › Artigo 14.º — Descaracterização do acidente"
+    ],
+    "nota_topo": 1.1404201984405518
+   }
+  },
+  {
+   "id": "caso4-trab-04",
+   "area": "trabalho",
+   "essenciais": [
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::163.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::401.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::164.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::366.º",
+    "Lei n.º 7/2009 › Anexo — CÓDIGO DO TRABALHO::162.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     5,
+     2,
+     3,
+     10
+    ],
+    "topo": [
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 163.º — Cessação de comissão de serviço",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 164.º — Efeitos da cessação da comissão de serviço",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 366.º — Compensação por despedimento colectivo",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 144.º — Informações relativas a contrato de trabalho a termo",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 401.º — Denúncia sem aviso prévio"
+    ],
+    "nota_topo": 6.686625957489014
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     3,
+     7,
+     4,
+     5,
+     2
+    ],
+    "topo": [
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 161.º — Objecto da comissão de serviço",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 162.º — Regime de contrato de trabalho em comissão de serviço",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 163.º — Cessação de comissão de serviço",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 164.º — Efeitos da cessação da comissão de serviço",
+     "Lei n.º 7/2009, de 2009-02-12 › Anexo — CÓDIGO DO TRABALHO › Artigo 366.º — Compensação por despedimento colectivo"
+    ],
+    "nota_topo": 3.6493585109710693
+   }
+  },
+  {
+   "id": "caso4-arr-01",
+   "area": "arrendamento",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1083.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1072.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1084.º",
+    "Lei n.º 6/2006 › 14.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1085.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     null,
+     4
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1083.º — Fundamento da resolução",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1072.º — Uso efectivo do locado",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1084.º — Modo de operar",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1085.º — Caducidade do direito de resolução",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1048.º — (Falta de pagamento da renda ou aluguer)"
+    ],
+    "nota_topo": 5.323124408721924
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     2,
+     1,
+     3,
+     null,
+     4
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1072.º — Uso efectivo do locado",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1083.º — Fundamento da resolução",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1084.º — Modo de operar",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1085.º — Caducidade do direito de resolução",
+     "Decreto-Lei n.º 157/2006, de 2006-08-08 › Artigo 47.º — Comunicações"
+    ],
+    "nota_topo": 3.4547770023345947
+   }
+  },
+  {
+   "id": "caso4-arr-02",
+   "area": "arrendamento",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1101.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1102.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1103.º",
+    "Lei n.º 6/2006 › 15.º-F"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     6,
+     42
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1101.º — Denúncia pelo senhorio",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1102.º — Denúncia para habitação",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1100.º — Denúncia pelo arrendatário",
+     "Lei n.º 6/2006, de 2006-02-27 › Artigo 15.º — Procedimento especial de despejo",
+     "Portaria n.º 49/2024, de 2024-02-15 › Artigo 1.º — Objeto"
+    ],
+    "nota_topo": 7.823528289794922
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     43
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1101.º — Denúncia pelo senhorio",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1102.º — Denúncia para habitação",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1103.º — Denúncia justificada",
+     "Lei n.º 13/2019, de 2019-02-12 › Artigo 15.º — Legislação complementar",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1100.º — Denúncia pelo arrendatário"
+    ],
+    "nota_topo": 2.99153470993042
+   }
+  },
+  {
+   "id": "caso4-arr-03",
+   "area": "arrendamento",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1112.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1038.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::416.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1083.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     35,
+     51
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1112.º — Transmissão da posição do arrendatário",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1038.º — (Enumeração)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1109.º — Locação de estabelecimento",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1444.º — (Trespasse a terceiro)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1110.º-A — Disposições especiais relativas à denúncia e oposição da renovação pelo senhorio"
+    ],
+    "nota_topo": 7.718132495880127
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1112.º — Transmissão da posição do arrendatário",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1038.º — (Enumeração)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 416.º — (Conhecimento do preferente)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1083.º — Fundamento da resolução",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1109.º — Locação de estabelecimento"
+    ],
+    "nota_topo": 3.635040521621704
+   }
+  },
+  {
+   "id": "caso4-cons-01",
+   "area": "consumo",
+   "essenciais": [
+    "Decreto-Lei n.º 24/2014 › 2.º",
+    "Decreto-Lei n.º 275/93 › 45.º",
+    "Decreto-Lei n.º 275/93 › 49.º",
+    "Decreto-Lei n.º 275/93 › 16.º",
+    "Decreto-Lei n.º 275/93 › 14.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     null,
+     1,
+     48,
+     9,
+     13
+    ],
+    "topo": [
+     "Decreto-Lei n.º 275/93, de 1993-08-05 › Artigo 45.º — Regime dos direitos de habitação turística",
+     "Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, de 2009-02-03 › Artigo 6.º — Direito de resolução",
+     "Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, de 2009-02-03 › Artigo 9.º — Pagamento de sinal",
+     "Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, de 2009-02-03 › Artigo 11.º — Resolução dos contratos acessórios",
+     "Decreto-Lei n.º 42-A/2013, de 2013-03-28 › ANEXO II — (a que se refere o artigo 6.º) › Artigo 18.º — Contrato de crédito coligado"
+    ],
+    "nota_topo": 3.979827404022217
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     null,
+     2,
+     48,
+     10,
+     13
+    ],
+    "topo": [
+     "Decreto-Lei n.º 133/2009, de 2009-06-02 › Artigo 18.º — Contrato de crédito coligado",
+     "Decreto-Lei n.º 275/93, de 1993-08-05 › Artigo 45.º — Regime dos direitos de habitação turística",
+     "Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, de 2009-02-03 › Artigo 6.º — Direito de resolução",
+     "Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, de 2009-02-03 › Artigo 9.º — Pagamento de sinal",
+     "Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, de 2009-02-03 › Artigo 11.º — Resolução dos contratos acessórios"
+    ],
+    "nota_topo": 5.05165433883667
+   }
+  },
+  {
+   "id": "caso4-cons-02",
+   "area": "consumo",
+   "essenciais": [
+    "Decreto-Lei n.º 24/2014 › 28.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::218.º",
+    "Decreto-Lei n.º 57/2008 › 12.º",
+    "Decreto-Lei n.º 24/2014 › 5.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     8,
+     5,
+     3,
+     12
+    ],
+    "topo": [
+     "Lei n.º 24/96, de 1996-07-31 › Artigo 9.º — Direito à proteção dos interesses económicos",
+     "Lei n.º 10/2023, de 2023-03-03 › ANEXO II — (a que se refere o artigo 9.º) › Artigo 28.º — Fornecimento de bens não solicitados",
+     "Decreto-Lei n.º 57/2008, de 2008-03-26 › Artigo 12.º — Práticas comerciais consideradas agressivas em qualquer circunstância",
+     "Decreto-Lei n.º 24/2014, de 2014-02-14 › Artigo 6.º — Confirmação da celebração do contrato celebrado à distância",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 218.º — (O silêncio como meio declarativo)"
+    ],
+    "nota_topo": 4.477478981018066
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     3,
+     6,
+     13
+    ],
+    "topo": [
+     "Decreto-Lei n.º 24/2014, de 2014-02-14 › Artigo 28.º — Fornecimento de bens não solicitados",
+     "Lei n.º 10/2023, de 2023-03-03 › ANEXO II — (a que se refere o artigo 9.º) › Artigo 29.º — Imperatividade",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 218.º — (O silêncio como meio declarativo)",
+     "Lei n.º 24/96, de 1996-07-31 › Artigo 9.º — Direito à proteção dos interesses económicos",
+     "Lei n.º 10/2023, de 2023-03-03 › ANEXO II — (a que se refere o artigo 9.º) › Artigo 28.º — Fornecimento de bens não solicitados"
+    ],
+    "nota_topo": 6.050559043884277
+   }
+  },
+  {
+   "id": "caso4-cons-03",
+   "area": "consumo",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1143.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::778.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::289.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::474.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::805.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     11,
+     2,
+     3,
+     6
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1143.º — (Forma)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 289.º — (Efeitos da declaração de nulidade e da anulação)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 474.º — (Natureza subsidiária da obrigação)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 377.º — (Documentos autenticados)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1148.º — (Falta de fixação de prazo)"
+    ],
+    "nota_topo": 4.692964553833008
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     12,
+     3,
+     4,
+     6
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1143.º — (Forma)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 220.º — (Inobservância da forma legal)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 289.º — (Efeitos da declaração de nulidade e da anulação)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 474.º — (Natureza subsidiária da obrigação)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1148.º — (Falta de fixação de prazo)"
+    ],
+    "nota_topo": 3.184760332107544
+   }
+  },
+  {
+   "id": "caso4-fam-01",
+   "area": "familia",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1720.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1714.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1762.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1756.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1720.º — (Regime imperativo da separação de bens)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1699.º — (Restrições ao princípio da liberdade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1714.º — (Imutabilidade das convenções antenupciais e do regime de bens resultante da lei)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1762.º — (Regime imperativo da separação de bens)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1756.º — (Forma)"
+    ],
+    "nota_topo": 7.720210552215576
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1720.º — (Regime imperativo da separação de bens)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1699.º — (Restrições ao princípio da liberdade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1714.º — (Imutabilidade das convenções antenupciais e do regime de bens resultante da lei)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1762.º — (Regime imperativo da separação de bens)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1756.º — (Forma)"
+    ],
+    "nota_topo": 3.6529994010925293
+   }
+  },
+  {
+   "id": "caso4-fam-02",
+   "area": "familia",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1793.º",
+    "Lei n.º 41/2013 › Anexo — CÓDIGO DE PROCESSO CIVIL::990.º",
+    "Lei n.º 41/2013 › Anexo — CÓDIGO DE PROCESSO CIVIL::931.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1682.º-A"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     21,
+     3
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1793.º — (Casa de morada da família)",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 990.º — Atribuição da casa de morada de família",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1682.º-A — (Alienação ou oneração de imóveis e de estabelecimento comercial)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1687.º — (Sanções)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1105.º — Comunicabilidade e transmissão em vida para o cônjuge"
+    ],
+    "nota_topo": 5.18882417678833
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     6,
+     4,
+     5,
+     2
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Artigo 17.º — (Conversão da separação em divórcio)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1682.º-A — (Alienação ou oneração de imóveis e de estabelecimento comercial)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1687.º — (Sanções)",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 990.º — Atribuição da casa de morada de família",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 931.º — Tentativa de conciliação"
+    ],
+    "nota_topo": 4.235398769378662
+   }
+  },
+  {
+   "id": "caso4-fam-03",
+   "area": "familia",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::2104.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::2113.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::2109.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::2108.º",
+    "Lei n.º 41/2013 › Anexo — CÓDIGO DE PROCESSO CIVIL::1104.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2104.º — (Noção)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2113.º — (Dispensa da colação)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2109.º — (Valor dos bens doados)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2108.º — (Como se efectua a conferência)",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 1104.º — Oposição, impugnação e reclamação"
+    ],
+    "nota_topo": 6.771856784820557
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     4,
+     3,
+     2,
+     6
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2104.º — (Noção)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2108.º — (Como se efectua a conferência)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2109.º — (Valor dos bens doados)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2113.º — (Dispensa da colação)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 2156.º — (Legítima)"
+    ],
+    "nota_topo": 4.713494777679443
+   }
+  },
+  {
+   "id": "caso4-fam-04",
+   "area": "familia",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1826.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1838.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1839.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1842.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::1846.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     42,
+     25,
+     2,
+     4,
+     3
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1823.º — (Impugnação da presunção de paternidade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1839.º — (Fundamento e legitimidade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1846.º — (Legitimidade passiva)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1842.º — (Prazos)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1848.º — (Casos em que não é admitido o reconhecimento)"
+    ],
+    "nota_topo": 6.3726959228515625
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1826.º — (Presunção de paternidade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1838.º — (Impugnação da paternidade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1839.º — (Fundamento e legitimidade)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1841.º — (Acção do Ministério Público)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 1842.º — (Prazos)"
+    ],
+    "nota_topo": 4.796520709991455
+   }
+  },
+  {
+   "id": "caso4-resp-01",
+   "area": "responsabilidade",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::492.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::487.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::498.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::562.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     22,
+     4,
+     null
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 492.º — (Danos causados por edifícios ou outras obras)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 344.º — (Inversão do ónus da prova)",
+     "Decreto-Lei n.º 555/99, de 1999-12-16 › Artigo 89.º — Dever de conservação",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 498.º — (Prescrição)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 566.º — (Indemnização em dinheiro)"
+    ],
+    "nota_topo": 8.897268295288086
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 492.º — (Danos causados por edifícios ou outras obras)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 487.º — (Culpa)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 498.º — (Prescrição)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 562.º — (Princípio geral)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 566.º — (Indemnização em dinheiro)"
+    ],
+    "nota_topo": 4.698842525482178
+   }
+  },
+  {
+   "id": "caso4-resp-02",
+   "area": "responsabilidade",
+   "essenciais": [
+    "Decreto-Lei n.º 72/2008 › Anexo — Regime jurídico do contrato de seguro::24.º",
+    "Decreto-Lei n.º 72/2008 › Anexo — Regime jurídico do contrato de seguro::188.º",
+    "Decreto-Lei n.º 72/2008 › Anexo — Regime jurídico do contrato de seguro::25.º",
+    "Decreto-Lei n.º 72/2008 › Anexo — Regime jurídico do contrato de seguro::26.º",
+    "Decreto-Lei n.º 72/2008 › Anexo — Regime jurídico do contrato de seguro::121.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     4,
+     2,
+     3,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 24.º — Declaração inicial do risco",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 25.º — Omissões ou inexactidões dolosas",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 26.º — Omissões ou inexactidões negligentes",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 188.º — Incontestabilidade",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 121.º — Prescrição"
+    ],
+    "nota_topo": 6.912411689758301
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     6,
+     8,
+     7,
+     1,
+     9
+    ],
+    "topo": [
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 26.º — Omissões ou inexactidões negligentes",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 28.º — Regime comum",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Artigo 3.º — Contratos renováveis",
+     "Decreto-Lei n.º 72/2008, de 2008-04-16 › Anexo — Regime jurídico do contrato de seguro › Artigo 13.º — Imperatividade relativa",
+     "Lei n.º 139/2015, de 2015-09-07 › Anexo I — ESTATUTO DA ORDEM DOS CONTABILISTAS CERTIFICADOS › Artigo 121.º — Responsabilidade civil das sociedades profissionais de contabilistas certificados e das sociedades multidisciplinares"
+    ],
+    "nota_topo": 3.594409227371216
+   }
+  },
+  {
+   "id": "caso4-resp-03",
+   "area": "responsabilidade",
+   "essenciais": [
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::800.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::799.º",
+    "Decreto-Lei n.º 446/85 › 17.º",
+    "Decreto-Lei n.º 446/85 › 18.º",
+    "Decreto-Lei n.º 47344 › Anexo — CÓDIGO CIVIL::309.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     76,
+     3,
+     6
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 800.º — (Actos dos representantes legais ou auxiliares)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 799.º — (Presunção de culpa e apreciação desta)",
+     "Decreto-Lei n.º 446/85, de 1985-10-25 › Artigo 18.º — Cláusulas absolutamente proibidas",
+     "Decreto-Lei n.º 486/99, de 1999-11-13 › Anexo — CÓDIGO DOS VALORES MOBILIÁRIOS › Artigo 324.º — Responsabilidade contratual",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 809.º — (Renúncia do credor aos seus direitos)"
+    ],
+    "nota_topo": 6.074663162231445
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     76,
+     7,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 800.º — (Actos dos representantes legais ou auxiliares)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 799.º — (Presunção de culpa e apreciação desta)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 798.º — (Responsabilidade do devedor)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 809.º — (Renúncia do credor aos seus direitos)",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 309.º — (Prazo ordinário)"
+    ],
+    "nota_topo": 4.312249660491943
+   }
+  },
+  {
+   "id": "caso4-emp-01",
+   "area": "empresas",
+   "essenciais": [
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::214.º",
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::215.º",
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::216.º",
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::292.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     7
+    ],
+    "topo": [
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 214.º — (Direito dos sócios à informação)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 215.º — (Impedimento ao exercício do direito do sócio)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 216.º — (Inquérito judicial)",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 1050.º — Medidas cautelares",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 181.º — (Direito dos sócios à informação)"
+    ],
+    "nota_topo": 7.603433132171631
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     8
+    ],
+    "topo": [
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 214.º — (Direito dos sócios à informação)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 215.º — (Impedimento ao exercício do direito do sócio)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 216.º — (Inquérito judicial)",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 1048.º — Requerimento",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 1050.º — Medidas cautelares"
+    ],
+    "nota_topo": 5.109833717346191
+   }
+  },
+  {
+   "id": "caso4-emp-02",
+   "area": "empresas",
+   "essenciais": [
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::231.º",
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::230.º",
+    "Decreto-Lei n.º 262/86 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS::228.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     3,
+     2,
+     8
+    ],
+    "topo": [
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 229.º — (Cláusulas contratuais)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 230.º — (Pedido e prestação do consentimento)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 231.º — (Recusa do consentimento)",
+     "Decreto-Lei n.º 403/86, de 1986-12-03 › Anexo — CÓDIGO DO REGISTO COMERCIAL › Artigo 67.º-C — Registo da cisão",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 233.º — (Pressupostos da amortização)"
+    ],
+    "nota_topo": 6.303759574890137
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     4,
+     3,
+     1
+    ],
+    "topo": [
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 228.º — Transmissão entre vivos e cessão de quotas",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 229.º — (Cláusulas contratuais)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 230.º — (Pedido e prestação do consentimento)",
+     "Decreto-Lei n.º 262/86, de 1986-09-02 › Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS › Artigo 231.º — (Recusa do consentimento)",
+     "Decreto-Lei n.º 403/86, de 1986-12-03 › Anexo — CÓDIGO DO REGISTO COMERCIAL › Artigo 67.º-C — Registo da cisão"
+    ],
+    "nota_topo": 4.652105808258057
+   }
+  },
+  {
+   "id": "caso4-emp-03",
+   "area": "empresas",
+   "essenciais": [
+    "Decreto-Lei n.º 53/2004 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS::104.º",
+    "Decreto-Lei n.º 53/2004 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS::102.º",
+    "Decreto-Lei n.º 53/2004 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS::141.º",
+    "Decreto-Lei n.º 53/2004 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS::37.º",
+    "Decreto-Lei n.º 53/2004 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS::146.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     3,
+     14,
+     null,
+     4
+    ],
+    "topo": [
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 104.º — Venda com reserva de propriedade e operações semelhantes",
+     "Decreto-Lei n.º 47344, de 1966-11-25 › Anexo — CÓDIGO CIVIL › Artigo 409.º — (Reserva da propriedade)",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 102.º — Princípio geral quanto a negócios ainda não cumpridos",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 146.º — Verificação ulterior de créditos ou de outros direitos",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 103.º — Prestações indivisíveis"
+    ],
+    "nota_topo": 3.0433008670806885
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     2,
+     3,
+     null,
+     4
+    ],
+    "topo": [
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 104.º — Venda com reserva de propriedade e operações semelhantes",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 102.º — Princípio geral quanto a negócios ainda não cumpridos",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 141.º — Aplicabilidade das disposições relativas à reclamação e verificação de créditos",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 146.º — Verificação ulterior de créditos ou de outros direitos",
+     "Decreto-Lei n.º 53/2004, de 2004-03-18 › Anexo — CÓDIGO DA INSOLVÊNCIA E DA RECUPERAÇÃO DE EMPRESAS › Artigo 128.º — Reclamação de créditos"
+    ],
+    "nota_topo": 0.29511788487434387
+   }
+  },
+  {
+   "id": "caso4-adm-01",
+   "area": "administrativo",
+   "essenciais": [
+    "Decreto-Lei n.º 4/2015 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO::185.º",
+    "Decreto-Lei n.º 4/2015 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO::191.º",
+    "Decreto-Lei n.º 4/2015 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO::87.º",
+    "Decreto-Lei n.º 4/2015 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO::189.º",
+    "Lei n.º 15/2002 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS::59.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     101,
+     3,
+     16
+    ],
+    "topo": [
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 185.º — Natureza e fundamentos",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 191.º — Regime geral",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 189.º — Efeitos das impugnações de atos administrativos",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 106.º — Efeito interruptivo do prazo de impugnação",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 58.º — Prazos"
+    ],
+    "nota_topo": 6.655063152313232
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     3,
+     101,
+     2,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 185.º — Natureza e fundamentos",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 189.º — Efeitos das impugnações de atos administrativos",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 191.º — Regime geral",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 58.º — Prazos",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 59.º — Início dos prazos de impugnação"
+    ],
+    "nota_topo": 4.687130928039551
+   }
+  },
+  {
+   "id": "caso4-adm-02",
+   "area": "administrativo",
+   "essenciais": [
+    "Lei n.º 35/2014 › Anexo — Lei Geral do Trabalho em Funções Públicas::178.º",
+    "Lei n.º 35/2014 › Anexo — Lei Geral do Trabalho em Funções Públicas::12.º",
+    "Lei n.º 15/2002 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS::58.º",
+    "Lei n.º 35/2014 › Anexo — Lei Geral do Trabalho em Funções Públicas::225.º",
+    "Lei n.º 35/2014 › 3.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     1,
+     2,
+     4,
+     3,
+     null
+    ],
+    "topo": [
+     "Lei n.º 35/2014, de 2014-06-20 › Anexo — Lei Geral do Trabalho em Funções Públicas › Artigo 178.º — Prescrição da infração disciplinar e do procedimento disciplinar",
+     "Lei n.º 35/2014, de 2014-06-20 › Anexo — Lei Geral do Trabalho em Funções Públicas › Artigo 12.º — Jurisdição competente",
+     "Lei n.º 35/2014, de 2014-06-20 › Anexo — Lei Geral do Trabalho em Funções Públicas › Artigo 225.º — Recurso hierárquico ou tutelar",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 58.º — Prazos",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 193.º — Regime geral"
+    ],
+    "nota_topo": 3.9996564388275146
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     1,
+     4,
+     2,
+     5,
+     null
+    ],
+    "topo": [
+     "Lei n.º 35/2014, de 2014-06-20 › Anexo — Lei Geral do Trabalho em Funções Públicas › Artigo 178.º — Prescrição da infração disciplinar e do procedimento disciplinar",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 58.º — Prazos",
+     "Lei n.º 15/2002, de 2002-02-22 › Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS › Artigo 59.º — Início dos prazos de impugnação",
+     "Lei n.º 35/2014, de 2014-06-20 › Anexo — Lei Geral do Trabalho em Funções Públicas › Artigo 12.º — Jurisdição competente",
+     "Lei n.º 35/2014, de 2014-06-20 › Anexo — Lei Geral do Trabalho em Funções Públicas › Artigo 225.º — Recurso hierárquico ou tutelar"
+    ],
+    "nota_topo": 4.925859451293945
+   }
+  },
+  {
+   "id": "caso4-adm-03",
+   "area": "administrativo",
+   "essenciais": [
+    "Decreto-Lei n.º 555/99 › 6.º-A",
+    "Decreto-Lei n.º 555/99 › 102.º-A",
+    "Decreto-Lei n.º 555/99 › 106.º",
+    "Decreto-Lei n.º 4/2015 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO::87.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     60,
+     11,
+     3,
+     24
+    ],
+    "topo": [
+     "Regulamento n.º 22-B/2023, de 2023-01-11 › Artigo 5.º — Obras de escassa relevância urbanística",
+     "Regulamento n.º 1235/2024, de 2024-10-25 › Artigo III/18.º — Noção",
+     "Decreto-Lei n.º 555/99, de 1999-12-16 › Artigo 106.º — Demolição da obra e reposição do terreno",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 121.º — Direito de audiência prévia",
+     "Regulamento n.º 490/2012, de 2012-11-28 › Artigo 8.º — Isenção de controlo prévio"
+    ],
+    "nota_topo": 6.3258137702941895
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     63,
+     15,
+     8,
+     5
+    ],
+    "topo": [
+     "Decreto-Lei n.º 15/2022, de 2022-01-14 › Artigo 48.º — Regime jurídico da urbanização e da edificação",
+     "Edital n.º 662/2022, de 2022-05-17",
+     "Regulamento n.º 1222/2025, de 2025-11-07 › ANEXO — (a que se refere o artigo 14.º) › Artigo B-1/44.º-A — Obras suscetíveis de legalização",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 121.º — Direito de audiência prévia",
+     "Decreto-Lei n.º 4/2015, de 2015-01-07 › Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO › Artigo 87.º — Contagem dos prazos"
+    ],
+    "nota_topo": 5.035811901092529
+   }
+  },
+  {
+   "id": "caso4-adm-04",
+   "area": "administrativo",
+   "essenciais": [
+    "Decreto-Lei n.º 398/98 › Anexo — Lei geral tributária::52.º",
+    "Decreto-Lei n.º 433/99 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO::169.º",
+    "Decreto-Lei n.º 433/99 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO::170.º"
+   ],
+   "decomposto": {
+    "posicoes": [
+     2,
+     1,
+     3
+    ],
+    "topo": [
+     "Decreto-Lei n.º 433/99, de 1999-10-26 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO › Artigo 169.º — Suspensão da execução. Garantias",
+     "Decreto-Lei n.º 398/98, de 1998-12-17 › Anexo — Lei geral tributária › Artigo 52.º — Garantia da cobrança da prestação tributária",
+     "Decreto-Lei n.º 433/99, de 1999-10-26 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO › Artigo 170.º — Dispensa da prestação de garantia",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 738.º — Bens parcialmente penhoráveis",
+     "Decreto-Lei n.º 433/99, de 1999-10-26 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO › Artigo 70.º — Apresentação, fundamentos e prazo da reclamação graciosa"
+    ],
+    "nota_topo": 5.893090724945068
+   },
+   "decomposto_com_artigos": {
+    "posicoes": [
+     3,
+     1,
+     2
+    ],
+    "topo": [
+     "Decreto-Lei n.º 433/99, de 1999-10-26 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO › Artigo 169.º — Suspensão da execução. Garantias",
+     "Decreto-Lei n.º 433/99, de 1999-10-26 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO › Artigo 170.º — Dispensa da prestação de garantia",
+     "Decreto-Lei n.º 398/98, de 1998-12-17 › Anexo — Lei geral tributária › Artigo 52.º — Garantia da cobrança da prestação tributária",
+     "Lei n.º 41/2013, de 2013-06-26 › Anexo — CÓDIGO DE PROCESSO CIVIL › Artigo 738.º — Bens parcialmente penhoráveis",
+     "Decreto-Lei n.º 433/99, de 1999-10-26 › Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO › Artigo 70.º — Apresentação, fundamentos e prazo da reclamação graciosa"
+    ],
+    "nota_topo": 1.8325002193450928
+   }
+  }
+ ]
+}

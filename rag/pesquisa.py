@@ -706,3 +706,22 @@ class Pesquisa:
         for j in self.julgamentos(r):
             if j["sentido"] == "declara_fog" and (j["data"] or "") <= data:
                 r.avisos.append(aviso_declaracao(j, r.desde))
+
+
+# A pesquisa da aplicação e do `./perguntar` desde a 0.1.2 (`rag/README.md`, «Aplicação 0.1.2: o que se ligou»).
+NOTAS_GUARDADAS = 20_000  # cerca de 600 perguntas a 30 candidatos; acima disto o reranker esquece-as
+
+
+def abrir(caminho: Path | None = None, tipo_reranker: str = "cruzado") -> Pesquisa:
+    """A pesquisa como a aplicação a usa: com o reranker cruzado, as notas são estáveis e o reranker lê as perguntas do artigo.
+
+    Com outro reranker, ou sem nenhum (`tipo_reranker="nenhum"`), fica como sempre foi: essas variantes não se mediram.
+    Num índice sem perguntas por artigo, o reranker não tem perguntas para ler e o limiar sem LLM continua a ser 3
+    (`rag.resposta.limiar_por_omissao`)."""
+    if tipo_reranker == "nenhum":
+        return Pesquisa(caminho)
+    from rag.modelos import Reranker
+
+    if tipo_reranker != "cruzado":
+        return Pesquisa(caminho, reranker=Reranker(tipo_reranker))
+    return Pesquisa(caminho, reranker=Reranker("cruzado", estavel=True, limite_notas=NOTAS_GUARDADAS), reranker_com_perguntas=True)
