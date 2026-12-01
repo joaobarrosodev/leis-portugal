@@ -5,3 +5,7 @@
 2 - Se nem o exequente nem o executado indicarem bens penhoráveis no prazo de 10 dias, extingue-se sem mais a execução.
 
 3 - No caso previsto no n.º 1, quando a execução tenha início com dispensa de citação prévia, o executado é citado; se o exequente não indicar bens penhoráveis, tendo-se frustrado a citação pessoal do executado, não há lugar à sua citação edital deste e extingue-se a execução nos termos do número anterior.
+
+4 - No caso de o executado ser o Estado, o agente de execução solicita à Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., que identifique, no prazo máximo de 5 dias, as contas bancárias a serem objeto da ordem de penhora.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.

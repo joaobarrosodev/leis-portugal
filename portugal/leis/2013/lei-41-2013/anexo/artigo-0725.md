@@ -1,19 +1,23 @@
-###### Artigo 725.º — Recusa do requerimento
+###### Artigo 725.º — Recusa da submissão e recusa do requerimento
 
-1 - A secretaria recusa receber o requerimento, no prazo de 10 dias a contar da distribuição, indicando por escrito o respetivo fundamento, quando:
+1 - O sistema de informação de suporte à atividade dos tribunais apenas permite a submissão do requerimento executivo se forem preenchidos os campos do formulário relativos às informações obrigatórias previstas nas alíneas a), b), d) e g), na primeira parte da alínea h) e na alínea k) do n.º 1 do artigo anterior, bem como se for indicado se as diligências executivas são realizadas por agente de execução ou oficial de justiça.
 
-a) Não obedeça ao modelo aprovado;
+2 - Submetido o requerimento executivo, compete à secretaria recusar o seu recebimento, indicando por escrito o fundamento, caso:
 
-b) Não indique o fim da execução;
+a) Se verifique a omissão dos requisitos previstos nas alíneas e) e f) do n.º 1 do artigo anterior;
 
-c) Se verifique a omissão dos requisitos previstos nas alíneas a), b), d) a h) e k) do n.º 1 do artigo anterior;
+b) Não seja apresentada a cópia ou o original do título executivo, de acordo com o previsto na alínea a) do n.º 4 do artigo anterior;
 
-d) Não seja apresentada a cópia ou o original do título executivo, de acordo com o previsto na alínea a) do n.º 4 do artigo anterior;
+c) Não seja acompanhada do documento previsto na alínea c) do n.º 4 do artigo anterior.
 
-e) Não seja acompanhada do documento previsto na alínea c) do n.º 4 do artigo anterior.
+3 - Sendo o requerimento apresentado por uma das formas previstas nas alíneas a) e b) do n.º 7 do artigo 144.º, compete à secretaria recusar o recebimento da petição inicial por um dos fundamentos previstos nos números anteriores, assim como por não obedecer ao modelo aprovado, indicando por escrito o fundamento da rejeição.
 
-2 - Do ato de recusa cabe reclamação para o juiz, cuja decisão é irrecorrível, salvo quando se funde na falta de exposição dos factos.
+4 - A recusa pela secretaria a que se referem o n.º 2 e o número anterior realiza-se nos termos definidos na portaria prevista no n.º 2 do artigo 132.º, procedendo-se à notificação da mesma ao requerente.
 
-3 - O exequente pode apresentar, outro requerimento executivo, bem como o documento ou elementos em falta nos 10 dias subsequentes à recusa de recebimento ou à notificação da decisão judicial que a confirme, considerando-se o novo requerimento apresentado na data da primeira apresentação.
+5 - Do ato de recusa cabe reclamação para o juiz, cuja decisão é irrecorrível, salvo quando se funde na falta de exposição dos factos.
 
-4 - Findo o prazo referido no número anterior sem que tenha sido apresentado outro requerimento ou o documento ou elementos em falta, extingue-se a execução, sendo disso notificado o exequente.
+6 - O exequente pode apresentar, outro requerimento executivo, bem como o documento ou elementos em falta nos 10 dias subsequentes à recusa de recebimento ou à notificação da decisão judicial que a confirme, considerando-se o novo requerimento apresentado na data da primeira apresentação.
+
+7 - Findo o prazo referido no número anterior sem que tenha sido apresentado outro requerimento ou o documento ou elementos em falta, extingue-se a execução, sendo disso notificado o exequente.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.

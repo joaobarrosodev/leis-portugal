@@ -1,6 +1,6 @@
 ###### Artigo 590.º — Gestão inicial do processo
 
-1 - Nos casos em que, por determinação legal ou do juiz, seja apresentada a despacho liminar, a petição é indeferida quando o pedido seja manifestamente improcedente ou ocorram, de forma evidente, exceções dilatórias insupríveis e de que o juiz deva conhecer oficiosamente, aplicando-se o disposto no artigo 560.º.
+1 - Nos casos em que, por determinação legal ou do juiz, seja apresentada a despacho liminar, a petição é indeferida quando o pedido seja manifestamente improcedente ou ocorram, de forma evidente, exceções dilatórias insupríveis e de que o juiz deva conhecer oficiosamente, aplicando-se o disposto no n.º 1 do artigo 560.º
 
 2 - Findos os articulados, o juiz profere, sendo caso disso, despacho pré-saneador destinado a:
 
@@ -19,3 +19,5 @@ c) Determinar a junção de documentos com vista a permitir a apreciação de ex
 6 - As alterações à matéria de facto alegada, previstas nos n.os 4 e 5, devem conformar-se com os limites estabelecidos no artigo 265.º, se forem introduzidas pelo autor, e nos artigos 573.º e 574.º, quando o sejam pelo réu.
 
 7 - Não cabe recurso do despacho de convite ao suprimento de irregularidades, insuficiências ou imprecisões dos articulados.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.

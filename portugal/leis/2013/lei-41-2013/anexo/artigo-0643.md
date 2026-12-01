@@ -8,6 +8,8 @@
 
 4 - A reclamação, logo que distribuída, é apresentada ao relator, que, em 10 dias, profere decisão que admita o recurso ou o mande subir ou mantenha o despacho reclamado, a qual é suscetível de impugnação, nos termos previstos no n.º 3 do artigo 652.º.
 
-5 - Se o relator não se julgar suficientemente elucidado com os documentos referidos no n.º 3, pode requisitar ao tribunal recorrido os esclarecimentos ou as certidões que entenda necessários.
+5 - Se o relator não se julgar suficientemente elucidado com os documentos referidos no n.º 3, pode requisitar ao tribunal recorrido os esclarecimentos que entenda necessários, bem como consultar todo o processo no sistema de informação de suporte à atividade dos tribunais.
 
 6 - Se a reclamação for deferida, o relator requisita o processo principal ao tribunal recorrido, que o fará subir no prazo de 10 dias.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.

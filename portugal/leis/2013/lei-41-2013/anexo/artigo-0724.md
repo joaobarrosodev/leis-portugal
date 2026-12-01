@@ -2,7 +2,11 @@
 
 1 - No requerimento executivo, dirigido ao tribunal de execução, o exequente:
 
-a) Identifica as partes, indicando os seus nomes, domicílios ou sedes e números de identificação fiscal, e, sempre que possível, profissões, locais de trabalho, filiação e números de identificação civil;
+a) Identifica as partes, indicando:
+
+i) Quanto ao requerente, o seu nome, domicílio ou sede, local de trabalho, número de identificação fiscal e número de identificação civil ou número de identificação de pessoa coletiva;
+
+ii) Quanto às demais partes, o seu nome, o seu domicílio, ou que se encontra ausente em parte incerta, ou sede, bem como, sem prejuízo de poder declarar a impossibilidade de obter esta informação, o local de trabalho, o número de identificação fiscal e o número de identificação civil ou o número de identificação de pessoa coletiva;
 
 b) Indica o domicílio profissional do mandatário judicial;
 
@@ -45,5 +49,7 @@ a) Na data do pagamento da quantia inicialmente devida ao agente de execução a
 b) Quando aplicável, na data do pagamento da retribuição prevista no n.º 8 do artigo 749.º, nos casos em que este ocorra após a data referida na alínea anterior.
 
 7 - Aplicam-se ao disposto no número anterior os n.os 9 e 10 do artigo 552.º, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

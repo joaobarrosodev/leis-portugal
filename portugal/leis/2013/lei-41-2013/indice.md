@@ -1354,9 +1354,9 @@
 
 [Artigo 557.º — Pedido de prestações vincendas](anexo/artigo-0557.md)
 
-[Artigo 558.º — Recusa da petição pela secretaria](anexo/artigo-0558.md)
+[Artigo 558.º — Recusa da submissão da petição e recusa da petição pela secretaria](anexo/artigo-0558.md)
 
-[Artigo 559.º — Reclamação e recurso do não recebimento](anexo/artigo-0559.md)
+[Artigo 559.º — Reclamação e recurso da recusa da petição](anexo/artigo-0559.md)
 
 [Artigo 560.º — Benefício concedido ao autor](anexo/artigo-0560.md)
 
@@ -1752,7 +1752,7 @@
 
 [Artigo 724.º — Requerimento executivo](anexo/artigo-0724.md)
 
-[Artigo 725.º — Recusa do requerimento](anexo/artigo-0725.md)
+[Artigo 725.º — Recusa da submissão e recusa do requerimento](anexo/artigo-0725.md)
 
 [Artigo 726.º — Despacho liminar e citação do executado](anexo/artigo-0726.md)
 

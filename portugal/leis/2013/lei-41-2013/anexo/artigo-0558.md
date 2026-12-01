@@ -1,27 +1,19 @@
-###### Artigo 558.º — Recusa da petição pela secretaria
+###### Artigo 558.º — Recusa da submissão da petição e recusa da petição pela secretaria
 
-1 - São fundamentos de rejeição da petição inicial os seguintes factos:
+1 - O sistema de informação de suporte à atividade dos tribunais não permite a submissão da petição inicial se não forem preenchidos os campos do formulário relativos às informações obrigatórias previstas nas alíneas a), b), c) e f) do n.º 1 do artigo 552.º
 
-a) Não tenha endereço ou esteja endereçada a outro tribunal, juízo do mesmo tribunal ou autoridade;
+2 - Submetida a petição inicial, compete à secretaria recusá-la, indicando por escrito o fundamento, caso:
 
-b) Omita a identificação das partes e dos elementos a que alude a alínea a) do n.º 1 do artigo 552.º que dela devam obrigatoriamente constar;
+a) Não tenha sido comprovado o prévio pagamento da taxa de justiça devida ou a concessão de apoio judiciário, exceto no caso previsto no n.º 9 do artigo 552.º;
 
-c) Não indique o domicílio profissional do mandatário judicial;
+b) Não esteja assinada;
 
-d) Não indique a forma do processo;
+c) Não esteja redigida em língua portuguesa;
 
-e) Omita a indicação do valor da causa;
+3 - Sendo a petição inicial apresentada por uma das formas previstas nas alíneas a) e b) do n.º 7 do artigo 144.º, compete à secretaria recusá-la, por um dos fundamentos previstos nos números anteriores ou por o papel utilizado não obedecer aos requisitos regulamentares, indicando por escrito o fundamento.
 
-f) Não tenha sido comprovado o prévio pagamento da taxa de justiça devida ou a concessão de apoio judiciário, exceto no caso previsto no n.º 9 do artigo 552.º;
+4 - A recusa pela secretaria a que se referem os n.os 2 e 3 realiza-se nos termos definidos na portaria prevista no n.º 2 do artigo 132.º, procedendo-se à notificação da mesma ao autor.
 
-g) Não esteja assinada;
-
-h) Não esteja redigida em língua portuguesa;
-
-i) O papel utilizado não obedeça aos requisitos regulamentares.
-
-2 - A verificação dos fundamentos de rejeição elencados no número anterior é efetuada pelo sistema de informação de suporte à atividade dos tribunais, ou, quando tal não seja tecnicamente possível, pela secretaria, nos termos definidos na portaria prevista no n.º 2 do artigo 132.º
-
-3 - Sendo a petição inicial apresentada por uma das formas previstas nas alíneas a) a c) do n.º 7 do artigo 144.º, compete à secretaria recusar o recebimento da petição inicial, indicando por escrito o fundamento da rejeição.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

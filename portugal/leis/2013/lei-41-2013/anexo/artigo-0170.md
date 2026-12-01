@@ -10,7 +10,9 @@
 
 5 - As certidões eletrónicas previstas no presente artigo são documentos autênticos, nos mesmos termos e para os mesmos efeitos que as certidões em papel.
 
-6 - Sempre que a emissão de certidão seja efetuada oficiosamente pelo tribunal, deve ser feita em formato eletrónico.
+6 - Sempre que a emissão de certidão de um termo ou ato processual relativo a um processo seja efetuada oficiosamente pelo tribunal para utilização no contexto do mesmo processo, nomeadamente para cumprimento de dispositivo legal que determine a sua transmissão a outra entidade, esta deve ser feita em formato eletrónico e não é considerada um encargo, para efeito de custas.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16
 

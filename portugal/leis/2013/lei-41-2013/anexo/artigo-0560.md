@@ -1,5 +1,9 @@
 ###### Artigo 560.º — Benefício concedido ao autor
 
-Quando se trate de causa que não importe a constituição de mandatário, a parte não esteja patrocinada e a petição inicial seja apresentada por uma das formas previstas nas alíneas a) a c) do n.º 7 do artigo 144.º, o autor pode apresentar outra petição ou juntar o documento a que se refere a primeira parte do disposto na alínea f) do artigo 558.º, dentro dos 10 dias subsequentes à recusa de recebimento ou de distribuição da petição, ou à notificação da decisão judicial que a haja confirmado, considerando-se a ação proposta na data em que a primeira petição foi apresentada em juízo.
+1 - Quando a petição inicial for recusada, o autor pode apresentar outra petição ou juntar o documento a que se refere a primeira parte da alínea a) do n.º 2 do artigo 558.º nos 10 dias subsequentes à recusa da petição ou à notificação da decisão judicial que a haja confirmado, considerando-se a ação proposta na data em que a primeira petição foi apresentada em juízo.
+
+2 - Nos casos previstos no número anterior, a petição inicial que já tenha sido distribuída é novamente levada à distribuição, ainda que o autor apenas tenha juntado o documento a que se refere a primeira parte da alínea a) do n.º 2 do artigo 558.º
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 164/2026 - Diário da República n.º 151/2026, Série I de 2026-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16
