@@ -49,7 +49,9 @@ jobs:
           ETIQUETA: ${{ inputs.etiqueta }}
         run: |
           etiqueta="${ETIQUETA:-exportacao-$(date -u +%F)}"
-          gh release create "$etiqueta" \
+          # --latest=false: a Release «última» tem de ser a da aplicação, porque os botões de descarga do
+          # site apontam para releases/latest/download/. De 27/11 a 30/11/2026 deram 404 por causa disto.
+          gh release create "$etiqueta" --latest=false \
             exports/catalogo.jsonl.gz \
             exports/documentos.parquet \
             exports/relacoes.parquet \

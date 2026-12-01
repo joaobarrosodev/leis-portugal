@@ -76,6 +76,10 @@ class DreApiError(FetchError):
     """O DRE respondeu fora do contrato esperado (provável redeploy)."""
 
 
+class DreEmptyRecord(DreApiError):
+    """A página do diploma vem vazia (o registo «por omissão»: Id 0, datas de 1900-01-01)."""
+
+
 def split_sitemap_ref(ref: str) -> tuple[str, str]:
     """`/dr/detalhe/lei/29-2026-1135578391` -> (`lei`, `29-2026-1135578391`)."""
     match = _SITEMAP_REF.search(ref or "")
@@ -235,14 +239,22 @@ class DreClient:
 
     # ------------------------------------------------------------------ Série I
 
-    def documents_by_date(self, iso_date: str) -> list[dict[str, Any]]:
-        """Todos os documentos da 1.ª Série publicados numa data."""
+    def issues_by_date(self, iso_date: str) -> list[dict[str, Any]]:
+        """Os números da 1.ª Série publicados numa data (com suplementos), cada um com os seus documentos."""
         data = self.session.call("documents_by_date", {"DataSelecionada": iso_date})
         issues = (data.get("DiarioByDiaList") or {}).get("List")
         if issues is None:
             # Uma lista vazia é um dia sem Diário; a falta da lista é uma mudança do DRE.
             raise DreApiError(f"documents_by_date({iso_date}) sem DiarioByDiaList; chaves: {sorted(data)}")
-        return [document for issue in issues for document in ((issue.get("DiplomaLegiList") or {}).get("List") or [])]
+        return issues
+
+    def documents_by_date(self, iso_date: str) -> list[dict[str, Any]]:
+        """Todos os documentos da 1.ª Série publicados numa data."""
+        return [
+            document
+            for issue in self.issues_by_date(iso_date)
+            for document in ((issue.get("DiplomaLegiList") or {}).get("List") or [])
+        ]
 
     def published_detail(self, ref: str) -> dict[str, Any]:
         tipo, key = split_sitemap_ref(ref)
@@ -256,7 +268,7 @@ class DreClient:
         if not isinstance(detail, dict) or not any(
             str(detail.get(name) or "").strip() for name in ("Numero", "ELI", "Titulo", "Sumario", "Texto", "TextoFormatado")
         ):
-            raise DreApiError(f"published_detail devolveu um registo vazio para {ref}.")
+            raise DreEmptyRecord(f"published_detail devolveu um registo vazio para {ref}.")
         return detail
 
     def associations(self, ref: str, association_id: str) -> dict[str, Any]:

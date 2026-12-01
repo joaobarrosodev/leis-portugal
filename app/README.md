@@ -26,9 +26,25 @@ python app/leis_portugal_app.py --verificar "Qual o prazo para pagar uma coima?"
 pyinstaller app/leis-portugal.spec --noconfirm
 ```
 
-O resultado fica em `dist/Leis de Portugal.app` no Mac (cerca de 210 MB) ou em `dist/Leis de Portugal/` no Windows. Os dados não vão dentro da aplicação. O ícone gera-se com `python app/icone.py`.
+O resultado fica em `dist/Leis de Portugal.app` no Mac (cerca de 210 MB com chip Apple, 231 MB em Intel) ou em `dist/Leis de Portugal/` no Windows. Os dados não vão dentro da aplicação. O ícone gera-se com `python app/icone.py`.
 
-O workflow `.github/workflows/aplicacao.yml` constrói as duas versões em macOS e em Windows. Com uma etiqueta `app-v*`, põe os `.zip` numa Release, que é de onde o site os descarrega:
+O workflow `.github/workflows/aplicacao.yml` constrói três versões:
+
+| Runner | Para | Ficheiro |
+|---|---|---|
+| `macos-latest` (ARM) | Mac com chip Apple | `Leis-de-Portugal-mac.zip` |
+| `macos-26-intel` | Mac com Intel | `Leis-de-Portugal-mac-intel.zip` |
+| `windows-latest` | Windows 10 e 11 de 64 bits | `Leis-de-Portugal-windows.zip` |
+
+- **Porquê um runner Intel:** o PyInstaller constrói para a arquitetura do Python que corre, por isso a versão Intel precisa de um runner Intel. A etiqueta `macos-26-intel` é a dos runners padrão para repositórios públicos na documentação do GitHub (30/11/2026). Também existe a `macos-15-intel`. Quando o GitHub deixar de ter runners Intel, este trabalho falha, e os outros dois continuam (`fail-fast: false`).
+- **Dependências em Intel:**
+  - o pip fica com o `onnxruntime` 1.23.2, a última versão com wheel para macOS x86_64, que o `fastembed` aceita;
+  - o `cryptography` (pedido pelo `google-auth`) não tem wheel x86_64 desde a versão 49. Sem limite, o pip compilava-o com o OpenSSL do runner, e a aplicação levava um `libcrypto.3.dylib` que exige o macOS 26 e que também é carregado pelo `_ssl` do Python. Por isso, em Intel instala-se com `"cryptography<49"`: a 48.0.1 tem wheel `universal2` com o OpenSSL lá dentro.
+- **macOS mínimo:** o passo «Confirmar o macOS mínimo» (`app/macos_minimo.py`) lê os cabeçalhos Mach-O de todos os ficheiros da `.app` e falha se algum exigir um macOS mais recente do que o 14 (Sonoma). Hoje, as duas versões para Mac exigem exatamente o 14.0, por causa do numpy (wheel `macosx_14_0`).
+- **Arquitetura:** o passo «Arquitetura» escreve no registo a arquitetura do Python e as versões do `onnxruntime` e do `cryptography`.
+- **Limite de tempo:** cada construção tem 40 minutos. Normalmente leva entre 3 e 10, e a Intel é a mais lenta. Na execução 46438458073 (30/11/2026), o trabalho Intel ficou mais de 30 minutos no passo «Instalar». Foi cancelado, e o GitHub não guardou o registo, por isso a causa não se sabe. Se voltar a acontecer, basta repetir esse trabalho.
+
+Com uma etiqueta `app-v*`, o workflow põe os `.zip` numa Release, que é de onde o site os descarrega:
 
 ```bash
 git tag app-v0.1.0 && git push origin app-v0.1.0
@@ -79,27 +95,36 @@ O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.ym
 - **[`tests/test_site.py`](../tests/test_site.py)** confere essas contagens, as da imagem de partilha e as do `COMUNICACAO.md` com o relatório. Falha quando um número passa do real ou fica mais de 2 % para trás. Confere também o título, a descrição, o canonical e o sitemap de cada página, e que nada vem de fora.
 - **A tabela «Quanto acerta»** diz a data em que foi medida. Ao medir outra vez as respostas, mudam-se os valores e a data.
 - **Dados estruturados:** cada página tem um bloco `application/ld+json` (a aplicação, o conjunto de dados, o código do servidor). Não levam o número da versão, para não haver mais um sítio a atualizar em cada lançamento.
+- **Ícone:** as páginas usam `pages/icone-pequeno.png` (144 px, 11 kB), que o `python app/icone.py` gera a partir do ícone da aplicação (1024 px, 72 kB).
+- **Acessibilidade (auditoria de 30/11/2026, à mão, nas três páginas):** nenhum texto abaixo do contraste 4,5:1 nos dois temas (n = 353 elementos de texto, a 375 px), e nenhuma página a transbordar a 375 nem a 320 px. Corrigido: as tabelas têm nome e `scope`, os blocos que rolam na horizontal (`<pre>`, `.rolar`) recebem o foco do teclado, a navegação do rodapé tem nome e as ligações dela passaram de 23 para 32 px de altura. O `tests/test_site.py` não deixa voltar atrás. Não foi testado com um leitor de ecrã.
+- **Peso de uma primeira visita à página inicial:** cerca de 315 kB, dos quais 273 kB são as duas fontes Newsreader (direita e itálica, variáveis). Reduzi-las pede fixar o eixo do tamanho ótico, o que muda o desenho dos títulos; não foi feito.
+- **Vigia:** o workflow `vigia-site.yml` corre o `scripts/vigia_site.sh` todos os dias. Falha se uma página do sitemap não responder ou se um botão de descarga não chegar ao ficheiro.
 - **Motores de pesquisa:** o site não tem `robots.txt` porque, num endereço `github.io/leis-portugal`, só conta o da raiz do domínio. O sitemap entrega-se à mão no Google Search Console e no Bing Webmaster Tools.
 
 ## Lançar uma versão nova
 
 1. Subir a versão em `app/leis-portugal.spec` (`CFBundleShortVersionString`) e no site (`pages/index.html`, no cabeçalho e no rodapé).
 2. Pôr a etiqueta e enviá-la: `git tag -a app-v0.1.1 -m "…" && git push origin app-v0.1.1`.
-3. O workflow constrói as duas versões e publica a Release; o site descarrega sempre a última (`releases/latest/download/…`).
-4. Confirmar os tamanhos dos `.zip` e, se mudaram, acertá-los na caixa de descarga do site.
+3. O workflow constrói as três versões e publica a Release, marcada como «última»; o site descarrega sempre a última (`releases/latest/download/…`).
+   - A Release dos dados (`exportacao.yml`) cria-se com `--latest=false`. Se outra Release ficar como «última», os botões do site dão 404, como aconteceu de 27/11 a 30/11/2026. Repõe-se com `gh release edit app-vX.Y.Z --latest`.
+4. Confirmar os tamanhos dos `.zip` e, se mudaram, acertá-los na caixa de descarga do site. Na execução manual 46446004790 (30/11/2026, código da 0.1.1), os `.zip` tinham: Mac com chip Apple 81 MB (81 266 625 bytes), Mac com Intel 90 MB (89 876 772 bytes) e Windows 87 MB (86 735 325 bytes).
 
 Não se repõe uma etiqueta já publicada: o GitHub passa a Release a rascunho. O workflow volta a publicá-la (`gh release edit --draft=false`), mas é melhor usar sempre uma etiqueta nova.
 
 ## O que falta
 
 - **Assinatura:** a aplicação não é assinada. O macOS (Gatekeeper) e o Windows (SmartScreen) avisam da primeira vez, e o site e o `COMO-USAR.md` explicam como passar esse aviso. Para assinar é preciso uma conta Apple Developer (99 USD por ano, com notarização) e um certificado de assinatura de código para Windows.
-- **Só Mac com chip Apple:** o runner `macos-latest` é ARM. Para Macs com Intel, juntar uma construção num runner Intel.
+- **Mac com Intel no site:** o workflow constrói a versão Intel desde 30/11/2026, mas ela só fica numa Release na próxima etiqueta (0.1.2). Até lá, o site e o `COMO-USAR.md` não lhe fazem referência: um botão para um ficheiro que ainda não está na Release daria 404, e o `vigia-site.yml` falhava. Depois de a 0.1.2 sair, é preciso:
+  - pôr o botão no site para `releases/latest/download/Leis-de-Portugal-mac-intel.zip`;
+  - pôr o macOS 14 nos requisitos do site e do `COMO-USAR.md`, para as duas versões para Mac.
 - **Testado:**
   - a versão 0.1.0 para Mac, descarregada da Release: arranca, leva a janela, o cofre, as três IAs, o reranker e a página, e responde a uma pergunta com o índice verdadeiro;
   - a construção para Windows, incluindo o passo `--verificar` (as importações);
+  - a construção para Mac com Intel (execução manual 46446004790, de 30/11/2026, sem etiqueta): o `--verificar` passa em x86_64, os 114 ficheiros Mach-O da `.app` são todos x86_64, e nenhum exige um macOS mais recente do que o 14.0;
   - a página da aplicação, percorrida com respostas simuladas (passo a passo, "não sei", resposta com fonte);
   - os pedidos da página (`tests/test_web.py`) e a descarga dos dados a partir do Hugging Face.
 - **Não testado:**
+  - a versão Intel num Mac com Intel: ninguém a abriu nem a correu. O macOS 14 como mínimo foi lido nos cabeçalhos, e não confirmado numa máquina com o macOS 14;
   - abrir a janela de facto (pywebview), no Mac e no Windows;
   - o `.exe` a correr num Windows;
   - as chamadas reais às três IAs, que precisam de chaves.

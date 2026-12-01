@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
-from collections.abc import Callable
+from collections.abc import Callable, Mapping
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date, timedelta
@@ -15,7 +15,7 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import LeisPortugalError, NoSourceText, SkipDocument
 from leis_portugal.infrastructure.repository import PORTUGUESE_SCOPES, Acervo, WriteResult
 from leis_portugal.services.common import PORTUGUESE_POLICY, Progress, failure, note_source_gap, run_parallel, silent
-from leis_portugal.sources.dre.client import dre_id_from_ref
+from leis_portugal.sources.dre.client import DreEmptyRecord, dre_id_from_ref
 from leis_portugal.sources.dre.source import DreSource
 
 
@@ -85,14 +85,47 @@ class DreIngestion:
             return None
         return self.acervo.save(exc.document.record, exc.document.body, policy=PORTUGUESE_POLICY)
 
-    def ingest_many(self, refs: list[str], *, workers: int = 1, progress: Progress = silent) -> DreRunSummary:
-        """Vários diplomas em paralelo (uma sessão DRE por thread)."""
+    def ingest_listed(self, ref: str, day: date) -> WriteResult | None:
+        """Um diploma cuja página vem vazia no DRE, só com os dados da lista do Diário da
+        República de `day`. Devolve None, sem gravar, se o acervo já tem o diploma."""
+        document = self.source.collect_listed(ref, day.isoformat())
+        if document.record.id in self.acervo.index():
+            return None
+        return self.acervo.save(document.record, document.body, policy=PORTUGUESE_POLICY)
+
+    def _ingest_or_alternative(self, ref: str, alternatives: list[str], source: DreSource) -> tuple[WriteResult, str]:
+        """Recolhe `ref`; se o DRE a devolver vazia, tenta as outras chaves do mesmo
+        identificador, pela ordem. Sem nenhuma que sirva, fica o erro da primeira."""
+        try:
+            return self.ingest(ref, source), ref
+        except DreEmptyRecord as first:
+            for other in alternatives:
+                try:
+                    return self.ingest(other, source), other
+                except DreEmptyRecord:
+                    continue
+            raise first
+
+    def ingest_many(
+        self,
+        refs: list[str],
+        *,
+        workers: int = 1,
+        progress: Progress = silent,
+        alternatives: Mapping[str, list[str]] | None = None,
+    ) -> DreRunSummary:
+        """Vários diplomas em paralelo (uma sessão DRE por thread).
+
+        `alternatives`: caminho -> outros caminhos do mesmo identificador (nos sitemaps),
+        tentados só quando o primeiro devolve o registo vazio. A falha, se houver, fica
+        sempre com o primeiro caminho."""
         summary = DreRunSummary()
         self.acervo.index()  # uma leitura do índice antes de abrir as threads
+        alternatives = alternatives or {}
 
         def work(ref: str, source: DreSource) -> str:
             try:
-                result = self.ingest(ref, source)
+                result, used = self._ingest_or_alternative(ref, alternatives.get(ref, []), source)
             except SkipDocument as exc:
                 summary.skipped.append(str(exc))
                 return f"ignorado: {ref}"
@@ -108,7 +141,8 @@ class DreIngestion:
                 summary.failures.append(failure("ref", ref, exc))
                 return f"falha: {ref}: {exc}"
             summary.documents.append(result)
-            return f"{result.action}: {self.acervo.relative(result.path)}"
+            via = f" (pela chave {used}; {ref} vem vazia)" if used != ref else ""
+            return f"{result.action}: {self.acervo.relative(result.path)}{via}"
 
         run_parallel(refs, work, context=self.source_factory, workers=workers, progress=progress)
         return summary

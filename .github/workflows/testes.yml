@@ -3,7 +3,7 @@ name: Testes
 on:
   push:
     branches: [main]
-    paths: ["src/**", "tests/**", "rag/**", "avaliacao/comum.py", "config/**", "schemas/**", "pyproject.toml", ".github/workflows/testes.yml", "mcp/**", "pages/**", "reports/COBERTURA.md", "COMUNICACAO.md", ".github/social-preview.py"]
+    paths: ["src/**", "tests/**", "rag/**", "avaliacao/comum.py", "avaliacao/casos/artigo.py", "config/**", "schemas/**", "pyproject.toml", ".github/workflows/testes.yml", "mcp/**", "pages/**", "reports/COBERTURA.md", "reports/textos-manuais.jsonl", "reports/textos-manuais/**", "COMUNICACAO.md", ".github/social-preview.py"]
   pull_request:
 
 jobs:
@@ -15,7 +15,9 @@ jobs:
       # configuração e os testes: o acervo (data/) não é necessário. O servidor MCP (mcp/) é para o
       # tests/test_mcp.py, que o carrega ao ser importado. O site (pages/), o relatório da
       # cobertura, o COMUNICACAO.md e o script da imagem de partilha são para o tests/test_site.py, que
-      # confere as contagens publicadas.
+      # confere as contagens publicadas. Os textos transcritos do PDF oficial (reports/textos-manuais*)
+      # são para o tests/test_manual_texts.py, que confere a lista e o sha256 de cada texto.
+      # O avaliacao/casos/artigo.py é para o tests/test_artigo_casos.py, que o carrega pelo caminho.
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -24,6 +26,7 @@ jobs:
             tests
             rag
             avaliacao/comum.py
+            avaliacao/casos/artigo.py
             config
             schemas
             pyproject.toml
@@ -32,6 +35,8 @@ jobs:
             mcp
             pages
             reports/COBERTURA.md
+            reports/textos-manuais.jsonl
+            reports/textos-manuais
             COMUNICACAO.md
             .github/social-preview.py
           sparse-checkout-cone-mode: false
