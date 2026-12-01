@@ -228,6 +228,28 @@ O que estava proposto:
 - **Publicar.** O workflow `exportacao.yml` só corre à mão, e o índice de pesquisa já está no Hugging Face.
   - Decisão: correr o primeiro Release, e de quanto em quanto tempo correr os seguintes?
 
+## Usar sem instalar: preparado, não ligado (decisão do João, 1/12)
+
+O estudo, as medições e a recomendação estão em [`reports/usar-sem-instalar.md`](reports/usar-sem-instalar.md). Os limites oficiais dos alojamentos estão no anexo, com as fontes.
+
+Feito, com o interruptor desligado:
+- **`mcp/servidor_http.py`:** o servidor MCP por HTTP e uma API REST de pesquisa, com testes. Por omissão só escuta em 127.0.0.1. Para escutar fora, é preciso `LEIS_PORTUGAL_HTTP_PUBLICO=1`.
+- **`rag/navegador/catalogo/`:** uma pesquisa de diplomas toda no browser, sem servidor. Procura por título e número (10,5 MB, ~45 ms por consulta) ou também pelo sumário (45 MB, ~170 ms). Não está ligada a partir do site.
+
+Não há deploy, conta, chave nem domínio, e nada no site, no README ou na aplicação o anuncia.
+
+**O que as medições mostraram (n e ressalvas na proposta):**
+- **Sem o reranker:** a pesquisa usa 86 MB e 1,3 s de CPU por pergunta.
+- **Com o reranker:** usa 1,4–1,5 GB e ~60 s de CPU por pergunta. Num alojamento barato de 2 vCPU, isso dá meio minuto ou mais.
+
+**Decisões do João, para ligar:**
+- **Pesquisa de diplomas no site:** não custa nada e não recebe perguntas. Pô-la no site, e com que variante? A do sumário ainda ordena por data e não por relevância.
+- **Servidor MCP remoto e API:** o servidor recebe as consultas de pesquisa (não as guarda), o que muda o princípio 6 do `COMO-DECIDIMOS.md`. Há duas escolhas:
+  - **sem o reranker:** ~6 € + IVA ou 9 USD por mês, mas a pesquisa é pior (nas reais, 59 % contra 78 % nos 5 primeiros);
+  - **com o reranker:** uma máquina de ~8 vCPU, ~31 USD por mês.
+
+  Em ambos os casos, um preço fixo, onde o abuso dá «ocupado» e não fatura. Os passos estão na secção 6 da proposta.
+
 ## Atualização diária a vermelho: causas e correção (30/11)
 
 O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de 13 a 29/11 (a de 14/11 passou). São as execuções feitas desde que entraram na rotina o TC e a CNPD (12/11) e os cinco tipos da 2.ª Série (13/11). Os registos das 17 foram lidos (`gh run view <id> --log`). Há três causas, e nenhuma é um erro de leitura do código:
