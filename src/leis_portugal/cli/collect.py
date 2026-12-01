@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc"""
+"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento"""
 
 from __future__ import annotations
 
@@ -13,13 +13,13 @@ from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
 from leis_portugal.services import dre_ocr, eu_translation
 from leis_portugal.services.common import confirmed_gap, failures_to_treat, within_access_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
-from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, TcIngestion, ids_without_text
+from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, ParlamentoIngestion, TcIngestion, ids_without_text
 from leis_portugal.services.dre import DreIngestion, imported_references
 from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls
-from leis_portugal.sources import cnpd, tc
+from leis_portugal.sources import cnpd, parlamento, tc
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
@@ -149,6 +149,23 @@ def register(commands) -> None:
         "(por omissão 0: conta logo). Na atualização diária, o site recusa por vezes a ligação aos servidores do GitHub.",
     )
     tc_parser.set_defaults(handler=collect_tc)
+
+    ar_parser = sources.add_parser(
+        "parlamento",
+        help="Recolher iniciativas legislativas dos dados abertos da Assembleia da República, com o texto e a tramitação.",
+    )
+    ar_parser.add_argument(
+        "--legislaturas", default=None,
+        help="Legislaturas, em numeração romana e separadas por vírgulas (por omissão: todas, da mais recente para a mais antiga).",
+    )
+    ar_parser.add_argument(
+        "--tipos", default=",".join(parlamento.LEGISLATIVE_TYPES),
+        help=f"Tipos de iniciativa, separados por vírgulas, pela ordem de recolha, ou «todos» (por omissão: {','.join(parlamento.LEGISLATIVE_TYPES)}).",
+    )
+    ar_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N iniciativas.")
+    ar_parser.add_argument("--refresh", action="store_true", help="Descarregar de novo as iniciativas já gravadas.")
+    ar_parser.add_argument("--sem-texto", action="store_true", help="Não descarregar o texto de cada iniciativa (só a tramitação).")
+    ar_parser.set_defaults(handler=collect_parlamento)
 
 
 def collect_dre(args) -> int:
@@ -476,6 +493,23 @@ def collect_cnpd(args) -> int:
     years = list(range(args.to_year, args.from_year - 1, -1))
     summary = service.ingest(types=types, years=years, limit=args.limit, progress=progress)
     return _decision_report(summary, "CNPD")
+
+
+def collect_parlamento(args) -> int:
+    repository = acervo(args)
+    service = ParlamentoIngestion(
+        repository, refresh=args.refresh, with_text=not args.sem_texto,
+        failures_path=repository.root / "reports" / "parlamento_failures.jsonl",
+    )
+    if args.legislaturas:
+        legislatures = [item.strip().upper() for item in args.legislaturas.split(",") if item.strip()]
+    else:
+        legislatures = service.client.legislatures()
+    types = None if args.tipos.strip().lower() == "todos" else [item.strip() for item in args.tipos.split(",") if item.strip()]
+    if not args.sem_texto and not extractor_available():
+        progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): as iniciativas em PDF ficam sem texto.")
+    summary = service.ingest(legislatures=legislatures, types=types, limit=args.limit, progress=progress)
+    return _decision_report(summary, "Assembleia da República")
 
 
 def collect_tc(args) -> int:

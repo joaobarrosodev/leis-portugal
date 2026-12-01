@@ -333,6 +333,25 @@ O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
   - ~~**sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;~~ Feito a 30/11 (`b54345b246f`, `tests/test_artigo_casos.py`): o `artigo.py` usa a regra da pesquisa (notas à data de referência e lista por prova), e o `caso2-cons-03` marca o 9.º-B como revogado (`"revogado": true`), por isso os cinco conjuntos dão 0 erros;
   - **aplicação:** a nova leitura só chega a quem a usa com uma versão nova da aplicação, que é decisão do João.
 
+## Assembleia da República e ANACOM (1/12)
+
+O pormenor está em `reports/parlamento-e-anacom.md`.
+
+- **AR: as condições permitem.** Os dados abertos «podem ser livremente reutilizados [...] devendo apenas ser mencionada a fonte (Assembleia da República)». Não há `robots.txt` nem pedido prévio.
+  - Coletor `leis-portugal collect parlamento`, com testes, e a fonte `parlamento` no `config/sources.yml`.
+  - As iniciativas vão para `data/parlamento/iniciativas/`. É uma coleção à parte, fora do índice do RAG.
+  - Cada iniciativa que deu origem a uma lei liga-se a ela no acervo (`originated`).
+  - Ficam de fora os peticionários e os convidados das audições.
+- **AR, recolha completa:** por fazer, no checkout principal, quando a sessão da verificação contra o DRE acabar de escrever no `data/`. O piloto (300 iniciativas da XVI) passou.
+- **AR, por fazer:**
+  - **Ligação inversa:** na lei, a iniciativa de origem e a votação.
+  - **Diário da Assembleia da República (debates):** tem texto página a página nos dados abertos, desde 2009.
+  - **Texto das iniciativas sem ligação nos dados abertos:** na XVI são 247 das 674 propostas e projetos de lei. O texto está na página de cada iniciativa no site, não nos dados abertos, e a reutilização dessa página não foi verificada.
+  - **Entrada no índice:** decidir se, e como, as iniciativas entram no índice, com medição.
+- **ANACOM: parada.** O `robots.txt` fecha o site a agentes automáticos. Os avisos legais exigem notificação, fins não comerciais e nenhuma utilização derivada.
+  - Pedido de autorização enviado pelo João a 1/12/2026 para info@anacom.pt, com o texto de `reports/pedido-anacom.md`.
+  - Sem resposta, não se recolhe nada.
+
 ## OCR das leis do DRE só com PDF: ainda não serve (1/12)
 
 São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitalizado. O código está no main (`collect dre-ocr`), mas nenhum registo foi escrito. O João mandou não correr os 10,5 mil sem ele pedir.
@@ -386,6 +405,7 @@ A 30/11 refizeram-se as que ficaram sem texto: ficam 310, das quais 308 não tê
 
 - **TC e CNPD:** a resposta ao pedido de confirmação da reutilização, notificados a 12/11/2026.
 - **Chave da API:** para testar as respostas escritas com o LLM.
+- **ANACOM:** autorização para recolher as decisões (sobretudo as contraordenações). Pedido enviado pelo João a 1/12/2026 para info@anacom.pt, com o texto de `reports/pedido-anacom.md`. Sem resposta, não se recolhe nada.
 - **IGFEJ e CSM:** autorização para recolher os acórdãos do STJ e das Relações (dgsi.pt e o portal de jurisprudência do CSM). Pedidos enviados pelo João a 23/11/2026: ao CSM (csm@csm.org.pt) às 15h34 e ao IGFEJ (correio@igfej.mj.pt) às 15h35. Sem resposta, não se recolhe nada: ver `reports/jurisprudencia-tribunais-comuns.md`.
 
 ## 6. Perguntas de leigo por artigo (piloto, 16/11)

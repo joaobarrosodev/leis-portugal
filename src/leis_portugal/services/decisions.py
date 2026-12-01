@@ -1,4 +1,4 @@
-"""Recolha de decisões fora da legislação: CNPD e acórdãos do Tribunal Constitucional.
+"""Recolha fora da legislação: CNPD, acórdãos do Tribunal Constitucional e iniciativas da Assembleia da República.
 
 Retoma onde parou: um documento já gravado (pelo id) não é descarregado de novo, salvo
 com `refresh`. As falhas não interrompem a recolha e ficam em `reports/`.
@@ -15,9 +15,16 @@ from pathlib import Path
 from leis_portugal.domain.record import Relationship
 from leis_portugal.errors import LeisPortugalError
 from leis_portugal.infrastructure.markdown import read_record_id
-from leis_portugal.infrastructure.repository import CASE_LAW_SCOPE, ENTITIES_SCOPE, Acervo, SavePolicy, WriteResult
+from leis_portugal.infrastructure.repository import (
+    CASE_LAW_SCOPE,
+    ENTITIES_SCOPE,
+    PARLIAMENT_SCOPE,
+    Acervo,
+    SavePolicy,
+    WriteResult,
+)
 from leis_portugal.services.common import ACCESS_FAILURE, Progress, failure, silent
-from leis_portugal.sources import cnpd, tc
+from leis_portugal.sources import cnpd, parlamento, tc
 
 
 # A fonte é a única a escrever estes registos: não há precedência a respeitar.
@@ -263,3 +270,92 @@ class TcIngestion(_Ingestion):
             )
         self._flush(summary)
         return summary
+
+
+class ParlamentoIngestion(_Ingestion):
+    """Iniciativas dos dados abertos da AR, legislatura a legislatura, com o texto de cada uma.
+
+    Cada iniciativa que deu origem a uma lei liga-se ao registo dessa lei no acervo (`originated`),
+    pelo número dos Diplomas Aprovados; sem registo, fica o alvo `pt:numero:lei:N/AAAA`."""
+
+    def __init__(
+        self, acervo: Acervo, *, client_factory: Callable[[], parlamento.ParlamentoClient] = parlamento.ParlamentoClient,
+        with_text: bool = True, **kwargs,
+    ) -> None:
+        super().__init__(acervo, **kwargs)
+        self.client = client_factory()
+        self.with_text = with_text
+
+    def _acervo_ids(self, diplomas: dict[str, parlamento.Diploma]) -> dict[str, str]:
+        found: dict[str, str] = {}
+        for diploma in diplomas.values():
+            target = diploma.numbered_target
+            if not target or target in found:
+                continue
+            path = parlamento.acervo_diploma_path(self.acervo.data, diploma)
+            if path and (record_id := read_record_id(path)):
+                found[target] = record_id
+        return found
+
+    def ingest(
+        self, *, legislatures: list[str], types: Iterable[str] | None = None, limit: int | None = None,
+        progress: Progress = silent,
+    ) -> DecisionRunSummary:
+        import json
+
+        summary = DecisionRunSummary()
+        known = self._known = existing_ids(self.acervo.data / PARLIAMENT_SCOPE)
+        types = list(types) if types is not None else None
+        wanted = set(types) if types is not None else None
+        for legislature in legislatures:
+            self._attempt("listagem", f"diplomas:{legislature}")
+            try:
+                diplomas = parlamento.parse_diplomas(json.loads(self.client.diplomas(legislature).content.decode("utf-8-sig")))
+            except (LeisPortugalError, ValueError) as exc:
+                error = exc if isinstance(exc, LeisPortugalError) else LeisPortugalError(f"JSON inválido: {exc}")
+                self._fail(summary, "listagem", f"diplomas:{legislature}", error)
+                progress(f"AR {legislature}: falha nos diplomas aprovados: {exc}")
+                diplomas = {}
+            acervo_ids = self._acervo_ids(diplomas)
+            self._attempt("listagem", f"iniciativas:{legislature}")
+            try:
+                dataset = self.client.initiatives(legislature)
+                raws = parlamento.parse_initiatives(dataset.content)
+            except (LeisPortugalError, ValueError) as exc:
+                error = exc if isinstance(exc, LeisPortugalError) else LeisPortugalError(f"JSON inválido: {exc}")
+                self._fail(summary, "listagem", f"iniciativas:{legislature}", error)
+                progress(f"AR {legislature}: falha nas iniciativas: {exc}")
+                continue
+            items = [
+                parlamento.Initiative(raw, dataset.url, dataset.sha256, diplomas)
+                for raw in raws
+                if wanted is None or (raw.get("IniDescTipo") or "").strip() in wanted
+            ]
+            if wanted is not None:
+                # Pela ordem dos tipos pedidos e, dentro de cada tipo, pelo número.
+                order = {kind: index for index, kind in enumerate(types)}
+                items.sort(key=lambda item: (order.get(item.kind, len(order)), _number_key(item.number)))
+            progress(
+                f"AR {legislature}: {len(items)} iniciativas a considerar ({len(raws)} no ficheiro), "
+                f"{len(diplomas)} diplomas, {len(acervo_ids)} leis ligadas ao acervo"
+            )
+
+            def collect(item: parlamento.Initiative, acervo_ids=acervo_ids) -> WriteResult:
+                text = self.client.text(item) if self.with_text else None
+                return self._save(parlamento.to_document(item, text, acervo_ids=acervo_ids))
+
+            remaining = None if limit is None else max(0, limit - len(summary.results) - len(summary.failures))
+            if remaining == 0:
+                self._flush(summary)
+                return summary
+            self._run(
+                items, key=parlamento.record_id, collect=collect, known=known, summary=summary,
+                progress=progress, label=f"AR {legislature}", limit=remaining,
+            )
+        self._flush(summary)
+        return summary
+
+
+def _number_key(number: str) -> tuple[int, str]:
+    match = re.match(r"\d+", number or "")
+    return (int(match.group(0)) if match else 10**9, number or "")
