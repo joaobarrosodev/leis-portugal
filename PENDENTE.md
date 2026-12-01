@@ -333,6 +333,27 @@ O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
   - ~~**sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;~~ Feito a 30/11 (`b54345b246f`, `tests/test_artigo_casos.py`): o `artigo.py` usa a regra da pesquisa (notas à data de referência e lista por prova), e o `caso2-cons-03` marca o 9.º-B como revogado (`"revogado": true`), por isso os cinco conjuntos dão 0 erros;
   - **aplicação:** a nova leitura só chega a quem a usa com uma versão nova da aplicação, que é decisão do João.
 
+## Texto em vigor contra o DRE, palavra a palavra (1/12)
+
+O pormenor está em `reports/verificacao-dre.md` (script `scripts/verificar_texto_dre.py`, teste `tests/test_verificar_texto_dre.py`).
+
+- **Medido:** na Constituição e em 37 diplomas dos códigos principais, 16.834 de 16.939 unidades (99,4 %) e 13.844 de 13.930 artigos (99,4 %) são iguais palavra a palavra ao texto consolidado que o DRE dava a 1/12 como em vigor. São 2.075.915 palavras do lado do DRE e 3.197 diferentes, e 20 dos 38 diplomas são iguais de ponta a ponta.
+  - **Ressalva:** o texto do acervo vem da própria consolidação do DRE. Isto mede se a recolha, a conversão e a atualização mantêm o texto do DRE, e não se o DRE consolidou bem. São só 38 dos 8.039 consolidados.
+  - **Antes de ir para o README ou o site:** a amostra à mão está feita (todas as 107 diferentes e 12 iguais). A frase pública passa pelo `COMUNICACAO.md`, com as duas ressalvas.
+- **Por corrigir no `data/`** (no checkout principal; nada se corrigiu nesta sessão):
+  - **CPC e CPTA mostram a versão anterior à de hoje.** O DL 164/2026 entra em vigor a 2026-12-01 e já está no histórico, mas o `.md` não. É o caso de `data/portugal/leis/2013/lei-41-2013.md` (arts. 132.º, 170.º, 207.º, 259.º, 552.º, 558.º a 560.º, 590.º, 643.º, 646.º, 724.º, 725.º, 750.º e 824.º) e de `data/portugal/leis/2002/lei-15-2002.md` (arts. 24.º, 78.º, 80.º, 82.º e 189.º, e o Título IV). Em todo o acervo há mais um: `data/portugal/decretos-leis/2014/decreto-lei-49-2014.md` (versão em vigor desde 2026-11-28).
+  - **O DRE mudou o CCP e o CIRS depois da nossa recolha,** sem mudar o `lastmod` do sitemap. São 23 artigos e 3 secções do CCP (`data/portugal/decretos-leis/2008/decreto-lei-18-2008.md`, a lista está no relatório) e o art. 78.º-A do CIRS (`data/portugal/leis/2014/lei-82-e-2014.md`). Basta voltar a recolhê-los com `collect dre-consolidated --url`.
+  - **CPA, art. 96.º duas vezes** (`data/portugal/decretos-leis/2015/decreto-lei-4-2015.md`, linhas 1394 a 1402). O DRE tirou o texto do fragmento do Título II sem mudar o id da versão. Uma nova recolha deve resolver; confirmar.
+  - **HTML do DRE por converter** em 44 unidades de 10 códigos, entre elas 13 artigos do CIRC (`data/portugal/leis/2014/lei-2-2014.md`, arts. 2.º, 3.º, 14.º, 43.º, 51.º-D, 53.º, 73.º a 78.º e 95.º). Por exemplo, `<a href="eurlex.asp?…">2011/96/UE</a>`. As palavras estão todas. Em todo o acervo são 511 `.md` (2.561 linhas com `<a href=`).
+  - **Parágrafo partido em três** (CCP arts. 5.º, 34.º, 55.º, 131.º e 472.º, CVM art. 377.º-D) e **palavras coladas** no anexo da LTFP (`data/portugal/leis/2014/lei-35-2014.md`, «decisão.Elaboração»).
+- **Por corrigir no código** (cada um com teste, e depois a reconversão no checkout principal):
+  - `_body_text` (`src/leis_portugal/sources/dre/consolidated.py`): um `Texto` sem parágrafos mas com `<a>` tem de passar pelo conversor de HTML.
+  - `DreHtmlConverter._blocks`: um `<a>` solto no topo do texto não pode virar parágrafo.
+  - `DreHtmlConverter._inline`: o `<br>` no início de um elemento perde-se no `.strip()`.
+  - Um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico.
+  - A atualização diária não recolhe a legislação consolidada, e o `--stale` não vê mudanças que o DRE faz sem mudar o `lastmod`. Falta decidir com que frequência se recolhem os códigos todos, sem olhar para o `lastmod`.
+- **Repetir a medição** depois das correções, com `recolher` e `comparar` noutra data e o mesmo conjunto.
+
 ## Assembleia da República e ANACOM (1/12)
 
 O pormenor está em `reports/parlamento-e-anacom.md`.
@@ -394,6 +415,37 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
   Os 71 valores da 1.ª verificação estão no texto dos dois modelos. Gastou cerca de 1,49 milhões de tokens, contra 1,75 milhões do Opus; o preço por token é menor, mas não está medido aqui. Veredictos em `avaliacao/ocr-dre/amostra-2026-12-01-visao-sonnet.jsonl`.
 - **Decisão do João (1/12): o Sonnet não compensa.** Gasta só menos 15 % de tokens e erra muito mais, e falha da forma mais perigosa para um advogado: acrescenta texto que não está no diploma. A correção por visão faz-se com o Opus.
 - **Decidido (João, 1/12): corre nos 10,5 mil com o Opus.** Primeiro o PDF, o OCR e o corte em local (`.cache/ocr-dre/`), depois a correção por visão em lotes de 8, e por fim os textos nos registos, no checkout principal, com o aviso de OCR. O estado da corrida fica aqui.
+
+## Medir a pesquisa da lexifina: parado nos termos, decide o João (1/12)
+
+A tarefa era medir a pesquisa da lexifina (`github.com/lexifina/portugal-law`) com as nossas perguntas públicas. A condição do João era que os termos o permitissem. **Não se fez nenhum pedido à API nem ao servidor MCP deles.** Só se leram as páginas dos termos, a documentação e o GitHub.
+
+- **O que se leu (1/12):**
+  - **Termos de uso** (`lexifina.com/terms-of-service`, de 6/5/2025): «BY CLICKING "I ACCEPT," [...] OR BY ACCESSING OR USING THE SERVICE, YOU AGREE TO BE BOUND BY THESE TERMS». O «Service» inclui o site, as aplicações alojadas e os outros serviços. O acordo rege-se pela lei de Inglaterra e País de Gales.
+  - **Os termos não proíbem** o uso automático, a avaliação nem a comparação, e não falam da API da lei.
+  - **A cláusula 5.2 proíbe** «reverse engineer [...] or otherwise attempt to discover the source code, or underlying structure, ideas, know-how or algorithms». Medir uma pesquisa de fora não é isso, mas um concorrente pode lê-lo de outra maneira.
+  - **A API REST** (`global-law.lexifina.com/v1/search_law`) e o MCP alojado não pedem conta nem chave. A documentação (`lexifina.com/api/global-law`) dá um limite de 60 chamadas por minuto e 10.000 por dia, por endereço. Diz ainda que «the tree, the tools and the documentation are free to use under CC0».
+  - **O `robots.txt` de `lexifina.com`** permite tudo, exceto `/cdn-cgi/`, `/api/blog/` e `/api/media-kit/`.
+  - **O `robots.txt` de `global-law.lexifina.com`** põe como condição de acesso as «content signals» (diretiva 2019/790, art. 4.º), mas não declara nenhum sinal. Pelo próprio texto, sem sinal não se concede nem se restringe nada.
+- **Porque parou:** aceder ao serviço é aceitar os termos, e essa é uma das condições de paragem da tarefa. Fazer cerca de 790 pedidos automáticos a um concorrente, sob um acordo vinculativo com a cláusula 5.2, e depois publicar a comparação é uma decisão do João (`COMO-DECIDIMOS.md`: o que é irreversível fora do repositório).
+- **O que a documentação já diz, e que muda o desenho de qualquer medição** (lido, não confirmado com pedidos):
+  - **O `search_law` procura palavras.** O índice do servidor alojado procura a frase como palavras inteiras, sem olhar a maiúsculas nem acentos. O `git grep` local também apanha partes de palavras.
+  - **Os resultados vêm pela ordem do caminho dos ficheiros, e não por relevância.**
+  - **Uma pergunta nossa, inteira, quase nunca aparece como frase num artigo.** Assim, «o artigo certo em 1.º» mediria o formato da pergunta e não a qualidade da pesquisa.
+  - **A ferramenta foi feita para um LLM a conduzir** pelo MCP: o modelo escolhe as palavras, pesquisa e lê.
+  - **Uma comparação justa** precisa de pelo menos duas variantes: a pergunta tal como está e um LLM a conduzir as ferramentas deles. Para a segunda, a comparação certa é com o nosso fluxo com LLM, e não com a pesquisa por artigo.
+- **Cobertura, contada só com os nossos dados:** das 790 perguntas públicas (`perguntas.jsonl` e `perguntas-serie-ii.jsonl`):
+  - 26 têm a fonte nos Açores, e a lexifina declara que não tem atos regionais dos Açores;
+  - 60 vêm da 2.ª série, onde só têm os atos regulamentares, e as portarias e os despachos aparecem só como metadados, sem texto;
+  - 80 não têm fonte (`sem_resposta`).
+
+  As 167 da UE ficam de fora, porque a lexifina não tem direito da UE.
+- **Opções para o João:**
+  1. **Aceitar os termos e usar a API alojada:** no máximo 1 pedido por segundo, cerca de 15 minutos, com um User-Agent genérico. É o que mede o que o público usa.
+  2. **Não aceitar e correr as ferramentas deles em local:** o `global-law` e o `portugal-law`, em CC0 e sem termos. Segundo a API do GitHub, os repositórios têm 0,7 GB e 5,6 GB a 1/12. As ferramentas deles correm-se no nosso computador, e o `git grep` local não dá exatamente o mesmo que o índice alojado.
+  3. **Não medir.** Pedir autorização à lexifina é falar em nome do projeto, por isso também é do João.
+
+  Em qualquer uma, decide-se também se entra a variante com um LLM a conduzir.
 
 ## 4. OCR da CNPD: feito (15/11)
 
