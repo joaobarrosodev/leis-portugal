@@ -1,11 +1,12 @@
 # O texto em vigor contra o Diário da República, palavra a palavra
 
-Medido a 1/12/2026 sobre o `data/` do commit `ffc890b877f`, contra o texto consolidado que o DRE dava nesse dia como em vigor a 2026-12-01. Só leitura: o `data/` não mudou.
+Medido a 1/12/2026 sobre o `data/` do commit `ffc890b877f`, contra o texto consolidado que o DRE dava nesse dia como em vigor a 2026-12-01. Os erros nossos corrigiram-se no mesmo dia, e a medição repetiu-se: ver [Depois da correção](#depois-da-correção).
 
 O script é o `scripts/verificar_texto_dre.py` e o teste é o `tests/test_verificar_texto_dre.py`. Os resultados estão em `reports/verificacao-dre/`:
 
 - `resumo.json`: os totais e uma linha por diploma;
 - `diferencas.jsonl`: uma linha por unidade diferente, com a causa, os ids de versão dos dois lados e os primeiros troços diferentes.
+- `resumo-depois.json` e `diferencas-depois.jsonl`: o mesmo, depois da correção.
 
 ## Resultado
 
@@ -30,6 +31,35 @@ Na Constituição e em 37 diplomas dos códigos principais, **16.834 de 16.939 u
 - **«Palavra»** é o que fica entre espaços depois da normalização abaixo: «n.º», «2,» e «(*)» contam como uma palavra cada. As «palavras diferentes» de uma unidade somam, em cada troço diferente, o maior dos dois lados.
 - **As notas do DRE não entram.** As notas e a lista de alterações que o DRE mostra ao lado de cada artigo («Alterado pelo/a…») não são texto da lei, e não se comparam.
 - **Vale para o dia 1/12/2026.** O DRE muda o texto consolidado sem aviso (ver «O que o DRE mudou»); outro dia dá outro número.
+
+## Depois da correção
+
+No mesmo dia, 1/12:
+- o conversor foi corrigido nos três pontos (`ee8a65a465f`, com testes);
+- 14 diplomas foram recolhidos de novo do DRE no checkout principal (`dfea708aa98`): CT, CPC, CPTA, CIRC, IMI/IMT, ISV/IUC, IEC, CCP, CIRE, CVM, Registo Comercial, Publicidade, LTFP e o DL 49/2014. O CPA e o CIRS também se recolheram, mas não mudaram (ver abaixo).
+
+Depois, o texto do DRE pediu-se outra vez e a comparação repetiu-se:
+
+| | Antes | Depois |
+|---|--:|--:|
+| Unidades iguais | 16.834 de 16.939 | **16.904 de 16.939** |
+| Artigos iguais | 13.844 de 13.930 | **13.905 de 13.930** |
+| `.md` atrás do próprio histórico | 21 | 0 |
+| HTML por converter | 44 | 1 |
+| Parágrafo partido / palavras coladas | 6 / 1 | 0 / 0 |
+| O DRE com uma versão que o acervo não tem | 27 | 27 |
+| O DRE mudou o texto sem nova versão | 8 | 8 |
+
+Sobram 36 diferenças: 35 unidades do DRE, mais a Secção IV do CCP, que só o acervo ainda tem. Ficam no `PENDENTE.md` como duvidosas:
+
+- **HTML mal formado no próprio DRE (1): CIRC, art. 95.º.** O conversor deixa a linha como veio, porque tirar a etiqueta à força apagava «2011/96/CE».
+- **O DRE dá para hoje um texto que não dá para a data da última versão (35).** É o caso do CCP (26, com a Secção IV), do CIRS art. 78.º-A, de 7 preâmbulos (CPC, CIRS, CIRC, CE, LTFP, Código Cooperativo e CPI) e do CPA art. 96.º.
+  - A recolha (`collect_history`) pede o texto em cada data de entrada em vigor do histórico e guarda cada id de versão com o texto da primeira data em que aparece.
+  - O DRE devolve, para o mesmo id de versão, um texto diferente conforme a data pedida, e tem versões novas (no CCP) sem data de entrada em vigor na cronologia.
+  - Por isso a nova recolha não as apanha: no CPA e no CIRS, o histórico ficou igual.
+  - Para as apanhar, a recolha teria de pedir também o texto de hoje. Falta decidir com que data fica essa versão, porque o DRE não dá nenhuma.
+
+O número de palavras do acervo baixou de 2.076.779 para 2.076.237: são as etiquetas HTML que saíram.
 
 ## Como se compara
 
@@ -96,7 +126,7 @@ O DRE mudou o `Texto` de 8 fragmentos sem lhes mudar o id da versão. O acervo t
 - **Parágrafo partido em três (6 unidades: CCP arts. 5.º, 34.º, 55.º, 131.º e 472.º, CVM art. 377.º-D).** Uma ligação `<a>` solta no meio do texto, fora de um `<p>`, passa a parágrafo próprio. Fica «…na aceção da / Diretiva 2014/65/UE / , do Parlamento Europeu…», em três linhas. As letras são as mesmas e pela mesma ordem; só a vírgula fica separada.
 - **Palavras coladas (1 unidade: LTFP, anexo «Caracterização das carreiras gerais»,** `data/portugal/leis/2014/lei-35-2014.md`). Numa célula de tabela, um `<br>` no início de um `<span>` perde-se e duas frases colam-se: «decisão.Elaboração», «serviços.Funções», «qualificado.Representação». São 10 palavras.
 
-Nenhum destes erros se corrigiu nesta sessão: o `data/` só muda no checkout principal. Estão no `PENDENTE.md`.
+Os três erros do conversor estão corrigidos desde `ee8a65a465f`, e os 14 diplomas foram reconvertidos em `dfea708aa98` (ver [Depois da correção](#depois-da-correção)).
 
 ## Conferido à mão
 
