@@ -1,0 +1,38 @@
+{
+ "configuracao": {
+  "reranker": "cruzado",
+  "limiar": 3.5,
+  "llm": false,
+  "reescrita": false,
+  "reranker_com_perguntas": true,
+  "estavel": true
+ },
+ "resumo": {
+  "literal": {
+   "n": 39,
+   "nao_sei": 1,
+   "respondidas": 38,
+   "certas": 34,
+   "artigo@1": 34,
+   "texto@1": 34,
+   "artigo@5": 36,
+   "texto@5": 36,
+   "artigo@10": 38,
+   "texto@10": 38,
+   "com_fonte": 39
+  },
+  "total": {
+   "n": 39,
+   "nao_sei": 1,
+   "respondidas": 38,
+   "certas": 34,
+   "artigo@1": 34,
+   "texto@1": 34,
+   "artigo@5": 36,
+   "texto@5": 36,
+   "artigo@10": 38,
+   "texto@10": 38,
+   "com_fonte": 39
+  }
+ }
+}
