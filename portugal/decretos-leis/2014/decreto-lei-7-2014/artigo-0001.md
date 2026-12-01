@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objeto
+
+1 - O presente decreto-lei visa assegurar a execução e garantir o cumprimento, na ordem jurídica interna, das obrigações decorrentes para o Estado Português do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1177" title="Link para Regulamento da Comunidade Europeia">1177/2010</a>, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativo aos direitos dos passageiros dos serviços de transporte marítimo e por vias navegáveis interiores, que altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2006" title="Link para Regulamento da Comunidade Europeia">2006/2004</a>, adiante designado por Regulamento, nomeadamente, através da indicação da autoridade competente para efeitos da aplicação das disposições do regulamento, do quadro de fiscalização e contraordenacional aplicável.
+
+2 - O presente decreto-lei consagra ainda a definição complementar de procedimentos e mecanismos funcionais de execução do Regulamento estabelecendo, designadamente, as regras para o tratamento das reclamações.
