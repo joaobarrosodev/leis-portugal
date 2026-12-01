@@ -291,6 +291,18 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
   - Visto ao recolher os 100 da linha 9 «dre» da auditoria. O texto e a data de consolidação eram iguais em todos, por isso a recolha foi reposta sem commit.
 - **Corrigido a 27/11:** com `--url`, a recolha vai buscar o `lastmod` ao sitemap (`entries_for_urls`, com testes). Sem o sitemap, avisa.
 
+## Casos de advogado: o conjunto de confirmação é o casos4 (1/12)
+
+- **O `casos4` existe e é o conjunto de confirmação** das próximas mudanças ao fluxo de caso (`avaliacao/casos/casos4.jsonl`). Tem 24 casos novos, escritos às cegas e revistos, com a distribuição do `casos3`. Não se afina nada com ele. O `casos3` e os anteriores são conjuntos de desenho.
+- **Medição de base, com o fluxo de hoje e sem mudar nada:**
+  - 22 de 24 certas para os 2 juízes (n = 24; intervalo de 95 %: 74 % a 98 %);
+  - 0 erradas;
+  - 87 de 105 essenciais nos 8 primeiros.
+
+  As 2 parciais (`caso4-arr-02` e `caso4-cons-01`) são leis pensadas afastadas por uma norma de âmbito, de exclusão ou transitória, que não chegou ao contexto. É um padrão por corrigir, descrito em `avaliacao/casos/README.md`.
+- **Ressalvas:** n pequeno, tudo escrito e julgado por Opus, sem jurista. Com 22 certas, um ganho mal se vê neste conjunto. Não é número para dizer em público.
+- **Quando o `casos4` servir para confirmar uma mudança,** passa a conjunto de desenho, e a mudança seguinte precisa de um `casos5`.
+
 ## Defeitos de dados vistos nos casos de advogado (26/11)
 
 - **Lei n.º 24/96 (Lei de Defesa do Consumidor), art. 9.º-B «Entrega dos bens»:** no acervo aparece com o texto inteiro e `revogado: False`. Mas o DL 84/2021, art. 54.º, alínea a), revoga-o, e as notas do próprio artigo dizem isso. Foi encontrado por um dos subagentes que escreveram os casos novos (`caso2-cons-03`). É para a auditoria da camada 1 ver se a revogação por um diploma posterior não chegou ao artigo, e se há mais artigos da mesma lei no mesmo estado.
@@ -312,7 +324,7 @@ O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
   - **reconstrução do índice:** só ela leva a correção do leitor (sessão coordenadora, no Terminal);
   - **medição:** depois da reconstrução, correr `python -m rag.avaliar` com esta mudança incluída. Não foi medida nas 1.298 perguntas; no detalhe da última medição, nenhum primeiro resultado está entre os pedaços que mudam;
   - **publicação no HF:** copiar `revogados-por-prova.jsonl` para a pasta do índice, como a `vigencia-revista.jsonl`;
-  - **sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;
+  - ~~**sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;~~ Feito a 30/11 (`b54345b246f`, `tests/test_artigo_casos.py`): o `artigo.py` usa a regra da pesquisa (notas à data de referência e lista por prova), e o `caso2-cons-03` marca o 9.º-B como revogado (`"revogado": true`), por isso os cinco conjuntos dão 0 erros;
   - **aplicação:** a nova leitura só chega a quem a usa com uma versão nova da aplicação, que é decisão do João.
 
 ## OCR das leis do DRE só com PDF: ainda não serve (1/12)
