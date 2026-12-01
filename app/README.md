@@ -116,9 +116,7 @@ Não se repõe uma etiqueta já publicada: o GitHub passa a Release a rascunho. 
 ## O que falta
 
 - **Assinatura:** a aplicação não é assinada. O macOS (Gatekeeper) e o Windows (SmartScreen) avisam da primeira vez, e o site e o `COMO-USAR.md` explicam como passar esse aviso. Para assinar é preciso uma conta Apple Developer (99 USD por ano, com notarização) e um certificado de assinatura de código para Windows.
-- **Mac com Intel no site:** o workflow constrói a versão Intel desde 30/11/2026, mas ela só fica numa Release na próxima etiqueta (0.1.2). Até lá, o site e o `COMO-USAR.md` não lhe fazem referência: um botão para um ficheiro que ainda não está na Release daria 404, e o `vigia-site.yml` falhava. Depois de a 0.1.2 sair, é preciso:
-  - pôr o botão no site para `releases/latest/download/Leis-de-Portugal-mac-intel.zip`;
-  - pôr o macOS 14 nos requisitos do site e do `COMO-USAR.md`, para as duas versões para Mac.
+- **Mac com Intel no site:** feito a 01/12/2026, depois da Release da 0.1.2 (execução 46630820011). O site tem o botão para `releases/latest/download/Leis-de-Portugal-mac-intel.zip`, e o site e o `COMO-USAR.md` dão o macOS 14 como mínimo para as duas versões para Mac. Os `.zip` da 0.1.2 têm: Mac com chip Apple 81,3 MB, Mac com Intel 89,9 MB e Windows 86,8 MB.
 - **Testado:**
   - a versão 0.1.0 para Mac, descarregada da Release: arranca, leva a janela, o cofre, as três IAs, o reranker e a página, e responde a uma pergunta com o índice verdadeiro;
   - a construção para Windows, incluindo o passo `--verificar` (as importações);
