@@ -139,12 +139,12 @@ def _plain(text: str) -> str:
     return "".join(char for char in text if not unicodedata.combining(char)).lower().strip()
 
 
-_TITLE = re.compile(r"^(?P<kind>[a-z][a-z -]{1,45}?)\s*n\W{0,3}[o0]?\W{0,3}(?P<number>\d[\d .:]*\d|\d)\s*\.?$")
+_TITLE = re.compile(r"^(?P<kind>[a-z][a-z! -]{1,45}?)\s*n\W{0,3}[o0]?\W{0,3}(?P<number>\d[\d .:]*\d|\d)\s*\.?$")
 _KINDS = (
     "lei", "creto", "portaria", "despacho", "rectifica", "retifica", "aviso", "resolu", "decis", "acord", "assento",
     "edital", "instru", "regulamento", "alvara", "carta", "parecer", "declara", "contrato", "conven", "tratado",
-    # erros do OCR no título: «Deoreto-lel», «Lci»
-    "reto", "lel", "lci",
+    # erros do OCR no título: «Deoreto-lel», «Lci», «Ler», «Le!»
+    "reto", "lel", "lci", "ler", "le!",
 )
 _HEADER = re.compile(
     r"^(?:minist|direc|repart|gabinete|secretaria|subsecretariado|inspec|presid|comiss|junta|servi|administra|"
@@ -157,7 +157,8 @@ _FOOTER = re.compile(r"(?:imp)?rensa\W*nacional|preco deste numero")
 def title_number(text: str) -> str | None:
     """Os algarismos do número, se a linha for o título de um diploma (o tipo logo no início, «n.º» e o
     número, nada mais: «do decreto n.º 5:524» no fim de uma linha do texto não é título)."""
-    match = _TITLE.match(_plain(text))
+    # Restos do OCR à volta: «" Portaria n.º 1:635», «Lei n.º 1:767 -».
+    match = _TITLE.match(re.sub(r"[\s\-—–.]+$", "", re.sub(r"^[^\w]+", "", _plain(text))))
     if not match:
         return None
     first = match.group("kind").split()[0]

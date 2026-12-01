@@ -56,6 +56,12 @@ def test_title_number_accepts_ocr_misreadings_but_not_a_summary_line():
     assert ocr.title_number("Decreto-Lei n.° 38 973 - Dá nova redacção") is None
     assert ocr.title_number("Decreto-Lei n.° 42 435:") is None
     assert ocr.title_number("passa a ter a seguinte redacção n.° 3") is None
+    # restos do OCR à volta do título (Tesseract): aceita-se, o número tem de bater certo
+    assert ocr.title_number("Ler n.º 812.") == "812"
+    assert ocr.title_number("Le! n.º 1:502") == "1502"
+    assert ocr.title_number("Lei n.º 1:767 -") == "1767"
+    assert ocr.title_number('" Portaria n.º 1:635') == "1635"
+    assert ocr.title_number("Lei n.º 1:502— Autoriza o Govêrno") is None
 
 
 def test_diploma_text_cuts_from_the_title_to_the_next_diploma_and_joins_the_lines():

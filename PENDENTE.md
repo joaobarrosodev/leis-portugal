@@ -328,7 +328,21 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
   - **totalmente certos: 13 (21 %)**. As amostras são diferentes e pequenas, por isso a comparação com o piloto é só indicativa.
 - **O que trava:** a ordem e o corte estão resolvidos. Ficam os erros de leitura do Vision: o cifrão lido como 5, 8 ou 0 sem separadores («1008» por «100$»), «50 por cento» lido «SU», números de artigos e datas trocados, e linhas curtas perdidas no fim dos parágrafos. Com 57 % de erros graves, o texto não pode ser citado por um advogado. Também não chega para pesquisar sem o aviso de OCR.
 - **O Vision encrava ao acaso:** a mesma página leu-se uma vez em 4,9 s e outra em 238 s. O `boxes` tem um limite que cresce com o número de páginas (2 min + 30 s por página) e tenta mais uma vez. Na amostra, 2 de 70 precisaram da segunda tentativa.
-- **Próximo, se se quiser continuar:** outro motor de OCR (Tesseract com o modelo de português, ou um modelo de visão) só nas páginas, medido contra estes 63 veredictos (`avaliacao/ocr-dre/`). Sem isso, os 10,5 mil ficam com a ligação ao PDF, como estão.
+- **Outros motores, nos mesmos 63 (1/12):**
+  - **Vision sem a correção de linguagem:** na triagem automática fica igual nos números (33 contra 32 de 71) e pior nas palavras (93,5 % contra 94,9 % no léxico). Fica de fora.
+  - **Tesseract 5.5.5 (por, tessdata_best, 300 dpi):** sozinho rejeita 10 dos 63, quase todos por ler mal o título («Ler n.º 812»). Combinado, com o texto do Tesseract e o do Vision quando o Tesseract não encontra o diploma (53 + 10), foi verificado às cegas por verificadores novos com as mesmas instruções:
+
+    | | Vision | combinado |
+    |---|---|---|
+    | corte certo | 55 | 52 |
+    | ordem trocada | 2 | 4 |
+    | falta texto a meio | 19 | **6** |
+    | erros graves | 36 | 32 |
+    | números errados | 107 | 106 |
+    | totalmente certos | 13 | 15 |
+
+  - **Leitura:** o Tesseract quase não perde linhas, mas os números continuam errados (o cifrão lido como algarismo) e as diferenças de 2 a 4 diplomas cabem no ruído entre verificadores. Ainda não serve. Os veredictos estão em `avaliacao/ocr-dre/amostra-2026-12-01-tesseract.jsonl` e o código da experiência em `scripts/ocr/`. A tolerância do título a restos do OCR («Le! n.º», «Lei n.º 1:767 -») entrou no corte e tirou ao Vision uma portaria a mais no fim (o n.º 16 da amostra).
+- **Próximo, se se quiser continuar:** um modelo de visão (um LLM que lê a imagem da página) só para os números e valores, ou para o texto todo, medido nos mesmos 63. Tem custo por página. Sem isso, os 10,5 mil ficam com a ligação ao PDF, como estão.
 
 ## 4. OCR da CNPD: feito (15/11)
 
