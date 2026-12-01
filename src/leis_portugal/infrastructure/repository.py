@@ -38,11 +38,25 @@ _PDF_ONLY_WARNING = "o registo liga apenas ao PDF oficial"
 EU_SCOPE = "european_union"
 _EU_DIRECTORIES = {"regulation": "regulations", "directive": "directives", "decision": "decisions", "treaty": "treaties"}
 # Coleções separadas da legislação (fora de `paths()` por omissão): decisões de entidades
-# administrativas e jurisprudência recolhida dos sites dos tribunais.
+# administrativas, jurisprudência recolhida dos sites dos tribunais e o processo legislativo
+# (iniciativas dos dados abertos da Assembleia da República).
 ENTITIES_SCOPE = "entidades"
 CASE_LAW_SCOPE = "jurisprudencia"
-DECISION_SCOPES = (ENTITIES_SCOPE, CASE_LAW_SCOPE)
-DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional"})
+PARLIAMENT_SCOPE = "parlamento"
+DECISION_SCOPES = (ENTITIES_SCOPE, CASE_LAW_SCOPE, PARLIAMENT_SCOPE)
+DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento"})
+# Tipo da iniciativa (document_type sem o sufixo "-ar") -> pasta em `data/parlamento/iniciativas/<legislatura>/`.
+PARLIAMENT_DIRECTORIES = {
+    "proposta-de-lei": "propostas-de-lei",
+    "projeto-de-lei": "projetos-de-lei",
+    "projeto-de-resolucao": "projetos-de-resolucao",
+    "proposta-de-resolucao": "propostas-de-resolucao",
+    "apreciacao-parlamentar": "apreciacoes-parlamentares",
+    "projeto-de-revisao-constitucional": "projetos-de-revisao-constitucional",
+    "projeto-de-deliberacao": "projetos-de-deliberacao",
+    "inquerito-parlamentar": "inqueritos-parlamentares",
+    "projeto-de-regimento": "projetos-de-regimento",
+}
 _CNPD_DIRECTORIES = {
     "parecer": "pareceres", "deliberacao": "deliberacoes", "diretriz": "diretrizes",
     "regulamento": "regulamentos", "registo": "registos", "autorizacao": "autorizacoes",
@@ -143,8 +157,16 @@ class Acervo:
     def _decision_path(self, record: LegalRecord, *, disambiguate: bool) -> Path:
         """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/` e
         `data/jurisprudencia/tribunal-constitucional/<ano>/` (as decisões sumárias em
-        `decisoes-sumarias/<ano>/`)."""
+        `decisoes-sumarias/<ano>/`) e `data/parlamento/iniciativas/<legislatura>/<tipo>/`."""
         number = record.official_number or ""
+        if record.source.id == "parlamento":
+            kind = record.document_type.removesuffix("-ar")
+            legislature = number.split("/")[-1].lower() if "/" in number else "sem-legislatura"
+            directory = self.data / PARLIAMENT_SCOPE / "iniciativas" / legislature / PARLIAMENT_DIRECTORIES.get(kind, "outras")
+            stem = slugify(f"{kind} {number}") if number else f"{kind}-{record.id.rsplit(':', 1)[-1]}"
+            if disambiguate:
+                stem = f"{stem}-{record.id.rsplit(':', 1)[-1]}"
+            return directory / f"{stem}.md"
         year = number.split("/")[-1] if "/" in number else (record.official_date or "0000")[:4]
         local_id = record.id.rsplit(":", 1)[-1]
         if record.source.id == "cnpd":
