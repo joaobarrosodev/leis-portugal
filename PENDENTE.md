@@ -333,6 +333,27 @@ O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
   - ~~**sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;~~ Feito a 30/11 (`b54345b246f`, `tests/test_artigo_casos.py`): o `artigo.py` usa a regra da pesquisa (notas à data de referência e lista por prova), e o `caso2-cons-03` marca o 9.º-B como revogado (`"revogado": true`), por isso os cinco conjuntos dão 0 erros;
   - **aplicação:** a nova leitura só chega a quem a usa com uma versão nova da aplicação, que é decisão do João.
 
+## Texto em vigor contra o DRE, palavra a palavra (1/12)
+
+O pormenor está em `reports/verificacao-dre.md` (script `scripts/verificar_texto_dre.py`, teste `tests/test_verificar_texto_dre.py`).
+
+- **Medido:** na Constituição e em 37 diplomas dos códigos principais, 16.834 de 16.939 unidades (99,4 %) e 13.844 de 13.930 artigos (99,4 %) são iguais palavra a palavra ao texto consolidado que o DRE dava a 1/12 como em vigor. São 2.075.915 palavras do lado do DRE e 3.197 diferentes, e 20 dos 38 diplomas são iguais de ponta a ponta.
+  - **Ressalva:** o texto do acervo vem da própria consolidação do DRE. Isto mede se a recolha, a conversão e a atualização mantêm o texto do DRE, e não se o DRE consolidou bem. São só 38 dos 8.039 consolidados.
+  - **Antes de ir para o README ou o site:** a amostra à mão está feita (todas as 107 diferentes e 12 iguais). A frase pública passa pelo `COMUNICACAO.md`, com as duas ressalvas.
+- **Por corrigir no `data/`** (no checkout principal; nada se corrigiu nesta sessão):
+  - **CPC e CPTA mostram a versão anterior à de hoje.** O DL 164/2026 entra em vigor a 2026-12-01 e já está no histórico, mas o `.md` não. É o caso de `data/portugal/leis/2013/lei-41-2013.md` (arts. 132.º, 170.º, 207.º, 259.º, 552.º, 558.º a 560.º, 590.º, 643.º, 646.º, 724.º, 725.º, 750.º e 824.º) e de `data/portugal/leis/2002/lei-15-2002.md` (arts. 24.º, 78.º, 80.º, 82.º e 189.º, e o Título IV). Em todo o acervo há mais um: `data/portugal/decretos-leis/2014/decreto-lei-49-2014.md` (versão em vigor desde 2026-11-28).
+  - **O DRE mudou o CCP e o CIRS depois da nossa recolha,** sem mudar o `lastmod` do sitemap. São 23 artigos e 3 secções do CCP (`data/portugal/decretos-leis/2008/decreto-lei-18-2008.md`, a lista está no relatório) e o art. 78.º-A do CIRS (`data/portugal/leis/2014/lei-82-e-2014.md`). Basta voltar a recolhê-los com `collect dre-consolidated --url`.
+  - **CPA, art. 96.º duas vezes** (`data/portugal/decretos-leis/2015/decreto-lei-4-2015.md`, linhas 1394 a 1402). O DRE tirou o texto do fragmento do Título II sem mudar o id da versão. Uma nova recolha deve resolver; confirmar.
+  - **HTML do DRE por converter** em 44 unidades de 10 códigos, entre elas 13 artigos do CIRC (`data/portugal/leis/2014/lei-2-2014.md`, arts. 2.º, 3.º, 14.º, 43.º, 51.º-D, 53.º, 73.º a 78.º e 95.º). Por exemplo, `<a href="eurlex.asp?…">2011/96/UE</a>`. As palavras estão todas. Em todo o acervo são 511 `.md` (2.561 linhas com `<a href=`).
+  - **Parágrafo partido em três** (CCP arts. 5.º, 34.º, 55.º, 131.º e 472.º, CVM art. 377.º-D) e **palavras coladas** no anexo da LTFP (`data/portugal/leis/2014/lei-35-2014.md`, «decisão.Elaboração»).
+- **Por corrigir no código** (cada um com teste, e depois a reconversão no checkout principal):
+  - `_body_text` (`src/leis_portugal/sources/dre/consolidated.py`): um `Texto` sem parágrafos mas com `<a>` tem de passar pelo conversor de HTML.
+  - `DreHtmlConverter._blocks`: um `<a>` solto no topo do texto não pode virar parágrafo.
+  - `DreHtmlConverter._inline`: o `<br>` no início de um elemento perde-se no `.strip()`.
+  - Um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico.
+  - A atualização diária não recolhe a legislação consolidada, e o `--stale` não vê mudanças que o DRE faz sem mudar o `lastmod`. Falta decidir com que frequência se recolhem os códigos todos, sem olhar para o `lastmod`.
+- **Repetir a medição** depois das correções, com `recolher` e `comparar` noutra data e o mesmo conjunto.
+
 ## OCR das leis do DRE só com PDF: ainda não serve (1/12)
 
 São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitalizado. O código está no main (`collect dre-ocr`), mas nenhum registo foi escrito. O João mandou não correr os 10,5 mil sem ele pedir.
