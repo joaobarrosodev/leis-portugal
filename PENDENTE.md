@@ -373,8 +373,8 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
   - «Constituïção» onde o PDF tem «Constituição», em 2 diplomas.
 
   Os 71 valores da 1.ª verificação estão no texto dos dois modelos. Gastou cerca de 1,49 milhões de tokens, contra 1,75 milhões do Opus; o preço por token é menor, mas não está medido aqui. Veredictos em `avaliacao/ocr-dre/amostra-2026-12-01-visao-sonnet.jsonl`.
-- **Recomendação:** o Opus. O Sonnet acerta quase sempre, mas falha da forma mais perigosa para um advogado: acrescenta texto que não está no diploma.
-- **Por decidir (João):** correr a correção por visão com o Opus nos 10,5 mil (na ordem de 290 milhões de tokens; um dia e pouco com 8 agentes em paralelo). Até lá, os 10,5 mil ficam com a ligação ao PDF.
+- **Decisão do João (1/12): o Sonnet não compensa.** Gasta só menos 15 % de tokens e erra muito mais, e falha da forma mais perigosa para um advogado: acrescenta texto que não está no diploma. A correção por visão faz-se com o Opus.
+- **Decidido (João, 1/12): corre nos 10,5 mil com o Opus.** Primeiro o PDF, o OCR e o corte em local (`.cache/ocr-dre/`), depois a correção por visão em lotes de 8, e por fim os textos nos registos, no checkout principal, com o aviso de OCR. O estado da corrida fica aqui.
 
 ## 4. OCR da CNPD: feito (15/11)
 
