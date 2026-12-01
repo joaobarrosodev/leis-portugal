@@ -1,0 +1,596 @@
+{
+ "data": "2026-12-01",
+ "copia_lexifina": "portugal/azores/acts portugal-azores-law 358da38f42079380974b77f9bf32ca5e7ec14306\nportugal/madeira/acts portugal-madeira-law e00e7559c8cb6bbbd089e19a4487bdbfe7d25e50\nportugal/national/acts portugal-law f68afc943d11e6a4b35132b69466e78831dc710e\n",
+ "n_variante_a": 790,
+ "n_variante_b": 120,
+ "cobertura": {
+  "literal": {
+   "n": 250,
+   "diploma": 244,
+   "artigo": 196,
+   "ato_inteiro": 237
+  },
+  "total": {
+   "n": 790,
+   "diploma": 662,
+   "artigo": 424,
+   "ato_inteiro": 600
+  },
+  "temporal": {
+   "n": 102,
+   "diploma": 98,
+   "artigo": 83,
+   "ato_inteiro": 93
+  },
+  "revogada": {
+   "n": 55,
+   "diploma": 45,
+   "ato_inteiro": 45
+  },
+  "sem_resposta": {
+   "n": 80
+  },
+  "texto_alterado": {
+   "n": 99,
+   "diploma": 94,
+   "ato_inteiro": 47
+  },
+  "composta": {
+   "n": 100,
+   "diploma": 100,
+   "artigo": 97,
+   "ato_inteiro": 100
+  },
+  "premissa_errada": {
+   "n": 50,
+   "diploma": 50,
+   "artigo": 48,
+   "ato_inteiro": 50
+  },
+  "serie_ii": {
+   "n": 54,
+   "diploma": 31,
+   "ato_inteiro": 28
+  }
+ },
+ "variante_a": {
+  "lexifina_local": {
+   "literal": {
+    "n": 250,
+    "com_fonte": 250,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 250
+   },
+   "temporal": {
+    "n": 102,
+    "com_fonte": 102,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 102
+   },
+   "revogada": {
+    "n": 55,
+    "com_fonte": 55,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 55
+   },
+   "sem_resposta": {
+    "n": 80,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 80,
+    "sem_resposta_nao_sei": 80
+   },
+   "texto_alterado": {
+    "n": 99,
+    "com_fonte": 99,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 99
+   },
+   "composta": {
+    "n": 100,
+    "com_fonte": 100,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 100
+   },
+   "premissa_errada": {
+    "n": 50,
+    "com_fonte": 50,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 50
+   },
+   "serie_ii": {
+    "n": 54,
+    "com_fonte": 54,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 54
+   },
+   "total": {
+    "n": 790,
+    "com_fonte": 710,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 0,
+    "nao_sei": 790,
+    "sem_resposta_nao_sei": 80
+   }
+  },
+  "lexifina_alojado": {
+   "literal": {
+    "n": 250,
+    "com_fonte": 250,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 5,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 11,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 12,
+    "nao_sei": 0
+   },
+   "temporal": {
+    "n": 102,
+    "com_fonte": 102,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 1,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 2,
+    "nao_sei": 0
+   },
+   "revogada": {
+    "n": 55,
+    "com_fonte": 55,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 3,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 4,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 6,
+    "nao_sei": 0
+   },
+   "sem_resposta": {
+    "n": 80,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 0,
+    "sem_resposta_nao_sei": 0
+   },
+   "texto_alterado": {
+    "n": 99,
+    "com_fonte": 99,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 9,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 20,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 25,
+    "nao_sei": 0
+   },
+   "composta": {
+    "n": 100,
+    "com_fonte": 100,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 1,
+    "nao_sei": 0
+   },
+   "premissa_errada": {
+    "n": 50,
+    "com_fonte": 50,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 3,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 3,
+    "nao_sei": 0
+   },
+   "serie_ii": {
+    "n": 54,
+    "com_fonte": 54,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 11,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 20,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 21,
+    "nao_sei": 0
+   },
+   "total": {
+    "n": 790,
+    "com_fonte": 710,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 28,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 59,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 70,
+    "nao_sei": 0,
+    "sem_resposta_nao_sei": 0
+   }
+  },
+  "amostra_lexifina_alojado": {
+   "total": {
+    "n": 0,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 0
+   }
+  },
+  "amostra_nossa": {
+   "total": {
+    "n": 0,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 0
+   }
+  },
+  "serie_ii_lexifina_alojado": {
+   "total": {
+    "n": 0,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 0
+   }
+  },
+  "serie_ii_nossa": {
+   "total": {
+    "n": 0,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 0
+   }
+  }
+ },
+ "variante_b": {
+  "lexifina": {
+   "texto_alterado": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 7,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 7,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 7,
+    "nao_sei": 0
+   },
+   "composta": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 0,
+    "artigo@5": 8,
+    "texto@5": 8,
+    "ato_inteiro@5": 8,
+    "artigo@10": 8,
+    "texto@10": 8,
+    "ato_inteiro@10": 8,
+    "nao_sei": 0
+   },
+   "literal": {
+    "n": 20,
+    "com_fonte": 20,
+    "artigo@1": 7,
+    "texto@1": 7,
+    "ato_inteiro@1": 15,
+    "artigo@5": 8,
+    "texto@5": 8,
+    "ato_inteiro@5": 16,
+    "artigo@10": 8,
+    "texto@10": 8,
+    "ato_inteiro@10": 16,
+    "nao_sei": 2
+   },
+   "premissa_errada": {
+    "n": 10,
+    "com_fonte": 10,
+    "artigo@1": 9,
+    "texto@1": 9,
+    "ato_inteiro@1": 10,
+    "artigo@5": 9,
+    "texto@5": 9,
+    "ato_inteiro@5": 10,
+    "artigo@10": 9,
+    "texto@10": 9,
+    "ato_inteiro@10": 10,
+    "nao_sei": 0
+   },
+   "revogada": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 14,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 14,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 14,
+    "nao_sei": 1
+   },
+   "serie_ii": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "ato_inteiro@1": 6,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "ato_inteiro@5": 6,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "ato_inteiro@10": 6,
+    "nao_sei": 10
+   },
+   "sem_resposta": {
+    "n": 15,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 13,
+    "sem_resposta_nao_sei": 13
+   },
+   "temporal": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 8,
+    "texto@1": 4,
+    "ato_inteiro@1": 9,
+    "artigo@5": 9,
+    "texto@5": 4,
+    "ato_inteiro@5": 10,
+    "artigo@10": 9,
+    "texto@10": 4,
+    "ato_inteiro@10": 10,
+    "nao_sei": 2
+   },
+   "total": {
+    "n": 120,
+    "com_fonte": 105,
+    "artigo@1": 24,
+    "texto@1": 20,
+    "ato_inteiro@1": 61,
+    "artigo@5": 34,
+    "texto@5": 29,
+    "ato_inteiro@5": 71,
+    "artigo@10": 34,
+    "texto@10": 29,
+    "ato_inteiro@10": 71,
+    "nao_sei": 28,
+    "sem_resposta_nao_sei": 13
+   }
+  },
+  "nossa": {
+   "texto_alterado": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 13,
+    "texto@1": 0,
+    "artigo@5": 15,
+    "texto@5": 0,
+    "artigo@10": 15,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "composta": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 14,
+    "texto@5": 0,
+    "artigo@10": 14,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "literal": {
+    "n": 20,
+    "com_fonte": 20,
+    "artigo@1": 19,
+    "texto@1": 0,
+    "artigo@5": 20,
+    "texto@5": 0,
+    "artigo@10": 20,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "premissa_errada": {
+    "n": 10,
+    "com_fonte": 10,
+    "artigo@1": 10,
+    "texto@1": 0,
+    "artigo@5": 10,
+    "texto@5": 0,
+    "artigo@10": 10,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "revogada": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 15,
+    "texto@1": 0,
+    "artigo@5": 15,
+    "texto@5": 0,
+    "artigo@10": 15,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "serie_ii": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 15,
+    "texto@1": 0,
+    "artigo@5": 15,
+    "texto@5": 0,
+    "artigo@10": 15,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "sem_resposta": {
+    "n": 15,
+    "com_fonte": 0,
+    "artigo@1": 0,
+    "texto@1": 0,
+    "artigo@5": 0,
+    "texto@5": 0,
+    "artigo@10": 0,
+    "texto@10": 0,
+    "nao_sei": 13,
+    "sem_resposta_nao_sei": 13
+   },
+   "temporal": {
+    "n": 15,
+    "com_fonte": 15,
+    "artigo@1": 15,
+    "texto@1": 0,
+    "artigo@5": 15,
+    "texto@5": 0,
+    "artigo@10": 15,
+    "texto@10": 0,
+    "nao_sei": 0
+   },
+   "total": {
+    "n": 120,
+    "com_fonte": 105,
+    "artigo@1": 87,
+    "texto@1": 0,
+    "artigo@5": 104,
+    "texto@5": 0,
+    "artigo@10": 104,
+    "texto@10": 0,
+    "nao_sei": 13,
+    "sem_resposta_nao_sei": 13
+   }
+  }
+ }
+}

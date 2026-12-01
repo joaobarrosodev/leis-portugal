@@ -1308,6 +1308,25 @@ Pergunta a pergunta: 2 ganhos (reais) e 1 perda. A perda é uma «sem resposta»
 - O tempo não se mediu nesta máquina: estava carregada por outras sessões. A 20/11, a C levava cerca de 20 % mais tempo de pesquisa do que a 0.1.1 («Última milha nas reais»).
 - Nada disto foi revisto por um jurista: «certa» quer dizer que o artigo em 1.º é o da fonte da pergunta, com o texto em vigor na data.
 
+## A pesquisa da lexifina nas nossas perguntas públicas (01/12/2026)
+
+Comparação com o `lexifina/portugal-law`, o maior repositório público de legislação portuguesa. O relatório completo está em [`resultados/lexifina-2026-12-01.md`](resultados/lexifina-2026-12-01.md) e o código em `avaliacao/lexifina/`.
+
+**É uma reprodução local da pesquisa deles, não o serviço alojado.** O João decidiu não aceitar os termos de uso da lexifina, por isso não se fez nenhum pedido à API nem ao MCP deles. Os repositórios públicos copiaram-se como dados (commits de 26/11 e de 11/11), e o `search_law` reproduziu-se a partir do código deles, lido e não corrido.
+
+- **Perguntas:** as 790 públicas (736 da `perguntas.jsonl` e 54 da 2.ª série). As 167 da UE ficaram de fora, porque a lexifina não tem direito da UE.
+- **Critério:** o do `rag.avaliar`, o artigo da fonte em 1.º, nos 5 e nos 10 primeiros. Muitos atos da lexifina estão inteiros num só `texto.md`. Para eles há um segundo critério, mais brando: conta o ficheiro do ato certo quando tem o excerto da fonte.
+- **Cobertura:** das 710 com fonte, a lexifina tem o diploma em 662, o artigo à parte em 424, e o artigo ou o ato inteiro com o excerto em 600.
+- **a) A pergunta tal como está (n = 790):** a pesquisa deles nunca põe o artigo certo nos 10 primeiros. Com o critério brando, põe o ato certo em 1.º em 28 das 710 com fonte. A nossa 0.1.2 (app012, índice de 27/11) acerta o artigo em 1.º em 515 das 656 com fonte da `perguntas.jsonl`. A pesquisa deles espera palavras escolhidas, e não perguntas inteiras.
+- **b) Um LLM a conduzir (Claude Opus, n = 120, uma corrida):** as mesmas instruções, só mudam as ferramentas. Do nosso lado, o MCP só com BM25. O artigo da fonte vem em 1.º em 24 das 105 com fonte com as ferramentas deles (61 com o critério brando) e em 87 com as nossas. Onde os dois têm o artigo à parte e a pergunta não é composta (n = 36), 24 contra 35.
+- **Ressalvas:**
+  - a ordenação do índice alojado deles não está publicada, e a reprodução pode diferir dela;
+  - as perguntas foram escritas sobre o nosso acervo;
+  - o n da variante b é pequeno;
+  - os agentes não tinham o `find_provision` deles.
+
+  Nada disto vai para o site nem para o README principal sem o João (`COMUNICACAO.md`).
+
 ## Próximos passos
 
 Por ordem de ganho esperado:
