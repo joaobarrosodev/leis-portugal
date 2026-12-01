@@ -8,7 +8,7 @@ from datetime import date
 from leis_portugal.cli.output import acervo, progress, read_failures, warn, write_failures
 from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
-from leis_portugal.infrastructure.repository import ENTITIES_SCOPE
+from leis_portugal.infrastructure.repository import ENTITIES_SCOPE, PARLIAMENT_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
 from leis_portugal.services import dre_ocr, eu_translation
 from leis_portugal.services.common import confirmed_gap, failures_to_treat, within_access_grace
@@ -165,6 +165,10 @@ def register(commands) -> None:
     ar_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N iniciativas.")
     ar_parser.add_argument("--refresh", action="store_true", help="Descarregar de novo as iniciativas já gravadas.")
     ar_parser.add_argument("--sem-texto", action="store_true", help="Não descarregar o texto de cada iniciativa (só a tramitação).")
+    ar_parser.add_argument(
+        "--refazer-sem-texto", action="store_true",
+        help="Só as iniciativas já gravadas cujo documento não deu texto (p. ex. uma descarga cortada a meio), para as tratar de novo.",
+    )
     ar_parser.set_defaults(handler=collect_parlamento)
 
 
@@ -497,8 +501,11 @@ def collect_cnpd(args) -> int:
 
 def collect_parlamento(args) -> int:
     repository = acervo(args)
+    only = ids_without_text(repository.data / PARLIAMENT_SCOPE) if args.refazer_sem_texto else None
+    if only is not None:
+        progress(f"Iniciativas sem texto a tratar de novo: {len(only)}")
     service = ParlamentoIngestion(
-        repository, refresh=args.refresh, with_text=not args.sem_texto,
+        repository, refresh=args.refresh, with_text=not args.sem_texto, only=only,
         failures_path=repository.root / "reports" / "parlamento_failures.jsonl",
     )
     if args.legislaturas:

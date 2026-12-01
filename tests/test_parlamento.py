@@ -265,3 +265,24 @@ def test_the_original_document_is_asked_instead_of_the_pdf_conversion():
     assert parlamento.original_url(base + "x.doc&Inline=true", word_reader=True).startswith("https://app.parlamento.pt/webutils/docs/doc.doc?")
     assert parlamento.original_url(base + "x.doc&Inline=true", word_reader=False) is None
     assert parlamento.original_url(base + "x.pdf&Inline=true") is None
+
+
+class BrokenTextClient(FakeClient):
+    def text(self, initiative):
+        if not initiative.text_url:
+            return None
+        self.texts.append(initiative.id)
+        return SourceContent(url=initiative.text_url, content=b"<html>erro</html>", media_type="text/html", sha256=sha256(b"x"))
+
+
+def test_initiatives_without_text_can_be_collected_again(repo_root: Path):
+    from leis_portugal.services.decisions import ids_without_text
+
+    acervo = Acervo(repo_root)
+    ParlamentoIngestion(acervo, client_factory=BrokenTextClient).ingest(legislatures=["XVI"], types=None)
+    only = ids_without_text(repo_root / "data" / "parlamento")
+    assert only == {"pt:ar:iniciativa:130001"}
+    client = FakeClient()
+    summary = ParlamentoIngestion(Acervo(repo_root), client_factory=lambda: client, only=only).ingest(legislatures=["XVI"], types=None)
+    assert (len(summary.results), client.texts) == (1, ["130001"])
+    assert ids_without_text(repo_root / "data" / "parlamento") == set()
