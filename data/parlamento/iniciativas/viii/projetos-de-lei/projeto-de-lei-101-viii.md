@@ -1,0 +1,409 @@
+---
+schema_version: '1.0'
+id: pt:ar:iniciativa:6210
+title: Projeto de Lei n.º 101/VIII
+short_title: null
+summary: Contracepção de emergência.
+jurisdiction: portugal
+territory: null
+document_type: projeto-de-lei-ar
+document_type_label: Projeto de Lei (Assembleia da República)
+issuing_authority:
+- Assembleia da República
+proposing_entity: BE
+official_number: 101/VIII
+official_date: '2000-02-14'
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Legislatura: VIII'
+- 'Sessão legislativa: 1'
+- 'Deu origem a: Lei n.º 12/2001'
+- Texto extraído do documento Word (.doc) que a AR publica.
+- 'Dados abertos: ficheiro IniciativasVIII_json.txt (página «Iniciativas» dos dados abertos da AR)'
+language: por
+version:
+  kind: original
+  label: Texto da iniciativa publicado nos dados abertos da Assembleia da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:ar:iniciativa:6210
+source:
+  id: parlamento
+  name: Assembleia da República
+  official_url: http://app.parlamento.pt/webutils/docs/doc.doc?path=6148523063484d364c793968636d356c6443397a6158526c6379395753556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d30596a4d774d324d774c5451344f5749744e444d794e7930354e7a59314c546377596d55315a44677a4e54557a4e79356b62324d3d&fich=34b303c0-489b-4327-9765-70be5d835537.doc&Inline=true
+  metadata_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  content_url: http://app.parlamento.pt/webutils/docs/doc.doc?path=6148523063484d364c793968636d356c6443397a6158526c6379395753556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d30596a4d774d324d774c5451344f5749744e444d794e7930354e7a59314c546377596d55315a44677a4e54557a4e79356b62324d3d&fich=34b303c0-489b-4327-9765-70be5d835537.doc&Inline=true
+  consolidated_url: null
+  retrieved_at: '2026-12-01T14:19:46Z'
+  retrieval_method: Dados abertos da Assembleia da República (ficheiros JSON de Iniciativas e de Diplomas Aprovados por legislatura)
+    e o texto de cada iniciativa pela ligação que os dados indicam; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 60f16fd6bdb6aba5fd57bd1788ceadec0817c073a23bf08b33064e1c74698e72
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal Assembleia da República
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect parlamento
+  generated_at: '2026-12-01T14:19:46Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Assembleia da República (www.parlamento.pt), dados abertos
+  reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+  notes: Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos,
+    devendo apenas ser mencionada a fonte (Assembleia da República)». O texto da iniciativa é o que a AR publica; a versão
+    oficial é a do Diário da Assembleia da República.
+subjects: []
+relationships:
+- type: originated
+  target: pt:dre:331857:por
+  label: 'Deu origem a: Lei n.º 12/2001'
+  source: null
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: null
+validation:
+  status: validated
+  checked_at: '2026-12-01T14:19:46Z'
+  warnings: []
+  errors: []
+---
+
+# Projeto de Lei n.º 101/VIII
+
+Contracepção de emergência.
+
+## Autoria
+
+- Grupos parlamentares: BE
+- Deputados: Luís Fazenda (BE), Francisco Louçã (BE)
+
+## Diploma publicado
+
+- Lei n.º 12/2001 — [DR I série A n.º 124, 2001-05-29](http://data.dre.pt/eli/diario/1a/124/2001/0/pt/html)
+
+## Tramitação
+
+- 2000-02-14 — Entrada
+- 2000-02-16 — Admissão
+- 2000-02-16 — Baixa comissão distribuição inicial generalidade
+  - COMISSAO DE SAUDE E TOXICODEPENDENCIA
+    - Relator: Nuno Freitas (PSD)
+    - Parecer: [DAR II série A n.º 8, 2000-10-20, p. 123-123](https://debates.parlamento.pt/catalogo/r3/dar/s2a/08/02/008/2000-10-20/123?pgs=123&org=PLC)
+- 2000-02-17 — Anúncio
+- 2000-02-18 — Publicação
+  - Publicação: [DAR II série A n.º 21, 2000-02-18, p. 451-452](https://debates.parlamento.pt/catalogo/r3/dar/s2a/08/01/021/2000-02-18/451?pgs=451-452&org=PLC)
+- 2000-02-18 — Baixa comissão distribuição inicial generalidade
+  - COMISSAO DE PARIDADE, IGUALDADE DE OPORTUNIDADES E FAMILIA
+    - Relator: Ana Manso (PSD)
+    - Parecer: [DAR II série A n.º 8, 2000-10-20, p. 123-125](https://debates.parlamento.pt/catalogo/r3/dar/s2a/08/02/008/2000-10-20/123?pgs=123-125&org=PLC)
+- 2000-10-13 — Discussão generalidade
+  - Publicação: [DAR I série n.º 11, 2000-10-14, p. 402--417](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/402?pgs=402--417&org=PLC)
+  - Intervenção: Pedro Duarte (PSD) — [DAR I série n.º 11, 2000-10-14, p. 417-417](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/417?pgs=417&org=PLC)
+  - Intervenção: António Capucho (PSD) — [DAR I série n.º 11, 2000-10-14, p. 416-416](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/416?pgs=416&org=PLC)
+  - Intervenção: Luís Fazenda (BE) — [DAR I série n.º 11, 2000-10-14, p. 414-415](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/414?pgs=414-415&org=PLC)
+  - Intervenção: Jamila Madeira (PS) — [DAR I série n.º 11, 2000-10-14, p. 412-417](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/412?pgs=412-417&org=PLC)
+  - Intervenção: António Capucho (PSD) — [DAR I série n.º 11, 2000-10-14, p. 414-414](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/414?pgs=414&org=PLC)
+  - Intervenção: Jamila Madeira (PS) — [DAR I série n.º 11, 2000-10-14, p. 412-415](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/412?pgs=412-415&org=PLC)
+  - Intervenção: Jamila Madeira (PS) — [DAR I série n.º 11, 2000-10-14, p. 412-412](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/412?pgs=412&org=PLC)
+  - Intervenção: Helena Neves (BE) — [DAR I série n.º 11, 2000-10-14, p. 412-412](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/412?pgs=412&org=PLC)
+  - Intervenção: Nuno Freitas (PSD) — [DAR I série n.º 11, 2000-10-14, p. 411-412](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/411?pgs=411-412&org=PLC)
+  - Intervenção: Pedro Mota Soares (CDS-PP) — [DAR I série n.º 11, 2000-10-14, p. 409-411](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/409?pgs=409-411&org=PLC)
+  - Intervenção: Pedro Mota Soares (CDS-PP) — [DAR I série n.º 11, 2000-10-14, p. 407-408](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/407?pgs=407-408&org=PLC)
+  - Intervenção: Bernardino Soares (PCP) — [DAR I série n.º 11, 2000-10-14, p. 407-407](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/407?pgs=407&org=PLC)
+  - Intervenção: Helena Neves (BE) — [DAR I série n.º 11, 2000-10-14, p. 406-407, 410-411](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/406?pgs=406-407,410-411&org=PLC)
+  - Intervenção: António Capucho (PSD) — [DAR I série n.º 11, 2000-10-14, p. 406-406](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/406?pgs=406&org=PLC)
+  - Intervenção: João Sobral (PS) — [DAR I série n.º 11, 2000-10-14, p. 405-406](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/405?pgs=405-406&org=PLC)
+  - Intervenção: Nuno Freitas (PSD) — [DAR I série n.º 11, 2000-10-14, p. 404-405, 408-409](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/404?pgs=404-405,408-409&org=PLC)
+  - Intervenção: Bernardino Soares (PCP) — [DAR I série n.º 11, 2000-10-14, p. 403-404](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/403?pgs=403-404&org=PLC)
+  - Intervenção: Helena Neves (BE) — [DAR I série n.º 11, 2000-10-14, p. 402-403](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/402?pgs=402-403&org=PLC)
+  - Intervenção: Jose Miguel Boquinhas (S.e.  da  saúde) — [DAR I série n.º 11, 2000-10-14, p. 414-417](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/011/2000-10-14/414?pgs=414-417&org=PLC)
+- 2000-10-19 — Votação na generalidade
+  - Publicação: [DAR I série n.º 13, 2000-10-20](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20?org=PLC)
+  - Votação: Aprovado. A Favor: PS, PCP, PEV, BE; Contra:3-PS, PSD, CDS-PP; Abstenção:12-PSD
+  - Intervenção: Miguel Macedo (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Patinha Antão (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Natália Carrascalão (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Ana Maria Narciso (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Rui Rio (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Mota Amaral (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Carlos Martins (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+  - Intervenção: Ana Manso (PSD) — [DAR I série n.º 13, 2000-10-20, p. 512-512](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/013/2000-10-20/512?pgs=512&org=PLC)
+- 2000-10-19 — Baixa comissão especialidade
+  - COMISSAO DE SAUDE E TOXICODEPENDENCIA
+    - Parecer: [DAR II série A n.º 40, 2001-03-10, p. 1472-1474](https://debates.parlamento.pt/catalogo/r3/dar/s2a/08/02/040/2001-03-10/1472?pgs=1472-1474&org=PLC)
+    - Votação: ARTIGO A ARTIGO. Aprovado
+- 2001-03-15 — Requerimento avocação plenário
+  - Publicação: [DAR I série n.º 60, 2001-03-16, p. 2391-2391](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2391?pgs=2391&org=PLC)
+  - Votação: Rejeitado. A Favor: PSD, CDS-PP; Contra:PS, PCP, PEV, BE
+- 2001-03-15 — Votação final global
+  - Publicação: [DAR I série n.º 60, 2001-03-16, p. 2391-2391](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2391?pgs=2391&org=PLC)
+  - Votação: (Texto de substituição). Aprovado. A Favor: PS, 3-PSD, PCP, PEV, BE; Contra:PSD, CDS-PP
+  - Intervenção: Nuno Freitas (PSD) — [DAR I série n.º 60, 2001-03-16, p. 2391-2392](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2391?pgs=2391-2392&org=PLC)
+  - Intervenção: Luísa Portugal (PS) — [DAR I série n.º 60, 2001-03-16, p. 2392-2392](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2392?pgs=2392&org=PLC)
+  - Intervenção: Pedro Mota Soares (CDS-PP) — [DAR I série n.º 60, 2001-03-16, p. 2392-2393](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2392?pgs=2392-2393&org=PLC)
+  - Intervenção: Luís Fazenda (BE) — [DAR I série n.º 60, 2001-03-16, p. 2393-2393](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2393?pgs=2393&org=PLC)
+  - Intervenção: Bernardino Soares (PCP) — [DAR I série n.º 60, 2001-03-16, p. 2393-2393](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2393?pgs=2393&org=PLC)
+  - Intervenção: Basílio Horta (CDS-PP) — [DAR I série n.º 60, 2001-03-16, p. 2394-2394](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2394?pgs=2394&org=PLC)
+  - Intervenção: Bernardino Soares (PCP) — [DAR I série n.º 60, 2001-03-16, p. 2394-2394](https://debates.parlamento.pt/catalogo/r3/dar/01/08/02/060/2001-03-16/2394?pgs=2394&org=PLC)
+- 2001-03-15 — Decreto (Publicação)
+- 2001-03-23 — Envio à Comissão para fixação da Redação final
+  - Observação: *
+  - COMISSAO DE SAUDE E TOXICODEPENDENCIA
+- 2001-04-17 — Devolução do texto final pela comissão
+- 2001-04-20 — Envio para promulgação
+- 2001-04-23 — Envio à Comissão para fixação da Redação final
+  - Observação: *
+- 2001-05-08 — Promulgação
+- 2001-05-17 — Referenda
+- 2001-05-21 — Lei (Publicação DR)
+- 2001-05-22 — Envio INCM
+
+## Texto da iniciativa
+
+PROJECTO DE LEI N.º 101/VIII
+
+CONTRACEPÇÃO DE EMERGÊNCIA
+
+A contracepção de emergência é uma opção importante para as mulheres que tiveram uma relação sexual sem protecção anticoncepcional ou um acidente com os meios contraceptivos em uso e que não desejam ficar grávidas. Este recurso contraceptivo é utilizado, há muitos anos, no estrangeiro mas só recentemente se tem falado nele em Portugal.
+Considerado um método adicional quando os outros falham, a contracepção de emergência, vulgarmente conhecida como «pílula do dia seguinte» previne três em cada quatro gravidezes não desejadas. Vinte anos de experiência clínica demonstram que o uso desta pílula não traz problemas para a saúde das mulheres.
+Em muitos países, como na Holanda, Dinamarca, Finlândia, Alemanha, Noruega, Hungria, Suíça e Reino Unido, a contracepção de emergência tem sido incorporada em programas de saúde reprodutiva dirigidos a todas as mulheres, porque em qualquer momento da vida a necessidade de recurso a este meio pode colocar-se. No entanto, são as mulheres mais jovens, com pouca informação sobre contracepção que estão mais expostas a riscos de gravidez não desejada e mais utilizam este método. Em França, uma recente campanha do governo junto da juventude colocou a «pílula do dia seguinte» disponível em 10 mil escolas secundárias francesas, sob orientação de enfermeiras escolares, com distribuição simultânea de um guia informativo de bolso sobre meios anticoncepcionais. Nas farmácias a venda é livre sem necessidade de prescrição médica. Em Inglaterra, a título experimental, as farmácias realizam distribuição gratuita. Estas medidas inserem-se na necessidade urgente de actuação perante realidades, como a francesa, onde todos os anos 10 mil adolescentes ficam grávidas sem o desejarem, e a inglesa, onde o número de adolescentes grávidas é de 94 mil por ano.
+A realidade portuguesa não deixa também de ser preocupante. Segundo dados do Instituto Nacional de Estatísticas relativos a 1998, dos 112 909 partos registados em Portugal, 7411 foram de adolescentes entre os 12 e os 19 anos. Este número está porém longe do número de jovens que engravidam sem o desejarem e que recorrem ao aborto clandestino e inseguro. No ano de 1997 registaram-se, na região de Lisboa e vale do Tejo 21,7% de gravidezes em jovens entre os 10 e os 19 anos. 
+Segundo a opinião de médicos e psicólogos, a gravidez na adolescência envolve riscos clínicos e emocionais sérios. As exigências da maternidade não são compatíveis com a adolescência. Não se pode obrigar ninguém a crescer, porque a maturidade é um processo gradual. As jovens não podem aprender à custa da sua experiência, que tantas vezes é bem amarga. A educação sexual é uma questão premente e quanto mais aberta for a sociedade à discussão das sexualidades maior será a responsabilização e o conhecimento dos jovens.
+O Bloco de Esquerda apresenta este projecto de lei sobre contracepção de emergência em simultâneo com um outro, sobre medidas para a educação sexual nas escolas, por entendermos que se complementam.
+Neste projecto de lei pretende-se:
+- o acesso gratuito à contracepção de emergência nos centros de saúde;
+- a venda nas farmácias sem prescrição médica;
+- a distribuição de informação sobre utilização da contracepção de emergência e de um Guia de Bolso sobre Contracepção orientado para os(as) jovens, nos centros de saúde, nas farmácias e nas escolas.
+Entendemos que uma ampla distribuição do Guia de Bolso sobre Contracepção constitui uma medida urgente e importante. Torna-se necessário distinguir os métodos contraceptivos normais de uma contracepção de emergência que deve surgir como um recurso. É imprescindível que a protecção contra as doenças sexualmente transmissíveis, através do preservativo, continue a ser uma tónica na informação aos adolescentes.
+O presente diploma pretende garantir a acessibilidade à contracepção de emergência por parte de todas as mulheres e a informação adequada à sua utilização.
+Nestes termos, os Deputados do Bloco de Esquerda apresentam o seguinte projecto de lei sobre contracepção de emergência:
+
+Artigo 1.º
+(Contracepção de emergência)
+
+Considera-se Contracepção de Emergência a utilização de uma pílula anticoncepcional que actua nas primeiras 72 horas após uma relação sexual desprotegida ou nos casos de falha de um meio anticoncepcional convencional.
+
+Artigo 2.º
+(Formas de acesso)
+
+A Contracepção de Emergência encontra-se acessível a todas as mulheres:
+1. Gratuitamente, nos centros de saúde.
+2. Nas farmácias, através de venda sem obrigatoriedade de prescrição médica.
+
+Artigo 3.º
+(Informação)
+
+Os Ministérios da Saúde e da Educação têm a responsabilidade de:
+1. Elaborar informação de divulgação da contracepção de emergência e das condições de utilização.
+2. Um Guia de Bolso sobre Contracepção orientado para jovens a ser distribuído nas farmácias, nos centros de saúde e nas escolas.
+
+Artigo 4.º
+(Regulamentação)
+
+O presente diploma será regulamentado pelo Governo no prazo máximo de 90 dias a contar da sua publicação.
+
+Assembleia da República, 14 de Fevereiro de 2000. Os Deputados do BE: Luís Fazenda — Francisco Louçã.
+
+PROJECTO DE LEI N.º 101/VIII
+(CONTRACEPÇÃO DE EMERGÊNCIA)
+
+PROJECTO DE LEI N.º 308/VIII
+(GARANTE O ACESSO AOS MEDICAMENTOS CONTRACEPTIVOS DE EMERGÊNCIA)
+
+PROJECTO DE LEI N.º 313/VIII
+(DA GRAVIDEZ NA ADOLESCÊNCIA)
+
+PROJECTO DE LEI N.º 314/VIII
+(CONTRACEPÇÃO DE EMERGÊNCIA)
+
+Relatório e parecer da Comissão para a Paridade, Igualdade de Oportunidades e Família
+
+Relatório
+
+1 - Objecto das iniciativas
+
+— Projecto de lei n.º 101/VIII, do BE - Contracepção de emergência: o projecto de lei em apreço, denominado «Contracepção de emergência», visa garantir a acessibilidade à contracepção de emergência por parte de todas as mulheres, através da utilização de uma pílula anticoncepcional que actua nas primeiras 72 horas após uma relação sexual desprotegida ou nos casos de falha de um meio anticoncepcional convencional.
+Com esta iniciativa legislativa pretende o Bloco de Esquerda introduzir legislativamente a garantia do acesso a um método contraceptivo de emergência, vulgarmente conhecido como «pílula do dia seguinte», com o objectivo de evitar gravidezes não desejadas.
+— Projecto de lei n.º 308/VIII, do PCP - Garante o acesso aos medicamentos contraceptivos de emergência: com o objectivo de reduzir o número de gravidezes indesejadas no nosso país, em especial entre as jovens, o presente diploma visa garantir o recurso atempado à contracepção de emergência e reforçar as garantias do direito a consultas de planeamento familiar nos locais de trabalho.
+— Projecto de lei n.º 313/VIII, do PSD - Da gravidez na adolescência: o presente diploma consagra um conjunto de medidas legislativas com o objectivo primeiro da prevenção, acompanhamento e apoio da gravidez na adolescência, bem como a redução da taxa da gravidez adolescente não desejada.
+Neste sentido, o diploma propõe quatro caminhos para uma estratégia nacional para a gravidez na adolescência, que incidem nas vertentes seguintes:
+Melhor estudo e caracterização do fenómeno em Portugal, envolvendo a análise e discussão de indicadores e projectos nacionais. A experiência dos diversos profissionais e agentes já envolvidos no atendimento, aconselhamento e apoio aos adolescentes deve orientar novos estudos prospectivos e outras medidas, ainda que experimentais, nesta área da gravidez na adolescência;
+Uma forte campanha nacional de prevenção, de consciencialização, de envolvimento nacional não só do Governo e das autarquias mas das comunidades educativas, dos profissionais de educação e saúde, das organizações de juventude, dos líderes de opinião, dos pais, das instituições particulares e de solidariedade social, com recurso a programas específicos em áreas-problema e a mensagens para públicos-alvo;
+Melhor prevenção prática com um conjunto de medidas dirigidas às escolas, com o reforço das estruturas vocacionadas para o aconselhamento sexual aos adolescentes e com acesso mais facilitado a meios contraceptivos;
+Melhor apoio psico-afectivo, económico e social à adolescente grávida no sentido de completar a melhor escolarização com programas de manutenção na escola, ou na busca de emprego e na habitação;
+ Reforço de meios de instituições sociais de retaguarda e criação de equipas multidisciplinares de apoio, coordenação e integração das áreas de educação, saúde, juventude e segurança social.
+— Projecto de lei n.º 314/VIII, do PS - Contracepção de emergência: com esta iniciativa legislativa pretende o Partido Socialista reafirmar a necessidade de garantir a educação sexual nas escolas portuguesas, nos seus diferentes níveis de ensino, como a forma mais eficaz e responsável de proporcionar aos jovens uma vivência da sua sexualidade mais informada, tranquila e equilibrada.
+Neste sentido, o PS estabelece a introdução da contracepção de emergência nos programas de planeamento familiar, associada aos programas de educação sexual, garantindo o acesso livre e atempado a este meio anticoncepcional, embora não o encarando como um recurso regular, pelo que o acesso prioritário aos serviços de planeamento familiar é entendido como um complemento indispensável.
+
+II - Antecedentes
+
+A incorporação da contracepção de emergência em programas de saúde reprodutiva, em especial dirigidos a jovens, tem sido objecto de discussão, tendo sido adoptada em diversos países, nomeadamente Holanda, Dinamarca, Finlândia, Alemanha, Noruega, Hungria, Suíca, Reino Unido e, mais recentemente, em Franca.
+A discussão da oportunidade da introdução da contracepção de emergência nos programas de saúde reprodutiva tem muitas vezes andado a par da existência de um elevado número de gravidezes na adolescência não desejadas, realidades muitas vezes potenciadoras de situações de exclusão social e, em particular, do abandono escolar precoce.
+Actualmente o número de adolescentes que ficam grávidas sem o desejarem ascende anualmente a 10 000 em Franca e a 94 000 no Reino Unido.
+O Governo francês, após larga discussão pública, entendeu tomar as seguintes medidas neste domínio: em Junho de 1999 colocou à venda nas farmácias a pílula do dia seguinte, sem necessidade de prescrição médica, e, a partir de Janeiro de 2000, possibilitou a sua distribuição nos estabelecimentos de ensino secundário, sob a orientação de enfermeiras escolares.
+A par destas medidas, o Governo francês promoveu igualmente uma campanha de informação sobre a contracepção, com um conteúdo preciso: afirmar que a contracepção é um «direito fundamental» e divulgar «os diversos meios disponíveis para que cada um possa dispor de um método contraceptivo adaptado à sua escolha em cada período da sua vida».
+Também no Reino Unido a problemática da gravidez na adolescência não desejada tem sido alvo de medidas por parte do governo britânico. O Governo britânico iniciou recentemente uma vasta campanha convidando os menores a «reflectir» antes de passar ao acto sexual, evitando assim gravidezes indesejadas, apelo este que já foi alvo de críticas por parte de diversas associações de planeamento familiar. Esta campanha faz parte de um alargado programa anunciado, em 1999, pelo Primeiro-Ministro Tony Blair, cujo objectivo é o de contribuir para a diminuição do número de adolescentes que ficam grávidas, facto no qual a Grã-Bretanha assume a liderança a nível da Europa.
+As estatísticas oficiais do Reino Unido revelam que cerca de 7700 jovens, com menos de 16 anos, engravidam todos os anos, sendo que metade chega ao termo final da gravidez.
+
+III - Síntese dos projectos de lei
+
+— Projecto de lei n.º 101/VIII, do BE - Contracepção de emergência: o diploma em apreço começa por definir, no seu artigo 1.º, o que se entende por contracepção de emergência:
+Utilização de uma pílula anticoncepcional que actua nas primeiras 72 horas após uma relação sexual desprotegida ou nos casos de falha de um meio anticoncepcional convencional (artigo 1.º).
+No artigo 2.º o diploma pretende consagrar o acesso gratuito à contracepção de emergência nos centros de saúde, bem como a venda nas farmácias da pílula do dia seguinte, sem necessidade de prescrição médica.
+Por último, o diploma estabelece a obrigatoriedade, por parte dos Ministérios da Saúde e da Educação, da elaboração e distribuição de informação sobre a utilização da contracepção de emergência e de um guia de bolso sobre contracepção, orientado para os jovens, a ser distribuído nas farmácias, nos centros de saúde e nas escolas (artigo 3.º).
+— Projecto de lei n.º 308/VIII, do PCP - Garante o acesso aos medicamentos contraceptivos de emergência: o projecto de lei em apreço começa por garantir, no seu artigo 1.º, o recurso atempado à contracepção de emergência e o reforço das garantias do direito a consultas de planeamento familiar nos locais de trabalho.
+No artigo 2.º o diploma assegura o acesso gratuito aos métodos de contracepção de emergência nos centros de saúde, quer no âmbito da medicina geral e familiar quer no âmbito das consultas de planeamento familiar, pelos serviços de ginecologia e obstetrícia dos hospitais e pelos serviços de saúde dos estabelecimentos de ensino superior.
+Estabelece ainda o mesmo artigo que constitui motivo para atendimento imediato nos serviços de saúde acima referidos, bem como nos serviços de saúde laborais, a solicitação de fornecimento de métodos contraceptivos de emergência.
+Por último, o diploma estabelece a aplicabilidade do regime contra-ordenacional laboral à violação do disposto no artigo 7.º da Lei n.º 120/99, de 11 de Agosto de 1999, que estabelece que «nos serviços de saúde existentes nos locais de trabalho a cargo de entidades públicas ou privadas serão garantidas consultas de planeamento familiar para atendimento dos trabalhadores em serviço no respectivo estabelecimento».
+— Projecto de lei n.º 313/VIII, do PSD - Da gravidez na adolescência: o projecto de lei apresentado pelo PSD começa por definir como objectivo do diploma o acompanhamento e o apoio à gravidez na adolescência, bem como a redução da taxa de gravidez adolescente não desejada.
+Para tal, consideram-se como beneficiárias das medidas e dos apoios previstos no diploma os menores de 18 anos (artigo 2.º).
+No seu artigo 3.º o diploma estatui a obrigação por parte dos Ministérios da Saúde e da Educação e da Secretaria de Estado da Juventude, em articulação com as autarquias locais, da criação e manutenção de uma rede nacional de Centros de Atendimento a Adolescentes que funcionarão nos seguintes locais: centros de saúde, delegações do Instituto Português da Juventude, estabelecimentos de ensino, autarquias locais e instituições de utilidade pública.
+Estes Centros de Atendimento a Adolescentes deverão integrar equipas multidisciplinares compostas por médicos, enfermeiros, psicólogos, assistentes sociais e professores habilitados na área da saúde sexual e reprodutiva na adolescência (artigos 3.º, n.º 2, e 4.º).
+Estabelece-se ainda a obrigatoriedade dos centros de saúde, hospitais e maternidades assegurarem consultas especializadas de gravidez na adolescência (artigo 3.º, n.º 4).
+O diploma prevê ainda o desenvolvimento de medidas de apoio social específico nas áreas da habitação, acesso ao primeiro emprego e acompanhamento psico-afectivo e social (artigo 5.º). Com o objectivo de prevenir o insucesso e o abandono escolar precoce o diploma prevê igualmente um regime escolar de excepção, onde se prevê um conjunto de medidas de apoio à adolescente grávida no sentido de esta completar a sua escolarização (artigo 6.º).
+No artigo 7.º do diploma estabelece-se a criação por parte do Governo de um fundo nacional para financiamento de programas escolares e focais promovidos por entidades do sector público, privado ou social, que tenham por objecto a prevenção da gravidez na adolescência.
+No artigo 8.º prevê-se a realização de campanhas nacionais de divulgação de informação sobre a sexualidade adolescente e prevenção da gravidez na adolescência, com o envolvimento não só do Governo e das autarquias mas também das comunidades educativas, dos profissionais de educação e saúde, das organizações de juventude, dos líderes de opinião, dos pais e das instituições particulares e de solidariedade social.
+A contracepção de emergência é abordada no artigo 9.º do diploma, onde se estatui que o Governo apresentará à Assembleia da República um relatório sobre esta questão, com pareceres de diversas entidades, designadamente da Comissão de Ética para as Ciências da Vida, da Ordem dos Médicos e da Ordem dos Farmacêuticos.
+Por fim, o diploma estatui a criação, ou designação, por parte do Governo de uma estrutura de acompanhamento e avaliação das medidas propostas, ou outras, respeitantes à gravidez na adolescência (artigo 10.º).
+— Projecto de lei n.º 314/VIII, do PS - Contracepção de emergência: o diploma em apreço começa por definir, no seu artigo 1.º, contracepção de emergência:
+Utilização, pela mulher, de uma pílula anticoncepcional nas primeiras 72 horas após uma relação sexual não protegida quando houve falha no uso da contracepção escolhida ou, ainda, nos casos de abuso sexual.
+Ainda no mesmo artigo garante-se o recurso atempado à contracepção de emergência como forma de prevenção de gravidezes não desejadas e a prioridade no acesso a consultas de planeamento familiar subsequente.
+No artigo 2.º o projecto de lei estabelece o seguinte:
+Acesso gratuito aos métodos de contracepção de emergência nos centros de saúde, sendo a dispensa efectuada por profissional de saúde competente que efectuará a inscrição em consulta de planeamento familiar, se for esse o desejo da mulher;
+Venda nas farmácias, sem obrigatoriedade de prescrição médica, dos medicamentos aprovados para efeito de contracepção de emergência.
+O diploma institui ainda a obrigação por parte do Governo de promover uma campanha de esclarecimento junto da população, nomeadamente da juvenil, sobre a disponibilidade da contracepção de emergência, das suas indicações e condições de utilização.
+
+IV - Parecer
+
+A Comissão para a Paridade, Igualdade de Oportunidades e Família entende que os projectos de lei n.os 101/VIII, do BE, 308/VIII, do PCP, 313/VIII, do PSD, e 314/VIII, do PS, preenchem os requisitos constitucionais e regimentais, pelo que estão em condições de subir a Plenário e ser apreciados, na generalidade, reservando os partidos as suas posições para o debate.
+
+Palácio de São Bento, 10 de Outubro de 2000. A Deputada Relatora, Ana Maria Manso — A Presidente da Comissão, Margarida Botelho.
+
+Nota: — O relatório e o parecer foram aprovados, com os votos a favor do PS, PSD e CDS-PP, tendo-se registado a ausência do BE.
+
+PROJECTO DE LEI N.º 101/VIII
+(CONTRACEPÇÃO DE EMERGÊNCIA)
+
+Parecer da Comissão de Saúde e Toxicodependência
+
+Para os devidos efeitos informo V. Ex.ª que relativamente ao projecto de lei n.º 101/VIII, da iniciativa do BE, sobre «Contracepção de emergência», a Comissão de Saúde e Toxicodependência aprovou, por unanimidade, o seguinte parecer:
+Somos de parecer que o projecto de lei n.º 101/VIII preenche os requisitos formais previstos no artigo 137.º do Regimento para poder ser didscuitido em Plenário da Assembleia da República.
+Os grupos parlamentares reservam, naturalmente, as suas posições para o debate.
+
+Palácio de São Bento, 13 de Outubro de 2000. O Presidente da Comissão, Vieira de Castro.
+
+PROJECTO DE LEI N.º 101/VIII
+(CONTRACEPÇÃO DE EMERGÊNCIA)
+
+PROJECTO DE LEI N.º 308/VIII
+(GARANTE O ACESSO AOS MEDICAMENTOS CONTRACEPTIVOS DE EMERGÊNCIA)
+
+PROJECTO DE LEI N.º 314/VIII
+(CONTRACEPÇÃO DE EMERGÊNCIA)
+
+Comissão Parlamentar de Saúde e Toxicodependência
+
+Texto de substituição
+
+Artigo 1.º
+(Objecto)
+
+1 — A presente lei visa:
+
+a ) Garantir o recurso atempado à contracepção de emergência;
+b ) Reforçar o direito à informação sobre o significado, a natureza e as condições de utilização da contracepção de emergência;
+c) Garantir o acesso às consultas de planeamento familiar subsequente.
+
+2 — Visa ainda reforçar os meios de prevenção da gravidez não desejada, nomeadamente na adolescência.
+
+Artigo 2.º
+(Conceitos)
+
+1 — Para efeitos do presente diploma considera-se contracepção de emergência a utilização pela mulher de uma pílula anticoncepcional, nas primeiras 72 horas após uma relação sexual não protegida, não consentida, ou não eficazmente protegida por qualquer outro meio anticoncepcional regular.
+Consideram-se contraceptivos de emergência, para efeitos da presente lei os medicamentos, com indicação para o efeito, com Autorização de Introdução no Mercado.
+
+Artigo 3.º
+(Acesso)
+
+1 — Os meios contraceptivos de emergência são disponibilizados:
+
+a) Gratuitamente, nos centros de saúde, nos horários normais de funcionamento, nas consultas de planeamento familiar, ginecologia e obstetrícia dos hospitais, nos centros de atendimento de jovens com protocolo de articulação com o Serviço Nacional de Saúde;
+b) Nas farmácias, mediante prescrição médica ou, na ausência desta, os de venda livre.
+
+2 — A dispensa e a venda de contraceptivos de emergência serão efectuados sob orientação de um profissional de saúde que promove o aconselhamento inicial e o encaminhamento para consultas de planeamento familiar.
+3 — A solicitação de contraceptivos de emergência constitui motivo de atendimento em tempo útil e prioritário nos serviços de saúde, bem como na marcação das subsequentes consultas de planeamento familiar, se a mulher assim o desejar.
+
+Artigo 4 .º
+(Informação)
+
+1 — O Estado promoverá e apoiará campanhas nacionais de divulgação e de esclarecimento, envolvendo entidades públicas e privadas, entre as quais as Organizações não governamentais da promoção da saúde, organizações profissionais, associações de pais e de estudantes e organizações de juventude, com os seguintes objectivos:
+
+a) Informação sobre os métodos contraceptivos e o acesso aos cuidados de planeamento familiar;
+b) Informação sobre a contracepção de emergência, nas suas indicações, contra-indicações e condições de utilização;
+c) Informação e sensibilização sobre as doenças sexualmente transmissíveis e os seus meios de prevenção.
+
+2 — Os centros de saúde, as farmácias e os centros de atendimento deverão disponibilizar, em permanência, informação sobre os métodos contraceptivos e serviços de planeamento familiar e a contracepção de emergência.
+3 — Serão igualmente desenvolvidas campanhas de sensibilização e encaminhamento para serviços de saúde dirigidas a populações com necessidades de saúde específicas.
+
+Artigo 5.º
+(Formação)
+
+O Governo promoverá formação específica dos profissionais sobre contracepção de emergência, incluindo a dimensão do aconselhamento e do atendimento, tendo em conta as necessidades específicas das populações alvo.
+
+Artigo 6.º
+(Regulamentação)
+
+O Governo regulamentará a presente lei no prazo máximo de 90 dias a contar da data da sua entrada em vigor, e adoptará os mecanismos necessários tendentes à sua divulgação.
+
+Artigo 7.º
+(Entrada em vigor)
+
+A produção de efeitos financeiros da presente lei inicia-se com a entrada em vigor do Orçamento do Estado para 2002.
+
+Assembleia da República, 8 de Março de 2001. — O Presidente da Comissão, Vieira de Castro.
+
+Resultado da votação do texto de substituição
+
+No dia 8 de Março de 2001 reuniu a Comissão Parlamentar de Saúde e Toxicodependência para apreciação e votação na especialidade dos projectos de lei n.os 101/VIII, 308/VIII e 314/VIII. O Partido Socialista apresentou um texto de substituição a estes projectos de lei que foi adoptado como documento de trabalho. Da discussão e votação desse texto de substituição resultou a seguinte votação:
+
+Artigo 1.º
+Aprovado, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+
+Artigo 2.º
+Aprovado, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+
+Artigo 3.º
+N.º 1 – Aprovado, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+a) Aprovada, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+b) Aprovada, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+N.os 2 e 3 – Aprovados, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+
+Artigo 4.º
+Aprovado, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+
+Artigo 5.º
+Aprovado, com votos a favor do PS, do PCP e de Os Verdes e votos contra do PSD.
+
+Artigo 6.º
+Aprovado, com votos a favor do PS e do PCP e votos contra do PSD.
+
+Artigo 7.º
+Aprovado, com votos a favor do PS e do PCP e votos contra do PSD.
+
+Palácio de São Bento, 8 de Março de 2001. — O Presidente da Comissão, Vieira de Castro.
+ 
+
+ASSEMBLEIA DA REPÚBLICA

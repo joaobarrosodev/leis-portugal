@@ -817,7 +817,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/486/1999/p/cons/20251223/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34575175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34575175
-  retrieved_at: '2026-10-22T13:52:23Z'
+  retrieved_at: '2026-12-01T11:58:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-08-28T00:00:00Z'
@@ -828,7 +828,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:52:23Z'
+  generated_at: '2026-12-01T11:58:08Z'
   notes: 46 versão(ões); histórico completo em decreto-lei-486-99.versoes.json.
 reuse:
   status: permitted
@@ -1255,6 +1255,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1988/627/oj
 - type: cites
+  target: celex:31989L0298
+  label: null
+  source: null
+- type: cites
   target: celex:31989L0592
   label: null
   source: http://data.europa.eu/eli/dir/1989/592/oj
@@ -1262,6 +1266,10 @@ relationships:
   target: celex:31990L0211
   label: null
   source: http://data.europa.eu/eli/dir/1990/211/oj
+- type: cites
+  target: celex:31993L0022
+  label: null
+  source: null
 - type: cites
   target: celex:31994L0018
   label: null
@@ -1339,6 +1347,14 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/reco/1977/534/oj
 - type: transposes
+  target: celex:31995L0026
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0026
+  label: null
+  source: null
+- type: transposes
   target: celex:32004L0109
   label: null
   source: null
@@ -1351,7 +1367,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:52:23Z'
+  checked_at: '2026-12-01T11:58:08Z'
   warnings: []
   errors: []
 ---
@@ -1462,7 +1478,7 @@ Também em relação aos mercados de bolsa o panorama é alterado. Passa a haver
 
 Mantém-se o binómio operações a contado e operações a prazo. Nestas tipificam-se apenas as que têm vindo a ser realizadas entre nós ou que estão mais difundidas. Fica todavia aberta a possibilidade de outras se realizarem desde que aprovadas pela CMVM.
 
-15 - O título V, sobre sistemas de liquidação, contém relevantes inovações que resultam, por um lado, da sua generalização para além do âmbito das operações de bolsa e, por outro, das regras decorrentes da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento e do Conselho, de 19 de Maio, entre as quais sobressai o carácter definitivo da liquidação em caso de insolvência de um participante no sistema.
+15 - O título V, sobre sistemas de liquidação, contém relevantes inovações que resultam, por um lado, da sua generalização para além do âmbito das operações de bolsa e, por outro, das regras decorrentes da Directiva n.º 98/26/CE, do Parlamento e do Conselho, de 19 de Maio, entre as quais sobressai o carácter definitivo da liquidação em caso de insolvência de um participante no sistema.
 
 Novidade é também a consagração legal do regime das operações de liquidação (artigos 274.º e seguintes), com particular incidência em normas que assegurem a eficácia e a segurança das operações de bolsa.
 
@@ -1470,7 +1486,7 @@ Novidade é também a consagração legal do regime das operações de liquidaç
 
 Pela primeira vez é regulada a consultoria autónoma para investimento, quando prestada em base individual (artigo 294.º). O exercício dessa actividade, que anteriormente só era permitida aos intermediários financeiros, fica agora dependente de autorização da CMVM. Coloca-se um particular acento na necessidade de os consultores preencherem determinados requisitos de idoneidade e aptidão profissional. Embora os consultores autónomos não sejam considerados como intermediários financeiros, o exercício da sua actividade rege-se pelas mesmas regras.
 
-17 - O regime geral aplicável ao exercício de actividades de intermediação ocupa toda a secção III do capítulo I do título VI, onde se reorganizam as normas que o anterior Código qualificava como normas de conduta, inspiradas em directivas comunitárias, em particular na directiva dos serviços de investimento, e na Recomendação n.º <a href="eurlex.asp?ano=1977&id=377H0534" title="Link para Recomendação da Comunidade Europeia">77/534</a>, de 27 de Julho, relativa a um código de conduta europeu a observar nas transacções sobre valores mobiliários. O regime é desenvolvido a partir das recomendações de organizações internacionais, em particular da OICV (Organização Internacional das Comissões de Valores) e do FESCO (Forum of European Securities Commissions). As inovações mais salientes dizem respeito às regras sobre defesa do mercado (artigo 311.º) e à proibição de intermediação excessiva (artigo 310.º). As normas sobre conflito de interesses (artigo 309.º) são completadas com aquelas que são específicas da negociação dos intermediários financeiros por conta própria (artigo 347.º).
+17 - O regime geral aplicável ao exercício de actividades de intermediação ocupa toda a secção III do capítulo I do título VI, onde se reorganizam as normas que o anterior Código qualificava como normas de conduta, inspiradas em directivas comunitárias, em particular na directiva dos serviços de investimento, e na Recomendação n.º 77/534, de 27 de Julho, relativa a um código de conduta europeu a observar nas transacções sobre valores mobiliários. O regime é desenvolvido a partir das recomendações de organizações internacionais, em particular da OICV (Organização Internacional das Comissões de Valores) e do FESCO (Forum of European Securities Commissions). As inovações mais salientes dizem respeito às regras sobre defesa do mercado (artigo 311.º) e à proibição de intermediação excessiva (artigo 310.º). As normas sobre conflito de interesses (artigo 309.º) são completadas com aquelas que são específicas da negociação dos intermediários financeiros por conta própria (artigo 347.º).
 
 Introduz-se uma alteração relevante no que respeita aos códigos deontológicos. O anterior Código consagrava a obrigatoriedade de elaborar códigos de conduta e sujeitava-os à aprovação da CMVM. A experiência mostrou que não era uma boa solução, porque os códigos aprovados se limitavam a repetir a lei e a aprovação pela CMVM lhes retirava o carácter genuíno de auto-regulação. Por isso se considerou que a intervenção da CMVM se deve limitar ao controlo de legalidade dos códigos que venham a ser aprovados, através do seu registo (artigo 315.º).
 
@@ -1492,7 +1508,7 @@ Dentro da supervisão autonomizaram-se a supervisão contínua (artigo 362.º) e
 
 A regulação dos mercados não constitui exclusivo das entidades públicas. Para pôr em evidência esta ideia, dedica-se um preceito à auto-regulação (artigo 372.º), o que também é uma novidade. Os avanços nessa matéria são reais mas moderados, tomando-se em conta que a nossa tradição não é muito favorável à auto-regulação pelos operadores do mercado. Por um lado, as mais recentes tendências internacionais, mesmo nos países anglo-saxónicos, onde a auto-regulação tem raízes mais profundas, mostram que a auto-regulação tem vindo a perder algum terreno. Por outro lado, não se considera adequado transpor para Portugal, de modo acrítico, a experiência de outros países. Em qualquer caso, teve-se em conta que, neste domínio, toda a intervenção legislativa e regulamentar do Estado, de carácter imperativo, se traduz numa restrição dos princípios da autonomia privada e da livre iniciativa em que assenta o sistema jurídico-económico português. Daí que se tivessem consagrado diversos níveis de autonomia e de participação dos intervenientes nos mercados.
 
-21 - Os crimes de abuso de informação e de manipulação de mercado, já previstos no anterior Código, são agrupados numa categoria de crimes contra o mercado. A tipificação do crime de abuso de informação segue a Directiva comunitária n.º <a href="eurlex.asp?ano=1989&id=389L0592" title="Link para Directiva da Comunidade Europeia">89/592/CEE</a>, de 13 de Novembro. A tipificação do crime de manipulação de mercado é substancialmente alterada, deixando de se exigir os elementos subjectivos especiais do tipo que tornavam praticamente impossível o seu preenchimento. O dano continua a não integrar a descrição típica.
+21 - Os crimes de abuso de informação e de manipulação de mercado, já previstos no anterior Código, são agrupados numa categoria de crimes contra o mercado. A tipificação do crime de abuso de informação segue a Directiva comunitária n.º 89/592/CEE, de 13 de Novembro. A tipificação do crime de manipulação de mercado é substancialmente alterada, deixando de se exigir os elementos subjectivos especiais do tipo que tornavam praticamente impossível o seu preenchimento. O dano continua a não integrar a descrição típica.
 
 A moldura abstracta das penas é ligeiramente elevada, mas não ultrapassa os três anos, nível de gravidade médio das penas consagradas no Código Penal e compatível com qualquer das formas de processo.
 
@@ -1504,7 +1520,7 @@ A técnica de tipificação dos ilícitos de mera ordenação social baseia-se a
 
 Também se introduzem relevantes alterações em matéria processual, com destaque para a consagração do processo sumaríssimo (artigo 414.º), moldado sobre processo semelhante existente em processo penal.
 
-23 - O Código transpõe as diversas directivas comunitárias relativas ao domínio dos valores mobiliários, tomando agora em consideração as exigências formais do n.º 9 do artigo 112.º da Constituição: Directivas n.os <a href="eurlex.asp?ano=1979&id=379L0279" title="Link para Directiva da Comunidade Europeia">79/279/CEE</a>,de 5 de Março, <a href="eurlex.asp?ano=1980&id=380L0390" title="Link para Directiva da Comunidade Europeia">80/390/CEE</a>, de 17 de Março, <a href="eurlex.asp?ano=1982&id=382L0148" title="Link para Directiva da Comunidade Europeia">82/148/CEE</a>, de 3 de Março,  <a href="eurlex.asp?ano=1987&id=387L0345" title="Link para Directiva da Comunidade Europeia">87/345/CEE</a>, de 22 de Junho, <a href="eurlex.asp?ano=1990&id=390L0211" title="Link para Directiva da Comunidade Europeia">90/211/CEE</a>, de 23 de Abril, e <a href="eurlex.asp?ano=1994&id=394L0018" title="Link para Directiva da Comunidade Europeia">94/18/CE</a>, de 30 de Maio, todas relativas à coordenação das condições de admissão de valores mobiliários à cotação oficial de uma bolsa de valores; Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0121" title="Link para Directiva da Comunidade Europeia">82/121/CEE</a>, de 15 de Fevereiro, relativa a informações a publicar por sociedades cujas acções são admitidas à cotação oficial de uma bolsa de valores; Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0627" title="Link para Directiva da Comunidade Europeia"88/627/CEE</a>, de 12 de Dezembro, relativa a informação a publicar por ocasião da aquisição ou alienação de uma participação importante de sociedade cotada em bolsa; Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0298" title="Link para Directiva da Comunidade Europeia">89/298/CEE</a>, de 17 de Abril, referente às condições de estabelecimento, controlo e difusão do prospecto a publicar em caso de oferta pública de subscrição ou de venda de valores mobiliários; Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0592" title="Link para Directiva da Comunidade Europeia">89/592/CEE</a>, de 13 de Novembro, relativa à coordenação das regulamentações respeitantes às operações de iniciados; Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CE</a>, de 10 de Maio, relativa aos serviços de investimento em valores mobiliários, na parte não transposta para o Regime Geral das Instituições de Crédito e das Sociedades Financeiras pelo Decreto-Lei n.º 232/96, de 5 de Dezembro; Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0026" title="Link para Directiva da Comunidade Europeia">95/26/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa ao reforço da supervisão prudencial, e que veio a ser conhecida como directiva pós-BCCI; Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento e do Conselho, de 19 de Maio, relativa ao carácter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários, transposta apenas na parte aplicável aos sistemas de liquidação de valores mobiliários.
+23 - O Código transpõe as diversas directivas comunitárias relativas ao domínio dos valores mobiliários, tomando agora em consideração as exigências formais do n.º 9 do artigo 112.º da Constituição: Directivas n.os 79/279/CEE,de 5 de Março, 80/390/CEE, de 17 de Março, 82/148/CEE, de 3 de Março,  87/345/CEE, de 22 de Junho, 90/211/CEE, de 23 de Abril, e 94/18/CE, de 30 de Maio, todas relativas à coordenação das condições de admissão de valores mobiliários à cotação oficial de uma bolsa de valores; Directiva n.º 82/121/CEE, de 15 de Fevereiro, relativa a informações a publicar por sociedades cujas acções são admitidas à cotação oficial de uma bolsa de valores; Directiva n.º , de 12 de Dezembro, relativa a informação a publicar por ocasião da aquisição ou alienação de uma participação importante de sociedade cotada em bolsa; Directiva n.º 89/298/CEE, de 17 de Abril, referente às condições de estabelecimento, controlo e difusão do prospecto a publicar em caso de oferta pública de subscrição ou de venda de valores mobiliários; Directiva n.º 89/592/CEE, de 13 de Novembro, relativa à coordenação das regulamentações respeitantes às operações de iniciados; Directiva n.º 93/22/CE, de 10 de Maio, relativa aos serviços de investimento em valores mobiliários, na parte não transposta para o Regime Geral das Instituições de Crédito e das Sociedades Financeiras pelo Decreto-Lei n.º 232/96, de 5 de Dezembro; Directiva n.º 95/26/CE, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa ao reforço da supervisão prudencial, e que veio a ser conhecida como directiva pós-BCCI; Directiva n.º 98/26/CE, do Parlamento e do Conselho, de 19 de Maio, relativa ao carácter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários, transposta apenas na parte aplicável aos sistemas de liquidação de valores mobiliários.
 
 24 - Um diploma desta complexidade, mesmo quando não implique ruptura sistemática, exige uma vacatio legis suficientemente ampla para permitir aos aplicadores a necessária assimilação e adaptação. Daí que se tenha fixado o dia 1 de Março de 2000 como data de referência para a entrada em vigor do Código e para a consequente revogação das normas por ele substituídas. Era todavia imperioso estabelecer, em relação a determinadas matérias, datas diferentes para o início de vigência. Nuns casos, antecipa-se a vigência para satisfazer compromissos do Estado Português perante a Comunidade Europeia (n.os 1 e 2 do artigo 6.º do presente decreto-lei) ou para prevenir eventuais perturbações de funcionamento do mercado em domínios sensíveis (n.º 1 do artigo 5.º do presente decreto-lei). Noutros casos, preferiu-se admitir que o início de vigência fosse retardado como garantia de eficácia operacional (artigo 4.º, n.º 3 do artigo 6.º e artigo 9.º do presente decreto-lei).
 
@@ -14486,11 +14502,7 @@ c) Outras entidades, nacionais ou estrangeiras, de supervisão, fiscalização o
 
 ###### Artigo 377.º-D — Acessibilidade da informação no ponto de acesso único europeu
 
-1 - Os intermediários financeiros, as entidades gestoras de plataformas de negociação e os emitentes, quando publicam as informações previstas, consoante aplicável, no n.º 15 do artigo 330.º e nas alíneas c), d) e f) do n.º 2 do artigo 201.º-A do presente Código e nos artigos 12.º e 15.º e na alínea f) do n.º 1 do artigo 20.º do
-
-Decreto-Lei n.º 357-C/2007
-
-, de 31 de outubro, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ESAP.
+1 - Os intermediários financeiros, as entidades gestoras de plataformas de negociação e os emitentes, quando publicam as informações previstas, consoante aplicável, no n.º 15 do artigo 330.º e nas alíneas c), d) e f) do n.º 2 do artigo 201.º-A do presente Código e nos artigos 12.º e 15.º e na alínea f) do n.º 1 do artigo 20.º do [Decreto-Lei n.º 357-C/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-c-2007-241224), de 31 de outubro, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ESAP.
 
 2 - As informações previstas nos n.ºs 4 a 8 do artigo 213.º, no n.º 2 do artigo 214.º e no n.º 5 do artigo 215.º, no que se refere a mercados regulamentados, nos n.ºs 5 e 6 do artigo 213.º por remissão do n.º 2 dos artigos 200.º e 200.º-A, no que se refere a sistemas de negociação multilateral ou organizado, e nos n.ºs 1 a 4 do artigo 422.º são tornadas acessíveis no ESAP.
 

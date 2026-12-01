@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Procurar diplomas (protótipo)</title>
+<style>
+  :root { --fundo: #fbfaf7; --texto: #1d1d1b; --suave: #6b6a65; --linha: #dedcd5; --ligacao: #1f4f8a; }
+  @media (prefers-color-scheme: dark) { :root { --fundo: #171715; --texto: #ecebe6; --suave: #a3a29b; --linha: #34332f; --ligacao: #8db6ec; } }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+  input { width: 100%; box-sizing: border-box; font: inherit; padding: 10px 12px; border: 1px solid var(--linha); border-radius: 6px; background: transparent; color: inherit; }
+  p.estado { color: var(--suave); font-size: 14px; }
+  ol { list-style: none; padding: 0; }
+  li { padding: 10px 0; border-bottom: 1px solid var(--linha); }
+  li small { color: var(--suave); display: block; }
+  a { color: var(--ligacao); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Procurar diplomas</h1>
+  <p class="estado">Protótipo, não publicado. Procura no título, no número oficial e no sumário dos diplomas do acervo (não no texto dos artigos). A pesquisa corre neste browser: a consulta não é enviada a nenhum servidor. O texto não tem valor oficial; confirma sempre na fonte oficial.</p>
+  <input id="consulta" type="search" placeholder="Por exemplo: Lei n.º 7/2009, arrendamento urbano" autocomplete="off" disabled>
+  <p class="estado" id="estado">A descarregar o catálogo…</p>
+  <ol id="resultados"></ol>
+</main>
+<script type="module">
+import { carregar, procurar } from "./procurar.mjs";
+
+const ESTADOS = { i: "em vigor", p: "em vigor em parte", n: "não está em vigor", r: "revogado", u: "estado por confirmar" };
+const estado = document.getElementById("estado");
+const caixa = document.getElementById("consulta");
+const lista = document.getElementById("resultados");
+let diplomas = [];
+
+function mostrar() {
+  const t0 = performance.now();
+  const { total, resultados } = procurar(diplomas, caixa.value, 20);
+  const ms = performance.now() - t0;
+  lista.replaceChildren(...resultados.map((d) => {
+    const li = document.createElement("li");
+    const a = document.createElement(d.url ? "a" : "span");
+    if (d.url) { a.href = d.url; a.rel = "noopener"; }
+    a.textContent = d.titulo;
+    const s = document.createElement("small");
+    s.textContent = [d.tipo, d.data, ESTADOS[d.estado] || ""].filter(Boolean).join(" · ");
+    const resumo = document.createElement("span");
+    resumo.textContent = d.sumario ? " — " + d.sumario.slice(0, 220) + (d.sumario.length > 220 ? "…" : "") : "";
+    li.append(a, resumo, s);
+    return li;
+  }));
+  estado.textContent = caixa.value.trim() ? `${total.toLocaleString("pt-PT")} diplomas (${ms.toFixed(0)} ms)` : "";
+}
+
+try {
+  const t0 = performance.now();
+  const resposta = await fetch("dados/catalogo.tsv.gz");
+  if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
+  const texto = await new Response(resposta.body.pipeThrough(new DecompressionStream("gzip"))).text();
+  diplomas = carregar(texto);
+  estado.textContent = `${diplomas.length.toLocaleString("pt-PT")} diplomas carregados em ${((performance.now() - t0) / 1000).toFixed(1)} s.`;
+  caixa.disabled = false;
+  caixa.focus();
+  let espera;
+  caixa.addEventListener("input", () => { clearTimeout(espera); espera = setTimeout(mostrar, 150); });
+} catch (e) {
+  estado.textContent = `Não consegui carregar o catálogo (${e.message}). Corre primeiro construir.py.`;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+---
+schema_version: '1.0'
+id: pt:ar:iniciativa:35220
+title: Projeto de Lei n.º 221/XI
+short_title: null
+summary: Altera o regime geral das instituições de crédito e sociedades financeiras, (Cria no Banco de Portugal uma base de
+  dados de contas bancárias).
+jurisdiction: portugal
+territory: null
+document_type: projeto-de-lei-ar
+document_type_label: Projeto de Lei (Assembleia da República)
+issuing_authority:
+- Assembleia da República
+proposing_entity: PS
+official_number: 221/XI
+official_date: '2010-04-14'
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Legislatura: XI'
+- 'Sessão legislativa: 1'
+- 'Sem texto: os dados abertos da AR não têm ligação ao texto desta iniciativa.'
+- 'Dados abertos: ficheiro IniciativasXI_json.txt (página «Iniciativas» dos dados abertos da AR)'
+language: por
+version:
+  kind: original
+  label: Texto da iniciativa publicado nos dados abertos da Assembleia da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:ar:iniciativa:35220
+source:
+  id: parlamento
+  name: Assembleia da República
+  official_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  metadata_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  content_url: null
+  consolidated_url: null
+  retrieved_at: '2026-12-01T13:47:10Z'
+  retrieval_method: Dados abertos da Assembleia da República (ficheiros JSON de Iniciativas e de Diplomas Aprovados por legislatura)
+    e o texto de cada iniciativa pela ligação que os dados indicam; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 8d49393560508055cb209c04630e164d2dd6e84b3aa71ab223e313b02c047c88
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal Assembleia da República
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect parlamento
+  generated_at: '2026-12-01T13:47:10Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Assembleia da República (www.parlamento.pt), dados abertos
+  reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+  notes: Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos,
+    devendo apenas ser mencionada a fonte (Assembleia da República)». O texto da iniciativa é o que a AR publica; a versão
+    oficial é a do Diário da Assembleia da República.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: null
+validation:
+  status: validated
+  checked_at: '2026-12-01T13:47:10Z'
+  warnings: []
+  errors: []
+---
+
+# Projeto de Lei n.º 221/XI
+
+Altera o regime geral das instituições de crédito e sociedades financeiras, (Cria no Banco de Portugal uma base de dados de contas bancárias).
+
+## Autoria
+
+- Grupos parlamentares: PS
+- Deputados: Francisco de Assis (PS), Ricardo Rodrigues (PS), Maria de Belém Roseira (PS), Isabel Oneto (PS), Filipe Neto Brandão (PS), Ana Paula Vitorino (PS), Eduardo Cabrita (PS), João Sequeira (PS), Manuel Seabra (PS), Maria Antónia de Almeida Santos (PS), Fernando Jesus (PS)
+
+## Tramitação
+
+- 2010-04-14 — Entrada
+- 2010-04-16 — Admissão
+- 2010-04-16 — Baixa comissão distribuição inicial generalidade
+  - Comissão eventual para o acompanhamento político do fenómeno da corrupção e para a análise integrada de soluções com vista ao seu combate (competente)
+    - Relator: Fernando Negrão (PSD)
+    - Parecer: [DAR II série A n.º 71, 2010-04-24, p. 2-84](https://debates.parlamento.pt/catalogo/r3/dar/s2a/11/01/071/2010-04-24/2?pgs=2-84&org=PLC)
+    - Votação: Aprovado. por unanimidade. A Favor: PS, PSD, CDS-PP, PCP; Ausência: BE, PEV
+- 2010-04-21 — Anúncio
+- 2010-04-21 — Publicação
+  - Publicação: [DAR II série A n.º 68, 2010-04-21, p. 14-15](https://debates.parlamento.pt/catalogo/r3/dar/s2a/11/01/068/2010-04-21/14?pgs=14-15&org=PLC)
+- 2010-04-22 — Discussão generalidade
+  - Publicação: [DAR I série n.º 48, 2010-04-23, p. 13-36](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/13?pgs=13-36&org=PLC)
+  - Intervenção: Filipe Neto Brandão (PS) — [DAR I série n.º 48, 2010-04-23, p. 13-16, 20-23](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/13?pgs=13-16,20-23&org=PLC)
+  - Intervenção: Nuno Magalhães (CDS-PP) — [DAR I série n.º 48, 2010-04-23, p. 16-17](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/16?pgs=16-17&org=PLC)
+  - Intervenção: Hugo Velosa (PSD) — [DAR I série n.º 48, 2010-04-23, p. 17-19](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/17?pgs=17-19&org=PLC)
+  - Intervenção: Luís Fazenda (BE) — [DAR I série n.º 48, 2010-04-23, p. 19-20](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/19?pgs=19-20&org=PLC)
+  - Intervenção: Honório Novo (PCP) — [DAR I série n.º 48, 2010-04-23, p. 21-21](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/21?pgs=21&org=PLC)
+  - Intervenção: José Luís Ferreira (PEV) — [DAR I série n.º 48, 2010-04-23, p. 22-22](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/22?pgs=22&org=PLC)
+  - Intervenção: António Filipe (PCP) — [DAR I série n.º 48, 2010-04-23, p. 23-25, 27-28](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/23?pgs=23-25,27-28&org=PLC)
+  - Intervenção: Manuel Seabra (PS) — [DAR I série n.º 48, 2010-04-23, p. 25-25](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/25?pgs=25&org=PLC)
+  - Intervenção: Francisca Almeida (PSD) — [DAR I série n.º 48, 2010-04-23, p. 25-26](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/25?pgs=25-26&org=PLC)
+  - Intervenção: Fernando Negrão (PSD) — [DAR I série n.º 48, 2010-04-23, p. 28-31](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/28?pgs=28-31&org=PLC)
+  - Intervenção: Isabel Oneto (PS) — [DAR I série n.º 48, 2010-04-23, p. 26-27](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/26?pgs=26-27&org=PLC)
+  - Intervenção: Ricardo Rodrigues (PS) — [DAR I série n.º 48, 2010-04-23, p. 30-31](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/30?pgs=30-31&org=PLC)
+  - Intervenção: Luís Fazenda (BE) — [DAR I série n.º 48, 2010-04-23, p. 32-33](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/32?pgs=32-33&org=PLC)
+  - Intervenção: Filipe Lobo D' Ávila (CDS-PP) — [DAR I série n.º 48, 2010-04-23, p. 33-35](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/33?pgs=33-35&org=PLC)
+  - Intervenção: José Luís Ferreira (PEV) — [DAR I série n.º 48, 2010-04-23, p. 35-35](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/35?pgs=35&org=PLC)
+  - Intervenção: José Manuel Pureza (BE) — [DAR I série n.º 48, 2010-04-23, p. 35-36](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/35?pgs=35-36&org=PLC)
+- 2010-04-22 — Requerimento de Reapreciação
+  - Publicação: [DAR I série n.º 48, 2010-04-23, p. 37-38](https://debates.parlamento.pt/catalogo/r3/dar/01/11/01/048/2010-04-23/37?pgs=37-38&org=PLC)
+  - Votação: Requerimento apresentado pelo PS de baixa à Comissão Eventual para o Acompanhamento Político do Fenómeno da Corrupção e para a Análise Integrada de Soluções com Vista ao seu Combate, do Projecto de Lei n.º 221/XI/1.ª (PS), para efeitos de reapreciação e consulta da Comissão Nacional de Protecção de Dados, pelo prazo de 30 dias. Aprovado. por unanimidade. A Favor: PS, PSD, CDS-PP, BE, PCP, PEV
+- 2010-04-22 — Nova apreciação comissão generalidade
+  - Comissão eventual para o acompanhamento político do fenómeno da corrupção e para a análise integrada de soluções com vista ao seu combate (competente)
+    - Parecer: [DAR II série A n.º 119, 2010-07-15, p. 3-12](https://debates.parlamento.pt/catalogo/r3/dar/s2a/11/01/119/2010-07-15/3?pgs=3-12&org=PLC)
+    - Votação: Retirado
+- 2011-06-19 — Iniciativa Caducada
+  - Observação: Esta Iniciativa caducou em 2011-06-19
+
+## Texto da iniciativa
+
+Os dados abertos da AR não têm ligação ao texto desta iniciativa.

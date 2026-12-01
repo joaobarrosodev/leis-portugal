@@ -228,6 +228,28 @@ O que estava proposto:
 - **Publicar.** O workflow `exportacao.yml` só corre à mão, e o índice de pesquisa já está no Hugging Face.
   - Decisão: correr o primeiro Release, e de quanto em quanto tempo correr os seguintes?
 
+## Usar sem instalar: preparado, não ligado (decisão do João, 1/12)
+
+O estudo, as medições e a recomendação estão em [`reports/usar-sem-instalar.md`](reports/usar-sem-instalar.md). Os limites oficiais dos alojamentos estão no anexo, com as fontes.
+
+Feito, com o interruptor desligado:
+- **`mcp/servidor_http.py`:** o servidor MCP por HTTP e uma API REST de pesquisa, com testes. Por omissão só escuta em 127.0.0.1. Para escutar fora, é preciso `LEIS_PORTUGAL_HTTP_PUBLICO=1`.
+- **`rag/navegador/catalogo/`:** uma pesquisa de diplomas toda no browser, sem servidor. Procura por título e número (10,5 MB, ~45 ms por consulta) ou também pelo sumário (45 MB, ~170 ms). Não está ligada a partir do site.
+
+Não há deploy, conta, chave nem domínio, e nada no site, no README ou na aplicação o anuncia.
+
+**O que as medições mostraram (n e ressalvas na proposta):**
+- **Sem o reranker:** a pesquisa usa 86 MB e 1,3 s de CPU por pergunta.
+- **Com o reranker:** usa 1,4–1,5 GB e ~60 s de CPU por pergunta. Num alojamento barato de 2 vCPU, isso dá meio minuto ou mais.
+
+**Decisões do João, para ligar:**
+- **Pesquisa de diplomas no site:** não custa nada e não recebe perguntas. Pô-la no site, e com que variante? A do sumário ainda ordena por data e não por relevância.
+- **Servidor MCP remoto e API:** o servidor recebe as consultas de pesquisa (não as guarda), o que muda o princípio 6 do `COMO-DECIDIMOS.md`. Há duas escolhas:
+  - **sem o reranker:** ~6 € + IVA ou 9 USD por mês, mas a pesquisa é pior (nas reais, 59 % contra 78 % nos 5 primeiros);
+  - **com o reranker:** uma máquina de ~8 vCPU, ~31 USD por mês.
+
+  Em ambos os casos, um preço fixo, onde o abuso dá «ocupado» e não fatura. Os passos estão na secção 6 da proposta.
+
 ## Atualização diária a vermelho: causas e correção (30/11)
 
 O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de 13 a 29/11 (a de 14/11 passou). São as execuções feitas desde que entraram na rotina o TC e a CNPD (12/11) e os cinco tipos da 2.ª Série (13/11). Os registos das 17 foram lidos (`gh run view <id> --log`). Há três causas, e nenhuma é um erro de leitura do código:
@@ -337,22 +359,53 @@ O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
 
 O pormenor está em `reports/verificacao-dre.md` (script `scripts/verificar_texto_dre.py`, teste `tests/test_verificar_texto_dre.py`).
 
-- **Medido:** na Constituição e em 37 diplomas dos códigos principais, 16.834 de 16.939 unidades (99,4 %) e 13.844 de 13.930 artigos (99,4 %) são iguais palavra a palavra ao texto consolidado que o DRE dava a 1/12 como em vigor. São 2.075.915 palavras do lado do DRE e 3.197 diferentes, e 20 dos 38 diplomas são iguais de ponta a ponta.
-  - **Ressalva:** o texto do acervo vem da própria consolidação do DRE. Isto mede se a recolha, a conversão e a atualização mantêm o texto do DRE, e não se o DRE consolidou bem. São só 38 dos 8.039 consolidados.
+- **Medido:** na Constituição e em 37 diplomas dos códigos principais, comparou-se o texto do acervo com o texto consolidado que o DRE dava a 1/12 como em vigor.
+  - **Antes:** 16.834 de 16.939 unidades e 13.844 de 13.930 artigos iguais palavra a palavra.
+  - **Depois da correção do mesmo dia:** **16.904 de 16.939 unidades (99,8 %) e 13.905 de 13.930 artigos (99,8 %)**, em 2.075.915 palavras.
+  - **Ressalvas:** o texto do acervo vem da própria consolidação do DRE. Isto mede se a recolha, a conversão e a atualização mantêm o texto do DRE, e não se o DRE consolidou bem. São só 38 dos 8.039 consolidados.
   - **Antes de ir para o README ou o site:** a amostra à mão está feita (todas as 107 diferentes e 12 iguais). A frase pública passa pelo `COMUNICACAO.md`, com as duas ressalvas.
-- **Por corrigir no `data/`** (no checkout principal; nada se corrigiu nesta sessão):
-  - **CPC e CPTA mostram a versão anterior à de hoje.** O DL 164/2026 entra em vigor a 2026-12-01 e já está no histórico, mas o `.md` não. É o caso de `data/portugal/leis/2013/lei-41-2013.md` (arts. 132.º, 170.º, 207.º, 259.º, 552.º, 558.º a 560.º, 590.º, 643.º, 646.º, 724.º, 725.º, 750.º e 824.º) e de `data/portugal/leis/2002/lei-15-2002.md` (arts. 24.º, 78.º, 80.º, 82.º e 189.º, e o Título IV). Em todo o acervo há mais um: `data/portugal/decretos-leis/2014/decreto-lei-49-2014.md` (versão em vigor desde 2026-11-28).
-  - **O DRE mudou o CCP e o CIRS depois da nossa recolha,** sem mudar o `lastmod` do sitemap. São 23 artigos e 3 secções do CCP (`data/portugal/decretos-leis/2008/decreto-lei-18-2008.md`, a lista está no relatório) e o art. 78.º-A do CIRS (`data/portugal/leis/2014/lei-82-e-2014.md`). Basta voltar a recolhê-los com `collect dre-consolidated --url`.
-  - **CPA, art. 96.º duas vezes** (`data/portugal/decretos-leis/2015/decreto-lei-4-2015.md`, linhas 1394 a 1402). O DRE tirou o texto do fragmento do Título II sem mudar o id da versão. Uma nova recolha deve resolver; confirmar.
-  - **HTML do DRE por converter** em 44 unidades de 10 códigos, entre elas 13 artigos do CIRC (`data/portugal/leis/2014/lei-2-2014.md`, arts. 2.º, 3.º, 14.º, 43.º, 51.º-D, 53.º, 73.º a 78.º e 95.º). Por exemplo, `<a href="eurlex.asp?…">2011/96/UE</a>`. As palavras estão todas. Em todo o acervo são 511 `.md` (2.561 linhas com `<a href=`).
-  - **Parágrafo partido em três** (CCP arts. 5.º, 34.º, 55.º, 131.º e 472.º, CVM art. 377.º-D) e **palavras coladas** no anexo da LTFP (`data/portugal/leis/2014/lei-35-2014.md`, «decisão.Elaboração»).
-- **Por corrigir no código** (cada um com teste, e depois a reconversão no checkout principal):
-  - `_body_text` (`src/leis_portugal/sources/dre/consolidated.py`): um `Texto` sem parágrafos mas com `<a>` tem de passar pelo conversor de HTML.
-  - `DreHtmlConverter._blocks`: um `<a>` solto no topo do texto não pode virar parágrafo.
-  - `DreHtmlConverter._inline`: o `<br>` no início de um elemento perde-se no `.strip()`.
-  - Um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico.
+- **Corrigido a 1/12:**
+  - o conversor, nos três erros (`ee8a65a465f`, com testes): HTML por converter em texto sem parágrafos, frases partidas por uma ligação solta, e palavras coladas por um `<br>` no início de um `<span>`;
+  - 14 diplomas recolhidos de novo no checkout principal (`dfea708aa98`): CT, CPC, CPTA, CIRC, IMI/IMT, ISV/IUC, IEC, CCP, CIRE, CVM, Registo Comercial, Publicidade, LTFP e DL 49/2014;
+  - o CPC e o CPTA já mostram a versão do DL 164/2026, e o DL 49/2014 a de 2026-11-28.
+  - **Índice:** estes 14 diplomas mudam de texto. A reconstrução fica com a sessão coordenadora.
+- **Duvidosos, por decidir** (36 diferenças: 35 unidades do DRE e a Secção IV do CCP, que só o acervo tem):
+  - **O DRE dá para hoje um texto que não dá para a data da última versão (35).** São 26 do CCP (`data/portugal/decretos-leis/2008/decreto-lei-18-2008.md`, 23 artigos e 3 secções; a lista está no relatório), o art. 78.º-A do CIRS (`data/portugal/leis/2014/lei-82-e-2014.md`), 7 preâmbulos (CPC, CIRS, CIRC, CE, LTFP, Código Cooperativo e CPI) e o art. 96.º do CPA.
+    - O art. 96.º do CPA está duas vezes no `.md` (`data/portugal/decretos-leis/2015/decreto-lei-4-2015.md`, linhas 1394 a 1402).
+    - A causa: `collect_history` pede o texto nas datas de entrada em vigor do histórico e guarda cada id de versão com o texto da primeira data. O DRE devolve, para o mesmo id, outro texto conforme a data pedida, e tem versões novas (CCP) sem data na cronologia.
+    - Por isso a nova recolha não as apanha (o CPA e o CIRS ficaram iguais).
+    - **Decisão em aberto:** pedir também o texto de hoje e guardar a versão com que data, se o DRE não dá nenhuma. A opção a recomendar: o texto do último id visto e, quando há ids novos sem data, uma versão com a data da recolha e uma nota a dizer que a data é da recolha.
+  - **HTML mal formado no próprio DRE (1): CIRC, art. 95.º** (`data/portugal/leis/2014/lei-2-2014.md`). Um `title="…` sem aspas de fecho. O conversor deixa a linha como veio, porque tirar a etiqueta à força apagava «2011/96/CE».
+- **Por fazer no código:**
+  - Um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico. Hoje só uma nova recolha o faz.
   - A atualização diária não recolhe a legislação consolidada, e o `--stale` não vê mudanças que o DRE faz sem mudar o `lastmod`. Falta decidir com que frequência se recolhem os códigos todos, sem olhar para o `lastmod`.
-- **Repetir a medição** depois das correções, com `recolher` e `comparar` noutra data e o mesmo conjunto.
+  - A recolha por `--url` reescreve o `reports/dre_consolidated_failures.jsonl` só com as falhas dessa corrida (a 1/12 apagou as 276 linhas; foi reposto sem commit).
+  - **Fora dos 38:** 511 `.md` do acervo têm `<a href=` cru (2.561 linhas). O conversor já está corrigido, mas só se resolvem com uma nova recolha desses diplomas. Não está medido quantos são do mesmo caso.
+- **Repetir a medição** noutra data, com `recolher` e `comparar` e o mesmo conjunto.
+
+## Assembleia da República e ANACOM (1/12)
+
+O pormenor está em `reports/parlamento-e-anacom.md`.
+
+- **AR: as condições permitem.** Os dados abertos «podem ser livremente reutilizados [...] devendo apenas ser mencionada a fonte (Assembleia da República)». Não há `robots.txt` nem pedido prévio.
+  - Coletor `leis-portugal collect parlamento`, com testes, e a fonte `parlamento` no `config/sources.yml`.
+  - As iniciativas vão para `data/parlamento/iniciativas/`. É uma coleção à parte, fora do índice do RAG.
+  - Cada iniciativa que deu origem a uma lei liga-se a ela no acervo (`originated`).
+  - Ficam de fora os peticionários e os convidados das audições.
+- **AR, recolha completa:** feita a 1/12.
+  - 13.756 iniciativas da XVII à II (2.337 propostas e 10.556 projetos de lei, 87 de revisão constitucional e 776 apreciações parlamentares).
+  - 5.678 com texto. A AR não liga o texto das outras 8.078, de nenhuma até à VII.
+  - 4.559 ligações às leis do acervo, todas conferidas.
+  - Validação com 0 erros.
+  - Lacunas da fonte: a 1.ª sessão da XIV e a I Legislatura. Não estão no acervo, e por isso ficam só com o número, a Lei Orgânica n.º 1/2000 e a n.º 1-B/2009 (para a auditoria do DRE).
+- **AR, por fazer:**
+  - **Ligação inversa:** na lei, a iniciativa de origem e a votação.
+  - **Diário da Assembleia da República (debates):** tem texto página a página nos dados abertos, desde 2009.
+  - **Texto das iniciativas sem ligação nos dados abertos:** na XVI são 247 das 674 propostas e projetos de lei. O texto está na página de cada iniciativa no site, não nos dados abertos, e a reutilização dessa página não foi verificada.
+  - **Entrada no índice:** decidir se, e como, as iniciativas entram no índice, com medição.
+- **ANACOM: parada.** O `robots.txt` fecha o site a agentes automáticos. Os avisos legais exigem notificação, fins não comerciais e nenhuma utilização derivada.
+  - Pedido de autorização enviado pelo João a 1/12/2026 para info@anacom.pt, com o texto de `reports/pedido-anacom.md`.
+  - Sem resposta, não se recolhe nada.
 
 ## OCR das leis do DRE só com PDF: ainda não serve (1/12)
 
@@ -430,6 +483,7 @@ A 30/11 refizeram-se as que ficaram sem texto: ficam 310, das quais 308 não tê
 
 - **TC e CNPD:** a resposta ao pedido de confirmação da reutilização, notificados a 12/11/2026.
 - **Chave da API:** para testar as respostas escritas com o LLM.
+- **ANACOM:** autorização para recolher as decisões (sobretudo as contraordenações). Pedido enviado pelo João a 1/12/2026 para info@anacom.pt, com o texto de `reports/pedido-anacom.md`. Sem resposta, não se recolhe nada.
 - **IGFEJ e CSM:** autorização para recolher os acórdãos do STJ e das Relações (dgsi.pt e o portal de jurisprudência do CSM). Pedidos enviados pelo João a 23/11/2026: ao CSM (csm@csm.org.pt) às 15h34 e ao IGFEJ (correio@igfej.mj.pt) às 15h35. Sem resposta, não se recolhe nada: ver `reports/jurisprudencia-tribunais-comuns.md`.
 
 ## 6. Perguntas de leigo por artigo (piloto, 16/11)

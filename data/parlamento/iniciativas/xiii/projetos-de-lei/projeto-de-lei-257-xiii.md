@@ -1,0 +1,129 @@
+---
+schema_version: '1.0'
+id: pt:ar:iniciativa:40444
+title: Projeto de Lei n.º 257/XIII
+short_title: null
+summary: Agrava as taxas de tributação de operações financeiras dirigidas a entidades sujeitas a regime fiscal claramente
+  mais favorável no âmbito do Imposto do Selo
+jurisdiction: portugal
+territory: null
+document_type: projeto-de-lei-ar
+document_type_label: Projeto de Lei (Assembleia da República)
+issuing_authority:
+- Assembleia da República
+proposing_entity: Grupos Parlamentares
+official_number: 257/XIII
+official_date: '2016-06-03'
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Legislatura: XIII'
+- 'Sessão legislativa: 1'
+- 'Sem texto: os dados abertos da AR não têm ligação ao texto desta iniciativa.'
+- 'Dados abertos: ficheiro IniciativasXIII_json.txt (página «Iniciativas» dos dados abertos da AR)'
+language: por
+version:
+  kind: original
+  label: Texto da iniciativa publicado nos dados abertos da Assembleia da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:ar:iniciativa:40444
+source:
+  id: parlamento
+  name: Assembleia da República
+  official_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  metadata_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  content_url: null
+  consolidated_url: null
+  retrieved_at: '2026-12-01T13:14:40Z'
+  retrieval_method: Dados abertos da Assembleia da República (ficheiros JSON de Iniciativas e de Diplomas Aprovados por legislatura)
+    e o texto de cada iniciativa pela ligação que os dados indicam; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 8eb8fc1a9af74422fdaeec41184ebd19549764055ae3f61b8267d2308b905e4c
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal Assembleia da República
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect parlamento
+  generated_at: '2026-12-01T13:14:40Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Assembleia da República (www.parlamento.pt), dados abertos
+  reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+  notes: Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos,
+    devendo apenas ser mencionada a fonte (Assembleia da República)». O texto da iniciativa é o que a AR publica; a versão
+    oficial é a do Diário da Assembleia da República.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: null
+validation:
+  status: validated
+  checked_at: '2026-12-01T13:14:40Z'
+  warnings: []
+  errors: []
+---
+
+# Projeto de Lei n.º 257/XIII
+
+Agrava as taxas de tributação de operações financeiras dirigidas a entidades sujeitas a regime fiscal claramente mais favorável no âmbito do Imposto do Selo
+
+## Autoria
+
+- Autor: Grupos Parlamentares
+- Grupos parlamentares: PCP
+- Deputados: Paulo Sá (PCP), Miguel Tiago (PCP), João Oliveira (PCP), António Filipe (PCP), Paula Santos (PCP), Rita Rato (PCP), Carla Cruz (PCP), Ana Mesquita (PCP), Jorge Machado (PCP), João Ramos (PCP), Diana Ferreira (PCP)
+
+## Tramitação
+
+- 2016-06-03 — Entrada
+- 2016-06-06 — Publicação
+  - Publicação: [DAR II série A n.º 93, 2016-06-06, p. 10-13](https://debates.parlamento.pt/catalogo/r3/dar/s2a/13/01/093/2016-06-06/10?pgs=10-13&org=PLC)
+- 2016-06-07 — Admissão
+- 2016-06-08 — Anúncio
+- 2016-06-09 — Discussão generalidade
+  - Publicação: [DAR I série n.º 77, 2016-06-11, p. 4-34](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/4?pgs=4-34&org=PLC)
+  - Intervenção: Mariana Mortágua (BE) — [DAR I série n.º 77, 2016-06-11, p. 32-33, 5-8, 9-10](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/5?pgs=5-8,9-10,32-33&org=PLC)
+  - Intervenção: Carlos Silva (PSD) — [DAR I série n.º 77, 2016-06-11, p. 8-9](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/8?pgs=8-9&org=PLC)
+  - Intervenção: Duarte Marques (PSD) — [DAR I série n.º 77, 2016-06-11, p. 10-11, 12-12](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/10?pgs=10-11,12&org=PLC)
+  - Intervenção: Vitalino Canas (PS) — [DAR I série n.º 77, 2016-06-11, p. 11-12](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/11?pgs=11-12&org=PLC)
+  - Intervenção: Paulo Sá (PCP) — [DAR I série n.º 77, 2016-06-11, p. 13-13](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/13?pgs=13&org=PLC)
+  - Intervenção: João Paulo Correia (PS) — [DAR I série n.º 77, 2016-06-11, p. 14-16, 17-17](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/14?pgs=14-16,17&org=PLC)
+  - Intervenção: Duarte Pacheco (PSD) — [DAR I série n.º 77, 2016-06-11, p. 16-16](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/16?pgs=16&org=PLC)
+  - Intervenção: Cecília Meireles (CDS-PP) — [DAR I série n.º 77, 2016-06-11, p. 17-19, 20-20](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/17?pgs=17-19,20&org=PLC)
+  - Intervenção: Mariana Mortágua (BE) — [DAR I série n.º 77, 2016-06-11, p. 19-20](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/19?pgs=19-20&org=PLC)
+  - Intervenção: José Luís Ferreira (PEV) — [DAR I série n.º 77, 2016-06-11, p. 21-22](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/21?pgs=21-22&org=PLC)
+  - Intervenção: Paulino Ascenção (BE) — [DAR I série n.º 77, 2016-06-11, p. 22-23, 23-24](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/22?pgs=22-23,23-24&org=PLC)
+  - Intervenção: Rubina Berardo (PSD) — [DAR I série n.º 77, 2016-06-11, p. 23-23](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/23?pgs=23&org=PLC)
+  - Intervenção: Carlos Pereira (PS) — [DAR I série n.º 77, 2016-06-11, p. 24-25](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/24?pgs=24-25&org=PLC)
+  - Intervenção: Miguel Tiago (PCP) — [DAR I série n.º 77, 2016-06-11, p. 25-26](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/25?pgs=25-26&org=PLC)
+  - Intervenção: Inês Domingos (PSD) — [DAR I série n.º 77, 2016-06-11, p. 26-27](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/26?pgs=26-27&org=PLC)
+  - Intervenção: Eurico Brilhante Dias (PS) — [DAR I série n.º 77, 2016-06-11, p. 27-28](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/27?pgs=27-28&org=PLC)
+  - Intervenção: Teresa Leal Coelho (PSD) — [DAR I série n.º 77, 2016-06-11, p. 28-29](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/28?pgs=28-29&org=PLC)
+  - Intervenção: João Oliveira (PCP) — [DAR I série n.º 77, 2016-06-11, p. 30-30](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/30?pgs=30&org=PLC)
+  - Intervenção: João Pinho de Almeida (CDS-PP) — [DAR I série n.º 77, 2016-06-11, p. 31-32](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/31?pgs=31-32&org=PLC)
+- 2016-06-09 — Requerimento Baixa Comissão sem Votação (Generalidade)
+  - Publicação: [DAR I série n.º 77, 2016-06-11, p. 47-47](https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/077/2016-06-11/47?pgs=47&org=PLC)
+  - Votação: Requerimento, apresentado pelo PCP, solicitando a baixa à Comissão de Orçamento, Finanças e Modernização Administrativa, sem votação, por um período de 60 dias do Projeto de Lei n.º 257/XIII/1.ª (PCP). Aprovado. por unanimidade. A Favor: PSD, PS, BE, CDS-PP, PCP, PEV, PAN
+- 2016-06-09 — Nova apreciação comissão generalidade
+  - Comissão de Orçamento, Finanças e Modernização Administrativa (competente)
+- 2017-03-10 — Votação na generalidade
+  - Publicação: [DAR I série n.º 62, 2017-03-11, p. 72-72](https://debates.parlamento.pt/catalogo/r3/dar/01/13/02/062/2017-03-11/72?pgs=72&org=PLC)
+  - Votação: Rejeitado. A Favor: BE, PCP, PEV, PAN; Contra:PSD, PS; Abstenção:CDS-PP
+
+## Texto da iniciativa
+
+Os dados abertos da AR não têm ligação ao texto desta iniciativa.

@@ -47,15 +47,40 @@ sources:
     publisher: Assembleia da República
     homepage: https://www.parlamento.pt/
     access:
-      type: to_be_researched
+      type: open-data-json-files
+      metadata_endpoint: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+      content_endpoint: https://app.parlamento.pt/webutils/docs/doc.{ext}?path={token}&fich={ficheiro}
     status:
-      operational: planned
-      last_verified_at: null
-      verified_scope: null
+      operational: operational
+      last_verified_at: "2026-12-01"
+      verified_scope: "Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md."
     reuse:
-      status: unresolved
-      reference: null
-      summary: "Integração futura; sem recolha automática implementada."
+      status: permitted_with_conditions
+      reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+      summary: "Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos, devendo apenas ser mencionada a fonte (Assembleia da República)». Sem licença nomeada nem pedido prévio. Atribuição à AR preservada em cada registo. Não se guardam os peticionários nem os convidados das audições."
+    limits:
+      known: "Não há API: ficheiros JSON por legislatura (até cerca de 115 MB) com ligações que levam um token que muda; parte-se sempre das páginas das pastas. As respostas grandes cortam-se a meio com frequência. O texto das iniciativas não vem no JSON: é um .docx, .doc ou .pdf à parte, e nem todas o têm. O texto do .doc só se extrai com o textutil do macOS."
+      rate_limit_policy: "1 pedido por segundo, com até 5 novas tentativas exponenciais em erros de rede, 5xx e 429."
+  - id: anacom
+    name: Autoridade Nacional de Comunicações (ANACOM)
+    jurisdiction: portugal
+    publisher: ANACOM
+    homepage: https://www.anacom.pt/
+    access:
+      type: html-listing-pdf-download
+      metadata_endpoint: https://www.anacom.pt/render.jsp?categoryId=377595
+      content_endpoint: https://www.anacom.pt/render.jsp?contentId={id}
+    status:
+      operational: investigated_not_operational
+      last_verified_at: "2026-12-01"
+      verified_scope: "Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md."
+    reuse:
+      status: restricted
+      reference: https://digital.anacom.pt/pt-PT/Avisos-Legais/
+      summary: "Cópia e distribuição autorizadas só com referência ao original, o aviso de direitos de autor da ANACOM e fins exclusivamente informativos, pessoais e não comerciais; «não contempla modificações ou utilizações derivadas e requer a notificação à ANACOM». Outros usos precisam de autorização escrita. Pedido de autorização enviado a 1/12/2026 (info@anacom.pt), sem resposta; sem recolha até a ANACOM autorizar."
+    limits:
+      known: "robots.txt com «User-agent: *» e «Disallow: /». Não há API nem conjuntos de decisões no dados.gov.pt."
+      rate_limit_policy: "Sem recolha."
   - id: cnpd
     name: Comissão Nacional de Proteção de Dados
     jurisdiction: portugal
