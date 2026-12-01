@@ -19050,7 +19050,7 @@
   },
   {
    "date": "2026-12-01",
-   "future": true,
+   "future": false,
    "acts": [
     {
      "id": "pt:dre:1154555254:por",

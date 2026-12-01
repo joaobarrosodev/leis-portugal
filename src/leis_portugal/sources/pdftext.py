@@ -13,6 +13,7 @@ import os
 import re
 import subprocess
 import tempfile
+from collections.abc import Callable
 from dataclasses import dataclass
 
 
@@ -57,9 +58,10 @@ class PdfText:
     empty_pages: int = 0
 
 
-def extract(content: bytes) -> PdfText | None:
+def extract(content: bytes, *, pages_filter: Callable[[list[str]], list[str]] | None = None) -> PdfText | None:
     """O texto do PDF, limpo, ou None se não houver extrator ou o PDF não tiver texto
-    (digitalização sem OCR)."""
+    (digitalização sem OCR). `pages_filter` recebe o texto de cada página (separadas por \\f)
+    antes da limpeza, para uma fonte tirar cabeçalhos e números de página."""
     raw = _with_pypdf(content)
     if raw is None:
         raw = _with_pdfkit(content)
@@ -70,6 +72,8 @@ def extract(content: bytes) -> PdfText | None:
     if marker:
         pages, ocr_pages, empty_pages = (int(value) for value in marker.groups())
         raw = raw[marker.end():]
+    if pages_filter is not None:
+        raw = "\f".join(pages_filter(raw.split("\f")))
     text = clean_pdf_text(raw)
     if len(re.sub(r"\W", "", text)) < 40:
         return None

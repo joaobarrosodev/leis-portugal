@@ -129,7 +129,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/330/1990/p/cons/20190423/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-34537375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-34537375
-  retrieved_at: '2026-10-22T11:50:37Z'
+  retrieved_at: '2026-12-01T11:58:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -140,7 +140,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:37Z'
+  generated_at: '2026-12-01T11:58:17Z'
   notes: 12 versão(ões); histórico completo em decreto-lei-330-90.versoes.json.
 reuse:
   status: permitted
@@ -233,7 +233,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:37Z'
+  checked_at: '2026-12-01T11:58:17Z'
   warnings: []
   errors: []
 ---
@@ -252,7 +252,7 @@ De facto, uma sociedade responsável não pode deixar igualmente de prever e con
 
 Sem recorrer a intenções paternalistas e recusando mesmo soluções de cariz proteccionista, o novo Código da Publicidade pretende, com equilíbrio e sentido da realidade, conciliar as duas vertentes enunciadas, sublinhando a sua relevância e alcance económico e social.
 
-Realçando a experiência já adquirida, o caminho já percorrido pela legislação nacional e os contributos recolhidos de todos quantos, directa ou indirectamente, a esta actividade se dedicam, a nova legislação contempla, ainda, a desejável harmonização com a legislação comunitária, nomeadamente com as Directivas n.os <a href="eurlex.asp?ano=1984&id=384L0450" title="Link para Directiva da Comunidade Europeia">84/450/CEE</a> e <a href="eurlex.asp?ano=1989&id=389L0552" title="Link para Directiva da Comunidade Europeia">89/552/CEE</a> e, bem assim, a Convenção Europeia sobre a Televisão sem Fronteiras.
+Realçando a experiência já adquirida, o caminho já percorrido pela legislação nacional e os contributos recolhidos de todos quantos, directa ou indirectamente, a esta actividade se dedicam, a nova legislação contempla, ainda, a desejável harmonização com a legislação comunitária, nomeadamente com as Directivas n.os 84/450/CEE e 89/552/CEE e, bem assim, a Convenção Europeia sobre a Televisão sem Fronteiras.
 
 Assim:
 

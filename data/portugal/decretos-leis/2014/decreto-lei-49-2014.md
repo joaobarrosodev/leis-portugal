@@ -42,7 +42,7 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2022-01-04'
+  consolidation_date: '2026-11-28'
 version_history:
   file: decreto-lei-49-2014.versoes.json
   count: 6
@@ -102,18 +102,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/49/2014/03/27/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-105630273
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-105630273
-  retrieved_at: '2026-10-22T14:00:24Z'
+  retrieved_at: '2026-12-01T11:55:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-07T00:00:00Z'
 integrity:
-  source_sha256: dece216f5fb9efeec585bf5ee38a85f2ec598cab681f4d7b22365342adf6040f
+  source_sha256: 7e1391fc92d66ed1ac2a069d983b511d69b9c885d8698966708fc451aa113084
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T14:00:24Z'
+  generated_at: '2026-12-01T11:55:07Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-49-2014.versoes.json.
 reuse:
   status: permitted
@@ -181,7 +181,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T14:00:24Z'
+  checked_at: '2026-12-01T11:55:07Z'
   warnings: []
   errors: []
 ---
@@ -486,9 +486,13 @@ e) Outras consideradas relevantes por deliberação do Conselho Superior da Magi
 
 4 - É da competência do Conselho Superior da Magistratura e da Procuradoria-Geral da República a abertura do procedimento concursal, a fixação do perfil exigido e dos critérios de admissão, bem como a seleção e classificação dos especialistas que integram os respetivos gabinetes de apoio.
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 196/2026 - Diário da República n.º 189/2026, Série I de 2026-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2026-1174343372), em vigor a partir de 2026-11-28.
+
 ###### Artigo 29.º — Direção
 
 Os gabinetes de apoio aos magistrados judiciais e aos magistrados do Ministério Público são dirigidos pelo presidente do tribunal e pelo magistrado do Ministério Público coordenador, respetivamente.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 196/2026 - Diário da República n.º 189/2026, Série I de 2026-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2026-1174343372), em vigor a partir de 2026-11-28.
 
 ###### Artigo 30.º — Regime jurídico
 
@@ -502,9 +506,13 @@ Os gabinetes de apoio aos magistrados judiciais e aos magistrados do Ministério
 
 5 - A cessação das comissões de serviço referidas nos n.os 1 e 2 não confere o direito a qualquer indemnização.
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 196/2026 - Diário da República n.º 189/2026, Série I de 2026-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2026-1174343372), em vigor a partir de 2026-11-28.
+
 ###### Artigo 31.º — Estatuto remuneratório
 
 Os especialistas dos gabinetes de apoio auferem a remuneração correspondente a um nível remuneratório da quarta posição remuneratória da carreira geral de técnico superior, sendo o seu encargo suportado pelo Conselho Superior da Magistratura e pela Procuradoria-Geral da República.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 196/2026 - Diário da República n.º 189/2026, Série I de 2026-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2026-1174343372), em vigor a partir de 2026-11-28.
 
 ###### Artigo 32.º — Estágios profissionais
 
@@ -515,6 +523,8 @@ Os especialistas dos gabinetes de apoio auferem a remuneração correspondente a
 3 - O número de estagiários é fixado anualmente por despacho dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e da justiça, sob proposta do Conselho Superior da Magistratura e da Procuradoria-Geral da República.
 
 4 - Aos estágios profissionais organizados no âmbito deste artigo aplica-se, subsidiariamente, com as devidas adaptações, o disposto no Decreto-Lei n.º 18/2010, de 19 de março.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 196/2026 - Diário da República n.º 189/2026, Série I de 2026-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2026-1174343372), em vigor a partir de 2026-11-28.
 
 #### Secção VI — Apoio técnico
 

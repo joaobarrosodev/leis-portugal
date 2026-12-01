@@ -83,13 +83,41 @@ def _markdown_links(value: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(_TAG.sub("", text))).strip()
 
 
+def _link(match: re.Match[str]) -> str:
+    href, raw = match.group(1), match.group(2)
+    text = _plain(raw)
+    # Um espaço dentro da ligação («n.º<a> 90/435/CEE</a>») fica fora dela, para as palavras não colarem.
+    before = " " if raw[:1].isspace() else ""
+    after = " " if raw[-1:].isspace() else ""
+    if href.startswith("/"):
+        return f"{before}[{text}]({DRE_BASE_URL}{href}){after}"
+    if href.startswith(("http://", "https://")):
+        return f"{before}[{text}]({href}){after}"
+    # Ligações relativas do site antigo (`eurlex.asp?…`) não abrem em lado nenhum: fica o texto.
+    return f"{before}{text}{after}"
+
+
+def _plain_line(line: str) -> str:
+    """Uma linha de texto simples do DRE, com as ligações `<a>` em Markdown.
+
+    O DRE manda muitos fragmentos sem parágrafos, mas com ligações. Se sobrar HTML depois das ligações (uma
+    etiqueta mal fechada no próprio DRE), a linha fica como veio: tirar as etiquetas à força apagava texto."""
+    line = line.strip()
+    if "<" not in line:
+        return html.unescape(line)
+    converted = _LINK.sub(_link, line)
+    if _TAG.search(converted):
+        return html.unescape(line)
+    return html.unescape(converted)
+
+
 def _body_text(value: str) -> str:
     text = (value or "").replace("\x00", "")
     if not text.strip():
         return ""
     if re.search(r"<(p|table|br|div|ul|ol)\b", text, re.IGNORECASE):
         return DreHtmlConverter().convert(text).markdown
-    lines = [html.unescape(line).strip() for line in re.split(r"\r\n|\r|\n", text)]
+    lines = [_plain_line(line) for line in re.split(r"\r\n|\r|\n", text)]
     return "\n\n".join(line for line in lines if line)
 
 
