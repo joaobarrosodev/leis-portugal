@@ -483,7 +483,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/287/2003/p/cons/20260520/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34499575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34499575
-  retrieved_at: '2026-10-22T11:46:38Z'
+  retrieved_at: '2026-12-01T11:56:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -494,7 +494,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:46:38Z'
+  generated_at: '2026-12-01T11:56:43Z'
   notes: 38 versão(ões); histórico completo em decreto-lei-287-2003.versoes.json.
 reuse:
   status: permitted
@@ -833,7 +833,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:46:38Z'
+  checked_at: '2026-12-01T11:56:43Z'
   warnings: []
   errors: []
 ---
@@ -2052,9 +2052,9 @@ Tabela Geral do Imposto do Selo
 
 26.6 - Transferência de um país terceiro para um Estado membro da sede estatutária de uma sociedade, associação ou pessoa colectiva cuja sede de direcção efectiva se encontre num país terceiro e que seja considerada para efeitos da cobrança do imposto sobre as entradas de capital como sociedade de capitais neste Estado membro - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
-26.7 - Transferência de um Estado membro para outro Estado membro da sede de direcção efectiva de uma sociedade, associação ou pessoa colectiva que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CE</a>, de 17 de Julho, no Estado de proveniência - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
+26.7 - Transferência de um Estado membro para outro Estado membro da sede de direcção efectiva de uma sociedade, associação ou pessoa colectiva que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º 69/335/CE, de 17 de Julho, no Estado de proveniência - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
-26.8 - Transferência de um Estado membro para outro Estado membro da sede estatutária de uma sociedade, associação ou pessoa colectiva cuja sede de direcção efectiva se situe num país terceiro e que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar, e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CE</a>, de 17 de Julho, no Estado de proveniência - sobre o valor real de bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
+26.8 - Transferência de um Estado membro para outro Estado membro da sede estatutária de uma sociedade, associação ou pessoa colectiva cuja sede de direcção efectiva se situe num país terceiro e que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar, e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º 69/335/CE, de 17 de Julho, no Estado de proveniência - sobre o valor real de bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
 27 - Transferências onerosas de actividades ou de exploração de serviços:
 
@@ -2342,7 +2342,7 @@ Artigo 66.º
 
 Sociedade de capitais
 
-1 - Para efeitos do presente Código, consideram-se sociedade de capitais as sociedades anónimas, sociedades por quotas e sociedades em comandita por acções, nos termos do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CE</a>, de 17 de Julho.
+1 - Para efeitos do presente Código, consideram-se sociedade de capitais as sociedades anónimas, sociedades por quotas e sociedades em comandita por acções, nos termos do artigo 3.º da Directiva n.º 69/335/CE, de 17 de Julho.
 
 2 - Não se consideram actos de constituição de sociedades de capitais, para efeitos do presente Código, quaisquer alterações do acto constitutivo ou dos estatutos de uma sociedade de capitais, designadamente:
 
@@ -6408,7 +6408,7 @@ Por outro lado, o sistema adoptado, que se traduz numa considerável simplifica�
 
 A taxa do imposto nas transmissões gratuitas sofre uma forte redução, passando a aplicar-se apenas uma taxa única de 10%, facto que também constituirá um factor de simplicidade.
 
-Elimina-se a taxa de 5% prevista nos artigos 182.º e seguintes do Código do Imposto sobre Sucessões e Doações, face à jurisprudência que o Tribunal de Justiça vem proferindo a propósito da interpretação do n.º 4 do artigo 5.º da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0435" title="Link para Directiva da Comunidade Europeia">90/435/CEE</a>, do Conselho, de 23 de Julho, relativa ao regime comum aplicável às sociedades mães e sociedades afiliadas de Estados membros diferentes, no sentido de aquela imposição não poder ser aplicável aos dividendos distribuídos pelas filiais às sociedades participantes.
+Elimina-se a taxa de 5% prevista nos artigos 182.º e seguintes do Código do Imposto sobre Sucessões e Doações, face à jurisprudência que o Tribunal de Justiça vem proferindo a propósito da interpretação do n.º 4 do artigo 5.º da Directiva n.º 90/435/CEE, do Conselho, de 23 de Julho, relativa ao regime comum aplicável às sociedades mães e sociedades afiliadas de Estados membros diferentes, no sentido de aquela imposição não poder ser aplicável aos dividendos distribuídos pelas filiais às sociedades participantes.
 
 Ora, se o imposto sucessório por avença não pode ser aplicável aos dividendos distribuídos a empresas não residentes em Portugal não faz sentido mantê-lo quando os beneficiários sejam residentes.
 
@@ -7248,7 +7248,7 @@ São aplicáveis a este imposto, na parte referente às transmissões gratuitas,
 
 ###### Artigo 66.º — Sociedade de capitais
 
-1 - Para efeitos do presente Código, consideram-se sociedade de capitais as sociedades anónimas, sociedades por quotas e sociedades em comandita por acções, nos termos do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CE</a>, de 17 de Julho.
+1 - Para efeitos do presente Código, consideram-se sociedade de capitais as sociedades anónimas, sociedades por quotas e sociedades em comandita por acções, nos termos do artigo 3.º da Directiva n.º 69/335/CE, de 17 de Julho.
 
 2 - Não se consideram actos de constituição de sociedades de capitais, para efeitos do presente Código, quaisquer alterações do acto constitutivo ou dos estatutos de uma sociedade de capitais, designadamente:
 
@@ -7500,9 +7500,9 @@ d) A prorrogação do prazo de duração de uma sociedade de capitais.
 
 26.6 - Transferência de um país terceiro para um Estado membro da sede estatutária de uma sociedade, associação ou pessoa colectiva cuja sede de direcção efectiva se encontre num país terceiro e que seja considerada para efeitos da cobrança do imposto sobre as entradas de capital como sociedade de capitais neste Estado membro - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
-26.7 - Transferência de um Estado membro para outro Estado membro da sede de direcção efectiva de uma sociedade, associação ou pessoa colectiva que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar, e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CE</a>, de 17 de Julho, no Estado de proveniência - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
+26.7 - Transferência de um Estado membro para outro Estado membro da sede de direcção efectiva de uma sociedade, associação ou pessoa colectiva que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar, e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º 69/335/CE, de 17 de Julho, no Estado de proveniência - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
-26.8 - Transferência de um Estado membro para outro Estado membro da sede estatutária de uma sociedade, associação ou pessoa colectiva cuja sede de direcção efectiva se situe num país terceiro e que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar, e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CE</a>, de 17 de Julho, no Estado de proveniência - sobre o valor real de bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
+26.8 - Transferência de um Estado membro para outro Estado membro da sede estatutária de uma sociedade, associação ou pessoa colectiva cuja sede de direcção efectiva se situe num país terceiro e que seja considerada, para efeitos de cobrança do imposto sobre as entradas de capital, como sociedade de capitais no Estado membro referido em último lugar, e não o era no outro Estado membro, salvo quando tenha sido cobrado o imposto previsto na Directiva n.º 69/335/CE, de 17 de Julho, no Estado de proveniência - sobre o valor real de bens de qualquer natureza pertencentes à sociedade à data da transferência, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
 27 - Transferências onerosas de actividades ou de exploração de serviços:
 
