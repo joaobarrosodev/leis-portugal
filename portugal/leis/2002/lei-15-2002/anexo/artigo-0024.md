@@ -2,11 +2,11 @@
 
 1 - O processo nos tribunais administrativos é um processo eletrónico, constituído por informação estruturada constante do respetivo sistema de informação e por documentos eletrónicos, sendo os atos processuais escritos praticados por via eletrónica nos termos a definir por portaria do membro do Governo responsável pela área justiça.
 
-2 - A citação das entidades públicas é efetuada eletronicamente e, quando não houver lugar a despacho liminar, de forma automática, nos termos definidos no Código de Processo Civil para as pessoas coletivas.
+2 - Os atos processuais que devam ser praticados por escrito pelas partes são apresentados em juízo por via eletrónica, nos termos definidos na portaria referida no número anterior, valendo como data da prática do ato processual a da respetiva expedição.
 
 3 - Sempre que, no âmbito de peça processual apresentada pelas partes, exista desconformidade entre a informação estruturada e a informação constante de documento da autoria das partes, prevalece a informação estruturada, podendo esta no entanto ser corrigida nos termos gerais.
 
-4 - A citação das entidades públicas identificadas por portaria do membro do Governo responsável pela área da justiça é efetuada eletronicamente e, quando não houver lugar a despacho liminar, de forma automática, nos termos definidos na portaria referida no n.º 1.
+4 - A citação das entidades públicas é efetuada eletronicamente e, quando não houver lugar a despacho liminar, de forma automática, nos termos definidos no Código de Processo Civil para as pessoas coletivas.
 
 5 - Sempre que se trate de causa que não importe a constituição de mandatário, e a parte não esteja patrocinada, a prática dos atos previstos no n.º 2 pode ser efetuada por uma das seguintes formas:
 
@@ -23,6 +23,8 @@ d) Entrega por via eletrónica, nos termos a definir por portaria do membro do G
 7 - Nos casos previstos nos n.os 5 e 6, bem como nos demais casos em que uma peça processual ou um documento não seja apresentado por via eletrónica, a secretaria procede à sua digitalização e inserção no processo eletrónico, exceto nos casos, previstos na portaria referida no n.º 1, em que a digitalização não seja materialmente possível.
 
 8 - A secretaria é responsável pela constituição do suporte físico do processo, constituído pelos elementos definidos na portaria referida no n.º 1.
+
+> Retificado pelo/a [Declaração de Retificação n.º 1-A/2025/1 - Diário da República n.º 3/2025, Suplemento, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-a-2025-902209888), produz efeitos a partir de 2024-11-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10
 
