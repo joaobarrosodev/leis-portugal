@@ -286,3 +286,22 @@ def test_initiatives_without_text_can_be_collected_again(repo_root: Path):
     summary = ParlamentoIngestion(Acervo(repo_root), client_factory=lambda: client, only=only).ingest(legislatures=["XVI"], types=None)
     assert (len(summary.results), client.texts) == (1, ["130001"])
     assert ids_without_text(repo_root / "data" / "parlamento") == set()
+
+
+def test_doc_text_drops_link_field_instructions(monkeypatch):
+    raw = (
+        'Contacto:  HYPERLINK "mailto:gab@ar.parlamento.pt" gab@ar.parlamento.pt seguinte\n'
+        'a escolha de  HYPERLINK "https://exemplo.pt/x" \\h leite\n'
+        'ver  HYPERLINK \\l "_ftn1" [1]\n'
+        "Quadro 1 \\* MERGEFORMAT fim"
+    )
+    monkeypatch.setattr(parlamento, "word_text", lambda _content: raw)
+    assert parlamento.doc_text(b"x") == (
+        "Contacto: gab@ar.parlamento.pt\nseguinte\na escolha de leite\nver [1]\nQuadro 1 fim"
+    )
+
+
+def test_numbering_fields_are_detected():
+    assert parlamento.NUMBER_FIELD.search("Artigo  AUTONUMLGL  \\* Arabic º")
+    assert parlamento.NUMBER_FIELD.search("Quadro SEQ Quadro \\* ARABIC")
+    assert not parlamento.NUMBER_FIELD.search("Artigo 1.º — consequência")

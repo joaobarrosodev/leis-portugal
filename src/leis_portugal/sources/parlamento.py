@@ -421,6 +421,26 @@ class ExtractedText:
     warnings: list[str] = field(default_factory=list)
 
 
+# Códigos de campo do Word que o textutil deixa no texto de um .doc: a instrução de uma ligação
+# (`HYPERLINK "url" \h`, seguida do texto que se vê) e o `\* MERGEFORMAT`.
+_LINK_FIELD = re.compile(r'[ \t]*HYPERLINK[ \t]+(?:\\l[ \t]+)?"[^"\n]*"(?:[ \t]+\\[a-z](?:[ \t]+"[^"\n]*")?)*[ \t]?')
+_MERGEFORMAT = re.compile(r"[ \t]*\\\*[ \t]*MERGEFORMAT[ \t]*")
+# Campos de numeração automática (o número do artigo, do quadro): o textutil não os calcula.
+NUMBER_FIELD = re.compile(r"\b(?:AUTONUM(?:LGL|OUT)?|LISTNUM|SEQ[ \t]+\S+)\b")
+
+
+def doc_text(content: bytes) -> str | None:
+    """O texto de um .doc pelo textutil, sem as instruções das ligações nem as quebras especiais."""
+    text = word_text(content)
+    if not text:
+        return None
+    # O textutil escreve as quebras de linha manuais como U+2028 e as de página como \f.
+    text = text.replace("\u2028", "\n").replace("\f", "\n")
+    text = _MERGEFORMAT.sub(" ", _LINK_FIELD.sub(" ", text))
+    text = "\n".join(line.strip() for line in text.split("\n"))
+    return re.sub(r"\n{3,}", "\n\n", text).strip() or None
+
+
 def document_text(content: SourceContent) -> ExtractedText:
     data = content.content
     if data[:4] == b"%PDF":
@@ -437,11 +457,7 @@ def document_text(content: SourceContent) -> ExtractedText:
     if data[:2] == b"PK":
         return ExtractedText(docx_text(data), "docx")
     if data.startswith(WORD_MAGIC):
-        text = word_text(data)
-        if text:
-            # O textutil escreve as quebras de linha manuais como U+2028 e as de página como \f.
-            text = re.sub(r"\n{3,}", "\n\n", text.replace("\u2028", "\n").replace("\f", "\n"))
-        return ExtractedText(text, "doc")
+        return ExtractedText(doc_text(data), "doc")
     return ExtractedText(None, "outro")
 
 
@@ -498,6 +514,10 @@ class ParlamentoClient:
             except FetchError:
                 response = None
             content = response.content if response is not None else b""
+            if content.startswith(WORD_MAGIC) and NUMBER_FIELD.search(doc_text(content) or ""):
+                # Os números dos artigos são campos que o textutil não calcula: a conversão da AR
+                # para PDF já os traz calculados.
+                content = b""
             if content[:2] == b"PK" or content.startswith(WORD_MAGIC):
                 media_type = DOCX_MEDIA_TYPE if content[:2] == b"PK" else "application/msword"
                 return SourceContent(url=original, content=content, media_type=media_type, sha256=sha256(content))

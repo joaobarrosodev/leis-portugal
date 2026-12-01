@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sys
 from datetime import date
+from pathlib import Path
 
 from leis_portugal.cli.output import acervo, progress, read_failures, warn, write_failures
 from leis_portugal.domain.identifiers import pt_record_id
@@ -168,6 +169,10 @@ def register(commands) -> None:
     ar_parser.add_argument(
         "--refazer-sem-texto", action="store_true",
         help="Só as iniciativas já gravadas cujo documento não deu texto (p. ex. uma descarga cortada a meio), para as tratar de novo.",
+    )
+    ar_parser.add_argument(
+        "--ids", type=Path, default=None, metavar="FICHEIRO",
+        help="Só as iniciativas cujo id (pt:ar:iniciativa:N) está no ficheiro, uma por linha, descarregadas de novo.",
     )
     ar_parser.set_defaults(handler=collect_parlamento)
 
@@ -502,6 +507,9 @@ def collect_cnpd(args) -> int:
 def collect_parlamento(args) -> int:
     repository = acervo(args)
     only = ids_without_text(repository.data / PARLIAMENT_SCOPE) if args.refazer_sem_texto else None
+    if args.ids:
+        listed = {line.strip() for line in args.ids.read_text(encoding="utf-8").splitlines() if line.strip()}
+        only = listed if only is None else only | listed
     if only is not None:
         progress(f"Iniciativas sem texto a tratar de novo: {len(only)}")
     service = ParlamentoIngestion(
