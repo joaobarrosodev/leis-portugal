@@ -49,3 +49,32 @@ def test_table_styles_are_not_converted_to_text():
     markdown = DreHtmlConverter().convert(html).markdown
     assert ".Tbl" not in markdown and "min-height" not in markdown
     assert markdown.endswith("319176535\n\nFim.")
+
+
+def test_loose_link_does_not_split_the_sentence():
+    # CCP, art. 5.º: uma ligação solta no meio do texto, fora de um parágrafo, partia a frase em três.
+    html = (
+        "<p>1 - O presente Código não se aplica:</p>"
+        'e) Aos serviços na aceção da <a href="https://data.europa.eu/eli/dir/2014/65/oj"><u>Diretiva 2014/65/UE</u></a>'
+        ", do Parlamento Europeu e do Conselho;<br>f) Aos contratos de trabalho."
+    )
+    markdown = DreHtmlConverter().convert(html).markdown
+    assert markdown == (
+        "1 - O presente Código não se aplica:\n\n"
+        "e) Aos serviços na aceção da [Diretiva 2014/65/UE](https://data.europa.eu/eli/dir/2014/65/oj)"
+        ", do Parlamento Europeu e do Conselho;\n\nf) Aos contratos de trabalho."
+    )
+
+
+def test_text_only_and_single_tags_keep_their_blocks():
+    # Sem mistura de texto e etiquetas, um bloco por texto e por etiqueta, como antes.
+    html = 'Primeiro.<br>Segundo.<span class="paragraph-center">Artigo 2.º</span>'
+    assert DreHtmlConverter().convert(html).markdown == "Primeiro.\n\nSegundo.\n\n###### Artigo 2.º"
+
+
+def test_line_break_at_the_start_of_a_span_is_kept():
+    # LTFP, anexo: «decisão.<span><br>Elaboração» dava «decisão.Elaboração».
+    html = "<table><tr><td>Grau</td><td><span>preparam a decisão.</span><span><br>Elaboração de pareceres.</span></td></tr></table>"
+    markdown = DreHtmlConverter().convert(html).markdown
+    assert "| preparam a decisão.<br>Elaboração de pareceres. |" in markdown
+    assert "decisão.Elaboração" not in markdown
