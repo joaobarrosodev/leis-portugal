@@ -342,7 +342,13 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
     | totalmente certos | 13 | 15 |
 
   - **Leitura:** o Tesseract quase não perde linhas, mas os números continuam errados (o cifrão lido como algarismo) e as diferenças de 2 a 4 diplomas cabem no ruído entre verificadores. Ainda não serve. Os veredictos estão em `avaliacao/ocr-dre/amostra-2026-12-01-tesseract.jsonl` e o código da experiência em `scripts/ocr/`. A tolerância do título a restos do OCR («Le! n.º», «Lei n.º 1:767 -») entrou no corte e tirou ao Vision uma portaria a mais no fim (o n.º 16 da amostra).
-- **Próximo, se se quiser continuar:** um modelo de visão (um LLM que lê a imagem da página) só para os números e valores, ou para o texto todo, medido nos mesmos 63. Tem custo por página. Sem isso, os 10,5 mil ficam com a ligação ao PDF, como estão.
+- **Modelo de visão (1/12): serve.** Um LLM (Claude Opus, por subagentes) corrigiu os 63 textos do Tesseract + Vision lendo a imagem das páginas, linha a linha, sem modernizar nem adivinhar (`avaliacao/ocr-dre/CORRIGIR.md`). Verificadores cegos novos, com as mesmas instruções:
+  - **63/63 com corte certo, ordem certa, sem texto em falta a meio e erros poucos; 0 números errados** (antes 13 totalmente certos e 107 números errados);
+  - verificação cruzada que não depende destes verificadores: os 71 valores que a 1.ª verificação leu no PDF estão todos no texto corrigido; dos 1.938 números do texto corrigido, só 28 não vêm de nenhum dos OCR, e os que vi à mão na imagem estão certos (036: «1:165.787$69» e o texto todo igual à página; 061: «26 de Novembro de 1925», que os OCR leram «º6» e «20»; 021: os valores somam o total);
+  - ressalvas: n = 63; quem corrige e quem verifica é o mesmo modelo, e pode ler mal a imagem da mesma maneira. Uma verificação por pessoas, ou por outro modelo, numa parte da amostra tiraria essa dúvida;
+  - custo medido: cerca de 1,75 milhões de tokens para os 63 (≈ 28 mil por diploma, com a leitura das imagens), cerca de 10 minutos com 8 agentes em paralelo. Para os 10,5 mil: na ordem de 290 milhões de tokens e um dia e pouco com 8 em paralelo. Um modelo mais barato (Sonnet, Haiku) não foi medido.
+  - os 63 textos corrigidos estão em `avaliacao/ocr-dre/textos-visao/` e os veredictos em `amostra-2026-12-01-visao.jsonl`.
+- **Por decidir (João):** correr a correção por visão nos 10,5 mil, com que modelo, e se antes se mede um modelo mais barato nos mesmos 63. Até lá, os 10,5 mil ficam com a ligação ao PDF.
 
 ## 4. OCR da CNPD: feito (15/11)
 
