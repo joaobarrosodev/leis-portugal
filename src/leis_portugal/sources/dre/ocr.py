@@ -55,7 +55,12 @@ def parse(tsv: str) -> list[Line]:
 
 # Uma linha que passa o meio da página com folga ocupa as duas colunas.
 WIDE = 0.6
-_RUNNING_HEAD = re.compile(r"S[ÉE]RIE|DI[ÁA]RIO\s+DO\s+GOV|N[ÚU]MERO|^\d{1,4}$", re.IGNORECASE)
+_RUNNING_HEAD = re.compile(
+    r"S[ÉE]RIE|DI[ÁA]RIO\s+DO\s+GOV|N[ÚU]MERO|^\d{1,4}$|^\d{1,2}\s+DE\s+[A-ZÇ]{3,}\s+DE\s+\S{2,4}$", re.IGNORECASE
+)
+_PRINTER = re.compile(r"IMPRENSA\s+NACIONAL", re.IGNORECASE)
+# Os pedaços de uma linha têm o centro a menos de 0,45 da altura de uma linha.
+ROW = 0.45
 _MASTHEAD = re.compile(r"DI[ÁA]RIO\s+D[OA]\s+(?:GOV|REP)", re.IGNORECASE)
 # As caixas acabam até 0,09 da página abaixo do título (medido em números de 1921 a 1952).
 MASTHEAD_BOXES = 0.088
@@ -72,7 +77,10 @@ def reading_order(lines: list[Line]) -> list[Line]:
     ordered: list[Line] = []
     for page in sorted({line.page for line in lines}):
         on_page = sorted((line for line in lines if line.page == page), key=lambda line: (line.y0, line.x0))
-        on_page = [line for line in on_page if not (line.y1 < 0.07 and _RUNNING_HEAD.search(line.text))]
+        on_page = [
+            line for line in on_page
+            if not (line.y1 < 0.07 and _RUNNING_HEAD.search(line.text)) and not (line.y0 > 0.9 and _PRINTER.search(line.text))
+        ]
         # O cabeçalho do número: o título «DIÁRIO DO GOVERNO» e, por baixo, as caixas do preço e das assinaturas.
         masthead = next((line for line in on_page if line.width >= WIDE and line.y1 < 0.25 and _MASTHEAD.search(line.text)), None)
         if masthead:
@@ -95,10 +103,35 @@ def reading_order(lines: list[Line]) -> list[Line]:
 
 def _columns(band: list[Line]) -> list[Line]:
     """Uma faixa: a coluna da esquerda, de cima para baixo, e depois a da direita."""
-    return [
-        line for column in ("l", "r")
-        for line in sorted((line for line in band if _column(line) == column), key=lambda line: (line.y0, line.x0))
-    ]
+    return [line for column in ("l", "r") for line in _rows([line for line in band if _column(line) == column])]
+
+
+def _rows(lines: list[Line]) -> list[Line]:
+    """As linhas de uma coluna de cima para baixo. O OCR parte às vezes uma linha em pedaços com o topo
+    a alturas um pouco diferentes («para entrega das declarações a que» | «se refere a lei»): os pedaços
+    com o centro à mesma altura e lado a lado juntam-se numa linha, da esquerda para a direita."""
+    if not lines:
+        return []
+    heights = sorted(line.y1 - line.y0 for line in lines)
+    tolerance = ROW * heights[len(heights) // 2]
+    rows: list[list[Line]] = []
+    for line in sorted(lines, key=lambda line: ((line.y0 + line.y1) / 2, line.x0)):
+        middle = (line.y0 + line.y1) / 2
+        row = rows[-1] if rows else None
+        if row and abs(middle - sum((item.y0 + item.y1) / 2 for item in row) / len(row)) < tolerance and all(
+            line.x0 >= item.x1 - 0.005 or line.x1 <= item.x0 + 0.005 for item in row
+        ):
+            row.append(line)
+        else:
+            rows.append([line])
+    merged: list[Line] = []
+    for row in rows:
+        row.sort(key=lambda line: line.x0)
+        merged.append(Line(
+            row[0].page, min(item.x0 for item in row), min(item.y0 for item in row), max(item.x1 for item in row),
+            max(item.y1 for item in row), " ".join(item.text for item in row),
+        ))
+    return merged
 
 
 def _plain(text: str) -> str:
@@ -106,25 +139,30 @@ def _plain(text: str) -> str:
     return "".join(char for char in text if not unicodedata.combining(char)).lower().strip()
 
 
-_TITLE = re.compile(r"^(?P<kind>[a-z][a-z -]{1,45}?)\s*n\W{0,3}[o0]?\W{0,3}(?P<number>\d[\d .:]*\d|\d)\s*\.?$")
+_TITLE = re.compile(r"^(?P<kind>[a-z][a-z! -]{1,45}?)\s*n\W{0,3}[o0]?\W{0,3}(?P<number>\d[\d .:]*\d|\d)\s*\.?$")
 _KINDS = (
     "lei", "creto", "portaria", "despacho", "rectifica", "retifica", "aviso", "resolu", "decis", "acord", "assento",
     "edital", "instru", "regulamento", "alvara", "carta", "parecer", "declara", "contrato", "conven", "tratado",
-    # erros do OCR no título: «Deoreto-lel», «Lci»
-    "reto", "lel", "lci",
+    # erros do OCR no título: «Deoreto-lel», «Lci», «Ler», «Le!»
+    "reto", "lel", "lci", "ler", "le!",
 )
 _HEADER = re.compile(
     r"^(?:minist|direc|repart|gabinete|secretaria|subsecretariado|inspec|presid|comiss|junta|servi|administra|"
     r"conselho|instituto|tribunal|assembleia|camara|governo|comando|estado-maior|fundo|caixa|intend|agencia|"
     r"supremo|procuradoria|guarda|policia|escola|universidade|direccao|reparticao)"
 )
-_FOOTER = re.compile(r"imprensa nacional|preco deste numero")
+_FOOTER = re.compile(r"(?:imp)?rensa\W*nacional|preco deste numero")
 
 
 def title_number(text: str) -> str | None:
-    """Os algarismos do número, se a linha for o título de um diploma (tipo, «n.º» e número, nada mais)."""
-    match = _TITLE.match(_plain(text))
-    if not match or not any(kind in match.group("kind") for kind in _KINDS):
+    """Os algarismos do número, se a linha for o título de um diploma (o tipo logo no início, «n.º» e o
+    número, nada mais: «do decreto n.º 5:524» no fim de uma linha do texto não é título)."""
+    # Restos do OCR à volta: «" Portaria n.º 1:635», «Lei n.º 1:767 -».
+    match = _TITLE.match(re.sub(r"[\s\-—–.]+$", "", re.sub(r"^[^\w]+", "", _plain(text))))
+    if not match:
+        return None
+    first = match.group("kind").split()[0]
+    if not any(kind in first for kind in _KINDS):
         return None
     return re.sub(r"\D", "", match.group("number"))
 
@@ -132,36 +170,99 @@ def title_number(text: str) -> str | None:
 _ORNAMENT = re.compile(r"^[\W0o_=~*·.\-—–]{8,}$")
 
 
-def _boundary(text: str) -> bool:
-    """O título de outro diploma, o cabeçalho de um ministério em maiúsculas («PRESIDÊNCIA DO CONSELHO»)
-    ou a vinheta que separa as entidades."""
-    if title_number(text) or _ORNAMENT.match(text.strip()):
-        return True
+_ORDINAL = re.compile(r"^\W*(?:\d{1,2}\W{0,3}a?\W{0,2}\s*)?")
+
+
+def _bounds(lines: list[Line]) -> dict[tuple[int, str], tuple[float, float]]:
+    """A margem da esquerda e a da direita de cada coluna de cada página: o percentil 20 dos inícios e o 80
+    dos fins das linhas, porque a maior parte das linhas é justificada, e uma linha fora do sítio
+    («SUPLEMENTO», um pedaço de quadro) não pode mudar as margens."""
+    starts: dict[tuple[int, str], list[float]] = {}
+    ends: dict[tuple[int, str], list[float]] = {}
+    for line in lines:
+        key = (line.page, _column(line))
+        starts.setdefault(key, []).append(line.x0)
+        ends.setdefault(key, []).append(line.x1)
+    return {
+        key: (sorted(starts[key])[len(starts[key]) // 5], sorted(ends[key])[(4 * len(ends[key])) // 5])
+        for key in starts
+    }
+
+
+def _centered(line: Line, bounds: dict[tuple[int, str], tuple[float, float]]) -> bool:
+    """Ao centro da coluna, com margem dos dois lados: como os títulos e os cabeçalhos."""
+    if _column(line) == "w":
+        return abs(line.center - 0.5) < 0.05
+    left, right = bounds[(line.page, _column(line))]
+    margin_left, margin_right = line.x0 - left, right - line.x1
+    return margin_left > 0.02 and margin_right > 0.02 and abs(margin_left - margin_right) < 0.05
+
+
+def _header(text: str) -> bool:
+    return bool(_HEADER.match(_ORDINAL.sub("", _plain(text))))
+
+
+_CLOSING = re.compile(r"pacos do gov|para ser (?:publicad|presente)|publique-se|cumpra-se")
+_ANNEX = re.compile(r"(?:tabela|mapa|anexo|quadro|modelo)\b")
+
+
+def _capitals(text: str) -> bool:
     letters = [char for char in text if char.isalpha()]
-    return len(letters) >= 6 and sum(char.isupper() for char in letters) >= 0.8 * len(letters) and bool(_HEADER.match(_plain(text)))
+    return len(letters) >= 6 and sum(char.isupper() for char in letters) >= 0.8 * len(letters)
+
+
+def _boundary(line: Line, bounds: dict[tuple[int, str], tuple[float, float]], before: list[Line]) -> bool:
+    """O título de outro diploma ou o cabeçalho de uma entidade, ao centro da coluna, ou a vinheta que
+    separa as entidades. Em maiúsculas («PRESIDÊNCIA DO CONSELHO») o cabeçalho fecha sempre; em minúsculas
+    («10.ª Repartição da Direcção Geral da Contabilidade Pública») só depois do fecho do diploma («Paços do
+    Governo…», «Publique-se…», «Para ser publicado…»), porque dentro dos diplomas há subtítulos ao centro
+    como «Secretaria Geral» ou «Fundo de maneio cambial»."""
+    if _ORNAMENT.match(line.text.strip()):
+        return True
+    if not _centered(line, bounds):
+        return False
+    if title_number(line.text):
+        return True
+    if not _header(line.text):
+        return False
+    if _capitals(line.text):
+        return True
+    # Depois do fecho vêm às vezes os anexos («Tabela n.º 1», «Mapa…»), com cabeçalhos seus ao centro.
+    recent = [_plain(previous.text) for previous in before[-15:]]
+    closing = max((index for index, text in enumerate(recent) if _CLOSING.search(text)), default=None)
+    return closing is not None and not any(_ANNEX.match(text) for text in recent[closing:])
 
 
 def cut(lines: list[Line], official_number: str) -> list[Line] | None:
-    """As linhas do diploma, sem o título: do título com o número do registo ao título seguinte."""
+    """As linhas do diploma, sem o título: do título com o número do registo, ao centro da coluna, ao
+    título ou cabeçalho seguinte."""
     wanted = re.sub(r"\D", "", official_number or "")
     if not wanted:
         return None
-    start = next((index for index, line in enumerate(lines) if title_number(line.text) == wanted), None)
+    bounds = _bounds(lines)
+    start = next(
+        (index for index, line in enumerate(lines) if title_number(line.text) == wanted and _centered(line, bounds)), None
+    )
     if start is None:
         return None
-    end = next((index for index in range(start + 1, len(lines)) if _boundary(lines[index].text)), len(lines))
+    end = next((index for index in range(start + 1, len(lines)) if _boundary(lines[index], bounds, lines[start + 1:index])), len(lines))
     # O cabeçalho do ministério (e da direcção, repartição…, às vezes em duas linhas) é do diploma
     # seguinte: corta-se na primeira linha de cabeçalho das últimas, sem passar por uma frase acabada.
     keep = end
     for index in range(end - 1, max(start, end - 8), -1):
         text = lines[index].text.strip()
-        if _HEADER.match(_plain(text)):
+        # Só um cabeçalho ao centro: «Ministério das Colónias ou ao Govêrno…» a abrir uma linha do texto não é.
+        if _header(text) and _centered(lines[index], bounds):
             keep = index
-        elif text.endswith((".", ";", ":")):
+        elif text.endswith((".", ";", ":")) or _CLOSING.search(_plain(text)):
             break
     end = keep
     body = lines[start + 1:end]
-    while body and (_FOOTER.search(_plain(body[-1].text)) or not re.search(r"\w", body[-1].text)):
+    # No fim, o rodapé e os restos da vinheta («coccico», «DEC»): linhas curtas sem uma palavra com vogal e consoante.
+    while body and (
+        _FOOTER.search(_plain(body[-1].text)) or not re.search(r"\w", body[-1].text)
+        or (len(body[-1].text.strip()) <= 10 and not re.search(r"[A-Za-zÀ-ÿ]{2,}[.;:]$", body[-1].text.strip()))
+    ):
         body.pop()
     return body or None
 
@@ -237,6 +338,20 @@ def _side_by_side(lines: list[Line]) -> int:
     return count
 
 
+# O cifrão dos escudos («30.000$») sai do OCR como 8, 5, S, % ou ». Nesta época os grupos depois de «.» ou
+# «:» têm sempre 3 algarismos; um último grupo de 4 que acaba num destes caracteres só pode ser o cifrão.
+# «1008» sem separadores fica como está: não há maneira de saber.
+# O cifrão do escudo lido como outro sinal, logo a seguir a um valor com os milhares separados: depois de
+# um grupo de três algarismos não pode vir um quarto («10.0000», «57.6005»), e o euro e o baht não existiam
+# nestes diplomas («5.000€», «7.908฿», «78:665.470₩»). Os centavos ficam («1.044500» -> «1.044$00»). Sem separadores
+# («1008») não se toca: pode ser um número a sério.
+_ESCUDO = re.compile(r"(?<![\d.:])(\d{1,3}(?:[.:]\d{3})*[.:]\d{3})(?:[\dS%»€฿₩#&]|\.\$)(\d{2})?(?=[^\w]|$)")
+
+
+def fix_escudos(text: str) -> str:
+    return _ESCUDO.sub(r"\1$\2", text)
+
+
 def diploma_text(tsv: str, official_number: str) -> str | None:
     """O texto do diploma em parágrafos separados por uma linha em branco, ou None sem o título ou
     quando a ordem das linhas não é de confiança."""
@@ -252,5 +367,5 @@ def diploma_text(tsv: str, official_number: str) -> str | None:
         crossing = sum(line.x0 < 0.46 and line.x1 > 0.54 and line.width < WIDE for line in on_page)
         if len(on_page) >= 10 and crossing > MAX_CROSSING * len(on_page):
             return None
-    text = "\n\n".join(paragraphs(lines))
+    text = fix_escudos("\n\n".join(paragraphs(lines)))
     return text if len(re.sub(r"\W", "", text)) >= 40 else None

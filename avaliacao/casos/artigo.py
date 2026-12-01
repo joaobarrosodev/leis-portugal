@@ -21,10 +21,13 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from rag.fontes import corpo, ler_artigos, normalizar  # noqa: E402
-
-
-_REVOGADO = re.compile(r"^\W*revogad[oa]", re.I)
+from rag.fontes import (  # noqa: E402
+    corpo,
+    ler_artigos,
+    normalizar,
+    revogado_por_prova,  # noqa: E402
+)
+from rag.fontes import revogado as _revogado_no_indice  # noqa: E402
 
 
 def _artigos(caminho: str):
@@ -41,9 +44,12 @@ def _cabecalho(caminho: str) -> dict:
     return cab
 
 
-def revogado(artigo) -> bool:
-    """O texto do artigo é só a marca «(Revogado.)» ou começa por ela."""
-    return bool(_REVOGADO.match(artigo.texto.strip()))
+def revogado(artigo, documento: str | None = None, data: str | None = None) -> bool:
+    """A regra da pesquisa (`rag.pesquisa`): a marca «(Revogado.)» no texto, uma nota «Revogado pelo/a …» que já
+    produz efeitos em `data` e não foi seguida de uma reposição, ou a lista dos revogados por prova."""
+    if _revogado_no_indice(artigo.texto, "\n".join(artigo.notas), data):
+        return True
+    return documento is not None and revogado_por_prova(documento, artigo.chave, data) is not None
 
 
 def diploma(titulo: str) -> None:
@@ -65,9 +71,10 @@ def diploma(titulo: str) -> None:
 
 def listar(caminho: str, filtro: str | None) -> None:
     rx = re.compile(filtro, re.I) if filtro else None
+    documento = _cabecalho(caminho).get("id")
     for a in _artigos(caminho):
         if rx is None or rx.search(a.epigrafe) or rx.search(a.chave):
-            print(f"{a.chave}\t{a.epigrafe}{'  [REVOGADO]' if revogado(a) else ''}")
+            print(f"{a.chave}\t{a.epigrafe}{'  [REVOGADO]' if revogado(a, documento) else ''}")
 
 
 def ler(caminho: str, chave: str) -> None:
@@ -76,7 +83,7 @@ def ler(caminho: str, chave: str) -> None:
     if not achados:
         sys.exit(f"Sem artigo com a chave {chave!r} em {caminho}")
     for a in achados:
-        print(f"documento: {cab.get('id')}\ntitulo: {cab.get('title')}\nchave: {a.chave}\nepigrafe: {a.epigrafe}\nrevogado: {revogado(a)}\n")
+        print(f"documento: {cab.get('id')}\ntitulo: {cab.get('title')}\nchave: {a.chave}\nepigrafe: {a.epigrafe}\nrevogado: {revogado(a, cab.get('id'))}\n")
         print(a.texto)
         if a.notas:
             print("\nnotas:\n" + "\n".join(a.notas))
@@ -125,7 +132,7 @@ def verificar(ficheiro: str) -> int:
             if r.get("epigrafe") is not None and r["epigrafe"] != a.epigrafe:
                 print(f"ERRO {onde}: epígrafe {r['epigrafe']!r} ≠ {a.epigrafe!r}")
                 erros += 1
-            if revogado(a) and not r.get("revogado"):
+            if revogado(a, cab.get("id"), caso.get("data_referencia")) and not r.get("revogado"):
                 print(f"ERRO {onde}: o artigo está revogado no acervo")
                 erros += 1
             for excerto in ([r["excerto"]] if isinstance(r.get("excerto"), str) else r.get("excerto") or []):

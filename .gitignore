@@ -234,3 +234,4 @@ rag/indice/
 rag/resultados/privado/
 .rag-deps/
 rag/perguntas_artigo/lotes/
+scripts/ocr/paginas

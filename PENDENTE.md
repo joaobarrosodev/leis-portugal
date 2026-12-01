@@ -268,7 +268,9 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
     - 7 dos 17 já estão no acervo (o regimento, 5 resoluções de 2019 e 2020 e o Despacho Normativo n.º 48/2019). Ficam 10 fora do acervo: 8 com a primeira vazia (o decreto abaixo e 7 despachos da 2.ª Série) e 2 com a primeira certa (o Despacho (extracto) n.º 66/2022 e a Declaração de Rectificação n.º 86/2026, que só ainda não foram recolhidos).
     - Os 7 despachos são da 2.ª Série, que só se recolhe a pedido (a contagem de 27/10 dá 319.023 despachos em falta); não se recolheram.
     - Ressalva: o sitemap muda de dia para dia, e as 17 contam só chaves com o mesmo identificador. As 21 «chaves repetidas» desta lista têm identificadores diferentes e não entram.
-  - **O Decreto n.º 2069-D/1916 (lista abaixo, «só existem no sitemap») tem outra chave:** `decreto/2609-d-1916-626034`, com o mesmo identificador, responde com o Decreto n.º 2609-D (1916). Não há outra chave com o número 2069-D, mas há com o mesmo identificador. A entrada e a nota ficam como estavam. Com a correção, `leis-portugal collect dre --missing --types decreto` no checkout principal recolhe-o (na contagem de 27/10 era o único decreto em falta) e tira a falha da lista; não foi corrido.
+  - **O Decreto n.º 2069-D/1916 (lista abaixo, «só existem no sitemap») tem outra chave:** `decreto/2609-d-1916-626034`, com o mesmo identificador, responde com o Decreto n.º 2609-D (1916). Não há outra chave com o número 2069-D, mas há com o mesmo identificador. A nota não foi mudada à mão.
+    - **Recolhido a 30/11** no checkout principal, com `leis-portugal collect dre --missing --types decreto`: «A recolher: 1 (1 com outra chave no sitemap)» e «written: data/portugal/decretos/1916/decreto-2609-d.md (pela chave /dr/detalhe/decreto/2609-d-1916-626034; …2069-d-1916-626034 vem vazia)». É o Decreto n.º 2609-D de 04/09/1916 (Diário do Govêrno n.º 179, 1.º suplemento), sem texto eletrónico; o registo liga ao PDF oficial (pág. 848C, responde), como o 2609-C ao lado. Commit `24964a2ffca`.
+    - A entrada do 2069-D saiu da lista de falhas, com mais 152 entradas «sem texto na fonte» de decretos que o acervo já tem (com `--types`, a recolha tira as falhas desse tipo que já não estão em falta). Conferido: os 153 identificadores estão todos no `data/`. Dos «3 só existem no sitemap» ficam 2.
   - `collect dre --ref` dava erro num diploma sem texto nem PDF («sem texto e sem PDF no DRE»), ao contrário de `--missing` e da recolha por datas. **Corrigido a 30/11:** grava o registo só com os metadados, com teste. Numa raiz temporária, o comando real gravou `data/regional/acores/serie-ii/regimentos/2010/regimento-1-2010.md`.
   - **Recolhido a 30/11** no checkout principal, com `leis-portugal collect dre --ref /dr/detalhe/regimento/1-2010-31944875`: `data/regional/acores/serie-ii/regimentos/2010/regimento-1-2010.md` (commit `7cb74990474`). O registo passa no esquema; a validação do acervo inteiro fica para a próxima atualização diária.
 - **3 só existem no sitemap:** o Decreto n.º 2069-D/1916, o Regulamento n.º 470-A/2015 e uma Declaração de Rectificação n.º 7/2022 (`…-180477395`). Não há outra chave com o mesmo número, e não se sabe se os diplomas existem. O acervo tem duas declarações n.º 7/2022, e a chave pode ser de uma delas.
@@ -288,6 +290,18 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
   - Consequência: perde-se a data, e o `--stale` seguinte volta a recolher esses diplomas.
   - Visto ao recolher os 100 da linha 9 «dre» da auditoria. O texto e a data de consolidação eram iguais em todos, por isso a recolha foi reposta sem commit.
 - **Corrigido a 27/11:** com `--url`, a recolha vai buscar o `lastmod` ao sitemap (`entries_for_urls`, com testes). Sem o sitemap, avisa.
+
+## Casos de advogado: o conjunto de confirmação é o casos4 (1/12)
+
+- **O `casos4` existe e é o conjunto de confirmação** das próximas mudanças ao fluxo de caso (`avaliacao/casos/casos4.jsonl`). Tem 24 casos novos, escritos às cegas e revistos, com a distribuição do `casos3`. Não se afina nada com ele. O `casos3` e os anteriores são conjuntos de desenho.
+- **Medição de base, com o fluxo de hoje e sem mudar nada:**
+  - 22 de 24 certas para os 2 juízes (n = 24; intervalo de 95 %: 74 % a 98 %);
+  - 0 erradas;
+  - 87 de 105 essenciais nos 8 primeiros.
+
+  As 2 parciais (`caso4-arr-02` e `caso4-cons-01`) são leis pensadas afastadas por uma norma de âmbito, de exclusão ou transitória, que não chegou ao contexto. É um padrão por corrigir, descrito em `avaliacao/casos/README.md`.
+- **Ressalvas:** n pequeno, tudo escrito e julgado por Opus, sem jurista. Com 22 certas, um ganho mal se vê neste conjunto. Não é número para dizer em público.
+- **Quando o `casos4` servir para confirmar uma mudança,** passa a conjunto de desenho, e a mudança seguinte precisa de um `casos5`.
 
 ## Defeitos de dados vistos nos casos de advogado (26/11)
 
@@ -310,8 +324,43 @@ O pormenor está em `reports/revogacoes-por-ler-no-indice.md`.
   - **reconstrução do índice:** só ela leva a correção do leitor (sessão coordenadora, no Terminal);
   - **medição:** depois da reconstrução, correr `python -m rag.avaliar` com esta mudança incluída. Não foi medida nas 1.298 perguntas; no detalhe da última medição, nenhum primeiro resultado está entre os pedaços que mudam;
   - **publicação no HF:** copiar `revogados-por-prova.jsonl` para a pasta do índice, como a `vigencia-revista.jsonl`;
-  - **sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;
+  - ~~**sessão dos casos:** `avaliacao/casos/artigo.py` deve usar `rag.fontes.revogado`. Com isso, o `caso2-cons-03` passa a dar erro no `verificar`;~~ Feito a 30/11 (`b54345b246f`, `tests/test_artigo_casos.py`): o `artigo.py` usa a regra da pesquisa (notas à data de referência e lista por prova), e o `caso2-cons-03` marca o 9.º-B como revogado (`"revogado": true`), por isso os cinco conjuntos dão 0 erros;
   - **aplicação:** a nova leitura só chega a quem a usa com uma versão nova da aplicação, que é decisão do João.
+
+## OCR das leis do DRE só com PDF: ainda não serve (1/12)
+
+São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitalizado. O código está no main (`collect dre-ocr`), mas nenhum registo foi escrito. O João mandou não correr os 10,5 mil sem ele pedir.
+
+- **Piloto de 30/11 (n = 128, só em 128 dos 150 houve texto):** 24 totalmente certos. A ordem estava trocada em 50, faltava texto a meio em 64, havia erros graves em 79 e 192 números errados. O piloto foi desfeito no checkout principal.
+- **Correções (1/12):** linhas partidas juntas por altura; releitura dos intervalos (linhas curtas perdidas) e das caixas altas; título ao centro com o tipo no início; fim no fecho do diploma («Paços do Governo…», «Publique-se…»), mas não nos subtítulos nem nos anexos; margens das colunas por percentis; mais leituras erradas do cifrão («10.0000», «5.000€», «1.044500»). Afinadas nos 128 do piloto, que passaram a conjunto de desenho.
+- **Amostra nova, cega (n = 70 sorteados, sem nenhum dos vistos antes):**
+  - 63 com texto (90 %): 7 rejeitados, 2 deles sem número oficial;
+  - corte certo em 55 (87 %), ordem trocada em 2 (3 %), falta texto a meio em 19 (30 %);
+  - erros graves em 36 (57 %), 107 números errados em 35 diplomas (27 deles com o cifrão);
+  - **totalmente certos: 13 (21 %)**. As amostras são diferentes e pequenas, por isso a comparação com o piloto é só indicativa.
+- **O que trava:** a ordem e o corte estão resolvidos. Ficam os erros de leitura do Vision: o cifrão lido como 5, 8 ou 0 sem separadores («1008» por «100$»), «50 por cento» lido «SU», números de artigos e datas trocados, e linhas curtas perdidas no fim dos parágrafos. Com 57 % de erros graves, o texto não pode ser citado por um advogado. Também não chega para pesquisar sem o aviso de OCR.
+- **O Vision encrava ao acaso:** a mesma página leu-se uma vez em 4,9 s e outra em 238 s. O `boxes` tem um limite que cresce com o número de páginas (2 min + 30 s por página) e tenta mais uma vez. Na amostra, 2 de 70 precisaram da segunda tentativa.
+- **Outros motores, nos mesmos 63 (1/12):**
+  - **Vision sem a correção de linguagem:** na triagem automática fica igual nos números (33 contra 32 de 71) e pior nas palavras (93,5 % contra 94,9 % no léxico). Fica de fora.
+  - **Tesseract 5.5.5 (por, tessdata_best, 300 dpi):** sozinho rejeita 10 dos 63, quase todos por ler mal o título («Ler n.º 812»). Combinado, com o texto do Tesseract e o do Vision quando o Tesseract não encontra o diploma (53 + 10), foi verificado às cegas por verificadores novos com as mesmas instruções:
+
+    | | Vision | combinado |
+    |---|---|---|
+    | corte certo | 55 | 52 |
+    | ordem trocada | 2 | 4 |
+    | falta texto a meio | 19 | **6** |
+    | erros graves | 36 | 32 |
+    | números errados | 107 | 106 |
+    | totalmente certos | 13 | 15 |
+
+  - **Leitura:** o Tesseract quase não perde linhas, mas os números continuam errados (o cifrão lido como algarismo) e as diferenças de 2 a 4 diplomas cabem no ruído entre verificadores. Ainda não serve. Os veredictos estão em `avaliacao/ocr-dre/amostra-2026-12-01-tesseract.jsonl` e o código da experiência em `scripts/ocr/`. A tolerância do título a restos do OCR («Le! n.º», «Lei n.º 1:767 -») entrou no corte e tirou ao Vision uma portaria a mais no fim (o n.º 16 da amostra).
+- **Modelo de visão (1/12): serve.** Um LLM (Claude Opus, por subagentes) corrigiu os 63 textos do Tesseract + Vision lendo a imagem das páginas, linha a linha, sem modernizar nem adivinhar (`avaliacao/ocr-dre/CORRIGIR.md`). Verificadores cegos novos, com as mesmas instruções:
+  - **63/63 com corte certo, ordem certa, sem texto em falta a meio e erros poucos; 0 números errados** (antes 13 totalmente certos e 107 números errados);
+  - verificação cruzada que não depende destes verificadores: os 71 valores que a 1.ª verificação leu no PDF estão todos no texto corrigido; dos 1.938 números do texto corrigido, só 28 não vêm de nenhum dos OCR, e os que vi à mão na imagem estão certos (036: «1:165.787$69» e o texto todo igual à página; 061: «26 de Novembro de 1925», que os OCR leram «º6» e «20»; 021: os valores somam o total);
+  - ressalvas: n = 63; quem corrige e quem verifica é o mesmo modelo, e pode ler mal a imagem da mesma maneira. Uma verificação por pessoas, ou por outro modelo, numa parte da amostra tiraria essa dúvida;
+  - custo medido: cerca de 1,75 milhões de tokens para os 63 (≈ 28 mil por diploma, com a leitura das imagens), cerca de 10 minutos com 8 agentes em paralelo. Para os 10,5 mil: na ordem de 290 milhões de tokens e um dia e pouco com 8 em paralelo. Um modelo mais barato (Sonnet, Haiku) não foi medido.
+  - os 63 textos corrigidos estão em `avaliacao/ocr-dre/textos-visao/` e os veredictos em `amostra-2026-12-01-visao.jsonl`.
+- **Por decidir (João):** correr a correção por visão nos 10,5 mil, com que modelo, e se antes se mede um modelo mais barato nos mesmos 63. Até lá, os 10,5 mil ficam com a ligação ao PDF.
 
 ## 4. OCR da CNPD: feito (15/11)
 
