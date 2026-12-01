@@ -278,6 +278,21 @@ O workflow «Atualização diária» acabou em falha em 16 das 17 execuções de
 
 - **Lei n.º 24/96 (Lei de Defesa do Consumidor), art. 9.º-B «Entrega dos bens»:** no acervo aparece com o texto inteiro e `revogado: False`. Mas o DL 84/2021, art. 54.º, alínea a), revoga-o, e as notas do próprio artigo dizem isso. Foi encontrado por um dos subagentes que escreveram os casos novos (`caso2-cons-03`). É para a auditoria da camada 1 ver se a revogação por um diploma posterior não chegou ao artigo, e se há mais artigos da mesma lei no mesmo estado.
 
+## OCR das leis do DRE só com PDF: ainda não serve (1/12)
+
+São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitalizado. O código está no main (`collect dre-ocr`), mas nenhum registo foi escrito. O João mandou não correr os 10,5 mil sem ele pedir.
+
+- **Piloto de 30/11 (n = 128, só em 128 dos 150 houve texto):** 24 totalmente certos. A ordem estava trocada em 50, faltava texto a meio em 64, havia erros graves em 79 e 192 números errados. O piloto foi desfeito no checkout principal.
+- **Correções (1/12):** linhas partidas juntas por altura; releitura dos intervalos (linhas curtas perdidas) e das caixas altas; título ao centro com o tipo no início; fim no fecho do diploma («Paços do Governo…», «Publique-se…»), mas não nos subtítulos nem nos anexos; margens das colunas por percentis; mais leituras erradas do cifrão («10.0000», «5.000€», «1.044500»). Afinadas nos 128 do piloto, que passaram a conjunto de desenho.
+- **Amostra nova, cega (n = 70 sorteados, sem nenhum dos vistos antes):**
+  - 63 com texto (90 %): 7 rejeitados, 2 deles sem número oficial;
+  - corte certo em 55 (87 %), ordem trocada em 2 (3 %), falta texto a meio em 19 (30 %);
+  - erros graves em 36 (57 %), 107 números errados em 35 diplomas (27 deles com o cifrão);
+  - **totalmente certos: 13 (21 %)**. As amostras são diferentes e pequenas, por isso a comparação com o piloto é só indicativa.
+- **O que trava:** a ordem e o corte estão resolvidos. Ficam os erros de leitura do Vision: o cifrão lido como 5, 8 ou 0 sem separadores («1008» por «100$»), «50 por cento» lido «SU», números de artigos e datas trocados, e linhas curtas perdidas no fim dos parágrafos. Com 57 % de erros graves, o texto não pode ser citado por um advogado. Também não chega para pesquisar sem o aviso de OCR.
+- **O Vision encrava ao acaso:** a mesma página leu-se uma vez em 4,9 s e outra em 238 s. O `boxes` tem um limite que cresce com o número de páginas (2 min + 30 s por página) e tenta mais uma vez. Na amostra, 2 de 70 precisaram da segunda tentativa.
+- **Próximo, se se quiser continuar:** outro motor de OCR (Tesseract com o modelo de português, ou um modelo de visão) só nas páginas, medido contra estes 63 veredictos (`avaliacao/ocr-dre/`). Sem isso, os 10,5 mil ficam com a ligação ao PDF, como estão.
+
 ## 4. OCR da CNPD: feito (15/11)
 
 36.197 decisões com texto por OCR; ficam 311 sem texto. Validação sem erros e commit no main.

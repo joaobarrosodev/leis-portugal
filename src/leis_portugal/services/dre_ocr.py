@@ -16,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import subprocess
 import tempfile
 import threading
@@ -69,12 +70,23 @@ def candidates(repository: Acervo, *, statuses: set[str] | None = None, workers:
     return sorted(found)
 
 
+def _timeout(pdf: bytes) -> int:
+    """Dois minutos, mais meio por página: uma página leva segundos, mas as dos mapas levam minutos a abrir."""
+    pages = len(re.findall(rb"/Type\s*/Page\b", pdf))
+    return 120 + 30 * max(1, pages)
+
+
 def boxes(pdf: bytes, tool: str) -> str:
-    """As linhas do OCR com as caixas (`pdftext --caixas`)."""
+    """As linhas do OCR com as caixas (`pdftext --caixas`). O Vision encrava às vezes num documento que
+    noutra vez lê em segundos: passado o tempo, tenta-se mais uma vez."""
+    timeout = _timeout(pdf)
     with tempfile.NamedTemporaryFile(suffix=".pdf") as handle:
         handle.write(pdf)
         handle.flush()
-        result = subprocess.run([tool, handle.name, "--caixas"], capture_output=True, timeout=1800, check=False)
+        try:
+            result = subprocess.run([tool, handle.name, "--caixas"], capture_output=True, timeout=timeout, check=False)
+        except subprocess.TimeoutExpired:
+            result = subprocess.run([tool, handle.name, "--caixas"], capture_output=True, timeout=timeout, check=False)
     if result.returncode != 0:
         raise LeisPortugalError(f"pdftext --caixas falhou: {result.stderr.decode('utf-8', 'replace')[:200]}")
     return result.stdout.decode("utf-8", "replace")
