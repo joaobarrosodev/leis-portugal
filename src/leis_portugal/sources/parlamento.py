@@ -425,10 +425,20 @@ class ExtractedText:
 
 # Códigos de campo do Word que o textutil deixa no texto de um .doc: a instrução de uma ligação
 # (`HYPERLINK "url" \h`, seguida do texto que se vê) e o `\* MERGEFORMAT`.
-_LINK_FIELD = re.compile(r'[ \t]*HYPERLINK[ \t]+(?:\\l[ \t]+)?"[^"\n]*"(?:[ \t]+\\[a-z](?:[ \t]+"[^"\n]*")?)*[ \t]?')
+_LINK_FIELD = re.compile(
+    r'[ \t]*HYPERLINK[ \t]+(?:\\l[ \t]+)?(?:"[^"\n]*"|[^\s"]+)(?:[ \t]+\\[a-z](?:[ \t]+"[^"\n]*")?)*[ \t]?'
+)
 _MERGEFORMAT = re.compile(r"[ \t]*\\\*[ \t]*MERGEFORMAT[ \t]*")
 # Campos de numeração automática (o número do artigo, do quadro): o textutil não os calcula.
 NUMBER_FIELD = re.compile(r"\b(?:AUTONUM(?:LGL|OUT)?|LISTNUM|SEQ[ \t]+\S+)\b")
+
+
+_CONTROL = re.compile(r"[\x00-\x08\x0b\x0e-\x1f\u02c7]")
+
+
+def garbled(text: str | None) -> bool:
+    """O textutil às vezes devolve parte do binário do .doc (carateres de controlo, «ˇˇˇˇ»)."""
+    return bool(text) and len(_CONTROL.findall(text)) > max(20, len(text) // 200)
 
 
 def doc_text(content: bytes) -> str | None:
@@ -516,10 +526,12 @@ class ParlamentoClient:
             except FetchError:
                 response = None
             content = response.content if response is not None else b""
-            if content.startswith(WORD_MAGIC) and NUMBER_FIELD.search(doc_text(content) or ""):
-                # Os números dos artigos são campos que o textutil não calcula: a conversão da AR
-                # para PDF já os traz calculados.
-                content = b""
+            if content.startswith(WORD_MAGIC):
+                text = doc_text(content) or ""
+                if NUMBER_FIELD.search(text) or garbled(text):
+                    # Os números dos artigos são campos que o textutil não calcula, ou o textutil
+                    # devolveu lixo: a conversão da AR para PDF traz o texto e os números certos.
+                    content = b""
             if content[:2] == b"PK" or content.startswith(WORD_MAGIC):
                 media_type = DOCX_MEDIA_TYPE if content[:2] == b"PK" else "application/msword"
                 return SourceContent(url=original, content=content, media_type=media_type, sha256=sha256(content))

@@ -293,11 +293,12 @@ def test_doc_text_drops_link_field_instructions(monkeypatch):
         'Contacto:  HYPERLINK "mailto:gab@ar.parlamento.pt" gab@ar.parlamento.pt seguinte\n'
         'a escolha de  HYPERLINK "https://exemplo.pt/x" \\h leite\n'
         'ver  HYPERLINK \\l "_ftn1" [1]\n'
-        "Quadro 1 \\* MERGEFORMAT fim"
+        "Quadro 1 \\* MERGEFORMAT fim\n"
+        "na  HYPERLINK http://freguesia.de freguesia de Samora"
     )
     monkeypatch.setattr(parlamento, "word_text", lambda _content: raw)
     assert parlamento.doc_text(b"x") == (
-        "Contacto: gab@ar.parlamento.pt\nseguinte\na escolha de leite\nver [1]\nQuadro 1 fim"
+        "Contacto: gab@ar.parlamento.pt\nseguinte\na escolha de leite\nver [1]\nQuadro 1 fim\nna freguesia de Samora"
     )
 
 
@@ -333,3 +334,9 @@ def test_relink_replaces_numbered_targets_and_keeps_one_relation(repo_root: Path
     ParlamentoIngestion(Acervo(repo_root), client_factory=FakeClient, refresh=True).ingest(legislatures=["XVI"], types=["Proposta de Lei"])
     metadata = yaml.safe_load(record_path.read_text(encoding="utf-8").split("---\n")[1])
     assert [item["target"] for item in metadata["relationships"]] == ["pt:dre:777:por"]
+
+
+def test_garbled_textutil_output_is_detected():
+    assert parlamento.garbled("texto " * 50 + "\x00\x01" * 40)
+    assert parlamento.garbled("Artigo 1.º " + "ˇ" * 500)
+    assert not parlamento.garbled("Artigo 1.º\tObjeto\n" * 100)

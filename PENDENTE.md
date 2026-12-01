@@ -392,7 +392,12 @@ O pormenor está em `reports/parlamento-e-anacom.md`.
   - As iniciativas vão para `data/parlamento/iniciativas/`. É uma coleção à parte, fora do índice do RAG.
   - Cada iniciativa que deu origem a uma lei liga-se a ela no acervo (`originated`).
   - Ficam de fora os peticionários e os convidados das audições.
-- **AR, recolha completa:** por fazer, no checkout principal, quando a sessão da verificação contra o DRE acabar de escrever no `data/`. O piloto (300 iniciativas da XVI) passou.
+- **AR, recolha completa:** feita a 1/12.
+  - 13.756 iniciativas da XVII à II (2.337 propostas e 10.556 projetos de lei, 87 de revisão constitucional e 776 apreciações parlamentares).
+  - 5.678 com texto. A AR não liga o texto das outras 8.078, de nenhuma até à VII.
+  - 4.559 ligações às leis do acervo, todas conferidas.
+  - Validação com 0 erros.
+  - Lacunas da fonte: a 1.ª sessão da XIV e a I Legislatura. Não estão no acervo, e por isso ficam só com o número, a Lei Orgânica n.º 1/2000 e a n.º 1-B/2009 (para a auditoria do DRE).
 - **AR, por fazer:**
   - **Ligação inversa:** na lei, a iniciativa de origem e a votação.
   - **Diário da Assembleia da República (debates):** tem texto página a página nos dados abertos, desde 2009.

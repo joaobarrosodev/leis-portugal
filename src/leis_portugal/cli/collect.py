@@ -515,7 +515,7 @@ def collect_parlamento(args) -> int:
         listed = {line.strip() for line in args.ids.read_text(encoding="utf-8").splitlines() if line.strip()}
         only = listed if only is None else only | listed
     if only is not None:
-        progress(f"Iniciativas sem texto a tratar de novo: {len(only)}")
+        progress(f"Iniciativas a tratar de novo: {len(only)}")
     service = ParlamentoIngestion(
         repository, refresh=args.refresh, with_text=not args.sem_texto, only=only,
         failures_path=repository.root / "reports" / "parlamento_failures.jsonl",

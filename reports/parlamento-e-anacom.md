@@ -4,7 +4,7 @@ A 1/12/2026 comparou-se o projeto com os repositórios públicos concorrentes. A
 
 ## Resumo
 
-- **Assembleia da República:** a reutilização é livre, com a menção da fonte, e não há `robots.txt`. Fez-se o coletor (`leis-portugal collect parlamento`), com testes, e um piloto de 300 iniciativas da XVI Legislatura. O piloto passou: 300 registos válidos, 0 falhas, texto em todas as 115 que têm ligação ao documento e ligações às leis conferidas uma a uma. A recolha completa está na secção «Recolha completa».
+- **Assembleia da República:** a reutilização é livre, com a menção da fonte, e não há `robots.txt`. Fez-se o coletor (`leis-portugal collect parlamento`), com testes, e um piloto de 300 iniciativas da XVI Legislatura. O piloto passou: 300 registos válidos, 0 falhas, texto em todas as 115 que têm ligação ao documento e ligações às leis conferidas uma a uma. **Recolha completa:** 13.756 iniciativas da XVII à II, das quais 5.678 com texto. As 4.559 ligações às leis do acervo conferem todas, e a validação dá 0 erros. A AR não liga o texto de 59 % das iniciativas, de nenhuma até à VII, e falta a 1.ª sessão da XIV.
 - **ANACOM: parada na fase 1.**
   - O `robots.txt` de www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca.
   - Os avisos legais só autorizam a cópia para fins pessoais e não comerciais, excluem as «utilizações derivadas» e exigem a notificação à ANACOM.
@@ -79,7 +79,7 @@ As votações não são um conjunto à parte: vêm dentro das iniciativas.
 - Comando: `leis-portugal collect parlamento [--legislaturas XVI,XV] [--tipos …|todos] [--limit N] [--refresh] [--sem-texto]`. Por omissão recolhe todas as legislaturas, da mais recente para a mais antiga, e os tipos que mudam a lei: Proposta de Lei, Projeto de Lei, Projeto de Revisão Constitucional e Apreciação Parlamentar.
 - **Onde fica:** `data/parlamento/iniciativas/<legislatura>/<tipo>/<tipo>-<n>-<legislatura>.md` (por exemplo, `…/xvi/propostas-de-lei/proposta-de-lei-12-xvi.md`), com o id `pt:ar:iniciativa:<IniId>`.
 - **Fora do índice:** o `data/parlamento/` é uma coleção à parte, como as decisões da CNPD e do TC. Não entra no índice do RAG sem uma decisão e uma medição.
-- **Testes:** `tests/test_parlamento.py` (12 testes).
+- **Testes:** `tests/test_parlamento.py` (18 testes).
 - Registo no `config/sources.yml` (fonte `parlamento`).
 
 ### Piloto (XVI Legislatura, 300 iniciativas)
@@ -116,7 +116,73 @@ Feito a 1/12/2026 num acervo temporário, fora do repositório: `--root` numa pa
 
 ### Recolha completa
 
-Por fazer: todas as legislaturas, com os quatro tipos que mudam a lei, no checkout principal. Começa quando a outra sessão acabar de escrever no `data/`.
+Feita a 1/12/2026 no checkout principal, no Terminal, das 12:14 às 14:31 (2 h 17 min), com `collect parlamento` e os quatro tipos que mudam a lei, da XVII à II. Depois repetiram-se 416 iniciativas com `--ids` (ver «Correções durante a recolha») e correu o `--religar`.
+
+**Resultado:**
+- 13.756 iniciativas em `data/parlamento/iniciativas/` (219 MB):
+  - 2.337 propostas de lei;
+  - 10.556 projetos de lei;
+  - 87 projetos de revisão constitucional;
+  - 776 apreciações parlamentares.
+- 0 falhas de recolha nas legislaturas que têm dados.
+- As 2 falhas em `reports/parlamento_failures.jsonl` são a I Legislatura, cuja pasta não tem ficheiros JSON. Estão marcadas com `nota` como lacuna da fonte.
+- Validação dos 13.756 registos contra o esquema: 0 erros, sem ids repetidos nem corpos vazios. O registo de fontes também valida.
+
+| Legislatura | Iniciativas | Com texto | Sem ligação ao texto nos dados abertos | Ligações a leis do acervo |
+|---|--:|--:|--:|--:|
+| XVII (2025–) | 984 | 782 | 202 | 142 |
+| XVI | 680 | 433 | 247 | 101 |
+| XV | 1.129 | 809 | 320 | 168 |
+| XIV | 623 | 224 | 399 | 190 |
+| XIII | 1.142 | 379 | 763 | 480 |
+| XII | 1.548 | 875 | 673 | 530 |
+| XI | 794 | 415 | 379 | 171 |
+| X | 1.341 | 706 | 635 | 489 |
+| IX | 792 | 508 | 284 | 305 |
+| VIII | 707 | 547 | 160 | 282 |
+| VII | 1.066 | 0 | 1.066 | 586 |
+| VI | 757 | 0 | 757 | 336 |
+| V | 957 | 0 | 957 | 472 |
+| IV | 501 | 0 | 501 | 137 |
+| III | 188 | 0 | 188 | 76 |
+| II | 547 | 0 | 547 | 94 |
+| **Total** | **13.756** | **5.678** | **8.078** | **4.559** |
+
+**Texto:**
+- Das 13.756 iniciativas, 5.678 (41 %) têm texto:
+  - 1.763 de `.docx`;
+  - 3.824 de `.doc`;
+  - 91 de PDF.
+- Não há nenhuma com ligação ao documento e sem texto.
+- 3 têm uma ou duas páginas do PDF sem texto.
+- As outras 8.078 não têm ligação ao texto nos dados abertos: ficam com a tramitação e uma frase que o diz.
+- Da VII para trás (até 1999) os dados abertos não ligam o texto de nenhuma iniciativa.
+- **Leitura automática:** em 5.678 textos, mediana de 8.294 carateres.
+  - 4.510 têm exposição de motivos, nota justificativa ou preâmbulo.
+  - 9 foram marcados como suspeitos (carateres de controlo ou menos de 60 % de letras). Lidos à mão: 7 eram tabelas de coordenadas e listas de assinaturas, e estavam certos. Os outros 2 eram lixo binário do `textutil` e foram corrigidos (ver abaixo).
+
+**Ligações às leis:**
+- 4.562 ligações iniciativa → diploma publicado. 4.559 ligam ao registo da lei no acervo.
+- As 4.559 foram conferidas uma a uma contra o `official_number` do registo do acervo: 0 discrepâncias.
+- 3 ficam só pelo número (`pt:numero:…`) porque o acervo não tem a lei: a Lei Orgânica n.º 1/2000 (2 iniciativas) e a Lei Orgânica n.º 1-B/2009. É uma falta na recolha do DRE, não da AR.
+
+**Lacunas dos dados abertos da AR (conferidas):**
+- **XIV:** o ficheiro de iniciativas, tanto o JSON como o XML, não tem a 1.ª sessão legislativa. Só traz as sessões 2 e 3 (1.574 iniciativas). Faltam, por exemplo, os projetos de lei 1 a 505 e 55 das 120 propostas de lei.
+- **I Legislatura:** a pasta não tem ficheiros.
+- **Ligação ao texto:** falta em 59 % das iniciativas, e em todas até à VII.
+
+**Correções durante a recolha** (cada uma com teste, no `main`):
+- **Leis até 1999:** o acervo grava-as com o ano de dois algarismos (`leis/1999/lei-165-99.md`). Da VII para trás quase nenhuma ficava ligada (na VII, 2 leis). A procura passou a experimentar os dois anos, e o `--religar` trocou 1.702 dos 1.705 alvos por número pelo registo da lei.
+- **Códigos de campo do Word nos `.doc`:** o `textutil` deixava as instruções das ligações (`HYPERLINK "url"`, também sem aspas) e o `\* MERGEFORMAT`. Tiram-se, e fica o texto que se vê. Foram 378 registos.
+- **Números dos artigos em campos do Word** (`Artigo AUTONUMLGL º`): o `textutil` não os calcula. Nesses `.doc` usa-se a conversão da AR para PDF, que os traz. Foram 23 registos.
+- **Lixo binário do `textutil`:** em 2 `.doc` (o Projeto de Lei n.º 380/VIII e o 113/X, que tinha 8,6 MB de «ˇˇˇˇ») passou a usar-se o PDF.
+- **Descargas cortadas a meio** (`IncompleteRead`) em `.docx` grandes: 13 iniciativas da XVII, que se repetiram.
+- As opções `--refazer-sem-texto`, `--ids` e `--religar` ficam para as próximas recolhas.
+
+**Ressalvas:**
+- A qualidade do texto foi lida à mão só em algumas iniciativas da XVI (piloto), da XII e da IX. Os números acima são critérios automáticos.
+- Não se comparou o texto das iniciativas com o DAR.
+- O `.doc` só se lê bem no macOS (`textutil`). Numa recolha no Linux, os `.doc` ficam com o PDF da AR, com o cabeçalho e o número da página tirados.
 
 ## ANACOM
 
