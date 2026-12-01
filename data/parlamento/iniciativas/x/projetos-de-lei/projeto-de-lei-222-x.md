@@ -1,0 +1,292 @@
+---
+schema_version: '1.0'
+id: pt:ar:iniciativa:21194
+title: Projeto de Lei n.º 222/X
+short_title: null
+summary: Altera a Lei Eleitoral para os Órgãos das Autarquias Locais, introduzindo o requisito da paridade.
+jurisdiction: portugal
+territory: null
+document_type: projeto-de-lei-ar
+document_type_label: Projeto de Lei (Assembleia da República)
+issuing_authority:
+- Assembleia da República
+proposing_entity: BE
+official_number: 222/X
+official_date: '2006-03-07'
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Legislatura: X'
+- 'Sessão legislativa: 1'
+- 'Deu origem a: Lei Orgânica n.º 3/2006'
+- Texto extraído do documento Word (.doc) que a AR publica.
+- 'Dados abertos: ficheiro IniciativasX_json.txt (página «Iniciativas» dos dados abertos da AR)'
+language: por
+version:
+  kind: original
+  label: Texto da iniciativa publicado nos dados abertos da Assembleia da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:ar:iniciativa:21194
+source:
+  id: parlamento
+  name: Assembleia da República
+  official_url: http://app.parlamento.pt/webutils/docs/doc.doc?path=6148523063484d364c793968636d356c6443397a6158526c637939595447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b304e574d314f57466c4c544a6c593251744e47593159533034597a5a6c4c5455304e54566b4e544131596a686b5a53356b62324d3d&fich=945c59ae-2ecd-4f5a-8c6e-5455d505b8de.doc&Inline=true
+  metadata_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  content_url: http://app.parlamento.pt/webutils/docs/doc.doc?path=6148523063484d364c793968636d356c6443397a6158526c637939595447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b304e574d314f57466c4c544a6c593251744e47593159533034597a5a6c4c5455304e54566b4e544131596a686b5a53356b62324d3d&fich=945c59ae-2ecd-4f5a-8c6e-5455d505b8de.doc&Inline=true
+  consolidated_url: null
+  retrieved_at: '2026-12-01T13:57:58Z'
+  retrieval_method: Dados abertos da Assembleia da República (ficheiros JSON de Iniciativas e de Diplomas Aprovados por legislatura)
+    e o texto de cada iniciativa pela ligação que os dados indicam; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 86f2cf81841cde6dc8709ec3108b6b9252b52933fb4ffb05b2ee79a0f34da534
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal Assembleia da República
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect parlamento
+  generated_at: '2026-12-01T13:57:58Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Assembleia da República (www.parlamento.pt), dados abertos
+  reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+  notes: Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos,
+    devendo apenas ser mencionada a fonte (Assembleia da República)». O texto da iniciativa é o que a AR publica; a versão
+    oficial é a do Diário da Assembleia da República.
+subjects: []
+relationships:
+- type: originated
+  target: pt:dre:540469:por
+  label: 'Deu origem a: Lei Orgânica n.º 3/2006'
+  source: null
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: null
+validation:
+  status: validated
+  checked_at: '2026-12-01T13:57:58Z'
+  warnings: []
+  errors: []
+---
+
+# Projeto de Lei n.º 222/X
+
+Altera a Lei Eleitoral para os Órgãos das Autarquias Locais, introduzindo o requisito da paridade.
+
+## Autoria
+
+- Grupos parlamentares: BE
+- Deputados: Helena Pinto (BE), Luís Fazenda (BE), Mariana Aiveca (BE), Francisco Louçã (BE), Ana Drago (BE)
+
+## Diploma publicado
+
+- Lei Orgânica n.º 3/2006 — [DR I série n.º 160, 2006-08-21, p. 5896-5897](http://data.dre.pt/eli/diario/1/160/2006/0/pt/html)
+
+## Tramitação
+
+- 2006-03-07 — Entrada
+- 2006-03-10 — Admissão
+- 2006-03-10 — Anúncio
+- 2006-03-10 — Baixa comissão distribuição inicial generalidade
+  - Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (pré RAR) (competente)
+    - Relator: Odete Santos (PCP)
+    - Parecer: [DAR II série A n.º 98, 2006-03-30, p. 10-17](https://debates.parlamento.pt/catalogo/r3/dar/s2a/10/01/098/2006-03-30/10?pgs=10-17&org=PLC)
+    - Votação: Conclusões e Parecer votados alínea a alínea. Aprovado
+- 2006-03-11 — Publicação
+  - Publicação: [DAR II série A n.º 93, 2006-03-11, p. 20-22](https://debates.parlamento.pt/catalogo/r3/dar/s2a/10/01/093/2006-03-11/20?pgs=20-22&org=PLC)
+- 2006-03-30 — Discussão generalidade
+  - Publicação: [DAR I série n.º 106, 2006-03-31, p. 4911-4931](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4911?pgs=4911-4931&org=PLC)
+  - Intervenção: Maria de Belém Roseira (PS) — [DAR I série n.º 106, 2006-03-31, p. 4911-4918](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4911?pgs=4911-4918&org=PLC)
+  - Intervenção: Teresa Vasconcelos Caeiro (CDS-PP) — [DAR I série n.º 106, 2006-03-31, p. 4914-4915](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4914?pgs=4914-4915&org=PLC)
+  - Intervenção: Nuno Teixeira de Melo (CDS-PP) — [DAR I série n.º 106, 2006-03-31, p. 1916-4917](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/1916?pgs=1916-4917&org=PLC)
+  - Intervenção: Helena Pinto (BE) — [DAR I série n.º 106, 2006-03-31, p. 4923-4925](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4923?pgs=4923-4925&org=PLC)
+  - Intervenção: Zita Seabra (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4919-4923](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4919?pgs=4919-4923&org=PLC)
+  - Intervenção: Heloísa Apolónia (PEV) — [DAR I série n.º 106, 2006-03-31, p. 4923-4925](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4923?pgs=4923-4925&org=PLC)
+  - Intervenção: Odete Santos (PCP) — [DAR I série n.º 106, 2006-03-31, p. 4925-4927](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4925?pgs=4925-4927&org=PLC)
+  - Intervenção: Marcos Perestrello (PS) — [DAR I série n.º 106, 2006-03-31, p. 4927-4929](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4927?pgs=4927-4929&org=PLC)
+  - Intervenção: Francisco Louçã (BE) — [DAR I série n.º 106, 2006-03-31, p. 4929-4930](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4929?pgs=4929-4930&org=PLC)
+  - Intervenção: Vitalino Canas (PS) — [DAR I série n.º 106, 2006-03-31, p. 4930-4930](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4930?pgs=4930&org=PLC)
+- 2006-03-30 — Votação na generalidade
+  - Publicação: [DAR I série n.º 106, 2006-03-31, p. 4941-4941](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4941?pgs=4941&org=PLC)
+  - Votação: Votação conjunta Pjl n.º 221/X (BE), Pjl n.º 222/X (BE) e Pjl n.º 223/X (BE). Aprovado. A Favor: PS, BE; Contra:PSD, PEV, PCP, CDS-PP
+  - Intervenção: Ana Manso (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Maria Ofélia Moleiro (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Helena Lopes da Costa (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Rosário Águas (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Maria Irene Silva (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Feliciano Barreiras Duarte (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Adão Silva (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Melchior Moreira (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Carlos Andrade Miranda (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4942-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4942?pgs=4942-4945&org=PLC)
+  - Intervenção: Fernando Santos Pereira (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4945-4945](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4945?pgs=4945&org=PLC)
+  - Intervenção: José Manuel Ribeiro (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4945-4946](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4945?pgs=4945-4946&org=PLC)
+  - Intervenção: José Manuel Ribeiro (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4946-4947](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4946?pgs=4946-4947&org=PLC)
+  - Intervenção: Paulo Castro Rangel (PSD) — [DAR I série n.º 106, 2006-03-31, p. 4947-4948](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/106/2006-03-31/4947?pgs=4947-4948&org=PLC)
+- 2006-03-30 — Baixa comissão especialidade
+  - Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (pré RAR)
+    - Parecer: [DAR II série A n.º 104, 2006-04-22, p. 18-19](https://debates.parlamento.pt/catalogo/r3/dar/s2a/10/01/104/2006-04-22/18?pgs=18-19&org=PLC)
+    - Votação: Texto de Substituição artigo a artigo. Aprovado
+- 2006-04-20 — Votação na especialidade
+  - Publicação: [DAR I série n.º 114, 2006-04-21, p. 5268-5268](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5268?pgs=5268&org=PLC)
+  - Votação: Texto de Substituição apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias.. Aprovado. A Favor: PS, BE; Contra:PSD, PEV, PCP, CDS-PP
+  - Intervenção: Alberto Martins (PS) — [DAR I série n.º 114, 2006-04-21, p. 5268-5273, 5275-5275](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5268?pgs=5268-5273,5275&org=PLC)
+  - Intervenção: Pedro Mota Soares (CDS-PP) — [DAR I série n.º 114, 2006-04-21, p. 5269-5269](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5269?pgs=5269&org=PLC)
+  - Intervenção: Luís Marques Guedes (PSD) — [DAR I série n.º 114, 2006-04-21, p. 5269-5270, 5272-5273, 5275-5275](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5269?pgs=5269-5270,5272-5273,5275&org=PLC)
+  - Intervenção: Bernardino Soares (PCP) — [DAR I série n.º 114, 2006-04-21, p. 5270-5270, 5273-5273, 5276-5276](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5270?pgs=5270,5273,5276&org=PLC)
+  - Intervenção: Luís Fazenda (BE) — [DAR I série n.º 114, 2006-04-21, p. 5271-5271, 5276-5276](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5271?pgs=5271,5276&org=PLC)
+  - Intervenção: Nuno Teixeira de Melo (CDS-PP) — [DAR I série n.º 114, 2006-04-21, p. 5271-5271, 5274-5276](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5271?pgs=5271,5274-5276&org=PLC)
+  - Intervenção: José Lello (PS) — [DAR I série n.º 114, 2006-04-21, p. 5272-5272](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5272?pgs=5272&org=PLC)
+  - Intervenção: Guilherme Silva (PSD) — [DAR I série n.º 114, 2006-04-21, p. 5273-5273](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5273?pgs=5273&org=PLC)
+  - Intervenção: Osvaldo de Castro (PS) — [DAR I série n.º 114, 2006-04-21, p. 5273-5274](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5273?pgs=5273-5274&org=PLC)
+- 2006-04-20 — Votação final global
+  - Publicação: [DAR I série n.º 114, 2006-04-21, p. 5268-5268, 5291-5291](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5268?pgs=5268,5291&org=PLC)
+  - Votação: Texto de Substituição apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias. Votos Favor: 122; Contra: 96. Aprovado. A Favor: PS, BE; Contra:PSD, PEV, PCP, CDS-PP
+  - Intervenção: Maria de Belém Roseira (PS) — [DAR I série n.º 114, 2006-04-21, p. 5291-5292, 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5291?pgs=5291-5292,5296&org=PLC)
+  - Intervenção: Helena Pinto (BE) — [DAR I série n.º 114, 2006-04-21, p. 5292-5292](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5292?pgs=5292&org=PLC)
+  - Intervenção: Nuno Teixeira de Melo (CDS-PP) — [DAR I série n.º 114, 2006-04-21, p. 5292-5293](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5292?pgs=5292-5293&org=PLC)
+  - Intervenção: Alberto Martins (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Maria Antónia de Almeida Santos (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Paula Nobre de Deus (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Ana Catarina Mendonça Mendes (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Vitalino Canas (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Marcos Perestrello (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Ricardo Rodrigues (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Osvaldo de Castro (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Sónia Fertuzinhos (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Jorge Coelho (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Manuel Alegre (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: José Vera Jardim (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Hortense Martins (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: António José Seguro (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: José Junqueiro (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Leonor Coutinho (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: João Cravinho (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Manuela de Melo (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Helena Terra (PS) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Bernardino Soares (PCP) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Luís Carloto Marques (PSD) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+  - Intervenção: Pedro Quartin Graça (PSD) — [DAR I série n.º 114, 2006-04-21, p. 5296-5296](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/114/2006-04-21/5296?pgs=5296&org=PLC)
+- 2006-04-20 — Decreto (Publicação)
+- 2006-05-02 — Envio à Comissão para fixação da Redação final
+  - Observação: *
+  - Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (pré RAR)
+    - Votação: Aprovado
+- 2006-05-10 — Devolução do texto final pela comissão
+- 2006-05-15 — Envio para promulgação
+- 2006-06-02 — Veto (Leitura)
+  - Publicação: [DAR I série n.º 132, 2006-06-08, p. 6057-6063](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/132/2006-06-08/6057?pgs=6057-6063&org=PLC)
+  - Observação: Veto do PR: alinea b) do art.º 134.º e n.º 1 do art.º 136.º da CRP
+- 2006-06-14 — Veto (Publicação)
+  - Publicação: [DAR II série A n.º 120, 2006-06-14, p. 2-3](https://debates.parlamento.pt/catalogo/r3/dar/s2a/10/01/120/2006-06-14/2?pgs=2-3&org=PLC)
+- 2006-07-05 — Discussão generalidade decreto
+  - Publicação: [DAR I série n.º 143, 2006-07-06, p. 6509-6523](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/143/2006-07-06/6509?pgs=6509-6523&org=PLC)
+  - Observação: Reapreciação do Decreto n.º 52/X
+- 2006-07-05 — Discussão especialidade decreto em Plenário
+  - Publicação: [DAR I série n.º 143, 2006-07-06, p. 6509-6523](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/143/2006-07-06/6509?pgs=6509-6523&org=PLC)
+  - Observação: Reapreciação do Decreto n.º 52/X
+- 2006-07-05 — Votação especialidade decreto
+  - Publicação: [DAR I série n.º 143, 2006-07-06, p. 6523-6525](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/143/2006-07-06/6523?pgs=6523-6525&org=PLC)
+  - Observação: Segunda Deliberação do Decreto n.º 52/X
+  - Votação: Proposta de alteração do n.º 4 do artigo 2.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+  - Votação: Proposta de alteração do artigo 3.º, apresentada pelo BE. Rejeitado. A Favor: BE; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:PS
+  - Votação: Proposta de alteração do artigo 3.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+  - Votação: Proposta de aditamento de um artigo 4.º, apresentada pelo BE. Rejeitado. A Favor: BE; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:PS
+  - Votação: Proposta de aditamento de um artigo 4.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+  - Votação: Proposta de aditamento de um artigo 5.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+  - Votação: Proposta de aditamento de um artigo 6.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+  - Votação: Proposta de aditamento de um artigo 7.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+  - Votação: Proposta de aditamento de um artigo 8.º, apresentada pelo PS. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+- 2006-07-05 — Votação final global decreto
+  - Publicação: [DAR I série n.º 143, 2006-07-06, p. 6525-6526](https://debates.parlamento.pt/catalogo/r3/dar/01/10/01/143/2006-07-06/6525?pgs=6525-6526&org=PLC)
+  - Observação: Segunda Deliberação do Decreto n.º 52/X
+  - Votação: Votos a Favor: 119; Contra: 89; Abstenção: 8. Aprovado. A Favor: PS; Contra:PSD, PEV, PCP, CDS-PP; Abstenção:BE
+- 2006-07-05 — Decreto (2ª versão) (Publicação)
+- 2006-07-10 — Envio à Comissão para fixação da Redação final
+  - Observação: *
+- 2006-07-11 — Devolução do texto final pela comissão
+- 2006-07-17 — Envio para promulgação (2ª versão)
+- 2006-08-05 — Promulgação (2ª versão)
+- 2006-08-08 — Referenda (2ª versão)
+- 2006-08-09 — Envio INCM (2ª versão)
+- 2006-08-21 — Lei (Publicação DR)
+- 2006-10-04 — Retificação (Publicação DR)
+  - Publicação: [DR I série n.º 192, 2006-10-04](http://data.dre.pt/eli/diario/1/192/2006/0/pt/html)
+
+## Texto da iniciativa
+
+Grupo Parlamentar
+
+Projecto de lei n.º222/X
+
+Altera a Lei Eleitoral para os Órgãos das Autarquias Locais, introduzindo o requisito da paridade
+
+Exposição de Motivos:
+
+A luta pelos direitos das mulheres e pela igualdade é uma luta de séculos e tem sido um exemplo na conquista de direitos sociais e na eliminação de uma forma de discriminação com consequências muitas vezes dramáticas para a Humanidade. As discriminações que atingem as mulheres, pelo facto de serem mulheres, levam a formas de violência extrema e à sua exclusão da vida social e política. Não podemos ignorar, que no Mundo, existem mulheres que ainda não têm direito ao voto e que nem sequer podem mostrar a cara em público. Mulheres que são apedrejadas, violadas e sofrem a mutilação genital feminina, em nome de costumes e tradições que são verdadeiros atentados aos Direitos Humanos.
+A luta pelo Direito ao Voto para as mulheres foi uma questão central da luta feminista e uma contribuição decisiva para os direitos civis e políticos. Foi o primeiro passo de uma luta que ainda hoje não está terminada pela participação equilibrada de mulheres e homens em todos os aspectos da vida pública e privada.
+As mulheres já votam, é preciso garantir as condições para que elas possam ser eleitas e assumam os seus lugares na representação e decisão política.
+Só assim poderemos afirmar que a democracia fica completa e que o sexo deixa de constituir motivo de exclusão.
+Nas últimas décadas os Direitos das Mulheres tem conseguido ganhar visibilidade e mesmo alguma centralidade nas agendas políticas. Muitas são as Conferências Internacionais e os documentos subscritos por diversos Governos que reconhecem a necessidade da luta contra a discriminação de que as mulheres são vítimas, assim como apontam diversas medidas que visam eliminar essa mesma discriminação, propondo mesmo aquilo a que se convencionou chamar de medidas de discriminação positiva.
+Estas medidas partem do princípio de que para corrigir discriminações de séculos e enraizadas nas sociedades e nas culturas, são necessárias atitudes concretas que forcem as alterações. Não podemos esperar pacientemente que as alterações se processem por si próprias. Sabemos que muitas delas são inevitáveis, mas o caminho tem que ser o de actuar no sentido da transformação.
+A questão da participação das mulheres nos centros e órgãos de decisão política tem vindo a ganhar considerável relevância, não só por via de recomendações de diversas organizações internacionais como também pelo seu crescente peso no debate político. Hoje em dia reconhece-se um gravíssimo défice de representação democrática, que tem consistido na exclusão das mulheres da vida política.
+O exemplo das autarquias locais e nomeadamente das presidências de Câmara é bem exemplificativo: Em 1993 em 305 municípios apenas 5 eram presididos por mulheres; Em 1997 este número aumentou para 12 no mesmo número de municípios; em 2001 para 308 municípios foram eleitas Presidentes de Câmara 16 mulheres e em 2005 esse número apenas aumentou para 19.
+Por outro lado, algumas das principais recomendações internacionais têm sublinhado a necessidade de medidas concretas para garantir a paridade entre os géneros. A Plataforma de Acção adoptada na 4.ª Conferência Mundial das Nações Unidas sobre os Direitos das Mulheres, em Pequim, em 1995, sugere que os governos fixem objectivos específicos para aumentar o número de mulheres em postos governamentais e que aperfeiçoem os sistemas eleitorais de forma a garantir uma maior presença de mulheres nos órgãos políticos eleitos.
+Em 1995 o Conselho da Europa publica a Recomendação n.º 1269, que refere «a exigência democrática de partilha efectiva pelos homens e pelas mulheres das responsabilidades em todos os sectores da vida em sociedade, incluindo nos cargos de decisão política».
+No mesmo sentido, a Recomendação n.º 96/694, do Conselho de Ministros da União Europeia, apela aos governos para promoverem uma estratégia integrada e conjunta no sentido de uma participação equilibrada entre mulheres e homens nos processos de tomada de decisão.
+A Declaração sobre a Igualdade entre Mulheres e Homens como Critério Fundamental de Democracia, aprovada em Conferência Interministerial Europeia, em Novembro de 1997, coloca como prioridade a realização de campanhas de sensibilização da opinião pública e a tomada de medidas que garantam uma participação equilibrada de géneros nos partidos, sindicatos, nomeações políticas e em todos os órgãos de decisão.
+É também ao nível do Conselho da Europa que é criado, em Março de 1997, um Grupo de Especialistas sobre a Igualdade e a Democracia, presidido pela Engenheira Maria de Lourdes Pintasilgo. Foi elaborado um relatório com orientações para uma estratégia de integração das mulheres na vida política numa base de igualdade com os homens, no qual se insiste no desenvolvimento de políticas no domínio da educação e formação para uma cidadania activa, na promoção do emprego e independência das mulheres, na conciliação entre vida profissional e familiar, na adopção de dispositivos legais que garantam a participação de 40% de pessoas de cada sexo em organismos de nomeação, assembleias eleitas, estruturas de partidos políticos, sindicatos, bem como a viabilidade de escolha do sistema eleitoral de acordo com o que é mais favorável às mulheres, mencionando expressamente o sistema de representação proporcional e a adopção do sistema de quotas pelos partidos.
+A partir da segunda metade dos anos 90 passou a ser defendido, a nível do Conselho da Europa, o conceito de democracia paritária, que tem vindo a ganhar espaço em muitos países. A paridade baseia-se na ideia de que a humanidade é sexuada e deve ser por isso reconhecida a sua dualidade: é constituída por homens e mulheres que devem partilhar as diversas esferas da vida, do privado ao político. Considerou-se ainda que o «limiar» da paridade se situa entre os 30 e 40%, limiar este a partir do qual é possível uma representação de toda a humanidade, porque nos órgãos eleitos se consegue fazer sentir essa dualidade.
+Em Portugal a revisão constitucional de 1997 veio a assumir a necessidade de criação de mecanismos de promoção da igualdade na participação política: «a participação directa e activa de homens e mulheres na vida política constitui condição e instrumento fundamental de consolidação do sistema democrático, devendo a lei promover a igualdade no exercício dos direitos cívicos e políticos e a não discriminação em função do sexo no acesso a cargos políticos» (artigo 109.º da CRP).
+Esta alteração constitucional vem no sentido de reafirmar a Igualdade como direito público subjectivo – igualdade no conteúdo da Lei e igualdade na aplicação da Lei.
+O presente projecto de lei pretende aplicar e desenvolver esta norma constitucional à luz da experiência da promoção da participação das mulheres na vida pública, retomando iniciativas já apresentadas pelo Bloco de Esquerda em anteriores legislaturas.
+
+Factores para a promoção da paridade:
+
+Analisando nos diversos países europeus a participação das mulheres nos órgãos de decisão política, conclui-se que as situações de mais elevada participação política resultam da combinação de três factores:
+- Sistemas eleitorais proporcionais (exemplos: na Holanda a proporção de mulheres no Parlamento é de 36,7 % e na Dinamarca é de 36,9%);
+- Disposições normativas para garantir uma determinada percentagem de cada um dos sexos nos órgãos eleitos e nas nomeações políticas (regimes adoptados internamente pelos partidos nas listas de candidatura e disposições legais de ponderação por sexo para nomeações políticas);
+- Condições sociais e culturais no âmbito da família e no trabalho que criem condições de igualdade de oportunidades e potenciadoras da participação feminina.
+- Existência de limitação de mandatos.
+Segundo o estudo realizado pelos sociólogos José Manuel Leite Viegas e Sérgio Faria – Viegas, José m. Leite e Faria, Sérgio, As Mulheres na Política, Lisboa, Imprensa Nacional, 1999, p.25 -, os resultados das diferentes medidas de intervenção são condicionados por duas grandes dimensões de enquadramento político e social: «o tipo de sistema eleitoral de cada país e o modelo de Estado Providência (...). No referente ao primeiro ponto, os estudos efectuados apontam claramente os sistemas eleitorais de representação proporcional como sendo os mais favoráveis para a eleição de elementos femininos, em detrimento dos sistemas maioritários».
+A alteração desta situação remete para factores culturais e sociais profundos e não pode decorrer simplesmente de uma alteração legislativa isolada. Remete para uma alteração do próprio funcionamento dos partidos, como uma das partes do sistema político. Por isso, esta legislação deve ser combinada com medidas complementares posteriores, como o desenvolvimento de campanhas de sensibilização, e com iniciativas próprias dos partidos, promovendo regras de paridade nos seus órgãos directivos eleitos. No que diz respeito às campanhas de sensibilização pela igualdade de género, estas deverão promover:
+a) Uma maior participação das mulheres na actividade política;
+b) Uma maior partilha das responsabilidades familiares entre mulheres e homens;
+c) Uma maior coordenação, por iniciativas voluntárias ou por via de regulamentação, dos agentes económicos e sociais, privados e públicos, para que sejam discutidas novas condições em termos de regras contratuais de emprego, de sistema de transportes urbanos e de acessibilidades, de acesso a facilidades e sistemas de economias de proximidade, que permitam diminuir a sobrecarga dos horários de trabalho e de deslocações obrigatórias, em benefício do tempo disponível para a informação, para a formação própria e para o envolvimento das mulheres na vida cívica e política.
+Assim, a presente iniciativa do Bloco de Esquerda visa a introdução do critério da paridade como condição para aceitação das listas para os Órgãos das Autarquias Locais. Para esse efeito, entende-se por paridade a representação mínima de 33,3% de cada um dos sexos nas listas de candidatura, assim como a ordenação da lista, que deve obedecer ao seguinte critério: em cada 3 candidatos um terá que ser de sexo diferente.
+
+Assim, nos termos constitucionais e regimentais aplicáveis, as Deputadas e os Deputados do Bloco de Esquerda apresentam o seguinte projecto de lei:
+
+Artigo Único
+Altera a Lei Eleitoral dos Órgãos das Autarquias Locais
+
+Os artigos 12.º e 25º da Lei Orgânica n.º 1/2001, de 14 de Agosto, alterada pela Declaração de Rectificação n.º 20-A/2001, de 12 de Outubro, pela Lei Orgânica n.º 5-A/2001, de 26 de Novembro, pelo Acórdão do Tribunal Constitucional n.º 243/2002, e pela Lei Orgânica 3/2005 de 29 de Agosto, passam a ter seguinte redacção:
+
+“Artigo 12.º
+(…)
+
+1 — (...)
+2 — (...)
+3 — As listas terão obrigatoriamente uma representação mínima de 33,3% de cada um dos sexos.
+4 — Os candidatos de cada lista consideram-se ordenados segundo a sequência da respectiva declaração de candidatura, a qual, para cumprimento do disposto no número anterior, não poderá incluir mais de dois candidatos do mesmo sexo de forma consecutiva.
+
+Artigo 25º
+(…)
+
+1 – (…).
+2- Nos cinco dias subsequentes o juiz verifica a regularidade do processo, nomeadamente quanto ao cumprimento do disposto no artigo 12º, a autenticidade dos documentos que o integram e a elegibilidade dos candidatos.
+3 – (…).”
+
+Assembleia da República, 7 de Março de 2006
+As Deputadas e os Deputados do Bloco de Esquerda
