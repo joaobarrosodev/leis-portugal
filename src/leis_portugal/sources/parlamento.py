@@ -81,6 +81,8 @@ DIPLOMA_TYPES = {
     "Resolução": ("resolucoes-assembleia-republica", "resolucao-assembleia-republica"),
 }
 
+DIPLOMA_DIRECTORIES = {slug: directory for directory, slug in DIPLOMA_TYPES.values()}
+
 ROMAN = re.compile(r"^(?:X{0,3})(?:IX|IV|V?I{0,3})$")
 
 
@@ -766,16 +768,40 @@ def to_document(
     return SourceDocument(record=record, body=body, content=text_content, warnings=warnings)
 
 
+def acervo_law_path(data_root, slug: str, number: str, year: str):
+    """O caminho no acervo do diploma `slug` n.º `number`/`year` (`data/portugal/leis/2009/lei-68-2009.md`).
+
+    Até 1999 o DR escrevia o ano com dois algarismos, e o acervo também (`leis/1999/lei-165-99.md`)."""
+    directory_name = DIPLOMA_DIRECTORIES.get(slug)
+    if not directory_name or not number or not year:
+        return None
+    directory = data_root / "portugal" / directory_name / year
+    if not directory.exists():
+        return None
+    years = [year] + ([year[2:]] if len(year) == 4 and year < "2000" else [])
+    for written in years:
+        stem = slugify(f"{slug} {number}/{written}")
+        exact = directory / f"{stem}.md"
+        if exact.exists():
+            return exact
+        candidates = sorted(directory.glob(f"{stem}-*.md"))
+        if len(candidates) == 1:
+            return candidates[0]
+    return None
+
+
 def acervo_diploma_path(data_root, diploma: Diploma):
-    """O caminho no acervo da lei publicada no DR (`data/portugal/leis/2009/lei-68-2009.md`), se existir."""
+    """O caminho no acervo da lei publicada no DR a que um diploma aprovado corresponde, se existir."""
     known = DIPLOMA_TYPES.get(diploma.kind)
     if not known or not diploma.number or not diploma.year:
         return None
-    directory = data_root / "portugal" / known[0] / diploma.year
-    stem = slugify(f"{known[1]} {diploma.number}/{diploma.year}")
-    exact = directory / f"{stem}.md"
-    if exact.exists():
-        return exact
-    candidates = sorted(directory.glob(f"{stem}-*.md")) if directory.exists() else []
-    return candidates[0] if len(candidates) == 1 else None
+    return acervo_law_path(data_root, known[1], diploma.number, diploma.year)
 
+
+_NUMBERED_TARGET = re.compile(r"^pt:numero:(?P<slug>[a-z0-9-]+):(?P<number>[^/]+)/(?P<year>[0-9]{4})$")
+
+
+def numbered_target_path(data_root, target: str):
+    """O caminho no acervo de um alvo `pt:numero:lei:165/1999`, se existir."""
+    match = _NUMBERED_TARGET.match(target)
+    return acervo_law_path(data_root, match["slug"], match["number"], match["year"]) if match else None

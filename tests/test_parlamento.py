@@ -305,3 +305,31 @@ def test_numbering_fields_are_detected():
     assert parlamento.NUMBER_FIELD.search("Artigo  AUTONUMLGL  \\* Arabic º")
     assert parlamento.NUMBER_FIELD.search("Quadro SEQ Quadro \\* ARABIC")
     assert not parlamento.NUMBER_FIELD.search("Artigo 1.º — consequência")
+
+
+def test_laws_before_2000_have_two_digit_years_in_the_acervo(tmp_path: Path):
+    path = tmp_path / "portugal" / "leis" / "1999" / "lei-165-99.md"
+    path.parent.mkdir(parents=True)
+    path.write_text("x", encoding="utf-8")
+    diploma = parlamento.Diploma(id="1", kind="Lei", number="165", year="1999", title=None)
+    assert parlamento.acervo_diploma_path(tmp_path, diploma) == path
+    assert parlamento.numbered_target_path(tmp_path, "pt:numero:lei:165/1999") == path
+
+
+def test_relink_replaces_numbered_targets_and_keeps_one_relation(repo_root: Path):
+    acervo = Acervo(repo_root)
+    ParlamentoIngestion(acervo, client_factory=FakeClient).ingest(legislatures=["XVI"], types=["Proposta de Lei"])
+    record_path = repo_root / "data/parlamento/iniciativas/xvi/propostas-de-lei/proposta-de-lei-12-xvi.md"
+    assert yaml.safe_load(record_path.read_text(encoding="utf-8").split("---\n")[1])["relationships"][0]["target"] == "pt:numero:lei:15/2024"
+
+    law = repo_root / "data" / "portugal" / "leis" / "2024" / "lei-15-2024.md"
+    law.parent.mkdir(parents=True)
+    law.write_text(render_markdown(record_dict("pt:dre:777:por", document_type="lei", official_number="15/2024"), "Texto"), encoding="utf-8")
+    assert ParlamentoIngestion(Acervo(repo_root), client_factory=FakeClient).relink() == (1, 1)
+    metadata = yaml.safe_load(record_path.read_text(encoding="utf-8").split("---\n")[1])
+    assert [item["target"] for item in metadata["relationships"]] == ["pt:dre:777:por"]
+
+    # Recolhida de novo, a iniciativa fica com uma só ligação (a antiga não se junta à nova).
+    ParlamentoIngestion(Acervo(repo_root), client_factory=FakeClient, refresh=True).ingest(legislatures=["XVI"], types=["Proposta de Lei"])
+    metadata = yaml.safe_load(record_path.read_text(encoding="utf-8").split("---\n")[1])
+    assert [item["target"] for item in metadata["relationships"]] == ["pt:dre:777:por"]

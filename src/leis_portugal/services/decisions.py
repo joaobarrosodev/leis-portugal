@@ -272,6 +272,10 @@ class TcIngestion(_Ingestion):
         return summary
 
 
+# As ligações às leis (`originated`) recalculam-se em cada recolha: as antigas não se juntam às novas.
+PARLIAMENT_POLICY = SavePolicy(respect_precedence=False, keep_relationship=lambda relation: relation.type != "originated")
+
+
 class ParlamentoIngestion(_Ingestion):
     """Iniciativas dos dados abertos da AR, legislatura a legislatura, com o texto de cada uma.
 
@@ -285,6 +289,33 @@ class ParlamentoIngestion(_Ingestion):
         super().__init__(acervo, **kwargs)
         self.client = client_factory()
         self.with_text = with_text
+
+    def _save(self, document) -> WriteResult:
+        record = document.record
+        return self.acervo.save(record, document.body, target=self.acervo.resolve_target(record), policy=PARLIAMENT_POLICY)
+
+    def relink(self, *, progress: Progress = silent) -> tuple[int, int]:
+        """Sem rede: troca os alvos `pt:numero:…` das iniciativas já gravadas pelo id da lei no acervo,
+        quando a lei existe. Devolve (relações por número vistas, relações trocadas)."""
+        seen = changed = 0
+        for path in sorted((self.acervo.data / PARLIAMENT_SCOPE).rglob("*.md")):
+            record, body = self.acervo.read(path)
+            relations = []
+            touched = False
+            for relation in record.relationships:
+                if relation.type == "originated" and relation.target.startswith("pt:numero:"):
+                    seen += 1
+                    law = parlamento.numbered_target_path(self.acervo.data, relation.target)
+                    if law and (law_id := read_record_id(law)):
+                        relation = Relationship(type=relation.type, target=law_id, label=relation.label, source=relation.source)
+                        changed += 1
+                        touched = True
+                relations.append(relation)
+            if touched:
+                record.relationships = relations
+                self.acervo.save(record, body, target=path, policy=PARLIAMENT_POLICY)
+        progress(f"AR: {seen} ligações por número; {changed} trocadas pelo registo da lei no acervo")
+        return seen, changed
 
     def _acervo_ids(self, diplomas: dict[str, parlamento.Diploma]) -> dict[str, str]:
         found: dict[str, str] = {}

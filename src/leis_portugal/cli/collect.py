@@ -174,6 +174,10 @@ def register(commands) -> None:
         "--ids", type=Path, default=None, metavar="FICHEIRO",
         help="Só as iniciativas cujo id (pt:ar:iniciativa:N) está no ficheiro, uma por linha, descarregadas de novo.",
     )
+    ar_parser.add_argument(
+        "--religar", action="store_true",
+        help="Sem rede: ligar as iniciativas já gravadas (alvos pt:numero:…) aos registos das leis que entretanto existem no acervo.",
+    )
     ar_parser.set_defaults(handler=collect_parlamento)
 
 
@@ -516,6 +520,9 @@ def collect_parlamento(args) -> int:
         repository, refresh=args.refresh, with_text=not args.sem_texto, only=only,
         failures_path=repository.root / "reports" / "parlamento_failures.jsonl",
     )
+    if args.religar:
+        service.relink(progress=progress)
+        return 0
     if args.legislaturas:
         legislatures = [item.strip().upper() for item in args.legislaturas.split(",") if item.strip()]
     else:
