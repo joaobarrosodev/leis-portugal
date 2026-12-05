@@ -1,14 +1,14 @@
 # Cobertura do acervo
 
-Relatório gerado em 2026-12-04 a partir dos registos presentes em `data/`.
+Relatório gerado em 2026-12-05 a partir dos registos presentes em `data/`.
 
 **Este relatório não representa cobertura integral da legislação portuguesa ou europeia.**
 A metodologia conta apenas ficheiros existentes e válidos no repositório; não usa estimativas.
 
 ## Totais verificados
 
-- Documentos recolhidos: 461408
-- Documentos validados: 461408
+- Documentos recolhidos: 461427
+- Documentos validados: 461427
 - Fontes registadas: 6
 - Fontes operacionais: 5
 
@@ -17,7 +17,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Fonte | Estado operacional | Reutilização | Documentos no repositório | Âmbito verificado |
 |---|---|---|---|---|
 | eurlex-cellar | operational | permitted_with_conditions | 55328 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. |
-| dre | operational | permitted | 406080 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
+| dre | operational | permitted | 406099 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
 | parlamento | operational | permitted_with_conditions | 0 | Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md. |
 | anacom | investigated_not_operational | restricted | 0 | Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md. |
 | cnpd | operational | permitted_with_conditions | 0 | Histórico de decisões de 1994 a 2026 por ano e tipo (pareceres, deliberações, diretrizes, regulamentos, registos e autorizações; 122.223 anunciados a 12/11/2026, dos quais 114.331 autorizações), com o PDF de cada decisão e o texto extraído quando o PDF tem camada de texto. |
@@ -28,7 +28,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Jurisdição | Documentos |
 |---|---:|
 | european_union | 55328 |
-| portugal | 374182 |
+| portugal | 374201 |
 | regional | 31898 |
 
 ## Por região
@@ -37,26 +37,26 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | acores | 28328 |
 | madeira | 3570 |
-| nacional | 429510 |
+| nacional | 429529 |
 
 ## Por tipo de diploma
 
 | Tipo | Documentos |
 |---|---:|
-| portaria | 114864 |
+| portaria | 114865 |
 | decreto | 47479 |
 | edital | 39378 |
 | decreto-lei | 31730 |
 | regulation | 30011 |
 | declaracao | 25767 |
-| deliberacao | 23590 |
+| deliberacao | 23593 |
 | decision | 21125 |
-| regulamento | 18913 |
+| regulamento | 18924 |
 | declaracao-retificacao | 17452 |
 | resolucao | 15239 |
 | despacho-normativo | 13625 |
 | aviso | 13337 |
-| resolucao-conselho-ministros | 6925 |
+| resolucao-conselho-ministros | 6929 |
 | lei | 6721 |
 | decreto-presidente-republica | 6075 |
 | resolucao-assembleia-republica | 4910 |
@@ -160,7 +160,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Versão | Documentos |
 |---|---:|
 | consolidated | 14795 |
-| original | 445369 |
+| original | 445388 |
 | translation | 1244 |
 
 ## Origem do texto
@@ -168,7 +168,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Origem | Documentos |
 |---|---:|
 | importacao_inicial | 1 |
-| recolha_direta | 461407 |
+| recolha_direta | 461426 |
 
 ## Qualidade do texto (texto pesquisável, só PDF oficial ou só metadados)
 
@@ -176,27 +176,27 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | metadados | 27324 |
 | pdf | 76533 |
-| texto | 357551 |
+| texto | 357570 |
 
 ## Por estado de vigência
 
 | Estado | Documentos |
 |---|---:|
-| in_force | 203392 |
+| in_force | 203394 |
 | not_in_force | 38850 |
 | partially_in_force | 790 |
 | repealed | 15202 |
-| unknown | 203174 |
+| unknown | 203191 |
 
 ## Relações registadas
 
 | Relação | Relações |
 |---|---:|
 | amended_by | 171576 |
-| amends | 36601 |
+| amends | 36602 |
 | based_on | 77291 |
-| cited_by | 29358 |
-| cites | 996660 |
+| cited_by | 29361 |
+| cites | 996720 |
 | corrected_by | 27247 |
 | corrects | 828 |
 | implicitly_repeals | 8186 |
@@ -369,7 +369,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | 2023 | 11126 |
 | 2024 | 11262 |
 | 2025 | 11467 |
-| 2026 | 9502 |
+| 2026 | 9521 |
 
 ## Falhas de recolha registadas
 
@@ -386,7 +386,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 ## Cobertura face aos sitemaps do DRE
 
-Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos que o DRE lista nos sitemaps públicos (1078733), dos quais 385456 estão no acervo e 693277 faltam. Os sitemaps incluem o catálogo do Jornal Oficial dos Açores que o DRE guarda. Tipos marcados com * são sobretudo da 2.ª Série.
+Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos que o DRE lista nos sitemaps públicos (1078747), dos quais 385492 estão no acervo e 693255 faltam. Os sitemaps incluem o catálogo do Jornal Oficial dos Açores que o DRE guarda. Tipos marcados com * são sobretudo da 2.ª Série.
 
 | Tipo | No DRE | No acervo | Em falta |
 |---|---:|---:|---:|
@@ -419,7 +419,7 @@ Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos q
 | Despacho (extrato) * | 215767 | 576 | 215191 |
 | Declaração de Retificação | 16803 | 16797 | 6 |
 | Declaração de Retificação (extrato) | 8 | 8 | 0 |
-| Declaração * | 25762 | 25760 | 2 |
+| Declaração * | 25762 | 25762 | 0 |
 | Acórdão do Tribunal Constitucional | 165 | 164 | 1 |
 | Acórdão do Supremo Tribunal de Justiça | 207 | 207 | 0 |
 | Acórdão do Supremo Tribunal Administrativo | 122 | 122 | 0 |
@@ -434,11 +434,11 @@ Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos q
 | Regimento | 22 | 21 | 1 |
 | Regimento da Assembleia da República | 6 | 6 | 0 |
 | Regimento do Conselho de Estado | 2 | 2 | 0 |
-| Regulamento * | 18914 | 18906 | 8 |
+| Regulamento * | 18925 | 18913 | 12 |
 | Regulamento da CMVM | 198 | 198 | 0 |
 | Diretiva * | 278 | 51 | 227 |
-| Deliberação * | 23573 | 23547 | 26 |
-| Acordo Coletivo de Trabalho * | 2143 | 2142 | 1 |
+| Deliberação * | 23576 | 23573 | 3 |
+| Acordo Coletivo de Trabalho * | 2143 | 2143 | 0 |
 
 ## Registos existentes
 
