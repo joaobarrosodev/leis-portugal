@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
     "documents": 461427,
