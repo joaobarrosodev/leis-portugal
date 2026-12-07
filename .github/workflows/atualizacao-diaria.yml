@@ -9,13 +9,14 @@ on:
     # Oficial do dia anterior estão completos (medido a 30/11/2026: o suplemento mais tardio do DR
     # saiu às 21:10 UTC e o último ato do JO entrou no CELLAR às 11:15 UTC, sempre do próprio dia).
     # O GitHub arranca as execuções agendadas com horas de atraso (4h49 a 11h58 com o horário
-    # antigo, 06:15 UTC). O script recolhe «ontem em Lisboa» à hora a que arranca, por isso o
-    # arranque tem de ser antes da meia-noite seguinte: quanto mais cedo o horário, maior a folga.
+    # antigo, 06:15 UTC; de 8 a 21 horas na semana de 1/12/2026, e a 3/12 não houve execução).
+    # O script recolhe do dia a seguir ao último recolhido (reports/atualizacao_ultimo_dia.txt)
+    # até ontem em Lisboa, por isso uma execução atrasada ou perdida é apanhada pela seguinte.
     - cron: "23 1 * * *"
   workflow_dispatch:
     inputs:
       from:
-        description: "Data inicial (AAAA-MM-DD); vazio = dia anterior"
+        description: "Data inicial (AAAA-MM-DD); vazio = do dia a seguir ao último recolhido até ontem"
         required: false
         default: ""
       to:
