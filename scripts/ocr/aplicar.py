@@ -5,7 +5,7 @@
 Para cada texto corrigido: lê o registo (pelo `caminho` do manifesto), confirma que ainda só tem o PDF
 (aviso «o registo liga apenas ao PDF oficial») e escreve o texto com `dre_ocr.apply_text`: nota e aviso
 de OCR, conteúdo-fonte = PDF (URL e SHA-256). Um texto sem corpo, ou com marcas que não são do diploma,
-fica de fora e vai para a lista dos recusados. Com `--ensaio` não escreve nada, só conta.
+fica de fora e vai para a lista dos recusados, como os ids de `excluidos.txt`. Com `--ensaio` não escreve nada, só conta.
 """
 
 from __future__ import annotations
@@ -18,6 +18,10 @@ from pathlib import Path
 
 from leis_portugal.infrastructure.repository import Acervo
 from leis_portugal.services import dre_ocr
+
+
+sys.path.insert(0, str(Path(__file__).parent))
+from lotes import excluded  # noqa: E402
 
 
 # Frases do modelo, e não do diploma, que não podem ir parar ao registo.
@@ -41,11 +45,15 @@ def main() -> None:
         entry = json.loads(line)
         manifest[entry["id"].replace(":", "_")] = entry
     today = date.today().isoformat()
+    skip = excluded(run)
     written, refused = 0, []
     for path in sorted((run / "corrigido").glob("*.md")):
         entry = manifest.get(path.stem)
         if entry is None:
             refused.append({"ficheiro": path.name, "motivo": "não está no manifesto"})
+            continue
+        if entry["id"] in skip:
+            refused.append({"id": entry["id"], "motivo": "excluído (excluidos.txt)"})
             continue
         text = body_of(path.read_text(encoding="utf-8"))
         if text is None or _FOREIGN.search(text):

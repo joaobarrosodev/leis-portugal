@@ -8,6 +8,7 @@ garante que dois lotes nunca têm o mesmo diploma. Imprime `NADA` se não houver
 também o `preparar.py` já acabou (então o último lote pode vir incompleto).
 
 Os 63 da amostra de 1/12, já corrigidos e verificados (`avaliacao/ocr-dre/textos-visao/`), passam diretos.
+Os ids em `<corrida>/excluidos.txt` (por exemplo, os que o DRE dá como revogados na nota) ficam de fora.
 Um lote é um ficheiro JSONL com `id`, `titulo`, `numero`, `pdf`, `rascunho` e `saida`.
 """
 
@@ -35,6 +36,14 @@ def _copy_sample(corrected: Path) -> None:
             shutil.copyfile(source, target)
 
 
+def excluded(run: Path) -> set[str]:
+    """Os ids em `excluidos.txt` (um por linha, com o motivo a seguir a um tab): não entram em lotes nem nos registos."""
+    path = run / "excluidos.txt"
+    if not path.exists():
+        return set()
+    return {line.split("\t", 1)[0].strip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()}
+
+
 def claim(run: Path, size: int) -> str:
     corrected, lots = run / "corrigido", run / "lotes"
     corrected.mkdir(exist_ok=True)
@@ -43,6 +52,7 @@ def claim(run: Path, size: int) -> str:
         fcntl.flock(lock, fcntl.LOCK_EX)
         _copy_sample(corrected)
         assigned = {json.loads(line)["id"] for lot in lots.glob("lote-*.jsonl") for line in lot.open(encoding="utf-8") if line.strip()}
+        assigned |= excluded(run)
         ready = []
         for line in (run / "manifesto.jsonl").open(encoding="utf-8"):
             entry = json.loads(line)

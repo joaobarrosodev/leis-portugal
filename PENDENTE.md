@@ -21,6 +21,7 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tem em PDF digitalizado. 
 - **Consumo:** 132 milhões de tokens nos 6.515 dos dois primeiros workflows (≈ 20 mil por diploma, ≈ 11 mil por página); o limite semanal bateu duas vezes (1–2/12). Ainda falta saber quanto é em % do plano: o lote de medição de 7/12 (2 % → 8 %) não serve, porque teve 254 páginas e a outra sessão trabalhava ao mesmo tempo. Repetir com um lote normal e sem outra sessão a correr.
 - **Para retomar:** libertar os lotes com saídas em falta, relançar o workflow (8 faixas, `scripts/ocr/lotes.py --reclamar`) e, no fim, `scripts/ocr/aplicar.py` (ensaiado sem escrever) no checkout principal, combinado com a sessão coordenadora, depois de uma verificação cega de uma amostra do resultado.
 - **Ficam de fora da lista:** 41 que não são digitalizações do Diário do Governo (19 Acordos Coletivos de Trabalho de 2026, que são PDF recentes, e avulsos).
+- **Tirados a 7/12 (João): 65 que o DRE dá «em vigor» mas com «Revogado pelo …» na própria nota** (`reports/ocr-dre-revogados-pela-nota.jsonl`; 28 já estavam corrigidos e não vão para os registos). Ficam em `.cache/ocr-dre/corrida/excluidos.txt`, que o `lotes.py` e o `aplicar.py` saltam. Falta rever o estado de vigência deles no acervo. Com isto, faltam **289 lotes**.
 
 ## Índice reconstruído a 1/12: local, não publicado
 
