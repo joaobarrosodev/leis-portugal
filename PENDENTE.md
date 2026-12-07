@@ -450,6 +450,16 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
 - **Decisão do João (1/12): o Sonnet não compensa.** Gasta só menos 15 % de tokens e erra muito mais, e falha da forma mais perigosa para um advogado: acrescenta texto que não está no diploma. A correção por visão faz-se com o Opus.
 - **Decidido (João, 1/12): corre nos 10,5 mil com o Opus.** Primeiro o PDF, o OCR e o corte em local (`.cache/ocr-dre/`), depois a correção por visão em lotes de 8, e por fim os textos nos registos, no checkout principal, com o aviso de OCR. O estado da corrida fica aqui.
 
+## Índice reconstruído a 1/12: local, não publicado
+
+Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/2026». O índice novo é o `rag/indice/indice-0212.sqlite` no checkout principal. Leva os 14 consolidados recolhidos de novo, a atualização até 30/11 e o leitor das revogações. As iniciativas da AR ficam fora.
+
+- **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
+- **Nas 1.298:** a medição está a correr (desde 07/12).
+- **Por decidir (João), depois das 1.298:**
+  - se passa a ser o índice de uso;
+  - se vai para o Hugging Face. Não foi pedido, e a regra é não publicar enquanto a auditoria não fechar.
+
 ## Medir a pesquisa da lexifina: feito em local, sem aceitar os termos (1/12)
 
 O relatório está em `rag/resultados/lexifina-2026-12-01.md` e o código em `avaliacao/lexifina/`. Não se fez nenhum pedido à API nem ao servidor MCP deles.
