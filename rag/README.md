@@ -1357,7 +1357,7 @@ Construído a 7/12 no checkout principal, sobre `0e36e3819dd`: os textos do OCR 
 - **Nas 1.298** (`indice0712` contra `app012`): iguais em certas (784 em 986 respondidas), em «não sei» (312, 75 das 80 «sem resposta») e em todos os tipos, nas reais incluídas (177 em 226). A única diferença é uma pergunta composta em que o artigo certo saiu dos 10 primeiros (79 para 78). Levaram 3 h 51 min.
 
 **Ressalvas:**
-- Não se compararam pergunta a pergunta: os resultados guardam só os totais por tipo.
+- Não se compararam pergunta a pergunta: da `app012` só ficaram os totais por tipo (o detalhe do `indice0712` fica em `rag/resultados/privado/`, fora do git).
 - As perguntas quase não tocam nos diplomas de 1910 a 1959. A medição mostra que o OCR e a vigência nova não estragam nada, não mostra que ajudam.
 
 **Publicado no Hugging Face a 7/12** (decisão do João), como delta de `2026-11-27` para `2026-12-07` (53,5 MB), com `--com-so-referencia --com-perguntas`. Não se apagou nenhum ficheiro do alojamento. A versão descarregada como a aplicação faz (`python -m rag.dados descarregar`, 73 minutos: a completa de 16/11 e os sete deltas) dá o mesmo índice que o `dist/dados/publicado.sqlite`:
