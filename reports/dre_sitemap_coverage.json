@@ -1,8 +1,8 @@
 {
  "checked": "2026-10-27",
  "listed": 1078759,
- "present": 385506,
- "missing": 693253,
+ "present": 385518,
+ "missing": 693241,
  "types": [
   {
    "type": "lei-constitucional",
@@ -242,8 +242,8 @@
    "label": "Declaração",
    "optional": true,
    "listed": 25763,
-   "present": 25762,
-   "missing": 1,
+   "present": 25763,
+   "missing": 0,
    "checked": "2026-12-07"
   },
   {
@@ -364,8 +364,8 @@
    "label": "Regulamento",
    "optional": true,
    "listed": 18933,
-   "present": 18924,
-   "missing": 9,
+   "present": 18932,
+   "missing": 1,
    "checked": "2026-12-07"
   },
   {
@@ -389,8 +389,8 @@
    "label": "Deliberação",
    "optional": true,
    "listed": 23579,
-   "present": 23576,
-   "missing": 3,
+   "present": 23579,
+   "missing": 0,
    "checked": "2026-12-07"
   },
   {
