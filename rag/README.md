@@ -1340,6 +1340,34 @@ Os 18 artigos com perguntas a menos são os 18 revogados a que o commit `18ce555
 - As 221 não têm artigos com perguntas. Mostram que nada piorou nelas, mas não mostram o efeito das perguntas nem o das revogações novas.
 - O tempo não se mediu: as 221 levaram cerca de 13 horas, com a máquina ocupada noutros trabalhos.
 
+## O acervo em páginas estáticas, com o assistente de quem pergunta (07/12/2026)
+
+Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`): o assistente da pessoa abre páginas estáticas ligadas entre si e segue as ligações até ao artigo, e o projeto não recebe as perguntas. Mediu-se com as mesmas 120 perguntas, as mesmas regras e o mesmo critério estrito da variante b da lexifina (`avaliacao/estatico/`, resultado em `rag/resultados/estatico-2026-12-07.json`). Agentes Claude Opus 5.5 (`claude-opus-5-5`), com o esforço alto, fizeram de assistente: só podiam abrir a entrada e as ligações que viam, no máximo 8 páginas por pergunta.
+
+| Grupo | n | Páginas estáticas (7/12) | Nossa pesquisa, BM25 (1/12) | lexifina (1/12) |
+|---|--:|--:|--:|--:|
+| Literais | 20 | 18 | 19 | 7 |
+| 2.ª série | 15 | 15 | 15 | 0 |
+| Temporais | 15 | 15 | 15 | 8 |
+| Texto alterado | 15 | 15 | 13 | 0 |
+| Revogadas | 15 | 15 | 15 | 0 |
+| Premissa errada | 10 | 10 | 10 | 9 |
+| Compostas (todos os artigos nos 10 primeiros) | 15 | 12 | 14 | 8 |
+| **Artigo da fonte em 1.º, nas 105 com fonte** | 105 | **88** | **87** | **24** |
+| Nos 10 primeiros | 105 | 100 | 104 | 34 |
+| «Sem resposta» com «não sei» | 15 | 13 | 13 | 13 |
+
+Nas compostas, o «em 1.º» não se aplica (são vários artigos); conta-se se todos estão nos 10 primeiros. Os agentes abriram em média 3,2 páginas por pergunta. Os 201 endereços dados vieram todos de páginas abertas na sessão.
+
+**Ressalvas, que pesam:**
+- **O assistente é o mais forte que há: Opus 5.5 com o esforço alto.** Não se mede com o Sonnet (decisão do João, 7/12): o número vale para o Opus 5.5 com o esforço alto, e em público diz-se assim. Com um assistente mais fraco, pode ser mais baixo.
+- **O assistente sabe direito.** As perguntas foram escritas por sessões do Claude sobre o nosso acervo, e muitas citam o diploma. Um Opus sabe que diploma e que artigo procurar, e as páginas só lhe dão o texto. Com um assistente mais fraco, ou com perguntas reais sem o diploma, o número pode ser bem mais baixo. As perguntas reais não se usaram, porque não vão para lado nenhum.
+- **Os três lados não correram ao mesmo tempo:** a nossa pesquisa e a lexifina a 1/12, as páginas a 7/12, sobre o índice em uso.
+- n = 105 com fonte, uma corrida. A diferença de 88 para 87 não quer dizer nada: as páginas e a nossa pesquisa empatam nestas perguntas.
+- Gastou cerca de 2 % do limite semanal (de 11 % para 13 %, com outras sessões a correr) e 1,8 milhões de tokens dos agentes.
+
+**O que falta para ligar (decisão do João):** onde alojar 4,0 GB em 413 mil ficheiros, que não cabem no GitHub Pages (`rag/navegador/estatico/README.md`).
+
 ## A pesquisa da lexifina nas nossas perguntas públicas (01/12/2026)
 
 Comparação com o `lexifina/portugal-law`, o maior repositório público de legislação portuguesa. O relatório completo está em [`resultados/lexifina-2026-12-01.md`](resultados/lexifina-2026-12-01.md) e o código em `avaliacao/lexifina/`.
