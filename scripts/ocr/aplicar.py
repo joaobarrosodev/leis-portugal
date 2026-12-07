@@ -28,6 +28,18 @@ from lotes import excluded  # noqa: E402
 _FOREIGN = re.compile(r"\b(?:[on]o rascunho|n[aã]o consegui|nota do (?:corretor|revisor))\b|\[nota", re.I)
 
 
+# Como o texto foi obtido: fica na nota e no `derived_material` de cada registo (rastreabilidade).
+METHOD = (
+    "OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido por um "
+    "modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar "
+    "(avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40 diplomas, sem números errados"
+)
+WARNING = (
+    "Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. "
+    "Faz fé o documento original."
+)
+
+
 def body_of(markdown: str) -> str | None:
     parts = markdown.split("\n\n", 2)
     if len(parts) < 3 or not parts[0].startswith("# ") or not parts[1].startswith("> Texto obtido por OCR"):
@@ -66,7 +78,8 @@ def main() -> None:
             continue
         if not dry:
             body = dre_ocr.apply_text(record, text, pdf_url=entry["url"], pdf_sha256=entry["pdf_sha256"],
-                                      pages=entry.get("paginas") or 1, today=today)
+                                      pages=entry.get("paginas") or 1, today=today, method=METHOD, warning=WARNING,
+                                      extraction="OCR do PDF oficial, corrigido por modelo de visão")
             acervo.write(record, body, record_path)
         written += 1
     (run / "aplicar-recusados.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in refused), encoding="utf-8")

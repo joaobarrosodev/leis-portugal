@@ -92,16 +92,24 @@ def boxes(pdf: bytes, tool: str) -> str:
     return result.stdout.decode("utf-8", "replace")
 
 
-def apply_text(record: LegalRecord, text: str, *, pdf_url: str, pdf_sha256: str, pages: int, today: str) -> str:
-    """Põe o texto do OCR no registo (nota, aviso, conteúdo-fonte) e devolve o corpo a gravar."""
+def apply_text(
+    record: LegalRecord, text: str, *, pdf_url: str, pdf_sha256: str, pages: int, today: str,
+    method: str | None = None, warning: str | None = None, extraction: str = "OCR do PDF oficial",
+) -> str:
+    """Põe o texto do OCR no registo (nota, aviso, conteúdo-fonte) e devolve o corpo a gravar.
+
+    `method` diz como o texto foi obtido (por omissão, OCR com o Vision); `warning` é a frase do aviso no
+    topo do texto (por omissão, «Texto obtido por OCR do PDF oficial: pode ter erros de reconhecimento.»)."""
+    how = method or "OCR (Vision, macOS) das páginas do PDF oficial"
+    banner = warning or "Texto obtido por OCR do PDF oficial: pode ter erros de reconhecimento."
     body = (
         f"# {record.title}\n\n"
-        f"> Texto obtido por OCR do PDF oficial: pode ter erros de reconhecimento. [Ver documento original]({pdf_url})\n\n"
+        f"> {banner} [Ver documento original]({pdf_url})\n\n"
         f"{text}\n"
     )
     record.notes = [note for note in record.notes if not note.startswith(OCR_NOTE_PREFIX)] + [
-        f"{OCR_NOTE_PREFIX} ({pages} página(s) do Diário, {today}): cortado do título do diploma ao título seguinte; "
-        "pode ter erros de reconhecimento. Faz fé o PDF."
+        f"{OCR_NOTE_PREFIX} ({pages} página(s) do Diário, {today}): {how}; cortado do título do diploma ao título seguinte; "
+        "pode ter erros. Faz fé o PDF."
     ]
     record.validation.warnings = [warning for warning in record.validation.warnings if PDF_ONLY_WARNING not in warning]
     if OCR_WARNING not in record.validation.warnings:
@@ -110,10 +118,10 @@ def apply_text(record: LegalRecord, text: str, *, pdf_url: str, pdf_sha256: str,
     record.integrity.source_sha256 = pdf_sha256
     record.source.content_url = pdf_url
     record.derived_material.notes = (
-        "Texto obtido por OCR (Vision, macOS) das páginas do PDF oficial, cortado do título do diploma ao título seguinte; "
+        f"Texto obtido por {how}, cortado do título do diploma ao título seguinte; "
         "o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256."
     )
-    record.article_structure = article_structure(body, method="OCR do PDF oficial")
+    record.article_structure = article_structure(body, method=extraction)
     return body
 
 

@@ -9,21 +9,15 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 - **Nada vai a um advogado, nem os casos, enquanto o produto não responder bem**, mesmo quando o advogado escreve de forma simples.
 - **Ordem a seguir:** fechar a auditoria, depois reconstruir o índice e depois publicá-lo.
 
-## OCR das leis do DRE só com PDF: a meio, parado até ao fim da semana (João, 7/12)
+## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12; o resto parado (João)
 
-São os diplomas em vigor de 1910 a 1959 que o DRE só tem em PDF digitalizado. O método medido é OCR (Tesseract, e Vision quando falha o título), corte do diploma e correção pelo Opus a ler as páginas (`avaliacao/ocr-dre/CORRIGIR.md`). Na amostra cega de 63 deu 63/63 certos e 0 números errados (`avaliacao/ocr-dre/README.md`).
+São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado. Método: OCR (Tesseract; o Vision quando falha o título), corte do diploma e correção pelo Claude Opus a ler as páginas (`avaliacao/ocr-dre/CORRIGIR.md`). Cada registo diz isto na nota, na ficha e no aviso do texto.
 
-- **Decisões do João (1/12):** o Sonnet não compensa (gasta só menos 15 % de tokens, erra muito mais e acrescenta texto que não está no diploma), por isso a correção faz-se com o Opus. Corre nos 10.473, com o OCR e o corte em local (`.cache/ocr-dre/`).
-- **Estado a 7/12:**
-  - 9.585 com rascunho e 886 sem (o OCR não encontrou o título; 4.330 páginas);
-  - 6.670 corrigidos (11.996 páginas), em `.cache/ocr-dre/corrida/corrigido/` do worktree; faltam 2.915 com rascunho (7.481 páginas), ou seja, **292 lotes de 10**, e mais 89 lotes se se fizerem os 886 sem rascunho (não medido: transcrição de raiz);
-  - nada escrito no `data/`.
-- **Consumo:** 132 milhões de tokens nos 6.515 dos dois primeiros workflows (≈ 20 mil por diploma, ≈ 11 mil por página); o limite semanal bateu duas vezes (1–2/12). Ainda falta saber quanto é em % do plano: o lote de medição de 7/12 (2 % → 8 %) não serve, porque teve 254 páginas e a outra sessão trabalhava ao mesmo tempo. Repetir com um lote normal e sem outra sessão a correr.
-- **Para retomar:** libertar os lotes com saídas em falta, relançar o workflow (8 faixas, `scripts/ocr/lotes.py --reclamar`) e, no fim, `scripts/ocr/aplicar.py` (ensaiado sem escrever) no checkout principal, combinado com a sessão coordenadora, depois de uma verificação cega de uma amostra do resultado.
-- **Ficam de fora da lista:** 41 que não são digitalizações do Diário do Governo (19 Acordos Coletivos de Trabalho de 2026, que são PDF recentes, e avulsos).
-- **Tirados a 7/12 (João): 65 que o DRE dá «em vigor» mas com «Revogado pelo …» na própria nota** (`reports/ocr-dre-revogados-pela-nota.jsonl`; 28 já estavam corrigidos e não vão para os registos). Ficam em `.cache/ocr-dre/corrida/excluidos.txt`, que o `lotes.py` e o `aplicar.py` saltam. Falta rever o estado de vigência deles no acervo. Com isto, faltam **289 lotes**.
-- **Quantos dos que faltam ainda têm efeito? (amostra de 7/12, n = 50 sorteados entre os 2.885 por corrigir; classificação pelo Opus a ler o texto e a ficha do DRE, estimativa e não consulta jurídica):** caducados 28, provavelmente substituídos por lei posterior 19, podem ter efeito 2 (a criação do concelho de São Brás de Alportel e da freguesia de Alferrarede, pela delimitação), incertos 1. Interesse hoje: baixo em 45, médio em 5. Ou seja, cerca de 6 % (3 de 50; intervalo de 95 % ≈ 1 % a 17 %) com efeito possível. A amostra é dos que faltam (sobretudo leis e decretos de 1910 a 1930), não dos já corrigidos. Os veredictos estão em `avaliacao/ocr-dre/vigencia-amostra-2026-12-07.jsonl` e as instruções em `avaliacao/ocr-dre/VIGENCIA.md`.
-- **Por decidir (João):** corrigir os 289 lotes na mesma, só os que um filtro barato (pela ficha e pelo sumário) der com efeito possível ou interesse médio, ou parar aqui e deixar o resto com a ligação ao PDF.
+- **Escritos a 7/12 (`8af3e4d447e`): 6.642 diplomas.** Verificação às cegas: 63/63 na amostra de 1/12 e 40/40 numa amostra dos 6.642 (`avaliacao/ocr-dre/verificacao-final-2026-12-07.jsonl`), sem números errados. Ressalva: quem corrige e quem verifica é o mesmo modelo; num código de 110 páginas o verificador só conferiu amostras. Validação do acervo sem erros.
+- **Índice:** o de 1/12 não leva estes textos. A reconstrução fica com a sessão coordenadora, quando o João decidir.
+- **Parados (decisão do João, 7/12): 289 lotes por corrigir (2.885 diplomas) e os 886 sem rascunho.** Numa amostra de 50 dos que faltavam, 47 estavam caducados ou substituídos e 2 podiam ter efeito (`avaliacao/ocr-dre/vigencia-amostra-2026-12-07.jsonl`). Ficam com a ligação ao PDF. Se se retomar: um filtro barato pela ficha e pelo sumário, medido antes nestes 50; o estado está em `.cache/ocr-dre/corrida/` do worktree, com `scripts/ocr/lotes.py` e `aplicar.py`.
+- **65 com «Revogado pelo …» na nota do DRE, embora a vigência diga em vigor** (`reports/ocr-dre-revogados-pela-nota.jsonl`): ficaram fora. Falta rever o estado de vigência deles no acervo.
+- **O Sonnet não compensa** (João, 1/12): gasta só menos 15 % de tokens e acrescenta texto que não está no diploma.
 
 ## Índice reconstruído a 1/12: local, não publicado
 
