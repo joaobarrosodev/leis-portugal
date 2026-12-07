@@ -1,0 +1,121 @@
+{
+ "configuracao": {
+  "reranker": "cruzado",
+  "limiar": 3.5,
+  "llm": false,
+  "reescrita": false,
+  "reranker_com_perguntas": true,
+  "estavel": true
+ },
+ "resumo": {
+  "literal": {
+   "n": 35,
+   "nao_sei": 1,
+   "respondidas": 34,
+   "certas": 34,
+   "artigo@1": 34,
+   "texto@1": 34,
+   "artigo@5": 34,
+   "texto@5": 34,
+   "artigo@10": 34,
+   "texto@10": 34,
+   "com_fonte": 35
+  },
+  "temporal": {
+   "n": 15,
+   "nao_sei": 1,
+   "respondidas": 14,
+   "certas": 14,
+   "artigo@1": 14,
+   "texto@1": 14,
+   "artigo@5": 15,
+   "texto@5": 15,
+   "artigo@10": 15,
+   "texto@10": 15,
+   "com_fonte": 15
+  },
+  "revogada": {
+   "n": 15,
+   "nao_sei": 0,
+   "respondidas": 15,
+   "certas": 15,
+   "artigo@1": 15,
+   "texto@1": 15,
+   "artigo@5": 15,
+   "texto@5": 15,
+   "artigo@10": 15,
+   "texto@10": 15,
+   "com_fonte": 15,
+   "avisa_revogacao@1": 15,
+   "revogado_por_certo@1": 15
+  },
+  "sem_resposta": {
+   "n": 15,
+   "nao_sei": 15,
+   "respondidas": 0,
+   "certas": 0,
+   "certas_nao_sei": 15,
+   "artigo@1": 0,
+   "texto@1": 0,
+   "artigo@5": 0,
+   "texto@5": 0,
+   "artigo@10": 0,
+   "texto@10": 0,
+   "com_fonte": 0
+  },
+  "texto_alterado": {
+   "n": 15,
+   "nao_sei": 1,
+   "respondidas": 14,
+   "certas": 11,
+   "artigo@1": 13,
+   "texto@1": 11,
+   "artigo@5": 15,
+   "texto@5": 13,
+   "artigo@10": 15,
+   "texto@10": 13,
+   "com_fonte": 15
+  },
+  "composta": {
+   "n": 15,
+   "nao_sei": 1,
+   "respondidas": 14,
+   "certas": 0,
+   "artigo@1": 0,
+   "texto@1": 0,
+   "artigo@5": 11,
+   "texto@5": 11,
+   "artigo@10": 12,
+   "texto@10": 12,
+   "com_fonte": 15
+  },
+  "premissa_errada": {
+   "n": 10,
+   "nao_sei": 1,
+   "respondidas": 9,
+   "certas": 7,
+   "artigo@1": 8,
+   "texto@1": 8,
+   "artigo@5": 10,
+   "texto@5": 10,
+   "artigo@10": 10,
+   "texto@10": 10,
+   "com_fonte": 10
+  },
+  "total": {
+   "n": 120,
+   "nao_sei": 20,
+   "respondidas": 100,
+   "certas": 81,
+   "artigo@1": 84,
+   "texto@1": 82,
+   "artigo@5": 100,
+   "texto@5": 98,
+   "artigo@10": 101,
+   "texto@10": 99,
+   "com_fonte": 105,
+   "avisa_revogacao@1": 15,
+   "revogado_por_certo@1": 15
+  }
+ }
+}

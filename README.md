@@ -15,7 +15,7 @@ O objetivo é tornar o ordenamento jurídico português mais acessível, pesquis
 - **Decisões:** 29 mil acórdãos do Tribunal Constitucional e 122 mil decisões da CNPD, com as declarações de inconstitucionalidade com força obrigatória geral ligadas ao diploma.
 - **Relações e versões:**
   - 1,42 milhões de relações (alterações, revogações, retificações, transposições);
-  - o histórico de versões de cerca de 10 mil diplomas, com o texto numa data (`version-at`);
+  - o histórico de versões de cerca de 10 mil diplomas, com o texto numa data (`version-at`), e o mesmo histórico em git no ramo [`historico`](https://github.com/joaobarrosodev/leis-portugal/tree/historico): um ficheiro por artigo e um commit por versão, para `git blame` dizer que ato escreveu cada parágrafo;
   - mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida, consolidados aqui e marcados **sem valor oficial**.
 - **Atualização diária** por GitHub Actions, a partir do DRE, do EUR-Lex, do TC e da CNPD.
 - **Pronto para IA:**

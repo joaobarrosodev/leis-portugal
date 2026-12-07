@@ -235,3 +235,6 @@ rag/resultados/privado/
 .rag-deps/
 rag/perguntas_artigo/lotes/
 scripts/ocr/paginas
+
+# Repositório gerado pelo scripts/historico_git.py (fica fora do git do projeto)
+/historico-git*/

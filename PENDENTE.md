@@ -202,6 +202,15 @@ Três falhas da camada 1 que ficam como estão, com o motivo. Nenhuma tem regra 
 - **À espera de terceiros, sem mudança:** IGFEJ e CSM, TC e CNPD, e a chave da API. Para medir, usam-se sessões do Claude.
 - **Código Comercial:** continua à espera; não bloqueia.
 
+## Histórico git das versões: feito (01/12)
+
+As versões dos 11 070 diplomas com histórico estão num histórico git: um ficheiro por artigo, um commit por versão, com a data de entrada em vigor e o ato que a produziu como autor. `git blame` diz que ato escreveu cada parágrafo. O gerador é o `scripts/historico_git.py`, e os números e as ressalvas estão em [`reports/historico-git.md`](reports/historico-git.md).
+- **Feito:** 32 330 commits; o `.git` tem 386 MB depois do `repack`. A verificação dá o texto e o autor certos nas 31 315 versões. Em Portugal, 95,1 % das alterações têm o ato que as produziu; o resto fica atribuído ao editor, por falta de dados.
+- **Atribuição medida numa amostra aleatória:** das linhas que o `git blame` dá a um ato de alteração, 53 em 69 (77 %) têm o texto no próprio ato publicado. As outras 16 não estão em nenhum ato do diploma no acervo: ato sem texto, outra redação do DRE ou erro da fonte, causas não separadas. 77 % é um mínimo.
+- **Ressalvas:** uma versão por data e não por ato (os atos do mesmo dia só se separam pelas notas do DRE); o editor fica com 2 831 versões, por falta de dados; na UE, 23 % das versões ficam com o editor, e 2 549 só igualam o `version-at` a menos da formatação.
+- **Publicação (decisão do João, 01/12):** ramo órfão `historico` deste repositório, abaixo de 1 GB, por push normal: `git -C historico-git push https://github.com/joaobarrosodev/leis-portugal.git main:refs/heads/historico`.
+- **Por decidir:** de quanto em quanto tempo se gera de novo. Os commits mudam a cada geração, e por isso cada geração nova vai para um ramo novo, ou substitui o `historico` com a decisão do João.
+
 ## Rastreabilidade e distribuição: decisões do João (27/11)
 
 Das sugestões de 27/11, ficaram feitos:
@@ -222,7 +231,7 @@ O que estava proposto:
   - Custo: 50 a 300 commits por dia no `main`.
   - Ganho: `git log -- <ficheiro>` passa a mostrar o diploma que mudou cada ficheiro.
   - **Não dá `git blame` por artigo como «este decreto alterou este artigo».** A versão consolidada entra quando o DRE a publica, muitas vezes com várias alterações juntas, e não uma alteração de cada vez. Para isso era preciso reconstruir o histórico de cada diploma a partir das versões (`.versoes.json`), uma versão por commit com a data da alteração, num ramo ou repositório à parte. É um trabalho grande.
-  - Decisão: mudar o commit diário? Fazer o histórico por versões?
+  - Decisão: mudar o commit diário? Fazer o histórico por versões? (O histórico por versões ficou feito a 01/12: ver «Histórico git das versões».)
 - **Ligações cruzadas dentro dos ficheiros.** As relações já existem: 1,42 milhões, em `relacoes` no SQLite, no Parquet e na ferramenta `relacoes` do MCP. Escrevê-las nos ficheiros, como ligações relativas nas citações do texto ou como uma lista «Diplomas relacionados» no fim de cada ficheiro, mexe nos 460 mil ficheiros de `data/`. Isso vai contra «base sólida primeiro» enquanto a auditoria da camada 1 não fechar.
   - Decisão: escrever as ligações nos ficheiros, ou deixá-las nas exportações e no MCP?
 - **Publicar.** O workflow `exportacao.yml` só corre à mão, e o índice de pesquisa já está no Hugging Face.
@@ -455,6 +464,16 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
   - consumo medido: 132 milhões de tokens nos 6.515 dos dois primeiros workflows (≈ 20 mil por diploma, ≈ 11 mil por página). O limite semanal bateu duas vezes (1–2/12). Um lote de medição a 7/12 passou o uso semanal de 2 % para 8 %, mas calhou-lhe 254 páginas (dois códigos de 100+ páginas, divididos por 22 subagentes) e a outra sessão estava a trabalhar ao mesmo tempo, por isso não serve como medida. Repetir com um lote normal e sem outra sessão a correr;
   - para retomar: libertar os lotes com saídas em falta, relançar o workflow (8 faixas, `scripts/ocr/lotes.py --reclamar`) e, no fim, `scripts/ocr/aplicar.py` (já ensaiado: os 6.653 de então passavam todos) no checkout principal, combinado com a sessão coordenadora, depois de uma verificação cega de uma amostra do resultado;
   - nada escrito no `data/`.
+
+## Índice reconstruído a 1/12: local, não publicado
+
+Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/2026». O índice novo é o `rag/indice/indice-0212.sqlite` no checkout principal. Leva os 14 consolidados recolhidos de novo, a atualização até 30/11 e o leitor das revogações. As iniciativas da AR ficam fora.
+
+- **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
+- **Nas 1.298:** a medição está a correr (desde 07/12).
+- **Por decidir (João), depois das 1.298:**
+  - se passa a ser o índice de uso;
+  - se vai para o Hugging Face. Não foi pedido, e a regra é não publicar enquanto a auditoria não fechar.
 
 ## Medir a pesquisa da lexifina: feito em local, sem aceitar os termos (1/12)
 

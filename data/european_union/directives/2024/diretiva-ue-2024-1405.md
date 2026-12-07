@@ -100,6 +100,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/c42aa751-31c6-11ef-a61b-01aa75ed71a1
   date: '2024-06-24'
+- type: transposed_by
+  target: pt:dre:1202480792:por
+  label: null
+  source: null
 article_structure:
   article_count: 4
   section_count: 1
