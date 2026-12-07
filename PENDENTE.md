@@ -17,7 +17,7 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
 - **Índice:** o de 1/12 não leva estes textos. A reconstrução fica com a sessão coordenadora, quando o João decidir.
 - **Parados (decisão do João, 7/12): 289 lotes por corrigir (2.885 diplomas) e os 886 sem rascunho.** Numa amostra de 50 dos que faltavam, 47 estavam caducados ou substituídos e 2 podiam ter efeito (`avaliacao/ocr-dre/vigencia-amostra-2026-12-07.jsonl`). Ficam com a ligação ao PDF. Se se retomar: um filtro barato pela ficha e pelo sumário, medido antes nestes 50; o estado está em `.cache/ocr-dre/corrida/` do worktree, com `scripts/ocr/lotes.py` e `aplicar.py`.
 - **65 com «Revogado pelo …» na nota do DRE, embora a vigência diga em vigor** (`reports/ocr-dre-revogados-pela-nota.jsonl`): ficaram fora do OCR. Revistos a 7/12 contra o texto do diploma revogador, com o resultado de cada um no campo `revisao_2026_12_07`:
-  - **27 com revogação total no texto do revogador:** a citação está letra a letra no acervo, e a prova vai para `reports/vigencia-manual.jsonl`. Passam a «revogado» no próximo `structure`;
+  - **27 com revogação total no texto do revogador:** a citação está letra a letra no acervo, e a prova vai para `reports/vigencia-manual.jsonl`. Passaram a «revogado» no `structure` de 7/12 (`0e36e3819dd`);
   - **12 com revogação só parcial no texto** (exceções, «na parte que for contrária», «no que se refere a centeio», ou outro diploma que ainda remete para eles): ficam como o DRE os dá;
   - **8 com revogação condicional**, à espera de uma portaria ou regulamentação cuja entrada em vigor o acervo não confirma: por confirmar;
   - **13 cujo revogador só tem o PDF** e **1 cujo revogador não o nomeia** (Decreto n.º 3473): por confirmar;
@@ -31,7 +31,7 @@ Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/
 - **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
 - **Nas 1.298:** não se mediu. A corrida de 7/12 foi parada às 12:00, sem resultado. O índice de 1/12 vai ser substituído por outro que leva os textos do OCR do DRE (6.642 diplomas de 1910 a 1959), e esse é que tem de ser medido.
 - **Próximo passo (o João pede a outra sessão quando o OCR estiver no main):**
-  - antes do export, um `structure` no checkout principal, para os registos levarem as 27 provas manuais de 7/12. Atenção: é a primeira corrida depois do OCR e pode mexer noutros registos (a entrada em vigor dos 6.642). Convém um `--dry-run` primeiro;
+  - o `structure` depois do OCR já correu a 7/12 (`0e36e3819dd`, 288 registos, os 27 revogados incluídos);
   - export e reconstrução, uma de cada vez e no Terminal, com outro nome de saída (por exemplo `rag/indice/indice-0712.sqlite`);
   - depois, medir as 221 e as 1.298 com a configuração da 0.1.2 (`--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`), contra `app012-ue-s2` e `app012`.
 
