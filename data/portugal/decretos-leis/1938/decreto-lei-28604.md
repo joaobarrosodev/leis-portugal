@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28604-1938-234171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28604-1938-234171
+  content_url: https://files.diariodarepublica.pt/1s/1938/04/09100/06920692.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1766d945bddf92ed62bb368ef24ffbba0231e4a3867d7d86d333285bda7ca6c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,83 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:36Z'
+  checked_at: '2026-12-07T11:58:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28604
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/04/09100/06920692.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/04/09100/06920692.pdf)
+
+Tendo sido fixado o plano das novas construções, ampliações e melhoramentos dos edifícios liceais;
+
+E sendo necessário aprovar o programa de trabalhos e respectivos encargos;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aprovado o programa de novas construções, ampliações e melhoramentos de edifícios liceais, que baixa assinado pelo Ministro das Obras Públicas e Comunicações e que fica fazendo parte integrante dêste decreto.
+
+§ único. A execução do referido programa compete à Junta das Construções para o Ensino Técnico e Secundário, que pode desde já começar os respectivos trabalhos.
+
+Art. 2.º A aplicação das importâncias a obter por empréstimo, nos termos do artigo 11.º da lei n.º 1:962, de 11 de Dezembro de 1937, será feita pela seguinte forma:
+
+No ano económico de 1938 | 5:000.000$00
+No ano económico de 1939 | 10:340.000$00
+No ano económico de 1940 | 15:190.000$00
+No ano económico de 1941 | 16:200.000$00
+No ano económico de 1942 | 17:270.000$00
+
+§ único. Os saldos que, porventura, fiquem por aplicar em cada ano transitarão para os anos seguintes, nos termos do artigo 26.º do decreto n.º 18:381.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Abril de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costá Leite — Rafael da Silva Neves Duque.
+
+(Para ser presente à Assemblea Nacional).
+
+Programa de novas construções, ampliações e melhoramentos de edifícios liceais, com indicação dos respectivos encargos, a que se refere o artigo 1.º do decreto n.º 28:604, desta data.
+
+ | Contos
+A — Liceus novos: | 
+1) Castelo Branco — 16 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno cedido pela Câmara | 4:300
+2) Chaves — 9 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno a ceder pela Câmara | 3:300
+3) Coimbra — 16 turmas, feminino — liceu novo completo, pronto a funcionar, construído em terreno já pertencente ao Estado (Quinta da Rainha) | 4:500
+4) Faro — 23 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno cedido pela Câmara (Campo de S. Luiz) | 5:000
+5) Lisboa, um liceu na zona ocidental da cidade — 16 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno para cuja aquisição será preciso entrar em negociações com a Câmara | 5:000
+6) Lisboa, D. Filipa de Lencastre — 23 turmas, feminino — acabamento, adaptação e mobiliário do edifício central do Bairro Social do Arco do Cego | 2:900
+7) Lisboa, Gil Vicente — 23 turmas, masculino — liceu novo completo, pronto a funcionar | 5:600
+8) Pôrto, Carolina Michaëlis — 23 turmas, feminino — liceu novo completo, pronto a funcionar, construído em terreno a ceder pela Câmara | 5:000
+9) Santarém — 16 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno cedido pela Câmara | 4:300
+10) Viana do Castelo — 9 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno cedido pela Câmara | 3:300
+11) Viseu — 23 turmas, mixto — liceu novo completo, pronto a funcionar, construído em terreno cedido pela Câmara | 5:300
+B — Ampliações e melhoramentos: | 
+12) Aveiro — 16 turmas, mixto — construção de um corpo de aulas, recreio coberto e instalações de educação física, excepto o gimnásio, com o respectivo mobiliário. A ampliação dos recreios depende da aquisição por parte da Câmara de casas para demolição | 1:130
+13) Braga — 16 turmas, mixto — ampliação e conclusão do corpo de educação física, com o respectivo mobiliário, instalações sanitárias e recreios cobertos | 180
+14) Bragança — 16 turmas, mixto — instalações completas de educação física em terrenos do liceu | 750
+15) Coimbra, D. João III — 23 turmas, masculino — ampliação para liceu de 23 turmas pela construção de um piso em dois corpos do edifício e respectivo mobiliário | 1:150
+16) Évora — 16 turmas, mixto — instalações completas de educação física, adaptação das actuais instalações da escola técnica quando esta sair do corpo do edifício que provisòriamente ocupa e respectivo mobiliário | 890
+17) Guarda — 16 turmas, mixto — transformações no edifício actual para aproveitamento do piso subtérreo, instalações completas de educação física, recreios, terraplenagem e mobiliário para essas instalações | 1:200
+18) Guimarãis — 9 turmas, mixto — acabamento das instalações de educação física e respectivo mobiliário | 280
+19) Leiria — 9 turmas, mixto — ampliação do corpo de aulas e instalações de educação física e respectivo mobiliário. Instalação e vedação dos recreios em terrenos a ceder pela Câmara | 1:100
+20) Portalegre — 12 turmas, mixto — instalações completas de educação física em terrenos anexos ao liceu, que deverão ser expropriados pela Câmara, e respectivo mobiliário | 750
+21) Setúbal — 12 turmas, mixto — instalações completas de educação física em terreno do liceu e vedação dêste, com o mobiliário para essas instalações | 800
+22) Vila Real — 16 turmas, mixto — construção de um corpo de aulas, adaptação do actual edifício e instalações de educação física, com o respectivo mobiliário | 3:000
+23) Lisboa, Pedro Nunes — mixto — beneficiação dos recreios | 100
+24) Lisboa, Camões — 23 turmas, masculino — construção de balneários | 90
+C — Imprevistos (a) | 4:080
+ | 64:000
+
+(a) Por conta desta verba serão satisfeitos os encargos que sejam reconhecidos necessários para as instalações liceais da Horta.
+
+Ministério das Obras Públicas e Comunicações, 21 de Abril de 1938. — O Ministro das Obras Públicas e Comunicações, interino, Manuel Rodrigues Júnior.

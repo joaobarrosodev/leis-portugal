@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29085-1938-352162
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29085-1938-352162
+  content_url: https://files.diariodarepublica.pt/1s/1938/10/24800/14341435.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:04:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89c69b37dc0bd5de8dcb18b068bddd5e2426bcd0b6c171e1e4dc561dd8d26edf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,39 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:04:27Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29085
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/24800/14341435.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/24800/14341435.pdf)
+
+O decreto n.º 28:704, de 26 de Maio do ano corrente, reduziu de 35 por cento os direitos fixados para a importação de bacalhau verde. Estabelecida esta redução em termos gerais, revogou aquele diploma o decreto n.º 27:525, de 15 de Fevereiro de 1937, que concedia aos armadores de navios da pesca do bacalhau idêntica redução de direitos para o bacalhau verde importado em certas condições.
+
+Convém, no entanto, manter a faculdade dada aos armadores pelo decreto n.º 27:525, alargando mesmo para 95 por cento o limite de capacidade de carga então considerado. Com tal medida não se altera a política seguida em matéria de importação de bacalhau; ùnicamente se pretende, com o acôrdo de todos, dar à frota nacional maiores possibilidades de defesa emquanto se não procede à sua reorganização em termos de poder aproveitar ainda mais dos justos benefícios que lhe foram trazidos pela organização corporativa.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É permitida a importação de bacalhau verde aos armadores de navios da pesca do bacalhau, inscritos no respectivo Grémio, cujos navios (veleiros ou veleiros motorizados, excluindo, portanto, os vapores de arrasto) hajam transportado, no retôrno da pesca, bacalhau em quantidade inferior a 95 por cento da capacidade de carga.
+
+§ 1.º As importações deverão ser negociadas globalmente pelo Grémio dos Armadores de Navios da Pesca do Bacalhau, em nome dos armadores referidos no artigo anterior e mediante informação favorável da Comissão Reguladora do Comércio do Bacalhau, referente não só à proveniência, quantidades e qualidade a importar, mas também à época da importação, para efeito de serem utilizadas as instalações de seca existentes.
+
+§ 2.º A quantidade de bacalhau verde a importar nos termos dêste decreto não deve ser superior ao total dos deficits de carga dos navios referidos no corpo do artigo, tendo em atenção o citado limite de 95 por cento.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Outubro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34649-1945-529040
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34649-1945-529040
+  content_url: https://files.diariodarepublica.pt/1s/1945/06/12300/04920492.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41f47581b826b965127706885f320fa04e107957f1184821ea04b35963d7f4cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:27Z'
+  checked_at: '2026-12-07T11:58:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34649
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12300/04920492.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12300/04920492.pdf)
+
+O Cofre de Previdência dos Sargentos de Terra e Mar, cujos fundos, segundo as disposições legais por que se rege, só podem ser aplicados em títulos de dívida pública, cuja taxa de juro tem vindo sucessivamente baixando, está sofrendo uma crescente deminuição das suas receitas que muito agrava a sua situação financeira, ao que se torna necessário e urgente fazer face.
+
+Considerando os grandes benefícios que o mesmo Cofre vem prestando às famílias dos sargentos falecidos, geralmente desprovidas de recursos;
+
+Tendo em atenção o regime já experimentado em organismos congéneres e o parecer favorável da Inspecção de Seguros;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O artigo 14.º do decreto com fôrça de lei n.º 14:589, de 18 de Novembro de 1927, é substituido pela seguinte forma:
+
+Artigo 14.º Os fundos do Cofre poderão ser aplicados em:
+
+a) Títulos da dívida pública portuguesa;
+
+b) Títulos garantidos pelo Estado;
+
+c) Aquisição de imóveis;
+
+d) Primeiras hipotecas sôbre prédios urbanos situados no continente.
+
+§ 1.º A parte dos fundos aplicada na aquisição de imóveis, incluindo as primeiras hipotecas, não deve exceder 50 por cento do total das reservas e a quantia emprestada em primeira hipoteca não pode exceder 75 por cento do valor do prédio hipotecado.
+
+§ 2.º A parte dos fundos aplicada na compra de títulos garantidos pelo Estado não pode exceder 25 por cento do total das reservas.
+
+§ 3.º Os capitais do Cofre e os bens em que forem investidos serão, como os subsídios, impenhoráveis e isentos de quaisquer contribuições ou impostos.
+
+§ 4.º Os fundos do Cofre em numerário, emquanto não tiverem aplicação, serão depositados na Caixa Económica Portuguesa e os títulos e outra documentação representativa de fundos estarão arrecadados em cofre de três chaves, à prova de fogo, de que serão claviculários o presidente, o vogal tesoureiro e o vogal secretário da direcção.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Junho de 1945. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

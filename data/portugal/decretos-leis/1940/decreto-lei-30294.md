@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30294-1940-195976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30294-1940-195976
+  content_url: https://files.diariodarepublica.pt/1s/1940/02/04200/01540154.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 415e0d77b87e483f171b62becda5f10cd1954029d5f312ff44d49dea9ba96ec8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,35 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:03Z'
+  checked_at: '2026-12-07T11:58:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30294
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/02/04200/01540154.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/02/04200/01540154.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Às infracções dos preceitos legais que regulam a realização e pagamento das despesas públicas serão aplicadas as sanções respectivas nos termos da legislação vigente, podendo porém a entidade a que competir o julgamento das contas ou o exame e verificação dos documentos de despesa dos Ministérios, quando das infracções praticadas não tenha havido dano para o Estado e não se revele o propósito de fraude, relevar a responsabilidade em que os infractores incorreram ou reduzi-la, condenando-os no pagamento de uma multa até 10.000$, segundo a gravidade das faltas.
+
+§ único. Quando a infracção tiver sido verificada no exame dos documentos de despesa dos Ministérios, para a imposição da multa a que se refere a parte final dêste artigo, será organizado processo de harmonia com o disposto no artigo 7.º do decreto-lei n.º 29:174, de 24 de Novembro de 1938, na parte aplicável.
+
+Art. 2.º O disposto neste decreto será aplicável às responsabilidades verificadas em processos já julgados se, dentro de sessenta dias a partir da data da publicação dêste diploma, ou da data da intimação do acórdão, os responsáveis condenados requererem a revisão da decisão que os condenou, tendo o direito, quando esta não seja mantida, ao reembôlso das importâncias pagas.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Fevereiro de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

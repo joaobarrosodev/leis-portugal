@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32005-1942-313270
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32005-1942-313270
+  content_url: https://files.diariodarepublica.pt/1s/1942/05/10400/03710372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b21e8e06f21735710bc34b410e755228633950b9c2c8e025c83d30e415747ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:12Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/05/10400/03710372.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/05/10400/03710372.pdf)
+
+Atendendo a que, por fôrça do artigo 25.º do decreto de 8 de Fevereiro de 1883, ficou a pertencer ao Município de Tabuaço o prédio rústico e urbano, sito naquela vila, onde, em execução da proposta dos beneméritos Bernardino de Sena de Macedo Pinto, José Ferreira de Macedo Pinto e Joaquim Ferreira de Macedo Pinto, passou a funcionar a cadeira complementar de instrução primária com aplicação à agricultura e a biblioteca anexa à mesma cadeira, seu material didáctico e mobiliário, sob a protecção e fiscalização do Estado;
+
+Atendendo a que o decreto com fôrça de lei n.º 19:909, de 19 de Junho de 1931, transferiu para a Direcção Geral do Ensino Primário a posse do prédio, com seu mobiliário e material didáctico, e mandou entregar à Escola Prática de Agricultura de Santo Tirso os livros e armários que constituíam a biblioteca, o que representa afectação diversa da que podia ser dada de harmonia com o diploma primeiramente citado;
+
+Atendendo a que, nestas condições, é inteiramente justo restituir ao Município estes bens, como o mesmo Município tem reclamado, no elevado intuito de defender a perpetuïdade de uma benemerência de tam útil finalidade;
+
+Atendendo a que esta medida é perfeitamente conciliável com a futura aplicação dêstes bens ao ensino profissional ou preprofissional, tanto quanto possível dentro da orientação dos referidos beneméritos, quando se estabelecer o plano da distribuïção das escolas de ensino técnico;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Ministério das Finanças, por intermédio da Direcção Geral da Fazenda Pública, a devolver à Câmara Municipal do concelho de Tabuaço o domínio e posse do prédio rústico e urbano, sito na vila dêste nome, onde à data da publicação do decreto n.º 19:909, de 19 de Junho de 1931, funcionava a Escola Profissional de Arboricultura e Horticultura Macedo Pinto, com todo o material didáctico e mobiliário que nêle se encontrarem à data da publicação do presente decreto-lei, e bem assim os livros e armários que constituem a biblioteca anexa à mesma Escola.
+
+§ 1.º Esta devolução será realizada por auto a lavrar na respectiva Secção de Finanças, logo que a Câmara Municipal instale convenientemente as escolas de ensino primário que funcionam no prédio.
+
+§ 2.º A mesma devolução será isenta de sisa e de qualquer outro imposto.
+
+Art. 2.º O prédio a que se refere o artigo 1.º poderá ser aplicado à instalação de uma escola de sentido profissional ou preprofissional, se no plano da rêde de distribuïção destas escolas aparecer alguma localizada em Tabuaço, respeitando-se, tanto quanto possível, as características indicadas pelos instituïdores da Escola Profissional de Arboricultura e Horticultura Macedo Pinto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Maio de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

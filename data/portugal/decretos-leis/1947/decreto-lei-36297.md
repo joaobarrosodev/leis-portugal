@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36297-1947-185945
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36297-1947-185945
+  content_url: https://files.diariodarepublica.pt/1s/1947/05/11700/04510452.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:41:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18d98d7c0b2c907dc27eb1e29604c4b0bea5adee17cec35091cee03044901793
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:41:31Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36297
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/11700/04510452.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/11700/04510452.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Ao abrigo do preceituado no artigo 4.º do decreto-lei n.º 31:665, de 22 de Novembro de 1941, e no artigo 3.º da Reforma Aduaneira, aprovada pelo mesmo decreto-lei, passam a ter nova redacção as disposições a seguir mencionadas da aludida Reforma:
+
+Artigo 201.º . . . . . . . . . . . . . . . .
+
+§ único. Os candidatos a estes concursos poderão também apresentar certidões de outras habilitações que possuam.
+
+. . . . . . . . . . . . . . . . . . . . . . .
+
+Artigo 203.º O júri, julgando da suficiência dos documentos apresentados e das reclamações feitas, formulará a lista definitiva dos candidatos, por ordem alfabética, a qual será publicada no Diário do Governo, com a indicação dos dias em que devem realizar-se as provas escritas.
+
+. . . . . . . . . . . . . . . . . . . . . . .
+
+Artigo 211.º . . . . . . . . . . . . . . . .
+
+§ 1.º Nenhuma nomeação ou promoção se fará sem que o interessado satisfaça os requisitos para tal fim exigidos por disposição de carácter geral e sem que a junta médica do Ministério das Finanças ou a junta distrital de saúde, a que, conforme os casos, deve ser submetido para este efeito, declare que tem robustez física bastante para exercer as suas funções em qualquer das alfândegas do continente e ilhas adjacentes.
+
+Nos casos de primeira nomeação as juntas comprovarão também se os indivíduos a nomear padecem de doença, deformidade ou defeito físico que prejudique a disciplina, o exercício e prestígio das funções aduaneiras ou impeça o bom desempenho do serviço.
+
+§ 2.º . . . . . . . . . . . . . . . . . . .
+
+§ 3.º . . . . . . . . . . . . . . . . . . .
+
+§ 4.º . . . . . . . . . . . . . . . . . . .
+
+Art. 2.º O presente decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Maio de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

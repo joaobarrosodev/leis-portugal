@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36283-1947-185878
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36283-1947-185878
+  content_url: https://files.diariodarepublica.pt/1s/1947/05/11100/04260426.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:41:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e6a62d818bb90be911ad975da3cc42b813c3007654e016c9b662b20ca8b60452
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:41:21Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36283
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/11100/04260426.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/11100/04260426.pdf)
+
+Tendo-se reconhecido que o disposto nos artigos 24.º e 27.º do decreto-lei n.º 23:836, de 10 de Maio de 1934, carecia de modificação;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os artigos 24.º e 27.º do decreto-lei n.º 23:836, de 10 de Maio de 1934, passam a ter a seguinte redacção:
+
+Artigo 24.º É criada a Escola de Alunos Marinheiros, onde será ministrada a instrução militar e a instrução geral preparatória dos alunos marinheiros destinados ao serviço da armada.
+
+§ 1.º A Escola de Alunos Marinheiros poderá estar anexa à Escola de Mecânicos e servir também para nela ser ministrada a instrução dos recrutas da armada, dos monitores, ou qualquer outra.
+
+§ 2.º Enquanto a Escola de Alunos Marinheiros estiver anexa à Escola de Mecânicos deverá o cargo de 1.º comandante das duas Escolas ser exercido pelo mesmo oficial e o cargo de 2.º comandante da primeira ser desempenhado por oficial mais moderno que o da segunda. Existindo serviços comuns às duas Escolas, será determinado pelo 1.º comandante quais os que ficarão a cargo de cada uma delas.
+
+Artigo 27.º É criado o conselho administrativo da Escola de Mecânicos, tendo como presidente o 1.º comandante, vogal o 2.º comandante e secretário-tesoureiro o chefe do serviço de contabilidade. A este conselho competirá também o serviço da administração da Escola de Alunos Marinheiros, quando anexa à Escola de Mecânicos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 16 de Maio de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

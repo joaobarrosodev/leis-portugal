@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38196-1951-323735
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38196-1951-323735
+  content_url: https://files.diariodarepublica.pt/1s/1951/03/04700/01950196.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98384f1b81b6fcb45e48cc9f9296e12f9f3556110c80ea1c9e76c593445e093d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:00Z'
+  checked_at: '2026-12-07T11:58:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38196
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/04700/01950196.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/04700/01950196.pdf)
+
+1. De harmonia com o disposto no artigo 40.º do Decreto-Lei n.º 35:434, de 31 de Dezembro de 1945, funciona anexa à Junta Autónoma de Estradas a Comissão de Pontes, organismo cujas atribuições e constituição foram definidas no artigo 12.º do Decreto-Lei n.º 26:117, de 23 de Novembro de 1935.
+
+Consistem tais atribuições na verificação da estabilidade, segurança e conservação das pontes e obras importantes, metálicas ou de betão armado, em harmonia com as disposições dos respectivos regulamentos; quanto à sua constituição, é a Comissão presidida pelo presidente da Junta Autónoma de Estradas e conta como vogais professores de resistência de materiais e de pontes das escolas portuguesas de engenharia, um representante da Direcção-Geral de Caminhos de Ferro, o director dos Serviços de Pontes, o director do Laboratório de Engenharia Civil e um engenheiro secretário.
+
+2. Verifica-se que nos últimos anos a actividade da Comissão de Pontes tem sido pràticamente nula: a sua última reunião teve lugar no dia 25 de Janeiro de 1948. Apenas tem tido utilização o equipamento de que dispõe a Comissão, através dos técnicos da Junta Autónoma de Estradas, na realização de ensaios em pontes construídas por esta entidade.
+
+O facto não é de estranhar, pois entretanto, pelo Decreto-Lei n.º 35:937, de 19 de Novembro de 1946, foi criado o Laboratório de Engenharia Civil, que chamou a si a referida verificação da estabilidade e segurança das obras importantes realizadas ou em projecto, dispondo para tal de uma sólida organização técnica e da necessária aparelhagem de medida e de ensaio.
+
+3. Porque reconhece ser esta a solução mais correcta para o problema, resolve o Governo extinguir a Comissão de Pontes e transferir as suas atribuições para o Laboratório de Engenharia Civil.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É extinta a Comissão de Pontes, que, nos termos do artigo 40.º do Decreto-Lei n.º 35:434, de 31 de Dezembro de 1945, funciona anexa à Junta Autónoma de Estradas, e transferidas as suas atribuições e os seus arquivo, aparelhagem e mais pertences para o Laboratório de Engenharia Civil.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Março de 1951. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

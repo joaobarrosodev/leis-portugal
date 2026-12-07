@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32769-1943-595916
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32769-1943-595916
+  content_url: https://files.diariodarepublica.pt/1s/1943/04/08600/02610262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: afb80fd13543628e7f179746d7ad03f3e5a74234d44e48783b7609494645856e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +89,47 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:30Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32769
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/08600/02610262.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/08600/02610262.pdf)
+
+Com o fim de obviar às possíveis conseqüências de um excesso de meio circulante, e tendo sempre em conta os superiores interêsses da economia nacional, tem sido política do Govêrno intervir oportunamente no mercado de títulos por meio de emissões destinadas a reabsorver aquele excesso.
+
+Verifica-se, porém, que a economia particular absorveu já quási a totalidade dos títulos emitidos naquelas condições, pelo que, na previsão de que se mantenha o mesmo ritmo da sua procura, o Govêrno resolve desde já emitir um novo título com características que lhe permitam aplicá-lo também à conversão facultativa de outros empréstimos cuja remissibilidade se aproxima.
+
+As actuais condições do mercado monetário permitiriam decerto ao Govêrno emitir títulos com uma taxa de juro sensìvelmente inferior à do último empréstimo. Entende, porém, que, dado o limite alcançado na evolução decrescente das taxas dos seus títulos, lhe cumpre firmar agora para os seus empréstimos uma política de maior estabilização em tôrno daquela taxa, de modo a evitar quanto possível o inconveniente das alterações bruscas, mas sem deixar de acompanhar as actuáis tendências do mercado de capitais.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É o Govêrno autorizado a contrair um empréstimo interno consolidado, denominado «Consolidado de 2 3/4 por cento, 1943», na importância total de 1.000:000.000$, em séries de 100:000.000$ cada uma, cujo encargo efectivo, excluídas as despesas da emissão, não poderá exceder 3 por cento, podendo emitir desde já a respectiva Obrigação Geral pela totalidade.
+
+§ único. O Estado reserva-se o direito de, decorridos que sejam dez anos sôbre a data da emissão dêste empréstimo, proceder à sua conversão ou remissão, ao par, das respectivas obrigações.
+
+Art. 2.º Êste empréstimo, cuja emissão e serviço ficarão a cargo da Junta do Crédito Público, será representado em títulos de uma e dez obrigações, de cupão, do valor nominal de 1.000$ cada uma, que vencerão o juro de 2 3/4 por cento ao ano, pagável aos trimestres, em 15 de Junho, 15 de Setembro, 15 de Dezembro e 15 de Março de cada ano, tendo o primeiro cupão o seu vencimento no dia 15 de Junho do corrente ano.
+
+Art. 3.º O pagamento dos encargos dêste empréstimo é garantido pelas receitas gerais do Estado, sendo extensivas aos respectivos títulos as garantias, isenções e direitos consignados nos artigos 57.º, 58.º, 59.º e 60.º da lei n.º 1:933, de 13 de Fevereiro de 1936.
+
+Art. 4.º É autorizado o Ministro das Finanças a realizar com a Caixa Geral de Depósitos, Crédito e Previdência ou com os estabelecimentos bancários nacionais quaisquer contratos para a colocação dos títulos ou a fazer esta por meio de subscrição pública ou venda no mercado.
+
+Art. 5.º Será inscrita no orçamento do Ministério das Finanças para o ano económico de 1943 a verba necessária ao pagamento dos juros dos títulos dêste empréstimo vencíveis em Junho, Setembro e Dezembro; as despesas de emissão, incluídas as de trabalhos extraordinários que forem autorizados, serão pagas pela verba do artigo 9.º do orçamento do mesmo Ministério.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Abril de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

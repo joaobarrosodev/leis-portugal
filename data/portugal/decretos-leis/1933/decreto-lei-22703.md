@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22703-1933-320480
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22703-1933-320480
+  content_url: https://files.diariodarepublica.pt/1s/1933/06/13500/10091009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43edd97d845ac1c8e3448f0915f57dee0aff3a9792d2caac752dfcbc01e12425
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:34Z'
+  checked_at: '2026-12-07T11:58:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22703
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/13500/10091009.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/13500/10091009.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. São reforçadas, conforme mapa anexo ao presente decreto e que dêle faz parte integrante e baixa assinado pelos Ministros das Finanças e do Comércio, Indústria e Agricultura, com a importância total de 5.800$ as verbas no mesmo indicadas e descritas no orçamento das despesas do Ministério do Comércio, Indústria e Agricultura aprovado para o corrente ano económico de 1932-1933, anulando-se concorrente quantia nas dotações descritas no referido mapa.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Junho de 1933. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.
+
+Mapa a que se refere o decreto n.º 22:673, da presente data, que faz parte integrante do mesmo e baixa assinado pelos Ministros das Finanças e do Comércio, Indústria e Agricultura
+
+Capítulo | Artigo | Designação da despesa | Importâncias do refôrço
+
+2.º | | CAPÍTULO 2.º — Serviços gerais do Ministério — Inspecção Superior de Agricultura — Despesas com o material: |
+
+| 14.º | Material de consumo corrente: 2) Diversos não especificados | 1.000$00
+
+7.º | | CAPÍTULO 7.º — Inspecção Técnica das Indústrias e Comércio Agrícolas — Delegação do Pôrto — Despesas com o pessoal: |
+
+| 547.º-A | Remunerações certas ao pessoal em exercício: 1) Pessoal dos quadros aprovados por lei: 1 delegado, gratificação | 4.800$00
+
+| | | 5.800$00
+
+Capítulo | Artigo | Designação da despesa | Importâncias que se anulam
+
+2.º | | CAPÍTULO 2.º — Serviços gerais do Ministério — Inspecção Superior de Agricultura — Pagamento de serviços: |
+
+| 15.º | Despesas de higiene, saúde e confôrto: Luz, aquecimento, água e lavagem | 1.000$00
+
+7.º | | CAPÍTULO 7.º — Inspecção Técnica das Indústrias e Comércio Agrícolas — Delegação do Pôrto — Diversos encargos: |
+
+| 555.º | Encargos das instalações: Rendas de casa | 4.800$00
+
+| | | 5.800$00
+
+Paços do Govêrno da República, 19 de Junho de 1933. — Os Ministros das Finanças e do Comércio, Indústria e Agricultura — António de Oliveira Salazar — Sebastião Garcia Ramires.

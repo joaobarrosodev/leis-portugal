@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25378-1935-577481
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25378-1935-577481
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/11400/06940694.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1a8e7785a059808da94b4cffe0206dd803fb2dfa03dbea590a085d2d07cd47b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:59Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25378
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11400/06940694.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11400/06940694.pdf)
+
+Considerando que o decreto n.º 22:210, de 16 de Fevereiro de 1933, autoriza, emquanto o Estado não tiver potris de recria, a entregar os poldros de dois anos, comprados pela remonta a lavradores produtores de cavalos para o exército, registados na remonta, e que a esta ofereçam a garantia da precisa idoneidade;
+
+Considerando que, nos termos daquele diploma, foram celebrados contratos, visados pelo Tribunal de Contas em 14 de Julho de 1933, que vigoraram no período de 1 daquele mês a 30 de Junho de 1934;
+
+Considerando que se mantêm as circunstâncias que determinaram a realização dos mesmos contratos e que ao Estado convém que êstes continuem a executar-se;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São considerados válidos por um novo período de dezóito meses, que finda em 31 de Dezembro de 1935, os contratos de 29 de Março de 1933, com o visto do Tribunal de Contas de 14 de Julho do mesmo ano, realizados pelo conselho administrativo da 4.ª Repartição da 2.ª Direcção Geral do Ministério da Guerra (Serviços de remonta) para a recria de poldros de dois anos.
+
+§ único. Estes contratos serão rescindidos desde que não convenham a qualquer das partes contratantes, e caducarão se fôr efectivada a criação de potris do Estado.
+
+Art. 2.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Maio de 1935. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

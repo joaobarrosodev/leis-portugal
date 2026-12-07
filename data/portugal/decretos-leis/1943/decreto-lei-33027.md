@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33027-1943-400249
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33027-1943-400249
+  content_url: https://files.diariodarepublica.pt/1s/1943/09/19200/05900590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5da4a45585d58d052608ba689c10f824d768e3c0a2772ec0c7ad3e4d0b70f8a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:14Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/19200/05900590.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/19200/05900590.pdf)
+
+Tendo em vista o disposto no artigo 13.º e seus parágrafos do decreto n.º 22:788, de 29 de Junho de 1933, mas atendendo a que o laboratório de máquinas do Instituto Superior Técnico não está actualmente em funcionamento por ter saído do seu antigo local e estar aguardando instalação definitiva;
+
+Considerando que os trabalhos em curso no laboratório de ensaios mecânicos do Instituto Português de Combustíveis não devem sofrer interrupção e que, portanto, é urgente instalar provisòriamente êste laboratório, para o que o decreto n.º 33:009, de 27 de Agosto de 1943, já atribuíu a necessária verba;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É autorizado o Instituto Português de Combustíveis a celebrar contrato de arrendamento de uma casa para instalação do laboratório de ensaios mecânicos, independentemente do limite de renda fixado no artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Setembro de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

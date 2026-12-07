@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37079-1948-372788
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37079-1948-372788
+  content_url: https://files.diariodarepublica.pt/1s/1948/09/22900/10211021.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e593aede1dc95c82901ad1f39e786a5b49e9072e9d65bfb83f71b1c88a9e858
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,35 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:41Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37079
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/22900/10211021.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/22900/10211021.pdf)
+
+O número de candidatos à matrícula nas escolas do magistério primário tem vindo sucessivamente aumentando, e de tal maneira que o limite fixado no Decreto-Lei n.º 32:243, de 5 de Setembro de 1942, já não permite este ano a admissão de todos os que pretendem ser diplomados por aquelas escolas. Por outro lado, a criação de escolas de ensino primário cada vez em maior número, em execução metódica e crescente do Plano dos Centenários, torna cada vez mais necessária a formação de novos professores.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É autorizado o Ministro da Educação Nacional a elevar no ano lectivo de 1948-1949, de harmonia com as necessidades do ensino, o número de alunos previsto no artigo 9.º do Decreto-Lei n.º 32:243, de 5 de Setembro de 1942, e a nomear em comissão, nesse ano e no imediato, o pessoal docente indispensável, de modo que não exceda um professor por cada turma que venha a funcionar a mais em cada escola.
+
+§ único. Os encargos resultantes da aplicação deste artigo serão pagos, em cada ano, pelas disponibilidades orçamentais das verbas de pessoal do respectivo ano económico.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Setembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

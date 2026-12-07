@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37082-1948-371637
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37082-1948-371637
+  content_url: https://files.diariodarepublica.pt/1s/1948/10/23100/10361036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f500b44dba5c6fc1963dc641f6776db37702064f2cde457faefb4608c07cebec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,67 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:06Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37082
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/23100/10361036.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/23100/10361036.pdf)
+
+Com a reforma dos depósitos, promulgada pelo Decreto-Lei n.º 36:611, de 24 de Novembro de 1947, ficou tàcitamente desintegrado do Depósito Geral de Material de Guerra o Museu Militar, estabelecimento em que se guardam boa parte das nossas glórias militares e que lògicamente deve formar, com o Arquivo Histórico e com a Comissão de História Militar, um todo único na dependência do Estado-Maior do Exército.
+
+Sendo agora necessário legalizar a situação do pessoal do Museu já inscrito no orçamento anual do Estado mas com situação jurídica não completamente esclarecida segundo o parecer das estações competentes;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O Museu Militar fica na directa dependência do Estado-Maior do Exército e a sua administração exerce-se por intermédio de um conselho administrativo eventual, que presta contas ao conselho administrativo da 3.ª Direcção-Geral do Ministério da Guerra.
+
+Art. 2.º A direcção do Museu Militar é exercida por um oficial na situação de reserva, de graduação não inferior a coronel, assistido por um subdirector e por um adjunto, também oficiais na situação de reserva, respectivamente oficial superior e capitão ou subalterno. Para o serviço de guarda das salas o Museu disporá do número de praças reformadas que for autorizado por despacho ministerial, tendo em atenção as necessidades do seu regular funcionamento.
+
+Art. 3.º O pessoal civil do Museu Militar é constituído por:
+
+a) Pessoal contratado:
+
+1 terceiro-oficial.
+
+1 chefe de guardas.
+
+2 guardas de noite.
+
+1 segundo-contínuo.
+
+1 porteiro.
+
+b) Pessoal assalariado:
+
+1 carpinteiro decorador.
+
+1 carpinteiro.
+
+1 serralheiro-espingardeiro.
+
+5 serventes.
+
+§ único. O pessoal contratado e assalariado a que este artigo se refere será abonado dos vencimentos e salários a que tiver direito, até 31 de Dezembro do corrente ano, em conta das disponibilidades existentes nas respectivas verbas inscritas no actual orçamento do Ministério da Guerra, devendo considerar-se devidamente legalizados, para todos os efeitos, os pagamentos efectuados pelas mesmas dotações a partir de 1 de Janeiro de 1948.
+
+Art. 4.º Ao pessoal civil do Museu Militar são aplicáveis as disposições dos artigos 11.º, 12.º e 13.º e seu § único do Decreto-Lei n.º 36:611, de 24 de Novembro de 1947.
+
+§ 1.º Ao chefe de guardas compete o vencimento-base correspondente à letra R dos grupos estabelecidos pelo artigo 12.º do Decreto-Lei n.º 26:115, de 23 de Novembro de 1935.
+
+§ 2.º Ao actual chefe de guardas será abonada, a título de compensação, a diferença entre a sua anterior remuneração e a que fica auferindo nos termos deste decreto-lei, a qual será considerada como vencimento, para todos os efeitos legais, nomeadamente os de aposentação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Outubro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

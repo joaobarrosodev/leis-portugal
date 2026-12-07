@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30845-1940-201188
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30845-1940-201188
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/25600/12601261.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dcc52fa308820f2cd7d7f903b52116cce8413893eccba74f24360d68240eea70
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:19Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30845
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25600/12601261.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25600/12601261.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Guerra, um crédito especial da quantia de 1:000.000$, a qual reforça a verba da alínea a) «Diversas despesas a realizar com a convocação à fileira de praças e oficiais na situação de disponibilidade para exercícios militares e outros encargos com os mesmos exercícios» do n.º 1) do artigo 555.º, capítulo 18.º «Serviços de Instrução Militar» (Manobras Anuais), do orçamento do segundo, dos referidos Ministérios em vigor no corrente ano económico.
+
+Art. 2.º O refôrço autorizado pelo artigo anterior é compensado com as quantias abaixo descritas, na soma de 1:000.000$, que são anuladas nas seguintes verbas do orçamento do Ministério da Guerra decretado para 1940:
+
+CAPÍTULO 5.º
+
+Serviços Gerais do Ministério da Guerra
+
+Despesas Gerais
+
+Artigo 97.º, n.º 2), alínea a):
+
+4.026:000 rações de forragens para 11:000 solípedes, a 5$80 | 600.000$
+
+CAPÍTULO 9.º
+
+Arma de Infantaria
+
+Oficiais
+
+Artigo 149.º:
+
+1) Pessoal dos quadros aprovados por lei | 400.000$
+
+Soma das anulações | 1:000.000$
+
+Art. 3.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Novembro de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

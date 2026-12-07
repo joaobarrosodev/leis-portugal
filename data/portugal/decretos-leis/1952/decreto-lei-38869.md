@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38869-1952-668878
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38869-1952-668878
+  content_url: https://files.diariodarepublica.pt/1s/1952/08/18600/08450846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67db36926b5803bf5eba319f05c3840fba862b54035f2ef8f536fa2ae67a82ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +89,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:53Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38869
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/18600/08450846.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/18600/08450846.pdf)
+
+Obedecendo a plano de fomento prèviamente traçado, foi decidido adquirir-se nos Estados Unidos da América do Norte, ao abrigo do Plano Marshall, parte do equipamento destinado a ser utilizado nos aeroportos de Luanda, Vila Luso, Lourenço Marques, Beira e Lumbo.
+
+Correspondendo aos desejo do Governo Português, a M. S. A. (Mutual Security Agency) depois de aprovar as projectadas aquisições, emitiu a correspondente autorização de compra, e, com base nesta, a Comissão Técnica de Cooperação Económica Externa habilitou o Ministério do Ultramar, que actuou na qualidade de representante dos Governos das províncias ultramarinas de Angola e Moçambique, com a correlativa subautorização. Mas, como o Governo Português consentiu na adopção do método de liquidação directa, previsto no regulamento n.º 1 privativo do E. C. A., § 201.17, serão os fornecedores americanos por esta pagos por conta de um dos empréstimos que, no quadro do Plano Marshall, foram negociados com o Governo dos Estados Unidos da América do Norte, sem imediato dispêndio para Angola e Moçambique.
+
+Convém agora estabelecer o modo segundo o qual as referidas províncias ultramarinas terão de liquidar as responsabilidades assim contraídas para com o Governo Central.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Serão inscritos no Fundo de Fomento Nacional, pelo contravalor em escudos, os créditos resultantes da utilização da ajuda directa da M. S. A. na liquidação dos fornecimentos de material para os aeroportos de Luanda, Vila Luso, Lourenço Marques, Beira e Lumbo.
+
+Art. 2.º O Fundo de Fomento Nacional e o Ministério do Ultramar, na qualidade de representante dos Governos das províncias ultramarinas de Angola e Moçambique, regularão por contrato o reembolso dos créditos convertidos a escudos.
+
+Art. 3.º A partir da entrada em vigor do presente decreto-lei poderão ser da M. S. A. solicitadas as cartas de compromisso, cujo valor máximo será de 630:000 dólares, assim distribuído:
+
+Governo da província ultramarina de Angola | $ 150:000
+Governo da província ultramarina de Moçambique | $ 480:000
+
+Art. 4.º Ficarão os referidos Governos da província obrigados a inscrever nos orçamentos anuais as verbas necessárias, segundo os termos do contrato celebrado com o Fundo de Fomento Nacional, para suportar o reembolso e demais encargos.
+
+Art. 5.º O movimento de fundos destinados ao reembolso dos créditos e pagamento dos seus juros será feito, sem dependência de quaisquer autorizações ou formalidades, pelo Banco Nacional Ultramarino quanto ao crédito sobre a província ultramarina de Moçambique e pelo Banco de Angola quanto ao crédito sobre a província ultramarina de Angola.
+
+§ único. Os Governos das províncias ultramarinas de Angola e Moçambique habilitarão respectivamente o Banco de Angola e o Banco Nacional Ultramarino com os fundos necessários.
+
+Art. 6.º Este decreto-lei entrará imediatamente em vigor na metrópole e em Angola e Moçambique.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Agosto de 1952. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser publicado no Boletim Oficial de Angola e de Moçambique. — M. M. Sarmento Rodrigues.

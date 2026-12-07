@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30769-1940-196486
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30769-1940-196486
+  content_url: https://files.diariodarepublica.pt/1s/1940/10/23000/11731174.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b047cdf8cd9087fcc55c77e806a65db7be8ab12c83676df07ec9c42ec78b2252
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:08Z'
+  checked_at: '2026-12-07T11:58:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30769
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/10/23000/11731174.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/10/23000/11731174.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Guerra, um crédito especial da quantia de 1:100.000$, a qual reforça com 800.000$ a verba da alínea a) «Despesas resultantes da compra de artigos de armamento e equipamento para as diversas armas e serviços do exército, a efectuar nas fábricas e oficinas dependentes do Ministério da Guerra e na indústria particular» do n.º 2) do artigo 96.º, e com 300.000$ a da alínea a) «Despesas de reparação e beneficiação para conservação e aproveitamento do material aeronáutico e dos artigos de armamento e equipamento, em depósito ou em serviço, das diversas armas e serviços do exército que não disponham de verbas privativas destinadas a êsse fim, a efectuar nas fábricas e oficinas dependentes do Ministério da Guerra e na indústria particular» do n.º 2) do artigo 97.º, ambas do capítulo 5.º do orçamento do segundo daqueles Ministérios em vigor no corrente ano económico.
+
+Art. 2.º O refôrço autorizado pelo artigo anterior é compensado com 1:100.000$ resultantes da venda de sucatas, importância que reforça o artigo 85.º «Diversas receitas não classificadas» do capítulo 4.º «Taxas — Rendimentos de diversos serviços» do orçamento geral das receitas do Estado decretado para 1940.
+
+Art. 3.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Outubro de 1940. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

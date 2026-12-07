@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23254-1933-324496
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23254-1933-324496
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/27000/20492050.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 738f7c982e5b21a1f66f03e5d245277c509500f5a90d392d7944b111cd70b515
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:36Z'
+  checked_at: '2026-12-07T11:58:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23254
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27000/20492050.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27000/20492050.pdf)
+
+Havendo dúvidas sôbre a forma de se realizarem as restituïções dos adicionais pertencentes às câmaras municipais e a outras entidades, liquidados e cobrados eventualmente com as contribuïções do Estado, quando estas forem anuladas;
+
+Convindo que a restituïção das contribuïções anuladas seja feita aos interessados pela sua totalidade;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Quando haja lugar a restituïções de importâncias cobradas eventualmente, o Estado restituïrá toda a importância que tiver arrecadado, pela tesouraria da Fazenda Pública onde se tiver efectuado o pagamento.
+
+§ 1.º Nas contas públicas porém só entrará em despesa, como restituïção, a parte que competir ao Estado.
+
+§ 2.º Nas entregas a fazer às câmaras municipais ou quaisquer outras entidades por conta das quais se arrecadem receitas serão descontadas as importâncias dos respectivos adicionais compreendidos na anulação, que entrarão nos cofres do Estado como reposições abatidas aos pagamentos.
+
+§ 3.º As repartições de finanças enviarão às entidades interessadas nota dos descontos que se efectuarem por motivo do reembôlso, sendo tais notas documento bastante para aquelas escriturarem em despesa a importância descontada.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Novembro de 1933. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26021-1935-537186
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26021-1935-537186
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/25700/16191619.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81e1577d43fc5c406f8e6b24106169f626d00e58d26f2276788a425169d296a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:19Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26021
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25700/16191619.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25700/16191619.pdf)
+
+Determina o artigo 2.º da lei n.º 1:667, de 8 de Setembro de 1929, que os bens que forem propriedade das Misericórdias e outros organismos de beneficência privada possam ser alienados, nos termos da lei n.º 1:403, de 14 de Fevereiro de 1923.
+
+Pelo decreto n.º 12:303, de 11 de Setembro de 1926, foi permitido às associações de socorros mútuos, e, portanto, também às suas caixas económicas, alienar em leilão, devidamente anunciado, os bens que adquirirem para segurança dos capitais que tiverem emprestado sob garantia hipotecária. Não está porém previsto o caso de caixas económicas que sejam instituïções de beneficência, e não é êste caso inédito, pois há pelo menos uma — a Caixa Económica de Angra do Heroísmo — que ainda recentemente expôs ao Govêrno a sua situação sob êste ponto de vista.
+
+Na verdade, não lhes sendo aplicável, visto que não são dependência de associações de socorros mútuos, o disposto no decreto n.º 12:303, têm as instituïções dessa natureza de socorrer-se do processo mais moroso e complicado da referida lei n.º 1:403. No entanto, tal processo não se coaduna com a natureza das operações de crédito por elas realizadas, o que não obsta a que tenha integral aplicação quanto aos bens que estejam afectados ao cumprimento dos seus fins humanitários.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Às caixas económicas cujo fim exclusivo seja a beneficência é permitida a alienação, nos termos do § único do artigo 2.º do decreto n.º 12:303, de 11 de Setembro de 1926, dos bens imóveis que adquirirem para reembôlso dos seus créditos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Novembro de 1935. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

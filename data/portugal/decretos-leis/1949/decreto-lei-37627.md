@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37627-1949-267999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37627-1949-267999
+  content_url: https://files.diariodarepublica.pt/1s/1949/11/25100/08120812.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 237f58d43f77cb590a3f960fd295bb90e8cd0289e102bfef2070ecaeef236392
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:50Z'
+  checked_at: '2026-12-07T11:58:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37627
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/25100/08120812.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/25100/08120812.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado o Dispensário Anti-Rábico do Porto, subordinado técnica e administrativamente à Direcção-Geral de Saúde, por intermédio da delegação de saúde da mesma cidade.
+
+Art. 2.º O Dispensário Anti-Rábico do Porto tem por fim:
+
+a) Fazer o tratamento anti-rábico das pessoas agredidas por animais raivosos ou suspeitos de raiva;
+
+b) Preparar vacinas destinadas ao tratamento e profilaxia da raiva;
+
+c) Proceder às análises laboratoriais que lhe forem solicitadas, com vista ao diagnóstico da raiva;
+
+d) Organizar cursos e estágios sobre o diagnóstico, tratamento e profilaxia da raiva.
+
+Art. 3.º O Dispensário será dirigido pelo delegado de saúde do Porto, que nele poderá mandar prestar serviço os adjuntos e estagiários da delegação.
+
+Art. 4.º O quadro do pessoal e a respectiva remuneração constam do mapa anexo ao presente diploma.
+
+§ único. Além do pessoal do quadro, poderá ser admitido, mediante autorização do Ministro do Interior, em regime de assalariamento, o pessoal indispensável à execução dos serviços.
+
+Art. 5.º Constituem receitas do Dispensário:
+
+1.º O subsídio que anualmente lhe for concedido por força da verba inscrita no orçamento do Ministério do Interior para os diferentes organismos especiais de sanidade.
+
+2.º O produto da venda de vacinas, das análises efectuadas e dos tratamentos de doentes e suspeitos, quando a assistência deva ser, no todo ou em parte, remunerada.
+
+3.º O produto de quaisquer donativos e legados.
+
+§ único. Ao Ministro do Interior compete aprovar a tabela respeitante ao preço das vacinas, análises e tratamentos efectuados no Dispensário e fixar a percentagem que poderá ser atribuída aos funcionários.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Novembro de 1949. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Quadro e vencimentos do pessoal do Dispensário Anti-Rábico do Porto
+
+Categorias | Vencimento segundo o artigo 12.º do Decreto-Lei n.º 26:115 | Gratificação
+1 director | — | 500$00
+1 médico analista | P | -
+1 auxiliar de preparador | U | -
+1 serventuário de 2.ª classe | X | -
+
+Ministério do Interior, 24 de Novembro de 1949. — O Ministro do Interior, Augusto Cancella de Abreu.

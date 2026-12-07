@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37063-1948-372253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37063-1948-372253
+  content_url: https://files.diariodarepublica.pt/1s/1948/09/21700/09800980.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e16e6ca32658def3a24a626e45e905035feb88f555c036d321ee72679eb8bfaa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:26Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37063
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/21700/09800980.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/21700/09800980.pdf)
+
+Estabelece o Decreto-Lei n.º 36:619, de 24 de Novembro de 1947, no artigo 16.º, que o pessoal para serviço de guarda dos aeroportos será requisitado à Guarda Nacional Republicana ou à Polícia de Segurança Pública e que o mesmo será considerado na situação de destacado dos seus quadros, devendo ser-lhe abonados os vencimentos da sua categoria ou posto e as gratificações fixadas por despacho ministerial.
+
+Os encargos resultantes da aplicação daquelas disposições, com relação ao Aeroporto do Sal, são muito elevados, por obrigarem ao deslocamento de pessoal da metrópole.
+
+Podem, porém, reduzir-se desde que o policiamento do Aeroporto seja assegurado com pessoal destacado do corpo de polícia da colónia de Cabo Verde.
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal para o serviço de guarda no Aeroporto do Sal será requisitado ao Governo da colónia de Cabo Verde, que o fará destacar do corpo de polícia.
+
+§ único. O contingente a destacar será fixado pelo Ministro das Comunicações com o acordo do Ministro das Colónias.
+
+Art. 2.º Ao pessoal destacado serão, pelo Aeroporto, abonados o vencimento o demais remunerações a que na colónia tem direito e as gratificações que forem fixadas por despacho do Ministro das Comunicações com o acordo dos Ministros das Finanças e das Colónias.
+
+§ único. Ao pessoal destacado, salvo quando regressar ao corpo de polícia por motivo disciplinar ou a seu pedido, será fornecido transporte nas condições estabelecidas no artigo 27.º do Decreto-Lei n.º 36.619, de 24 de Novembro de 1947.
+
+Art. 3.º Ao pessoal destacado poderão ser aplicadas, pelo director-geral da Aeronáutica Civil e pelo director do Aeroporto, as penas disciplinares que caibam, respectivamente, na competência do comandante do corpo de polícia e na de um comissário.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Cabo Verde.
+
+Paços do Governo da República, 16 de Setembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

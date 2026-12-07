@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30844-1940-201187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30844-1940-201187
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/25600/12601260.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c707b4c7b8790b97965da6ee14d0da8e962eb4a48da7d14fe998a22c1959823
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,41 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:19Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30844
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25600/12601260.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25600/12601260.pdf)
+
+Tornando-se necessário regular, em matéria de imposto do sêlo, algumas disposições do decreto-lei n.º 30:615, de 25 de Julho de 1940;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Ao artigo 45 da tabela geral do imposto do sêlo, aprovada pelo decreto n.º 21:916, de 28 de Novembro de 1932, é aditado o seguinte:
+
+Artigo 45 — Certificados, cada meia fôlha (c) (papel selado) | 2$50
+
+. . . . . . . . . . . . . . . . . . . . . . . . .
+
+Tratando-se do certificado a que alude o artigo 6.º do decreto-lei n.º 30:615, de 25 de Julho de 1940 — quando referido a nubentes não abrangidos pelos artigos 31.º e 32.º do mesmo decreto —, acresce o sêlo de (estampilha) | 3$00
+
+Art. 2.º No caso do artigo 19.º do decreto-lei n.º 30:615 e de os interessados não apresentarem os documentos necessários, podem os conservadores do registo civil solicitar das entidades competentes a sua expedição em papel comum, sem o prévio pagamento de emolumentos.
+
+§ único. Verificado que os esposos não se encontram abrangidos pelos artigos 31.º e 32.º do citado decreto, serão avisados pela repartição do registo civil para, dentro do prazo de dez dias, pagarem os emolumentos que forem devidos e bem assim os selos respeitantes aos documentos e ao certificado a que alude o artigo anterior, sob pena de procedimento coercivo, por intermédio dos tribunais das execuções fiscais e em face de certidão passada pelo conservador do registo civil onde tiver sido organizado o processo competente.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Novembro de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

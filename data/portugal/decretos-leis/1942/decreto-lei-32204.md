@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32204-1942-315687
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32204-1942-315687
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/19300/10431043.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 28cde57b1dfff9c02b61001b7d4bb3fb49e92bd651729545bc62892af0d72bd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:03Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32204
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/19300/10431043.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/19300/10431043.pdf)
+
+Diversos diplomas protegem os títulos profissionais, prescrevendo a aplicação de sanções para o seu uso indevido.
+
+Mas êsses diplomas punem apenas o uso individual daqueles títulos, sem abrangerem a prática generalizada de se incluir como elemento constitutivo das firmas de sociedades ou emprêsas civis ou comerciais expressões que ou são os próprios títulos ou têm um sentido equivalente.
+
+Ora desta prática resultam equívocos, visto que, possuindo direito ao uso dos títulos apenas alguns ou até um só dos sócios, a firma assim constituída pode induzir no êrro de se considerarem igualmente habilitados todos os sócios, permitindo-se desta maneira a execução abusiva de actos de profissões por indivíduos que as não podem exercer por não possuírem os requisitos que a lei exige.
+
+Não deve admitir-se, pois, para prestígio das profissões e em obediência à natureza puramente individual dos títulos de uso legalmente condicionado e protegido, empregarem-se nas firmas sociais expressões que possam atribuir aos respectivos sócios uma categoria profissional que não possuem.
+
+Por estas razões:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As sociedades e emprêsas civis ou comerciais não poderão empregar nas firmas, sub-títulos e quaisquer instrumentos de publicidade designações profissionais, ou expressões que as traduzam, cujo uso individual seja legalmente condicionado e protegido.
+
+§ único. Quando um ou mais sócios tiverem direito ao uso do respectivo título, a sociedade ou emprêsa poderá indicar os seus nomes em impressos e anúncios, sem que contudo essa indicação possa confundir-se como sub-título da firma.
+
+Art. 2.º Incorrem na multa de 6.000$ a 10.000$ as sociedades ou emprêsas que infringirem o disposto no artigo 1.º, e, no caso de reincidência, será elevada ao triplo.
+
+§ único. Os sócios são solidàriamente responsáveis pelo pagamento das multas.
+
+Art. 3.º A multa será imposta em processo correccional pelo tribunal da sede da sociedade ou emprêsa, mediante promoção do Ministério Público ou participação da respectiva Ordem ou Sindicato, que poderão constituir-se parte em juízo.
+
+Art. 4.º As sociedades ou emprêsas civis ou comerciais existentes deverão, no prazo de trinta dias, modificar as suas firmas, sub-títulos e quaisquer instrumentos de publicidade por forma a harmonizá-los com o preceituado no artigo 1.º, sob pena de lhes ser aplicável o disposto no artigo 2.º
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Agosto de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

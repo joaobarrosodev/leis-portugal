@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32340-1942-339672
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32340-1942-339672
+  content_url: https://files.diariodarepublica.pt/1s/1942/10/24900/12691270.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f48049499e4ed81cc5ab796b5b7631b26479a09546b93e6867ea5e4e956b034
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -114,18 +118,53 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:42Z'
+  checked_at: '2026-12-07T11:58:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32340
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24900/12691270.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24900/12691270.pdf)
+
+As circunstâncias resultantes do estado de guerra determinam que cada vez mais se procure intensificar a produção de subsistências e de matérias primas agrícolas, com objectivo no abastecimento regular do País. É indispensável, por isso, estender a todos os produtores, e de preferência às populações rurais mais modestas, a campanha iniciada o ano passado, difundindo-se mais intensamente os preceitos técnicos aconselhados para em cada caso se conseguir arrancar da terra o máximo que ela nos possa dar.
+
+A organização corporativa prestou na campanha passada uma valiosa cooperação aos serviços técnicos do Ministério.
+
+Pretende-se, no entanto, que mais uma vez, na campanha de 1942-1943, a organização ligada aos produtos agrícolas preste a sua cooperação, facilitando assim a acção dos serviços técnicos na conquista das subsistências e matérias primas necessárias à população portuguesa.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os organismos de coordenação económica e corporativos ligados à produção, comércio e transformação de produtos agrícolas deverão cooperar na campanha de produção de subsistências alimentares e matérias primas agrícolas, durante o ano corrente e o ano económico futuro, segundo o plano aprovado por despacho do Ministro da Economia e as possibilidades financeiras dos referidos organismos.
+
+Art. 2.º As importâncias com que contribuírem, nos termos do artigo precedente, serão inscritas nos orçamentos dos mesmos organismos sob a rubrica «Intensificação da produção de subsistências e matérias primas agrícolas», podendo ser elaborados orçamentos suplementares para inscrição das verbas a despender até ao fim do ano corrente.
+
+§ 1.º A administração das verbas a que se refere êste artigo compete ao conselho administrativo da Direcção Geral dos Serviços Agrícolas, à ordem da qual serão postas as referidas importâncias.
+
+§ 2.º A Direcção Geral dos Serviços Agrícolas submeterá à aprovação do Ministro da Economia um mapa com a inscrição das importâncias concedidas pelos organismos e das despesas a efectuar por conta das mesmas e que será remetido ao Tribunal de Contas no prazo de quinze dias depois do despacho de aprovação.
+
+§ 3.º As transferências de verba que forem necessárias efectuar para boa execução da campanha serão autorizadas livremente por despacho do Ministro da Economia, sôbre proposta do conselho administrativo e comunicadas ao Tribunal de Contas no prazo de oito dias depois do despacho de autorização.
+
+§ 4.º As despesas serão realizadas com observância das disposições aplicáveis dos decretos-leis n.os 27:207, de 16 de Novembro de 1936, e 29:724, de 28 de Junho de 1939, sendo as de importância superior a 5.000$ autorizadas por despacho ministerial, sem dependência de qualquer outra formalidade.
+
+§ 5.º O conselho administrativo da Direcção Geral remeterá, até 31 de Maio do ano seguinte àquele a que se refere a administração das importâncias que lhe sejam concedidas nos termos dêste decreto, a respectiva conta de gerência para efeitos de julgamento.
+
+Art. 3.º Aos técnicos dos organismos corporativos e de coordenação económica, corpos ou corporações administrativas que prestarem serviços na campanha podem ser abonadas, por conta das verbas previstas neste decreto, as despesas de transporte e ajudas de custo.
+
+Art. 4.º As publicações editadas pela Repartição de Estudos, Informação e Propaganda da Direcção Geral dos Serviços Agrícolas para a Campanha da Produção Agrícola serão executadas com dispensa de quaisquer formalidades que não sejam a consulta a três casas da especialidade para efeitos de orçamento e adjudicação.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Outubro de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

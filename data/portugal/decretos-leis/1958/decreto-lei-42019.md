@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42019-1958-340592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42019-1958-340592
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/27300/14121412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 220bd90fc72de48d2cdc22f2e383f44b131d4dc9c07d1f06d92423e3689bd0bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:57Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42019
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27300/14121412.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27300/14121412.pdf)
+
+Considerando que a isenção de direitos de importação de amido de Angola nos termos em que pelo presente diploma é concedida não afecta a indústria metropolitana, por se tratar de amido destinado a ser incorporado no pão;
+
+Considerando que este benefício constitui um auxílio ao desenvolvimento da indústria ultramarina e que, por isso, se enquadra na política geral que ao Governo incumbe e tem realizado;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É o Ministro das Finanças autorizado a conceder a isenção de direitos até 3000 t de amido produzido na província ultramarina de Angola que se destine a ser incorporado na farinha para fabrico de pão.
+
+Art. 2.º O amido importado ao abrigo deste diploma só poderá ser despachado pela Federação Nacional dos Industriais de Moagem.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Dezembro de 1958. — Américo Deus Rodrigues Thomaz — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser presente à Assembleia Nacional.

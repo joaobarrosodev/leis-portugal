@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26009-1935-537010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26009-1935-537010
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/25500/16091609.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31c7cff05127e7adbb9d59debfef2f00add723f2f60cc38130c17f45effda950
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:04Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26009
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25500/16091609.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25500/16091609.pdf)
+
+Tendo-se reconhecido a conveniência de os julgamentos no Supremo Tribunal Administrativo serem presididos pelo presidente do referido Tribunal;
+
+Verificando-se exigirem as necessidades do serviço que o juiz suplente a que se refere o decreto n.º 24:972, de 26 de Janeiro de 1935, substitua os juízes de qualquer das secções do Supremo Tribunal Administrativo e não só os da 1.ª secção;
+
+Usando da faculdade conferida pela 2.ª parte no n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Todas as sessões do Supremo Tribunal Administrativo, tanto as plenas como as das suas secções, serão presididas pelo presidente do mesmo Tribunal, que nessa qualidade dirigirá os respectivos trabalhos e apurará o vencido nos julgamentos.
+
+§ único. Na falta ou impedimento do presidente presidirá às sessões o juiz mais antigo, em conformidade com o disposto no § 1.º do artigo 2.º do decreto n.º 23:185, de 30 de Outubro de 1933, e nas restantes funções será o presidente substituído pelo juiz que o substituir na secção do contencioso administrativo.
+
+Art. 2.º O juiz suplente criado pelo decreto n.º 24:972, de 26 de Janeiro de 1935, substitue, nos termos estabelecidos no referido decreto, os juízes de qualquer secção do Supremo Tribunal Administrativo nas suas faltas e impedimentos legais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Novembro de 1935. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

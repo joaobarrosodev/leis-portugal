@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24701-1934-447486
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24701-1934-447486
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/28100/20632063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:54:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 33a884c7a382c24ee8786ac970bed1a2003119cbed1cf8c31a86cba8ca7dc25d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:54:11Z'
+  checked_at: '2026-12-07T11:58:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24701
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/28100/20632063.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/28100/20632063.pdf)
+
+O decreto-lei n.º 20:357, de 11 de Setembro de 1931, determinou que os professores efectivos e agregados dos liceus de localidades não universitárias contratados para o exercício do ensino em qualquer Universidade fôssem considerados como professores em comissão, durante três anos, não deixando entretanto vaga nos quadros.
+
+Não foi porém tomada providência semelhante quanto aos professores que não sejam contratados, embora tenham nomeação não definitiva.
+
+Convém adoptar uma providência de carácter geral que, desfazendo a anomalia de poder um professor do liceu ser considerado em comissão em grau de ensino diverso, não prive êsse professor, na hipótese de perder a situação que ocupa no outro grau de ensino, de regressar ao ensino liceal na situação que antes ocupava.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os professores efectivos ou agregados dos liceus que, por nomeação ou contrato, sejam colocados em cargos de assistentes ou professores de qualquer Faculdade ou escola universitária, cuja sede não seja a mesma dos liceus onde prestam serviço, consideram-se exonerados dos cargos que exerciam, a partir da data da posse dos novos cargos.
+
+§ 1.º Estes indivíduos poderão, quando deixem aquele cargo de assistente ou professor, regressar à situação que ocupavam nos liceus na data da exoneração.
+
+§ 2.º Os que tiverem deixado lugar no quadro dos professores agregados de exercício permanente serão nomeados, se o requererem, para qualquer vaga dêsse quadro, independentemente de concurso; os que tiverem pertèncido ao quadro dos professores efectivos serão admitidos a concursos para êsses lugares.
+
+§ 3.º Para o efeito de classificação em concurso será equiparado a bom serviço nos liceus o serviço prestado na Faculdade ou escola universitária em que os assistentes ou professores exerceram o ensino.
+
+Art. 2.º Continuam em vigor as disposições do decreto-lei n.º 16:360, de 14 de Janeiro de 1929, do artigo 47.º do decreto-lei n.º 18:717, de 27 de Junho de 1930, e do artigo 12.º do decreto-lei n.º 24:043, de 20 de Junho de 1934, e é revogado o decreto n.º 20:357, de 11 de Setembro de 1931.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Novembro de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

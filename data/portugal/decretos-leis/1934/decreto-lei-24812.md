@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24812-1934-436058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24812-1934-436058
+  content_url: https://files.diariodarepublica.pt/1s/1934/12/30200/21492150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51d97c2894d393eb414b39db4e5df2403da4390b7df2a4c6c8efed1293cabb96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:48Z'
+  checked_at: '2026-12-07T11:58:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24812
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/30200/21492150.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/30200/21492150.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Ao orçamento do Ministério da Guerra para o ano económico de 1934-1935 é adicionada a importância de 9.000$, soma das quantias abaixo descritas, as quais reforçam o mesmo orçamento pela forma que segue:
+
+CAPÍTULO 9.º
+
+Serviços de artilharia
+
+Despesas gerais
+
+Artigo 194.º-A — Outras despesas com o pessoal:
+
+1) Fardamento e calçado:
+
+a) Capas de oleado e fatos de trabalho (zuarte) para as praças de pré em exercício nas viaturas em serviço da 4.ª secção da 3.ª Repartição da 2.ª Direcção Geral do Ministério da Guerra | 1.500$00
+
+CAPÍTULO 13.º
+
+Serviços de saúde militar
+
+Pessoal dos serviços de saúde militar
+
+Artigo 306.º-A — Diversos serviços:
+
+1) Remunerações a pagar a médicos civis chamados a prestar serviços urgentes | 7.500$00
+
+Soma dos reforços | 9.000$00
+
+§ único. A totalidade dos reforços autorizada por êste artigo tem a correspondente compensação nas quantias abaixo descritas, que são anuladas nas seguintes verbas do orçamento do Ministério da Guerra para 1934-1935:
+
+CAPÍTULO 9.º
+
+Serviços de artilharia
+
+Despesas gerais
+
+Artigo 195.º — Despesas de conservação e aproveitamento do material:
+
+2) De móveis:
+
+a) Outros móveis:
+
+Conservação e reparação de viaturas hipomóveis, respectivos arreios, etc., em serviço no Ministério da Guerra e a cargo da companhia de trem hipomóvel, dos estabelecimentos, unidades e serviços sem dotações privativas para tal fim | 1.500$00
+
+CAPÍTULO 13.º
+
+Serviços de saúde militar
+
+Pessoal dos serviços de saúde militar
+
+Artigo 303.º — Remunerações certas ao pessoal em exercício:
+
+3) Pessoal contratado:
+
+a) Remunerações a médicos e dentistas contratados, mecânicos e ajudantes de mecânicos, na falta do respectivo pessoal | 7.500$00
+
+Soma das anulações | 9.000$00
+
+Art. 2.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Dezembro de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

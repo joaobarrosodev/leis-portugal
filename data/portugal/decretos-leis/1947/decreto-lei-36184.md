@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36184-1947-414606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36184-1947-414606
+  content_url: https://files.diariodarepublica.pt/1s/1947/03/06200/02150215.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:30:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2533fd407e3b5a67f8c3b0149ff08c82f656fb0c23f2902b29d6414ce608b901
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,47 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:30:50Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36184
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/03/06200/02150215.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/03/06200/02150215.pdf)
+
+Considerando que o conselho administrativo do Instituto Superior de Agronomia composto pelos responsáveis nas gerências relativas ao período de 1 de Julho de 1930 a 26 de Julho de 1936 e o director do Laboratório de Patologia Vegetal Veríssimo de Almeida no período de 1 de Julho de 1930 a 4 de Agosto de 1936 sancionaram actos manifestamente praticados contra lei expressa;
+
+Considerando que o Tribunal de Contas, à face das leis de contabilidade pública, embora reconhecendo que nos actos praticados não houve por parte dos responsáveis locupletamento nem motivos que pusessem em causa a sua honorabilidade, os condenou por avultadas quantias. Mas
+
+Atendendo à sugestão feita com aplauso da Assembleia Nacional por alguns Srs. Deputados na sessão de 4 de Fevereiro último no sentido de ser publicado diploma que dê solução condigna ao caso em que foram responsabilizadas as entidadas atrás referidas;
+
+Atendendo a que, se é de exigir a rigorosa fiscalização do cumprimento da lei aos organismos a quem a vigilância da sua execução está confiada, a elevada importância da pena aplicada e os relevantes serviços prestados ao País e à investigação científica pelos responsáveis justificam um acto excepcional de benevolência, que aliás não atinge senão importâncias efectivamente gastas em proveito dos serviços;
+
+Assim:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Consideram-se autorizadas, com dispensa do cumprimento de todas as disposições legais, a arrecadação das receitas próprias do Instituto Superior de Agronomia e do Laboratório Central de Patologia Vegetal Veríssimo de Almeida, bem como as despesas realizadas pelos mesmos organismos, no período de 1 de Julho de 1930 até 31 de Dezembro de 1936.
+
+Art. 2.º Em face do preceituado no artigo anterior, os responsáveis poderão requerer ao Tribunal de Contas, no prazo de trinta dias, a revisão das decisões proferidas pelo mesmo Tribunal em processos de contas ou de multas em que hajam sido condenados.
+
+§ único. No caso especial a que se refere o corpo deste artigo é conferida ao Tribunal de Contas competência para julgar a revisão.
+
+Art. 3.º O disposto nos artigos precedentes não prejudica a aplicação de multas aos responsáveis, nos termos do artigo 1.º do decreto-lei n.º 30:294, de 21 de Fevereiro de 1940.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 18 de Março de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

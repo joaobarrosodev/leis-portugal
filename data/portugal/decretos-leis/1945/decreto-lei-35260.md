@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35260-1945-462982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35260-1945-462982
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/27700/11111111.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31ed11c1a748686f98ebde1bc4470d5152edf3c42242334aa53b7d380bda81ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:08Z'
+  checked_at: '2026-12-07T11:58:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35260
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/27700/11111111.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/27700/11111111.pdf)
+
+Verificam-se nos liceus precisamente as mesmas condições que, nos institutos e escolas industriais e comerciais, bem como nas escolas agrícolas, levaram à publicação do decreto-lei n.º 34:744, de 10 de Julho de 1945, sôbre abonos de vencimentos ou gratificações aos professores desde a sua entrada em exercício, mas acidental e forçadamente antes de publicada a portaria de nomeação ou o despacho de aprovação do respectivo contrato. São assim de aplicar aos liceus disposições idênticas às daquele diploma. Pelo que,
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Consideram-se legais os abonos de vencimentos ou gratificações que pelos conselhos administrativos dos liceus tiverem sido ou vierem a ser feitos a professores a contar da sua entrada em exercício, mesmo que a respectiva portaria de nomeação ou o despacho de aprovação do respectivo contrato sejam de data posterior.
+
+Art. 2.º Aos membros dos conselhos administrativos que, em virtude dos abonos feitos nas condições referidas no artigo anterior, tenham sido condenados pelo Tribunal de Contas no pagamento dos vencimentos ou gratificações abonados ou de multa, e que já tenham feito entrega das respectivas importâncias, serão estas restituídas, mediante processo organizado nos termos das disposições legais em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Dezembro de 1945. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assemblea Nacional.

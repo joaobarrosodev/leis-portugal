@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29014-1938-351294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29014-1938-351294
+  content_url: https://files.diariodarepublica.pt/1s/1938/09/22100/13321332.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61c55b7df6f8a7f4c226ada46c2e2380530a16e7465368fd5cc3d5a71f88fea3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:52Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29014
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/22100/13321332.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/22100/13321332.pdf)
+
+Nos termos do n.º 5.º do artigo 7.º do decreto n.º 26:655, de 4 de Junho de 1936, compete à Junta dos Lacticínios da Madeira: «estabelecer o rateio do leite e das natas pelos industriais, de harmonia com a sua produção efectiva nos últimos cinco anos, e atribuir às cooperativas legalmente constituídas o leite proveniente da exploração própria dos seus associados».
+
+Com a disposição acima transcrita pretendeu-se assegurar a eqüidade ou o equilíbrio de interêsses existente à data da publicação do decreto e evitar a ruína das emprêsas e das cooperativas pela concorrência desregrada que vinham fazendo entre si.
+
+Impôs-se às fábricas a fórmula de rateio que foi considerada mais equitativa e às cooperativas a limitação indirecta da área e do número de sócios, nos termos da legislação que regula a constituïção e funcionamento das associações agrícolas. Apesar disso, algumas cooperativas não querem sujeitar-se ao rateio nem à limitação de área e de número de sócios, com fundamento de a lei não distinguir entre cooperativas agrícolas e de outra natureza.
+
+A prevalecer esta interpretação ficariam existindo a par das emprêsas, de fabrico limitado, outras sociedades não agrícolas que, por não terem qualquer limitação, poderiam a pouco e pouco absorver a maior parte da produção da Ilha contra aquele equilíbrio de interêsses a que acima se faz referência e portanto contra a própria economia do decreto.
+
+Por outro lado, basta aproximar a disposição citada no n.º 5.º do artigo 7.º com a do § 2.º do artigo 8.º para se ver que a expressão «cooperativas legalmente constituídas» se referia à cooperativas agrícolas.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Só não estão sujeitas ao rateio do leite e das natas, a que se refere o n.º 5.º do artigo 7.º do decreto n.º 26:655, de 4 de Junho de 1936, as cooperativas agrícolas constituídas em harmonia com a legislação em vigor sôbre associações agrícolas e désignadamente com as do decreto n.º 4:022, de 29 de Março de 1918.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Setembro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

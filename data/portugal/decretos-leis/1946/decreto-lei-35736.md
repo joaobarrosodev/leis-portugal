@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35736-1946-154406
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35736-1946-154406
+  content_url: https://files.diariodarepublica.pt/1s/1946/07/14800/06210621.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:32:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a5c5595148772593312a1bfab4a16d009eed0e8077267463c3fd22478a5befac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,45 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:32:36Z'
+  checked_at: '2026-12-07T11:58:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35736
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/14800/06210621.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/14800/06210621.pdf)
+
+Havendo necessidade urgente de assegurar o funcionamento do Aeroporto de Santa Maria sob a superintendência do Secretariado da Aeronáutica Civil;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É colocado sob a superintendência do Secretariado da Aeronáutica Civil o Aeroporto de Santa Maria.
+
+§ único. Transitòriamente, até 31 de Dezembro de 1946, a sua administração e exploração são confiadas a um director.
+
+Art. 2.º Até à data mencionada no § único do artigo anterior todas as despesas do Aeroporto de Santa Maria serão satisfeitas por conta do subsídio inscrito no artigo 404.º, capítulo 25.º, do orçamento do Ministério das Finanças para o corrente ano económico, sendo a realização das mesmas despesas orientada pelo que preceitua o § 2.º do artigo 2.º do decreto-lei n.º 33:967, de 22 de Setembro de 1944.
+
+Art. 3.º Mensalmente, o Aeroporto de Santa Maria processará a folha de todas as despesas realizadas, que, com os respectivos documentos, será enviada à 2.ª Repartição da Direcção Geral da Contabilidade Pública por intermédio do Secretariado da Aeronáutica Civil, ficando a sua aprovação dependente apenas do «visto» do Presidente do Conselho e do Ministro das Finanças.
+
+§ único. Sujeito ao «visto» referido na parte final do corpo deste artigo, poderá o Secretariado da Aeronáutica Civil propor por conta do subsídio um fundo permanente destinado a facilitar a administração e exploração do Aeroporto de Santa Maria.
+
+Art. 4.º Até à data referida no § único do artigo 1.º todas as receitas do Aeroporto de Santa Maria darão entrada nos cofres públicos e serão escrituradas no capítulo «Reembolsos e reposições» do orçamento das receitas gerais do Estado, podendo servir para contrapartida de eventual reforço do subsídio por conta do qual se pagarão transitòriamente todas as despesas daquele aeródromo.
+
+Art. 5.º A partir de 1 de Janeiro de 1947 o Aeroporto de Santa Maria passará a regular-se pelas disposições de contabilidade pública comuns aos aeroportos e aeródromos em face dos princípios definidos no decreto-lei n.º 35:424, de 31 de Dezembro de 1945.
+
+Art. 6.º Este diploma entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Julho de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

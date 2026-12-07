@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23122-1933-327863
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23122-1933-327863
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/23100/17361737.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:46:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 834d409254498b30092a34846d64f3296cb6f4d7f8cad7cb1db12cb777887e51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,41 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:46:58Z'
+  checked_at: '2026-12-07T11:58:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23100/17361737.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23100/17361737.pdf)
+
+Duas espécies de monumentos nos restam hoje atestando a nossa antiga e característica organização social: os paços do concelho e os pelourinhos. A utilização ininterrupta dos primeiros tem desnaturado ou transformado os poucos exemplares que dêles ainda nos restam.
+
+Os pelourinhos, que em Portugal são mais símbolos de autonomia regional do que locais de tortura, estão em regra menos deturpados, embora abandonados pelas municipalidades, e até pelo Estado, que apenas tem classificados 33 de entre os de mais valor artístico. Nunca se atendeu ao seu valor histórico, assim como nunca se procedeu ao seu inventário. Apenas alguns estudos particulares se podem considerar como elementos, aliás valiosos, para o seu estudo e catalogação.
+
+Urgindo pois proceder-se à classificação de todos os pelourinhos existentes, bem como à sua inventariação;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São classificados como imóveis de interêsse público, nos termos do artigo 30.º do decreto n.º 20:985, de 7 de Março de 1932, todos os pelourinhos que não estejam já anteriormente classificados.
+
+Art. 2.º A Academia Nacional de Belas Artes procederá, de acôrdo com o Conselho Superior de Belas Artes, nos termos do n.º 5.º do artigo 22.º do referido decreto, à organização do seu inventário, para o que poderá solicitar às câmaras municipais e outras entidades oficiais os elementos de que necessitar.
+
+Art. 3.º Os pelourinhos ficam na posse das municipalidades, que são responsáveis pela guarda e conservação dos que estiverem na sede do respectivo concelho. A guarda e conservação dos que não se encontrem nestas condições competirá à junta de freguesia respectiva.
+
+Art. 4.º Os pelourinhos que existam fora dos seus primitivos locais serão, quando possível, nêles reintegrados, por conta das respectivas municipalidades.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Outubro de 1933.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28528-1938-230154
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28528-1938-230154
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06300/05760576.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 22ece7dc8327d371fc264a59fc5036a39e8e838984b44a78e789062677c6e9e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:30Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28528
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06300/05760576.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06300/05760576.pdf)
+
+Deliberou a Câmara Municipal do concelho de Braga ceder gratuitamente ao Estado o terreno que circunda e onde se encontra implantado o monumento denominado Fonte do Ídolo, bem como a entrada que da Rua do Raio conduz ao mesmo monumento.
+
+Considerando que a respectiva deliberação foi aprovada pelo conselho municipal, mas não pode executar-se sem autorização superior, concedida nos termos legais:
+
+Tendo em vista as informações oficiais a que se mandou proceder, designadamente a prestada pela Direcção Geral dos Edifícios e Monumentos Nacionais, do Ministério das Obras Públicas e Comunicações;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É autorizada a Câmara Municipal do concelho de Braga a ceder gratuitamente ao Estado o terreno onde está construída a Fonte do Ídolo, bem como o que a circunda, inclusive o da entrada que da Rua do Raio conduz àquele monumento, com a área total de 149m2,52, confrontando pelo norte com a referida Rua, pelo sul e poente com terreno de D. Maria Cristina da Cunha Matos Reis e de sua filha D. Maria Amélia Matos Reis e pelo nascente com terrenos de António Maria Dias e Amílcar de Carvalho, a fim de ali serem feitas obras de melhoramentos e aformoseamento.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Março de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+(Para ser presente à Assemblea Nacional).

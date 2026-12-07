@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35819-1946-156071
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35819-1946-156071
+  content_url: https://files.diariodarepublica.pt/1s/1946/08/18800/07550755.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:33:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ef62318cb3803e8421c478a10c7874c0930d0ca19f11acc5ba7839d27b260da6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:33:49Z'
+  checked_at: '2026-12-07T11:58:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/18800/07550755.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/18800/07550755.pdf)
+
+O lugar de Petimão pertence actualmente às freguesias de Alvite, do concelho de Cabeceiras de Basto, e de Basto (S. Clemente), do concelho de Celorico de Basto, sendo impreciso e incerto, nesta parte, o limite comum das mesmas freguesias, pois que há prédios rústicos e urbanos inscritos na Conservatória do Registo Predial e na matriz predial de Cabeceiras de Basto, enquanto que outros, encravados entre aqueles e sem contiguidade, estão registados em Celorico de Basto.
+
+Torna-se, portanto, necessário fixar esse limite, o que, aliás, foi já solicitado pela maioria absoluta dos chefes de família, eleitores, do mesmo lugar.
+
+Considerando que Petimão dista 7 quilómetros da sede do concelho de Cabeceiras do Basto e 19 da de Celorico de Basto, encontrando-se facilitado o acesso àquela por uma estrada directa, carreiras diárias de camionetas e bons caminhos vicinais;
+
+Considerando que o referido lugar está, desde 1927, totalmente integrado na paróquia eclesiástica de Alvite;
+
+Considerando que com o limite agora fixado pouco sofre a importância administrativa e económica da freguesia de Basto (S. Clemente), porque dos 530 fogos que a constituem apenas 77 são dela desanexados, acrescendo que a mesma freguesia é muito mais extensa e populosa do que a de Alvite;
+
+Tendo em vista a comodidade dos povos, a circunstância de ser possível o recurso a um acidente natural para a definição do limite em causa e os pareceres emitidos pelo governador civil do distrito de Braga, pela Junta de Província do Minho e pelo Instituto Geográfico e Cadastral;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O lugar de Petimão, que actualmente se reparte pelas freguesias de Alvite, do concelho de Cabeceiras de Basto, e de Basto (S. Clemente), do concelho de Celorico de Basto, é totalmente integrado na primeira das mencionadas freguesias.
+
+Art. 2.º O limite comum, nesta parte, das freguesias referidas no artigo anterior é constituído pelo curso da ribeira de Varzeacova, ou de Petimão, desde o sítio denominado Olho Marinho, ao norte, até ao sítio da Esturranha, a oeste.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Agosto de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — Clotário Luiz Supico Ribeiro Pinto.

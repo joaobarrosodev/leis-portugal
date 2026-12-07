@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27804-1937-428829
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27804-1937-428829
+  content_url: https://files.diariodarepublica.pt/1s/1937/06/15000/06300631.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f179389c54cc22765f664785c0c556c68cf53156f7914ed75bdb1126fe2555d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:45Z'
+  checked_at: '2026-12-07T11:58:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27804
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/15000/06300631.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/15000/06300631.pdf)
+
+Estando a Direcção Geral dos Serviços Hidráulicos e Eléctricos a proceder ao estudo do rio Zêzere, desde Cambas, no concelho de Oleiros, até à foz do mesmo rio, a fim de ajuizar das possibilidades do aproveitamento das suas águas para a produção de energia eléctrica, irrigação e abastecimento de povoações;
+
+Considerando que, pelo artigo 36.º do decreto n.º 5:787-IIII, de 10 de Maio de 1919, o uso das águas públicas pode ser objecto de concessão, no interêsse dos serviços públicos, da agricultura ou da indústria;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto a Direcção Geral dos Serviços Hidráulicos e Eléctricos proceder ao estudo das possibilidades de aproveitamento do rio Zêzere e até decisão final do Govêrno em presença do resultado de tais estudos, as águas do curso principal, no trôço compreendido entre Cambas e a confluência com o Tejo, não poderão ser objecto de concessão.
+
+§ único. Durante êsse período não deverão as repartições públicas competentes aceitar ou dar andamento a quaisquer pedidos de concessão daquelas águas.
+
+Art. 2.º Os pedidos de concessão relativos a aproveitamento dos afluentes do Zêzere, no referido trôço entre Cambas e a foz do rio, terão o andamento que merecerem, desde que os respectivos perímetros hidráulicos não tenham interferências com os perímetros hidráulicos dos aproveitamentos estudados pela Direcção Geral dos Serviços Hidráulicos e Eléctricos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Junho de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

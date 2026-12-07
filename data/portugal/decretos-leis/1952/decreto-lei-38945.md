@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38945-1952-671053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38945-1952-671053
+  content_url: https://files.diariodarepublica.pt/1s/1952/10/22800/10071008.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:05:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e9fbaadbc7cfbfee8bf9d410a6ff0304a468eb37829647b949d8724aa9729b15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,107 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:05:19Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/22800/10071008.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/22800/10071008.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É transformado em Escola Militar de Electromecânica o actual grupo de especialistas, com sede em Paço de Arcos.
+
+A Escola fica, para efeitos de administração e disciplina, na dependência do Ministério do Exército. Para efeitos de instrução e outros de ordem técnica dependerá do Secretariado-Geral da Defesa Nacional, por intermédio dos organismos interessados dos três ramos das forças armadas.
+
+Art. 2.º A Escola tem essencialmente por fim:
+
+a) Ministrar os conhecimentos elementares e complementares de máquinas e electricidade indispensáveis à formação de ajudantes de mecânicos electricistas para o Exército e Aeronáutica;
+
+Preparar mecânicos electricistas para as unidades do Exército e Aeronáutica;
+
+b) Preparar mecânicos de instrumentos, de aparelhagem radioeléctrica e radar para o Exército e para a Aeronáutica;
+
+c) Ministrar a instrução geral e técnica necessária à formação de operadores de radar para os três ramos das forças armadas;
+
+d) Organizar os cursos e estágios necessários à promoção aos diferentes postos dos quadros de mecânicos referidos nas alíneas a) e b);
+
+e) Organizar cursos e estágios destinados a instruir oficiais nos conhecimentos de electrotécnica necessários ao comando e direcção dos serviços;
+
+f) Manter organizados os serviços de pequena manutenção e assistência electromecânica à aparelhagem da especialidade distribuída às forças armadas e elaborar as instruções necessárias ao serviço de manutenção das unidades.
+
+§ único. O regulamento interno da Escola e a organização dos estudos nela ministrados serão objecto de diploma especial.
+
+Art. 3.º O quadro orgânico do pessoal militar necessário ao funcionamento da Escola consta do mapa anexo ao presente diploma. O Ministro da Defesa Nacional, com a concordância do Ministro das Finanças, estabelecerá em portaria o pessoal civil especializado que for necessário contratar ou assalariar para o desempenho dos diversos serviços da Escola.
+
+§ único. Quando circunstâncias derivadas da intensificação do ensino o impuserem, poderá o Ministro da Defesa Nacional, por proposta do comando da Escola, autorizar o reforço eventual do quadro permanente da Escola com professores ou instrutores designados a título provisório para satisfação das necessidades docentes.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Outubro de 1952. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Escola Militar de Electromecânica
+
+Quadro orgânico
+
+Designações | Comando e estado maior | Formação e trem | Secções de instrução | Soma
+Tenente-coronel do Exército ou da Aeronáutica | 1 | – | – | 1
+Major da Aeronáutica ou do Exército | 1 | – | – | 1
+Capitães | – | 1 | 5 | (a) 6
+Primeiro-tenente | – | – | 1 | 1
+Subalternos | 1 | 2 | 4 | 7
+Capitão ou subalterno médico | 1 | – | – | 1
+Capitão ou subalterno do S. A. M. | 1 | – | – | 1
+Subalternos do Q. S. A. E. | 3 | – | – | 3
+Soma | 8 | 3 | 10 | 21
+Sargento-ajudante | 1 | – | – | 1
+Primeiros-sargentos | – | 1 | 2 | 3
+Segundos-sargentos ou furriéis | 1 | 2 | 4 | 7
+Amanuenses | 3 | – | – | 3
+Soma | 5 | 3 | 6 | 14
+
+Serviço especial
+
+Mecânicos electricistas:
+Sargentos-ajudantes | – | – | (b) 3 | 3
+Primeiros-sargentos | – | – | (b) 4 | 4
+Segundos-sargentos | – | – | (b) 6 | 6
+Mecânicos de radar e de radiocomunicações:
+Sargentos-ajudantes | – | – | (c) 1 | 1
+Primeiros-sargentos | – | – | (c) 1 | 1
+Segundos-sargentos | – | – | (c) 3 | 3
+Serralheiro (primeiro-sargento) | – | 1 | – | 1
+Carpinteiro (segundo-sargento ou furriel) | – | 1 | – | 1
+Segundo-sargento ou furriel clarim | – | 1 | – | 1
+Primeiros-cabos clarins | – | 1 | – | 1
+Segundos-cabos clarins | – | 4 | – | 4
+Soma | – | 8 | 18 | 26
+
+Praças do serviço geral
+
+Primeiros e segundos-cabos | – | 12 | – | 12
+Soldados | – | (d) | – | (d)
+Soma | – | 12 | – | 12
+Solípedes de tracção | – | 6 | – | 6
+
+(a) Três do Exército e dois da Aeronáutica.
+
+(b) Um de cada posto deve de ser radiomontador.
+
+(c) Do quadro da Aeronáutica ou da Armada.
+
+(d) Efectivos orçamentais.
+
+Gabinete do Ministro da Defesa Nacional, 11 de Outubro de 1952. — O Ministro da Defesa Nacional, Fernando dos Santos Costa.

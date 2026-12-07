@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40717-1956-232497
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40717-1956-232497
+  content_url: https://files.diariodarepublica.pt/1s/1956/08/16300/12551255.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:01:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b73a0142f5ca0649b2900d43cac9d658bb7f76c2653222f8ae88e57fd901a4f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:01:54Z'
+  checked_at: '2026-12-07T11:58:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40717
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/16300/12551255.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/16300/12551255.pdf)
+
+Tornando-se necessário melhorar ainda mais as receitas das juntas gerais dos distritos autónomos das ilhas adjacentes, a fim de fazer face à elevação dos seus encargos permanentes, não obstante as medidas especiais já tomadas com a publicação do Decreto-Lei n.º 39 963, de 13 de Dezembro de 1954;
+
+Considerando que o imposto de compensação criado pelo artigo 17.º do Decreto-Lei n.º 37 191, de 24 de Novembro de 1948, de harmonia com a base XII, alínea c), da Lei n.º 2008, de 7 de Março de 1945, tendo por fim compensar, em certa medida, os impostos que oneram a gasolina, deve reverter a favor dos organismos para que revertem estes impostos;
+
+Considerando que constitui já receita ordinária das juntas gerais dos distritos autónomos de Angra do Heroísmo, Ponta Delgada e Funchal, as que têm a seu cargo os serviços de viação no distrito, os rendimentos dos direitos e taxas de salvação nacional cobrados pelas alfândegas relativos a gasolina importada ou enviada para os respectivos distritos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O imposto de compensação criado pelo artigo 17.º do Decreto-Lei n.º 37 191, de 24 de Novembro de 1948, cobrado nos concelhos dos distritos autónomos de Angra do Heroísmo, Ponta Delgada e Funchal a partir de 1 de Julho de 1956, constitui receita da respectiva junta geral desde que tenha elevado até ao limite autorizado pelo artigo 2.º do Decreto-Lei n.º 39 963, de 13 de Dezembro de 1954, o adicional referido no n.º 5.º do artigo 83.º do Estatuto Autónomo das Ilhas Adjacentes, em relação aos prédios rústicos sitos em concelhos onde se não procedeu, posteriormente a 1940, à revisão geral dos rendimentos matriciais.
+
+§ único. Quanto às juntas gerais que não elevaram ainda o referido adicional até àquele limite, o imposto de compensação cobrado no distrito só constitui sua receita a partir do ano em que começar a ser cobrado o adicional com a elevação até àquele limite máximo, ou em que comece a cobrar-se a contribuição predial com base em avaliação geral efectuada posteriormente à publicação deste diploma.
+
+Art. 2.º A Direcção-Geral da Contabilidade Pública tomará as providências necessárias para que seja entregue às respectivas juntas gerais o imposto de que trata o artigo 1.º que tenha sido escriturado na conta do Tesouro.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Agosto de 1956. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

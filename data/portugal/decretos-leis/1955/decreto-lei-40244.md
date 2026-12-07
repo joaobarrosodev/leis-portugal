@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40244-1955-238394
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40244-1955-238394
+  content_url: https://files.diariodarepublica.pt/1s/1955/07/14800/05790579.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:04:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9a3f3605f71b0e0190da5b994d6e1f173186754208ab2ef6d1aaf275f402baa2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:04:22Z'
+  checked_at: '2026-12-07T11:58:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40244
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/07/14800/05790579.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/07/14800/05790579.pdf)
+
+Os Decretos-Leis n.os 36 924 e 38 291, respectivamente de 22 de Junho de 1948 e 7 de Junho de 1951, encarregaram os CTT da cobrança dos impostos para as câmaras municipais e comissões de assistência das ilhas adjacentes que incidem sobre as encomendas postais não cativas de direitos entradas nas referidas ilhas.
+
+Do modo actual de execução desse serviço resulta uma série de operações que sobrecarregam as estações e secretarias dos CTT nas ilhas adjacentes.
+
+Reconhecida a necessidade de simplificar o sistema de cobrança em vigor, substituiu-se pelo de aposição de vinhetas de taxas correspondentes à importância dos impostos, as quais serão vendidas nas estações dos CTT aos destinatários das encomendas, e por eles afixadas nos respectivos recibos e inutilizadas com a marca do dia.
+
+Para atingir este objectivo há que alterar o artigo 3.º do Decreto-Lei n.º 38 291, de 7 de Junho de 1951, e suprimir o parágrafo único do artigo 2.º do mesmo decreto.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 3.º do Decreto-Lei n.º 38 291, de 7 de Junho de 1951, passa a ter a seguinte redacção:
+
+Art. 3.º A cobrança das taxas referidas no artigo 1.º efectuar-se-á por meio de estampilhas especiais a afixar nos avisos de entrega das encomendas, devendo os respectivos modelos e valores ser aprovados pelo Ministro das Comunicações.
+
+§ 1.º A emissão e venda das estampilhas constituem encargo da Administração-Geral dos Correios, Telégrafos e Telefones.
+
+§ 2.º Do aviso remetido pelos serviços dos CTT, contra a apresentação do qual se procederá à entrega da respectiva encomenda, constará a importância das taxas a cobrar e nele serão afixadas, pelo destinatário da encomenda, as estampilhas correspondentes àquele valor, a inutilizar com a marca do dia.
+
+Art. 2.º O sistema de cobrança referido no artigo antecedente entra em vigor no dia 1 de Janeiro de 1956.
+
+Art. 3.º Fica revogado o § único do artigo 2.º do mesmo decreto-lei.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Julho de 1955. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

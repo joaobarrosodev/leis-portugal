@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36295-1947-185950
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36295-1947-185950
+  content_url: https://files.diariodarepublica.pt/1s/1947/05/11600/04490449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:41:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e983d9085555e53914e56ecc5fce072cad3b9bf36af7518a12288b0939a48dcd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:41:36Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36295
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/11600/04490449.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/11600/04490449.pdf)
+
+Pretende o Governo, no seguimento da orientação que traçou de instalar condignamente as missões diplomáticas de Portugal no estrangeiro, promover a construção do edifício para a Embaixada de Portugal no Rio de Janeiro.
+
+A execução das respectivas obras e a aquisição de decoração, mobiliário e adornos para o edifício a construir, convindo que sejam confiadas a técnicos especializados do Ministério das Obras Públicas, têm de obedecer a condições de rapidez e simplicidade, que se não coadunam com os preceitos gerais estabelecidos.
+
+Atendendo a que, para realizar os fins em vista sem prejuízo da defesa dos interesses do Estado, se pode adoptar um regime excepcional;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Governo, por intermédio do Ministério das Obras Públicas, a mandar construir na cidade do Rio de Janeiro o edifício para a Embaixada de Portugal.
+
+Art. 2.º Compete à Secretaria Geral do Ministério das Obras Públicas a elaboração dos estudos necessários, a execução e fiscalização das obras e a aquisição de mobiliário e adornos para o edifício da Embaixada.
+
+Art. 3.º São aplicáveis a todas as despesas a realizar com a construção do edifício para a Embaixada, e bem assim de aquisição de mobiliário e adornos e seu transporte, as di-posições do decreto-lei n.º 32:281, de 21 de Setembro de 1942.
+
+§ único. As despesas a realizar pela Secretaria Geral do Ministério das Obras Públicas serão pagas mediante simples despacho do Ministro das Obras Públicas.
+
+Art. 4.º A 7.ª Repartição da Direcção Geral da Contabilidade Pública autorizará os abonos para as despesas a que se refere o § único do artigo 3.º mediante simples requisições de fundos, processadas pela Secretaria Geral do Ministério das Obras Públicas e visadas pelos Ministros dos Negócios Estrangeiros e das Obras Públicas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Maio de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

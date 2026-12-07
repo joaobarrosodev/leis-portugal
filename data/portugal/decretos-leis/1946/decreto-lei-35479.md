@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35479-1946-337812
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35479-1946-337812
+  content_url: https://files.diariodarepublica.pt/1s/1946/01/02200/00720072.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3e3519dc0d9d131dbf1532d8910aab4e72ce7181df5317e74103bf4fca65571c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:51Z'
+  checked_at: '2026-12-07T11:58:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/01/02200/00720072.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/01/02200/00720072.pdf)
+
+No relatório do decreto-lei n.º 33:544, de 21 de Fevereiro de 1944, escreveu-se o seguinte:
+
+Quanto aos híbridos produtores directos que ainda restam, não se vê que possa ser alterada a política seguida até aqui. O vinho que produzem é baixo, desequilibrado, sem condições de conservação, perturbador da economia vinícola, e como tal condenado não só pelas nossas leis mas pelas de outros países. Seria mesmo uma iniquidade para os que procederam ao arrancamento — e são a grande maioria — qualquer transigência em relação aos que têm sido contumazes. Mas o processo a seguir nesta última fase da questão parece ser o de tirar ao proprietário qualquer interesse na manutenção dos produtores directos e de convertê-la mesmo em ónus, de que haja de libertar-se em curto prazo. É o que se faz com a imposição de multas de importância superior ao rendimento presumível das explorações.
+
+Decorridos quase dois anos sobre a publicação do referido decreto-lei, não há razões que justifiquem uma revisão da política seguida.
+
+O objectivo do Governo não é, no entanto, causar aos interessados incómodos ou impor-lhes encargos, mas sim fazer desaparecer os híbridos produtores directos.
+
+Deste modo, e tendo em atenção que a fiscalização nos moldes actuais foi pela primeira vez efectuada em 1945, sendo de admitir que os interessados não tenham medido convenientemente o alcance do decreto-lei n.º 33:544, aconselha-se suspender o andamento dos autos de transgressão levantados, que só deverão prosseguir em relação aos proprietários que entretanto não tivessem procedido ao respectivo arranque ou enxertia. E, porque algumas multas já foram pagas, é de justiça prever a respectiva restituição, uma vez verificado que deixaram de existir os produtores directos que lhes deram causa.
+
+Por esta forma é dada oportunidade aos interessados para regularizarem a sua situação, aproveitando a época que se avizinha e que é própria para a realização das enxertias.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica prorrogado até 31 de Janeiro de 1947 o prazo para o pagamento voluntário das multas a que se refere o artigo 1.º do decreto-lei n.º 33:544, de 21 de Fevereiro de 1944, impostas em consequência de autos levantados em 1945.
+
+Art. 2.º Se até 31 de Maio de 1946 os proprietários tiverem arrancado ou enxertado os produtores directos a que se referem os autos de transgressão levantados em 1945, deverão justificar o facto pela forma prevista no artigo 4.º do decreto-lei n.º 33:544, e, depois de cumpridas as formalidades no mesmo artigo fixadas, as multas serão anuladas ou reduzidas e restituídas as já pagas, na medida correspondente ao número de produtores directos em relação aos quais se tiver verificado o arranque ou enxertia.
+
+Art. 3.º Este decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Janeiro de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomás — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luís Supico Ribeiro Pinto.
+
+Para ser presente à Assembleia Nacional.

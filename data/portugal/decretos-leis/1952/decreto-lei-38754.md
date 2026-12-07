@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38754-1952-562273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38754-1952-562273
+  content_url: https://files.diariodarepublica.pt/1s/1952/05/10700/05710571.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de9503000ecd9d3070e13b6c48bbc779a755354974f3841c6e87722187ab0b38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:17Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38754
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/05/10700/05710571.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/05/10700/05710571.pdf)
+
+O Decreto-Lei n.º 36:368, de 24 de Junho de 1947, fixou em 36:500.000$ o subsídio de comparticipação extraordinária para reequipamento dos Hospitais Civis de Lisboa a utilizar nos anos de 1947 e 1948.
+
+Reconheceu-se depois não ser possível fazer o reequipamento daquele estabelecimento hospitalar em dois anos. Por disposição incluída no decreto orçamental de 1949 autorizou-se que o saldo apurado em 1948 fosse naquele ano aplicado.
+
+Idêntica autorização se manteve para os anos de 1950 e 1951.
+
+No decreto orçamental para 1952, porém, não foi incluída qualquer disposição no sentido da dos anos anteriores. Contava-se que os Hospitais Civis de Lisboa até ao fim do prazo da liquidação das despesas utilizassem o que restava do subsídio.
+
+Mas não aconteceu assim, e, como consequência, solicitou-se do Ministério das Finanças a inscrição no orçamento em vigor do saldo do subsídio de que se trata — 1:248.935$ —, cuja exactidão se verificou.
+
+Assim:
+
+Desejando o Governo entregar rigorosamente aos Hospitais Civis de Lisboa o montante fixado no Decreto-Lei n.º 36:368;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O saldo verificado em 31 de Dezembro de 1951 do subsídio extraordinário concedido pelo Decreto-Lei n.º 36:368, de 24 de Junho de 1947, aos Hospitais Civis de Lisboa, para ser empregado no seu reequipamento, pode ser aplicado no ano de 1952 aos fins e pela forma prescritos naquele diploma.
+
+Art. 2.º É aberto no Ministério das Finanças, a favor do Ministério do Interior, um crédito especial da quantia de 1:248.935$, devendo a mesma importância constituir o artigo 161.º «Subsídio de comparticipação extraordinário, nos termos do Decreto-Lei n.º 36:368, de 24 de Junho de 1947 (saldo)», capítulo 11.º «Reequipamento dos Hospitais Civis de Lisboa», do orçamento extraordinário respeitante ao corrente ano económico do segundo dos mencionados Ministérios.
+
+Art. 3.º É adicionada a importância de 1:248.935$ à verba inscrita no capítulo 7.º, artigo 233.º e rubrica «Reposições não abatidas nos pagamentos», do orçamento das receitas para o actual ano económico.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 15 de Maio de 1952. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

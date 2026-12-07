@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25676-1935-581642
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25676-1935-581642
+  content_url: https://files.diariodarepublica.pt/1s/1935/07/17000/10951095.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 17a99a84a3094e0e9ed23b1d98cf8f0584d7904eaa557bf2b15a37b67d4ea669
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -92,18 +96,51 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:26Z'
+  checked_at: '2026-12-07T11:58:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25676
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/17000/10951095.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/17000/10951095.pdf)
+
+Como o principal serviço da saúde escolar consiste na assistência aos alunos pelo pessoal médico escolar e auxiliar, no sentido de descobrir as doenças ou disposições mórbidas, tanto no ponto de vista físico como psíquico, e além disso procurar pelos meios ao seu alcance desenvolver as qualidades de resistência física e moral;
+
+Considerando que é deminuto o número de médicos em relação ao número dos alunos, havendo liceus em que há um só médico para mais de quinhentos alunos;
+
+Considerando que não existe pessoal auxiliar para visitar os domicílios dos estudantes e indagar as condições de salubridade e higiene tanto física como moral em que vivem os alunos;
+
+Considerando que a saúde escolar deve intervir em tudo o que diz respeito à higiene escolar tanto dos edifícios como do funcionamento das escolas;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São criados seis lugares de médicos escolares, nos termos do decreto n.º 22:751, de 28 de Junho de 1933, para os Liceus de D. Filipa de Lencastre, de Lisboa, Passos Manuel, de Lisboa, Carolina Michaëlis, do Pôrto, Sá de Miranda, de Braga, José Estêvão, de Aveiro, Afonso de Albuquerque, da Guarda.
+
+Art. 2.º São criados dezasseis lugares de visitadoras escolares, com o vencimento anual de 6.000$.
+
+§ 1.º As nomeações das visitadoras serão feitas sob proposta da Direcção Geral da Saúde Escolar, podendo nas primeiras nomeações para todos os lugares criados por êste decreto ser dispensado o preceituado no artigo 4.º do decreto n.º 16:563, de 2 de Março de 1929.
+
+§ 2.º A distribuição dêste pessoal pelos serviços a que se destina é da competência da Direcção Geral da Saúde Escolar.
+
+§ 3.º Os contratos para estes lugares terão a duração de um ano. Se com trinta dias de antecedência do seu têrmo não forem denunciados considerar-se-ão sucessivamente renovados, independentemente de qualquer formalidade.
+
+Art. 3.º Os médicos escolares com dois anos de bom serviço podem, sob proposta da Direcção Geral, ser nomeados efectivos.
+
+Art. 4.º O director geral da saúde escolar é membro da Junta das Construções para o Ensino Técnico e Secundário.
+
+Art. 5.º A correspondência oficial entre médicos escolares, inspectores de saúde e de uns e outros com os reitores, directores de escolas ou Direcção Geral da Saúde Escolar é isenta de franquia.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Julho de 1935.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

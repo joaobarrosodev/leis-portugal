@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35200-1945-219709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35200-1945-219709
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/26201/09900991.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 03ac029aa9ebdb574662e0cbeb1a5fdfe80dfb5563a6598818b3f780849a7d47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:45Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35200
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26201/09900991.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26201/09900991.pdf)
+
+Tendo sido extinto pelo decreto-lei n.º 23:053, de 23 de Setembro de 1933, o Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, ao qual competiam importantes atribuïções relacionadas com o Comissariado do Desemprêgo, nos termos do decreto n.º 21:699, de 19 de Setembro de 1932;
+
+Verificando-se que a competência que transitou para o Instituto Nacional do Trabalho e Previdência sôbre tal matéria pelo referido decreto-lei n.º 23:053 também já não se encontra em vigor, por êste ter sido revogado pelo decreto-lei n.º 32:443, de 24 de Novembro de 1942;
+
+Urgindo providenciar sôbre tal situação e regular alguns casos respeitantes ao pessoal;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As atribuïções que pelo decreto n.º 21:699, de 19 de Setembro de 1932, competiam ao extinto Instituto de Seguros Sociais Obrigatórios e de Previdência Geral em matéria de inscrição dos desempregados e de fiscalização e contabilidade do Fundo de Desemprêgo passam a ser da competência do Comissariado do Desemprêgo.
+
+Art. 2.º Os funcionários dos quadros permanentes do Estado e dos corpos administrativos que sejam subscritores da Caixa Geral de Aposentações são considerados nos casos regulados pelo artigo 1.º do decreto-lei n.º 29:513, de 4 de Abril de 1939, e, para o efeito de aposentação ou reforma, como estando na situação prevista no § 2.º do artigo 6.º do decreto-lei n.º 26:503, de 6 de Abril de 1936.
+
+Art. 3.º Na falta ou impedimento dos funcionários a que se refere o § 2.º do artigo 39.º do decreto n.º 21:699, de 19 de Setembro de 1932, é da competência do Ministro das Obras Públicas e Comunicações a designação dos funcionários que os devem substituir para os fins indicados na mesma disposição.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Novembro de 1945. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

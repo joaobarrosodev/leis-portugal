@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29294-1938-151160
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29294-1938-151160
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/30000/17351735.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:30:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 780f2b86e01c52978b0c4dc60aab6f4a5fe0a79949100e1082c680998731fba2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:30:16Z'
+  checked_at: '2026-12-07T11:58:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29294
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/30000/17351735.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/30000/17351735.pdf)
+
+Tendo passado a constituir receita efectiva do Estado, nos termos da parte final do artigo 14.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935, a totalidade dos emolumentos que se abonavam aos funcionários do Ministério dos Negócios Estrangeiros conforme o disposto no decreto n.º 18:102, de 18 de Março de 1930;
+
+Sendo certo que dêsses emolumentos partilhavam, de harmonia com o mesmo decreto n.º 18:102, funcionários do referido Ministério aposentados ou aguardando aposentação;
+
+Considerando que o artigo 36.º do citado decreto-lei n.º 26:115, regulando casos análogos, manteve a funcionários naquelas circunstâncias os abonos da parte emolumentar;
+
+Considerando porém não ser razoável que a soma dêstes com as pensões de aposentação exceda os quantitativos que pelas leis vigentes são atribuídos pela Caixa Geral de Aposentações a funcionários de iguais categorias com o mesmo tempo de serviço;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Aos funcionários do Ministério dos Negócios Estrangeiros aposentados ou aguardando aposentação em 31 de Dezembro de 1935 que, a esta data, percebiam emolumentos juntamente com os funcionários em efectividade de serviço do mesmo Ministério, nos termos do decreto n.º 18:102, de 18 de Março de 1930, será abonado pela Caixa Geral de Aposentações, a partir de 1 de Janeiro de 1939, um suplemento de pensão correspondente à média do que perceberam por virtude do disposto no referido decreto nos três anos económicos antecedentes ao de 1936, devendo quanto ao ano de 1934-1935 tomar-se a média de doze meses em relação aos dezóito de que ficou constituído segundo o § único do artigo 1.º do decreto-lei n.º 25:299, de 6 de Maio de 1935.
+
+Art. 2.º A importância do suplemento a que se refere o artigo anterior, adicionada à da respectiva pensão de aposentação, não poderá, em caso algum, exceder a pensão que pela Caixa Geral de Aposentações fôr atribuída, nos termos da legislação vigente, a funcionários de igual categoria e com o mesmo número de anos de serviço contados para efeitos de aposentação.
+
+Art. 3.º No orçamento do Ministério dos Negócios Estrangeiros inscrever-se-á anualmente a verba necessária para cumprimento do disposto nos artigos antecedentes.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Dezembro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

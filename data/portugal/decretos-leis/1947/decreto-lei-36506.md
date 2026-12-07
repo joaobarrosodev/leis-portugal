@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36506-1947-637709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36506-1947-637709
+  content_url: https://files.diariodarepublica.pt/1s/1947/09/21200/08710872.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c27d246836bd51333b5b7d4f55a1cc3e97b7ebc12a178d7e96373ee78b0e07be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -92,18 +96,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:29Z'
+  checked_at: '2026-12-07T11:58:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36506
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/21200/08710872.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/21200/08710872.pdf)
+
+Pelo decreto-lei n.º 35:747, de 13 de Julho de 1946, foi concedida à Junta Autónoma de Estradas uma dotação extraordinária de 1.000:000.000$, destinada à 1.ª fase da construção das novas estradas e pontes definidas no plano rodoviário aprovado pelo decreto-lei n.º 34:593, de 11 de Maio de 1945.
+
+O mesmo diploma estabeleceu que durante o período da referida construção a dotação ordinária da Junta poderia ser destinada apenas a trabalhos de conservação corrente, reconstrução e grande reparação, e admitiu ainda que os encargos com obras de construção assumidos à data da sua publicação constituíssem encargo da dotação extraordinária atrás mencionada.
+
+Assim, embora a dotação ordinária da Junta se mantenha, desde 1933, em 100:000.000$ anuais, foi possível organizar em 1946-1947 um plano de beneficiação de estradas que atingiu a elevada importância de 179:000.000$, plano cujos resultados estão bem patentes pela melhoria que a sua execução permitiu operar em tantos pavimentos que se encontravam sèriamente arruinados em consequência do longo período de guerra, que dificultou sobremaneira a sua conveniente conservação.
+
+Torna-se porém necessário manter os trabalhos de reparação numa cadência que permita completar a obra iniciada e trabalhar em seguida por forma a conservar permanentemente os pavimentos da rede rodoviária em estado de servirem com segurança o intenso trânsito automóvel que dia a dia vai aumentando.
+
+Estudado o problema pela Junta Autónoma de Estradas, reconhece-se que, com os actuais preços de custo, a normalização dos serviços correntes de reconstrução, grande reparáção e conservação obriga a actualizar a dotação ordinária daquele organismo, elevando-a para 150:000.000$ anuais.
+
+Atendendo porém à presente instabilidade de preços e aos ensinamentos a colher com a mecanização progressiva dos processos de trabalho da Junta, admite-se que aquela conclusão tenha de ser oportunamente revista, e assim limita-se, de momento, ao próximo triénio o reforço atrás indicado.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É elevada para 150:000.000$ no triénio 1948-1950 a dotação anual ordinária concedida à Junta Autónoma de Estradas pelo decreto-lei n.º 23:239, de 20 de Novembro de 1933, e mantida pelo artigo 2.º do decreto-lei n.º 33:132, de 13 de Outubro de 1943, podendo a Junta continuar a realizar em cada ano contratos cujos encargos caibam nas dotações correspondentes a esse e aos dois anos seguintes.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Setembro de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

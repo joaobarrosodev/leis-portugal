@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34744-1945-531180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34744-1945-531180
+  content_url: https://files.diariodarepublica.pt/1s/1945/07/15300/05890590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b30ba1a7423057c4e6b9de92f534ab844904e54e5ab88a58555d8968bbb3ed14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:28Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34744
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/07/15300/05890590.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/07/15300/05890590.pdf)
+
+Nos institutos e escolas industriais e comerciais e nas escolas agrícolas o serviço resultante do desdobramento dos cursos em turmas, dos exames e da substituição ocasional do pessoal docente efectivo é, com freqüência, assegurado pelo recurso a professores, assistentes e mestres, interinos, extraordinários, contratados ou provisórios, que são providos por conveniência urgente do serviço.
+
+Qualquer delonga na entrada em exercício dêste pessoal causaria prejuízos irreparáveis à disciplina e ao bom andamento das actividades escolares. Por determinação superior, os directores daqueles estabelecimentos do ensino têm chamado o referido pessoal a desempenhar as suas funções antes da passagem dos diplomas de provimento e, nalguns casos, mandado pagar os respectivos vencimentos desde a data da entrada em exercício, ocasionando-se assim situação semelhante à que foi sanada pelo decreto-lei n.º 32:235, de 31 de Agosto de 1942.
+
+Torna-se, por isso, necessário providenciar no sentido de se habilitarem os serviços com as disposições legais que o seu funcionamento reclama e de se evitar a aplicação de sanções àqueles funcionários que, na falta de legislação adequada, agiram de harmonia com determinações superiores.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Consideram-se legais os abonos de vencimentos ou gratificações que, pelos conselhos administrativos ou entidades com as suas funções dos institutos e escolas industriais e comerciais e das escolas agrícolas, tiverem sido ou vierem a ser feitos a professores, assistentes e mestres, interinos, extraordinários, contratados ou provisórios, a contar da entrada em exercício daqueles funcionários, mesmo que a respectiva portaria de nomeação ou o despacho de aprovação do respectivo contrato sejam de data posterior.
+
+Art. 2.º Aos membros dos conselhos administrativos ou entidades com as suas funções que, em virtude de abonos feitos nas condições referidas no artigo anterior, tenham sido condenados pelo Tribunal de Contas no pagamento dos vencimentos ou gratificações abonados ou de multa, e que já tenham feito entrega das respectivas importâncias, serão estas restituídas mediante processo organizado nos termos das disposições legais em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Julho de 1945. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

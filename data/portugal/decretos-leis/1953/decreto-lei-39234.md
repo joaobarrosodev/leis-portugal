@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39234-1953-643744
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39234-1953-643744
+  content_url: https://files.diariodarepublica.pt/1s/1953/06/11700/08080808.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:57:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e04062a26a45985143718469ef4ee26dfeba3bd8bb44372cc52435b629b2c25e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:57:45Z'
+  checked_at: '2026-12-07T11:58:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39234
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/11700/08080808.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/11700/08080808.pdf)
+
+Considerando que a Associação das Irmãs Concepcionistas da Beata Beatriz da Silva, cessionária há anos do edifício do Estado antigo Convento de Santa Clara em Elvas, se propõe, para alargamento da sua obra beneficente (abrigo infantil, creche e sopa dos pobres), realizar importantes obras de conservação e adaptação nesse edifício, mas para isso pretende, como é justo, que lhe seja cedido com carácter definitivo e gratuitamente;
+
+Considerando que a solução favorável desta pretensão se justifica, quer pelo estado de quase ruína em que se encontra o edifício, quer pela sua aplicação para um fim de tão elevado interesse público;
+
+Considerando o critério adoptado em relação a iniciativas como esta;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É autorizada a Direcção-Geral da Fazenda Pública a ceder, a título definitivo e gratuito, à Associação das Irmãs Concepcionistas da Beata Beatriz da Silva, com sede em Elvas, o edifício e sua cerca do extinto Convento de Santa Clara, sito na dita cidade, para ser aplicado ao desenvolvimento da sua obra social e assistencial.
+
+§ 1.º A cessão opera-se por meio de auto, que vale para todos os efeitos como título de transmissão, e é isenta de pagamento de imposto sobre as sucessões e doações.
+
+§ 2.º Se não for aplicado aos fins a que se destina no prazo de três anos, o prédio reverte ao domínio e posse do Estado, sem mais formalidades, além da assinatura do respectivo auto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Junho de 1953. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

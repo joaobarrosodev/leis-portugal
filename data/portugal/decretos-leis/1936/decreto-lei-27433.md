@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27433-1936-399273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27433-1936-399273
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30601/18861886.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:27:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fafcf468f3b09b43f203a02855a35fdb9defda4d18db23d50c04cb2b30bb9444
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:27:14Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27433
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30601/18861886.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30601/18861886.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A partir de 1 de Janeiro de 1937 o serviço de reformas do pessoal da Fiscalização Marítima e do Tráfego das Alfândegas, actualmente a cargo da Direcção Geral da Contabilidade Pública, é encorporado na Caixa Nacional de Previdência, nos termos do artigo 2.º do decreto n.º 16:667, de 27 de Março de 1929, sendo-lhe em tudo aplicável a legislação relativa à Caixa Geral de Aposentações.
+
+§ único. A partir da mesma data o pessoal reformado da Fiscalização Marítima e do Tráfego das Alfândegas passará a ser abonado pela Caixa Geral de Aposentações das pensões a que tiver direito.
+
+Art. 2.º A inscrição do pessoal da Fiscalização Marítima e do Tráfego Aduaneiro, pagas as cotas desde Abril de 1936, nos termos do decreto-lei n.º 26:503, de 6 do mesmo mês e ano, reportar-se-á, na Caixa Geral de Aposentações, sem outros encargos, à data do reconhecimento do direito à aposentação.
+
+§ 1.º As cotas a que êste artigo se refere serão satisfeitas em dezóito prestações mensais, descontáveis em fôlha.
+
+§ 2.º A contagem do tempo de serviço que o pessoal da Fiscalização Marítima e do Tráfego Aduaneiro, nomeado ao tempo da publicação do decreto-lei n.º 26:503, de 6 de Abril de 1936, tiver prestado ao Estado em situação sem direito à aposentação poderá ser requerida, ao abrigo do disposto no referido decreto-lei n.º 26:503, até 30 de Junho de 1937.
+
+Art. 3.º A Direcção Geral das Alfândegas remeterá à Caixa Geral de Aposentações, até 20 de Janeiro de 1937, uma relação dos funcionários que, nos termos do artigo 1.º, devem ser inscritos na mesma Caixa, indicando, relativamente a cada, o nome, categoria, idade, datas da primeira nomeação e posse, vencimento mensal ilíquido e, em observação, os demais elementos que forem precisos ao exacto conhecimento da situação dos mesmos funcionários em 31 de Dezembro de 1936.
+
+Art. 4.º A Direcção Geral da Contabilidade Pública enviará à Caixa Geral de Aposentações, até 10 de Janeiro de 1937, os processos de reforma relativos ao pessoal a que se refere o § único do artigo 1.º, acompanhados de relação donde conste, para cada reformado, o nome, categoria, número de anos contados para a reforma, pensão mensal ilíquida, descontos a que houver lugar, pensão mensal líquida e, em observação, além do concelho onde o aposentado reside, as demais indicações que, para a boa execução do serviço, forem precisas.
+
+Art. 5.º Para a satisfação dos encargos resultantes do disposto neste decreto-lei o subsídio à Caixa Geral de Aposentações será, em 1 de Janeiro de 1937, acrescido das dotações respectivas, inscritas no artigo 104.º do capítulo 7.º do orçamento do Ministério das Finanças em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Dezembro de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

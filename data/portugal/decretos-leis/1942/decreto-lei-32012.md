@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32012-1942-313587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32012-1942-313587
+  content_url: https://files.diariodarepublica.pt/1s/1942/05/10900/03850385.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1cceeb98afd2d829a19fb32349d8f77d8ddacaa49a2415d0eac907fa4eef8416
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:14Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32012
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/05/10900/03850385.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/05/10900/03850385.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Quando numa sociedade considerada de interêsse nacional se tomar qualquer deliberação nula, poderá o Ministério Público, autorizado pelo Ministro da Justiça, por sugestão do Ministro respectivo, intentar a competente acção de anulação.
+
+§ 1.º A declaração de interêsse nacional, para os fins dêste decreto, é da competência do Ministro ao qual couber a sugestão mencionada neste artigo, e será feita em despacho ou portaria.
+
+§ 2.º A acção deverá ser proposta no prazo de sessenta dias a contar da data da deliberação.
+
+Art. 2.º Se a acção tiver sido proposta por algum sócio poderá o Ministério Público intervir nela, nos termos dos artigos 356.º e seguintes do Código de Processo Civil, ainda que já tenha decorrido o prazo fixado no § 2.º do artigo anterior, depois de autorizado de harmonia com o disposto no mesmo artigo.
+
+Art. 3.º Tratando-se de deliberações anteriores à publicação dêste decreto poderá o Ministério Público, nos termos do artigo 1.º, intentar a acção no prazo de trinta dias contados daquela publicação nos casos seguintes: quando a deliberação não tenha sido tomada há mais de sessenta dias antes da publicação do presente decreto; quando, na mesma data, esteja pendente acção de anulação da mesma deliberação e não seja já possível recorrer útilmente ao meio referido no artigo anterior, ou ainda quando, também na mesma data, não tenham decorrido mais de noventa dias sôbre o trânsito em julgado da sentença ou acórdão que tenha pôsto têrmo a outra acção anulatória da mesma deliberação.
+
+§ único. A disposição dêste artigo não prejudica a aplicação do preceituado no artigo 2.º.
+
+Art. 4.º O Ministério Público poderá, em conseqüência da faculdade que lhe é concedida neste decreto, requerer no prazo de cinco dias, a partir daquele em que lhe fôr dado conhecimento da autorização, a suspensão das deliberações sociais, observando-se o preceituado nos artigos 403.º e 404.º do Código de Processo Civil.
+
+Art. 5.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Maio de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

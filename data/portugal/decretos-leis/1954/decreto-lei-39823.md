@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39823-1954-679236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39823-1954-679236
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/20800/10971098.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:14:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 772940bdc02b231af4fb64bae3d2ba234b27c43b02ef293fec5167159545084e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,41 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:14:22Z'
+  checked_at: '2026-12-07T11:58:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39823
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/20800/10971098.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/20800/10971098.pdf)
+
+Tendo-se verificado que a numerosos pequenos vinicultores foram instaurados processos de execução fiscal por falta de pagamento das taxas previstas pelo Decreto-Lei n.º 38 525, faculta-se pelo presente diploma um novo prazo para que, mediante o pagamento voluntário das referidas taxas, possam ver sustados os processos que contra eles correm, bem como reaver as propriedades que para pagamento das dívidas tenham passado à posse do Estado.
+
+O facto de se conceder estes benefícios em nada altera o pensamento de que deve acentuar-se a fiscalização da rigorosa observância das normas do condicionamento do plantio, que se torna indispensável manter com firmeza para defesa dos princípios em que assenta a economia vitivinícola.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os prédios adquiridos pela Fazenda Nacional em execuções movidas ao abrigo do artigo 2.º do Decreto-Lei n.º 39 022, de 3 de Dezembro de 1952, e que continuem incorporados no património do Estado, serão restituídos a requerimento dos executados, contanto que estes efectuem, no prazo de noventa dias, a contar da data da publicação do presente diploma, o pagamento da taxa referida na alínea d) do artigo 19.º do Decreto-Lei n.º 38 525.
+
+§ único. Os requerimentos serão entregues nas secções de finanças competentes para a cobrança das taxas e dirigidos ao director-geral da Fazenda Pública, a quem serão remetidos por intermédio da direcção de finanças respectiva, devidamente informados.
+
+Art. 2.º Serão suspensos e anulados os processos de execução que estejam correndo contra os viticultores que não satisfizeram nos prazos estipulados o pagamento das taxas devidas pela legalização de vinhas nos termos do Decreto-Lei n.º 38 525, desde que se apresentem a fazer esses pagamentos dentro de sessenta dias a contar da data da publicação do presente decreto-lei.
+
+Art. 3.º As autorizações de novas plantações de vinhas para produção de uvas de mesa gozam de isenção de taxas e, enquanto não for publicado o regulamento previsto na alínea f) do artigo 4.º do Decreto-Lei n.º 38 525, continuam a regular-se pelas disposições do Decreto-Lei n.º 26 481, de 30 de Março de 1936.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 18 de Setembro de 1954. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

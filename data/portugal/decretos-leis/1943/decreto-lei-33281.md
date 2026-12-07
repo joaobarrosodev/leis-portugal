@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33281-1943-406079
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33281-1943-406079
+  content_url: https://files.diariodarepublica.pt/1s/1943/11/25601/08310831.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:29:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ee3ac883f5d05be442e51b0b1414d9bf732cea5be5ddb22d34001ddc06c82e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:29:10Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33281
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25601/08310831.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25601/08310831.pdf)
+
+1. Cria-se por êste decreto no quadro de agrónomos da Direcção Geral dos Serviços Agrícolas o lugar de adjunto do director geral e fixam-se as suas atribuïções.
+
+O desenvolvimento e natureza dos serviços a cargo da Direcção Geral são fundamento bastante para a disposição que se promulga.
+
+2. Por virtude das disposições legais em vigor o preenchimento dos lugares de ingresso nos quadros de agrónomos da Direcção Geral dos Serviços Agrícolas e da Inspecção Geral das Indústrias e Comércio Agrícolas, no de silvicultores da Direcção Geral dos Serviços Florestais e Aqüícolas e no de veterinários da Direcção Geral dos Serviços Pecuários é feito no regime de contrato até que seja publicado novo diploma que regule a forma de admissão. Há, porém, funcionários contratados há mais de cinco anos que têm dado já sobejas provas da sua competência profissional, não parecendo justo que se mantenham nessa situação sem possibilidade de melhoria.
+
+Por isso se permite aos agrónomos, aos veterinários e aos silvicultores que tenham mais de cinco anos de exercício como contratados pela 3.ª classe ou pela 2.ª classe serem opositores nos concursos para o preenchimento dos lugares de 2.ª classe dos respectivos quadros permanentes emquanto não se publica o referido regulamento.
+
+3. Pelo decreto n.º 16:593 foi fixado o limite mínimo de idade dos pretendentes à nomeação para os lugares de acesso dos serviços do Estado, dos corpos ou corporações administrativos em 35 anos.
+
+Posteriormente, porém, foi aberta excepção, pelo decreto n.º 17:405, de 1 de Outubro de 1929, para os veterinários admitidos para os serviços das câmaras municipais nos termos do artigo 4.º daquele primeiro diploma, os quais podem ser admitidos nos serviços da Direcção Geral dos Serviços Pecuários desde que possuam menos de 40 anos de idade e mais de 5 anos de bom e efectivo serviço municipal.
+
+Entende-se que esta excepção deve abranger os agrónomos e regentes agrícolas ao serviço dos corpos e corporações administrativos, tanto mais que pelo Código Administrativo já estão isentos do limite mínimo de idade os funcionários que desejem concorrer aos lugares daqueles organismos:
+
+Nestas condições:
+
+Usando da faculadede conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado no quadro de agrónomos da Direcção Geral dos Serviços Agrícolas o lugar de adjunto do director geral, o qual será preenchido por um engenheiro agrónomo de livre nomeação do Ministro da Economia, sob proposta do director geral.
+
+§ único. Ao lugar de adjunto competem os vencimentos correspondentes ao grupo F, referido no artigo 12.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935.
+
+Art. 2.º Compete ao adjunto do director geral dos serviços agrícolas:
+
+a) Coadjuvar o director geral em todos os serviços e assuntos da sua competência e segundo indicação que dêle receber;
+
+b) Substituir o director geral nas suas faltas e impedimentos;
+
+c) Exercer qualquer das funções atribuídas ao director geral por sua delegação, mas com o acôrdo prévio do Ministro.
+
+Art. 3.º Os agrónomos, os veterinários e os silvicultores com mais de 5 anos de contratados nos respectivos serviços e com bom e efectivo exercício dos seus cargos nos mesmos serviços podem ser opositores nos concursos para os lugares de 2.ª classe dos quadros técnicos de agrónomos da Direcção Geral dos Serviços Agrícolas e da Inspecção Geral das Indústrias e Comércio Agrícolas, do quadro de veterinários da Direcção Geral dos Serviços Florestais e Aqüícolas emquanto não forem Serviços Pecuários e do de silvicultores da Direcção Geral dos Serviços Florestais e Aqüícolas emquanto não forem promulgadas novas disposições que regulem as admissões e promoções nos referidos quadros.
+
+Art. 4.º Os engenheiros agrónomos e os regentes agrícolas em serviço há mais de 5 anos nos corpos ou nas corporações administrativos podem ser nomeados para os lugares técnicos do Ministério da Economia em que são exigidos aqueles cursos desde que tenham sido admitidos nos referidos organismos nos termos do artigo 4.º do decreto n.º 16:563, de 2 de Março de 1929, e tenham menos de 40 anos de idade.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Novembro de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

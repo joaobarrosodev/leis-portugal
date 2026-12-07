@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27666-1937-419844
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27666-1937-419844
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/09500/03890389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b6d981cb784907b60fbc8790662360c6cfe75c128f42a9a0ab4964c283352ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:37Z'
+  checked_at: '2026-12-07T11:58:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27666
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/09500/03890389.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/09500/03890389.pdf)
+
+Considerando que, em conseqüência dos temporais do último inverno, o pôrto de Leixões sofreu importantes estragos, que urge reparar;
+
+Considerando que a respectiva Administração poderá ocorrer às reparações de menor importância, mas não tem recursos para custear as despesas a efectuar com a reparação dos molhes, carecendo por isso que o Estado lhe adiante 5:000.000$, que pagará logo que as suas disponibilidades lho permitam;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial de 5:000.000$, para ocorrer ao pagamento das despesas a fazer com a reparação dos estragos causados pelo mar nos molhes do pôrto de Leixões. Esta importância será restituída pela Administração do referido pôrto pela forma que vier a ser fixada pelo Ministro das Finanças.
+
+§ 1.º A importância dêste crédito será inscrita no actual orçamento do segundo daqueles Ministérios, onde constituïrá o capítulo 15.º «Pôrto de Leixões» e o artigo 167.º «Reparação dos estragos causados pelo mar nos molhes do pôrto de Leixões no inverno de 1937».
+
+§ 2.º No orçamento das receitas do Estado, e no capítulo 9.º «Receita extraordinária», é inscrita igual quantia, no artigo 235.º-B «Parte do saldo de contas de anos económicos findos a aplicar», e sob a rubrica «Reparação dos estragos causados pelo mar nos molhes do pôrto de Leixões no inverno de 1937».
+
+§ 3.º No orçamento privativo da Administração dos Portos do Douro e Leixões a referida importância será inscrita no artigo 7.º, onde constituïrá a alínea e), sob a rubrica «Reparação dos estragos causados pelo mar nos molhes do pôrto de Leixões no inverno de 1937»; e, por contrapartida, na receita, sob «Adiantamento do Estado para reparação dos estragos causados pelo mar nos molhes do pôrto de Leixões no inverno de 1937».
+
+Art. 2.º Serão custeadas directamente pela respectiva Administração as despesas com as pequenas reparações a efectuar no pôrto de Leixões.
+
+§ único. Para êsse efeito é reforçada com a quantia de 390.000$ a dotação da alínea c) do n.º 1) do artigo 7.º, sendo reduzidas das importâncias que vão indicadas as seguintes dotações:
+
+Artigo 5.º:
+N.º 2):
+Alínea a) | 50.000$00 |
+Alínea b) | 50.000$00 |
+Alínea c) | 20.000$00 | 120.000$00
+Artigo 6.º:
+N.º 1), alínea a) | | 100.000$00
+Artigo 13.º:
+N.º 2), alínea b) | | 170.000$00
+| | 390.000$00
+
+Art. 3.º A Administração dos Portos do Douro e Leixões requisitará à 8.ª Repartição da Direcção Geral da Contabilidade Pública, à medida que forem sendo aplicadas, as importâncias de que carecer, até ao limite fixado no artigo 1.º
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Abril de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

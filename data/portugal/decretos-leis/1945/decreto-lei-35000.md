@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35000-1945-468203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35000-1945-468203
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/22700/08100811.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6c9c6f0fc77f233b73b2f597712bdbc72d155db70a0f12ba483b996ec0f94cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:23Z'
+  checked_at: '2026-12-07T11:58:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35000
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22700/08100811.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22700/08100811.pdf)
+
+Considerando que aos oficiais instrutores das Escolas Naval, de Artilharia Naval, de Mecânicos, de Alunos Marinheiros e de Aviação Naval Almirante Gago Coutinho, bem como aos oficiais instrutores de outros estabelecimentos de ensino, de navios-escolas ou de navios em viagem de instrução, foi atribuída, pelo n.º 5.º do artigo 2.º do decreto-lei n.º 30:249, de 30 de Dezembro de 1939, uma gratificação mensal pelo desempenho de funções especiais;
+
+Considerando que por desempenharem funções semelhantes é justa a atribuïção de uma gratificação mensal aos sargentos e praças auxiliares de instrução;
+
+Considerando ter-se reconhecido insuficiente a gratificação atribuída aos monitores;
+
+Considerando, ainda, que aos motociclistas deve ser atribuída a mesma gratificação que aos condutores de automóveis;
+
+Considerando, finalmente, a vantagem de reünir num só diploma todas as alterações introduzidas nas três alíneas do n.º 4.º do artigo 12.º do decreto-lei n.º 30:249, de 30 de Dezembro de 1939;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O n.º 4.º do artigo 12.º do decreto-lei n.º 30:249, de 30 de Dezembro de 1939, passa a ter a seguinte redacção:
+
+4.º Pelo desempenho das funções abaixo mencionadas:
+
+a) Sargentos auxiliares de instrução, monitores, fogueiros especializados em aviação ao serviço desta especialidade e praças que substituam serviçais da lotação no seu impedimento | 60$00
+b) Praças auxiliares de instrução, estereotelemetristas, apontadores de alças directoras e primeiros detectores | 45$00
+c) Condutores de automóveis com viatura distribuída, motociclistas com motociclo distribuído, sinaleiros, telemetristas, apontadores especiais e segundos detectores | 30$00
+
+Art. 2.º É revogado o decreto-lei n.º 32:987, de 23 de Agosto de 1943.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Outubro de 1945. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

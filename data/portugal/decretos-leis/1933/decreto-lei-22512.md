@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22512-1933-320879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22512-1933-320879
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/10400/07290729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:35:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98025232b34839b24d212db3c1a78a2705c23fe74be1612f787657df7916b71a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:35:07Z'
+  checked_at: '2026-12-07T11:58:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22512
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10400/07290729.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10400/07290729.pdf)
+
+Tendo em vista desenvolver o crédito e favorecer a produção da indústria, criou o decreto n.º 766, de 18 de Agosto de 1914, os armazéns gerais industriais, autorizados a emitir conhecimentos de depósito de mercadorias e cautelas de penhor transmissíveis por endôsso e isentos do imposto de sêlo.
+
+Reconhecida a utilidade da instituïção pelos resultados que dela derivaram para a indústria, deu-lhe carácter permanente o decreto n.º 4:626, de 6 de Julho de 1918, que a reorganizou, mantendo no seu artigo 52.º a isenção fiscal de que já gozavam aqueles títulos.
+
+Tendo porém sido publicado o decreto n.º 16:304, de 28 de Dezembro de 1928, no qual se aboliram todas as isenções consignadas em leis especiais não previstas no mesmo diploma, voltaram os referidos títulos a ser tributados com taxas actualizadas, que na tabela actual correspondem a 1 por mil aproximadamente do valor da mercadoria, por cada quinze dias ou fracção, no primeiro endôsso das cautelas de penhor e a 12$50, taxa fixa, por cada conhecimento de depósito. Sucedeu porém que alguns organismos do Estado, interpretando a restrição imposta por aquele diploma como inaplicável, em virtude do seu carácter oficial, aos armazéns gerais industriais, deixaram de exigir a selagem dos referidos títulos, em harmonia com a lei, e assim praticaram infracções que foram devidamente autuadas;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A taxa estabelecida no artigo 43.º da tabela geral do impôsto do sêlo de 28 de Novembro de 1932 é fixada em 1$, pelo primeiro endôsso, em cada período de um ano ou fracção a contar da data dêste endôsso e por cada 1.000$ ou fracção.
+
+Art. 2.º A taxa do artigo 58.º da tabela é reduzida a 5$.
+
+Art. 3.º Os documentos sujeitos às referidas taxas due não se encontrem selados de harmonia com elas poderão ser revalidados, sem multa, pagando as novas taxas, arquivando-se seguidamente sem qualquer penalidade os processos que hajam sido instaurados.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Maio de 1933. — ANTÓNIO OSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

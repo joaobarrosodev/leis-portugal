@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35061-1945-523396
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35061-1945-523396
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/23601/08670867.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffa6fea77e9b03a71467eb1d670436672c6a073e6b903be6dd557f9ca34fc5c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:26Z'
+  checked_at: '2026-12-07T11:58:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35061
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/23601/08670867.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/23601/08670867.pdf)
+
+Considerando que, por motivos imprevistos, deixou de se realizar a eleição de algumas juntas de freguesia nos dias fixados no § 1.º do artigo 230.º do Código Administrativo;
+
+Considerando que o regime de tutela, com fundamento no § 3.º do artigo 383.º do mesmo Código, constitue providência que só deverá adoptar-se quando se achem esgotados todos os meios para que a designação dos vogais dos corpos administrativos se faça pelo processo eleitoral;
+
+Considerando, finalmente, que a lei é omissa sôbre a solução a adoptar nos casos em que as listas submetidas ao sufrágio obtenham igual número de votos;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A eleição das juntas de freguesia que tenha deixado de se efectuar nos dias a que se refere o § 1.º do artigo 230.º do Código Administrativo poderá realizar-se no primeiro domingo do mês de Novembro, conforme o presidente da câmara designar, e será anunciada com oito dias de antecedência, pelo menos, por meio de editais afixados nos lugares do estilo e publicados nos jornais locais, se os houver.
+
+Art. 2.º O disposto no artigo anterior é aplicável sempre que se torne necessário repetir o acto eleitoral por ter havido empate na votação.
+
+Art. 3.º Quando tiverem sido rejeitadas todas as listas, a apresentação de novas listas poderá fazer-se até seis dias antes daquele que houver sido designado para a eleição.
+
+§ 1.º Nos casos a que se refere êste artigo a verificação das listas e as decisões respectivas devem concluir-se nas vinte e quatro horas seguintes.
+
+§ 2.º Os prazos fixados no § 4.º do artigo 229.º do Código Administrativo para recurso das decisões sôbre aprovação ou rejeição das listas e para as sentenças a proferir pelo auditor administrativo consideram-se reduzidos, respectivamente, a vinte e quatro horas e a dois dias.
+
+Art. 4.º Êste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Outubro de 1945. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39187-1953-528398
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39187-1953-528398
+  content_url: https://files.diariodarepublica.pt/1s/1953/04/08400/06090609.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a9acf4e2a23a0b0f1ba5f1819618f53f0100e470b7d0f13a25df81b93d917f83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,63 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:08Z'
+  checked_at: '2026-12-07T11:58:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39187
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/08400/06090609.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/08400/06090609.pdf)
+
+A força do direito, a eficiência das instituições e a ordem nos espíritos têm permitido ao País prosseguir com afinco uma vasta obra de reconstrução moral e material. A justiça repressiva garante eficazmente, através do Poder Judicial, a obediência às leis; e é precisamente esta segura garantia que torna possível, em relação aos delinquentes, o uso de clemência compatível com o acatamento geral da ordem jurídica.
+
+A observância e respeito pelas leis não é o produto de circunstâncias fortuitas, mas o resultado dum esforço persistente na condução do Estado e na orientação supérior da acção governativa, directamente ligado à continuidade do regime que a Nação recorda na passagem do 25.º aniversário da entrada para o Governo do Presidente do Conselho.
+
+E por isso, indo de encontro ao sentimento público do País, se concede, por este decreto-lei, amnistia aos delitos mais leves e indulto parcial de todas as penas privativas de liberdade.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São amnistiados:
+
+1.º Os crimes culposos de dano, sem prejuízo da responsabilidade civil deles emergente;
+
+2.º Todas as contravenções puníveis com pena de multa. A amnistia de contravenção não abrange qualquer crime, não compreendido no n.º 1.º deste artigo, de que ela seja elemento constitutivo;
+
+3.º Os crimes de exercício ilegal de profissões, quando a ilegalidade não resulte de falta de título;
+
+4.º As infracções da disciplina corporativa, puníveis com sanções não superiores a multa, aplicadas pelos organismos de coordenação económica, organismos corporativos e instituições de previdência.
+
+§ único. Ressalvam-se da amnistia das infracções previstas no n.º 4.º os créditos de terceiros ou dos organismos e instituições.
+
+Art. 2.º São perdoados:
+
+1.º Três meses de prisão a todos os condenados em penas privativas de liberdade ou multa convertida em prisão;
+
+2.º Um terço da pena de degredo aplicada nas províncias ultramarinas, quando essa redução não tenha sido ainda determinada.
+
+Art. 3.º Descontar-se-á por inteiro no cumprimento da prisão maior ou degredo a todos os réus condenados ou que venham a ser condenados por crimes anteriores à data deste decreto-lei a prisão preventiva sofrida.
+
+Art. 4.º Aos condenados e aos que venham a ser condenados, por crimes culposos cometidos até à data do presente decreto-lei, em prisão correccional não superior a um ano será substituída a pena de prisão até ao limite de seis meses por multa à razão de 20$ por dia, mediante requerimento dirigido ao juiz competente após o trânsito em julgado da sentença condenatória.
+
+Art. 5.º É concedida a reabilitação de direito aos delinquentes que durante vinte anos após o cumprimento da última condenação e até à data deste decreto-lei não tenham sido de novo condenados e se não encontrem incriminados. As condenações anteriores àquele prazo serão para todos os efeitos canceladas no registo criminal.
+
+Art. 6.º O presente decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 25 de Abril de 1953. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — M. M. Sarmento Rodrigues.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31191-1941-416660
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31191-1941-416660
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/06900/02910291.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:33:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85b18c24804f18b2b1ce8c1f0e27465ab12893bfc87c153178fead9aba80fcc2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:33:06Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31191
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/06900/02910291.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/06900/02910291.pdf)
+
+Para atender a necessidades relacionadas com a defesa nacional, reconhecidas pelo Ministério da Guerra;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O registo, na Direcção Geral dos Serviços de Viação, dos automóveis pesados para transporte de mercadorias só poderá tornar-se definitivo quando a côr dêsses veículos seja qualquer das seguintes côres base: cinzento escuro, verde azeitona e terra de Siena queimada.
+
+Art. 2.º O registo de transferência de propriedade dos veículos a que se refere o artigo anterior só poderá efectuar-se depois de se verificar, em inspecção a que os veículos serão submetidos, que estão pintados de qualquer das côres referidas naquele artigo.
+
+Art. 3.º Nenhum automóvel pesado para transporte de mercadorias poderá ser pintado de novo senão com uma das côres mencionadas no artigo 1.º
+
+Art. 4.º Nos automóveis a que se referem os artigos anteriores os reclamos ou dísticos indicadores da propriedade ou utilização do veículo só poderão ser inscritos em placas amovíveis pintadas de qualquer côr.
+
+Art. 5.º Pela transgressão do disposto nos artigos 3.º e 4.º será aplicada ao proprietário do veículo a multa de 500$.
+
+Art. 6.º O presente decreto-lei entra em vigor em 1 de Julho de 1941.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Março de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

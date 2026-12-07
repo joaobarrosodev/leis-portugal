@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38403-1951-584388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38403-1951-584388
+  content_url: https://files.diariodarepublica.pt/1s/1951/08/17000/07600760.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b28d3fa26a1fc68b3ce83846e3e8a365715f5ab4143b5eb73631a8b7683fa1b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:22Z'
+  checked_at: '2026-12-07T11:58:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38403
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/17000/07600760.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/17000/07600760.pdf)
+
+A Administração-Geral dos Correios, Telégrafos e Telefones tem vindo, desde 1948, a reduzir as despesas com a edição de publicações, achando-se, por isso, de há muito integrada no espírito da alínea d) do artigo 13.º da Lei n.º 2:045, de 23 de Dezembro de 1950.
+
+Convindo actualizar o disposto na alínea b) do artigo 302.º e seu § 1.º do Decreto n.º 5:786, de 10 de Maio de 1919, e ainda o disposto na alínea c) do artigo 2.º do Decreto n.º 6:822, de 10 de Agosto de 1920, disposições ao abrigo das quais a Administração-Geral dos Correios, Telégrafos e Telefones tem editado, até à presente data, todas as suas publicações;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º Compete à Administração-Geral dos Correios, Telégrafos e Telefones editar, por intermédio dos seus serviços culturais, as publicações indispensáveis ao regular funcionamento dos serviços; à conveniente preparação profissional e cultural dos funcionários; à adequada elucidação do público, e ainda editar folhetos, cartazes e plaquettes que tenham por fim fazer publicidade ou propaganda dos serviços.
+
+§ 1.º Essas edições demandam prévia autorização do Ministro das Comunicações, dada caso por caso ou sobre um programa anual de trabalhos, e deverão efectuar-se mediante as formalidades impostas pela legislação geral vigente para aquisições desta natureza.
+
+§ 2.º A actualização permanente de todas as edições fica dependente de despacho do correio-mor até ao limite fixado na alínea d) do artigo 6.º do Decreto-Lei n.º 27:563.
+
+Art. 2.º As publicações dos CTT poderão ser vendidas a quem as pretenda adquirir pelos preços em vigor na presente data.
+
+§ 1.º Depende de despacho do Ministro das Comunicações a fixação do preço das novas edições, competindo ao correio-mor estabelecer o dos suplementos de actualização.
+
+§ 2.º A venda das publicações será, em regra, feita directamente ao público pelos serviços culturais dos CTT e, excepcionalmente, nos termos do Decreto n.º 33:902, de 2 de Setembro de 1944.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Agosto de 1951. — ANTÓNIO DE OLIVEIRA SALAZAR — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

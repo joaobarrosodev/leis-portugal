@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32421-1942-667930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32421-1942-667930
+  content_url: https://files.diariodarepublica.pt/1s/1942/11/27101/14211421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 37577a0ecf4aec2fe4771a5ee94eb38930b22acb03052e5d773ed9a876d41d1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:22Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32421
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/27101/14211421.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/27101/14211421.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrnc decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os artigos 7.º, 11.º, 25.º, 35.º e 36.º do decreto-lei n.º 31:454, de 11 de Agosto de 1941, passam a ter a seguinte redacção:
+
+Artigo 7.º A Comissão reünirá quando convocada pelo seu presidente, por sua iniciativa ou a pedido da maioria dos seus membros, e as suas deliberações são tomadas por maioria de votos, tendo o presidente voto de qualidade.
+
+Artigo 11.º O presidente dirige toda a actividade da Comissão e é o seu representante legal, em juízo e fora dêle.
+
+§ único. O vice-presidente coadjuva o presidente e substitue-o em todas as suas ausências e impedimentos.
+
+Artigo 25.º O montante das prestações será distribuído pelos navios existentes no momento em que sobreveio o sinistro, proporcionalmente aos prémios pagos por cada um, e cobrado pelo menos com quinze dias de antecedência sôbre a data do vencimento de cada prestação.
+
+Artigo 35.º O saldo final da Comissão, positivo ou negativo, será distribuído pelos navios existentes na data da cessação de actividade da Comissão, proporcionalmente aos prémios pagos por cada navio.
+
+§ único. O armador que possuir o navio nesse momento terá todos os direitos e obrigações que lhe digam respeito.
+
+Artigo 36.º Se o saldo fôr positivo, a parte que couber a cada armador será consignada ao seu Fundo para aquisição de navios.
+
+§ único. Se o armador pertencer ao Grémio dos Armadores de Navios da Pesca do Bacalhau ou ao Grémio dos Armadores da Pesca de Arrasto, a quantia que lhe competir dará entrada no fundo corporativo do respectivo Grémio.
+
+Art. 2.º Entre os artigos 7.º e 8.º é intercalado o artigo 7.º-A, com a seguinte redacção:
+
+Artigo 7.º-A. O presidente tem o direito de veto sôbre qualquer deliberação da Comissão, que, nesse caso, ficará suspensa até ulterior resolução dos Ministros das Finanças ou da Marinha, conforme a matéria.
+
+Art. 3.º Entre os artigos 38.º e 39.º é intercalado o artigo 38.º-A, com a seguinte redacção:
+
+Artigo 38.º-A. As obrigações derivadas do decreto-lei n.º 31:454 constituem um ónus real sôbre os navios, com preferência sôbre qualquer outro.
+
+Art. 4.º O § 1.º do artigo 38.º passa a ter a seguinte redacção:
+
+§ 1.º Se a Comissão entender que é necessário, podem os armadores ser obrigados a segurar nas sociedades de seguros, contra os riscos de mar, pelo menos 50 por cento do valor dos seus navios.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Novembro de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

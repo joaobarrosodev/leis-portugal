@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33607-1944-273797
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33607-1944-273797
+  content_url: https://files.diariodarepublica.pt/1s/1944/04/07700/03750376.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:18:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 90113fd05b641dace4277d9d1f71c91f06d86bc464e0637b2363106b6449b5be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:18:17Z'
+  checked_at: '2026-12-07T11:58:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33607
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/04/07700/03750376.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/04/07700/03750376.pdf)
+
+Podendo depreender-se da nova redacção dada ao artigo 15 da tabela geral do imposto do sêlo pelo artigo 1.º do decreto-lei n.º 30:219, de 26 de Dezembro de 1939, que as câmaras municipais estão excluídas da tributação constante da segunda parte do aludido artigo e abrangidas, portanto, pela taxa de 3 por mil estabelecida na primeira, do que resultaria uma diversidade de tratamento que não se justifica;
+
+Reconhecendo-se a necessidade de tornar menos onerosos os actos de arrematação, remição ou distrate mencionados no decreto-lei n.º 23:464, de 18 de Janeiro de 1934;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. A segunda parte do artigo 15 da tabela geral do imposto do sêlo, com a alteração resultante do artigo 1.º do decreto-lei n.º 30:219, de 26 de Dezembro de 1939, passa a ter a seguinte redacção:
+
+Nas arrematações de bens imóveis e foros, bem como na remição facultativa dêstes e no distrate de capitais e de outros encargos pertencentes à Fazenda Nacional, corpos administrativos e pessoas colectivas de utilidade pública administrativa, além do sêlo do papel sôbre o preço da arrematação, remição ou distrate, 2,5 por cento.
+
+Esta percentagem será paga do seguinte modo:
+
+a) Quando o imposto fôr igual ou inferior a 1.000$, por meio de estampilhas coladas e inutilizadas em guias para êsse fim passadas por quem presidir à praça ou conceder a remição ou distrate, documentos estes que serão arquivados nos respectivos processos;
+
+b) Quando o imposto fôr superior a 1.000$, por meio de guia, de que se juntará um exemplar, com verba de pagamento, ao processo respectivo, devendo aquele ser efectuado no primeiro dia útil que se seguir ao da realização da praça, remição ou distrate.
+
+Nas cartas de arrematação e títulos de remição ou distrate será sempre mencionada a importância das receitas, constantes das referidas alíneas, que tiverem sido pagas.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Abril de 1944. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

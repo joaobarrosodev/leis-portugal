@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38497-1951-591146
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38497-1951-591146
+  content_url: https://files.diariodarepublica.pt/1s/1951/11/23200/09610962.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bba9541b2e9d9805be8466a11e448ff84a5e38e55725c7a08bf10090329ac6dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,115 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:58Z'
+  checked_at: '2026-12-07T11:58:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38497
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23200/09610962.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23200/09610962.pdf)
+
+Tendo em vista o que dispõe o Decreto-Lei n.º 37:542, de 6 de Setembro de 1949;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+I
+
+Angola
+
+Artigo 1.º Nos serviços militares é criado um lugar de tenente-coronel do S. A. M., destinado a chefiar os serviços administrativos, com os seguintes vencimentos anuais:
+
+Soldo | 25.200,00
+Exercício | 4.800,00
+Gratificação de serviço | 1.800,00
+Gratificação colonial | 26.760,00
+Adicional de exercício | 4.560,00
+| 63.120,00
+
+Art. 2.º É elevada de 288.050,00 para 555.275,00 a dotação para suportar as despesas com soldados recrutas, incluindo os destinados a oficiais e sargentos milicianos.
+
+Art. 3.º É eliminado dos serviços militares o Depósito Penal de Angola (Forte Roçadas), passando para a jurisdição da Procuradoria da República.
+
+Art. 4.º De harmonia com o artigo anterior, são eliminados os quadros e pessoal seguintes:
+
+1) Pessoal contratado:
+
+1 chefe de secretaria;
+1 chefe de guardas;
+1 ecónomo;
+2 amanuenses;
+2 guardas de 1.ª classe (europeus);
+5 guardas de 2.ª classe (europeus).
+
+2) Pessoal assalariado:
+
+4 guardas de 3.ª classe (nativos);
+10 guardas auxiliares (nativos).
+
+Art. 5.º Nas «Remunerações acidentais — Gratificações especiais anuais» é extinta a gratificação de 6.000,00 atribuída ao director do Depósito Penal de Angola.
+
+Art. 6.º As rubricas «Despesas com o pessoal — Outras despesas com o pessoal — Alimentação — A praças europeias e indígenas, guardas e condenados europeus» e «Despesas com o pessoal — Outras despesas com o pessoal — Fardamento e calçado a praças europeias e indígenas, guardas indígenas e condenados europeus do Depósito Penal de Angola» passam a ter a redacção seguinte:
+
+1) Despesas com o pessoal:
+
+Outras despesas com o pessoal:
+
+Alimentação a praças | -,-
+
+2) Despesas com o pessoal:
+
+Outras despesas com o pessoal:
+
+Fardamento e calçado a praças | -,-
+
+Art. 7.º É criada a rubrica seguinte:
+
+Pagamento de serviços:
+
+Diversos serviços:
+
+Prémio de alistamento a praças | -,-
+
+II
+
+Moçambique
+
+Art. 8.º No quadro do pessoal dos serviços militares são criados os seguintes lugares:
+
+1 de chefe dos serviços administrativos, com a patente de tenente-coronel ou de major dos serviços de administração militar;
+1 de capelão militar, com a patente de tenente;
+1 de segundo-sargento para o centro de instrução aeronáutica;
+1 de primeiro-cabo radiotelegrafista para o mesmo centro.
+
+Art. 9.º Transita para «Remunerações certas ao pessoal em exercício», com a dotação de 21.600$, a gratificação do serviço aéreo inscrita nas «Remunerações acidentais».
+
+Art. 10.º É elevada para 685.800$ a dotação da verba destinada ao pagamento do abono de família nos serviços militares.
+
+Art. 11.º O estabelecimento prisional Depósito de Sentenciados de Moçambique é desanexado dos serviços militares e colocado na dependência da Procuradoria da República junto da Relação de Lourenço Marques.
+
+§ único. Os móveis, utensílios, livros e processos pertencentes ao Depósito de Sentenciados serão inventariados pelos serviços militares e entregues, mediante recibo, ao magistrado que a Procuradoria designar para esse efeito.
+
+III
+
+Índia
+
+Art. 12.º É ratificada a Portaria n.º 4:809, de 16 de Dezembro de 1948, do Governo-Geral do Estado da Índia.
+
+Art. 13.º Este decreto entra em vigor no dia 1 de Janeiro de 1952.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Novembro de 1951. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser publicado no Boletim Oficial de Angola, Moçambique e Estado da Índia. — M. M. Sarmento Rodrigues.

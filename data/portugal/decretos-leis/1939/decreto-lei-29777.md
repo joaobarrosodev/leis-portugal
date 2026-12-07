@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29777-1939-202262
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29777-1939-202262
+  content_url: https://files.diariodarepublica.pt/1s/1939/07/17100/07640764.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c727b96994af7e80c687efdbfafd48deede8ea4f9a6bacfec64febc4320a28c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:54Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29777
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/17100/07640764.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/17100/07640764.pdf)
+
+O Grémio dos Industriais de Bordados da Madeira veio expor ao Govêrno os inconvenientes que resultam do facto de os industriais não poderem exportar senão os produtos do seu próprio fabrico.
+
+Decorridos quatro anos depois da criação do Grémio dos Industriais de Bordados da Madeira verifica-se efectivamente a conveniência de modificar a sua lei orgânica, de modo a permitir que os industriais possam comprar a outros industriais — todos êles inscritos obrigatòriamente no Grémio — bordados que não sejam da sua especialidade.
+
+Facilita-se, pois, a especialização dos industriais no fabrico de determinados bordados da Madeira, de acôrdo com as medidas que têm sido adoptadas pelo Grémio.
+
+É preciso, todavia, impedir que se volte à prática seguida antes da organização corporativa desta actividade, que consistia em adquirir bordados para exportação em condições precárias para os respectivos fabricantes, e, por outro lado, há que controlar a aplicação das matérias primas importadas com isenção de direitos, de forma a evitar que estas não deixem de ser reexportadas, depois de manufacturadas, pelos seus importadores.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo único. O § único do artigo 84.º do decreto-lei n.º 25:643, de 20 de Julho de 1935, passa a ter a seguinte redacção:
+
+Os industriais só poderão exportar bordados que não sejam do seu próprio fabrico nas condições que o Grémio vier a estabelecer.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Julho de 1939. — ANTÓNIO DE OLIVEIRA SALAZAR — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

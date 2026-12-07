@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28558-1938-229321
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28558-1938-229321
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/07400/06170618.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d9748bdc1cdbfc0e41a76bda0d650e8da6020c2b72138f3e6cdf5f647fe990e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:05Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28558
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/07400/06170618.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/07400/06170618.pdf)
+
+Atendendo a que a condição de idade imposta pelo decreto-lei n.º 22:728, de 24 de Junho de 1933, para a admissão ao concurso para tesoureiro da Fazenda Pública de 3.ª classe não se coaduna com a qualidade de funcionário público reconhecida aos propostos, candidatos natos e únicos a êsse concurso;
+
+Atendendo a que, por esta razão, a eliminação da referida condição não importa preterição da regra do artigo 4.º do decreto com fôrça de lei n.º 16:563, de 2 de Março de 1929, que estabeleceu o limite de idade para a primeira nomeação para lugar de acesso;
+
+Atendendo ainda a que, por esta razão e pela natureza do lugar de proposto e especialmente pelo carácter precário do exercício dêsse lugar, a admissão a concurso sem atender à idade só deve ser permitida àqueles que foram nomeados com menos de 35 anos;
+
+Atendendo, porém, à vantagem de conseguir-se a maior permanência possível no exercício da função pública;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A condição primeira referida no § 1.º do artigo 41.º do decreto-lei n.º 22:728, de 24 de Junho de 1933, não é aplicável aos actuais propostos de tesoureiros da Fazenda Pública nomeados com menos de 35 anos.
+
+Art. 2.º De futuro não poderão ser nomeados pela primeira vez propostos de tesoureiros da Fazenda Pública indivíduos com mais de 25 anos de idade, salvo na hipótese prevista no § único do artigo 71.º do decreto-lei n.º 22:728.
+
+Art. 3.º Êste decreto-lei entra imediatamente em vigor e é aplicável em relação ao concurso presentemente aberto na Direcção Geral da Fazenda Pública.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Março de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+(Para ser presente à Assemblea Nacional).

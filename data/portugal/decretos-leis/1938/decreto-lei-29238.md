@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29238-1938-350076
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29238-1938-350076
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28400/16161617.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f4bd999d330457aea727e86e3125bb7458fc589822c662d0745b60338765ea7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:01Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29238
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28400/16161617.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28400/16161617.pdf)
+
+Considerando que a lei n.º 1:890, de 23 de Março de 1935, estabeleceu, no seu artigo 16.º, a proïbição do lançamento de quaisquer impostos sôbre vinhos destinados ao consumo público pelas câmaras municipais que na data da entrada em vigor dessa lei os não estivessem cobrando;
+
+Considerando que o § 1.º do mesmo artigo determinou que os impostos camarários sôbre vinhos seriam revistos e não poderiam ser mantidos a partir de 1 de Julho de 1935 com taxas superiores às fixadas pelo Govêrno, nem cobradas como impostos de barreira à entrada dos concelhos ou locais de consumo, salvo na cidade do Pôrto, emquanto subsistir o regime vigente;
+
+Considerando que o § 2.º do citado artigo dispôs que a conservação dos referidos impostos, nos termos do parágrafo anterior, poderia ser autorizada pelo Ministro do Interior, sob parecer favorável dos Ministros das Finanças, do Comércio e Indústria e da Agricultura:
+
+Considerando que, de conformidade com êste preceito, a portaria n.º 8:322, de 20 de Dezembro de 1935, assinada pelo Ministro do Interior, depois de ouvidos os Ministros das Finanças, do Comércio e Indústria e da Agricultura e assente o princípio de que, em caso algum, é lícito às câmaras municipais cobrarem impostos sôbre vinhos destinados ao consumo público com taxas superiores a $05 por litro, com ressalva apenas das excepções consignadas no artigo 17.º da aludida lei, autorizou as câmaras municipais constantes do mapa anexo a lançarem impostos sôbre os vinhos destinados ao consumo público com as taxas que o mesmo mapa fixou e considerou abolidos os referidos impostos, a partir de 1 de Janeiro de 1936, relativamente às câmaras municipais do continente da República que aí não se encontram mencionadas;
+
+Considerando que se têm levantado dúvidas sôbre se essas disposições especiais foram ou não revogadas pelos artigos 612.º e seguintes do Código Administrativo;
+
+Considerando que o lançamento de impostos sôbre vinhos por todas as câmaras municipais e sem limites especiais, fazendo aumentar os preços, deminue a capacidade de compra e cria entraves à própria circulação daquele produto;
+
+Considerando que a portaria n.º 8:322 foi publicada depois de o assunto ser devidamente estudado pelos Ministérios competentes;
+
+Considerando que, pela nota oficiosa do Ministério do Comércio e Indústria de 28 de Outubro findo, se anunciou que o Govêrno não deixará de encarar e resolver desde já o problema das taxas municipais sôbre vinhos que, mercê de dúvidas na interpretação do Código Administrativo, renasceram, criando entraves ao consumo do produto;
+
+Considerando que as modificações ao Código Administrativo só serão publicadas para vigorar em 1940;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A partir de 1 de Janeiro de 1939 só as câmaras municipais constantes do mapa anexo à portaria n.º 8:322, de 20 de Dezembro de 1935, podem lançar, e a título transitório, impostos sôbre vinhos destinados ao consumo público com as taxas que no mesmo mapa estão fixadas, com ressalva apenas das excepções consignadas no artigo 17.º da lei n.º 1:890, de 23 de Março de 1935.
+
+Art. 2.º Desde a mesma data é proïbido o lançamento de quaisquer impostos sôbre vinhos destinados ao consumo público pelas câmaras municipais do continente da República não mencionadas no referido mapa anexo à portaria n.º 8:322.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Dezembro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

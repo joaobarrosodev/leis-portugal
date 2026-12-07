@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36873-1948-388628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36873-1948-388628
+  content_url: https://files.diariodarepublica.pt/1s/1948/05/11300/04170417.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ada58f5f65e26462a6a24cbaf42f0358e246c49553829bdd32eb982a91285459
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:28Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36873
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/11300/04170417.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/11300/04170417.pdf)
+
+Reconhecendo a necessidade de se promover a urgente reparação dos estragos causados nos diques marginais dos campos do Mondego pela grande cheia registada ùltimamente neste rio;
+
+Considerando a conveniência de refazer as obras de defesa da vila de Espinho na parte mais atacada pelo violento temporal que àssolou a costa nos princípios do corrente ano;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É concedida ao Ministério das Obras Públicas uma dotação extraordinária de 5:000.000$, destinada a trabalhos de reparação dos estragos causados pelos últimos temporais nos diques marginais do rio Mondego e nas obras de defesa da vila de Espinho.
+
+Art. 2.º Para o efeito do disposto no artigo anterior, é aberto no Ministério das Finanças, a favor do das Obras Públicas, um crédito especial de 5:000.000$, a inscrever no actual orçamento do segundo dos referidos Ministérios, com a seguinte classificação:
+
+CAPÍTULO 26.º
+
+Invernia de 1948
+
+Artigo 153.º — Obras hidráulicas:
+
+a) Reparação dos diques marginais do rio Mondego | 2:000.000$00
+b) Trabalhos de defesa da costa na vila de Espinho | 3:000.000$00
+| 5:000.000$00
+
+§ único. Os saldos das dotações concedidas por este diploma que se verificarem em 31 de Dezembro próximo transitarão para o orçamento do Ministério das Obras Públicas para o ano económico de 1949.
+
+Art. 3.º Em contrapartida serão reduzidas as seguintes importâncias no n.º 1) do artigo 127.º, capítulo 14.º, do actual orçamento do Ministério das Obras Públicas:
+
+Alínea a) «Para continuação e conclusão das obras da 1.ª fase» | — 2:500.000$00
+Alínea b) «Para execução das obras da 2.ª fase do plano fixado pelo decreto-lei n.º 33:922, de 5 de Setembro de 1944» | — 2:500.000$00
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Maio de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

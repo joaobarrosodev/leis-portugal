@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28715-1938-366223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28715-1938-366223
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/12000/09160916.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:16:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7de4b60da19faf4b56e92617386f3b49744a428d496eea3d883cb77afd54708d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:16:09Z'
+  checked_at: '2026-12-07T11:58:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28715
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12000/09160916.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12000/09160916.pdf)
+
+A Companhia Eléctrica das Beiras, com sede na Lousã, requereu a concessão, com declaração de utilidade pública, de uma linha de transporte de energia eléctrica, a 60:000 volts, da central hidro-eléctrica de Santa Luzia, em construção, a Coimbra, e de outra linha, a 40:000 volts, da mesma central à Covilhã, atravessando os concelhos de Coimbra, Miranda do Corvo, Lousã, Góis, Pampilhosa da Serra e Covilhã.
+
+Reconhece o Govêrno as vantagens e a necessidade da construção destas linhas, pelas quais será transportada para os seus principais centros de consumo a energia produzida no projectado aproveitamento hidro-eléctrico da ribeira de Unhais, de cuja exploração se esperam grandes benefícios sob o ponto de vista da nacionalização da energia consumida durante o estio na região central do País. Por outro lado, a construção das referidas linhas de transporte permite realizar imediatamente uma primeira interligação das rêdes de alta tensão da União Eléctrica Portuguesa e da Emprêsa Hidro-Eléctrica da Serra da Estrêla, Limitada, e, por isso mesmo, integra-se fàcilmente no plano geral de electrificação do País, o qual forçosamente terá de se fundamentar numa política de eficaz interligação dos actuais sistemas produtores.
+
+Verificando-se a necessidade de rever toda a legislação vigente sôbre concessões de transporte e distribuição de energia eléctrica e de alterar profundamente a redacção dos respectivos cadernos de encargos, o Govêrno não julga aconselhável a outorga de uma nova concessão neste momento, mas deseja conceder todas as facilidades legais para a construção das projectadas linhas, às quais reconhece uma alta finalidade.
+
+Nestes termos, usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Companhia Eléctrica das Beiras, com sede na Lousã, a construir, com a observância das disposições regulamentares quanto a licenciamento e segurança, uma linha de transporte de energia eléctrica, a 60:000 volts, da central hidro-eléctrica de Santa Luzia, em construção na ribeira de Unhais, concelho de Pampilhosa da Serra, a Coimbra, e outra, a 40:000 volts, da mesma central à Covilhã, atravessando os concelhos de Coimbra, Miranda do Corvo, Lousã, Góis, Pampilhosa da Serra e Covilhã.
+
+Art. 2.º É reconhecida a utilidade pública às instalações eléctricas que vierem a ser construídas ao abrigo dêste decreto-lei, e são portanto conferidos à Companhia Eléctrica das Beiras os direitos designados no artigo 16.º do regulamento para a concessão e estabelecimento das instalações eléctricas de interêsse público, aprovado por decreto n.º 14:829, de 5 de Janeiro de 1928.
+
+Art. 3.º A Companhia Eléctrica das Beiras fica obrigada a aceitar, para as instalações que estabelecer ao abrigo dêste decreto-lei, as cláusulas que vierem a figurar na nova redacção dos cadernos de encargos tipo ou as que o Govêrno julgar mais convenientes, e em especial fica obrigada a sujeitar-se às normas tarifárias que vierem a estabelecer-se nos diplomas a publicar sôbre a rêde eléctrica nacional.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Maio de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

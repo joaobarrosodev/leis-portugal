@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39701-1954-634279
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39701-1954-634279
+  content_url: https://files.diariodarepublica.pt/1s/1954/06/13200/06830684.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d5233ed7abd803ef1daafbb94a8e36149ea0c2424cb3446df7346c0e18a7949e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:37Z'
+  checked_at: '2026-12-07T11:58:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39701
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/13200/06830684.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/13200/06830684.pdf)
+
+Considerando o interesse económico do País na exportação de azeite nacional para o estrangeiro e a necessidade de aliviar o comércio exportador de alguns encargos, a fim de facilitar a colocação deste produto;
+
+Considerando que, a fim de não prejudicar o abastecimento do País, só tem sido autorizada a exportação de azeite nacional quando importada quantidade equivalente de azeite estrangeiro, para consumo interno, e que o encargo com os direitos de importação deste azeite tem de ser suportado pelo produto a exportar, encarecendo-o deste modo;
+
+Considerando o interesse manifestado pelo Ministério da Economia na resolução deste importante problema;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Ministro das Finanças a mandar reduzir em 80 por cento os direitos devidos pela importação de azeite efectuada em contrapartida da exportação de igual quantidade de azeite português para o estrangeiro.
+
+Art. 2.º Desta redução de direitos apenas poderão beneficiar os exportadores para mercados regulares e tradicionais, como tal reconhecidos pelo Grémio dos Armazenistas e Exportadores de Azeite.
+
+Art. 3.º O azeite a importar e a exportar ao abrigo da redução consignada no artigo 1.º não deverá ter mais de 2,5 graus de acidez.
+
+Art. 4.º As importações de azeite estrangeiro realizar-se-ão antes das exportações do nacional, devendo os despachos de importação ser liquidados à medida que se verificar que são efectuadas as exportações correspondentes.
+
+Art. 5.º O presente regime apenas será aplicável nos anos de contra-safra em que já não predominem os excedentes de colheitas anteriores abundantes, de harmonia com informação a prestar pelo Ministério da Economia.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Junho de 1954. — ANTÓNIO DE OLIVEIRA SALAZAR — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

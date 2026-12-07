@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35734-1946-154441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35734-1946-154441
+  content_url: https://files.diariodarepublica.pt/1s/1946/07/14700/06180619.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:32:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09e66b0530fe3f13f2b8e3267d93bef61839741a24b9d85b334869b60d7c140d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:32:41Z'
+  checked_at: '2026-12-07T11:58:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35734
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/14700/06180619.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/14700/06180619.pdf)
+
+O quadro de pessoal de secretaria do Liceu Camões, em Lisboa, não obstante a sua enorme frequência, a maior de todos os liceus do País, continua a ser constituído só por um chefe de secretaria, um terceiro-oficial e um aspirante, pessoal que lhe foi atribuído antes dos seus actuais e múltiplos serviços, como a inscrição de alunos do ensino particular, passagem de certidões para o abono de família e muitos outros.
+
+Encontra-se afastado do serviço, ao abrigo da legislação vigente sobre funcionários civis tuberculosos, o aspirante, tornando-se por isso absolutamente impossível a execução dos serviços a cargo da secretaria, sobretudo na época de exames.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Até à publicação da reorganização dos serviços do ensino liceal, é autorizado o Ministério da Educação Nacional a nomear provisòriamente para o Liceu Camões, em Lisboa, dois aspirantes além do quadro fixado por lei.
+
+Art. 2.º As nomeações recairão em candidatos do sexo masculino aprovados no concurso para terceiros-oficiais e aspirantes do quadro único do Ministério da Educação Nacional, se não existirem indivíduos aprovados em concurso para os lugares de aspirantes das secretarias dos liceus.
+
+Art. 3.º Os funcionários nomeados entrarão em exercício imediatamente à comunicação do despacho que autorizar a nomeação, com direito desde logo aos respectivos vencimentos, que, todavia, não poderão ser abonados senão depois da publicação da respectiva portaria, devidamente visada pelo Tribunal de Contas.
+
+Art. 4.º Os encargos resultantes da execução deste decreto-lei serão custeados pelas disponibilidades da dotação inscrita no orçamento do Ministério da Educação Nacional para vencimento do pessoal dos quadros aprovados por lei dos liceus.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Julho de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

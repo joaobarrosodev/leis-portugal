@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34281-1944-568772
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34281-1944-568772
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28200/12891289.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 942c7e84a55f674430196abea2fad09be732bdf77eb7e5fa9436fa309380d48d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:38Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34281
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28200/12891289.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28200/12891289.pdf)
+
+Atendendo a que, decorrido o prazo da prorrogação concedida aos proprietários da Lombada dos Esmeraldos e do Lugar de Baixo, do concelho de Ponta do Sol, pelo decreto-lei n.º 32:229, de 29 de Agosto de 1942, os interessados voltaram a representar para obterem novas facilidades de pagamento das prestações em dívida, por subsistirem, ainda agravadas, as circunstâncias que conduziram o Govêrno a estabelecer o regime muito benévolo de pagamento daquele diploma;
+
+Atendendo a que, através das informações obtidas pelo Ministério das Finanças, se reconhecem como verdadeiras as dificuldades de pagamento invocadas, dificuldades essas que se traduzem na forma excessivamente onerosa por que muitos dos responsáveis conseguiram meios para liquidar as prestações e no número elevado dos relaxes, quer das prestações agora vencidas, quer das que tinham o seu pagamento suspenso por fôrça do citado decreto-lei n.º 32:229;
+
+Atendendo a que tanto êste diploma como os anteriores são iniludivelmente informados pelo elevado intuito do Govêrno de — sem prescindir do pagamento das importâncias de que o Tesouro está desembolsado — obter êsse pagamento por forma suave para os devedores, a maioria dos quais não vive em situação económica desafogada;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É prorrogado por um novo período de dois anos, a contar da publicação dêste diploma, o prazo a que se refere o decreto-lei n.º 32:229, de 29 de Agosto de 1942, no seu artigo 1.º
+
+Art. 2.º As execuções pendentes pelo não pagamento das prestações vencidas nos termos dos decretos-leis n.º 26:350, de 12 de Fevereiro de 1936, e n.º 32:229, de 29 de Agosto de 1942, ficarão suspensas, sem dependência de requerimento dos interessados, durante o prazo fixado no artigo 1.º dêste diploma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Dezembro de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assemblea Nacional.

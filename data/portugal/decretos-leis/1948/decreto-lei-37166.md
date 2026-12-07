@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37166-1948-368015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37166-1948-368015
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/26800/12811281.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 92a6568dbd37b92c808d3ad2d36246bee243ec9b7630f3300c36f95c9276f4e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:09Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37166
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/26800/12811281.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/26800/12811281.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É adicionado um § 3.º ao artigo 515.º e alterado o n.º 6.º do artigo 562.º do Estatuto Judiciário, com a seguinte redacção:
+
+Artigo 515.º ...
+
+§ 3.º Não são considerados escritórios de procuradoria judicial ou similares os serviços de contencioso e consulta jurídica mantidos pelos organismos corporativos ou associações legalmente constituídas, destinados a facilitar a defesa, mesmo judicial, dos interesses legitimamente associados.
+
+Artigo 562.º ...
+
+6.º Autoridade administrativa que perceba remuneração pelo seu cargo, autoridade policial ou fiscal e os funcionários das secretarias dos governos civis com nomeação posterior à data em que esta incompatibilidade foi estabelecida.
+
+Art. 2.º O § único do artigo 28.º do Código de Processo Penal passa a ter a seguinte redacção:
+
+Artigo 28.º ...
+
+§ único. As sanções previstas neste artigo serão aplicadas pelo tribunal no próprio processo, mas a suspensão dos advogados carece de ser confirmada pelo Conselho Superior Judiciário em sessão de secção, com a intervenção, com direito de voto, do presidente do Conselho Superior e do presidente da Ordem dos Advogados.
+
+Art. 3.º As infracções disciplinares cometidas pelos advogados e que constituam também infracções à disciplina nos serviços e actos judiciais serão julgadas pelo conselho distrital da Ordem dos Advogados. Deste haverá recurso para o conselho constituído nos termos do artigo 611.º do Estatuto Judiciário.
+
+É aplicável aos casos previstos neste artigo o disposto no § único do artigo 612.º do Estatuto Judiciário.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Novembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

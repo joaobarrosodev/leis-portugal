@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36495-1947-175865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36495-1947-175865
+  content_url: https://files.diariodarepublica.pt/1s/1947/09/20600/08510852.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:37:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b6bcc145b16d678503611f530bcff45516ca66a53c8bf78ea8656cf5c2e8749
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:37:25Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36495
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/20600/08510852.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/20600/08510852.pdf)
+
+O problema resultante do notório acréscimo de frequência de alunas que nos últimos anos se tem verificado nos liceus originou a criação, pelo decreto-lei n.º 35:905, de 12 de Outubro de 1946, não só do Liceu Feminino Rainha Santa Isabel, no Porto, mas também de secções femininas nos Liceus Sá de Miranda, em Braga, Emídio Garcia, em Bragança, Afonso de Albuquerque, na Guarda, e Alves Martins, em Viseu.
+
+Por outro lado, e com vistas à resolução provisória do mesmo problema na capital, permitia-se por esse diploma a frequência mista no Liceu D. João de Castro.
+
+Considerando que a zona ocidental da cidade não está suficientemente servida e que os Liceus Maria Amália Vaz de Carvalho e D. Filipa de Lencastre não comportam maior frequência do que a actual;
+
+Considerando que no último ano lectivo se matricularam nos Liceus Pedro Nunes e D. João de Castro quatrocentas e sessenta e nove alunas, o que por si só justifica a criação de mais um liceu feminino;
+
+Considerando que é chegado o momento de solucionar, em definitivo e no que respeita à população escolar de Lisboa, a questão da frequência mista dos liceus;
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É criado em Lisboa, para frequência exclusivamente feminina, um liceu, a que será dado o nome de Rainha D. Leonor e que funcionará na zona ocidental da cidade.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Setembro de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

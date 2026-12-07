@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28758-1938-366189
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28758-1938-366189
+  content_url: https://files.diariodarepublica.pt/1s/1938/06/13300/09650965.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:15:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 19929cfada80fb0bd8e40a9d12a0b356a4dda4af06100cf16b969ea5316fd2af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:15:49Z'
+  checked_at: '2026-12-07T11:58:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28758
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/13300/09650965.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/13300/09650965.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo para valer como lei, o seguinte:
+
+Artigo 1.º Quando a taxa niveladora a que se refere o artigo 4.º do decreto n.º 28:152, de 12 de Novembro de 1937, fôr aumentada, a diferença entre a nova taxa e a anterior é aplicável às quantidades de óleo de amendoim propostas a despacho de importação e às existentes no consumo, em armazéns e depósitos dos industriais e importadores ou noutros, salvo o disposto no artigo 5.º do mesmo decreto.
+
+§ 1.º Todos os que possuírem o óleo em armazéns ou depósitos são obrigados a fazer perante a Junta Nacional do Azeite (J. N. A.) o manifesto das quantidades existentes à data da publicação do despacho em que tiver sido fixada a nova taxa, nos termos do § 1.º do artigo 4.º do mesmo decreto.
+
+§ 2.º O manifesto a que se refere o parágrafo anterior deve ser feito no prazo de oito dias, a contar da publicação daquele despacho no Diário do Govêrno.
+
+§ 3.º As quantidades que não forem manifestadas, serão consideradas em descaminho da taxa niveladora e os transgressores punidos nos termos do decreto n.º 2, de 27 de Setembro de 1894 e mais legislação aplicável.
+
+Art. 2.º A liquidação e pagamento das importâncias das taxas serão efectuadas em conformidade com o disposto no decreto n.º 28:619, de 26 de Abril do ano corrente, na parte aplicável.
+
+Art. 3.º A fiscalização respeitante à matéria dêste decreto compete, especialmente, à Inspecção Geral das Indústrias e Comércio Agrícolas e à Junta Nacional do Azeite.
+
+Art. 4.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Junho de 1938. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

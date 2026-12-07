@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22982-1933-319313
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22982-1933-319313
+  content_url: https://files.diariodarepublica.pt/1s/1933/08/19300/15751575.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:31:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e5df065f079182d28af6c7284767c84f046a003f0ec3d613752f56fcea2a7ee2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:31:34Z'
+  checked_at: '2026-12-07T11:58:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22982
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19300/15751575.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19300/15751575.pdf)
+
+Atendendo ao que representou a Confraria de Nossa Senhora da Nazaré, pedindo que lhe fôssem entregues, como continuadora da antiga Confraria sob a mesma invocação, não só os negócios espirituais como os materiais da Casa da Senhora da Nazaré, cujo actual funcionamento está regulado pelo decreto de 23 de Junho de 1910;
+
+Atendendo a que a situação financeira da Casa da Nazaré tem sido bastante crítica, como se conclue da sindicância ordenada pelo governador civil do distrito e de um inquérito a que procedeu a Direcção Geral de Assistência;
+
+Considerando que se torna urgente pôr côbro a um estado de cousas que sem interessar o Estado prejudica a acção beneficente daquela Casa e que tam necessária se torna para a população pobre do respectivo concelho;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À Confraria de Nossa Senhora da Nazaré, cujos estatutos foram aprovados por alvará de 20 de Fevereiro de 1933, do governador civil do distrito de Leiria, são entregues, a título precário e apenas para uso e administração, todos os bens pertencentes à Casa de Nossa Senhora da Nazaré.
+
+§ único. Êsses bens ser-lhe-ão entregues, mediante inventário, pelo respectivo governador civil.
+
+Art. 2.º A Confraria de Nossa Senhora da Nazaré obriga-se a manter o Hospital da Casa da Nazaré dentro dos recursos disponíveis e tendo em atenção as disposições legais em vigor, devendo outrossim intensificar a acção beneficente da instituição que é confiada à sua administração.
+
+Art. 3.º Os bens a que se refere o artigo 1.º dêste decreto com fôrça de lei reverterão à posse do Estado se a Confraria se desviar dos fins para que foi instituída, não cumprir as disposições dêste decreto ou se por qualquer motivo vier a ser dissolvida.
+
+Art. 4.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Agosto de 1933. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

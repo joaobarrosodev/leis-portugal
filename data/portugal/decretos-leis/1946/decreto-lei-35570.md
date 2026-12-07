@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35570-1946-339624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35570-1946-339624
+  content_url: https://files.diariodarepublica.pt/1s/1946/04/06900/01990200.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 200129dfae12710840c24a65c850e0568e2edd7646d097f90f7a12d6ddbd8edd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -110,18 +114,51 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:22Z'
+  checked_at: '2026-12-07T11:58:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35570
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/06900/01990200.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/06900/01990200.pdf)
+
+Considerando que a indústria de construção e reparação de navios é um complemento indispensável à exploração de um porto ou grupo de portos;
+
+Considerando a insuficiência, nos portos do Norte, das instalações actualmente destinadas a satisfazer aqueles objectivos;
+
+Atendendo às condições particularmente favoráveis existentes no porto de Viana do Castelo para desenvolvimento dessa indústria;
+
+Tendo em vista a valorização das obras portuárias, o auxílio à indústria de pesca do bacalhau e o fomento da marinha mercante nacional;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A Junta Autónoma dos Portos do Norte fica autorizada a contratar com a empresa Estaleiros Navais de Viana do Castelo, Limitada, nos termos deste decreto-lei e mais legislação aplicável.
+
+Art. 2.º É concedido à empresa Estaleiros Navais de Viana do Castelo, Limitada, o direito de ocupação, pelo prazo de vinte e cinco anos, a contar da data da publicação deste decreto-lei, de uma parcela de terreno, com a superfície de 35:296 metros quadrados, situada nos terraplenos norte do anteporto de Viana do Castelo, definida na planta anexa.
+
+§ único. Esta parcela de terreno destinar-se-á exclusivamente ao exercício da indústria de construção e reparação de navios, não podendo ser utilizada para qualquer outro fim.
+
+Art. 3.º Para execução das obras a que se refere o artigo 4.º deste decreto-lei contribuirá a Junta Autónoma dos Portos do Norte com a quantia de 2:000.000$.
+
+Art. 4.º A empresa Estaleiros Navais de Viana do Castelo, Limitada, obrigar-se-á à execução integral do projecto de docas secas para construção e reparação de navios no porto de Viana do Castelo, datado de Agosto de 1945, orçado em 7:118.500$, e ainda à construção de todos os edifícios necessários a uma exploração eficiente da indústria que se propõe exercer.
+
+Art. 5.º Ser-lhe-á concedido o direito de exploração das docas por um prazo igual ao da ocupação da parcela de terreno a que se refere o artigo 2.º, sem que por nenhuma destas concessões lhe seja exigida qualquer renda, ficando essa exploração sujeita ao regulamento que fará parte integrante do contrato.
+
+Art. 6.º Terminado o prazo da concessão, ficarão pertença do Estado todas as obras, instalações e apetrechamentos que constam do projecto a que se refere o artigo 4.º
+
+Art. 7.º Ficarão igualmente pertença do Estado, terminado que seja o prazo da concessão, todos os edifícios construídos na parcela de terreno a que se refere o artigo 2.º, com exclusão de máquinas, apetrechamentos e materiais de consumo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Abril de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

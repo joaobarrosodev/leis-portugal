@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21573-1932-563835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21573-1932-563835
+  content_url: https://files.diariodarepublica.pt/1s/1932/08/18500/16801681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:04:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7bca1e1c46bd0866cea085a93fde89c017c1529bf2b791fcf884dcf2668ca18d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:04:05Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21573
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18500/16801681.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18500/16801681.pdf)
+
+Tendo terminado os dois anos de experiência da rêde branqueira de bôlso;
+
+Propondo a Capitania do pôrto de Setúbal a sua adopção definitiva com as modificações que indica;
+
+Tendo ouvido a Comissão Central de Pescarias;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros das Finanças e da Marinha:
+
+Hei por bem decretar:
+
+Artigo 1.º É autorizado o uso da rêde de pesca denominada branqueira de bôlso, do tipo do croquis junto, cujo funcionamento se indica abaixo, e que deverá ter as características seguintes:
+
+Um pano de rêde
+
+Malhagem da rêde superior — 0m,025 de lado (nó a nó) ou 0m,05 de malha estendida;
+
+Malhagem da rêde inferior — 0m,03 de lado (nó a nó) ou 0m,06 de malha estendida.
+
+Comprimento da rêde — entre 15 a 18 metros.
+
+Altura da rêde — 1m,5.
+
+Êste pano de rêde é coberto nas duas faces com albitaneas e tem na tralha superior dezóito rodelas de cortiça. A sua parte inferior é ligada a um outro pano de rêde de iguais dimensões, sem albitaneas, com setenta a setenta e cinco chumbadas na tralha inferior, à qual vem ligar a parte inferior das albitaneas da rêde superior por meio de terminais e meias malhas, ficando assim a tralha inferior da rêde inferior afastada uns 20 centímetros da tralha inferior da rêde superior e dando origem ao bôlso da branqueira.
+
+Aos extremos da tralha da rêde superior são ligadas duas bóias de cortiça para marcar a posição e auxiliar o levantamento, e também para, com a cortiçada, agüentar a rêde na vertical quando pescando.
+
+Para pescar com a branqueira de bôlso larga-se esta nas preiamares ou nas baixamares, no rio, em direcção normal à corrente e com a bôca do bôlso voltada a favor da corrente.
+
+A rêde superior trabalha verticalmente e nela vêm emmalhar os peixes. A branqueira de bôlso, uma vez larga, segue ao sabor da corrente acompanhada a distância pela embarcação. O levantamento faz-se por forma que o bôlso venha a direito com o fim de não deixar fugir o peixe.
+
+Art. 2.º Aos pescadores que sejam encontrados a pescar com esta rêde com malhagem diferente da indicada no artigo 1.º serão aplicadas as penalidades seguintes:
+
+a) Na primeira transgressão:
+
+Multa de 50$ a 100$, suportada pelos proprietários das embarcações e das rêdes.
+
+Perda da pescaria e destruïção dos aparelhos de pesca.
+
+Prisão, não remível a dinheiro, até trinta dias, segundo o grau de responsabilidade, do mestre ou arrais e de cada um dos tripulantes da embarcação e dos auxiliares, ainda que não inscritos marítimos.
+
+b) Na primeira reincidência:
+
+Multa aos proprietários de 100$ a 250$.
+
+Perda da pescaria e destruïção dos aparelhos de pesca.
+
+Prisão, não remível a dinheiro, até quarenta e cinco dias, segundo o grau de responsabilidade do mestre ou arrais e de cada um dos tripulantes da embarcação e dos auxiliares, ainda que não inscritos marítimos.
+
+Cassação das cédulas marítimas aos mestres ou arrais e a todos os outros tripulantes da embarcação ou auxiliares fazendo parte da companha pelo espaço de noventa dias.
+
+c) Na segunda reincidência:
+
+Multa aos proprietários de 250$ a 500$.
+
+Perda da embarcação e da pescaria e destruïção dos aparelhos de pesca.
+
+Prisão, não remível, do mestre ou arrais, tripulantes e dos auxiliares, ainda que não inscritos marítimos, até sessenta dias.
+
+Cassação das cédulas marítimas aos mestres ou arrais e a todos os outros tripulantes da embarcação ou auxiliares fazendo parte da companha, por cento e vinte dias.
+
+Art. 3.º O produto das multas e das vendas do peixe e embarcações, depois de liquidadas todas as despesas, será dividido pela forma seguinte:
+
+a) 20 por cento, relativo às multas, ao denunciante e participante;
+
+b) O restante para receita geral do Estado.
+
+§ único. Não comprovada a denúncia, ao denunciante ou participante de má fé deve ser aplicado o que está determinado na lei geral.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Marinha assim o tenham entendido e façam executar. Paços do Govêrno da República, 23 de Julho de 1932. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Aníbal de Mesquita Guimarãis.

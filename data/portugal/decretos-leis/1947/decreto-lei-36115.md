@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36115-1947-413821
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36115-1947-413821
+  content_url: https://files.diariodarepublica.pt/1s/1947/01/02100/00610062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:30:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd01c804cfb330b61cba40889ade832265ab4905fc1e8b3971b3b192e4e2e032
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:30:15Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/01/02100/00610062.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/01/02100/00610062.pdf)
+
+Considerando a conveniência de facultar a algum pessoal especializado do Aeroporto de Lisboa alojamento próximo do seu local de trabalho, para facilitar a rendição de turnos, designadamente durante os períodos da noite, e permitir a rápida comparência do pessoal convocado extraordinàriamente em momentos de emergência;
+
+Considerando que o problema se encontra em estudo no Ministério das Obras Públicas, mas que, entretanto, se impõe adoptar uma solução provisória que permita resolvê-lo desde já;
+
+Considerando, finalmente, a falta de prédios de habitação na área da cidade vizinha do Aeroporto;
+
+Reconhece-se a necessidade de autorizar a cedência para o efeito, a título transitório, de algumas moradias vagas do Bairro das Casas Económicas da Encarnação, contra a cobrança de importâncias correspondentes às prestações devidas pela respectiva ocupação em condições normais, deduzidos, naturalmente, os encargos dos seguros de vida, invalidez, doença e desemprego, de que não beneficiarão os ocupantes eventuais das moradias.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Poderá o Subsecretário de Estado das Corporações e Previdência Social autorizar a cedência de trinta e cinco moradias do agrupamento de casas económicas da Encarnação para alojamento do pessoal especializado do Aeroporto de Lisboa indicado pelo Ministro das Comunicações.
+
+§ único. A cedência a que se refere este artigo será a título precário, cessando, em relação a cada moradia, decorridos noventa dias sobre a data da notificação feita nesse sentido pelo Instituto Nacional do Trabalho e Previdência.
+
+Art. 2.º Pela cedência de cada moradia será cobrada do respectivo ocupante importância mensal igual a 85 por cento da prestação fixada no artigo 3.º do decreto-lei n.º 35:602, de 17 de Abril de 1946, para a correspondente categoria de casa económica.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 25 de Janeiro de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assembleia Nacional.

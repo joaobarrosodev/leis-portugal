@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36720-1948-241981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36720-1948-241981
+  content_url: https://files.diariodarepublica.pt/1s/1948/01/00800/00280028.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:04:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e7249a1746e1f9de29ccb54d6ddfd1ea2f37efe092e718562f1ee38fdfdfe50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,39 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:04:54Z'
+  checked_at: '2026-12-07T11:58:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36720
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/00800/00280028.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/00800/00280028.pdf)
+
+Considerando que os óleos vegetais e os de animais marinhos, depois de hidrogenados, constituem matérias-primas utilizadas no fabrico de margarina;
+
+Atendendo a que ainda não se efectua no País a hidrogenação de óleos;
+
+Reconhecendo que as taxas da pauta de exportação que recaem sobre esses óleos, quando remetidos para o estrangeiro a fim de serem hidrogenados, e as da pauta de importação que os oneram no regresso ao País, depois de hidrogenados, sobrecarregam excessivamente o custo do fabrico da margarina e, consequentemente, o seu preço de venda ao público;
+
+Visto o que foi exposto pelo Ministério da Economia;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Fica o Ministro das Finanças autorizado até 31 de Dezembro de 1948 a isentar de direitos de exportação os óleos vegetais e os de animais marinhos, em bruto, que forem enviados para o estrangeiro pela Fábrica Imperial de Margarina, Limitada, a fim de serem hidrogenados, e bem assim a conceder redução de 50 por cento das taxas da pauta mínima aplicáveis na importação dos referidos óleos depois de hidrogenados
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Janeiro de 1948. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

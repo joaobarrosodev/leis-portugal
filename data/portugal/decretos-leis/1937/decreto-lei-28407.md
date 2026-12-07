@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28407-1937-668911
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28407-1937-668911
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/30402/17391740.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca1dc30e6dc5041407dc97e1adebdb360c4bf767f7e5756c74fc04fe5c49952b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:58Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28407
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/30402/17391740.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/30402/17391740.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Aos oficiais da guarda fiscal serão abonados, a partir de 1 de Janeiro de 1938, os soldos e vencimentos de exercício que pelo artigo 1.º do decreto-lei n.º 28:403, desta data, são fixados para os oficiais das respectivas armas e serviços do exército.
+
+Art. 2.º Além dos vencimentos a que se refere o artigo antecedente serão abonadas mensalmente aos oficiais da guarda fiscal as seguintes gratificações de serviço:
+
+ | Oficiais em serviço nas unidades de Lisboa e Pôrto | Oficiais noutras comissões e nas unidades da província
+Coronel | 300$00 | 250$00
+Tenente-coronel | 250$00 | 200$00
+Major | 250$00 | 200$00
+Capitão | 200$00 | 180$00
+Tenente | 200$00 | 150$00
+Alferes | 200$00 | 150$00
+
+Art. 3.º Às praças da guarda fiscal serão abonados, a partir da referida data, os seguintes vencimentos mensais:
+
+ | Lisboa e Pôrto: Ordenado | Lisboa e Pôrto: Exercício | Lisboa e Pôrto: Soma | Província: Ordenado | Província: Exercício | Província: Soma
+Sargento ajudante | 750$00 | 150$00 | 900$00 | 750$00 | 150$00 | 900$00
+Primeiro sargento | 670$00 | 130$00 | 800$00 | 670$00 | 130$00 | 800$00
+Segundo sargento | 585$00 | 115$00 | 700$00 | 585$00 | 115$00 | 700$00
+Primeiro cabo | 500$00 | 100$00 | 600$00 | 460$00 | 90$00 | 550$00
+Segundo cabo:
+Com mais de 10 anos | 480$00 | 95$00 | 575$00 | 440$00 | 85$00 | 525$00
+Com menos de 10 anos | 460$00 | 90$00 | 550$00 | 420$00 | 80$00 | 500$00
+Soldado:
+Com mais de 10 anos | 420$00 | 80$00 | 500$00 | 375$00 | 75$00 | 450$00
+Com menos de 10 anos | 375$00 | 75$00 | 450$00 | 335$00 | 65$00 | 400$00
+Provisório com menos de 2 anos | 335$00 | 65$00 | 400$00 | 335$00 | 65$00 | 400$00
+
+Art. 4.º Os sargentos da guarda fiscal têm direito, além dos vencimentos a que se refere o artigo antecedente, ao abono mensal das seguintes gratificações de serviço:
+
+ | Em Lisboa e Pôrto | Na província
+Sargento ajudante | 150$00 | 50$00
+Primeiro sargento | 125$00 | 50$00
+Segundo sargento | 100$00 | 50$00
+
+Art. 5.º É elevado a 150$ o subsídio para fardamento às praças da guarda fiscal.
+
+Art. 6.º São mantidos às praças da guarda fiscal os abonos a que se referem a tabela II do decreto n.º 5:302, de 17 de Março de 1919, pelo comando de secção, os artigos 62.º, 97.º, 118.º e 128.º do decreto n.º 3:377, de 21 de Setembro de 1917, e o § único do artigo 5.º do decreto n.º 5:569, de 10 de Maio de 1919.
+
+Art. 7.º Aos actuais sargentos, cabos e soldados da guarda fiscal que pela reforma de vencimentos estabelecida neste decreto fiquem com direito a menor vencimento do que actualmente lhes está atribuído será abonada uma compensação correspondente à diferença verificada, aplicando-se porém aos promovidos o novo regime.
+
+§ único. A importância das compensações de vencimento a que êste artigo se refere será inscrita em verba especial no respectivo orçamento.
+
+Art. 8.º Os oficiais e praças a quem forem abonados os novos vencimentos contribuïrão com a cota legal para a Caixa Geral de Aposentações. Os indivíduos abrangidos no artigo antecedente são isentos, querendo, da contribuïção para a Caixa, mas serão nesse caso reformados segundo a legislação actualmente em vigor.
+
+Art. 9.º É aplicável aos oficiais e praças da guarda fiscal o que sôbre abonos de vencimentos se estabelece para o exército nos artigos 10.º e seguintes do decreto-lei n.º 28:403, da presente data.
+
+Art. 10.º É aplicável aos militares abrangidos por êste diploma o disposto no artigo 16.º do decreto n.º 26:115, de 23 de Novembro de 1935.
+
+Art. 11.º Por despacho do Ministro das Finanças serão resolvidas todas as dúvidas e casos omissos que se apresentem na execução dêste decreto.
+
+Art. 12.º O abono de vencimentos e gratificações aos oficiais e praças da guarda fiscal, salvo o disposto nos artigos 6.º e 7.º, será regulado a partir de 1 de Janeiro de 1938 exclusivamente por êste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Dezembro de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

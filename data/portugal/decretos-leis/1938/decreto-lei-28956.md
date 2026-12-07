@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28956-1938-353297
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28956-1938-353297
+  content_url: https://files.diariodarepublica.pt/1s/1938/08/20000/12511251.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:06:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 45ca1c2ec63140871d4410ec59f351667f9de6dfe1bebe8d2b8f03a3d1def563
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:06:08Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28956
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/20000/12511251.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/20000/12511251.pdf)
+
+No intuito de assegurar a perfeita execução do acôrdo entre Portugal e a Grécia destinado a regular os pagamentos relativos ao intercâmbio comercial entre os dois países, assinado em Lisboa em 15 do corrente mês:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º As mercadorias originárias e provenientes da Grécia, importadas directamente em Portugal continental e suas ilhas adjacentes, serão pagas, nos prazos contratados, exclusivamente mediante entrega do seu valor em libras esterlinas no Banco de Portugal, quer directamente quer por intermédio de outro banco ou banqueiro.
+
+Art. 2.º As alfândegas e delegações aduaneiras do continente e ilhas adjacentes só efectuarão o despacho das mercadorias referidas no artigo anterior quando, além dos documentos necessários, nos termos da legislação em vigor, lhes seja entregue o original de documento emitido pelo Banco de Portugal do qual conste que o importador entregou ou tomou compromisso de entregar em certo prazo, com ou sem fixação de câmbio, o pagamento integral da mercadoria nos termos dêste decreto.
+
+§ 1.º A obrigação da entrega do valor da mercadoria em libras esterlinas, sem fixação de câmbio, será caucionada por meio de depósito, feito no Banco de Portugal, de uma importância igual a 10 por cento do valor das mercadorias, podendo tal depósito ser substituído por fiança idónea prestada perante o mesmo Banco.
+
+A esta obrigação e ao depósito ou fiança que a caucionarem são extensivas as disposições do decreto-lei n.º 24:[ilegível]47, de 16 de Outubro de 1934.
+
+§ 2.º Às alfândegas e suas delegações incumbe verificar a conformidade das importâncias constantes da declaração do Banco de Portugal e da factura, seja qual fôr a moeda em que esteja expressa.
+
+Art. 3.º As dúvidas que se suscitarem na execução do presente decreto e os casos omissos serão resolvidos por despacho do Ministro das Finanças.
+
+Art. 4.º As transgressões dêste decreto serão punidas nos termos do artigo 16.º do decreto n.º 15:316, de 24 de Março de 1928.
+
+Art. 5.º Êste decreto entra em vigor em 31 de Agosto de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Agosto de 1938. — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

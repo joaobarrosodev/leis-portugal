@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39547-1954-217494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39547-1954-217494
+  content_url: https://files.diariodarepublica.pt/1s/1954/02/04000/01320132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:56:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0396ae2cd002f3f4ee3710f10f667e87f4d49982554bace1f88d932d938872d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:56:29Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39547
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/02/04000/01320132.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/02/04000/01320132.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Para realização dos programas aprovados em execução do Plano de Fomento, estabelecido pela Lei n.º 2 058, de 29 de Dezembro de 1952, é a Administração-Geral dos Correios, Telégrafos e Telefones autorizada a contrair empréstimos amortizáveis até ao montante máximo de 300 000 contos.
+
+Art. 2.º No uso da autorização concedida pelo artigo 1.º, a mesma Administração-Geral poderá, no ano de 1954, contratar com a Caixa Geral de Depósitos, Crédito e Previdência um empréstimo de 100 000 contos.
+
+§ 1.º O contrato a que se refere o corpo deste artigo poderá prever a elevação do empréstimo até ao limite fixado no artigo 1.º, em fracções de 50 000 contos para cada um dos anos de 1955 a 1958, mediante acordo entre os Correios, Telégrafos e Telefones e a Caixa realizado até 1 de Dezembro do ano imediatamente anterior.
+
+§ 2.º As importâncias do empréstimo autorizado por este artigo que não forem levantadas até 31 de Dezembro do ano a que respeitem serão, salvo expresso acordo da Caixa, abatidas ao montante total da operação autorizada.
+
+Art. 3.º As importâncias utilizadas por força do empréstimo previsto no artigo 2.º vencerão, a contar do respectivo levantamento, o juro de 4 por cento, pagável nos últimos dias dos meses de Junho e Dezembro de cada ano, até 31 de Dezembro de 1958, sendo o saldo devedor nesta última data existente reembolsado em quarenta semestralidades iguais de juro e amortização, a primeira das quais com vencimento em 30 de Junho de 1959.
+
+Art. 4.º A Administração-Geral dos Correios, Telégrafos e Telefones poderá, para execução do plano a que se refere o artigo 1.º, contrair encargos até aos limites do empréstimo por ele autorizado, mas por forma que venham a comportar-se nas verbas anualmente inscritas nos respectivos orçamentos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Fevereiro de 1954. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28235-1937-493273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28235-1937-493273
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/27401/13291330.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c867a6686de50785dbaf6661edfb97057ad8e9b41ed002982e7105f9ebb7e3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:06Z'
+  checked_at: '2026-12-07T11:58:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28235
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/27401/13291330.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/27401/13291330.pdf)
+
+Eleva-se a 187,4 por cento o adicional sôbre as contribuïções e impostos a cobrar no concelho da Ribeira Brava, do distrito do Funchal, para reembôlso ao Estado das despesas resultantes das alterações de ordem pública ocorridas em Agosto de 1936, na parte em que é responsável o referido concelho.
+
+Considerando que se a percentagem de 19 por cento que coube aos restantes concelhos do distrito pode sem dificuldade ser cobrada num só ano, como determina o decreto-lei n.º 26:982, de 15 de Setembro de 1936, o mesmo não sucede quanto ao concelho da Ribeira Brava com a percentagem acima referida;
+
+Considerando que, não devendo o Govêrno prescindir da execução da lei no que respeita à responsabilidade das populações pelas despesas resultantes de quaisquer levantamentos ou alterações de ordem pública, é no entanto atendível a solicitação feita para que o encargo seja repartido por um certo número de anos, de modo a tornar-se menos pesado;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O produto do adicional de 187,4 por cento sôbre as contribuïções e impostos, a que se refere o artigo 1.º do decreto-lei n.º 26:982, de 15 de Setembro de 1936, que ao concelho da Ribeira Brava pertence pagar para reembôlso ao Estado de parte das despesas de ordem pública resultantes dos motins havidos na Ilha da Madeira em Agosto de 1936, será dividido em seis prestações anuais, vencíveis em Janeiro dos anos de 1938 a 1943.
+
+Art. 2.º Para efeitos do disposto no artigo anterior a Secção de Finanças do concelho da Ribeira Brava, do distrito do Funchal, procederá à liquidação do referido adicional sôbre as contribuïções industrial e predial e os impostos sôbre a aplicação de capitais, secção A, profissional e complementar, do ano de 1937, em lançamento especial, dividindo a soma das respectivas importâncias em seis prestações, sem os limites fixados no decreto n.º 16:731 para as contribuïções e impostos que lhe deram origem.
+
+§ único. A Secção de Finanças do concelho da Ribeira Brava fará em duplicado uma relação nominativa dos contribuintes a quem seja liquidado o adicional a que se refere êste decreto, com indicação do montante das diversas prestações, enviando um dos exemplares, até ao fim de Fevereiro de 1938, à Direcção Geral das Contribuïções e Impostos, onde ficará arquivado.
+
+Art. 3.º Os conhecimentos serão debitados ao tesoureiro da Fazenda Pública com as formalidades legais, indicando-se em cada uma das prestações a época do seu vencimento.
+
+Art. 4.º Os contribuintes a quem foi liquidado o referido adicional podem pagar qualquer número de prestações, mas sem direito a desconto.
+
+Art. 5.º O lançamento a que se refere o artigo 2.º será pôsto à reclamação em Janeiro de 1938, simplesmente com fundamento no n.º 2.º do artigo 59.º do decreto n.º 16:733, de 13 de Abril de 1929.
+
+Art. 6.º (transitório). Serão anulados os serviços de lançamento já efectuados em relação ao referido adicional.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Novembro de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

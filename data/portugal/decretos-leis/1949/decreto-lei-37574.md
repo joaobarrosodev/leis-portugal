@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37574-1949-265741
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37574-1949-265741
+  content_url: https://files.diariodarepublica.pt/1s/1949/10/21700/07150715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb8fede22347abfc1a3825ae9ba21555929e80610da8b6a71577b6a714e16440
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:12Z'
+  checked_at: '2026-12-07T11:58:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37574
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/10/21700/07150715.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/10/21700/07150715.pdf)
+
+Tendo-se reconhecido a conveniência de alterar o disposto nos artigos 18.º e 20.º do Decreto-Lei n.º 35:876, de 24 de Setembro de 1946;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os artigos 18.º e 20.º do Decreto-Lei n.º 35:876, de 24 de Setembro de 1946, passam a ter a seguinte redacção:
+
+Artigo 18.º Constituirão garantia hipotecária do pagamento dos empréstimos concedidos pelo Fundo, com preferência absoluta sobre qualquer ónus real que sobre eles recaia, os navios adquiridos com o produto desses empréstimos e os que forem necessários para que cada navio não constitua garantia superior a 75 por cento do seu custo ou valor.
+
+§ único. Enquanto durar a responsabilidade dos armadores para com o Fundo, não poderão os navios referidos neste artigo ser alienados ou hipotecados sem autorização expressa do Fundo, não devendo os notários fazer os respectivos contratos sem que seja exibida essa autorização, sob pena de multa até 10.000$, a aplicar pelo Fundo.
+
+Artigo 20.º Os armadores que requeiram empréstimos ao Fundo deverão, dentro do prazo fixado, em cada caso, por despacho do Ministro das Finanças, elevar o seu capital até, pelo menos, metade do montante dos empréstimos concedidos, ou, em alternativa, até, pelo menos, um oitavo do custo dos novos navios.
+
+§ único. Os armadores a que se refere o corpo deste artigo deverão também submeter-se às normas uniformes de contabilização a estabelecer oportunamente.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Outubro de 1949. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

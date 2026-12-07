@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38177-1951-324123
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38177-1951-324123
+  content_url: https://files.diariodarepublica.pt/1s/1951/02/03300/01540154.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8608f7a84eaa545befd0752ff591faeb24d500daefcf83a96496539163f33e2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:36Z'
+  checked_at: '2026-12-07T11:58:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38177
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/02/03300/01540154.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/02/03300/01540154.pdf)
+
+Em conformidade com a parte final do artigo 1.º do Decreto-Lei n.º 37:977, de 21 de Setembro de 1950;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Aos artigos da pauta de importação, aprovada pelo Decreto-Lei n.º 37:977, a seguir indicados é dada a seguinte redacção:
+
+Artigo 317 — Óleos essenciais, naturais ou artificiais, de alecrim, artemísia, arruda, baga de zimbro, esteva, eucalipto, murta, poejo, raiz de angélica e rosmaninho (a):
+
+Pauta máxima, ad valorem 75 por cento.
+Pauta mínima, ad valorem 25 por cento.
+
+Artigo 380 — Produtos químicos e substâncias medicinais não especificados:
+
+Pauta máxima, ad valorem 30 por cento.
+Pauta mínima, ad valorem 10 por cento.
+
+Artigo 598 — Açúcar de cana ou de beterraba e outros da mesma natureza (sacarose) com mais de 99,2 graus sacarimétricos e o areado pelo sistema português (a), (b) e (c):
+
+Pauta máxima, quilograma $12.
+Pauta mínima, quilograma $05(4).
+
+Artigo 599 — Açúcar de cana ou de beterraba e outros da mesma natureza (sacarose) até 99,2 graus sacarimétricos (a) e (b):
+
+Pauta máxima, quilograma $12.
+Pauta mínima, quilograma $04(3).
+
+Artigo 746 — Carrinhos para transporte de crianças:
+
+Pauta máxima, ad valorem 24 por cento.
+Pauta mínima, ad valorem 12 por cento.
+
+Artigo 886 — Ferro ou aço, batido, laminado ou forjado, em tubos de qualquer secção, até 2mm,2 de espessura de parede (b):
+
+Pauta máxima, quilograma $08.
+Pauta mínima, quilograma $04.
+
+Artigo 887 — Ferro ou aço, batido, laminado ou forjado, em tubos não especificados (b):
+
+Pauta máxima, quilograma $02.
+Pauta mínima, quilograma $01.
+
+Artigo 969 — Brinquedos e jogos, com excepção de bilhares e seus pertences:
+
+Pauta máxima, quilograma 2$.
+Pauta mínima, quilograma 1$.
+
+Artigo 1013-D — Fitas cinematográficas de quaisquer dimensões, impressionadas, reveladas, não especificadas (peso real):
+
+Pauta máxima, quilograma 14$.
+Pauta mínima, quilograma 7$.
+
+Art. 2.º As disposições a que se refere o artigo anterior ficam a fazer parte integrante da actual pauta de importação, à data da qual se reporta a sua entrada em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Fevereiro de 1951. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

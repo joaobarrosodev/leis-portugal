@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26782-1936-359520
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26782-1936-359520
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/16200/08130814.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7b2b4506ac22ae3023cc3adf6e4d2b9a295fa540f39d6992b0a74273a980827
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,55 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:31Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26782
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/16200/08130814.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/16200/08130814.pdf)
+
+A extrema mutabilidade a que estão sujeitas as condições da concorrência internacional nos nossos dias exige a constituïção de órgãos encarregados de continuamente as acompanharem na sua evolução. Tem sido posta em relêvo nestas circunstâncias a insuficiência dos sistemas até agora usados para defesa da economia nacional contra os ataques que, pelos mais variados processos, todos os dias sofre. A razão essencial dêste facto parece residir, acima de tudo, na falta de ligação rápida e prática entre os vários elementos que têm a missão de velar pelo nosso comércio externo. Os organismos que dispõem das informações acêrca dos factos ou disposições legislativas que nos atingem não são geralmente os que podem tomar as medidas de reacção necessárias; e muitas vezes a morosidade na transmissão das informações acaba por envelhecê-las de tal modo que, quando as providências precisas vêm a ser tomadas, as actividades nacionais podem já ter sofrido prejuízos irreparáveis.
+
+Tem de criar-se sistema de trabalho que vença estes inconvenientes. A decisão deve seguir de perto o recebimento da informação que a reclama; e logo após, sem delonga, deve vir a providência que as circunstâncias exigirem. Para atingir êste resultado pareceu que o melhor método consistiria em pôr em contacto permanente os Ministros mais directamente responsáveis pela defesa da economia nacional, assistidos pelos funcionários ou personalidades que melhor os possam informar acêrca das formas da concorrência internacional e dos meios de salvaguardar os interêsses portugueses em face dos actos que os ofendam ou das novas circunstâncias em que haja de desenvolver-se a actividade comercial. A simplificação até aos extremos possíveis das fórmulas burocráticas é elemento essencial para se atingir o fim em vista.
+
+Assim, o presente decreto organiza no Govêrno um Conselho de Ministros com atribuïções que visam essencialmente à defesa da economia portuguesa nas difíceis circunstâncias da concorrência internacional presente e dá-lhe os poderes necessários para acudir ràpidamente, com as providências convenientes, aos pontos ameaçados.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Uma vez por semana, em dia prèviamente fixado, reünir-se-ão em Conselho os Ministros das Finanças, dos Negócios Estrangeiros e do Comércio e Indústria, para tomarem conhecimento directo dos factos que interessem ao comércio externo de Portugal e sôbre êles decidirem o que fôr conveniente, promovendo a adopção das providências necessárias.
+
+§ 1.º O Conselho será presidido pelo Presidente do Conselho, que superiormente dirigirá todos os trabalhos; na sua ausência será presidido pelo Ministro presente que tiver a precedência.
+
+§ 2.º Os Ministros da Marinha, das Colónias e da Agricultura tomarão parte no Conselho sempre que haja de tratar-se de assuntos que interessem aos transportes marítimos, à economia colonial ou à produção da metropole.
+
+Art. 2.º São consultores do Conselho:
+
+a) O director geral das alfândegas;
+
+b) O director geral dos negócios políticos e económicos, do Ministério dos Negócios Estrangeiros;
+
+c) O director geral do comércio e o vice-presidente do conselho técnico corporativo do comércio e indústria, do Ministério do Comércio e Indústria.
+
+§ único. Cada um dos Ministros que faz parte do Conselho, sempre que o assunto a tratar respeite à sua pasta, poderá convocar para assistir à parte da reünião em que êle seja discutido qualquer funcionário ou entidade especialmente competente.
+
+Art. 3.º O secretário do Conselho é o chefe da Repartição das Questões Económicas, do Ministério dos Negócios Estrangeiros, que sôbre os assuntos tratados no Conselho despachará directamente com o Ministro. O expediente do Conselho será assegurado pela referida Repartição das Questões Económicas.
+
+Art. 4.º Todas as informações que por qualquer forma interessem a defesa do comércio externo português, ou o seu desenvolvimento, serão pelas entidades competentes enviadas à Direcção Geral dos Negócios Políticos e Económicos — Repartição das Questões Económicas — do Ministério dos Negócios Estrangeiros, que as centralizará, e dará o andamento que fôr devido.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Julho de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

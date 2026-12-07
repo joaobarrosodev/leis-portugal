@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30416-1940-181211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30416-1940-181211
+  content_url: https://files.diariodarepublica.pt/1s/1940/05/10200/05620562.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:38:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fdfef34583c1da7745a48ddb6ef7414ec6cfea4b7fb7937775ff968b0fb58fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:38:01Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30416
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/10200/05620562.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/10200/05620562.pdf)
+
+Considerando que nos contratos de trabalho celebrados entre o Grémio dos Armadores de Navios da Pesca do Bacalhau e as Casas dos Pescadores se acha incluída a cláusula de que nenhum tripulante se poderá apresentar para matricular naqueles navios sem que tenha sido sujeito à inspecção sanitária, efectuada pelo médico do mesmo Grémio, do centro piscatório respectivo;
+
+Considerando que o Grémio dos Armadores de Navios da Pesca do Bacalhau dispõe presentemente, em todos os portos do País onde se fazem matrículas de pescadores que se destinam a tripular os navios que se empregam na pesca do bacalhau, de serviços médicos devidamente organizados e superiormente dirigidos pelos serviços médicos centrais do mesmo Grémio;
+
+Considerando, assim, que a inspecção sanitária referida no artigo 18.º do decreto n.º 13:441, de 8 de Abril de 1927, a que os mesmos pescadores se encontram também sujeitos e que tem lugar na capitania do pôrto onde é efectuada a sua matrícula definitiva, constitue uma duplicação que acarreta demoras e prejuízos para os armadores e pescadores;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O artigo 18.º e seu § único do decreto n.º 13:441, de 8 de Abril de 1927, são substituídos pelo artigo e parágrafos seguintes:
+
+Artigo 18.º Nenhum tripulante poderá apresentar-se no acto do encerramento final da matrícula, antes da saída do navio, na respectiva capitania do pôrto ou delegação marítima, sem ter sido inspeccionado por médico do Grémio dos Armadores de Navios da Pesca do Bacalhau e considerado com a robustez necessária para se empregar naquela pesca.
+
+§ 1.º Quando não tenha podido realizar-se a inspecção indicada no corpo dêste artigo, ou, tendo-se realizado, o tripulante se não conforme com o seu resultado, será feita inspecção na capitania do pôrto ou delegação marítima, no acto do encerramento final da matrícula, antes da saída do navio.
+
+§ 2.º Para cumprimento do parágrafo anterior, as capitanias dos portos e delegações marítimas requisitarão ao Ministério da Marinha, em devido tempo, os médicos necessários para esta inspecção, e, na falta de médicos da armada, requisitarão à autoridade competente delegados ou subdelegados de saúde dos concelhos da sua sede, pagando o armador do navio por cada tripulante inspeccionado a taxa de 5$, como honorários do médico que proceder à inspecção acima referida.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Maio de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

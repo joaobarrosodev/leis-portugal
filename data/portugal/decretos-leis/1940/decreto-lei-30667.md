@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30667-1940-192670
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30667-1940-192670
+  content_url: https://files.diariodarepublica.pt/1s/1940/08/19600/09010901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5c972c2f23f59d7317121c308725e44b0d3349dc4d48414c8344c7f17609d1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:03Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30667
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/19600/09010901.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/19600/09010901.pdf)
+
+Com base numa petição dos habitantes da povoação denominada Vala do Carregado, mandou o Govêrno, pelo Instituto Geográfico e Cadastral, proceder ao estudo sôbre a necessidade da passagem daquele lugar, que pertence actualmente à freguesia das Cachoeiras, para a da Castanheira do Ribatejo, ambas do concelho de Vila Franca de Xira.
+
+Considerando que, pelas conclusões do referido estudo, em que também ficou demonstrada a conveniência da mudança do lugar das Quintas da primeira para a segunda das mencionadas freguesias, se reconheceu a justiça daquela petição;
+
+Tendo em vista a comodidade dos povos e os pareceres do governador civil do distrito de Lisboa e da Junta de Província do Ribatejo, emitidos nos termos do artigo 12.º do Código Administrativo, e ainda a informação da Câmara Municipal do referido concelho;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As povoações da Vala do Carregado e das Quintas, que pertencem actualmente à freguesia das Cachoeiras, do concelho de Vila Franca de Xira, são integradas na freguesia da Castanheira do Ribatejo, do mesmo concelho.
+
+Art. 2.º Os novos limites das duas freguesias referidas no artigo anterior, na parte alterada por êste decreto-lei, são constituídos por uma linha que, partindo do marco já existente com o n.º 20, colocado próximo e a noroeste da Quinta da Parvoíce, segue pela linha de separação das Quintas da Ponte e do Bandarra até junto do rio das Cachoeiras, onde será colocado um novo marco com o n.º 21, continuando depois por aquele rio até ao Tejo.
+
+§ único. O marco n.º 20, identificado neste artigo, conserva-se onde está, mas será orientado por forma que as faces que contenham os nomes das freguesias fiquem voltadas para aquelas que respectivamente delimitam.
+
+Art. 3.º Deixam de existir os actuais marcos n.os 21 e 27.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Agosto de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

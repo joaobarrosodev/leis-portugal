@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25579-1935-582580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25579-1935-582580
+  content_url: https://files.diariodarepublica.pt/1s/1935/07/15000/09470947.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:37:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7588b9b93668707195b8122196933177b018200276a34a42f20b4c671fe7d521
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:41Z'
+  checked_at: '2026-12-07T11:58:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25579
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/15000/09470947.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/15000/09470947.pdf)
+
+O decreto n.º 11:852, publicado em 6 de Julho de 1926, concedeu diversas regalias aos concessionários de minas de carvão.
+
+Colocando-os numa situação privilegiada relativamente aos restantes concessionários mineiros, esperava o Govêrno incitá-los a prepararem mais activamente as minas que lhes tinham sido confiadas e a empregarem os métodos mais modernos de exploração.
+
+Como, na sua maior parte, os concessionários têm correspondido aos desejos do Govêrno, parece conveniente esclarecer devidamente uma disposição legal cuja interpretação tem dado lugar a dúvidas.
+
+Pelo n.º 2.º do artigo 6.º do referido decreto é concedida «durante 10 anos, uma redução de 90 por cento nos direitos de importação de máquinas e aparelhos que não sejam econòmicamente produzidos no País para a lavra de minas, aproveitamento e transformação dos seus produtos e de maquinismos e materiais fixo e circulante de caminho de ferro destinados às emprêsas concessionárias de minas de combustíveis e instalações termo-eléctricas».
+
+Por defeituosa redacção pode depreender-se que só os materiais de caminho de ferro é que beneficiam dessa redução de direitos e que portanto os restantes materiais, embora destinados a idênticos fins, ficam excluídos daquela regalia.
+
+A intenção do legislador era diferente, tanto assim que, no ano seguinte, em 3 de Junho de 1927, foi publicada a portaria n.º 4:895, esclarecendo o que deve entender-se por lavra de minas, e nela se alude a outros «acessórios e materiais» com toda a generalidade.
+
+Para dar ao n.º 2.º do artigo 6.º do decreto n.º 11:852 uma redacção harmónica com o fim que se teve em vista;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O n.º 2.º do artigo 6.º do decreto n.º 11:852, publicado em 6 de Julho de 1926, passa a ter a seguinte redacção:
+
+2.º Concessão durante dez anos de uma redução de 90 por cento nos direitos de importação de:
+
+a) Máquinas, aparelhos e materiais, para a prospecção, pesquisa e exploração das minas de combustíveis, para a utilização e beneficiação dos seus produtos, e para os acessórios das mesmas minas definidos no artigo 6.º do decreto n.º 18:713, publicado em 1 de Agosto de 1930, com excepção da alínea j) do mesmo artigo;
+
+b) Maquinismos e material fixo e circulante de caminhos de ferro destinados às emprêsas concessionárias de minas de combustíveis e instalações termo-eléctricas;
+
+c) Máquinas, aparelho e materiais, destinados a instalações termo-eléctricas, para consumo dos carvões nacionais, bem como às respectivas rêdes.
+
+§ único. Esta concessão só será feita relativamente a artigos que não sejam econòmicamente produzidos no País.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Julho de 1935.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

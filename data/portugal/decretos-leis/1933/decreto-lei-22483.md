@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22483-1933-257221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22483-1933-257221
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/09600/06990699.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:12:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 40ce8085950a39c42a2ba8f9f2473bf9b4abc59ec75c4eeb0c953c74d1c190b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:12:06Z'
+  checked_at: '2026-12-07T11:58:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22483
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/09600/06990699.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/09600/06990699.pdf)
+
+Atendendo ao que representaram vários cidadãos do lugar de Barão de S. João, freguesia de Bensafrim, concelho de Lagos, distrito de Faro, no sentido de ser aquela povoação desanexada da freguesia de Bensafrim, constituindo uma nova freguesia;
+
+Considerando que o referido lugar tem uma população superior a 1:000 habitantes e possue os recursos necessários para se constituir em freguesia independente;
+
+Considerando que a freguesia de Bensafrim nada sofre com a desanexação do referido lugar, pois que o número dos seus habitantes fica ainda superior a 1:600 e dispondo de recursos mais que suficientes para se manter;
+
+Tendo em vista as informações favoráveis prestadas pelo governador civil do distrito de Faro;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É desanexada da freguesia de Bensafrim, concelho de Lagos, distrito de Faro, a povoação de Barão de S. João.
+
+Art. 2.º Com sede na povoação de Barão de S. João é criada a freguesia do mesmo nome, com os limites seguintes:
+
+Pelo norte: Carvalhinho e Cortes de Medronheira, confinando com a freguesia de Bordeira;
+
+Pelo nascente: o Monte Alto e Monte Judeu, confinando com a freguesia de Bensafrim;
+
+Pelo sul: Espargosa e Matos Brancos, confinando com a freguesia da Luz;
+
+Pelo poente: Lagoachos e Capela, confinando com a freguesia de Barão de S. Miguel.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Maio de 1933.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

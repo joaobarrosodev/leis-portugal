@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29918-1939-187676
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29918-1939-187676
+  content_url: https://files.diariodarepublica.pt/1s/1939/09/21300/09770978.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b9c8d35e0365a8e1d4bb4ce51299f3cf9040217d8110468797f7f5513c2a5a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +92,63 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:42Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29918
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/21300/09770978.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/21300/09770978.pdf)
+
+Atendendo a que o Govêrno Civil de Ponta Delgada expôs ao Govêrno a necessidade da concessão de um subsídio para a reconstrução dos prédios urbanos total ou parcialmente destruídos pelo abalo sísmico de Novembro de 1937 nas freguesias de S. Pedro e Santo Espírito, do concelho de Vila do Pôrto, pertencentes a sinistrados pobres e remediados;
+
+Atendendo a que em circunstâncias idênticas têm sido concedidos subsídios para estabelecer as condições normais de vida das populações quando os sinistrados por seus próprios meios não podem de modo algum consegui-lo;
+
+Atendendo a que deve pertencer ao Estado e à Junta Geral Autónoma do distrito em partes iguais o encargo do subsídio, de montante não superior a 220.000$, para as obras de reconstrução e convindo criar uma comissão que dê execução a essas obras com economia, rapidez e boa orientação;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei o seguinte:
+
+Artigo 1.º O socorro a prestar por parte do Estado e da Junta Geral Autónoma aos sinistrados do abalo sísmico nas freguesias de S. Pedro e Santo Espírito, do concelho de Vila do Pôrto (Ilha de Santa Maria), observará as seguintes regras:
+
+1) Os prédios dos sinistrados pobres e remediados, total ou parcialmente destruídos, serão reconstruídos, repondo-os sensìvelmente no estado em que se encontravam, tendo também em atenção as condições técnicas e higiénicas das casas económicas fixadas no capítulo 1.º do regulamento aprovado pelo decreto n.º 16:085, de 16 de Outubro de 1928;
+
+2) As obras serão mandadas fazer por uma comissão constituída nos termos do artigo 2.º (e que fica com amplos poderes), pelo regime de administração directa ou de empreitada, dentro do prazo não superior a um ano, a contar do recebimento do subsídio, devendo começar dentro de sessenta dias;
+
+3) Incumbe à comissão, com os elementos que colhêr pela observação directa e por intermédio da Secção de Finanças, classificar os sinistrados em remediados e pobres e aprovar os projectos e estimar o custo das obras nos prédios, de harmonia com aquelas categorias;
+
+4) Das resoluções da comissão, que ficarão transcritas em livro próprio, haverá recurso para o governador civil.
+
+Art. 2.º É fixado em 220.000$ o quantitativo do socorro a que se refere o artigo 1.º, constituindo encargo, em partes iguais, do Estado e da Junta Geral Autónoma de Ponta Delgada.
+
+§ único. Esta importância será entregue à comissão de obras imediatamente.
+
+Art. 3.º A comissão de obras de reconstrução dos prédios dos sinistrados será constituída pelo presidente da Junta Geral Autónoma, pelo director de finanças e pelo presidente da Câmara Municipal de Vila do Pôrto, sendo o primeiro o seu presidente.
+
+§ 1.º Os dois primeiros membros da comissão podem delegar as suas atribuïções para o efeito de fiscalização das obras, pagamentos e realização de contratos.
+
+§ 2.º As despesas de ajuda de custo e de transportes dos membros da comissão, no que fôr estritamente indispensável, são de conta do subsídio.
+
+§ 3.º As contas, devidamente documentadas, da comissão estão sujeitas ao julgamento do Tribunal de Contas, devendo-lhe ser apresentadas dentro de dois meses depois de findo o prazo para as obras.
+
+Art. 4.º A valorização dos prédios por motivo das obras de reconstrução não servirá de base para o aumento do rendimento colectável, salvo no caso de transmissão dos prédios por venda ou doação.
+
+Art. 5.º Sôbre a importância despendida em cada prédio de sinistrados remediados incidirá a taxa de 2 por cento pelo período de vinte anos, que constituïrá receita, em partes iguais, do Estado e da Junta Geral Autónoma e será cobrada juntamente com a contribuïção predial e nas mesmas condições.
+
+Art. 6.º É aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial de 110.000$, importância do subsídio a que se refere o artigo 2.º, a qual é inscrita sob o n.º 2), alínea d), do artigo 170.º, capítulo 11.º, do orçamento do referido Ministério para o ano corrente, sob a rubrica «Socorro aos sinistrados do abalo sísmico de Novembro de 1937», nos termos do decreto-lei n.º 29:918, de 11 de Setembro de 1939.
+
+Art. 7.º É anulada a importância de 110.000$ na verba do artigo 6.º, alínea 2), do capítulo 1.º do orçamento do Ministério das Finanças.
+
+Publique-se e cumpra-se como nêle contém.
+
+Paços do Govêrno da República, 11 de Setembro de 1939. — ANTÓNIO DE OLIVEIRA SALAZAR — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

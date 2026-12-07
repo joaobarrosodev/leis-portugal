@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31951-1942-166469
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31951-1942-166469
+  content_url: https://files.diariodarepublica.pt/1s/1942/04/07500/02940294.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:35:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ffef9c63837b34b50ca98f3e2301c7484dd88bacb2a9ff219262e1c0c072d26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,35 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:35:39Z'
+  checked_at: '2026-12-07T11:58:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/04/07500/02940294.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/04/07500/02940294.pdf)
+
+Tendo surgido dúvidas na interpretação do disposto no decreto-lei n.º 28:820, de 6 de Julho de 1938, quanto ao provimento e remuneração dos militares que desempenham os cargos de director geral e de chefe de repartição do Ministério da Guerra;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os cargos de director geral e chefe de repartição do Ministério da Guerra são providos, por livre escolha do Ministro, em oficiais do activo ou na situação de reserva, independentemente de graduação.
+
+Art. 2.º Os oficiais nomeados para o exercício dos cargos referidos no artigo anterior perceberão os vencimentos da sua patente em conta das verbas orçamentais por onde normalmente são abonados, conforme o seu quadro ou situação, saindo as diferenças necessárias para completar os vencimentos mandados abonar no artigo 18.º do decreto-lei n.º 28:403, de 31 de Dezembro de 1937, se a tal houver lugar, das disponibilidades das referidas verbas.
+
+Art. 3.º Ficam revogadas as disposições dos artigos 12.º, 15.º, 21.º e 32.º do decreto n.º 16:407, de 19 de Janeiro de 1929, alterado pelo decreto n.º 18:118, de 21 de Março de 1930. Ficam igualmente revogadas as disposições do mesmo decreto contidas nos § 4.º do artigo 17.º, § 6.º do artigo 18.º, § 10.º do artigo 19.º, § 7.º do artigo 23.º, § 4.º do artigo 24.º, § 8.º do artigo 25.º, § 5.º do artigo 26.º, § 5.º do artigo 36.º, § 4.º do artigo 37.º, § 5.º do artigo 38.º, § 4.º do artigo 39.º, § 5.º do artigo 47.º e § único do artigo 49.º e o decreto-lei n.º 28:820, de 6 de Julho de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 1 de Abril de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

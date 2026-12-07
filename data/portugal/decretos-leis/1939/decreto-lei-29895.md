@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29895-1939-187282
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29895-1939-187282
+  content_url: https://files.diariodarepublica.pt/1s/1939/09/20800/09580958.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54ea8b298671a26fff3d7e39eea4a3e74f9873d35a8f8124d2f29d77b08264d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:27Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29895
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20800/09580958.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20800/09580958.pdf)
+
+A fim de se dar execução ao projecto aprovado da estrada marginal Lisboa-Cascais, que prevê a supressão de passagens de nivel de intenso tráfego na linha férrea do Estoril, é indispensável fazer no traçado actual da linha férrea explorada pela Sociedade Estoril algumas alterações, principalmente no trôço Bom Sucesso-Cruz Quebrada.
+
+Por outro lado, as instalações e o funcionamento da Exposição do Mundo Português, a construção da estação marítima de Alcântara e o arranjo da zona marginal de Lisboa exigem igualmente alterações na linha e na Avenida da Índia, no trôço compreendido entre o Bom Sucesso e Alcântara.
+
+Na realização dêstes trabalhos estão interessadas a Junta Autónoma de Estradas e a Câmara Municipal de Lisboa e, havendo melhoria para o serviço da via férrea, justifica-se também que o Fundo especial de caminhos de ferro comparticipe nos encargos das obras a levar a efeito, visto o que dispõe o n.º 5.º do artigo 14.º do decreto n.º 13:829, de 17 de Junho de 1927.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º É o Govêrno autorizado a mandar proceder às alterações na linha férrea de Lisboa-Cascais resultantes dos projectos aprovados para os novos traçados da estrada marginal entre as mesmas localidades e da Avenida da Índia, no trôço compreendido entre o Bom Sucesso e Alcântara.
+
+Art. 2.º A fiscalização dos trabalhos necessários, que compreendem a ripagem da linha férrea e as obras complementares julgadas indispensáveis, fica a cargo da Direcção Geral de Caminhos de Ferro.
+
+Art. 3.º Na execução dos respectivos trabalhos e na liquidação das competentes despesas realizadas serão seguidas as normas aprovadas para as obras complementares e melhoramentos executados nas linhas férreas do Estado, arrendadas.
+
+§ único. Todos estes trabalhos poderão ser executados pela Sociedade Estoril ou pela Companhia dos Caminhos de Ferro Portugueses, e as respectivas despesas, depois de conferidas, serão processadas e pagas segundo as normas referidas neste artigo.
+
+Art. 4.º A aquisição dos materiais necessários a estas obras far-se-á por concurso aberto, nos termos da lei, pela Companhia dos Caminhos de Ferro Portugueses ou pela Sociedade Estoril, mas as respectivas adjudicações serão feitas pela comissão administrativa do Fundo especial de caminhos de ferro.
+
+Art. 5.º Nos casos em que se reconheça conveniência poderão os trabalhos ser dados de empreitada, mediante concurso.
+
+Art. 6.º As despesas dos trabalhos ou fornecimentos adjudicados a terceiros serão pagas directamente pela comissão administrativa do Fundo especial aos adjudicatários respectivos.
+
+Art. 7.º Todas as despesas a efectuar com as obras previstas serão custeadas pela Junta Autónoma de Estradas, pela Câmara Municipal de Lisboa e pelo Fundo especial de caminhos de ferro, na proporção que fôr fixada em despacho ministerial.
+
+Art. 8.º A Junta Autónoma de Estradas e a Câmara Municipal de Lisboa reembolsarão o Fundo especial de caminhos de ferro das importâncias das suas comparticipações nas despesas efectuadas.
+
+Art. 9.º As importâncias a despender com estas obras serão satisfeitas pelas fôrças da dotação do artigo 4.º, capítulo 10.º «Construções e obras novas», n.º 1) «Caminhos de ferro», do orçamento do Fundo especial de caminhos de ferro.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Setembro de 1939. — ANTÓNIO DE OLIVEIRA SALAZAR — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

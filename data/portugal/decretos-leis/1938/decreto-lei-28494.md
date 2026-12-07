@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28494-1938-230554
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28494-1938-230554
+  content_url: https://files.diariodarepublica.pt/1s/1938/02/04100/05020502.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f8d1290f48f09b43ed41800c62de26d745c0bec3dc4fd7e64d7f975abc610be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,67 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:30Z'
+  checked_at: '2026-12-07T11:58:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28494
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/04100/05020502.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/04100/05020502.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Nas sementeiras do ano corrente os proprietários ou donos da exploração orizícola farão uma restrição de área de sementeira, no conjunto das suas lavras e nos termos seguintes:
+
+1.º De 10 por cento nas lavras de 5 a 50 hectares;
+
+2.º De 12 por cento nas lavras de mais de 50 a 100 hectares;
+
+3.º De 15 por cento nas lavras de mais de 100 hectares.
+
+§ 1.º Sem prejuízo da obrigação imposta neste artigo, a Comissão Reguladora do Comércio de Arroz (C. R. C. A.) indicará por meio de editais afixados nos lugares públicos do costume dos concelhos ou freguesias a redução de área que compete a cada um.
+
+§ 2.º As reduções de área determinadas pela defesa sanitária das populações serão levadas em conta das restrições impostas neste artigo.
+
+Art. 2.º As modificações no valor das rendas determinadas pelas reduções de área de cultura serão reguladas por acôrdo dos interessados e na falta dêle por um júri composto pelo presidente da câmara, pelo conservador do registo civil e por um representante do sindicato agrícola, ou, na sua falta, por um homem bom do concelho, escolhido por aqueles.
+
+§ único. A decisão do júri constará de uma acta lavrada pelo chefe da secretaria da câmara municipal.
+
+Art. 3.º O Ministro da Agricultura pode suspender temporàriamente a concessão de licenças para a cultura de arroz em caso de excesso de produção, ouvida a C. R. C. A.
+
+§ único. Não serão concedidas novas licenças para sementeira e cultura de arroz nem autorizados aumentos de área durante o ano corrente e no próximo.
+
+Art. 4.º As licenças para a instalação de novas lavras em 1937 caducam no fim do ano corrente, em conformidade com a cláusula expressamente estabelecida no acto da concessão.
+
+Art. 5.º Fica autorizado o Grémio dos Industriais Descascadores de Arroz (G. I. D. A.) a adquirir o excedente da última colheita e a distribuí-lo às fábricas para descasque, conservação e revenda.
+
+§ 1.º A conservação do arroz a que se refere êste artigo fica, até ao fim do ano corrente, a cargo dos industriais a quem fôr distribuído.
+
+§ 2.º O G. I. D. A. poderá, com autorização do Ministro do Comércio e Indústria, promover a venda da totalidade ou parte do excesso de arroz para os mercados externos.
+
+Art. 6.º Os prejuízos resultantes da diferença de preços e despesas legítimas serão repartidos por todos os produtores e por meio dé uma taxa sôbre cada quilograma de arroz da colheita ou colheitas futuras fixada pelo Ministro do Comércio e Indústria.
+
+§ 1.º A referida taxa será cobrada pelo G. I. D. A., por intermédio das emprêsas com fábricas de descasque.
+
+§ 2.º Na falta de pagamento, proceder-se-á à cobrança coerciva pelos tribunais ordinários e pelo processo das execuções fiscais, servindo de título exeqüível o certificado da dívida passado pela C. R. C. A.
+
+§ 3.º O delegado do Procurador da República na comarca competente promoverá a cobrança, a requerimento do G. I. D. A.
+
+Art. 7.º Fica autorizado o G. I. D. A. a contratar com a Caixa Geral de Depósitos, Crédito e Previdência ou outro estabelecimento de crédito um ou mais empréstimos para execução do disposto nos artigos 5.º e 6.º, consignando ao pagamento e garantia dos mesmos o produto da taxa referida no artigo anterior.
+
+Art. 8.º A transgressão do disposto no artigo 1.º será punida pela forma estabelecida no artigo 25.º do decreto-lei n.º 28:493.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Fevereiro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

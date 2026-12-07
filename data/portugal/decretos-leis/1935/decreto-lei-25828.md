@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25828-1935-535430
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25828-1935-535430
+  content_url: https://files.diariodarepublica.pt/1s/1935/09/20700/13431343.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 269c8025f1f1a410aa9b585da68635c1df136dd0ee7e9763fab157193b4167d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:44Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25828
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/20700/13431343.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/20700/13431343.pdf)
+
+Tendo a Câmara Municipal de Ponta Delgada, concessionária do aproveitamento da energia das águas da Ribeira Grande, ficado, pelo decreto de 30 de Janeiro de 1931, obrigada a apresentar o estudo das possibilidades técnicas e económicas do estabelecimento de uma câmara de compensação entre o canal de fuga da sua central e o açude de derivação do aproveitamento da Emprêsa de Electricidade e Gás de Ponta Delgada;
+
+Tendo o estudo, que apresentou dentro do prazo que lhe foi marcado, sido considerado insuficiente, por isso que dêle nada se pode concluir acêrca da possibilidade ou impossibilidade do estabelecimento da referida câmara de compensação;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica a Câmara Municipal de Ponta Delgada obrigada a apresentar no prazo de dez meses o projecto e orçamento de uma câmara de compensação, do maior volume que as condições locais tornem econòmicamente viável, entre o canal de fuga da sua central e o açude de derivação do aproveitamento da Emprêsa de Electricidade e Gás de Ponta Delgada.
+
+Art. 2.º O projecto a que se refere o artigo 1.º deverá ser suficiente detalhado, conter todos os elementos de informação que fôr possível obter relativamente ao regime da ribeira e fazer o estudo comparativo do funcionamento da câmara de compensação e da ligação em paralelo da central da Câmara com a central da Emprêsa de Electricidade e Gás.
+
+Art. 3.º No caso de o projecto e orçamento não serem apresentados dentro do prazo marcado no artigo 1.º pagará a Câmara a multa de 2:000$ por cada mês que a entrega exceder o referido prazo, até ao limite de seis meses, depois do que a Administração Geral dos Serviços Hidráulicos e Eléctricos proporá superiormente o que entender por mais conveniente.
+
+§ único. Se a Câmara não efectuar o pagamento das multas que lhe forem aplicadas promover-se-á a sua cobrança de conta das receitas arrecadadas pelo Estado pertencentes à mesma Câmara.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Setembro de 1935.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Duarte Pacheco — Rafael da Silva Neves Duque.

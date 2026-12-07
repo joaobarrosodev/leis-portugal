@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30621-1940-191353
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30621-1940-191353
+  content_url: https://files.diariodarepublica.pt/1s/1940/07/17600/08470848.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:45:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ab265e8400701a02293462c7d25b3cc1c29e0c880b6ea95d1a895dd091659a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,65 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:45:48Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30621
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/07/17600/08470848.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/07/17600/08470848.pdf)
+
+O artigo 2.º do decreto-lei n.º 29:415, de 30 de Janeiro de 1939, manda calcular pela tabela anexa ao decreto n.º 9:659, de 8 de Maio de 1924, os emolumentos a que estão sujeitos os alvarás para a exploração de depósitos terrestres ou flutuantes destinados à armazenagem de petróleos brutos ou seus derivados, mas na referida tabela não se acham mencionados os gases de petróleo liquefeitos nem os óleos de lubrificação, e torna-se necessário fixar o emolumento para a armazenagem dêsses produtos; há também toda a vantagem em fixar para os outros produtos novos limites que melhor se adaptem ao novo processo de licenciamento nos termos do decreto n.º 29:034, de 1 de Outubro de 1938.
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A concessão dos alvarás para a exploração de depósitos terrestres ou flutuantes ou de instalações para a destilação, refinação, hidrogenação, pirocisão ou qualquer outro tratamento dos petróleos brutos, seus derivados e resíduos, ou análogos, está sujeita ao emolumento de valor igual ao da tabela anexa a êste decreto-lei, num mínimo de 2.000$.
+
+Art. 2.º Além do emolumento fixado no artigo anterior para a concessão dos alvarás, ficam os mesmos sujeitos a um emolumento anual, no valor de 2,5 por cento do emolumento a que aquele artigo se refere, em substituïção do emolumento anual estipulado no artigo 1.º do decreto n.º 9:658, de 8 de Maio de 1924.
+
+Art. 3.º Os averbamentos nos alvarás de licenciamento passados pelo Instituto Português de Combustíveis ficam igualmente sujeitos ao pagamento de um emolumento no valor de 15$.
+
+Art. 4.º Os emolumentos a que se referem os artigos anteriores são pagos por meio de guia.
+
+Art. 5.º Fica revogado o artigo 2.º do decreto-lei n.º 29:415, de 30 de Janeiro de 1939.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Julho de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+TABELA
+
+I) Instalações para a obtenção, destilação, refinação, pirocisão, hidrogenação ou qualquer outro tratamento ou manipulação de petróleos brutos, seus derivados e resíduos, ou análogos
+
+Capacidade máxima de laboração nas vinte e quatro horas | Emolumentos a pagar
+Até 10 toneladas | 2.000$00
+Cada 5 toneladas, ou fracção, a mais | 1.000$00
+
+II) Instalações para a armazenagem, ou depósito, de petróleos brutos, seus derivados e resíduos, ou análogos, embalados ou não
+
+Natureza dos produtos armazenados ou em depósito | Capacidade máxima dos armazéns ou depósitos | Emolumentos a pagar
+Sólidos ou pastosos (breus, asfaltos, coque de petróleo, massas consistentes, parafinas, vaselinas, petrolatum, etc.) | Até 500 toneladas | 2.000$00
+ | Cada 10 toneladas, ou fracção, a mais | 50$00
+Líquidos (petróleos brutos, éteres, gasolinas, white spirits, petróleo, óleos combustíveis ou lubrificantes, misturas ou produtos carburantes, etc.) | Até 500 metros cúbicos | 2.000$00
+ | Cada 10 metros cúbicos, ou fracção, a mais | 50$00
+Gasosos (butana e outros gases provenientes dos petróleos brutos ou manipulação de produtos análogos, considerados no estado líquido) | Até 500 metros cúbicos | 2.000$00
+ | Cada 10 metros cúbicos, ou fracção, a mais | 50$00
+
+Observações
+
+Entende-se:
+
+a) Por capacidade máxima de laboração nas vinte e quatro horas de uma dada instalação a quantidade, em pêso, do produto principal (petróleo bruto, gasolina, óleos, asfaltos, etc.) que a mesma instalação pode tratar suposta em laboração normal, contínua ou não, durante êsse período de tempo.
+
+b) Por capacidade máxima de armazenagem ou depósito a quantidade máxima de produtos que podem estar contidos, em condições de segurança, num armazém ou depósito.

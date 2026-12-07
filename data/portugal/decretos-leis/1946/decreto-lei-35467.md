@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35467-1946-309963
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35467-1946-309963
+  content_url: https://files.diariodarepublica.pt/1s/1946/01/01700/00610062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7d81442a7b8d4246fea0348b726cf24fe58ea0baaa49656f3da0998a1e4b6f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:53Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35467
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/01/01700/00610062.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/01/01700/00610062.pdf)
+
+As dificuldades de fretamento de navios para transporte de produtos petrolíferos pelas companhias importadoras, que se foram acentuando à medida que a guerra se prolongava, atingiram tal acuidade em meados de 1942 que obrigaram o Governo, por intermédio do Instituto Português de Combustíveis, a tomar sobre si o encargo desse transporte, tarefa bem pesada por não possuirmos então nenhum navio-tanque.
+
+Nem sempre os esforços do Governo foram bem sucedidos; no entanto, não tendo sido possível o transporte em 1942 de mais de 33:000 toneladas de produtos, conseguiu-se que esse transporte subisse em 1943 para 110:000 toneladas, em 1944 para 129:000 e em 1945 para 192:000.
+
+Contribuiu para melhorar os transportes a partir de 1943 o aproveitamento regular dos navios-tanques Sam Bras, da marinha de guerra, que iniciou a sua primeira viagem em fins de Novembro de 1942, e o Kalmya, fretado na Suécia por determinado prazo, com opção de compra. Mas porque a capacidade desses dois navios não dispensava o recurso a outra tonelagem e porque eram onerosos e difíceis fretamentos isolados, houve que procurar dispor de um maior número de petroleiros que permanentemente estivessem ao serviço do País, pois só deste modo se encontraria solução estável para o problema.
+
+Com esse objectivo, e em relação aos navios-tanques Glimmingehus, Glomdal e Juno, se efectuaram na Suécia, único mercado livre para tal efeito e segundo a modalidade possível no momento, contratos semelhantes ao que permitiu a utilização do Kalmya.
+
+Condicionalismos vários foram impedindo a utilização dos referidos navios, que só agora estão livres para o nosso serviço. E embora o Governo pense que a frota de navios-tanques de que o País passará a dispor deva vir a pertencer e ser explorada por uma empresa particular, em termos que oportunamente serão definidos, há que providenciar, entretanto, para que as transferências de bandeira se possam efectuar à medida que terminem os regimes do fretamento e se tenham de cumprir as obrigações de compra resultantes das opções usadas, circunstâncias que se verificam já quanto ao Kalmya.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Nas condições a fixar pelo Ministro da Economia, ouvido o Ministro da Marinha, pode o Instituto Português de Combustíveis adquirir um ou mais navios-tanques.
+
+§ único. Os navios-tanques adquiridos em conformidade com o disposto neste artigo poderão ser cedidos em exploração ou vendidos a empresas portuguesas de navegação.
+
+Art. 2.º Para efectuar os registos dos navios a que se refere o artigo anterior bastarão o título de compra e os documentos comprovativos da nacionalização.
+
+Art. 3.º Este decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Janeiro de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomás — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luís Supico Ribeiro Pinto.
+
+Para ser presente à Assembleia Nacional.

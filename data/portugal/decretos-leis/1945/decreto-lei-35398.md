@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35398-1945-463621
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35398-1945-463621
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28800/12041204.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:00:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 862dd84c215468ef6cd57e154cabff8de5af2aa721391eca8e07b27b970ef476
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:00:18Z'
+  checked_at: '2026-12-07T11:58:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35398
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28800/12041204.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28800/12041204.pdf)
+
+Tendo sido criado pelo decreto-lei n.º 35:184, de 24 de Novembro último, o concelho rural de 3.ª classe do Entroncamento, com sede na localidade do mesmo nome e abrangendo a área da actual freguesia do Entroncamento;
+
+Considerando que aquele decreto-lei entrou imediatamente em vigor, pelo que se torna conveniente e urgente, a bem dos respectivos serviços, a completa harmonia entre a referida disposição administrativa e a organização fiscal;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado o concelho fiscal de 3.ª classe do Entroncamento, constituído nos precisos termos do decreto-lei n.º 35:184, de 24 de Novembro de 1945.
+
+§ 1.º Para a montagem dos serviços tomará a Direcção Geral das Contribuições e Impostos as providências necessárias, observando-se, na parte aplicável, as disposições do decreto n.º 28:476, de 18 de Fevereiro de 1938.
+
+§ 2.º A Direcção Geral da Fazenda Pública, cujo quadro se considera aumentado de um tesoureiro e um proposto, providenciará sôbre os serviços respeitantes à tesouraria do concelho criado por êste artigo.
+
+§ 3.º Até à realização do novo ajustamento geral das verbas destinadas à remuneração de auxiliares e propostos de 3.ª classe, o abono ao proposto a que se refere o § 2.º dêste artigo será o fixado no § único do artigo 7.º do decreto-lei n.º 31:670, de 22 de Novembro de 1941.
+
+Art. 2.º É aumentado o quadro da Direcção Geral das Contribuições e Impostos dos seguintes funcionários: um secretário de finanças de 3.ª classe, um aspirante e um informador fiscal.
+
+§ único. O quadro do pessoal das execuções fiscais é aumentado de um escrivão e um oficial de diligências.
+
+Art. 3.º No actual ano económico a remuneração dos funcionários aumentados e nomeados será efectuada pelas sobras dos vencimentos orçamentais atribuídos ao pessoal dos quadros das Direcções Gerais da Fazenda Pública e das Contribuições e Impostos, reforçando a Direcção Geral da Contabilidade Pública as verbas que forem insuficientes para a satisfação dêstes encargos.
+
+§ único. A Direcção Geral da Contabilidade Pública tomará as indispensáveis providências para que no orçamento do próximo ano económico, nos vencimentos orçamentais atribuídos ao pessoal dos quadros das Direcções Gerais da Fazenda Pública e das Contribuições e Impostos, sejam feitas as necessárias rectificações, para efeitos das respectivas remunerações.
+
+Art. 4.º Êste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Dezembro de 1945. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assemblea Nacional.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36411-1947-185163
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36411-1947-185163
+  content_url: https://files.diariodarepublica.pt/1s/1947/07/15900/06490650.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:40:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32c4cb0857a475fe5f976a3d23daff4bd58112fc85f6436605717d1207a5ecd3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -121,18 +125,97 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:40:41Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36411
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/15900/06490650.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/15900/06490650.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São modificados nos termos do mapa I anexo a este decreto-lei os quadros do Ministério da Educação Nacional em relação aos serviços e aos lugares nele indicados.
+
+Art. 2.º São criados e adicionados ao quadro da Secretaria Geral dois lugares de telefonistas de 1.ª classe, com o vencimento mensal de 650$, um de guarda-portão e dois de auxiliar de limpeza.
+
+Art. 3.º Os lugares de chefe da Secretaria Geral do Ministério e de telefonistas serão providos, por escolha do Ministro, respectivamente entre indivíduos diplomados com um curso superior e telefonistas da Administração Geral dos Correios, Telégrafos e Telefones.
+
+Art. 4.º O segundo-oficial destacado em serviço na Direcção Geral do Ensino Técnico Elementar e Médio poderá ser admitido a concurso para os lugares de primeiro-oficial do quadro do Ministério, considerando-se na escala de antiguidades em seguida ao último segundo-oficial que for opositor no primeiro concurso a realizar, desde que se apresente à prestação de provas.
+
+Art. 5.º O ingresso nos quadros dos serviços do Ministério da Educação Nacional compreendidos no decreto-lei n.º 32:241, de 5 de Setembro de 1942, será feito por contrato, pelo lugar de aspirante, mediante concurso de provas públicas.
+
+Art. 6.º Os lugares de terceiro-oficial serão providos por aspirantes, mediante concurso de provas públicas, a que se apresentarão obrigatòriamente os que tiverem mais de dois anos de estágio e voluntàriamente os que tiverem boas informações de serviço e pelo menos um ano de estágio.
+
+§ 1.º Para os efeitos do disposto neste artigo considera-se apenas o tempo de serviço efectivamente prestado até ao dia anterior ao da publicação do anúncio do concurso.
+
+§ 2.º Consideram-se rescindidos os contratos dos candidatos obrigatórios que em dois concursos sucessivos ficarem reprovados. A falta à prestação das provas equivale a reprovação, salvo se for motivada por nojo ou impedimento legal e os candidatos as vierem a prestar no dia que lhes for marcado pelo júri.
+
+§ 3.º Os aspirantes com concurso comum para os lugares de aspirante e de terceiro-oficial conservam o direito de acesso a esta categoria nos termos das disposições actualmente em vigor e serão nomeados por ordem de antiguidade na data em que ocorrerem as vacaturas.
+
+Art. 7.º Os lugares de dactilógrafos serão providos por contrato mediante concurso entre indivíduos com a habilitação mínima do 1.º ciclo dos liceus ou equivalente, de idade não superior a 30 anos.
+
+Art. 8.º Os contínuos e serventes do Ministério da Educação Nacional constituem para todos os efeitos um quadro único. O número de servidores deste quadro para cada um dos serviços é o que consta do mapa II anexo e a sua distribuição será feita por despacho do Ministro.
+
+Art. 9.º Os vencimentos e demais abonos respeitantes ao pessoal de que trata o artigo anterior serão inscritos na divisão do orçamento referente à Secretaria Geral.
+
+§ único. As despesas mencionadas neste artigo continuarão a ser satisfeitas no corrente ano económico pelas dotações por onde vêm sendo liquidadas.
+
+Art. 10.º De conta da dotação que for inscrita no orçamento do Ministério da Educação Nacional será anualmente atribuída a cada serviço, por despacho do Ministro, a importância destinada a satisfazer o encargo com a remuneração de horas extraordinárias do pessoal menor.
+
+Art. 11.º A redacção dos Anais do Ministério ficará a cargo de funcionário do Ministério da Educação Nacional ou serviços dependentes da escolha do Ministro, com a gratificação mensal de 600$, acumulável com quaisquer abonos, dentro dos limites legais.
+
+Art. 12.º A nota (c) da tabela dos vencimentos e gratificações anexa ao decreto-lei n.º 32:241, de 5 de Setembro de 1942, passa a ter a seguinte redacção:
+
+Se ocupar outro lugar remunerado com vencimento ou gratificação nos quadros do Estado, corpos ou corporações administrativas terá direito, respectivamente, à gratificação ou ao vencimento.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Julho de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.
+
+Mapa I
+
+Quadro a que se refere o artigo 1.º do decreto-lei n.º 36:411, de 12 de Julho de 1947
+
+Serviços | Director geral | Chefe de repartição | Inspector | Chefe de secretaria | Chefe de secção | Primeiro-oficial | Segundo-oficial | Terceiro-oficial | Aspirante | Dactilógrafo
+Secretaria Geral | - | - | - | 1 | - | - | 2 | 2 | 2 | 1
+Direcção Geral do Ensino Superior e das Belas-Artes | 1 | 1 | - | - | - | 3 | 3 | 6 | 3 | 2
+Direcção Geral do Ensino Liceal | 1 | 1 | - | - | - | 2 | 3 | 4 | 2 | 2
+Direcção Geral do Ensino Técnico Elementar e Médio | 1 | 1 | - | - | - | 3 | 3 | 4 | 2 | 2
+Direcção Geral do Ensino Primário | 1 | - | - | - | 2 | 3 | 5 | 9 | 2 | 2
+Direcção Geral da Educação Física, Desportos e Saúde Escolar | 1 | 1 | - | - | - | 1 | 2 | 3 | 2 | 1
+Inspecção do Ensino Particular | - | - | 1 | - | - | 1 | 2 | 2 | 1 | 1
+| 5 | 4 | 1 | 1 | 2 | 13 | 20 | 30 | 14 | 11
+
+Ministério da Educação Nacional, 12 de Julho de 1947. — O Ministro da Educação Nacional, Fernando Andrade Pires de Lima.
+
+Mapa II
+
+Serventuários do quadro do pessoal menor a que se refere o artigo 8.º do decreto-lei n.º 36:411, de 12 de Julho de 1947
+
+Serviços | Número de serventuários
+Gabinete do Ministro | (a) 3
+Secretaria Geral | 6
+Direcção Geral do Ensino Superior e das Belas-Artes | 3
+Direcção Geral do Ensino Liceal | 2
+Direcção Geral do Ensino Técnico Elementar e Médio | 2
+Direcção Geral do Ensino Primário | 3
+Direcção Geral da Educação Física, Desportos e Saúde Escolar | 2
+Inspecção do Ensino Particular | 1
+Inspecção dos Espectáculos | 2
+| 24
+
+(a) Um para o Gabinete do Subsecretário de Estado.
+
+Ministério da Educação Nacional, 12 de Julho de 1947. — O Ministro da Educação Nacional, Fernando Andrade Pires de Lima.

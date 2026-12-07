@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34752-1945-531032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34752-1945-531032
+  content_url: https://files.diariodarepublica.pt/1s/1945/07/15500/05950596.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a3d6b195120ec1c6e6072567b3437bcf122cc9769adda5ece2d0e1e14db6874
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +91,53 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:18Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34752
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/07/15500/05950596.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/07/15500/05950596.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º No corrente ano o serviço de exames de admissão aos liceus e o serviço dos exames liceais respeitante aos alunos externos serão remunerados nos termos seguintes:
+
+a) Exames de admissão aos liceus: por cada prova escrita receberá o professor classificador a gratificação de 3$; por cada prova oral receberá o professor que fizer o interrogatório a gratificação de 5$;
+
+b) Exames liceais: por cada prova escrita ou prática receberá o professor classificador a gratificação de 4$; por cada prova oral receberá o professor que fizer o interrogatório a gratificação de 6$;
+
+c) Por cada candidato cujas provas forem classificadas receberá o reitor, como presidente do júri único a que se refere o § 1.º do artigo 4.º do decreto n.º 34:646, de 4 de Junho de 1945, a gratificação de 3$.
+
+Art. 2.º Se nos exames de um ciclo ou curso complementar fôr incumbida a mais que um professor a classificação de provas escritas ou práticas, da mesma espécie, em qualquer disciplina, o cômputo das gratificações a atribuir a cada um daqueles far-se-á em proporção com o número total dessas provas por êle classificadas, como se as dos alunos externos tivessem sido distribuídas por todos.
+
+§ único. As gratificações a atribuir aos professores que fizerem os interrogatórios orais serão também calculadas de harmonia com o critério fixado no presente artigo.
+
+Art. 3.º Os professores agregados receberão o seu vencimento emquanto prestarem serviço de exames, quer êsse serviço seja de fiscalização quer seja de classificação, de provas escritas ou de realização de interrogatórios orais, sem prejuízo das gratificações a que se referem os artigos anteriores.
+
+Art. 4.º Os professores que apenas têm direito a remuneração por horas de serviço receberão, emquanto prestarem serviço de exames, quer êsse serviço seja de fiscalização quer seja de classificação de provas escritas ou de realização de interrogatórios orais, a gratificação de 11$ por cada hora de serviço, independentemente da gratificação a que tiverem direito nos termos dos artigos anteriores.
+
+Art. 5.º Os professores eventuais chamados a prestar exclusivamente serviço de exames, quando residirem em localidade diferente da da sede do liceu, terão direito ao pagamento das despesas de transporte de ida e regresso e das ajudas de custo.
+
+Art. 6.º O director geral do ensino liceal poderá autorizar que seja antecipada a prestação das provas orais de qualquer exame.
+
+§ único. Por cada autorização é devida a propina suplementar de 300$, paga em dinheiro.
+
+Art. 7.º Não será recebido qualquer requerimento para recurso de decisões de exames desde que o recorrente não mostre ter pago na tesouraria do liceu a quantia de 150$ por cada disciplina a que respeitar o recurso.
+
+Art. 8.º Os professores a que se refere o artigo 80.º do decreto n.º 34:646, de 4 de Junho de 1945, receberão por cada recurso em que emitirem parecer a gratificação de 25$.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Julho de 1945. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

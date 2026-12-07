@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41010-1957-652762
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41010-1957-652762
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/04000/01770177.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7cd8359d2eef64c670a40bc739f473e0ea2e21c46aa8a6725e2261134f91fe6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:46Z'
+  checked_at: '2026-12-07T11:58:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41010
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/04000/01770177.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/04000/01770177.pdf)
+
+Atendendo ao que representou a maioria absoluta dos chefes de família eleitores com residência habitual nas povoações de Alcaide e Loução, freguesia e concelho da Povoação, no sentido de ser criada uma freguesia, com a denominação de Nossa Senhora dos Remédios;
+
+Considerando que a nova freguesia já possui igreja, escolas e cemitério próprios, existindo também o compromisso de criação da paróquia religiosa correspondente;
+
+Considerando que tanto a freguesia de origem como a que se pretende criar ficam a dispor dos recursos indispensáveis para a satisfação dos seus encargos;
+
+Considerando que se verificam todas as demais condições referidas no artigo 9.º do Código Administrativo e se cumpriram as formalidades exigidas pela mesma disposição legal;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criada no concelho da Povoação, distrito de Ponta Delgada, a freguesia de Nossa Senhora dos Remédios, constituída pelos lugares de Alcaide e Loução, a desanexar da freguesia da Povoação, concelho do mesmo nome.
+
+§ único. A freguesia de Nossa Senhora dos Remédios é classificada de 2.ª ordem.
+
+Art. 2.º Os limites da nova freguesia são constituídos: a poente, pela ribeira do Purgar, desde a foz da ribeira dos Bispos até ao cume do Pico da Vara; ao sul, partindo do entroncamento da ribeira dos Bispos com a ribeira do Purgar até à ponte, seguindo pela estrada municipal que vai da Povoação à Lomba do Loução até à Grota do Pico, seguindo por esta até ao ramal da estrada nacional n.º 1-1.ª, que serve Faial da Terra; a nascente, pela estrada nacional n.º 1-2.ª, que vai da Povoação a Nordeste, até ao limite do concelho, e, ao norte, pelo limite do concelho da Povoação com o de Nordeste, partindo do Pico da Vara, pelo caminho da Cumeeira, até à estrada nacional n.º 1-2.ª
+
+Art. 3.º A eleição da Junta de Freguesia de Nossa Senhora dos Remédios realizar-se-á no dia que for designado pelo presidente da Câmara Municipal e serão eleitores os chefes de família da respectiva área inscritos no recenseamento da freguesia da Povoação.
+
+Art. 4.º A competência atribuída pelo Código Administrativo ao presidente da Junta, no que se refere à eleição e votação, será exercida pelo presidente da Câmara Municipal da Povoação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Fevereiro de 1957. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

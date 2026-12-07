@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22917-1933-317300
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22917-1933-317300
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/17100/14981498.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0400af0830465c73145dac3905dd610316d655704bdb85c25b7e9512aa95868
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +95,45 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:38Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22917
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/17100/14981498.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/17100/14981498.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Govêrno a fazer construir dois hospitais escolares, um em Lisboa e outro no Pôrto, anexos às respectivas Faculdades de Medicina.
+
+§ 1.º Os dois hospitais serão projectados em obediência aos mesmos princípios de técnica hospitalar e para uma capacidade de 1:500 camas cada um.
+
+§ 2.º O projecto do hospital escolar do Pôrto deverá ser elaborado para uma execução em duas fases, de modo a permitir, após a conclusão das obras da primeira fase, a completa utilização de 600 a 800 camas.
+
+Art. 2.º O Ministério das Obras Públicas e Comunicações ordenará a imediata elaboração dos programas e projectos e promoverá a sua execução por forma a assegurar que as novas instalações hospitalares sejam inauguradas em 29 de Dezembro de 1936.
+
+Art. 3.º É autorizado o Govêrno a despender com a construção dos novos hospitais escolares de Lisboa e Pôrto até à importância de 60:000 contos por conta do saldo de gerência do ano económico de 1931-1932.
+
+Art. 4.º É instituída uma comissão administrativa para dirigir e administrar as obras de construção dos novos hospitais escolares de Lisboa e Pôrto.
+
+§ único. A composição da comissão será fixada pelo Ministro das Obras Públicas e Comunicações, mas dela deverão fazer parte dois professores da Faculdade de Medicina, um da de Lisboa e outro da do Pôrto, escolhidos pelo mesmo Ministro.
+
+Art. 5.º As despesas gerais de administração, direcção e fiscalização das obras, a cargo da comissão administrativa dos novos hospitais escolares de Lisboa e Pôrto, não poderão exceder 3 por cento do custo das obras.
+
+Art. 6.º Fica o Ministro das Obras Públicas e Comunicações autorizado a definir, em diploma especial, as atribuïções e competência da comissão administrativa dos novos hospitais escolares de Lisboa e Pôrto e a publicar os regulamentos necessários à perfeita execução dêste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Julho de 1933. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

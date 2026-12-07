@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37350-1949-387581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37350-1949-387581
+  content_url: https://files.diariodarepublica.pt/1s/1949/03/06000/01900190.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 28ebe42703f0d587b55738297d1f238e4ac392b2467e979d377b25e3b0f35b21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:53Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37350
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/06000/01900190.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/06000/01900190.pdf)
+
+Atendendo a que é necessário habilitar o Ministro da Educação Nacional a tomar medidas que assegurem o regular funcionamento dos estabelecimentos de ensino superior em condições de eficiência e prestígio;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O Ministro da Educação Nacional pode determinar que sejam abertos perante a Direcção-Geral do Ensino Superior e das Belas-Artes os concursos para professores agregados, extraordinários ou catedráticos das Faculdades ou escolas e institutos superiores.
+
+Art. 2.º Tanto no caso de os concursos serem abertos perante a Direcção-Geral como no de o haverem sido perante os estabelecimentos de ensino, terá o Ministro a Faculdade de nomear os júris, nos termos do artigo seguinte, e, ao nomeá-los, designar a Universidade em que hão-de funcionar.
+
+Art. 3.º Os júris serão presididos pelo reitor de qualquer das Universidades e constituídos por um mínimo de seis vogais.
+
+§ 1.º Os vogais do júri serão os professores catedráticos da secção ou grupo a que pertencer a vaga para que se abriu concurso, da Faculdade, escola ou instituto respectivo ou de Faculdades, escolas ou institutos congéneres, que o Ministro julgar não dever dispensar. Se estes não forem suficientes para preencher o mínimo de seis, o Ministro designará os professores de cadeiras correspondentes ou análogas de outras Faculdades, escolas ou institutos, necessários para preencher aquele número.
+
+§ 2.º Pode ainda o Ministro, para completar os júris, recorrer às individualidades referidas no artigo 1.º do Decreto n.º 18:560, de 4 de Julho de 1930.
+
+§ 3.º O serviço a que respeita este artigo é obrigatório para os reitores e professores e prefere a qualquer outro.
+
+Art. 4.º Este decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Março de 1949. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

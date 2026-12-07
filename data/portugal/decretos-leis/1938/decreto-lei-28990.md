@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28990-1938-352909
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28990-1938-352909
+  content_url: https://files.diariodarepublica.pt/1s/1938/09/21100/13011301.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9537adc3c47527f0c81419d6a15594820f5233ca0445ed8f0967fcfa8f9fe66d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:38Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28990
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/21100/13011301.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/21100/13011301.pdf)
+
+Tendo-se reconhecido a necessidade de remodelar as disposições reguladoras dos espectáculos públicos;
+
+Mas considerando que o estudo dêste problema, a que se está procedendo, é extremamente complexo e não pode estar concluído a tempo de os seus resultados influírem na próxima época teatral;
+
+E considerando que, no regime actualmente em vigor, uma das causas mais importantes do defeituoso funcionamento dos teatros e da situação angustiosa de uma grande parte dos seus trabalhadores resulta da aplicação da doutrina do artigo 122.º do decreto n.º 13:564, de 6 de Maio de 1927, a contratos para exploração de teatro declamado e musicado que, por sua natureza, obriga a preparação e duração incompatíveis com o carácter precário daqueles contratos;
+
+O Govêrno procura atenuar desde já e em regime transitório tais inconvenientes, adoptando nos referidos géneros de teatro o sistema de contratos de maior duração que a legislação actual prevê.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto não entrar em vigor novo diploma regulador dos espectáculos, os contratos de artistas, empregados teatrais e artífices de teatro para a exploração de espectáculos de género dramático e musicado, revista e fantasia serão celebrados nos termos do artigo 123.º do decreto n.º 13:564, de 6 de Maio de 1927.
+
+§ único. A doutrina dêste artigo não é aplicável a contratos para a substituïção de artistas, empregados teatrais e artífices de teatro durante o tempo do seu impedimento por motivo de fôrça maior.
+
+Art. 2.º Todos os ensaios e quaisquer outros trabalhos de preparação deverão realizar-se dentro do prazo de vigência dos contratos, e no início daqueles começará a vencer-se a remuneração mensal fixada.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Setembro de 1938. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

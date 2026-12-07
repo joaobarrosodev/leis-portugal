@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31114-1941-415269
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31114-1941-415269
+  content_url: https://files.diariodarepublica.pt/1s/1941/01/02200/01300130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:32:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb3ec27fe7860b22b73a544cba7a8c6a7e4742ba44af9c7c82e79a229f4b01fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:32:11Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31114
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/02200/01300130.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/02200/01300130.pdf)
+
+Sendo conveniente estabelecer regras especiais quanto à freqüência de cursos para promoção por parte de oficiais professores dos referidos cursos, e que sem tais regras deveriam freqüentá-los como instruendos, com algum prejuízo para as funções docentes que normalmente exercem;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os cursos para a promoção a major e coronel do corpo do estado maior serão regidos, cumulativamente com as funções normais, por professores do curso de altos comandos e pelos professores do curso do estado maior, que são dispensados da freqüência dos mesmos cursos, previstos no artigo 35.º do decreto-lei n.º 30:264, de 10 de Janeiro de 1940. O director do Instituto de Altos Estudos Militares prestará, relativamente a êsses oficiais, a informação a que se refere o artigo 36.º do citado decreto-lei.
+
+Art. 2.º Os professores efectivos dos cursos para promoção a major ou coronel, no desempenho efectivo do cargo, são dispensados da freqüência, como instruendos, dos cursos previstos no artigo 2.º do decreto-lei n.º 30:288, de 2 de Fevereiro de 1940. Os oficiais nessas condições deverão fazer os respectivos cursos como professores quando por nomeação lhes competir. O director dos cursos prestará acêrca dêsses oficiais a informação a que se refere o artigo 10.º do mesmo decreto-lei.
+
+Art. 3.º Os oficiais que façam parte dos quadros orgânicos das escolas práticas das armas e dos serviços farão, como instrutores, os cursos que por lei tenham de freqüentar na respectiva escola. Os comandantes das escolas práticas prestarão sôbre êsses oficiais as mesmas informações que sôbre os oficiais instruendos.
+
+Art. 4.º Êste decreto-lei revoga e substitue o decreto-lei n.º 31:110, de 22 de Janeiro de 1941.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Janeiro de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32655-1943-598111
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32655-1943-598111
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/02900/00910091.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e32ebea3e3ac2f927d004c642f314114e1c5867957d8fb958d8280cde8d553f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:55Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32655
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/02900/00910091.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/02900/00910091.pdf)
+
+A alínea d) do artigo 2.º e o artigo 21.º do decreto-lei n.º 30:250, de 30 de Dezembro de 1939, reproduzem, com aplicação à armada, disposições que para o exército já constavam do decreto-lei n.º 28:404, de 31 de Dezembro de 1937.
+
+Ora as dêste último diploma foram interpretadas pelo decreto-lei n.º 32:329, de 19 de Outubro de 1942; como a interpretação só a elas se refere, torna-se necessário providenciar para que as correspondentes disposições do Ministério da Marinha sejam interpretadas da mesma maneira.
+
+Assim:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A doutrina do disposto na alínea d) do artigo 2.º do decreto-lei n.º 30:250, de 30 de Dezembro de 1939, deve ser interpretada no sentido de que é das atribuïções do Ministro da Marinha mandar passar à situação de reforma os militares que sofram de demência incurável, bem como aplicar, mediante processo disciplinar, as penas de reforma, separação de serviço e demissão aos militares que, independentemente da sua situação na efectividade do serviço, na reserva ou na reforma, estejam sob a alçada do regulamento de disciplina militar.
+
+Art. 2.º O disposto no artigo 21.º do citado decreto-lei n.º 30:250, de 30 de Dezembro de 1939, tem aplicação ao cálculo das pensões de reserva e de reforma no mesmo diploma estabelecidas, mas sem carácter restritivo quanto às disposições disciplinares contidas no citado decreto-lei.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Fevereiro de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

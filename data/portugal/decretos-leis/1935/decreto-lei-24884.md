@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24884-1935-467841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24884-1935-467841
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00700/00530053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:10:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8b9781036ad08653c0ad3ab20b5cd14b0f67dc1bf1d0f538f7a914ee8946a67
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:10:43Z'
+  checked_at: '2026-12-07T11:58:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00700/00530053.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00700/00530053.pdf)
+
+Considerando que o desenvolvimento que a Coudelaria Militar de Alter tem tomado nestes últimos anos obriga a manter ao serviço, no tratamento do gado cavalar, um número de empregados muito superior àquele que vem indicado na tabela a que se refere o artigo 38.º do regulamento da Coudelaria Militar, aprovado pelo decreto n.º 19:700, de 5 de Maio de 1931;
+
+Atendendo a que, deixando de ser incluídos na referida tabela um mestre das oficinas, dois ferreiros e dois carpinteiros, que passam a vencer pelas receitas privativas da Coudelaria Militar de Alter, e aumentando, correspondentemente, o número de guardadores e tratadores, da mencionada tabela, para vinte e seis, fica o referido estabelecimento com pessoal necessário e adaptável ao tratamento do gado cavalar, sem que estas alterações acarretem aumento de despesa orçamental;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+A tabela a que se refere o artigo 38.º do regulamento da Coudelaria Militar de Alter, aprovado pelo decreto n.º 19:700, de 5 de Maio de 1931, passa a ter a seguinte redacção:
+
+Tabela a que se refere o artigo 38.º
+
+Fiscal | 1
+Encarregado de lavoura | 1
+Fiel | 1
+Quarteleiros | 3
+Condutor de automóveis | 1
+Cocheiros | 2
+Carreiros | 3
+Ferrador | 1
+Enfermeiro | 1
+Chefe de tratadores e cavalariças | 1
+Maioral geral | 1
+Guardadores e tratadores | 26
+Guardas | 5
+
+Observações.— Os empregados classificados para serviço moderado não serão contados no número indicado nesta tabela.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Janeiro de 1935.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

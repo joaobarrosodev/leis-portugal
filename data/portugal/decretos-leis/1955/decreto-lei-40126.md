@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40126-1955-540997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40126-1955-540997
+  content_url: https://files.diariodarepublica.pt/1s/1955/04/08200/03220324.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:25:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 84c1e442c0931abbdf5fc1d5bcc9c974060f3863bad9aa1bf1e2688348d6bea0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +90,152 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:25:45Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40126
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/08200/03220324.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/08200/03220324.pdf)
+
+Não tendo ainda sido fixado o quadro do pessoal permanente do Instituto de Altos Estudos Militares, referido no § único do artigo 37.º do Decreto-Lei n.º 30 264, de 2 de Fevereiro de 1940, circunstância que por vezes origina dificuldades no que respeita à fiel interpretação das leis da contabilidade pública;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal do Instituto de Altos Estudos Militares é o constante do quadro anexo a este diploma.
+
+Art. 2.º Considera-se integrado no quadro referido no artigo anterior o pessoal que presentemente faz parte do Instituto e ao qual respeitam os Decretos-Leis n.ºs 30 264, de 2 de Fevereiro de 1940, 37 139, de 5 de Novembro de 1948, 39 169, de 15 de Abril de 1953, e 39 925 e 39 941, de 24 e 25 de Novembro de 1954.
+
+Art. 3.º As nomeações ou colocações no decorrer do ano lectivo de professores e instrutores efectivos ou eventuais para o Instituto de Altos Estudos Militares são sempre consideradas de conveniência urgente de serviço público. Os nomeados ou colocados têm direito à remuneração correspondente ao cargo em que foram investidos desde o dia em que entraram em exercício, salvo se por não reunirem as condições legais de provimento vier a ser negado o visto do Tribunal de Contas às respectivas nomeações ou colocações.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Abril de 1955. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.
+
+INSTITUTO DE ALTOS ESTUDOS MILITARES
+
+Quadro orgânico do pessoal
+
+Designação | Pessoal militar: Oficiais | Pessoal militar: Sargentos | Pessoal militar: Praças | Pessoal civil: Contratado | Pessoal civil: Assalariado
+
+I) Direcção
+
+Director, general | 1 | - | - | - | -
+Adjunto, oficial superior de qualquer arma | (a) 1 | - | - | - | -
+
+II) Corpo docente
+
+a) Curso de altos comandos:
+
+Professores efectivos:
+
+Oficiais generais:
+
+Do Exército | 5 | - | - | - | -
+Da Aeronáutica | 1 | - | - | - | -
+Da Marinha | 1 | - | - | - | -
+
+b) Curso para a promoção a oficial superior:
+
+Director, brigadeiro ou coronel tirocinado | 1 | - | - | - | -
+Professores efectivos, oficiais superiores | 10 | - | - | - | -
+
+c) Cursos do estado-maior:
+
+Director, coronel do C. E. M. | 1 | - | - | - | -
+
+Professores efectivos:
+
+Oficiais superiores ou capitães | (b) 10 | - | - | - | -
+Oficial superior ou capitão da Aeronáutica | (c) 1 | - | - | - | -
+Oficial superior ou primeiro-tenente da Marinha | (c) 1 | - | - | - | -
+Professores civis universitários | - | - | - | (d) 3 | -
+Professores de línguas | - | - | - | (e) - | -
+
+III) Pessoal instrutor e auxiliar dos cursos do estado-maior
+
+Instrutor de equitação, capitão | (f) 1 | - | - | - | -
+Instrutor de educação física, capitão | (f) 1 | - | - | - | -
+Capitão ou subalterno do Q. S. A. E. | 1 | - | - | - | -
+Amanuense | - | 1 | - | - | -
+Arquivista | - | (g) 1 | - | - | -
+Desenhador | - | (g) 1 | - | - | -
+Dactilógrafos | - | (g) 2 | - | - | -
+
+IV) Secção técnica
+
+Chefe, major ou capitão | 1 | - | - | - | -
+Adjuntos, capitães ou subalternos | 2 | - | - | - | -
+Amanuenses | - | 2 | - | - | -
+Desenhadores | - | - | - | 2 | -
+Mestre de litografia e de tipografia | - | - | - | 1 | -
+
+V) Biblioteca e arquivos
+
+Bibliotecário, capitão ou subalterno | (c) - | - | - | - | -
+Amanuense | - | 1 | - | - | -
+
+VI) Secretaria
+
+Chefe de secretaria, capitão ou subalterno | 1 | - | - | - | -
+Amanuense | - | 1 | - | - | -
+
+VII) Conselho administrativo
+
+Chefe da contabilidade, capitão ou subalterno | 1 | - | - | - | -
+Tesoureiro, subalterno | 1 | - | - | - | -
+Amanuense | - | 1 | - | - | -
+
+VIII) Formação
+
+Comandante, capitão ou subalterno | 1 | - | - | - | -
+Primeiro-sargento | - | 1 | - | - | -
+Segundos-sargentos | - | 3 | - | - | -
+Enfermeiro | - | 1 | - | - | -
+Motoristas, cabos e soldados | - | - | 6 | - | -
+Ferrador, cabo ou soldado | - | - | 1 | - | -
+Mecânico auto, cabo ou soldado | - | - | 1 | - | -
+Electricista, cabo ou soldado | - | - | 1 | - | -
+Serralheiro, cabo ou soldado | - | - | 1 | - | -
+Carpinteiro, cabo ou soldado | - | - | 1 | - | -
+Cabos e soldados | - | - | (h) - | - | -
+
+IX) Pessoal assalariado
+
+Litógrafo auxiliar | - | - | - | - | (i) 1
+Tipógrafo auxiliar | - | - | - | - | (i) 1
+Pedreiro | - | - | - | - | 1
+Jardineiro | - | - | - | - | 1
+
+(a) É também presidente do conselho administrativo.
+
+(b) Do Exército ou da Aeronáutica com o curso complementar do estado-maior.
+
+(c) De preferência habilitados com, pelo menos, o curso geral do estado-maior.
+
+(d) Num regime de acumulação de regências.
+
+(e) Um ou dois, conforme as necessidades.
+
+(f) Um dos instrutores será também instrutor de condução auto. Os instrutores prestarão serviço também na secção técnica e na biblioteca.
+
+(g) Na falta de pessoal militar habilitado, podem ser contratados civis.
+
+(h) Os incluídos anualmente no orçamento conforme as necessidades.
+
+(i) Pessoal da secção técnica.
+
+Ministério do Exército, 13 de Abril de 1955. — O Ministro da Defesa Nacional e Interino do Exército, Fernando dos Santos Costa.

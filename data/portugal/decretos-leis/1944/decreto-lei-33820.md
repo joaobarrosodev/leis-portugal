@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33820-1944-550036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33820-1944-550036
+  content_url: https://files.diariodarepublica.pt/1s/1944/07/16400/06950695.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 798fcc078ef63abc7f36e17b92e30028ba9854794455a5205fbe763813520192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +91,45 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:21Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33820
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/07/16400/06950695.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/07/16400/06950695.pdf)
+
+Considerando que estão concluídas na zona marginal da Praça do Império, em Belém, as instalações destinadas ao Museu de Arte Popular;
+
+Considerando que, havendo que proceder à sua instalação, convém atribuir êsse encargo ao Secretariado Nacional de Informação e Cultura Popular, por ser o organismo mais próprio para êsse fim;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É atribuída ao Secretariado Nacional de Informação e Cultura Popular a instalação do Museu de Arte Popular nos edifícios para êsse fim adaptados pela Comissão Administrativa das Obras da Praça do Império e da Zona Marginal de Belém.
+
+Art. 2.º É aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 1:000.000$, destinado a ocorrer às despesas com a referida instalação, devendo a mesma importância constituir a dotação do artigo 394.º, capítulo 28.º «Museu de Arte Popular», do orçamento da despesa extraordinária respeitante ao corrente ano económico do mencionado Ministério, sob a rubrica «Para instalação do Museu de Arte Popular».
+
+Art. 3.º É anulada a importância de 1:000.000$ na verba da alínea a) do n.º 1) do artigo 183.º do capítulo 17.º do orçamento respeitante ao corrente ano económico do Ministério das Obras Públicas e Comunicações.
+
+Art. 4.º O Secretariado Nacional de Informação e Cultura Popular requisitará à 2.ª Repartição da Direcção Geral da Contabilidade Pública as importâncias de que carecer, até ao limite do crédito aberto pelo artigo 2.º dêste decreto.
+
+Art. 5.º O mesmo Secretariado enviará à citada Repartição da Contabilidade Pública, até ao dia 20 de cada mês e em referência ao mês anterior, uma relação tam discriminada quanto possível das despesas efectuadas, justificando-as sempre que possa com a junção dos documentos comprovativos. Esta relação será submetida pela Contabilidade Pública ao visto do Ministro das Finanças, constituindo depois documento legal da aplicação das quantias entregues ao Secretariado.
+
+Art. 6.º Nas despesas a efectuar poderá o Secretariado Nacional de Informação e Cultura Popular ser dispensado da realização de concurso e contrato escrito por despacho do Ministro das Finanças.
+
+Art. 7.º As dúvidas que se suscitarem na execução do presente decreto serão resolvidas por despacho do Ministro das Finanças.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Julho de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

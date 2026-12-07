@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40971-1957-401936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40971-1957-401936
+  content_url: https://files.diariodarepublica.pt/1s/1957/01/00800/00230024.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c99349af340d71ea0b890123ac65203143dca16b5ffabad23c38ceeacd64b05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,45 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:29Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40971
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/00800/00230024.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/00800/00230024.pdf)
+
+Tem a experiência mostrado que a urgência da realização de certas obras destinadas a prover às exigências da defesa ou segurança nacional se não compadece com as demoras inevitáveis no andamento e na conclusão dos processos de expropriação exigidos por muitas delas e que só termos bastante mais expeditos do que os normalmente seguidos garantem ao Estado .a possibilidade de efectuar essas obras, do mais premente interesse público, com a brevidade necessária.
+
+Mas, por outro lado, há também que salvaguardar os legítimos interesses dos expropriados.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. — 1. Para obras de segurança ou defesa nacional, ainda que projectadas e executadas em tempo de paz, que sejam declaradas pelo Conselho de Ministros de carácter muito urgente, a expropriação por utilidade pública segue os trâmites legais próprios das expropriações urgentes por utilidade pública; mas o expropriante entra na posse dos bens expropriados, sem necessidade de investidura judicial, logo que se efectue o pagamento ou o depósito da importância fixada por um perito nomeado, a requerimento do expropriante, pelo juiz, de entre os da lista a que se refere o artigo 14.º, n.º 3, da Lei n.º 2030, de 22 de Junho de 1948, e sem prejuízo da faculdade reconhecida no artigo 14.º, n.º 5, alínea a). da mesma lei.
+
+2. A vistoria a que se referem o artigo 14.º, n.º 5, alínea a), da Lei n.º 2030 e o artigo 37.º do Decreto n.º 37 758, de 22 de Fevereiro de 1950, pode ser efectuada antes de o expropriante entrar na posse dos bens e deve concluir-se no prazo de dez dias, se aquele mostrar urgência incompatível com um prazo mais longo. Pode também ser efectuada depois de o expropriante entrar na posse dos bens, se puder ser feita sem prejuízo dos fins da expropriação.
+
+3. Os interessados devem requerer a vistoria dentro de oito dias após a sua citação.
+
+4. Quando haja algum interessado ausente, incerto ou, por outra causa, em situação jurídica ou de facto que o impossibilite de requerer a necessária vistoria, deve o Ministério Público requerê-la, com observância do disposto no n.º 2, salvo se já tiver sido requerida por outro interessado, o qual não poderá neste caso, a menos que circunstâncias ponderosas o justifiquem, desistir da diligência.
+
+5. Não se conformando os interessados com o valor fixado nos termos do n.º 1, podem recorrer de acordo com as regras gerais do processo de expropriação urgente por utilidade pública, as quais são também aplicáveis ao processamento do recurso.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Janeiro de 1957. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+Para ser presente à Assembleia Nacional.

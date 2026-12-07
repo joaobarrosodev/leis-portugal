@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27682-1937-426307
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27682-1937-426307
+  content_url: https://files.diariodarepublica.pt/1s/1937/05/10400/04440444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:39:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b879c476b80e3a0c09549e9a5971064f76e72d8e61976cda9be9ee509d2aaeb2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:39:19Z'
+  checked_at: '2026-12-07T11:58:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27682
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/05/10400/04440444.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/05/10400/04440444.pdf)
+
+Para execução completa do plano de rega do Vale do Sado (curso inferior) dois projectos foram elaborados pela Junta Autónoma das Obras de Hidráulica Agrícola, que interessam ao aproveitamento de 8:389 hectares de terras consideradas das melhores do País.
+
+Dêsses projectos, o primeiro, denominado Rega do Vale do Sado (curso inferior, 1.ª parte), encontra-se em franca execução, tendo sido os trabalhos adjudicados em 20 de Agosto de 1936 e iniciados em 27 de Janeiro do corrente ano. O segundo, Rega do Vale do Sado (curso inferior, 2.ª parte), que é complemento do primeiro e mesmo sua parte integrante, a tal ponto que um dos canais previstos no primeiro projecto é alimentado com águas provenientes de albufeira a criar pelo segundo, encontra-se concluído e tem o parecer favorável do Conselho Superior de Obras Públicas, datado de 30 de Setembro de 1936.
+
+Nestes termos:
+
+Considerando que as obras de rega do Vale do Sado (curso inferior, 2.ª parte) são o complemento necessário e indispensável das obras já iniciadas para a rega total do curso inferior do mesmo rio;
+
+Considerando que o mesmo projecto tem as condições de exeqüibilidade e de alta vantagem económica que foram reconhecidas pelo Conselho Superior de Obras Públicas;
+
+Considerando que ao Govêrno muito interessa o problema da rega das terras, a que deseja dar o maior desenvolvimento, da solução da qual espera altas vantagens de ordem económica e social;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Junta Autónoma das Obras de Hidráulica Agrícola a despender até à quantia de 39:300.000$ durante quatro anos, contados a partir da data do comêço dos trabalhos, não excedendo as despesas 10:500.000$ em cada um dos anos de 1937, 1938 e 1939, e 7:800.000$ no de 1940, com a execução das obras do projecto de rega do Vale do Sado (curso inferior, 2.ª parte), e nos termos dêste projecto.
+
+Art. 2.º Fica a mesma Junta autorizada a adjudicar ao concorrente ao concurso público realizado em 21 de Novembro de 1936 cuja proposta fôr considerada mais vantajosa para os interêsses do Estado, ou a abrir novo concurso, se nenhuma das propostas fôr julgada como aceitável, a execução por empreitada das mesmas obras.
+
+Art. 3.º Das importâncias a despender será o Estado reembolsado nos termos da lei n.º 1:949, de 15 de Fevereiro de 1937.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Maio de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.
