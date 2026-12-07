@@ -1,0 +1,175 @@
+---
+schema_version: '1.0'
+id: pt:ar:iniciativa:38414
+title: Projeto de Lei n.º 591/XII
+short_title: null
+summary: Libertar o país da austeridade permanente, em defesa do estado social, dos salários e das pensões (oitava alteração
+  à Lei n.º 91/2001, de 20 de agosto - Lei de Enquadramento Orçamental).
+jurisdiction: portugal
+territory: null
+document_type: projeto-de-lei-ar
+document_type_label: Projeto de Lei (Assembleia da República)
+issuing_authority:
+- Assembleia da República
+proposing_entity: Grupos Parlamentares
+official_number: 591/XII
+official_date: '2014-04-24'
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Legislatura: XII'
+- 'Sessão legislativa: 3'
+- Texto extraído do documento Word (.doc) que a AR publica.
+- 'Dados abertos: ficheiro IniciativasXII_json.txt (página «Iniciativas» dos dados abertos da AR)'
+language: por
+version:
+  kind: original
+  label: Texto da iniciativa publicado nos dados abertos da Assembleia da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:ar:iniciativa:38414
+source:
+  id: parlamento
+  name: Assembleia da República
+  official_url: http://app.parlamento.pt/webutils/docs/doc.doc?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4d5a5763765247396a6457316c626e527663306c7561574e7059585270646d45764f5459774d5455325a4755744e474932596930304e6a566b4c54677a4d7a41744f5467344f446731596d517a595752684c6d527659773d3d&fich=960156de-4b6b-465d-8330-988885bd3ada.doc&Inline=true
+  metadata_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  content_url: http://app.parlamento.pt/webutils/docs/doc.doc?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4d5a5763765247396a6457316c626e527663306c7561574e7059585270646d45764f5459774d5455325a4755744e474932596930304e6a566b4c54677a4d7a41744f5467344f446731596d517a595752684c6d527659773d3d&fich=960156de-4b6b-465d-8330-988885bd3ada.doc&Inline=true
+  consolidated_url: null
+  retrieved_at: '2026-12-01T13:31:36Z'
+  retrieval_method: Dados abertos da Assembleia da República (ficheiros JSON de Iniciativas e de Diplomas Aprovados por legislatura)
+    e o texto de cada iniciativa pela ligação que os dados indicam; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: a563e2576dde4485842d49fbe151220cf57ce5ac3a348ed2e3a04998c03dcafe
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal Assembleia da República
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect parlamento
+  generated_at: '2026-12-01T13:31:36Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Assembleia da República (www.parlamento.pt), dados abertos
+  reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+  notes: Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos,
+    devendo apenas ser mencionada a fonte (Assembleia da República)». O texto da iniciativa é o que a AR publica; a versão
+    oficial é a do Diário da Assembleia da República.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: null
+validation:
+  status: validated
+  checked_at: '2026-12-01T13:31:36Z'
+  warnings: []
+  errors: []
+---
+
+# Projeto de Lei n.º 591/XII
+
+Libertar o país da austeridade permanente, em defesa do estado social, dos salários e das pensões (oitava alteração à Lei n.º 91/2001, de 20 de agosto - Lei de Enquadramento Orçamental).
+
+## Autoria
+
+- Autor: Grupos Parlamentares
+- Grupos parlamentares: BE
+- Deputados: Pedro Filipe Soares (BE), Mariana Mortágua (BE), Cecília Honório (BE), Catarina Martins (BE), Luís Fazenda (BE), Helena Pinto (BE), João Semedo (BE), Mariana Aiveca (BE)
+
+## Tramitação
+
+- 2014-04-24 — Entrada
+- 2014-04-24 — Publicação
+  - Publicação: [DAR II série A n.º 102, 2014-04-24, p. 97-99](https://debates.parlamento.pt/catalogo/r3/dar/s2a/12/03/102/2014-04-24/97?pgs=97-99&org=PLC)
+- 2014-04-30 — Admissão
+- 2014-04-30 — Anúncio
+- 2014-05-02 — Audição promovida pelo PAR para a ALRAA
+- 2014-05-02 — Audição promovida pelo PAR para a ALRAM
+- 2014-05-02 — Audição promovida pelo PAR para o Governo da RAA
+- 2014-05-02 — Audição promovida pelo PAR para o Governo da RAM
+- 2014-05-02 — Discussão generalidade
+  - Publicação: [DAR I série n.º 80, 2014-05-03, p. 63-69](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/080/2014-05-03/63?pgs=63-69&org=PLC)
+  - Intervenção: Duarte Pacheco (PSD) — [DAR I série n.º 80, 2014-05-03, p. 64-64, 68-68](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/080/2014-05-03/64?pgs=64,68&org=PLC)
+  - Intervenção: Mariana Mortágua (BE) — [DAR I série n.º 80, 2014-05-03, p. 64-65](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/080/2014-05-03/64?pgs=64-65&org=PLC)
+  - Intervenção: Paulo Sá (PCP) — [DAR I série n.º 80, 2014-05-03, p. 65-66, 68-69](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/080/2014-05-03/65?pgs=65-66,68-69&org=PLC)
+  - Intervenção: Cecília Meireles (CDS-PP) — [DAR I série n.º 80, 2014-05-03, p. 66-67](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/080/2014-05-03/66?pgs=66-67&org=PLC)
+  - Intervenção: Eduardo Cabrita (PS) — [DAR I série n.º 80, 2014-05-03, p. 67-68](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/080/2014-05-03/67?pgs=67-68&org=PLC)
+- 2014-05-09 — Votação na generalidade
+  - Publicação: [DAR I série n.º 83, 2014-05-10, p. 38-38](https://debates.parlamento.pt/catalogo/r3/dar/01/12/03/083/2014-05-10/38?pgs=38&org=PLC)
+  - Votação: Rejeitado. A Favor: PCP, BE, PEV; Contra:PSD, PS, CDS-PP
+- 2014-05-19 — Parecer da ALRAM
+- 2014-05-22 — Parecer da ALRAA
+- 2014-05-23 — Parecer do Governo da RAA
+
+## Texto da iniciativa
+
+Grupo Parlamentar
+
+PROJETO DE LEI N.º 591/XII/3.ª
+
+LIBERTAR O PAÍS DA AUSTERIDADE PERMANENTE, EM DEFESA DO ESTADO SOCIAL, DOS SALÁRIOS E DAS PENSÕES
+OITAVA ALTERAÇÃO À LEI N.º 91/2001, DE 20 DE AGOSTO - LEI DE ENQUADRAMENTO ORÇAMENTAL
+
+Exposição de motivos
+
+A política de austeridade mostrou ser um enorme programa de empobrecimento do país. Estas escolhas, apesar de toda a demagogia do discurso de que os sacrifícios são necessários para debelar o défice e a dívida, tiveram como resultado um enorme crescimento da dívida pública, que agora atinge quase os 130% do PIB. A resposta europeia tem sido a de insistir neste caminho do desastre, do que é exemplo o Tratado Orçamental.
+A transposição para a ordem jurídica portuguesa de regras e procedimentos orçamentais europeus, nos moldes do Tratado sobre a Estabilidade, a Coordenação e a Governação na União Económica e Monetária, vulgo Tratado Orçamental, impõe ao povo português um quadro de austeridade permanente e debilita o Estado naquilo que deve ser a sua intervenção económica e social.
+A escolha de PSD, CDS e PS foi a de transpor para a Lei de Enquadramento Orçamental os preceitos previstos no Tratado Orçamental. Assim, esta é a imposição, por via da lei, de uma opção política e ideológica pela austeridade permanente sobre o país. 
+Este pacto orçamental, mais radical que os critérios de convergência nominais em vigor, condena Portugal à estagnação e à recessão. Um défice orçamental com um teto invariável de 0.5% do produto significa desastre económico, desemprego em massa, cortes sociais na proteção pública, nos serviços públicos, nos direitos sociais e constitucionais. Com sanções por incumprimento, multas e perseguição de uns Estados contra outros no Tribunal de Justiça da União Europeia, em detrimento das competências dos Parlamentos Nacionais.
+Face aos objetivos expostos pelo Tratado Orçamental, nomeadamente um défice orçamental com um teto invariável de 0.5% do produto e o da redução da dívida até 60% do PIB a um ritmo de um vigésimo por ano, estamos perante um ataque ao Estado Social, aos salários e às pensões. Aquilo que se imporá aos portugueses é a continuação e aprofundamento da austeridade que tem vindo a ser aplicada e que se tem refletido na quebra de rendimentos dos trabalhadores, no aumento da pobreza, do desemprego e da emigração, no aumento de impostos e no encerramento e degradação de serviços públicos. E tudo em nome do pagamento prioritário do abuso e da especulação sobre a dívida pública.
+Com as restrições em relação à despesa pública daí decorrentes, o Estado português deixa de ter capacidade e liberdade de intervenção para aplicação, por exemplo, de medidas contra cíclicas em situações de crise, dificultando-se o investimento público bem como a expansão do sistema de segurança social a todas as cidadãs e cidadãos que fiquem em situação de desemprego ou de fragilidade e desproteção social. 
+Fica ainda obrigado a comprometer-se com cortes permanentes e consecutivos colocando em causa o próprio Estado Social, seja a segurança social, a saúde ou a educação, por se impor uma redução continuada da despesa do Estado.
+Estas medidas de restrição impostas pela União Europeia com o seu Tratado Orçamental e transpostas para a Lei de Enquadramento Orçamental traduzem uma opção clara: aplicar a austeridade permanente sobre o povo, reduzindo salários e pensões e aumentando impostos para pagar aos especuladores e à especulação. É uma opção clara: sacrificar o Estado Social para pagar a especuladores.
+O equilíbrio, racionalidade e sustentabilidade das contas públicas é essencial. Foi nesse sentido, aliás, que o Bloco de Esquerda já propôs e conseguiu aprovar uma orçamentação de base zero. No entanto, a transposição do Tratado sobre a Estabilidade, a Coordenação e a Governação na União Económica e Monetária, enquanto ferramenta de austeridade permanente, nada tem a ver com racionalidade ou sustentabilidade das contas públicas, como se vê pela forma como a austeridade dos últimos anos foi acompanhada de um disparar da dívida pública.
+Face ao exposto, é fundamental garantir que o futuro do país não fica refém de um plano austeritário que continuará a baixar rendimentos, a aumentar impostos e a degradar o Estado Social. É nesse sentido que se propõe a revogação dos artigos 10.º-G, 12.º-C, 12.º-I, 72.º-B, 72.º-C e 72.º-D da Lei n.º 91/2001, de 20 de agosto, alterada pela Lei Orgânica n.º 2/2002, de 28 de agosto, e pelas Leis n.ºs 23/2003, de 2 de julho, 48/2004, de 24 de agosto, 48/2010, de 19 de outubro, 22/2011, de 20 de maio, 52/2011, de 13 de outubro e 37/2013 de 14 de junho.
+Assim, nos termos constitucionais e regimentais aplicáveis, as Deputadas e os Deputados do Bloco de Esquerda, apresentam o seguinte Projeto de Lei:
+
+Artigo 1.º
+Objeto
+O presente diploma altera a Lei de Enquadramento Orçamental, aprovada pela Lei n.º 91/2001, de 20 de agosto, e alterada pela Lei Orgânica n.º 2/2002, de 28 de agosto, e pelas Leis n.ºs 23/2003, de 2 de julho, 48/2004, de 24 de agosto, 48/2010, de 19 de outubro, 22/2011, de 20 de maio, 52/2011, de 13 de outubro e 37/2013 de 14 de junho.
+
+Artigo 2.º
+Alteração à Lei de Enquadramento Orçamental
+O artigo 12.º-D da Lei de Enquadramento Orçamental, aprovada pela Lei n.º 91/2001, de 20 de agosto, com as alterações posteriores, passa a ter a seguinte redação:
+
+“Artigo 12.º-D
+Quadro plurianual de programação orçamental
+1 - O Governo apresenta à Assembleia da República, de harmonia com as Grandes Opções do Plano, uma proposta de lei com o quadro plurianual de programação orçamental.
+2 - […].
+3 - […].
+4 - […].
+5 - […].
+6 - […].
+7 - […].
+8 - […].
+9 - […].
+10 - […].
+11- […].”
+
+Artigo 3.º
+Norma Revogatória
+São revogados os artigos 10.º-G, 12.º-C, 12.º-I, 72.º-B, 72.º-C e 72.º-D da Lei n.º 91/2001, de 20 de agosto, alterada pela Lei Orgânica n.º 2/2002, de 28 de agosto, e pelas Leis n.ºs 23/2003, de 2 de julho, 48/2004, de 24 de agosto, 48/2010, de 19 de outubro, 22/2011, de 20 de maio, 52/2011, de 13 de outubro e 37/2013 de 14 de junho.
+
+Artigo 4.º
+Entrada em vigor
+A presente lei entra em vigor no dia seguinte à sua publicação.
+
+Assembleia da República, 24 de abril de 2014.
+As Deputadas e os Deputados do Bloco de Esquerda,
+
+        Assembleia da República - Palácio de S. Bento - 1249-068 Lisboa - Telefone: 21 391 7592 - Fax: 21 391 7459
+Email: bloco.esquerda@be.parlamento.pt - http://www.beparlamento.net/
+
+        Assembleia da República - Palácio de S. Bento - 1249-068 Lisboa - Telefone: 21 391 7592 - Fax: 21 391 7459
+Email: bloco.esquerda@be.parlamento.pt - http://www.beparlamento.net/

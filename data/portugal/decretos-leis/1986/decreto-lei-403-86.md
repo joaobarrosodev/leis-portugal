@@ -441,7 +441,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/403/1986/p/cons/20240403/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34444675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34444675
-  retrieved_at: '2026-10-22T11:42:31Z'
+  retrieved_at: '2026-12-01T11:58:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -452,7 +452,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:31Z'
+  generated_at: '2026-12-01T11:58:03Z'
   notes: 39 versão(ões); histórico completo em decreto-lei-403-86.versoes.json.
 reuse:
   status: permitted
@@ -738,6 +738,10 @@ relationships:
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2024-858631717
   date: '2024-04-03'
 - type: cites
+  target: celex:31985R2137
+  label: null
+  source: null
+- type: cites
   target: celex:32001R2157
   label: null
   source: null
@@ -750,7 +754,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:31Z'
+  checked_at: '2026-12-01T11:58:03Z'
   warnings: []
   errors: []
 ---
@@ -785,7 +789,7 @@ Na sua disciplina se incorporam as cooperativas, cujo registo, formalmente auton
 
 Já estavam sujeitas ao mesmo registo as empresas públicas (pelo Decreto-Lei n.º 77/79, de 7 de Abril), assim como os agrupamentos complementares de empresas (na sequência da base IV da Lei n.º 4/73, de 4 de Junho, e do artigo 4.º do Decreto-Lei n.º 430/73, de 25 de Agosto).
 
-Pela primeira vez são abrangidos pelo registo comercial os agrupamentos europeus de interesse económico [criados pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1985&id=385R2137" title="Link para Regulamento da Comunidade Europeia">2137/85</a> do Conselho, de 25 de Julho de 1985] e ainda os estabelecimentos individuais de responsabilidade limitada, nova forma de exercício de actividade pelos comerciantes individuais (criada pelo Decreto-Lei n.º 248/86, de 25 de Agosto).
+Pela primeira vez são abrangidos pelo registo comercial os agrupamentos europeus de interesse económico [criados pelo Regulamento (CEE) n.º 2137/85 do Conselho, de 25 de Julho de 1985] e ainda os estabelecimentos individuais de responsabilidade limitada, nova forma de exercício de actividade pelos comerciantes individuais (criada pelo Decreto-Lei n.º 248/86, de 25 de Agosto).
 
 Todas estas entidades, apesar das especificidades da sua natureza e do seu regime substantivo, ficam submetidas ao mesmo regime registral, variando apenas o número e a espécie de actos a publicitar.
 

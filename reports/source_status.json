@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-06",
   "sources": [
     {
       "id": "eurlex-cellar",
@@ -9,7 +9,7 @@
       "last_verified_at": "2026-10-26",
       "verified_scope": "Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos.",
       "reuse_status": "permitted_with_conditions",
-      "documents_in_repository": 55312
+      "documents_in_repository": 55328
     },
     {
       "id": "dre",
@@ -19,16 +19,26 @@
       "last_verified_at": "2026-10-26",
       "verified_scope": "1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data).",
       "reuse_status": "permitted",
-      "documents_in_repository": 406009
+      "documents_in_repository": 406099
     },
     {
       "id": "parlamento",
       "name": "Assembleia da República",
       "jurisdiction": "portugal",
-      "operational_status": "planned",
-      "last_verified_at": null,
-      "verified_scope": null,
-      "reuse_status": "unresolved",
+      "operational_status": "operational",
+      "last_verified_at": "2026-12-01",
+      "verified_scope": "Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md.",
+      "reuse_status": "permitted_with_conditions",
+      "documents_in_repository": 0
+    },
+    {
+      "id": "anacom",
+      "name": "Autoridade Nacional de Comunicações (ANACOM)",
+      "jurisdiction": "portugal",
+      "operational_status": "investigated_not_operational",
+      "last_verified_at": "2026-12-01",
+      "verified_scope": "Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md.",
+      "reuse_status": "restricted",
       "documents_in_repository": 0
     },
     {

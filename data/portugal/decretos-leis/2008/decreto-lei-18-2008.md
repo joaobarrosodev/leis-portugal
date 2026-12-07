@@ -377,7 +377,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/18/2008/p/cons/20251023/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475
-  retrieved_at: '2026-11-20T13:52:17Z'
+  retrieved_at: '2026-12-01T11:55:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-11T00:00:00Z'
@@ -388,7 +388,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:52:17Z'
+  generated_at: '2026-12-01T11:55:26Z'
   notes: 19 versão(ões); histórico completo em decreto-lei-18-2008.versoes.json.
 reuse:
   status: permitted
@@ -696,6 +696,14 @@ relationships:
   target: celex:32019R1829
   label: null
   source: null
+- type: transposes
+  target: celex:32005L0051
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0075
+  label: null
+  source: null
 article_structure:
   article_count: 588
   section_count: 129
@@ -705,7 +713,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:52:17Z'
+  checked_at: '2026-12-01T11:55:26Z'
   warnings: []
   errors: []
 ---
@@ -716,7 +724,7 @@ validation:
 
 Trata-se do primeiro diploma com um tal duplo objecto no ordenamento jurídico português, assumindo-se, por isso, como um importante marco histórico na evolução do direito administrativo nacional e, em especial, no domínio da actividade contratual da Administração. Para além do objectivo de alinhamento com as mais recentes directivas comunitárias, a cuja transposição aqui se procede, o CCP procede ainda a uma nova sistematização e a uma uniformização de regimes substantivos dos contratos administrativos atomizados até agora.
 
-Em primeiro lugar, o CCP procede à transposição das Directivas n.os <a href="eurlex.asp?ano=2004&id=304L0017" title="Link para Directiva da Comunidade Europeia">2004/17/CE</a> e <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, ambas do Parlamento Europeu e do Conselho, de 31 de Março, alteradas pela Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0051" title="Link para Directiva da Comunidade Europeia">2005/51/CE</a>, da Comissão, de 7 de Setembro, e rectificadas pela Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0075" title="Link para Directiva da Comunidade Europeia">2005/75/CE</a>, do Parlamento Europeu e da Comissão, de 16 de Novembro. A propósito do cumprimento desta obrigação comunitária, o CCP cria um conjunto homogéneo de normas relativas aos procedimentos pré-contratuais públicos, pelo que o seu conteúdo vai além da mera reprodução das regras constantes das referidas directivas. Na verdade, o CCP envolve não só a transposição e concretização dessas regras, na medida em que o legislador comunitário reservou para o legislador nacional, em vários domínios, uma margem de livre decisão (que importa exercer, nuns casos, em sintonia com a melhor tradição portuguesa e, noutros casos, rompendo com práticas do passado que se não justificavam ou careciam de ajustamentos), mas também a regulação de todos os procedimentos que não se encontram abrangidos pelos âmbitos objectivo e subjectivo das directivas, mas que não deixam, por isso, de revestir a natureza de procedimentos pré-contratuais públicos - pelo que devem beneficiar de um tratamento legislativo integrado.
+Em primeiro lugar, o CCP procede à transposição das Directivas n.os 2004/17/CE e 2004/18/CE, ambas do Parlamento Europeu e do Conselho, de 31 de Março, alteradas pela Directiva n.º 2005/51/CE, da Comissão, de 7 de Setembro, e rectificadas pela Directiva n.º 2005/75/CE, do Parlamento Europeu e da Comissão, de 16 de Novembro. A propósito do cumprimento desta obrigação comunitária, o CCP cria um conjunto homogéneo de normas relativas aos procedimentos pré-contratuais públicos, pelo que o seu conteúdo vai além da mera reprodução das regras constantes das referidas directivas. Na verdade, o CCP envolve não só a transposição e concretização dessas regras, na medida em que o legislador comunitário reservou para o legislador nacional, em vários domínios, uma margem de livre decisão (que importa exercer, nuns casos, em sintonia com a melhor tradição portuguesa e, noutros casos, rompendo com práticas do passado que se não justificavam ou careciam de ajustamentos), mas também a regulação de todos os procedimentos que não se encontram abrangidos pelos âmbitos objectivo e subjectivo das directivas, mas que não deixam, por isso, de revestir a natureza de procedimentos pré-contratuais públicos - pelo que devem beneficiar de um tratamento legislativo integrado.
 
 Em segundo lugar, o CCP desenha também uma linha de continuidade relativamente aos principais regimes jurídicos actualmente em vigor (em especial, os Decretos-Leis n.os 59/99, de 2 de Março, 197/99, de 8 de Junho, e 223/2001, de 9 de Agosto, que têm constituído a matriz da contratação pública portuguesa nos últimos anos), de forma a garantir segurança e estabilidade jurídica aos operadores económicos. Simultaneamente, o CCP representa um esforço de modernização, visível, aliás, a três níveis fundamentais: (i) no plano da investigação e desenvolvimento, o CCP prescreve que relativamente a contratos de valor igual ou superior a (euro) 25 000 000 o adjudicatário é obrigado a elaborar um ou vários projectos de investigação e desenvolvimento directamente relacionados com as prestações que constituem o objecto desse contrato, a concretizar em território nacional, pelo próprio ou por terceiros, de valor correspondente, em regra, a pelo menos 1  % do preço contratual; (ii) no plano da permeabilidade à evolução tecnológica e às possibilidades oferecidas pelas vias electrónicas, o CCP adequa o regime da contratação pública às exigências da actualidade, maxime às impostas pelo e-procurement e pelas novas exigências decorrentes da Estratégia Nacional de Compras Públicas Ecológicas; (iii) no plano da própria evolução jurídica e sua articulação com áreas conexas, o CCP procura, entre outras coisas, ajustar o regime da contratação e da execução dos contratos por ele abrangidos às técnicas de financiamento hoje em dia correntes, sobretudo no domínio dos contratos de concessão, avultando, naturalmente, as de project finance, acquisition finance e asset finance.
 
@@ -818,15 +826,15 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - É aprovado o Código dos Contratos Públicos, que se publica em anexo ao presente decreto-lei e que dele faz parte integrante.
 
-2 - O Código dos Contratos Públicos procede à transposição das Directivas n.os <a href="eurlex.asp?ano=2004&id=304L0017" title="Link para Directiva da Comunidade Europeia">2004/17/CE</a> e <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, ambas do Parlamento Europeu e do Conselho, de 31 de Março, bem como da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0051" title="Link para Directiva da Comunidade Europeia">2005/51/CE</a>, da Comissão, de 7 de Setembro, e ainda da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0075" title="Link para Directiva da Comunidade Europeia">2005/75/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Novembro.
+2 - O Código dos Contratos Públicos procede à transposição das Directivas n.os 2004/17/CE e 2004/18/CE, ambas do Parlamento Europeu e do Conselho, de 31 de Março, bem como da Directiva n.º 2005/51/CE, da Comissão, de 7 de Setembro, e ainda da Directiva n.º 2005/75/CE, do Parlamento Europeu e do Conselho, de 16 de Novembro.
 
 ###### Artigo 2.º — Publicitação da actualização dos limiares comunitários
 
 O Governo, por portaria dos ministros responsáveis pelas áreas das finanças e das obras públicas, publicita os valores actualizados a que se referem:
 
-a) As alíneas a) e b) do artigo 16.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0017" title="Link para Directiva da Comunidade Europeia">2004/17/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março;
+a) As alíneas a) e b) do artigo 16.º da Directiva n.º 2004/17/CE, do Parlamento Europeu e do Conselho, de 31 de Março;
 
-b) As alíneas a), b) e c) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março.
+b) As alíneas a), b) e c) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março.
 
 ###### Artigo 3.º — Anúncios
 
@@ -1360,11 +1368,7 @@ c) Contratos cujo objecto principal consista na atribuição, por qualquer das e
 
 d) Contratos de sociedade cujo capital social se destine a ser exclusivamente detido pelas entidades adjudicantes referidas no n.º 1 do artigo 2.º;
 
-e) Contratos de aquisição de serviços financeiros relativos à emissão, compra, venda ou transferência de valores mobiliários ou outros instrumentos financeiros na aceção da
-
-Diretiva 2014/65/UE
-
-, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetivos serviços auxiliares, bem como os contratos a celebrar em execução das políticas monetária, cambial ou de gestão de reservas e os de aquisição de serviços de caráter financeiro prestados pelo Banco de Portugal e operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
+e) Contratos de aquisição de serviços financeiros relativos à emissão, compra, venda ou transferência de valores mobiliários ou outros instrumentos financeiros na aceção da [Diretiva 2014/65/UE](https://data.europa.eu/eli/dir/2014/65/oj?locale=pt), do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetivos serviços auxiliares, bem como os contratos a celebrar em execução das políticas monetária, cambial ou de gestão de reservas e os de aquisição de serviços de caráter financeiro prestados pelo Banco de Portugal e operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
 
 f) Contratos de aquisição de serviços financeiros de emissão e gestão de dívida pública e de gestão da tesouraria do Estado;
 
@@ -1380,17 +1384,9 @@ i) Os resultados destinam-se exclusivamente à entidade adjudicante, para utiliz
 
 ii) O serviço prestado é integralmente remunerado pela entidade adjudicante;
 
-k) Contratos cujo objetivo principal seja permitir às entidades adjudicantes a disponibilização ou exploração de redes públicas de comunicações ou a prestação ao público de um ou mais serviços de comunicações eletrónicas, na aceção da
+k) Contratos cujo objetivo principal seja permitir às entidades adjudicantes a disponibilização ou exploração de redes públicas de comunicações ou a prestação ao público de um ou mais serviços de comunicações eletrónicas, na aceção da [Diretiva 2018/1972/UE](https://data.europa.eu/eli/dir/2018/1972/oj?locale=pt), do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018;
 
-Diretiva 2018/1972/UE
-
-, do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018;
-
-l) Contratos celebrados indispensáveis à administração, gestão, conservação ou valorização de bens apreendidos ou recuperados, no âmbito de processos nacionais ou de cooperação judiciária internacional, nos termos da
-
-Lei n.º 45/2011
-
-, de 24 de junho.
+l) Contratos celebrados indispensáveis à administração, gestão, conservação ou valorização de bens apreendidos ou recuperados, no âmbito de processos nacionais ou de cooperação judiciária internacional, nos termos da [Lei n.º 45/2011](https://diariodarepublica.pt/dr/detalhe/lei/45-2011-670367), de 24 de junho.
 
 5 - [Revogado.]
 
@@ -1400,11 +1396,7 @@ Lei n.º 45/2011
 
 8 - A parte ii não é aplicável aos contratos celebrados pelas entidades referidas no n.º 2 do artigo 2.º, e pelo Banco de Portugal, que não abranjam prestações típicas da empreitada de obras públicas, concessão de obras públicas, concessão de serviços, locação e aquisição de bens móveis ou aquisição de serviços.
 
-9 - A parte ii não é aplicável aos contratos celebrados pelo Banco Português de Fomento, S. A., quando o respetivo valor seja inferior aos limiares europeus previstos na
-
-Diretiva 2014/24/UE
-
-, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
+9 - A parte ii não é aplicável aos contratos celebrados pelo Banco Português de Fomento, S. A., quando o respetivo valor seja inferior aos limiares europeus previstos na [Diretiva 2014/24/UE](https://data.europa.eu/eli/dir/2014/24/oj?locale=pt), do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -2236,11 +2228,7 @@ A entidade adjudicante pode adotar a parceria para a inovação quando pretenda 
 
 ###### Artigo 34.º — Anúncio de pré-informação
 
-1 - As entidades adjudicantes referidas no artigo 2.º podem enviar para publicação no Jornal Oficial da União Europeia um anúncio de pré-informação, nos termos do n.º 1 do artigo 48.º da
-
-Diretiva 2014/24/UE
-
-, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, no qual indicam:
+1 - As entidades adjudicantes referidas no artigo 2.º podem enviar para publicação no Jornal Oficial da União Europeia um anúncio de pré-informação, nos termos do n.º 1 do artigo 48.º da [Diretiva 2014/24/UE](https://data.europa.eu/eli/dir/2014/24/oj?locale=pt), do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, no qual indicam:
 
 a) No caso de contratos de locação ou de aquisição de bens móveis ou de contratos de aquisição de serviços, o preço contratual estimado de todos os contratos a celebrar durante os 12 meses seguintes e cujo preço seja igual ou superior ao limiar aplicável nos termos do artigo 474.º;
 
@@ -2838,11 +2826,7 @@ ii) Contratos de empreitada e de concessão de obras públicas e de concessão d
 
 c) Entidades com sede e atividade efetiva no território da entidade intermunicipal em que se localize a entidade adjudicante, em procedimentos promovidos por entidades intermunicipais, associações de autarquias locais, autarquias locais ou empresas locais para a formação de contratos de locação ou aquisição de bens ou móveis ou aquisição de serviços de uso corrente, de valor inferior ao limiar referido na alínea c) do n.º 3 do artigo 474.º, e desde que os mesmos não revelem interesse transfronteiriço certo;
 
-d) Startups reconhecidas nos termos do artigo 2.º da
-
-Lei n.º 21/2023
-
-, de 25 de maio, em procedimentos para a formação de contratos de locação ou aquisição de bens móveis ou de aquisição de serviços de valor estimado inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º, consoante o caso, e desde que os mesmos não revelem interesse transfronteiriço certo.
+d) Startups reconhecidas nos termos do artigo 2.º da [Lei n.º 21/2023](https://diariodarepublica.pt/dr/detalhe/lei/21-2023-213498830), de 25 de maio, em procedimentos para a formação de contratos de locação ou aquisição de bens móveis ou de aquisição de serviços de valor estimado inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º, consoante o caso, e desde que os mesmos não revelem interesse transfronteiriço certo.
 
 2 - Quando a participação no procedimento se encontrar reservada nos termos do número anterior, o anúncio deve fazer referência ao presente artigo.
 
@@ -2896,15 +2880,7 @@ l) Tenham acusado deficiências significativas ou persistentes na execução de,
 
 m) Existam fortes indícios da prática de atos, da participação em acordos ou da troca de informações suscetíveis de falsear as regras de concorrência em procedimentos anteriores.
 
-2 - Para efeitos do disposto nas alíneas d) e e) do n.º 1, considera-se que têm a situação contributiva ou tributária regularizada os candidatos ou concorrentes que, tendo dívidas relativas a contribuições para a segurança social ou relativas a impostos, se encontrem em alguma das situações previstas no n.º 2 do artigo 208.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela
-
-Lei n.º 110/2009
-
-, de 16 de setembro, ou nas alíneas b) a d) do n.º 1 do artigo 177.º-A do Código de Procedimento e de Processo Tributário, aprovado pelo
-
-Decreto-Lei n.º 433/99
-
-, de 26 de outubro, consoante o caso.
+2 - Para efeitos do disposto nas alíneas d) e e) do n.º 1, considera-se que têm a situação contributiva ou tributária regularizada os candidatos ou concorrentes que, tendo dívidas relativas a contribuições para a segurança social ou relativas a impostos, se encontrem em alguma das situações previstas no n.º 2 do artigo 208.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela [Lei n.º 110/2009](https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249), de 16 de setembro, ou nas alíneas b) a d) do n.º 1 do artigo 177.º-A do Código de Procedimento e de Processo Tributário, aprovado pelo [Decreto-Lei n.º 433/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1999-692261), de 26 de outubro, consoante o caso.
 
 3 - As entidades adjudicantes podem autorizar a participação nos procedimentos de formação de contratos públicos de operadores económicos que não tenham a situação tributária ou contributiva regularizada, desde que se verifiquem, de forma cumulativa, as seguintes condições:
 
@@ -3546,11 +3522,7 @@ b) Ao referido na alínea b) do n.º 4 do artigo 474.º, no caso de se tratar de
 
 1 - Quando a decisão de adjudicação tenha sido tomada na sequência de um procedimento de formação do contrato sem publicação de anúncio no Jornal Oficial da União Europeia, a entidade adjudicante pode nele publicar um anúncio voluntário de transparência divulgando a sua intenção de celebrar o contrato.
 
-2 - Quando a entidade adjudicante pretenda divulgar a sua intenção de celebrar um contrato no Jornal Oficial da União Europeia, nos termos do número anterior, deve fazê-lo através de um anúncio conforme modelo constante do formulário-tipo «Pré-anúncio de adjudicação direta» do
-
-Regulamento de Execução (UE) 2019/1780
-
-da Comissão, de 23 de setembro de 2019, que estabelece os formulários-tipo para publicação de anúncios no âmbito dos processos de adjudicação de contratos públicos.
+2 - Quando a entidade adjudicante pretenda divulgar a sua intenção de celebrar um contrato no Jornal Oficial da União Europeia, nos termos do número anterior, deve fazê-lo através de um anúncio conforme modelo constante do formulário-tipo «Pré-anúncio de adjudicação direta» do [Regulamento de Execução (UE) 2019/1780](https://data.europa.eu/eli/reg/2019/1780/oj?locale=pt) da Comissão, de 23 de setembro de 2019, que estabelece os formulários-tipo para publicação de anúncios no âmbito dos processos de adjudicação de contratos públicos.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -4534,23 +4506,11 @@ f) O prazo de execução.
 
 ###### Artigo 131.º — Anúncio no Jornal Oficial da União Europeia
 
-1 - Quando a entidade adjudicante tenha de publicitar o concurso público no Jornal Oficial da União Europeia deve fazê-lo através de um anúncio contendo as menções previstas na parte C do anexo v da
+1 - Quando a entidade adjudicante tenha de publicitar o concurso público no Jornal Oficial da União Europeia deve fazê-lo através de um anúncio contendo as menções previstas na parte C do anexo v da [Diretiva 2014/24/UE](https://data.europa.eu/eli/dir/2014/24/oj?locale=pt), do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 
-Diretiva 2014/24/UE
+2 - No caso de se tratar de um contrato de concessão de obras públicas ou de serviços, o anúncio a que se refere o número anterior deve conter a informação constante do anexo v da [Diretiva 2014/23/UE](https://data.europa.eu/eli/dir/2014/23/oj?locale=pt), do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 
-, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
-
-2 - No caso de se tratar de um contrato de concessão de obras públicas ou de serviços, o anúncio a que se refere o número anterior deve conter a informação constante do anexo v da
-
-Diretiva 2014/23/UE
-
-, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
-
-3 - Quando o contrato a celebrar diga respeito a uma ou a várias das atividades exercidas nos setores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o anúncio a publicar no Jornal Oficial da União Europeia deve conter a informação constante do anexo xi da
-
-Diretiva 2014/25/UE
-
-, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
+3 - Quando o contrato a celebrar diga respeito a uma ou a várias das atividades exercidas nos setores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o anúncio a publicar no Jornal Oficial da União Europeia deve conter a informação constante do anexo xi da [Diretiva 2014/25/UE](https://data.europa.eu/eli/dir/2014/25/oj?locale=pt), do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 
 4 - [Revogado.]
 
@@ -5940,11 +5900,7 @@ a) A entidade adjudicante manifeste expressamente que, posteriormente, não pret
 
 b) A despesa autorizada para pagamento de prémios no âmbito do concurso de conceção seja inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º
 
-3 - Quando o anúncio do concurso de conceção tenha sido publicado no Jornal Oficial da União Europeia, a entidade adjudicante deve enviar ao Serviço das Publicações da União Europeia, no prazo de 30 dias após a decisão de seleção, um anúncio conforme formulário-tipo «Resultado» constante do
-
-Regulamento de Execução (UE) 2019/1780
-
-da Comissão, de 23 de setembro de 2019.
+3 - Quando o anúncio do concurso de conceção tenha sido publicado no Jornal Oficial da União Europeia, a entidade adjudicante deve enviar ao Serviço das Publicações da União Europeia, no prazo de 30 dias após a decisão de seleção, um anúncio conforme formulário-tipo «Resultado» constante do [Regulamento de Execução (UE) 2019/1780](https://data.europa.eu/eli/reg/2019/1780/oj?locale=pt) da Comissão, de 23 de setembro de 2019.
 
 4 - O concurso de conceção simplificado é publicitado da forma mais adequada à sua plena difusão e, no mínimo, no sítio na Internet da entidade adjudicante.
 
@@ -6118,21 +6074,21 @@ As entidades adjudicantes podem agrupar-se com vista à adopção de um concurso
 
 ###### Artigo 225.º — Anúncio no Jornal Oficial da União Europeia
 
-1 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio do concurso de concepção, conforme modelo constante do anexo xii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1564" title="Link para Regulamento da Comunidade Europeia">1564/2005</a>, da Comissão, de 7 de Setembro.
+1 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio do concurso de concepção, conforme modelo constante do anexo xii do Regulamento (CE) n.º 1564/2005, da Comissão, de 7 de Setembro.
 
 2 - Não é obrigatória a publicação de anúncio no Jornal Oficial da União Europeia quando a entidade adjudicante não manifeste expressamente a intenção de, posteriormente, celebrar um contrato, por ajuste directo adoptado ao abrigo do disposto na alínea g) do n.º 1 do artigo 27.º, de aquisição do plano, do projecto ou da criação conceptual que consista na concretização ou no desenvolvimento do ou dos trabalhos de concepção seleccionados, e o montante da despesa autorizada para o pagamento dos prémios no âmbito do concurso de concepção seja inferior:
 
-a) Ao referido na alínea b) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, no caso de a entidade adjudicante ser uma das referidas nas alíneas b) a g) do n.º 1 e no n.º 2 do artigo 2.º;
+a) Ao referido na alínea b) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, no caso de a entidade adjudicante ser uma das referidas nas alíneas b) a g) do n.º 1 e no n.º 2 do artigo 2.º;
 
-b) Ao referido na alínea a) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, no caso de a entidade adjudicante ser o Estado, excepto se se tratar de concursos de concepção que se refiram a serviços:
+b) Ao referido na alínea a) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, no caso de a entidade adjudicante ser o Estado, excepto se se tratar de concursos de concepção que se refiram a serviços:
 
 i) De investigação e desenvolvimento;
 
 ii) De transmissão de programas televisivos e de emissões de rádio, serviços de interconexão e serviços integrados de telecomunicações;
 
-iii) Mencionados no anexo ii-B da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março;
+iii) Mencionados no anexo ii-B da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março;
 
-c) Ao referido na alínea a) do artigo 16.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0017" title="Link para Directiva da Comunidade Europeia">2004/17/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, no caso de a entidade adjudicante ser uma das referidas no n.º 1 do artigo 7.º, quando o concurso de concepção se referir a trabalhos de concepção que digam directa e principalmente respeito a uma ou a várias das actividades por ela exercidas nos sectores da água, da energia, dos transportes e dos serviços postais.
+c) Ao referido na alínea a) do artigo 16.º da Directiva n.º 2004/17/CE, do Parlamento Europeu e do Conselho, de 31 de Março, no caso de a entidade adjudicante ser uma das referidas no n.º 1 do artigo 7.º, quando o concurso de concepção se referir a trabalhos de concepção que digam directa e principalmente respeito a uma ou a várias das actividades por ela exercidas nos sectores da água, da energia, dos transportes e dos serviços postais.
 
 3 - Nos casos previstos nas subalíneas i) a iii) da alínea b) do número anterior, é aplicável o disposto na alínea a) do mesmo número.
 
@@ -6312,7 +6268,7 @@ iii) Que não observem a descrição a que se refere a alínea b) do n.º 1 do a
 
 ###### Artigo 235.º — Anúncio da decisão de selecção
 
-Quando o anúncio do concurso de concepção tenha sido publicado no Jornal Oficial da União Europeia, a entidade adjudicante deve enviar ao Serviço de Publicações Oficiais das Comunidades Europeias, no prazo de 30 dias após a decisão de selecção, um anúncio conforme modelo constante do anexo xiii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1564" title="Link para Regulamento da Comunidade Europeia">1564/2005</a>, da Comissão, de 7 de Setembro.
+Quando o anúncio do concurso de concepção tenha sido publicado no Jornal Oficial da União Europeia, a entidade adjudicante deve enviar ao Serviço de Publicações Oficiais das Comunidades Europeias, no prazo de 30 dias após a decisão de selecção, um anúncio conforme modelo constante do anexo xiii do Regulamento (CE) n.º 1564/2005, da Comissão, de 7 de Setembro.
 
 > Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
@@ -6454,7 +6410,7 @@ A entidade adjudicante pode, durante a vigência do sistema de aquisição dinâ
 
 a) De um anúncio simplificado no Diário da República, conforme modelo aprovado por portaria dos ministros responsáveis pela edição do Diário da República e pelas áreas das finanças e das obras públicas; e
 
-b) De um anúncio simplificado no Jornal Oficial da União Europeia, conforme modelo constante do anexo ix do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1564" title="Link para Regulamento da Comunidade Europeia">1564/2005</a>, da Comissão, de 7 de Setembro, quando o anúncio com indicação expressa da instituição de um sistema de aquisição dinâmico tenha sido publicado no Jornal Oficial da União Europeia.
+b) De um anúncio simplificado no Jornal Oficial da União Europeia, conforme modelo constante do anexo ix do Regulamento (CE) n.º 1564/2005, da Comissão, de 7 de Setembro, quando o anúncio com indicação expressa da instituição de um sistema de aquisição dinâmico tenha sido publicado no Jornal Oficial da União Europeia.
 
 2 - À publicação dos anúncios previstos no número anterior é aplicável, com as necessárias adaptações, o disposto nos artigos 130.º ou 131.º
 
@@ -6498,11 +6454,7 @@ Findo o prazo para a apresentação das versões definitivas das propostas, ao p
 
 3 - O anúncio referido no número anterior ou um resumo dos seus elementos mais importantes pode ser posteriormente divulgado por qualquer outro meio considerado conveniente, nomeadamente através da sua publicação em plataforma electrónica utilizada pela entidade adjudicante.
 
-4 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio do sistema de qualificação, formulário-tipo «Concurso» constante do
-
-Regulamento de Execução (UE) 2019/1780
-
-da Comissão, de 23 de setembro de 2019.
+4 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio do sistema de qualificação, formulário-tipo «Concurso» constante do [Regulamento de Execução (UE) 2019/1780](https://data.europa.eu/eli/reg/2019/1780/oj?locale=pt) da Comissão, de 23 de setembro de 2019.
 
 5 - Quando o sistema de qualificação tiver uma duração superior a três anos, os anúncios previstos nos n.ºs 2 e 4 devem ser republicados anualmente.
 
@@ -6576,11 +6528,7 @@ Os contratos públicos de valor igual ou superior ao limiar previsto na alínea 
 
 1- As entidades adjudicantes que pretendam celebrar um contrato público para aquisição de serviços mencionados no artigo anterior devem publicitar a sua intenção no Jornal Oficial da União Europeia e no Diário da República por uma das seguintes formas, quando o respetivo valor seja igual ou superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º:
 
-a) Através da publicação de um anúncio de concurso do qual constem as informações referidas no formulário-tipo «Concurso» do
-
-Regulamento de Execução (UE) 2019/1780
-
-da Comissão de 23 de setembro de 2019; ou
+a) Através da publicação de um anúncio de concurso do qual constem as informações referidas no formulário-tipo «Concurso» do [Regulamento de Execução (UE) 2019/1780](https://data.europa.eu/eli/reg/2019/1780/oj?locale=pt) da Comissão de 23 de setembro de 2019; ou
 
 b) Através de um anúncio de pré-informação do qual constem:
 
@@ -6590,11 +6538,7 @@ ii) Os tipos de serviços que são objeto dos contratos a celebrar;
 
 iii) A indicação de que os procedimentos são adjudicados sem nova publicitação, convidando-se os operadores económicos interessados a manifestar-se por escrito.
 
-2 - A adjudicação deve ser publicitada por meio de anúncio do qual constem as informações referidas no formulário-tipo «Resultado» do
-
-Regulamento de Execução (UE) 2019/1780
-
-da Comissão de 23 de setembro de 2019, em conformidade com o modelo aprovado por portaria dos membros do Governo responsáveis pela edição do Diário da República e pelas áreas das finanças e das obras públicas.
+2 - A adjudicação deve ser publicitada por meio de anúncio do qual constem as informações referidas no formulário-tipo «Resultado» do [Regulamento de Execução (UE) 2019/1780](https://data.europa.eu/eli/reg/2019/1780/oj?locale=pt) da Comissão de 23 de setembro de 2019, em conformidade com o modelo aprovado por portaria dos membros do Governo responsáveis pela edição do Diário da República e pelas áreas das finanças e das obras públicas.
 
 3 - Em alternativa ao disposto no número anterior, as adjudicações podem ser agrupadas e publicitadas através da publicação de um anúncio por trimestre.
 
@@ -9802,19 +9746,7 @@ d) O prazo que termine em sábado, domingo, feriado ou em dia em que o serviço 
 
 ###### Artigo 472.º — Obrigações perante a Comissão Europeia
 
-1 - Para efeitos do cumprimento das obrigações previstas no artigo 45.º da
-
-Diretiva 2014/23/UE
-
-, nos artigos 83.º e 85.º da
-
-Diretiva 2014/24/UE
-
-e nos artigos 99.º e 101.º da
-
-Diretiva 2014/25/UE
-
-, todas do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, compete ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., elaborar e remeter à Comissão Europeia, de três em três anos, um relatório relativo aos contratos de aquisição e locação de bens e de aquisição de serviços, um relatório estatístico relativo aos contratos de empreitada de obras públicas e um relatório estatístico relativo aos contratos de concessão de obras públicas e serviços, os quais devem conter dados de monitorização adequados, incluindo, se for o caso, informações sobre as situações de dúvidas mais frequentes ou de aplicação incorreta das regras de contratação pública, sobre o nível de participação das pequenas e médias empresas e a prevenção, deteção e notificação dos casos de fraude, corrupção, conflitos de interesses e outras irregularidades graves no domínio da contratação pública.
+1 - Para efeitos do cumprimento das obrigações previstas no artigo 45.º da [Diretiva 2014/23/UE](https://data.europa.eu/eli/dir/2014/23/oj?locale=pt), nos artigos 83.º e 85.º da [Diretiva 2014/24/UE](https://data.europa.eu/eli/dir/2014/24/oj?locale=pt) e nos artigos 99.º e 101.º da [Diretiva 2014/25/UE](https://data.europa.eu/eli/dir/2014/25/oj?locale=pt), todas do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, compete ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., elaborar e remeter à Comissão Europeia, de três em três anos, um relatório relativo aos contratos de aquisição e locação de bens e de aquisição de serviços, um relatório estatístico relativo aos contratos de empreitada de obras públicas e um relatório estatístico relativo aos contratos de concessão de obras públicas e serviços, os quais devem conter dados de monitorização adequados, incluindo, se for o caso, informações sobre as situações de dúvidas mais frequentes ou de aplicação incorreta das regras de contratação pública, sobre o nível de participação das pequenas e médias empresas e a prevenção, deteção e notificação dos casos de fraude, corrupção, conflitos de interesses e outras irregularidades graves no domínio da contratação pública.
 
 2 - Para efeitos do disposto no número anterior, o Instituto dos Mercados Públicos, Imobiliário e Construção, I. P., recolhe os dados necessários a partir do portal dos contratos públicos e dos instrumentos de comunicação da informação inerentes à sua atividade.
 

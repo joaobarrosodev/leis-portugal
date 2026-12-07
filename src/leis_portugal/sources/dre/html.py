@@ -105,30 +105,64 @@ class DreHtmlConverter:
         return None
 
     def _blocks(self, node: Tag):
-        """Percorre o documento e devolve (tipo, texto Markdown, classes) por bloco."""
-        for child in node.children:
-            if isinstance(child, NavigableString):
-                text = str(child).strip()
-                if text:
-                    yield ("text", text, set())
+        """Percorre o documento e devolve (tipo, texto Markdown, classes) por bloco.
+
+        Texto e etiquetas de linha (`<a>`, `<b>`, `<span>`…) seguidos, fora de um parágrafo, são um só bloco: o
+        DRE põe às vezes uma ligação solta no meio de uma frase, e a frase não se parte em três."""
+        run: list = []
+        for child in list(node.children):
+            if isinstance(child, NavigableString) or (isinstance(child, Tag) and self._is_inline(child)):
+                run.append(child)
                 continue
+            yield from self._run(run)
+            run = []
             if not isinstance(child, Tag):
                 continue
-            name = child.name.lower()
-            if name == "table":
-                yield ("table", self._table(child), set())
-            elif name in {"ul", "ol"}:
-                items = [self._inline(item).strip() for item in child.find_all("li", recursive=False)]
-                marker = "1." if name == "ol" else "-"
-                yield ("list", "\n".join(f"{marker} {item}" for item in items if item), set())
-            elif name == "img":
-                yield ("img", self._image(child), set())
-            elif name in {"h1", "h2", "h3", "h4", "h5", "h6"}:
-                yield ("p", self._inline(child), {"paragraph-center"})
-            elif name == "p" or not any(isinstance(item, Tag) and item.name in _BLOCK_TAGS for item in child.descendants):
-                yield ("p", self._inline(child), _classes(child))
-            else:
-                yield from self._blocks(child)
+            yield from self._block(child)
+        yield from self._run(run)
+
+    @staticmethod
+    def _is_inline(tag: Tag) -> bool:
+        name = tag.name.lower()
+        if any(cls.startswith("paragraph") for cls in _classes(tag)):
+            return False  # as classes de parágrafo do DRE marcam títulos e epígrafes
+        return name not in _BLOCK_TAGS and name not in {"br", "div", "style", "script"} and not any(
+            isinstance(item, Tag) and item.name in _BLOCK_TAGS | {"br", "div"} for item in tag.descendants
+        )
+
+    def _run(self, run: list):
+        """Um troço de texto e etiquetas de linha seguidos.
+
+        Só se junta num bloco quando há texto e etiquetas misturados; de outro modo, um bloco por texto e por
+        etiqueta, como antes (uma etiqueta sozinha pode ser um título ou uma epígrafe, pelas classes)."""
+        has_text = any(isinstance(item, NavigableString) and str(item).strip() for item in run)
+        if not (has_text and any(isinstance(item, Tag) for item in run)):
+            for item in run:
+                if isinstance(item, Tag):
+                    yield from self._block(item)
+                elif str(item).strip():
+                    yield ("text", str(item).strip(), set())
+            return
+        text = self._inline_children(run).strip()
+        if text:
+            yield ("text", text, set())
+
+    def _block(self, child: Tag):
+        name = child.name.lower()
+        if name == "table":
+            yield ("table", self._table(child), set())
+        elif name in {"ul", "ol"}:
+            items = [self._inline(item).strip() for item in child.find_all("li", recursive=False)]
+            marker = "1." if name == "ol" else "-"
+            yield ("list", "\n".join(f"{marker} {item}" for item in items if item), set())
+        elif name == "img":
+            yield ("img", self._image(child), set())
+        elif name in {"h1", "h2", "h3", "h4", "h5", "h6"}:
+            yield ("p", self._inline(child), {"paragraph-center"})
+        elif name == "p" or not any(isinstance(item, Tag) and item.name in _BLOCK_TAGS for item in child.descendants):
+            yield ("p", self._inline(child), _classes(child))
+        else:
+            yield from self._blocks(child)
 
     def _image(self, tag: Tag) -> str:
         src = (tag.get("src") or "").strip()
@@ -137,8 +171,15 @@ class DreHtmlConverter:
         return f"![{(tag.get('alt') or '').strip()}]({urljoin(self.base_url + '/', src)})"
 
     def _inline(self, node: Tag) -> str:
+        return self._inline_children(node.children).strip()
+
+    def _inline_children(self, children) -> str:
+        """O Markdown de uma sequência de nós de linha, sem cortar as pontas.
+
+        As pontas ficam para quem chama: um `<br>` ou um espaço no início de um `<span>` separa-o do que vem
+        antes («decisão.<span><br>Elaboração» não pode dar «decisão.Elaboração»)."""
         parts: list[str] = []
-        for child in node.children:
+        for child in children:
             if isinstance(child, NavigableString):
                 parts.append(re.sub(r"[ \t\r\n]+", " ", str(child)))
                 continue
@@ -148,15 +189,19 @@ class DreHtmlConverter:
             if name == "br":
                 parts.append("\n")
             elif name == "a":
-                text = self._inline(child).strip()
+                raw = self._inline_children(child.children)
+                text = raw.strip()
                 href = (child.get("href") or "").strip()
                 match = _DRE_DOCUMENT_LINK.search(href)
                 if match:
                     self._cited.append(match.group(1))
+                # Um espaço dentro da ligação fica fora dela, para as palavras não colarem.
+                parts.append(" " if raw[:1].isspace() else "")
                 if href and text and not href.startswith(("javascript:", "#")):
                     parts.append(f"[{text}]({urljoin(self.base_url + '/', href)})")
                 else:
                     parts.append(text)
+                parts.append(" " if raw[-1:].isspace() else "")
             elif name in {"b", "strong"}:
                 text = self._inline(child).strip()
                 parts.append(f"**{text}**" if text else "")
@@ -168,10 +213,9 @@ class DreHtmlConverter:
             elif name == "table":
                 parts.append("\n\n" + self._table(child) + "\n\n")
             else:
-                parts.append(self._inline(child))
-        text = "".join(parts)
-        text = re.sub(r" *\n *", "\n", text)
-        return text.strip()
+                parts.append(self._inline_children(child.children))
+        text = re.sub(r" {2,}", " ", "".join(parts))
+        return re.sub(r" *\n *", "\n", text)
 
     def _table(self, table: Tag) -> str:
         rows: list[list[str]] = []

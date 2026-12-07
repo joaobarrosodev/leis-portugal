@@ -282,7 +282,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/53/2004/p/cons/20241107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34529075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34529075
-  retrieved_at: '2026-10-22T11:49:49Z'
+  retrieved_at: '2026-12-01T11:57:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -293,7 +293,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:49Z'
+  generated_at: '2026-12-01T11:57:04Z'
   notes: 15 versão(ões); histórico completo em decreto-lei-53-2004.versoes.json.
 reuse:
   status: permitted
@@ -452,7 +452,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:49Z'
+  checked_at: '2026-12-01T11:57:04Z'
   warnings: []
   errors: []
 ---
@@ -697,7 +697,7 @@ Admite-se a possibilidade de o juiz substituir, em certos casos, a rejeição do
 
 47 - É regulada de modo inteiramente inovador a insolvência de pessoas casadas, em regime de bens que não seja o de separação. É permitida a coligação activa e passiva dos cônjuges no processo de insolvência. Apresentando-se ambos à insolvência, ou correndo contra ambos o processo instaurado por terceiro, a apreciação da situação de insolvência de ambos os cônjuges consta da mesma sentença, e deve ser formulada conjuntamente por eles uma eventual proposta de plano de pagamentos.
 
-48 - A presente reforma teve também por objectivo proceder à harmonização do direito nacional da falência com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1346" title="Link para Regulamento da Comunidade Europeia">1346/2000</a>, de 29 de Maio, relativo às insolvências transfronteiriças, e com algumas directivas comunitárias relevantes em matéria de insolvência.
+48 - A presente reforma teve também por objectivo proceder à harmonização do direito nacional da falência com o Regulamento (CE) n.º 1346/2000, de 29 de Maio, relativo às insolvências transfronteiriças, e com algumas directivas comunitárias relevantes em matéria de insolvência.
 
 Estabelece-se ainda um conjunto de regras de direito internacional privado, destinadas a dirimir conflitos de leis no que respeita a matérias conexas com a insolvência.
 
@@ -3223,7 +3223,7 @@ i) Reembolso de suprimentos, quando tenha lugar dentro do mesmo período referid
 
 ###### Artigo 122.º — Sistemas de pagamentos
 
-Não podem ser objecto de resolução actos compreendidos no âmbito de um sistema de pagamentos tal como definido pela alínea a) do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, ou equiparável.
+Não podem ser objecto de resolução actos compreendidos no âmbito de um sistema de pagamentos tal como definido pela alínea a) do artigo 2.º da Directiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, ou equiparável.
 
 ###### Artigo 123.º — Forma de resolução e prescrição do direito
 
@@ -4123,7 +4123,7 @@ d) A constituição de garantias;
 
 e) A cessão de bens aos credores.
 
-2 - O plano de insolvência não pode afectar as garantias reais e os privilégios creditórios gerais acessórios de créditos detidos pelo Banco Central Europeu, por bancos centrais de um Estado membro da União Europeia e por participantes num sistema de pagamentos tal como definido pela alínea a) do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, ou equiparável, em decorrência do funcionamento desse sistema.
+2 - O plano de insolvência não pode afectar as garantias reais e os privilégios creditórios gerais acessórios de créditos detidos pelo Banco Central Europeu, por bancos centrais de um Estado membro da União Europeia e por participantes num sistema de pagamentos tal como definido pela alínea a) do artigo 2.º da Directiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, ou equiparável, em decorrência do funcionamento desse sistema.
 
 ###### Artigo 197.º — Ausência de regulamentação expressa
 
@@ -5329,7 +5329,7 @@ c) As que decorram da dação em cumprimento de bens da empresa e da cessão de 
 
 ###### Artigo 271.º — Fundamentação da competência internacional
 
-Sempre que do processo resulte a existência de bens do devedor situados noutro Estado membro da União Europeia, a sentença de declaração de insolvência indica sumariamente as razões de facto e de direito que justificam a competência dos tribunais portugueses, tendo em conta o disposto no n.º 1 do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1346" title="Link para Regulamento da Comunidade Europeia">1346/2000</a>, do Conselho, de 29 de Maio, adiante designado por Regulamento.
+Sempre que do processo resulte a existência de bens do devedor situados noutro Estado membro da União Europeia, a sentença de declaração de insolvência indica sumariamente as razões de facto e de direito que justificam a competência dos tribunais portugueses, tendo em conta o disposto no n.º 1 do artigo 3.º do Regulamento (CE) n.º 1346/2000, do Conselho, de 29 de Maio, adiante designado por Regulamento.
 
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
@@ -5407,11 +5407,11 @@ A validade de um acto celebrado após a declaração de insolvência pelo qual o
 
 1 - Os efeitos da declaração de insolvência sobre direitos relativos a valores mobiliários registados ou depositados regem-se pela lei aplicável à respectiva transmissão, nos termos do artigo 41.º do Código dos Valores Mobiliários.
 
-2 - Sem prejuízo do disposto no artigo 281.º, a determinação da lei aplicável aos efeitos da declaração de insolvência sobre os direitos e as obrigações dos participantes num mercado financeiro ou num sistema de pagamentos tal como definido pela alínea a) do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, ou equiparável, rege-se pelo disposto no artigo 285.º do Código dos Valores Mobiliários.
+2 - Sem prejuízo do disposto no artigo 281.º, a determinação da lei aplicável aos efeitos da declaração de insolvência sobre os direitos e as obrigações dos participantes num mercado financeiro ou num sistema de pagamentos tal como definido pela alínea a) do artigo 2.º da Directiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, ou equiparável, rege-se pelo disposto no artigo 285.º do Código dos Valores Mobiliários.
 
 ###### Artigo 283.º — Operações de venda com base em acordos de recompra
 
-Os efeitos da declaração de insolvência sobre operações de venda com base em acordos de recompra, na acepção do artigo 12.º da Directiva n.º <a href="eurlex.asp?ano=1986&id=386L0635" title="Link para Directiva da Comunidade Europeia">86/635/CEE</a>, do Conselho, de 8 de Dezembro, regem-se pela lei aplicável a tais contratos.
+Os efeitos da declaração de insolvência sobre operações de venda com base em acordos de recompra, na acepção do artigo 12.º da Directiva n.º 86/635/CEE, do Conselho, de 8 de Dezembro, regem-se pela lei aplicável a tais contratos.
 
 ###### Artigo 284.º — Exercício dos direitos dos credores
 

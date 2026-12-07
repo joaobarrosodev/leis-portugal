@@ -190,3 +190,23 @@ def test_source_without_text_is_noted_on_the_record_and_reported(repo_root: Path
     before = record.read_text(encoding="utf-8")
     collect_versions(Acervo(repo_root), entries=[ENTRY], workers=1, client_factory=EmptyClient)
     assert record.read_text(encoding="utf-8") == before
+
+
+def test_links_in_plain_text_fragments_become_markdown():
+    # CIRC e outros: o DRE manda muitos fragmentos sem parágrafos, mas com ligações; ficavam em HTML no .md.
+    article = _fragment(
+        "200", "20", 11, "Artigo 14.º", "Outras isenções",
+        '1 - Nos termos da Diretiva n.º <a href="eurlex.asp?ano=2011&amp;id=311L0096" title="Link">2011/96/UE</a>, do Conselho.\r'
+        '2 - Ver o <a href="/dr/detalhe/lei/2-2014-1">artigo 2.º</a> e a<a href="https://eur-lex.europa.eu/x"> diretiva</a>.',
+    )
+    assert render_fragment(article)["markdown"] == (
+        "###### Artigo 14.º — Outras isenções\n\n"
+        "1 - Nos termos da Diretiva n.º 2011/96/UE, do Conselho.\n\n"
+        "2 - Ver o [artigo 2.º](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-1) e a [diretiva](https://eur-lex.europa.eu/x)."
+    )
+
+
+def test_badly_closed_link_in_plain_text_is_left_as_is():
+    # CIRC, art. 95.º: o próprio DRE não fecha o `title`; tirar as etiquetas à força apagava «2011/96/CE».
+    texto = 'Diretiva n.º <a href="eurlex.asp?id=1" title="Link!�2011/96/CE</a>, do Conselho.'
+    assert render_fragment(_fragment("201", "21", 11, "Artigo 95.º", "", texto))["markdown"].endswith(texto)

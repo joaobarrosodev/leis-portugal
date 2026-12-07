@@ -1308,6 +1308,57 @@ Pergunta a pergunta: 2 ganhos (reais) e 1 perda. A perda é uma «sem resposta»
 - O tempo não se mediu nesta máquina: estava carregada por outras sessões. A 20/11, a C levava cerca de 20 % mais tempo de pesquisa do que a 0.1.1 («Última milha nas reais»).
 - Nada disto foi revisto por um jurista: «certa» quer dizer que o artigo em 1.º é o da fonte da pergunta, com o texto em vigor na data.
 
+## Índice reconstruído a 01/12/2026: local, não publicado
+
+**O que é:** `rag/indice/indice-0212.sqlite`, feito com `rag.indice --com-perguntas` a partir do export do main em `e9a51fd8baf` (01/12). Em relação ao índice publicado a 27/11, junta:
+- os 14 consolidados recolhidos de novo na verificação contra o DRE;
+- a atualização diária até 30/11;
+- o leitor das revogações de 30/11.
+
+As iniciativas da Assembleia da República ficam fora. Este índice não substitui o `rag/indice/indice.sqlite` e não foi publicado no Hugging Face.
+
+| | Publicado (27/11) | Novo (01/12) |
+|---|--:|--:|
+| Diplomas | 357.410 | 357.486 |
+| Pedaços | 2.682.254 | 2.682.694 |
+| Artigos com perguntas | 14.453 | 14.435 |
+| Atos só pela referência | 90.156 | 90.184 |
+
+Os 18 artigos com perguntas a menos são os 18 revogados a que o commit `18ce5554221` (30/11) tirou as perguntas: 7 do Código de Processo do Trabalho, 6 do Código Penal, 2 do Código Contributivo e 1 de cada um destes: Código Civil, Código das Sociedades Comerciais e Código dos Valores Mobiliários. Nenhum artigo ganhou perguntas. A construção deu 1 artigo «em falta», com perguntas mas sem artigo em vigor no índice. Não se viu qual.
+
+**Medição, sem LLM e com a configuração da 0.1.2:**
+- **Nas 221 da UE e da 2.ª Série** (`indice0212-ue-s2` contra `app012-ue-s2`), os totais são iguais:
+  - 189 certas em 193 respondidas;
+  - 28 «não sei»: as 25 «sem resposta» e 3 literais;
+  - artigo certo em 1.º em 190 e nos 10 primeiros em 195;
+  - as 19 revogadas com o aviso e o diploma revogatório certos.
+
+  Não se compararam pergunta a pergunta.
+- **Nas 1.298:** a medição está a correr desde 07/12. A primeira corrida parou sem resultado quando o separador do Terminal fechou. O resultado fica aqui quando acabar.
+
+**Ressalvas:**
+- As 221 não têm artigos com perguntas. Mostram que nada piorou nelas, mas não mostram o efeito das perguntas nem o das revogações novas.
+- O tempo não se mediu: as 221 levaram cerca de 13 horas, com a máquina ocupada noutros trabalhos.
+
+## A pesquisa da lexifina nas nossas perguntas públicas (01/12/2026)
+
+Comparação com o `lexifina/portugal-law`, o maior repositório público de legislação portuguesa. O relatório completo está em [`resultados/lexifina-2026-12-01.md`](resultados/lexifina-2026-12-01.md) e o código em `avaliacao/lexifina/`.
+
+**É uma reprodução local da pesquisa deles, não o serviço alojado.** O João decidiu não aceitar os termos de uso da lexifina, por isso não se fez nenhum pedido à API nem ao MCP deles. Os repositórios públicos copiaram-se como dados (commits de 26/11 e de 11/11), e o `search_law` reproduziu-se a partir do código deles, lido e não corrido.
+
+- **Perguntas:** as 790 públicas (736 da `perguntas.jsonl` e 54 da 2.ª série). As 167 da UE ficaram de fora, porque a lexifina não tem direito da UE.
+- **Critério:** o do `rag.avaliar`, o artigo da fonte em 1.º, nos 5 e nos 10 primeiros. Muitos atos da lexifina estão inteiros num só `texto.md`. Para eles há um segundo critério, mais brando: conta o ficheiro do ato certo quando tem o excerto da fonte.
+- **Cobertura:** das 710 com fonte, a lexifina tem o diploma em 662, o artigo à parte em 424, e o artigo ou o ato inteiro com o excerto em 600.
+- **a) A pergunta tal como está (n = 790):** a pesquisa deles nunca põe o artigo certo nos 10 primeiros. Com o critério brando, põe o ato certo em 1.º em 28 das 710 com fonte. A nossa 0.1.2 (app012, índice de 27/11) acerta o artigo em 1.º em 515 das 656 com fonte da `perguntas.jsonl`. Nas 54 da 2.ª série, a nossa pesquisa (1/12) acerta em 49, e a deles põe o ato certo em 1.º em 11. Na amostra de 120, com as mesmas perguntas dos dois lados: 84 das 105 com fonte contra 6 (ato inteiro). A pesquisa deles espera palavras escolhidas, e não perguntas inteiras.
+- **b) Um LLM a conduzir (Claude Opus, n = 120, uma corrida):** as mesmas instruções, só mudam as ferramentas. Do nosso lado, o MCP só com BM25. O artigo da fonte vem em 1.º em 24 das 105 com fonte com as ferramentas deles (61 com o critério brando) e em 87 com as nossas. Onde os dois têm o artigo à parte e a pergunta não é composta (n = 36), 24 contra 35.
+- **Ressalvas:**
+  - a ordenação do índice alojado deles não está publicada, e a reprodução pode diferir dela;
+  - as perguntas foram escritas sobre o nosso acervo;
+  - o n da variante b é pequeno;
+  - os agentes não tinham o `find_provision` deles.
+
+  Nada disto vai para o site nem para o README principal sem o João (`COMUNICACAO.md`).
+
 ## Próximos passos
 
 Por ordem de ganho esperado:

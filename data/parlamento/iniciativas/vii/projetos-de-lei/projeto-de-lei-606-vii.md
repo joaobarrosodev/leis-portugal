@@ -1,0 +1,132 @@
+---
+schema_version: '1.0'
+id: pt:ar:iniciativa:4570
+title: Projeto de Lei n.º 606/VII
+short_title: null
+summary: Lei de bases de protecção aos animais não humanos
+jurisdiction: portugal
+territory: null
+document_type: projeto-de-lei-ar
+document_type_label: Projeto de Lei (Assembleia da República)
+issuing_authority:
+- Assembleia da República
+proposing_entity: PEV
+official_number: 606/VII
+official_date: '1999-01-19'
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Legislatura: VII'
+- 'Sessão legislativa: 4'
+- 'Sem texto: os dados abertos da AR não têm ligação ao texto desta iniciativa.'
+- 'Dados abertos: ficheiro IniciativasVII_json.txt (página «Iniciativas» dos dados abertos da AR)'
+language: por
+version:
+  kind: original
+  label: Texto da iniciativa publicado nos dados abertos da Assembleia da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:ar:iniciativa:4570
+source:
+  id: parlamento
+  name: Assembleia da República
+  official_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  metadata_url: https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx
+  content_url: null
+  consolidated_url: null
+  retrieved_at: '2026-12-01T14:29:01Z'
+  retrieval_method: Dados abertos da Assembleia da República (ficheiros JSON de Iniciativas e de Diplomas Aprovados por legislatura)
+    e o texto de cada iniciativa pela ligação que os dados indicam; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 59526d086ab8b22841fc257bc534285451b1f9d80a4566717ab5bfbac660ad69
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal Assembleia da República
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect parlamento
+  generated_at: '2026-12-01T14:29:01Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Assembleia da República (www.parlamento.pt), dados abertos
+  reference: https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx
+  notes: Os dados abertos «podem ser livremente reutilizados por qualquer instituição ou pessoa para a criação de novos conteúdos,
+    devendo apenas ser mencionada a fonte (Assembleia da República)». O texto da iniciativa é o que a AR publica; a versão
+    oficial é a do Diário da Assembleia da República.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: null
+validation:
+  status: validated
+  checked_at: '2026-12-01T14:29:01Z'
+  warnings: []
+  errors: []
+---
+
+# Projeto de Lei n.º 606/VII
+
+Lei de bases de protecção aos animais não humanos
+
+## Autoria
+
+- Grupos parlamentares: PEV
+- Deputados: Isabel Castro (PEV), Carmen Francisco (PEV)
+
+## Tramitação
+
+- 1999-01-19 — Entrada
+- 1999-01-21 — Admissão
+- 1999-01-21 — Baixa comissão distribuição inicial generalidade
+  - COMISSÃO DE AGRICULTURA, DESENVOLVIMENTO RURAL E PESCAS
+    - Relator: António José Dias (PS)
+    - Parecer: [DAR II série A n.º 44, 1999-03-13, p. 1152-1153](https://debates.parlamento.pt/catalogo/r3/dar/s2a/07/04/044/1999-03-13/1152?pgs=1152-1153&org=PLC)
+- 1999-01-21 — Baixa comissão distribuição inicial generalidade
+  - COMISSÃO DE ASSUNTOS CONSTITUCIONAIS, DIR., LIBERD. E GARANTIAS
+    - Relator: Luís David Nobre (PSD)
+    - Parecer: [DAR II série A n.º 45, 1999-03-18, p. 1179-1180](https://debates.parlamento.pt/catalogo/r3/dar/s2a/07/04/045/1999-03-18/1179?pgs=1179-1180&org=PLC)
+- 1999-01-22 — Anúncio
+- 1999-01-23 — Publicação
+  - Publicação: [DAR II série A n.º 32, 1999-01-23, p. 862-863](https://debates.parlamento.pt/catalogo/r3/dar/s2a/07/04/032/1999-01-23/862?pgs=862-863&org=PLC)
+- 1999-03-17 — Discussão generalidade
+  - Intervenção: Fernando Pereira (PSD) — [DAR I série n.º 60, 1999-03-18, p. 2244-2244](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2244?pgs=2244&org=PLC)
+  - Intervenção: António Filipe (PCP) — [DAR I série n.º 60, 1999-03-18, p. 2243-2244](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2243?pgs=2243-2244&org=PLC)
+  - Intervenção: Pedro Baptista (PS) — [DAR I série n.º 60, 1999-03-18, p. 2242-2242](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2242?pgs=2242&org=PLC)
+  - Intervenção: Rui Marques (CDS-PP) — [DAR I série n.º 60, 1999-03-18, p. 2240-2243](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2240?pgs=2240-2243&org=PLC)
+  - Intervenção: Carmen Francisco (PEV) — [DAR I série n.º 60, 1999-03-18, p. 2240-2240](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2240?pgs=2240&org=PLC)
+  - Intervenção: Pedro Baptista (PS) — [DAR I série n.º 60, 1999-03-18, p. 2239-2239](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2239?pgs=2239&org=PLC)
+  - Intervenção: Barbosa de Melo (PSD) — [DAR I série n.º 60, 1999-03-18, p. 2237-2240](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2237?pgs=2237-2240&org=PLC)
+  - Intervenção: Luís David Nobre (PSD) — [DAR I série n.º 60, 1999-03-18, p. 2236-2236](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2236?pgs=2236&org=PLC)
+  - Intervenção: Mafalda Troncho (PS) — [DAR I série n.º 60, 1999-03-18, p. 2236-2237](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2236?pgs=2236-2237&org=PLC)
+  - Intervenção: Isabel Castro (PEV) — [DAR I série n.º 60, 1999-03-18, p. 2234-2237](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2234?pgs=2234-2237&org=PLC)
+  - Intervenção: Carmen Francisco (PEV) — [DAR I série n.º 60, 1999-03-18, p. 2234-2234](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2234?pgs=2234&org=PLC)
+  - Intervenção: Álvaro Amaro (PSD) — [DAR I série n.º 60, 1999-03-18, p. 2233-2234](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2233?pgs=2233-2234&org=PLC)
+  - Intervenção: Carmen Francisco (PEV) — [DAR I série n.º 60, 1999-03-18, p. 2232-2233](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2232?pgs=2232-2233&org=PLC)
+  - Intervenção: Álvaro Amaro (PSD) — [DAR I série n.º 60, 1999-03-18, p. 2232-2232](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2232?pgs=2232&org=PLC)
+  - Intervenção: Francisco Peixoto (CDS-PP) — [DAR I série n.º 60, 1999-03-18, p. 2231-2231](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2231?pgs=2231&org=PLC)
+  - Intervenção: Isabel Castro (PEV) — [DAR I série n.º 60, 1999-03-18, p. 2230-2230](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2230?pgs=2230&org=PLC)
+  - Intervenção: Fernando Pereira (PSD) — [DAR I série n.º 60, 1999-03-18, p. 2229-2230](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2229?pgs=2229-2230&org=PLC)
+  - Intervenção: Helena Santo (CDS-PP) — [DAR I série n.º 60, 1999-03-18, p. 2229-2229](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2229?pgs=2229&org=PLC)
+  - Intervenção: Rosa Maria Albernaz (PS) — [DAR I série n.º 60, 1999-03-18, p. 2226-2228, 2230-2231, 2233-2233](https://debates.parlamento.pt/catalogo/r3/dar/01/07/04/060/1999-03-18/2226?pgs=2226-2228,2230-2231,2233&org=PLC)
+- 1999-03-18 — Votação requerimento baixa comissão generalidade (AV)
+  - Votação: Aprovado. A Favor: PS; Contra:PEV; Abstenção:PSD, CDS-PP, PCP
+- 1999-03-18 — Nova apreciação comissão generalidade
+  - COMISSÃO DE AGRICULTURA, DESENVOLVIMENTO RURAL E PESCAS
+- 1999-10-24 — Iniciativa Caducada
+  - Observação: Esta Iniciativa caducou em 1999-10-24
+
+## Texto da iniciativa
+
+Os dados abertos da AR não têm ligação ao texto desta iniciativa.

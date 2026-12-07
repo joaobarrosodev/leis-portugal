@@ -184,6 +184,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b
   date: '2002-12-23'
+- type: transposed_by
+  target: pt:dre:682983:por
+  label: null
+  source: null
 article_structure:
   article_count: 7
   section_count: 0

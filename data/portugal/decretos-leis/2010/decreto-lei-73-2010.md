@@ -501,7 +501,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/73/2010/p/cons/20260415/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478675
-  retrieved_at: '2026-11-20T13:50:35Z'
+  retrieved_at: '2026-12-01T11:57:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-09T00:00:00Z'
@@ -512,7 +512,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:50:35Z'
+  generated_at: '2026-12-01T11:57:12Z'
   notes: 26 versão(ões); histórico completo em decreto-lei-73-2010.versoes.json.
 reuse:
   status: permitted
@@ -800,6 +800,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/reg/2008/110/oj
 - type: cites
+  target: celex:32009R0436
+  label: null
+  source: null
+- type: cites
   target: celex:32009R0684
   label: null
   source: http://data.europa.eu/eli/reg/2009/684/oj
@@ -851,6 +855,14 @@ relationships:
   target: pt:dre:609990:por
   label: null
   source: http://data.dre.pt/eli/lei/3-b/2010/04/28/p/dre
+- type: transposes
+  target: celex:31992L0012
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0118
+  label: null
+  source: null
 article_structure:
   article_count: 148
   section_count: 16
@@ -860,7 +872,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:50:35Z'
+  checked_at: '2026-12-01T11:57:12Z'
   warnings: []
   errors: []
 ---
@@ -875,7 +887,7 @@ Por isso também no domínio fiscal se aposta na utilização das novas tecnolog
 
 No seguimento destas orientações, o novo Código dos Impostos Especiais de Consumo (CIEC) clarifica as regras de tributação e procede à simplificação das normas e procedimentos relativos ao acompanhamento da circulação dos produtos sujeitos a imposto, bem como da autorização dos entrepostos fiscais previstos no CIEC.
 
-Trata-se, em grande medida, de dar continuidade ao esforço de simplificação também desenvolvido ao nível da União Europeia, no que, em particular, respeita a impostos harmonizados pelo Direito Comunitário, no caso, aos impostos especiais de consumo incidentes sobre o álcool e bebidas alcoólicas, os produtos petrolíferos e energéticos e os tabacos manufacturados. Esta harmonização jurídica, inicialmente decorrente da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0012" title="Link para Directiva da Comunidade Europeia">92/12/CEE</a>, do Conselho, de 25 de Fevereiro, surge agora fundada na Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0118" title="Link para Directiva da Comunidade Europeia">2008/118/CE</a>, de 16 de Dezembro, relativa ao regime geral dos impostos especiais de consumo, que revoga a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0012" title="Link para Directiva da Comunidade Europeia">92/12/CEE</a>, e cuja transposição para o ordenamento jurídico nacional importa promover.
+Trata-se, em grande medida, de dar continuidade ao esforço de simplificação também desenvolvido ao nível da União Europeia, no que, em particular, respeita a impostos harmonizados pelo Direito Comunitário, no caso, aos impostos especiais de consumo incidentes sobre o álcool e bebidas alcoólicas, os produtos petrolíferos e energéticos e os tabacos manufacturados. Esta harmonização jurídica, inicialmente decorrente da Directiva n.º 92/12/CEE, do Conselho, de 25 de Fevereiro, surge agora fundada na Directiva n.º 2008/118/CE, de 16 de Dezembro, relativa ao regime geral dos impostos especiais de consumo, que revoga a Directiva n.º 92/12/CEE, e cuja transposição para o ordenamento jurídico nacional importa promover.
 
 A perspectiva central das alterações ora promovidas foi, sobretudo, a de uma maior simplificação e desburocratização dos procedimentos aplicáveis, dispensando os operadores económicos de intervenções evitáveis ou não imprescindíveis.
 
@@ -921,7 +933,7 @@ No uso da autorização legislativa concedida pelo artigo 130.º da Lei n.º 3-B
 
 1 - É aprovado o Código dos Impostos Especiais de Consumo (CIEC), publicado em anexo ao presente decreto-lei, do qual faz parte integrante.
 
-2 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0118" title="Link para Directiva da Comunidade Europeia">2008/118/CE</a>, do Conselho, de 16 de Dezembro, relativa ao regime geral dos impostos especiais de consumo e que revoga a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0012" title="Link para Directiva da Comunidade Europeia">92/12/CEE</a>, do Conselho, de 25 de Fevereiro.
+2 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2008/118/CE, do Conselho, de 16 de Dezembro, relativa ao regime geral dos impostos especiais de consumo e que revoga a Directiva n.º 92/12/CEE, do Conselho, de 25 de Fevereiro.
 
 ###### Artigo 2.º — Depositários autorizados e operadores registados
 
@@ -1005,7 +1017,7 @@ Consideram-se feitas para as disposições correspondentes do CIEC todas as refe
 
 a) A circulação, exclusivamente no território nacional ou a expedição com destino a outro Estado membro, de produtos sujeitos a impostos especiais de consumo, em regime de suspensão do imposto;
 
-b) A recepção de produtos sujeitos a impostos especiais de consumo, em regime de suspensão do imposto, expedidos de outro Estado membro, no caso de expedições efectuadas a coberto das formalidades previstas no n.º 6 do artigo 15.º e no artigo 18.º da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0012" title="Link para Directiva da Comunidade Europeia">92/12/CEE</a>, do Conselho, de 25 de Fevereiro.
+b) A recepção de produtos sujeitos a impostos especiais de consumo, em regime de suspensão do imposto, expedidos de outro Estado membro, no caso de expedições efectuadas a coberto das formalidades previstas no n.º 6 do artigo 15.º e no artigo 18.º da Directiva n.º 92/12/CEE, do Conselho, de 25 de Fevereiro.
 
 3 - São revogadas as alínea g), i) e j) do n.º 2 do artigo 109.º do RGIT, aprovado pela Lei n.º 15/2001, de 5 de Junho.
 
@@ -1143,7 +1155,7 @@ h) As pessoas singulares ou colectivas que introduzam no consumo, vendam ou util
 
 1 - Os impostos especiais de consumo referidos no artigo 1.º incidem sobre os produtos definidos na parte especial do presente Código.
 
-2 - Sempre que seja relevante para a determinação da incidência objectiva dos impostos especiais de consumo, são de aplicar os critérios estabelecidos para a classificação de mercadorias na Nomenclatura Combinada instituída pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1987&id=387R2658" title="Link para Regulamento da Comunidade Europeia">2658/87</a>, de 23 de Julho, e respectivas actualizações e as regras gerais para a interpretação desta Nomenclatura, as notas das secções e capítulos da mesma, as notas explicativas do Sistema Harmonizado de Designação e Codificação de Mercadorias do Conselho de Cooperação Aduaneira, os critérios de classificação adoptados pelo dito Conselho e as notas explicativas da Nomenclatura Combinada da Comunidade Europeia.
+2 - Sempre que seja relevante para a determinação da incidência objectiva dos impostos especiais de consumo, são de aplicar os critérios estabelecidos para a classificação de mercadorias na Nomenclatura Combinada instituída pelo Regulamento (CEE) n.º 2658/87, de 23 de Julho, e respectivas actualizações e as regras gerais para a interpretação desta Nomenclatura, as notas das secções e capítulos da mesma, as notas explicativas do Sistema Harmonizado de Designação e Codificação de Mercadorias do Conselho de Cooperação Aduaneira, os critérios de classificação adoptados pelo dito Conselho e as notas explicativas da Nomenclatura Combinada da Comunidade Europeia.
 
 3 - No caso dos produtos definidos no artigo 66.º, é ainda aplicável, para efeitos de determinação da incidência objetiva, o Regulamento de Execução (UE) n.º 2018/1602, da Comissão, de 11 de outubro, e respetivas atualizações.
 
@@ -1707,7 +1719,7 @@ c) Prestar-se a qualquer controlo que permita à autoridade aduaneira certificar
 
 ###### Artigo 31.º — Estatuto do expedidor registado
 
-1 - Constitui expedidor registado a pessoa singular ou colectiva autorizada pela autoridade aduaneira, no exercício da sua profissão e nas condições estabelecidas no presente Código, a expedir produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto, do local da sua importação e na sequência da introdução em livre prática nos termos do artigo 79.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</a>, do Conselho, de 12 de Outubro.
+1 - Constitui expedidor registado a pessoa singular ou colectiva autorizada pela autoridade aduaneira, no exercício da sua profissão e nas condições estabelecidas no presente Código, a expedir produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto, do local da sua importação e na sequência da introdução em livre prática nos termos do artigo 79.º do Regulamento (CEE) n.º 2913/92, do Conselho, de 12 de Outubro.
 
 2 - O expedidor registado está sujeito ao cumprimento das seguintes obrigações:
 
@@ -1837,7 +1849,7 @@ c) A prova de que os produtos importados se destinam a ser expedidos do territó
 
 ###### Artigo 38.º — Incidentes
 
-1 - O documento administrativo electrónico pode ser rectificado ou anulado até à data de início da expedição nele indicada, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0684" title="Link para Regulamento da Comunidade Europeia">684/2009</a>, da Comissão, de 24 de Julho.
+1 - O documento administrativo electrónico pode ser rectificado ou anulado até à data de início da expedição nele indicada, nos termos do Regulamento (CE) n.º 684/2009, da Comissão, de 24 de Julho.
 
 2 - Sempre que se verifiquem eventos susceptíveis de afectar a normalidade da circulação, o expedidor ou o destinatário devem, de imediato, comunicá-los à estância aduaneira competente.
 
@@ -2379,7 +2391,7 @@ e) «Outras bebidas espumantes fermentadas», os produtos abrangidos pelos códi
 
 f) «Produtos intermédios» os produtos de título alcoométrico adquirido superior a 1,2 % vol. e igual ou inferior a 22 % vol., abrangidos pelos códigos NC 2204, 2205 e 2206, não incluídos nas alíneas anteriores;
 
-g) «Álcool etílico» o líquido com teor alcoólico mínimo de 96 % vol. a 20ºC, obtido quer por retificação após fermentação de produtos agrícolas alcoógenos, designado por álcool etílico de origem agrícola, com as características mínimas constantes do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0110" title="Link para Regulamento da Comunidade Europeia">110/2008</a>, do Parlamento Europeu e do Conselho, de 15 de Janeiro, quer por processo químico, designado por álcool etílico de síntese;
+g) «Álcool etílico» o líquido com teor alcoólico mínimo de 96 % vol. a 20ºC, obtido quer por retificação após fermentação de produtos agrícolas alcoógenos, designado por álcool etílico de origem agrícola, com as características mínimas constantes do anexo i do Regulamento (CE) n.º 110/2008, do Parlamento Europeu e do Conselho, de 15 de Janeiro, quer por processo químico, designado por álcool etílico de síntese;
 
 h) «Álcool etílico diluído» o líquido com teor alcoólico inferior a 96 % vol. e superior a 70 % vol. a 20ºC, resultante da diluição do álcool etílico definido na alínea anterior, ainda que adicionado de substâncias e preparados aromatizantes;
 
@@ -2389,7 +2401,7 @@ j) «Álcool etílico parcialmente desnaturado» o álcool a que se adicionaram,
 
 l) «Álcool etílico totalmente desnaturado» o álcool a que foram adicionados os desnaturantes nas proporções descritas no ponto i do anexo ao Regulamento de Execução (UE) n.º 162/2013, da Comissão, de 21 de fevereiro;
 
-m) «Bebidas espirituosas» os produtos compreendidos no código NC 2208 definidos nos termos do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0110" title="Link para Regulamento da Comunidade Europeia">110/2008</a>, do Parlamento Europeu e do Conselho, de 15 de Janeiro.
+m) «Bebidas espirituosas» os produtos compreendidos no código NC 2208 definidos nos termos do artigo 2.º do Regulamento (CE) n.º 110/2008, do Parlamento Europeu e do Conselho, de 15 de Janeiro.
 
 3 - São equiparados a bebidas espirituosas previstas na alínea m) do número anterior:
 
@@ -2767,7 +2779,7 @@ b) O álcool contido resultar inteiramente de fermentação, sem prejuízo da ad
 
 2 - Consideram-se pequenos produtores de vinho as pessoas que produzem, em média, menos de 1000 hl por ano.
 
-3 - Sempre que os pequenos produtores efectuem, em nome próprio, operações de circulação intracomunitárias, devem cumprir as obrigações estabelecidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0436" title="Link para Regulamento da Comunidade Europeia">436/2009</a>, da Comissão, de 26 de Maio, nomeadamente no que respeita ao registo de saída e ao documento de acompanhamento, e enviar uma cópia deste à estância aduaneira competente.
+3 - Sempre que os pequenos produtores efectuem, em nome próprio, operações de circulação intracomunitárias, devem cumprir as obrigações estabelecidas no Regulamento (CE) n.º 436/2009, da Comissão, de 26 de Maio, nomeadamente no que respeita ao registo de saída e ao documento de acompanhamento, e enviar uma cópia deste à estância aduaneira competente.
 
 4 - A estância aduaneira competente deve ser informada pelo destinatário das remessas de vinho recebidas em território nacional por meio do documento ou de uma referência ao documento referido no número anterior.
 

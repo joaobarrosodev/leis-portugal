@@ -1067,6 +1067,18 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1201986731:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1202477771:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1202478415:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:120696372:por
   label: null
   source: null
