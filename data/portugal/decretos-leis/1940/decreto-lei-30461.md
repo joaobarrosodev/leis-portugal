@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30461-1940-180795
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30461-1940-180795
+  content_url: https://files.diariodarepublica.pt/1s/1940/05/11900/06220622.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:37:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27349b9f670b666d842062fe005485499fff0ba5a52576650da2bca2043bee49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +95,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:37:45Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30461
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/11900/06220622.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/11900/06220622.pdf)
+
+A experiência tem demonstrado, segundo se depreende de informações colhidas junto de estabelecimentos comerciais e das reclamações do público, que a circulação de moeda metálica é ainda insuficiente para a facilidade das trocas.
+
+Nestes termos e de acôrdo com o Banco de Portugal, conforme é preceituado no § 2.º do artigo 3.º do decreto n.º 19:869, de 9 de Julho de 1931;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É alterado para 157:000.000$ o limite máximo de 135:000.000$ estabelecido para a emissão da moeda de prata nos decretos n.os 19:871, de 9 de Junho de 1931, 22:683, de 14 de Junho de 1933, 23:593, de 23 de Fevereiro de 1934, e lei n.º 1:944, de 17 de Dezembro de 1936, de harmonia com o quadro seguinte:
+
+Moedas | Quantidades | Importâncias
+10$00 | 8.200:000 | 82:000.000$00
+5$00 | 10.600:000 | 53:000.000$00
+2$50 | 8.800:000 | 22:000.000$00
+Total | 27.600:000 | 157:000.000$00
+
+Art. 2.º Os limites de emissão das moedas de alpaca, estabelecidos no artigo 6.º do decreto n.º 19:871, de 9 de Junho de 1931, passam a ser os seguintes:
+
+Moedas | Quantidades | Importâncias
+1$00 | 16.000:000 | 16:000.000$00
+$50 | 32.000:000 | 16:000.000$00
+Total | 48.000:000 | 32:000.000$00
+
+Art. 3.º Os limites de emissão das moedas de bronze constantes do artigo 7.º do decreto n.º 19:871, de 9 de Junho de 1931, e decreto-lei n.º 27:626, de 3 de Abril de 1937, são fixados de harmonia com o quadro seguinte:
+
+Moedas | Quantidades | Importâncias
+$20 | 25.000:000 | 5:000.000$00
+$10 | 46.000:000 | 4:600.000$00
+$05 | 40.000:000 | 2:000.000$00
+Total | 111.000:000 | 11:600.000$00
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Maio de 1940. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

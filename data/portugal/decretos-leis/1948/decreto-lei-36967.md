@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36967-1948-385457
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36967-1948-385457
+  content_url: https://files.diariodarepublica.pt/1s/1948/07/16200/06370638.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:23:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51db3557ac0e0d8ee9f1d75b506dee5ce92f6cd696ce5a7e075d3a2051e193a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,53 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:23:07Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36967
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/16200/06370638.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/16200/06370638.pdf)
+
+Mostrando-se necessário adaptar as disposições do Decreto-Lei n.º 26:782, de 13 de Julho de 1936, que criou o Conselho de Ministros para o Comércio Externo, não só à actual orgânica do Governo, como às novas funções que lhe impõem a multiplicidade de problemas do comércio externo e as variadas formas de cooperação económica internacional que se estão tentando;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O Conselho de Ministros para o Comércio Externo, criado pelo Decreto Lei n.º 26:782, de 13 de Julho de 1936, passa a ser constituído pelos Ministros das Finanças, dos Negócios Estrangeiros, da Economia e das Colónias.
+
+§ 1.º O Conselho reunirá quinzenalmente, sob a presidência do Presidente do Conselho de Ministros ou, na sua ausência, pelo Ministro presente que tiver a precedência.
+
+§ 2.º Os Ministros membros do Conselho poderão ser representados pelos respectivos Subsecretários de Estado, quando os haja.
+
+§ 3.º Quando o Conselho de Ministros para o Comércio Externo tenha de deliberar sobre assuntos que interessem de modo especial a Ministérios nele não representados, deverão os respectivos titulares ser convocados para tomar parte na reunião.
+
+§ 4.º Assistirá às reuniões do Conselho, como secretário, o director-geral dos Negócios Económicos e Consulares, do Ministério dos Negócios Estrangeiros.
+
+Art. 2.º O Conselho de Ministros para o Comércio Externo poderá determinar, por despacho publicado no Diário do Governo, a constituição de comissões técnicas, para estudo e informação sobre assuntos sujeitos à sua apreciação, ou de comissões delegadas, para execução dos regimes e normas que aprovar.
+
+Art. 3.º As comissões a que se refere o artigo anterior terão a constituição, competência e dependência que forem fixadas no despacho da sua constituição e serão sempre presididas por entidade individualmente designada pelo Conselho de Ministros para o Comércio Externo.
+
+Art. 4.º Serão sujeitas à confirmação do Conselho de Ministros para o Comércio Externo as deliberações das comissões delegadas que pelo mesmo Conselho fiquem dependentes de tal formalidade, e bem assim as que, por não terem sido tomadas por unanimidade, os respectivos presidentes julguem dever submeter à sua apreciação.
+
+Art. 5.º Os presidentes das comissões técnicas ou delegadas e os vogais que nélas desempenhem funções de carácter permanente terão direito à remuneração que for fixada pelo Conselho, dentro dos princípios do Decreto-Lei n.º 26:115, no despacho da sua constituição. Quando forem funcionários públicos poderão ser nomeados em comissão de serviço, por períodos renováveis de três anos.
+
+§ único. Aos vogais que não desempenhem funções permanentes poderá ser atribuída uma senha de presença às sessões da Comissão.
+
+Art. 6.º O expediente das comissões técnicas e delegadas do Conselho de Ministros para o Comércio Externo será assegurado pelo serviço que for designado no despacho da constituição, e que para tanto poderá, mediante despacho do Presidente do Conselho, sob proposta do Ministro respectivo, contratar o pessoal que se mostre indispensável.
+
+Art. 7.º Este decreto entra imediatamente em vigor, devendo remodelar-se, de acordo com as suas disposições, a Comissão Superior do Comércio Externo, que, entretanto, se manterá nas suas funções como comissão delegada.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Julho de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23133-1933-328067
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23133-1933-328067
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/23300/17451746.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd43d352c7de51d8326c8c8268131a1fa1c00c3eb203e486108ab9c1c111b624
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:33Z'
+  checked_at: '2026-12-07T11:58:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23300/17451746.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23300/17451746.pdf)
+
+Considerando que no orçamento de despesa do Ministério da Instrução Pública para 1933-1934 apenas foram dotados quinze dos dezasseis lugares de que se compõe o quadro dos professores catedráticos da Faculdade de Ciências da Universidade de Coimbra;
+
+Considerando que as necessidades do ensino exigem que se mantenham preenchidas todas as vagas existentes naquele quadro;
+
+Considerando que o elevado número de alunos inscritos em várias cadeiras da Faculdade de Ciências da Universidade de Lisboa e a permanência das circunstâncias que levaram nos últimos anos lectivos à publicação dos decretos n.ºs 20:906, de 18 de Fevereiro de 1932, 21:202, de 4 de Maio de 1932, e 21:820, de 2 de Novembro de 1932, requerem que no próximo ano lectivo sejam contratados quatro assistentes além do quadro;
+
+Considerando que perduram as circunstâncias que levaram à publicação do decreto n.º 21:961, de 9 de Dezembro de 1932, permitindo o contrato de três assistentes, além do quadro, na Faculdade de Medicina da Universidade de Lisboa;
+
+Considerando que análogas circunstâncias se verificam na Faculdade de Medicina da Universidade do Pôrto, exigindo o contrato de dois assistentes além do quadro;
+
+Atendendo a que há disponibilidades bastantes nas dotações da tabela orçamental do corrente ano económico consignadas ao pagamento do pessoal docente de cada uma das Faculdades mencionadas;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Faculdade de Ciências da Universidade de Coimbra a manter preenchidas no ano lectivo de 1933-1934, por professores contratados, as vagas existentes no respectivo quadro de professores catedráticos.
+
+§ único. Os encargos resultantes são custeados pelas disponibilidades do n.º 1) do artigo 110.º do capítulo 3.º do orçamento da despesa do Ministério da Instrução Pública para o corrente ano económico.
+
+Art. 2.º É autorizada a Faculdade de Ciências da Universidade de Lisboa a contratar no ano lectivo de 1933-1934, mediante despacho ministerial, quatro assistentes além do quadro.
+
+§ único. Os encargos resultantes dêstes contratos serão satisfeitos pelas disponibilidades da alínea 1) do artigo 245.º do capítulo 3.º do orçamento da despesa do Ministério da Instrução Pública para o corrente ano económico.
+
+Art. 3.º É autorizada a Faculdade de Medicina da Universidade de Lisboa a contratar, mediante despacho ministerial, no ano lectivo de 1933-1934, três assistentes além do quadro.
+
+§ único. Os encargos resultantes dêstes contratos serão satisfeitos pelas disponibilidades da alínea 1) do artigo 208.º do capítulo 3.º do orçamento da despesa do Ministério da Instrução Pública para o corrente ano económico.
+
+Art. 4.º É autorizada a Faculdade de Medicina da Universidade do Pôrto a contratar no ano lectivo de 1933-1934, mediante despacho ministerial, dois assistentes além do quadro.
+
+§ único. Os encargos resultantes dêstes contratos serão satisfeitos pelas disponibilidades da alínea 1) do artigo 311.º do capítulo 3.º do orçamento da despesa do Ministério da Instrução Pública para o corrente ano económico.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Outubro de 1933. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

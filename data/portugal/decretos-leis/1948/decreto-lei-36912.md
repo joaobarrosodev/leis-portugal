@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36912-1948-387627
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36912-1948-387627
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/13500/05050506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f249701c12a6267adf62373ed21fcc7e4b67f5065b96408d6705acbae4283be1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +89,53 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:08Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36912
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/13500/05050506.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/13500/05050506.pdf)
+
+Demonstrando-se a conveniência de ser remodelada a comissão do abastecimento de vinhos, a que se refere o artigo 16.º do decreto-lei n.º 27:002, de 12 de Setembro de 1936, no sentido de nela ter representação efectiva um delegado do comércio organizado de vinhos e seus derivados;
+
+Verificando-se que à data da sua criação dela já fez parte um vogal director do antigo Grémio dos Vendedores de Vinhos por Grosso, mais tarde transformado em Grémio dos Armazenistas de Vinhos;
+
+Constatando-se, por outro lado, que é actualmente a Junta Nacional do Vinho que superintende na região dos vinhos virgens do Douro;
+
+Mas considerando a conveniência de a mesma comissão continuar a ser presidida por pessoa estranha ao comércio de vinhos e seus derivados;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A comissão do abastecimento de vinhos, a que se refere o artigo 16.º do decreto-lei n.º 27:002, de 12 de Setembro de 1936, será constituída pelo presidente da delegação no Porto do Grémio dos Armazenistas de Vinhos, que servirá de presidente, e por um representante de cada uma das seguintes entidades:
+
+1) Câmara Municipal do Porto;
+
+2) Instituto do Vinho do Porto;
+
+3) Junta Nacional do Vinho;
+
+4) Federação dos Vinicultores da Região do Douro (Casa do Douro);
+
+5) Comissão de Viticultura da Região dos Vinhos Verdes;
+
+6) Grémio dos Armazenistas de Vinhos.
+
+Art. 2.º A comissão reunirá normalmente uma vez por trimestre em cada ano vinícola, isto é, desde 1 de Novembro a 31 de Outubro do ano seguinte.
+
+§ único. O presidente deverá orientar os trabalhos e dar execução às resoluções tomadas, tendo voto de qualidade.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Junho de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26878-1936-357735
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26878-1936-357735
+  content_url: https://files.diariodarepublica.pt/1s/1936/08/18900/09450945.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:07:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6fbfc28c9d11acd40e61561c7190efe7aca7078b96a9510e11024152f269677a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:07:30Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26878
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/08/18900/09450945.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/08/18900/09450945.pdf)
+
+O júri do concurso para o monumento ao Infante D. Henrique emitiu o parecer de que seria justo, quer como estímulo moral, quer como compensação material, elevar o quantitativo dos prémios que o artigo 6.º do decreto-lei n.º 26:464, de 28 de Março do ano corrente, manda atribuir aos concorrentes aprovados na segunda prova.
+
+É evidente que a apresentação a um concurso desta natureza, e para uma obra de proporções muito maiores do que as que têm sido feitas no nosso País, absorverá inteiramente os candidatos por bastante tempo e obrigá-los-á a despesas avultadas; e convém evitar que razões desta ordem afastem do concurso artistas que porventura nêle podiam figurar com brilho.
+
+Assim, revendo cuidadosamente o montante de cada um dos prémios fixados no citado artigo, resolveu o Govêrno aceitar em parte o parecer do júri, elevando os 3.º, 4.º e 5.º prémios — mais 5.000$ — e atribuindo ao 1.º prémio uma quantia maior se não fôr executado o respectivo projecto.
+
+Abre-se assim melhor perspectiva aos artistas que desejem apresentar-se a êste concurso e toma-se mais uma medida no sentido de estimular as manifestações superiores de arte.
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O disposto no artigo 6.º do decreto-lei n.º 26:464, de 28 de Março de 1936, é substituído pelo seguinte:
+
+Os concorrentes aprovados na segunda prova têm direito aos seguintes prémios:
+
+30.000$ o primeiro classificado;
+20.000$ o segundo classificado;
+15.000$ o terceiro classificado;
+10.000$ cada um dos restantes.
+
+No caso de inexecução do projecto classificado em primeiro lugar, o respectivo prémio é fixado em 50.000$.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Agosto de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

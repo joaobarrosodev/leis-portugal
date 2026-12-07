@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33696-1944-547666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33696-1944-547666
+  content_url: https://files.diariodarepublica.pt/1s/1944/06/12200/04950495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:26:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3d800263af4aef34ff064231535506044a26ef3f251511c74108cf2a024c1494
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:26:40Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33696
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/12200/04950495.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/12200/04950495.pdf)
+
+Desde os princípios do século XVIII até 1916 pertenceu o lugar do Pogido à freguesia de Gondoriz. do concelho de Arcos de Valdevez, passando então, por virtude da lei n.º 531, de 17 de Maio daquele ano, a pertencer à freguesia de Aguiã, do mesmo concelho.
+
+Tal anexação, talvez por não ter correspondido aos interêsses e comodidade dos povos da região. não chegou a ter completa execução, pelo que o lugar de Pogido continuou pràticamente integrado na freguesia de Gondoriz, a que aliás sempre pertenceu religiosamente.
+
+Nestas condições, em face de representação dos respectivos chefes de família e tendo em vista o parecer emitido pela comissão nomeada por portaria de 5 de Novembro de 1943 e as informações prestadas pelo governador civil do distrito de Viana do Castelo;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A povoação de Pogido, da freguesia de Aguiã, do concelho de Arcos de Valdevez, é anexada à freguesia de Gondoriz, do referido concelho, da qual fica fazendo parte, para os efeitos legais.
+
+Art. 2.º É revogada a lei n.º 531, de 17 de Maio de 1916.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Junho de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41359-1957-253392
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41359-1957-253392
+  content_url: https://files.diariodarepublica.pt/1s/1957/11/25600/10681068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4afb2c72f907298d38c713ea4708fa394ae0a5c1efa839251f4b27d39a3ef8f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:00Z'
+  checked_at: '2026-12-07T11:58:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41359
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/25600/10681068.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/25600/10681068.pdf)
+
+A transferência dos serviços da Faculdade de Direito da Universidade de Lisboa para o seu novo e vasto edifício torna indispensável a ampliação do respectivo quadro do pessoal técnico e menor.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O quadro do pessoal técnico e menor da Faculdade de Direito da Universidade de Lisboa passa a ser o seguinte:
+
+Pessoal técnico:
+
+1 segundo-bibliotecário.
+1 terceiro-bibliotecário.
+4 catalogadores.
+
+Pessoal menor:
+
+4 contínuos de 1.ª classe.
+6 contínuos de 2.ª classe.
+1 guarda de 1.ª classe.
+1 guarda de 2.ª classe.
+8 serventes.
+
+Art. 2.º É ampliado de um aspirante o quadro do pessoal da secretaria da Universidade de Lisboa, fixado pelo Decreto-Lei n.º 38 692, de 21 de Março de 1952.
+
+§ único. Um dos aspirantes do quadro a que se refere o presente artigo prestará serviço na Faculdade de Direito, nas condições estabelecidas pelo artigo 1.º do Decreto-Lei n.º 38 841, de 29 de Julho de 1952, para funcionários de idêntica categoria da Universidade de Coimbra.
+
+Art. 3.º Os contínuos, guardas e serventes têm direito à concessão do fardamento, ficando, porém, sujeitos às condições que de futuro vierem a ser fixadas quanto ao seu pagamento.
+
+Art. 4.º Os funcionários do quadro actual da Faculdade irão ocupar, sem dependência de qualquer formalidade, lugares da mesma categoria no novo quadro.
+
+§ 1.º Pelo que respeita ao pessoal técnico, poderá o Ministro da Educação Nacional, sobre proposta fundamentada da Faculdade, prover os actuais funcionários em quaisquer lugares de categoria superior.
+
+§ 2.º Os contínuos de 2.ª classe que actualmente prestam serviço além do quadro serão providos em lugares da mesma categoria do quadro.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Novembro de 1957. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

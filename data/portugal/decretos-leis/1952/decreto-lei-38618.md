@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38618-1952-602501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38618-1952-602501
+  content_url: https://files.diariodarepublica.pt/1s/1952/01/01900/02620262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5bae6facb779cf3e84b3ee7fd2d31171f7257dd88a977143edc54aec4396f1c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:21Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38618
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/01/01900/02620262.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/01/01900/02620262.pdf)
+
+Verificou-se que uma das causas de atraso na entrega de encomendas postais internacionais resulta da necessidade de organizar um processo fiscal para cobrança de multa devida pela falta de declaração de carga. Por isso, a fim de permitir um rápido levantamento das encomendas postais e tendo em vista a simplificação dos serviços em todas as casas fiscais, sem que daí advenham prejuízos para a Fazenda Nacional, há vantagem em modificar o disposto no § 4.º do artigo 9.º da tabela de emolumentos consulares, aprovada pelo Decreto n.º 20:253, de 25 de Agosto de 1931.
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É eliminado o § 5.º do artigo 9.º da tabela de emolumentos consulares, aprovada pelo Decreto n.º 20:253, de 25 de Agosto de 1931.
+
+Art. 2.º O § 4.º do artigo 9.º da tabela aludida no artigo anterior passa a ter a seguinte redacção:
+
+§ 4.º Quando na alfândega se apresente conhecimento de mercadoria sem declaração de carga correspondente, o recebedor ou consignatário dessa mercadoria pagará o triplo da taxa de emolumento consular, a cobrar como receita do Estado, pelo respectivo bilhete de despacho. Poderá, contudo, a alfândega, em face de motivos atendíveis, marcar um prazo para a apresentação da declaração, devidamente visada e datada da época própria, caucionando, entretanto, o interessado, por depósito, a importância devida. São isentas do agravamento da taxa, só pagando o emolumento consular, as mercadorias que tenham sido transaccionadas em viagem, as que entrem nos portos portugueses com conhecimentos originais ou opção para portos não mencionados, as que, embarcadas em navios entrados em portos portugueses, para receber ordens, sejam vendidas no País e as que venham desacompanhadas de declaração de carga por não existir representante consular português na localidade de onde foram expedidas.
+
+Art. 3.º Este decreto entra imediatamente em vigor e não é aplicável aos casos ainda pendentes, em que foi iniciado procedimento nos termos da legislação que vigorava.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Janeiro de 1952. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

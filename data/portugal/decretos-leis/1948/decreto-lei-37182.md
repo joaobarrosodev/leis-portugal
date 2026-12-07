@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37182-1948-369423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37182-1948-369423
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/27300/13001300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a289ebb5d00de70df30c671da85cb561159fb68c7cf04fb4846c8a00bbf5cdb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:40Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37182
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27300/13001300.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27300/13001300.pdf)
+
+Pretende a benemérita D. Teresa Maria da Silva Vasconcelos Porto fazer a doação ao Estado do prédio onde actualmente está instalada a escola de Vale de Mendiz, concelho de Alijó, e da importância de 200.000$ para a manutenção de uma cantina na mesma escola.
+
+A autorização para se aceitar a doação do prédio está prevista no Decreto-Lei n.º 31:156, de 3 de Março de 1941, e a que importa para se efectivar a doação dos fundos para a sustentação da cantina é o objecto do presente diploma.
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Governo, pelo Ministério da Educação Nacional, a aceitar de D. Teresa Maria da Silva Vasconcelos Porto a importância de 200.000$ para a manutenção de uma cantina na escola de Vale de Mendiz, concelho de Alijó, à qual será dado o nome de Cantina Escolar D. Teresa Silva.
+
+Art. 2.º A administração da cantina será autónoma e atribuída a uma comissão nomeada pelo Ministro da Educação Nacional, da qual fará parte, como presidente, a benemérita ou um seu representante.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Novembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

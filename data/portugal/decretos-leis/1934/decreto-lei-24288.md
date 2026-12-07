@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24288-1934-458399
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24288-1934-458399
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/18000/14381439.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9056cf6a5666f175cfe816a41586a9899bfec60332ccad1c948d70b7bb9ad6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,101 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:57Z'
+  checked_at: '2026-12-07T11:58:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24288
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18000/14381439.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18000/14381439.pdf)
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro, constituído em comissão revisora de pautas;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É inserido na pauta de importação o seguinte artigo:
+
+Artigo 1:002-A — Escôvas para dentes:
+
+Pauta máxima | Uma | $04
+Pauta mínima | Uma | $02
+
+Art. 2.º É inserido na pauta de exportação o seguinte artigo:
+
+Artigo 112-A — Madeira em cêstos | Tonelada | $05
+
+Art. 3.º É alterada como segue a redacção dos seguintes artigos da pauta de importação:
+
+Artigo 913 — Gravuras e estampas.
+Artigo 1:008 — Escôvas para uso pessoal não especificadas.
+
+Art. 4.º São assim alteradas a redacção e taxas do artigo 1:058 da pauta de importação:
+
+Artigo 1:058 — Pérolas e gemas, artificiais, sôltas:
+
+Pauta máxima | Quilograma | 3$60
+Pauta mínima | Quilograma | 1$80
+
+Art. 5.º São assim alteradas as taxas do artigo 962 da pauta de importação:
+
+Artigo 962 — Bijutarias:
+
+Pauta máxima | Quilograma | 5$40
+Pauta mínima | Quilograma | 2$70
+
+Art. 6.º É eliminado da pauta de importação o artigo 912.
+
+Art. 7.º São inseridas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões:
+
+Botões com pérolas ou gemas artificiais — Artigo 962.
+Escôvas para dentes — Artigo 1:002-A.
+
+Art. 8.º As rubricas do índice remissivo da pauta de importação:
+
+Contas imitando pérolas.
+Escôvas para uso pessoal.
+Estampas com ou sem relêvo, a mais de uma côr.
+Fotografias a mais de uma côr.
+Gemas artificiais.
+Gravuras a mais de uma côr.
+Pérolas artificiais.
+
+são substituídas respectivamente pelas seguintes:
+
+Contas sôltas imitando pérolas.
+Escôvas para uso pessoal não especificadas.
+Estampas com ou sem relêvo.
+Fotografias.
+Gemas artificiais, sôltas.
+Gravuras.
+Pérolas artificiais, sôltas.
+
+Art. 9.º São alteradas como segue as remissões das rubricas seguintes do índice remissivo da pauta de importação:
+
+Botões imitando pérolas — Artigo 962.
+Estampas com ou sem relêvo, recortadas e coladas em cartão, para presépios — Artigo 913.
+Fotografias dobradas em forma de livro, com excepção dos bilhetes postais — Artigo 913.
+
+Art. 10.º São eliminadas do índice remissivo da pauta de importação as seguintes rubricas:
+
+Brincos de pérolas ou gemas, artificiais.
+Colares de pérolas ou gemas, artificiais.
+Estampas com ou sem relêvo, a uma só côr.
+Fotografias a uma só côr.
+Gravuras a uma só côr.
+Pulseiras de pedras artificiais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Agosto de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

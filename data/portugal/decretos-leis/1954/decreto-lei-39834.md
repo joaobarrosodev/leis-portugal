@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39834-1954-678575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39834-1954-678575
+  content_url: https://files.diariodarepublica.pt/1s/1954/10/22000/11651166.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:13:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09961d42b95c18d08b9d3d948b62b8219a5028d7bf9370307f7bb4ead1f70cd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:13:53Z'
+  checked_at: '2026-12-07T11:58:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39834
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/22000/11651166.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/22000/11651166.pdf)
+
+Tendo sido encontradas dificuldades administrativas que se opõem à definitiva arrumação dos quadros do pessoal civil em serviço nas forças aéreas, nos termos das disposições que recentemente têm promovido a reorganização e ampliação das mesmas forças;
+
+Tornando-se imperiosa a solução de um problema que não pode manter-se em aberto sem grave prejuízo para a urgente preparação da aeronáutica militar e sendo ainda indispensável, por efeito das leis gerais da contabilidade e administração pública, dar sanção legal aos actos praticados durante a actual gerência relativos ao referido pessoal civil;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As habilitações literárias exigidas pelo artigo 9.º do Decreto-Lei n.º 39 403, de 27 de Outubro de 1953, para o provimento dos diversos lugares dos quadros do pessoal civil das forças aéreas sofrem as correcções seguintes:
+
+a) Agentes técnicos de engenharia — respectivo curso, dando-se preferência aos habilitados no Instituto Profissional dos Pupilos do Exército;
+
+b) Tradutores — 2.º ciclo liceal e capacidade profissional comprovada em exame de provas públicas;
+
+c) Desenhadores — um curso industrial de formação ou o 2.º ciclo dos liceus e capacidade profissional demonstrada em exame de provas públicas;
+
+d) Escriturários e fiéis de armazém de 1.ª classe — um curso comercial de formação ou o 2.º ciclo dos liceus ou ainda o curso de furriel das forças armadas, do quadro permanente ou de complemento;
+
+e) Escriturários de 2.ª classe e dactilógrafos — 1.º ciclo dos liceus ou ciclo preparatório do ensino técnico profissional;
+
+f) Mestres, contramestres, operários especiais e fotógrafos — qualquer curso industrial, o 1.º ciclo dos liceus ou o ciclo preparatório do ensino técnico profissional e capacidade profissional comprovada em exame de provas públicas;
+
+g) Motoristas, condutores auto, porteiros, contínuos, telefonistas, fiéis de armazém de 2.ª classe, ajudantes de fiel, guardas de armazém, auxiliares de escrita, operários especializados, ajudantes de oficina e cozinheiros — a 4.ª classe do ensino primário;
+
+h) Serventes e ajudantes de cozinheiro — a 3.ª classe do ensino primário.
+
+Art. 2.º A nomeação e colocação do pessoal civil a que se refere o § único do artigo 9.º do Decreto-Lei n.º 39 403, de 27 de Outubro de 1953, será efectuada, sem dependência de quaisquer formalidades legais, incluindo o visto do Tribunal de Contas e posse, por meio de relações aprovadas pelo Ministro da Defesa Nacional e publicadas na Ordem à Aeronáutica.
+
+§ 1.º São considerados, desde 1 de Janeiro do corrente ano, providos definitivamente nas condições do presente artigo, e nos cargos ou categorias para cada um indicados, os indivíduos constantes das relações publicadas na Ordem à Aeronáutica n.º 4, 2.ª série, de 10 de Maio de 1954.
+
+§ 2.º O disposto no corpo deste artigo poderá também ser aplicável ao pessoal civil das bases aéreas n.ºs 5 e 6 e aeródromo-base n.º 1 que, não tendo sido provido definitivamente, por falta de vaga, seja colocado nos lugares vagos dos quadros das restantes bases ou das Oficinas Gerais de Material aeronáutico, por decisão do Ministro da Defesa Nacional.
+
+Art. 3.º Até serem preenchidos os respectivos quadros das forças aéreas, poderão ser satisfeitas, pelas verbas inscritas no orçamento ordinário para pessoal assalariado eventual e dentro dos limites das mesmas, as remunerações devidas ao pessoal civil actualmente em exercício, independentemente da natureza das funções que desempenha.
+
+Art. 4.º Nos termos do artigo 10.º do Decreto-Lei n.º 39 403, de 27 de Outubro de 1953, serão inscritos na Caixa Geral de Aposentações os actuais contratados e assalariados civis em serviço na Aeronáutica ainda não subscritores.
+
+Tanto a estes como aos já inscritos ser-lhes-á levado em conta, para efeitos de aposentação, todo o tempo de serviço anteriormente prestado, na situação de civil ou militar, mediante o pagamento da quota legal e respectivas indemnizações à referida Caixa.
+
+§ único. A regularização da situação de todo o pessoal civil contratado ou assalariado em serviço nas forças aéreas, relativamente à contagem do tempo do serviço, deverá ser requerida directamente pelos interessados à Caixa Geral de Aposentações.
+
+Art. 5.º Em conta da verba destinada a satisfação de despesas militares extraordinárias poderá o Ministro da Defesa Nacional colocar fora do quadro, na situação de supranumerários, os oficiais, sargentos e especialistas necessários à formação de novas esquadras ou outras unidades das forças aéreas constituídas para além das normas legalmente existentes em tempo de paz, bem como, com dispensa das formalidades legais, admitir, a título extraordinário, como contratado ou como assalariado e independentemente da natureza das respectivas funções, o pessoal civil que, além do fixado nos quadros, for eventualmente necessário à formação das novas unidades ou para cumprimento das obrigações internacionais.
+
+Art. 6.º É aumentado de um fotógrafo, um porteiro e de duas telefonistas o quadro orgânico do Subsecretariado de Estado da Aeronáutica, constante do quadro I anexo ao Decreto-Lei n.º 39 071, de 31 de Dezembro de 1952.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Outubro de 1954. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

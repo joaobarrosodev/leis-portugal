@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41634-1958-353499
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41634-1958-353499
+  content_url: https://files.diariodarepublica.pt/1s/1958/05/10900/03490350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:06:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 378beb4244b99dc15f7faa182a54595303d42e1e650d856e6073d7232fea029c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:06:25Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41634
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/10900/03490350.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/10900/03490350.pdf)
+
+Mantendo-se as razões que determinaram a publicação do Decreto-Lei n.º 29 602, de 16 de Maio de 1939, que ampliou a competência administrativa do Arsenal do Alfeite, e considerando que este diploma se encontra revogado por a sua doutrina ter sido estabelecida com base numa alteração da primeira parte da alínea c) do artigo 6.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937, que, por seu turno, foi também revogada pelo Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. As despesas com obras ou com aquisição de material até 100.000$ a efectuar pelo Arsenal do Alfeite podem ser autorizadas pelo respectivo administrador, que, igualmente, poderá autorizar a dispensa da realização de concurso e da celebração de contrato escrito nas mesmas despesas até 50.000$.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Maio de 1958. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

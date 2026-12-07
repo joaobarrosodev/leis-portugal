@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30763-1940-195038
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30763-1940-195038
+  content_url: https://files.diariodarepublica.pt/1s/1940/09/22600/11631163.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3f1a03b224abafd38f4a17b1ac122df00db65aa63364dafe35e7cc5ab7dd2f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:13Z'
+  checked_at: '2026-12-07T11:58:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30763
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/09/22600/11631163.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/09/22600/11631163.pdf)
+
+O decreto-lei n.º 27:424, de 31 de Dezembro de 1936, que aprovou e pôs em vigor o novo Código Administrativo, criou uma comissão com a incumbência de propor ao Govêrno o que julgasse conveniente ao aperfeiçoamento do referido Código e à sua redacção definitiva.
+
+Desempenhou-se essa comissão do encargo; mas acresceu-lhe posteriormente a missão de reünir e estudar os alvitres e sugestões respeitantes ao estatuto e à lei orgânica das juntas gerais dos distritos autónomos das ilhas adjacentes, às quais o Código, por via dêstes diplomas, se tornou extensivo, começando ali a vigorar em Janeiro de 1940.
+
+Êste último trabalho, que, nos termos do artigo 15.º do decreto-lei n.º 30:214, de 22 de Dezembro de 1939, só deverá concluir-se nos fins de Outubro de 1940, impede o Govêrno de publicar a redacção definitiva do Código a tempo de regular as eleições dos corpos administrativos, que deveriam realizar-se no corrente ano.
+
+Considerando porém que nas próximas eleições e correspondente constituição dos órgãos de administração local convém observar algumas das propostas já feitas e aceites pelo Govêrno, que envolvem modificações na estrutura daqueles órgãos e na forma de designação dos seus vogais, e que tal facto aconselha que essas eleições se façam sòmente depois da publicação definitiva do Código Administrativo;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As eleições administrativas, que deviam efectuar-se no continente e ilhas adjacentes a partir de Outubro de 1940, realizar-se-ão no ano de 1941, após a publicação do Código Administrativo na sua redacção definitiva, pela forma e nas datas que nêle se estabelecerem.
+
+Art. 2.º É prorrogado até às futuras eleições o mandato dos vogais dos corpos administrativos e dos conselhos provinciais, municipais e paroquiais.
+
+Art. 3.º Emquanto não fôr publicado o Código Administrativo em redacção definitiva, a exclusão, a declaração de perda do mandato e bem assim a substituição dos vogais eleitos, quer dos corpos administrativos quer dos conselhos provinciais, municipais e paroquiais, são da exclusiva competência do Ministro do Interior.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Setembro de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

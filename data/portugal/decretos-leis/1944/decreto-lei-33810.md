@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33810-1944-549868
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33810-1944-549868
+  content_url: https://files.diariodarepublica.pt/1s/1944/07/16000/06790679.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e1d123f71b251674b31223e83bf505e09f1386a63086ff8e79ee6e8f5d4ef1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:15Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33810
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/07/16000/06790679.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/07/16000/06790679.pdf)
+
+Considerando o que foi exposto pelo Ministério da Economia;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É concedida à firma Manufactura Nacional de Borracha, sociedade anónima de responsabilidade limitada, isenção de direitos de importação aos maquinismos destinados à montagem da instalação de uma fábrica de pneus, desde que o referido material não possa ser econòmicamente obtido na indústria nacional dentro do prazo concedido para conclusão da instalação.
+
+A instalação será conforme o plano superiormente aprovado a que alude a cláusula 13.ª do alvará n.º 2, de 20 de Fevereiro de 1940, passado pelo Ministério do Comércio e Indústria e publicado no Diário do Govêrno n.º 45, 2.ª série, de 24 do referido mês de Fevereiro.
+
+Art. 2.º Para efeito do disposto no artigo anterior, deve a emprésa beneficiária, ao solicitar isenção de direitos relativa ao mesmo material, instruir os respectivos requerimentos com listas, em triplicado, do material a importar ou já entrado no País para o fim indicado no artigo 1.º, indicando suas características essenciais, valor e despesas acessórias, incluindo direitos de importação, a fim de ser ouvida a Direcção Geral da Indústria sôbre se os maquinismos estão incluídos no projecto das instalações aludido na condição 13.ª do citado alvará e se podem ser econòmicamente produzidos no País.
+
+Art. 3.º O material a que se refere êste diploma, quando desviado do destino mediante o qual beneficiou da isenção de direitos, considera-se em descaminho de direitos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Julho de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32112-1942-316286
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32112-1942-316286
+  content_url: https://files.diariodarepublica.pt/1s/1942/06/15000/05330534.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d8ac934cfab54569abe1c76d7b19efcbedb771182ea16256581d5c8b7dfc520
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +90,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:54Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32112
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/15000/05330534.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/15000/05330534.pdf)
+
+Com a publicação do decreto-lei n.º 30:850, de 5 de Novembro de 1940, pretendeu o Govêrno defender e acàutelar os direitos e legítimos interêsses de terceiros, obrigando, para tal, todos os utentes de moinhos, lagares e azenhas, que utilizam as águas como fôrça motriz sem o cumprimento das disposições legais vigentes, à sua legalização.
+
+Foi nesse diploma consignado como limite de tempo, para êsses efeitos, a data de 31 de Dezembro de 1941.
+
+Atendendo, no entanto, a que, se por um lado foi difícil aos serviços respectivos organizar um cadastro rigoroso do número dêsses engenhos dentro do prazo estipulado, muitos foram também os seus utentes que, por circunstâncias várias, não requereram em tempo devido as respectivas legalizações;
+
+Atendendo a que êsse cadastro se encontra agora completo, permitindo pelo seu conhecimento uma mais equitativa aplicação das disposições da lei;
+
+E atendendo a que pela elaboração dêsse cadastro se vem a reconhecer que existem ainda 11:603 engenhos por legalizar, pôsto que já sejam em número de 24:299 os que estejam ao abrigo das disposições prescritas;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O limite de prazo estabelecido no § 3.º do artigo único do decreto-lei n.º 30:850, de 5 de Novembro de 1940, fica prorrogado até 31 de Dezembro de 1942.
+
+Art. 2.º Findo que seja o prazo estipulado no artigo anterior, ficarão os utentes dos engenhos não legalizados proïbidos de os poder utilizar, para efeitos da sua laboração, sob pena de, em caso contrário, lhes ser imediatamente aplicado o preceituado no n.º 2.º do artigo 279.º do regulamento dos serviços hidráulicos, aprovado por decreto de 19 de Dezembro de 1892, modificado por decreto de 21 de Janeiro de 1897.
+
+Art. 3.º Mantêm-se, para todos os efeitos, as restantes disposições do decreto-lei n.º 30:850, até ao limite da prorrogação agora estabelecido.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Junho de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

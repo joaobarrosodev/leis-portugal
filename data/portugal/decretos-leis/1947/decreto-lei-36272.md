@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36272-1947-185529
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36272-1947-185529
+  content_url: https://files.diariodarepublica.pt/1s/1947/05/10700/04130413.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:40:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 87c284331b8d12e7c67761344126af44e00c48afba719315714803d0aab47cf2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:40:56Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36272
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/10700/04130413.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/10700/04130413.pdf)
+
+Considerando que se torna necessário facilitar o recrutamento de funcionários para a 1.ª categoria do quadro geral administrativo dos serviços externos do Ministério do Interior, sem que deixe de se manter a exigência mínima da licenciatura em Direito e o sistema de concurso de habilitação em vigor;
+
+Considerando que da providência adoptada pelo decreto-lei n.º 35:713, que deu nova redacção ao n.º 1.º do artigo 485.º do Código Administrativo, não podem resultar efeitos imediatos de modo a garantir-se o provimento das vagas existentes e o funcionamento, em bases razoáveis, da inspecção administrativa a cargo do Ministério do Interior;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Aos concursos de promoção à 3.ª classe da 1.ª categoria do quadro geral administrativo dos serviços externos do Ministério do Interior que forem abertos em 1947 e 1948 poderão ser admitidos os funcionários da 2.ª categoria que sejam licenciados em Direito e os licenciados em Direito com a informação final mínima de bom que satisfaçam os requisitos dos n.os 1.º a 8.º do artigo 460.º do Código Administrativo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Maio de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA. — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26209-1936-687818
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26209-1936-687818
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/01100/00640065.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab1a45264d8314ab0e05a869545cdd42840dad84bd70badfca59f68d57e92f60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,63 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:34Z'
+  checked_at: '2026-12-07T11:58:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26209
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01100/00640065.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01100/00640065.pdf)
+
+Pelo decreto-lei n.º 22:542, de 18 de Maio de 1933, foi modificada a forma de cobrança do imposto sôbre vinho no distrito de Aveiro e no concelho de Mira, do distrito de Coimbra, cuja receita se destina à Junta Autónoma da barra e ria de Aveiro.
+
+Várias reclamações continuaram a ser apresentadas no sentido de se abolir tal imposto, por dêle resultar agravamento para alguns dos concelhos que menos beneficiavam do desenvolvimento da referida barra e ria.
+
+Procurou o Govêrno atender, na medida do possível, tais reclamações e por isso vem estabelecer, sem prejuízo daquela Junta, uma forma mais equitativa na arrecadação das suas receitas.
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É abolido, a partir de 1 de Janeiro de 1936, o imposto especial sôbre o vinho vendido nos concelhos do distrito de Aveiro e concelho de Mira, do distrito de Coimbra, a que se refere o artigo 3.º e § único do decreto-lei n.º 22:542, de 18 de Maio de 1933.
+
+§ único. Continuará porém a cobrar-se o imposto sôbre vinho e bebidas alcoólicas que se venderem para consumo na cidade de Aveiro, estabelecido no artigo 6.º do citado decreto-lei n.º 22:542.
+
+Art. 2.º Os adicionais a que se refere o artigo 2.º do decreto-lei n.º 22:542 são substituídos pelos seguintes:
+
+Sôbre a contribuïção predial liquidada:
+
+12 por cento no concelho de Aveiro;
+
+11 por cento nos concelhos de Ílhavo e Murtosa;
+
+10 por cento nos concelhos de Albergaria-a-Velha, Estarreja, Ovar, Vagos e Mira;
+
+9 por cento nos restantes concelhos do distrito de Aveiro.
+
+Sôbre a contribuïção industrial liquidada:
+
+10 por cento nos concelhos de Aveiro, Ílhavo e Murtosa;
+
+9 por cento nos concelhos de Albergaria a-Velha, Estarreja, Ovar, Vagos e Mira;
+
+7 por cento nos restantes concelhos do distrito de Aveiro.
+
+Art. 3.º O produto dos adicionais de que trata o artigo anterior constitue receita da Junta Autónoma da barra e ria de Aveiro.
+
+Art. 4.º As diferenças resultantes das novas percentagens serão, para o ano de 1936, liquidadas adicionalmente.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Janeiro de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.
+
+(Para ser presente à Assemblea Nacional).

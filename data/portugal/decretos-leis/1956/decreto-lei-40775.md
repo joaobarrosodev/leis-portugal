@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40775-1956-232569
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40775-1956-232569
+  content_url: https://files.diariodarepublica.pt/1s/1956/09/19200/13931394.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8bc6bd45458d8ec19aca03838a2a85aa2a27fec8c4f4a7bc70f3f312a1fb6f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:11Z'
+  checked_at: '2026-12-07T11:58:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/09/19200/13931394.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/09/19200/13931394.pdf)
+
+Revêem-se no presente diploma as condições de admissão dos beneficiários das caixas sindicais de previdência e das caixas de reforma ou de previdência à continuação facultativa da sua inscrição nas mesmas caixas, eliminando-se as restrições derivadas da mudança de residência para as províncias ultramarinas.
+
+Algumas daquelas instituições já abrangem obrigatôriamente profissionais que, ao serviço de empresas do continente, exercem funções no ultramar português, e parece evidente o interesse de assegurar aos beneficiários que devam deixar de pertencer a qualquer das mesmas caixas identidade de direitos enquanto residirem em território nacional.
+
+Por outro lado, adaptam-se às caixas de reforma ou de previdência destinadas à inscrição de trabalhadores de conta de outrem as regras de constituição dos corpos gerentes das caixas sindicais de previdência, no sentido de maior assimilação das normas regulamentares de umas e outras instituições.
+
+Pela menor intervenção dos organismos corporativos na criação daquelas caixas e pela destacada posição das entidades patronais nas privativas do pessoal de uma empresa ou grupo de empresas estabelecem-se para o conselho geral as mesmas regras de constituição das direcções e mantém-se nas de empresa a designação directa dos seus representantes pelas entidades contribuintes.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º Os beneficiários das caixas sindicais de previdência e das caixas de reforma ou de previdência com entidades patronais contribuintes que, por qualquer circunstância, devam deixar de pertencer a certa caixa e não estejam em situação legal de poderem inscrever-se noutra daquelas categorias poderão requerer, antes do cancelamento, a continuação da sua inscrição para o conjunto das modalidades de invalidez, velhice e morte.
+
+§ único. A faculdade prevista neste artigo não é extensiva aos beneficiários que devam deixar de pertencer à caixa por haverem cessado o exercício da profissão determinante da sua inscrição ou por terem transferido a sua residência para o estrangeiro, se na inscrição a que respeita o pedido de continuação facultativa não contarem, pelo menos, três anos de contribuição.
+
+Art. 2.º Só poderá ser concedida a continuação de inscrição aos beneficiários que não sejam considerados inválidos, nos termos previstos no regulamento da caixa respectiva, e que passem a pagar as contribuições estabelecidas em normas aprovadas pelo Ministro das Corporações e Previdência Social.
+
+Art. 3.º Aos beneficiários admitidos à continuação facultativa de inscrição será assegurada a manutenção dos benefícios previstos no regulamento da caixa respectiva, com as seguintes restrições:
+
+a) Os benefícios de invalidez apenas serão concedidos quando os interessados venham a ser declarados definitivamente inválidos para qualquer profissão;
+
+b) Os beneficiários que transfiram a sua residência para o estrangeiro perdem, enquanto se conservarem ausentes do País, os benefícios previstos para as modalidades de invalidez e velhice.
+
+Art. 4.º O pagamento actualizado das contribuições devidas é condição indispensável para a concessão dos benefícios resultantes da inscrição autorizada nos termos dos artigos anteriores, a qual será cancelada logo que o inscrito esteja incurso em mora por um ano no pagamento daquelas contribuições.
+
+Art. 5.º É aplicável à composição e designação das direcções e dos conselhos gerais das caixas de reforma ou de previdência para cujas receitas concorram entidades patronais como contribuintes o disposto no artigo 30.º do Decreto-Lei n.º 33 533, de 21 de Fevereiro de 1944, incumbindo, quando se trate de caixas privativas do pessoal de uma empresa ou grupo de empresas, directamente às entidades patronais a designação dos seus representantes.
+
+Art. 6.º Ficam revogados o § 1.º do artigo 12.º da Lei n.º 1884, de 16 de Março de 1935, o § 1.º do artigo 47.º e o artigo 49.º do Decreto n.º 28 321, de 27 de Dezembro de 1937, e o artigo 1.º do Decreto-Lei n.º 38 775, de 5 de Junho de 1952.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Setembro de 1956. — ANTÓNIO DE OLIVEIRA SALAZAR — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

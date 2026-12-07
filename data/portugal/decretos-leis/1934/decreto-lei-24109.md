@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24109-1934-465867
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24109-1934-465867
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/15100/11881189.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:05:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a9a7761fe1ab0fbd6066e9f99b57f5c22dfd29cc87b629adeb88ac1f0498a9a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:05:51Z'
+  checked_at: '2026-12-07T11:58:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24109
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/15100/11881189.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/15100/11881189.pdf)
+
+Sendo necessário ir preparando a arrumação de determinados organismos regionais do Ministério da Agricultura, por forma a facilitar a futura reorganização global de todos os seus serviços, e
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São extintos os Postos Agrários de Aveiro, Guimarãis, Castro Verde e Alto Mondego.
+
+Art. 2.º Fica a cargo, respectivamente, dos Postos Agrários de Viseu e de Beja a liquidação dos Postos Agrários do Alto Mondego e de Castro Verde, devendo as despesas inerentes ser suportadas até final pelas verbas orçamentais designadas no orçamento do Ministério da Agricultura àqueles dois primeiros organismos.
+
+§ único. Por virtude do disposto neste artigo, ficam autorizados os Postos Agrários de Viseu e de Beja a empregar nas despesas que efectuarem com as liquidações referidas e até 30 de Junho do corrente ano, respectivamente, os saldos das verbas consignadas nas diferentes rubricas, artigos e números do capítulo 4.º do orçamento do Ministério da Agricultura para o ano económico de 1933-1934 aos Postos Agrários do Alto Mondego e Castro Verde.
+
+Art. 3.º A partir de 30 de Junho de 1934 o Pôsto Agrário de Viana do Alentejo passará a denominar-se Delegação da Estação de Fruticultura.
+
+Art. 4.º Além das sub-regiões em que por lei exerce actualmente a sua acção, o Pôsto Agrário de Braga passá-la-á a exercer também nas 4.ª e 5.ª sub-regiões a que se refere o artigo 52.º do decreto n.º 20:526, de 6 de Novembro de 1931.
+
+Art. 5.º Ficam a cargo do Pôsto Agrário de Viseu e até ulterior resolução do Ministério da Agricultura as actuais instalações do Pôsto Agrário do Alto Mondego.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Junho de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

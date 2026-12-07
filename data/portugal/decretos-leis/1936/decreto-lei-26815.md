@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26815-1936-358956
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26815-1936-358956
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/16900/08410842.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 880218ccf559589bbd9dd83323925defdfe1119cd6e2c9e2abc332280ffa96bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:01Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26815
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/16900/08410842.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/16900/08410842.pdf)
+
+Tendo a Junta de Freguesia da Murtosa sido autorizada, pelos despachos do Ministro do Interior, de 11 de Dezembro de 1935, e do Sub-Secretário de Estado das Finanças, de 8 de Abril do ano corrente, a contrair um empréstimo da importância de 100.000$, na Caixa Geral de Depósitos, Crédito e Previdência, destinados a satisfazer os encargos resultantes da aceitação da doação que, para fins de caridade, beneficência e instrução, fez à freguesia D. Maria das Dores Tavares de Sousa;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É a Junta de Freguesia da Murtosa, do concelho do mesmo nome, autorizada a hipotecar à Caixa Geral de Depósitos, Crédito e Previdência, para garantia de um empréstimo de 100.000$ que na mesma vai contrair, os prédios que D. Maria das Dores Tavares de Sousa lhe doou, por escritura pública de 30 de Novembro de 1934, e que são: «terra sita na Lagoa do Fiadeiro, ou Lagoa do Ribeiro», da Murtosa, com todas as bemfeitorias, entre as quais um edifício moderno, sede da Junta, da Casa do Povo, dos Escoteiros, e que confina: pelo norte com Manuel Carrabau e outro, pelo sul com o cômoro, pelo nascente com João Pedro de Oliveira Canelão e pelo poente com o caminho; «terra sita nas baixas da Insua», da freguesia da Murtosa, denominada «a da Cameira» a confinar do norte com o caminho, do sul com a regueira, do nascente com o cômoro; «terra sita no Ameiro de Pardelhas», da Murtosa, a confinar pelo norte com Júlio César Vaz Caramona, sul com a estrada, nascente com o caminho e poente com herdeiros de Maria Custódia de Oliveira; «terra sita no Moradal» da freguesia de Bunheiro, que confronta pelo norte com o caminho, sul e nascente com António Joaquim André Marrinhas e do poente com Manuel Joaquim dos Santos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Julho de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

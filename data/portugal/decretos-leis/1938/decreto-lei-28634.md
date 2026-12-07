@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28634-1938-367850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28634-1938-367850
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/10100/07470747.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:16:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8e720a7cf8bd385ebb03977e0e092310e84d6bc46d2562616e2394b6b51ee9ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:16:59Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28634
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/10100/07470747.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/10100/07470747.pdf)
+
+A Câmara Municipal da Ribeira Grande representou ao Govêrno sôbre a conveniência de serem tornadas extensivas a toda a vila da Ribeira Grande, e não apenas à parte alta da vila, denominada Rosário, as disposições do decreto-lei n.º 26:859, de 1 de Agosto de 1936, que regulou o serviço de abastecimento de águas a diversas povoações do respectivo concelho, e bem assim que seja reduzido para 2$50 o pagamento mensal, por avença, do fornecimento de uma pena de água de 5 litros por minuto, alegando que não precisa de avença mais elevada para satisfazer os encargos do serviço e que deseja evitar o descontentamento da população, constituída em parte por agricultores extremamente pobres.
+
+Sendo atendíveis as razões apresentadas pela Câmara Municipal da Ribeira Grande, resolve o Govêrno tomar o pedido em consideração.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As disposições do decreto-lei n.º 26:859, de 1 de Agosto de 1936, que regulou o serviço de abastecimento de águas às povoações de Ribeirinha, Ribeira Sêca, Rosário e Lomba de Santa Bárbara, do concelho da Ribeira Grande, serão aplicáveis à vila da Ribeira Grande e às povoações de Ribeirinha, Ribeira Sêca e Lomba de Santa Bárbara.
+
+Art. 2.º A água será fornecida por meio de avença mensal, cujo preço será fixado pela Câmara Municipal da Ribeira Grande, não podendo exceder 2$50 por cada pena de 5 litros por minuto.
+
+Art. 3.º No projecto de regulamento para o serviço de abastecimento de águas à vila da Ribeira Grande e às povoações de Ribeirinha, Ribeira Sêca e Lomba de Santa Bárbara, que se acha em estudo na Direcção Geral dos Serviços Hidráulicos e Eléctricos, serão introduzidas as modificações que se tornarem necessárias para o harmonizar com as disposições do presente diploma.
+
+Art. 4.º Fica revogado o artigo 7.º e o seu § único do decreto-lei n.º 26:859, de 1 de Agosto de 1936.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Maio de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

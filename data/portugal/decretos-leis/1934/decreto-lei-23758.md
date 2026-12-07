@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23758-1934-673244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23758-1934-673244
+  content_url: https://files.diariodarepublica.pt/1s/1934/04/08400/04530454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:10:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a516b194b2212b20bd9e7d69b490e9f5694483774cb95e9d57dfdaf91c335ed5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:10:01Z'
+  checked_at: '2026-12-07T11:58:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23758
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/08400/04530454.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/08400/04530454.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 31.º do decreto-lei n.º 22:789, de 30 de Junho de 1933, passa a ter a seguinte redacção:
+
+A Junta de Educação Nacional estabelecerá duas bôlsas, pelo menos, destinadas aos alunos mais distintos do último ano dos cursos das Escolas de Belas Artes de Lisboa e Pôrto e ainda uma aos conservadores adjuntos e tirocinantes do Museu Nacional de Arte Antiga, cujas provas de estágio demonstrem a vantagem de aperfeiçoamento no estrangeiro.
+
+Art. 2.º A importância destinada às bôlsas dos alunos das Escolas de Belas Artes poderá, quando se não preencham as condições necessárias a essa sua aplicação, ou quando esta a não absorva inteiramente, ser utilizada de acôrdo com o regulamento da secção de educação artística da Junta de Educação Nacional. A importância destinada à terceira bôlsa poderá, nas mesmas condições, ser também utilizada para a valorização e propaganda do referido Museu, especialmente em missões do seu pessoal superior, quer dentro quer fora do País.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Abril de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

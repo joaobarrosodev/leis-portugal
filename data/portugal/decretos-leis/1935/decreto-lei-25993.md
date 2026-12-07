@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25993-1935-536820
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25993-1935-536820
+  content_url: https://files.diariodarepublica.pt/1s/1935/10/24900/15921592.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f8eab019ac6649592c8694495847c58b937bb32fab98f83b361c90ae77f7c80b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:54Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/24900/15921592.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/24900/15921592.pdf)
+
+Existindo uma vaga no quadro dos professores das cadeiras e cursos anexos de desenho da Faculdade de Ciências da Universidade do Pôrto, torna-se indispensável providenciar no sentido de assegurar as respectivas regências durante o ano lectivo de 1935-1936. Assim,
+
+Atendendo ao representado pelo conselho escolar da mesma Faculdade e verificada a disponibilidade de verba;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Faculdade de Ciências da Universidade do Pôrto a contratar pessoa idónea para, durante o ano lectivo de 1935-1936, reger as cadeiras e cursos anexos de desenho.
+
+§ único. O prazo de validade do contrato caduca em 31 de Julho de 1936 se, antes desta data, nos termos da legislação vigente, não se efectuar o provimento definitivo, que, neste caso, determinará a imediata rescisão do mesmo contrato.
+
+Art. 2.º Os encargos resultantes da execução dêste decreto-lei serão satisfeitos pelas disponibilidades da dotação inscrita no capítulo 3.º, artigo 325.º «Pessoal dos quadros aprovados por lei», do orçamento da despesa do Ministério da Instrução Pública em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Outubro de 1935.— António Óscar de Fragoso Carmona — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

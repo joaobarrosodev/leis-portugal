@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37038-1948-374062
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37038-1948-374062
+  content_url: https://files.diariodarepublica.pt/1s/1948/09/20500/09330934.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6aebc5846400f2d78a21f801a52e3a46079f21a757b2b9fe34f0b1b6d90b98c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:01Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37038
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/20500/09330934.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/20500/09330934.pdf)
+
+Torna-se urgente fazer funcionar o bloco hospitalar do Instituto Português de Oncologia recentemente inaugurado. Pelo presente diploma providencia-se no sentido de se concederem àquele estabelecimento os meios financeiros para o efeito necessários até ao fim do ano económico corrente e, por outro lado, concedem-se, para o primeiro período de funcionamento do bloco hospitalar de que se trata, certas facilidades por forma a tornar mais rápida a consecução do objectivo que se pretende.
+
+Por se tratar de um estabelecimento também dependente do Ministério da Educação Nacional, aproveita-se este decreto-lei para dotar o Hospital Escolar com 400.000$, para aquisição de um aparelho de raios X, considerada de grande urgência, e para reforçar algumas das suas verbas cuja insuficiência perturbaria o regular funcionamento deste Hospital.
+
+Os encargos que a execução deste diploma acarreta totalizam perto de 4:000.000$. Cobrem-se, quase na sua totalidade, com o aumento do rendimento do imposto do jogo conseguido através das providências recentemente tomadas com a publicação do Decreto-Lei n.º 36:889, de 29 de Maio de 1948.
+
+Assim:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Educação Nacional, um crédito especial no montante de 3:911.440$, que figurará no segundo dos mencionados Ministérios na seguinte conformidade:
+
+Capítulo 3.º — Direcção-Geral do Ensino Superior e das Belas-Artes:
+
+Hospital Escolar
+
+Reforços:
+
+Artigo 249.º, n.º 1) «Móveis», alínea a) «Para aquisição de material corrente de utilização permanente» | 400.000$00 |
+Artigo 250.º, n.º 3) «De móveis», alínea a) «Para satisfação das despesas desta natureza com os objectos e artigos de utilização permanente» | 100.000$00 |
+Artigo 251.º, n.º 2) «Artigos de expediente e diverso material não especificado» | 1:100.000$00 |
+Artigo 252.º, n.º 1) «Luz, aquecimento, água, lavagem e limpeza» | 150.000$00 | 1:750.000$00
+
+Instituto Português de Oncologia
+
+Nova inscrição:
+
+Artigo 506.º «Outros encargos», n.º 2) «Subsídios a cofres ou organizações metropolitanas, coloniais ou estrangeiras», alínea a) «Para satisfação de todas as despesas resultantes do funcionamento do bloco hospitalar do Instituto» | | 2:161.440$00
+| | 3:911.440$00
+
+Art. 2.º Como compensação do crédito especial referido no artigo anterior é adicionada a importância de 3:761.440$ à epígrafe do capítulo 3.º, artigo 36.º «Imposto do jogo», do orçamento das receitas do Estado em vigor e anulada a quantia de 150.000$ na verba do n.º 1) do artigo 254.º, capítulo 3.º, do orçamento vigente do Ministério da Educação Nacional.
+
+Art. 3.º Fica o Instituto Português de Oncologia dispensado do cumprimento de quaisquer formalidades legais, incluindo a do visto do Tribunal de Contas, na realização das despesas em conta da dotação de 2:161.440$, inscrita por força do artigo 1.º do presente diploma, sob a alínea a) do n.º 2) do artigo 506.º, capítulo 3.º, do orçamento do Ministério da Educação Nacional, podendo a respectiva comissão directora admitir e dispensar livremente o pessoal a custear pela mesma dotação.
+
+Art. 4.º Este diploma entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Setembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

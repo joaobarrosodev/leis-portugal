@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26399-1936-686400
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26399-1936-686400
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/05400/02770277.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a2d59c85f64666286133ded315cf645e4ec16cd6640e4c8fb709344d23aa81c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:24Z'
+  checked_at: '2026-12-07T11:58:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26399
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05400/02770277.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05400/02770277.pdf)
+
+Atendendo a que se torna necessário assegurar ao Município de Setúbal os meios indispensáveis a uma perfeita execução do disposto no decreto-lei n.º 23:795, de 25 de Abril de 1934;
+
+Considerando o que foi exposto pela comissão administrativa daquele Município;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Câmara Municipal de Setúbal a cobrar por meio de contrato directo com os respectivos contribuintes a importância do imposto de consumo, a que se referem os decretos-leis n.os 23:795 e 24:113, respectivamente de 25 de Abril e de 29 de Junho de 1934, e que o último dêstes decretos fixou em 1:450.000$.
+
+Art. 2.º Na falta de acôrdo entre a Câmara Municipal e o contribuinte para a realização do contrato a que alude o artigo anterior será a importância do imposto fixada imediatamente pela Câmara.
+
+§ 1.º Da distribuïção feita nos termos dêste artigo cabe recurso para uma comissão constituída pelo vereador do pelouro da fiscalização, por um delegado da repartição de finanças e por um representante da junta de freguesia da área do estabelecimento do recorrente.
+
+§ 2.º O prazo para a interposição dêste recurso é de cinco dias, a contar da data da notificação ao interessado da importância que lhe foi arbitrada.
+
+Art. 3.º A importância do imposto distribuída a cada contribuinte será paga adiantadamente, podendo, a requerimento dos interessados, ser dividida em prestações trimestrais, se fôr superior a 100$ e inferior a 1.200$, e em prestações semestrais, se fôr igual ou inferior a 100$.
+
+Quando fôr igual ou superior a 1.200$ poderá ser paga em duodécimos, também adiantadamente.
+
+Art. 4.º As prestações semestrais e trimestrais serão pagas, respectivamente, nos meses de Janeiro e Julho, e de Janeiro, Abril, Julho e Outubro, até ao dia 5 de cada mês.
+
+Os duodécimos serão igualmente pagos até ao dia 5 de cada mês.
+
+Art. 5.º A falta de pagamento do imposto ou de qualquer das suas prestações e respectivos juros de mora nos quinze dias seguintes ao último do prazo do pagamento voluntário implica a caducidade do alvará do respectivo estabelecimento e dá lugar ao relaxe por todas as prestações vencidas e vincendas, acrescidas dos juros de mora.
+
+Art. 6.º Ficam revogadas as disposições em contrário do decreto n.º 23:795 e do regulamento aprovado pelo decreto n.º 24:579, de 20 de Outubro de 1934, designadamente as que se referem à constituïção de comissões incumbidas da distribuïção de contingentes e colectas e julgamento de recursos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Março de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31352-1941-330014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31352-1941-330014
+  content_url: https://files.diariodarepublica.pt/1s/1941/06/14800/05640565.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:50:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9015a865b6c6e51a8fc7b1813e76656d9e47603b18795d4760d27cb7c52796f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:50:09Z'
+  checked_at: '2026-12-07T11:58:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31352
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14800/05640565.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14800/05640565.pdf)
+
+As exigências do abastecimento público não se compadecem com longas estadias dos navios nos portos nem com interêsses que às vezes favorecem tais demoras. Chamam-se, por isso, à cooperação os intervenientes nas operações de carga e descarga, através da organização corporativa, do mesmo passo que se habilitam a Junta Nacional da Marinha Mercante e a Administração Geral do Pôrto de Lisboa com poderes excepcionais para resolver quaisquer embaraços.
+
+O Govêrno confia, porém, na boa vontade e espírito de colaboração dos interessados e espera que não haja necessidade de usar dos referidos poderes.
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto durar o estado de guerra a Junta Nacional da Marinha Mercante (J. N. M. M.) poderá fixar o período de tempo em que deve ser efectuada a carga e descarga dos navios nos portos do continente e ilhas adjacentes, tendo em atenção a natureza e disposição de carga, número de porões, apetrechamento do navio e lugar de carga e descarga.
+
+§ único. A J. N. M. M. poderá, para efeito da execução do disposto neste artigo, determinar qual o material flutuante a empregar e o pessoal necessário.
+
+Art. 2.º Se o dono ou destinatário da mercadoria se não responsabilizar pela execução das cargas e descargas no prazo marcado pela Junta, pode esta mandar executar o serviço de conta dos interessados.
+
+§ 1.º Para efeito do disposto neste artigo fica autorizada a Junta a contratar o pessoal e a utilização do material flutuante que forem considerados indispensáveis.
+
+§ 2.º Em caso de necessidade poderá ainda requisitar, directamente ou por intermédio dos Grémios dos proprietários de barcas, fragatas e batelões, o material de que carecer.
+
+Art. 3.º As despesas efectuadas pela Junta, nos termos do artigo 2.º dêste decreto, ser-lhe-ão pagas por meio de depósito na Caixa Geral de Depósitos, Crédito e Previdência, no prazo de cinco dias, a contar da notificação da mesma Junta.
+
+§ 1.º A notificação será feita por carta registada com aviso de recepção.
+
+§ 2.º Na falta de pagamento voluntário, será êste exigido pelos tribunais ordinários e pelo processo das execuções fiscais.
+
+§ 3.º O certificado de dívida passado pela Junta constituïrá título exeqüível para todos os efeitos legais, e contra êle não poderá ser deduzida qualquer oposição.
+
+§ 4.º As mercadorias descarregadas não poderão ter desembaraço aduaneiro sem que se mostre terem sido pagas ou garantidas as despesas de tráfego de que estejam cativas.
+
+Art. 4.º No caso de o serviço não ser executado no prazo que tiver sido designado, a J. N. M. M. aplicará ao transgressor uma multa igual ao dôbro do valor das sôbre-estadias, salvo caso de fôrça maior reconhecido pela mesma Junta.
+
+§ único. Quando a carga ou descarga forem efectuadas por empreitada, a responsabilidade do dono ou destinatário da mercadoria transfere-se para o empreiteiro.
+
+Art. 5.º Emquanto não estiverem organizados corporativamente, os empreiteiros de cargas e descargas serão obrigatòriamente inscritos na secção de cargas e descargas da J. N. M. M. e ficam sujeitos à disciplina do referido organismo.
+
+Art. 6.º A Administração Geral do Pôrto de Lisboa, a Administração dos Portos do Douro e Leixões e as juntas autónomas dos outros portos prestarão à J. N. M. M., ou aos seus delegados, toda a colaboração que lhes fôr pedida para a execução do presente decreto.
+
+§ único. As referidas Administrações providenciarão quanto ao armazenamento das mercadorias nos termos da sua legislação privativa ou das disposições dos artigos seguintes.
+
+Art. 7.º O prazo de armazenamento a que se refere o artigo 399.º do decreto n.º 4:560, de 8 de Julho de 1918, será reduzido de um têrço pela Direcção Geral das Alfândegas quando a Administração Geral do Pôrto de Lisboa o solicitar e em relação às mercadorias indicadas pela mesma Administração.
+
+Art. 8.º A Administração Geral do Pôrto de Lisboa poderá também, com prévia autorização da Direcção Geral das Alfândegas, utilizar para armazenamento de mercadorias qualquer edifício do Estado, mediante a competente autorização, ou requisitar para êsse fim armazéns particulares que estejam disponíveis, nos termos dos números seguintes:
+
+1.º A requisição será feita, em caso de urgente necessidade, por intermédio do Conselho Técnico Corporativo do Comércio e Indústria e pelo tempo que êste reputar indispensável;
+
+2.º O preço da renda será estabelecido por acôrdo entre a Administração Geral do Pôrto de Lisboa e o interessado, e, na falta de acôrdo, por decisão do Conselho.
+
+Art. 9.º Os armazéns a que se refere o artigo anterior e as mercadorias nêles depositadas ficam sujeitos ao regime jurídico e aduaneiro dos armazéns gerais francos.
+
+§ único. Serão depositadas de preferência nestes armazéns as mercadorias que possam ser desembaraçadas da Alfândega mediante despacho externo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Junho de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

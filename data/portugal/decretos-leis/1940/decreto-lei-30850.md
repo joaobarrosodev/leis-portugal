@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30850-1940-201212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30850-1940-201212
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/25700/12641264.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d31cb0e326b7d99b93afc419617fe33be56103ee4fb704fd80b5dc9d1b7ad99a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +93,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:24Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30850
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25700/12641264.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25700/12641264.pdf)
+
+O regulamento dos serviços hidráulicos, aprovado por decreto de 19 de Dezembro de 1892 e modificado por decreto de 21 de Janeiro de 1897, e bem assim os regulamentos anteriores dos mesmos serviços, determinam que nenhuma obra para aproveitamento de águas públicas pode ser executada sem licença do Govêrno ou das direcções hidráulicas das respectivas áreas. Porém tais prescrições, por deficiente fiscalização dos serviços, foram geralmente, sobretudo em certas regiões do País, esquecidas, havendo-se construído, até há alguns anos, sem observância das formalidades legais e das necessárias cautelas, engenhos em grande número, tais como moinhos, lagares e azenhas, que utilizam as águas públicas para fôrça motriz.
+
+O uso das águas públicas não pode porém permanecer sem o necessário licenciamento, já porque se lhe opõe o bem público, já porque cumpre defender e acautelar os direitos e legítimos interêsses de terceiros. Contudo, na regularização das situações criadas não podem desconhecer-se os embaraços que o integral cumprimento das normas vigentes acarretaria para os numerosos utentes de águas públicas. Consignam-se por isso providências de oportunidade, ressalvando ao mesmo tempo as construções anteriores ao Código Civil, que foi o diploma onde se prescreveram as imposições, depois regulamentadas.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os indivíduos ou entidades particulares que à data da publicação dêste diploma estejam utilizando águas públicas para accionamento dos seus engenhos e que não possuam licença para êsse fim passada pela Direcção Geral dos Serviços Hidráulicos e Eléctricos deverão legalizar essa situação na conformidade das disposições regulamentares dos mesmos serviços, dispensando-se-lhes porém o pagamento dos emolumentos de vistoria e de licença.
+
+§ 1.º Os que não cumprirem o disposto no corpo dêste artigo ficarão sujeitos às multas e mais sanções que os mesmos regulamentos prescrevem.
+
+§ 2.º Ficam isentos do cumprimento destas disposições os indivíduos ou entidades que, perante os serviços hidráulicos, demonstrem, por qualquer dos meios de prova admitidos por lei, ser a existência dos seus aproveitamentos anterior ao tempo da promulgação do Código Civil.
+
+§ 3.º O prazo para a legalização será estabelecido por despacho ministerial em relação à área de cada uma das secções hidráulicas, não podendo ultrapassar, em caso algum, o limite de 31 de Dezembro de 1941.
+
+§ 4.º Será dispensada, para os efeitos da legalização referida, até ao limite do prazo estabelecido nos termos do parágrafo anterior, a apresentação da planta e mais desenhos que são exigidos pelas disposições regulamentares em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Novembro de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40163-1955-235705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40163-1955-235705
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/10700/03970398.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3475c61e73b49e619f33e7cd58bf52f69c90ac01bb6913d8f570da5802ef84c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:56Z'
+  checked_at: '2026-12-07T11:58:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40163
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/10700/03970398.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/10700/03970398.pdf)
+
+Atendendo ao que representou a maioria absoluta dos chefes de família eleitores com residência habitual nas povoações de Monfortinho, Termas de Monfortinho e Torre, freguesia de Salvaterra do Extremo, concelho de Idanha-a-Nova, no sentido de ser criada uma freguesia com sede em Monfortinho, que passará a designar-se pelo mesmo nome;
+
+Considerando que a circunscrição a criar, com cerca de mil e trezentos habitantes, já constitui paróquia religiosa e possui igreja, escolas e dois cemitérios;
+
+Considerando que a povoação de Monfortinho dista cerca de 20 km de Salvaterra do Extremo;
+
+Considerando que tanto a freguesia de origem como a que se pretende criar ficarão a dispor dos recursos indispensáveis para satisfazer os seus encargos;
+
+Considerando que se verificam todas as demais condições referidas no artigo 9.º do Código Administrativo e se cumpriram as formalidades exigidas pela mesma disposição legal;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º É criada no concelho de Idanha-a-Nova, distrito de Castelo Branco, a freguesia de Monfortinho, com sede na povoação do mesmo nome.
+
+§ único. A freguesia de Monfortinho é classificada de 2.ª ordem.
+
+Art. 2.º Os limites da nova freguesia são constituídos: a leste, pelo rio Erges; ao norte, pelo actual limite da freguesia de Salvaterra do Extremo, partindo do rio Erges, pelos marcos geodésicos da Piçarra Vermelha, Fonte Longa e Pedras Ninhos; a oeste, pelo actual limite da freguesia de Salvaterra do Extremo, entre os marcos geodésicos de Morrachinha e Morracha; ao sul, por uma linha que, partindo do marco geodésico da Morracha, no actual limite da freguesia de Salvaterra do Extremo, segue pelo limite desta freguesia com a de Toulões até ao cruzamento do caminho da Torre a Toulões com o de Monsanto, no sítio da Taipa, continuando pelo caminho de Monsanto até ao ponto mais próximo deste com o ribeiro das Travessas, seguindo depois o curso deste ribeiro até ao rio Erges.
+
+§ único. A Câmara Municipal de Idanha-a-Nova procederá, no prazo de noventa dias, a contar da publicação deste decreto-lei, à colocação de marcos onde se tornem necessários, de modo que fiquem bem patentes os limites fixados neste artigo.
+
+Art. 3.º A eleição da Junta de Freguesia de Monfortinho realizar-se-á no dia que for designado pelo presidente da Câmara Municipal e serão eleitores os chefes de família da respectiva área inscritos no recenseamento eleitoral da freguesia de Salvaterra do Extremo.
+
+Art. 4.º A competência atribuída pelo Código Administrativo ao presidente da Junta, no que se refere a eleição e votação, será exercida pelo presidente da Câmara Municipal do concelho de Idanha-a-Nova.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 16 de Maio de 1955. — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Eduardo de Arantes e Oliveira — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

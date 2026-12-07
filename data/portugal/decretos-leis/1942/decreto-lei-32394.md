@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32394-1942-343164
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32394-1942-343164
+  content_url: https://files.diariodarepublica.pt/1s/1942/11/26600/13891389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b8c97c4773dca193f6ff742344f24c21b5ebfbad8847ba5c38781182365fdd6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:53Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32394
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/26600/13891389.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/26600/13891389.pdf)
+
+Usando da faculdade concedida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os funcionários com funções de chefia ou direcção em quaisquer serviços ou estabelecimentos do Estado, ausentes por motivo de serviço militar, poderão ser substituídos por funcionários da categoria imediatamente inferior que tenham condições de acesso ao cargo, ou, não os havendo, por outros funcionários ou por indivíduos estranhos aos quadros, uns e outros com as habilitações legais para o seu exercício, nomeados pelo Ministro respectivo, sob proposta daqueles serviços.
+
+§ único. Estas nomeações serão feitas a título provisório, cessando logo que finde o impedimento determinado pelo serviço militar dos funcionários substituídos, e os respectivos vencimentos serão abonados por fôrça da dotação correspondente.
+
+Art. 2.º No caso de funcionários do quadro serem chamados ao desempenho interino de funções de chefia ou direcção nos termos do artigo anterior, poderão ser admitidos, na categoria mais baixa do quadro respectivo, funcionários provisórios em número igual às substituïções efectuadas. Para estes cargos serão nomeados indivíduos com as condições legais e, preferentemente, os que estejam aprovados em concurso para o seu exercício, sendo os correspondentes vencimentos abonados em conta das respectivas dotações orçamentais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Novembro de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

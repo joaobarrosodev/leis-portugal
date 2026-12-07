@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25281-1935-377730
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25281-1935-377730
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/09200/05460547.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d03cdf05fc8ed9c6249fcb13332104907077c07cf6095cd2a6dc79f8be6a18e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +83,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:31Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25281
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/09200/05460547.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/09200/05460547.pdf)
+
+Convindo deminuir os encargos que oneram as mercadorias em trânsito internacional, a fim de se aumentar o movimento de alguns dos nossos portos e obter-se tráfego para os caminhos de ferro, resolve o Govêrno, pelo presente diploma, criar regime especial para o imposto de comércio marítimo calculado pelas mercadorias naquelas condições.
+
+Tendo-se também reconhecido conveniência nas excursões por via marítima, promovidas em portos nacionais, indispensável se torna atrair o público por oportuna redução ou eliminação dos encargos que normalmente incidem sôbre os navios e passageiros.
+
+Nestas condições;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O imposto de comércio marítimo estabelecido na alínea b) do n.º 1) do artigo 21.º do decreto regulamentar n.º 24:459, de 3 de Setembro de 1934, terá a redução de 50 por cento quando se tratar de mercadorias em trânsito procedentes de determinado país, seus territórios ou colónias, com destino ao mesmo país de procedência, seus territórios ou colónias. Se a mercadoria fôr transportada em navios nacionais ou em navios de nações tendo acordos ou tratados nas condições expressas no § 2.º do artigo 21.º do citado decreto n.º 24:459, a redução de 50 por cento no imposto estipulada no presente artigo substituirá para todos os efeitos a de 25 por cento consignada naqueles acordos ou tratados.
+
+Art. 2.º Nas excursões por via marítima, iniciadas em portos do continente e das ilhas adjacentes e terminadas nos mesmos portos:
+
+a) Os excursionistas são isentos do imposto de passagens;
+
+b) Não é devido imposto de comércio marítimo pelo embarque e desembarque dos excursionistas.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Abril de 1935.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

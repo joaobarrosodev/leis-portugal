@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32980-1943-399832
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32980-1943-399832
+  content_url: https://files.diariodarepublica.pt/1s/1943/08/17700/05360536.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a41aa9e15a73ead766f529ca55af8664d3ff4d4617ee2004f9bec8f2fe81eb6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +98,45 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:09Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32980
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/08/17700/05360536.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/08/17700/05360536.pdf)
+
+Atendendo a que nas actuais circunstâncias se torna necessário colocar, com bastante antecipação, à ordem dos postos diplomáticos e consulares no estrangeiro os fundos de que carecem para oportunamente se realizarem todas as despesas a seu cargo, como aliás já foi reconhecido e está a ser executado em relação às despesas com pessoal contratado, assalariado e rendas de casa, ao abrigo do disposto no artigo 23.º do decreto n.º 32:611, de 30 de Dezembro de 1942;
+
+Atendendo também a que aquela antecipação, em relação aos primeiros meses de cada ano, para ser levada a efeito com mais segurança, pode exigir que a Fazenda Pública adiante os fundos necessários, em divisas estrangeiras, em conta das disponibilidades do Govêrno nos seus banqueiros no estrangeiro;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto durar o actual estado de emergência, por virtude da anormalidade da situação internacional, é autorizada a antecipação, até seis duodécimos, dos abonos certos e variáveis, pessoais e de material, aos postos diplomáticos e consulares portugueses, com prévio despacho do Ministro dos Negócios Estrangeiros.
+
+§ 1.º As importâncias serão colocadas imediatamente à ordem da Direcção Geral da Fazenda Pública, que, por sua vez e pela forma mais conveniente, expedirá ordens de pagamento a favor dos respectivos postos.
+
+§ 2.º Os chefes dos postos diplomáticos e consulares depositarão as importâncias recebidas à sua ordem, a fim de poderem efectuar os pagamentos na data do seu vencimento, e escriturarão, sob sua responsabilidade, o movimento desta conta, extraindo um balancete mensal, em duplicado, para ser remetido, cada exemplar, à Direcção Geral da Fazenda Pública e à Direcção Geral dos Negócios Políticos e da Administração Interna.
+
+§ 3.º Os postos que, por falta de comunicações regulares, não possam dar cumprimento ao preceituado na última parte do parágrafo anterior procurarão satisfazê-lo pela via e com a periodicidade que se lhes ofereçam, devendo, porém, os balancetes referir-se a meses completos.
+
+§ 4.º A Direcção Geral da Fazenda Pública acordará com a da Contabilidade Pública, pela sua 7.ª Repartição, quanto à forma de escriturar os saldos que possam verificar-se no fim de cada ano, em conta das verbas adiantadas.
+
+Art. 2.º Fica a Direcção Geral da Fazenda Pública autorizada a adiantar, por conta das disponibilidades à sua ordem no estrangeiro, os fundos necessários para os abonos indicados no artigo 1.º, referentes aos primeiros meses de cada ano, independentemente do recebimento das autorizações de pagamento referentes aos mesmos, a enviar pela 7.ª Repartição da Direcção Geral da Contabilidade Pública.
+
+§ único. O Ministério dos Negócios Estrangeiros, por intermédio daquela Repartição de Contabilidade, liquidará à Fazenda Pública as importâncias por ela adiantadas nos termos dêste artigo com a menor demora.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Agosto de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

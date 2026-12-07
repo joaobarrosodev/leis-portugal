@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29718-1939-201795
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29718-1939-201795
+  content_url: https://files.diariodarepublica.pt/1s/1939/06/14700/06580658.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 261a5711790c8baed22c520d58996015eae4c0752bbe41b4d71e2fc08160063b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +89,39 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:04Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29718
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/06/14700/06580658.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/06/14700/06580658.pdf)
+
+Reconhecendo-se a conveniência de proceder-se a um reconhecimento das possibilidades técnicas e económicas da Ilha da Madeira no que respeita a aproveitamentos hidráulicos, tanto para a produção de energia como para irrigação dos seus terrenos;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É o Govêrno, pelo Ministério das Obras Públicas e Comunicações, autorizado a enviar à Ilha da Madeira uma missão técnica, constituída por técnicos do referido Ministério, para proceder ao reconhecimento das possibilidades técnicas e económicas da Ilha nos aspectos hidro-eléctrico e hidro-agrícola em conjunto.
+
+§ 1.º A composição da missão e o pessoal auxiliar que a acompanhará serão fixados por despacho ministerial, podendo a missão agregar a si o pessoal técnico da Junta Geral do distrito do Funchal que julgar necessário ou conveniente.
+
+§ 2.º Os membros da missão e o pessoal auxiliar que forem funcionários do Estado serão considerados, para todos os efeitos, no exercício das suas funções e serão abonados dos respectivos vencimentos pelos organismos dos quadros a que pertencem.
+
+Art. 2.º Os encargos com ajudas de custo, despesas de deslocação, aquisição de aparelhos, salários do pessoal auxiliar e outras despesas eventuais serão satisfeitos pela Direcção Geral dos Serviços Hidráulicos e Eléctricos, Junta Autónoma das Obras de Hidráulica Agrícola, Junta de Electrificação Nacional e Junta Geral do distrito do Funchal, em conformidade com a distribuïção que fôr aprovada pelo Ministro das Obras Públicas e Comunicações.
+
+§ único. À missão poderá ser feito um adiantamento até à importância de 50.000$, de que prestará contas no seu regresso.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Junho de 1939. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

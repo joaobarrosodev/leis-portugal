@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30078-1939-193035
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30078-1939-193035
+  content_url: https://files.diariodarepublica.pt/1s/1939/11/27400/12381238.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 653d0c33fc01effa1340ab3d73fd9a0257d10548fcb94fedb70d59199969d3bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:33Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30078
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/27400/12381238.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/27400/12381238.pdf)
+
+Dispunha o artigo 4.º do decreto n.º 9:959, de 2 de Agosto de 1924, que uma vez expirado o prazo para a selagem ou liquidação por venda deixavam de poder transitar ou de ser admitidos a qualquer negociação ou mero depósito dentro do País todos os títulos estrangeiros que não houvessem sido devidamente selados, nos termos do artigo 44.º da lei n.º 1:368, de 21 de Setembro de 1922, com a taxa de 2 por cento.
+
+E dentro ainda do mesmo objectivo determinou-se no artigo 2.º do decreto-lei n.º 24:263, de 31 de Julho de 1934, que no continente da República e ilhas adjacentes só poderão ser transaccionados ou constituir objecto de caução ou de simples depósito os títulos estrangeiros que estiverem selados nos termos da legislação vigente até 21 de Dezembro de 1933 ou do artigo 1.º daquele decreto, já então com a taxa de 5 por mil.
+
+Mas convindo facilitar ao máximo o depósito em Portugal de títulos estrangeiros possuídos por estrangeiros não domiciliados no País;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. São exceptuados da selagem a que se referem os artigos 1.º e 2.º do decreto-lei n.º 24:263, de 31 de Julho de 1934, os títulos estrangeiros possuídos por estrangeiros não domiciliados no continente da República e ilhas adjacentes, quando tais títulos constituírem objecto de simples depósito em Portugal e aqui não sejam transaccionados.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Novembro de 1939. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

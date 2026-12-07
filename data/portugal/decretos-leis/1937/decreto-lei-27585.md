@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27585-1937-418606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27585-1937-418606
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/06400/02550256.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:34:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 60e15b103009d3e18eaf165d8ce0da8618e0306ae40623ea337c01e8c389f4ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,35 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:34:37Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27585
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06400/02550256.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06400/02550256.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São isentas de quaisquer impostos, taxas ou outros encargos, cobrados pelas alfândegas, juntas autónomas dos portos, câmaras municipais e Misericórdias, as conservas de peixe, fabricadas no corrente ano durante o período em que é vedada a fabricação com a designação de conservas de sardinha, exportadas tanto durante como além do período previsto para a sua fabricação.
+
+§ único. Exceptuam-se da isenção concedida neste artigo o imposto do sêlo e o emolumento geral cobrados pelas alfândegas respectivamente nos termos do artigo 4 da tabela geral do imposto do sêlo, aprovada pelo decreto n.º 21:916, de 28 de Novembro de 1932, e artigo 12.º da tabela a que se refere o decreto n.º 26:323, de 30 de Janeiro de 1936.
+
+Art. 2.º Só podem gozar dos benefícios estabelecidos no artigo anterior as conservas de peixe com uma marca de uso colectivo ou em lata branca.
+
+Art. 3.º Para efeito da exportação ao abrigo do presente diploma, deverá o Instituto Português de Conservas de Peixe certificar, em boletins como aqueles que usa nas exportações normais, mas de côr diferente, que as conservas se encontram nas condições referidas no artigo 1.º dêste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Março de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

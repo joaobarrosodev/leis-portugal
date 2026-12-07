@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36391-1947-184052
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36391-1947-184052
+  content_url: https://files.diariodarepublica.pt/1s/1947/07/14900/06250625.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 817770d57916e52504f4d2c3662f0e09a3ea244cccd59fabee0c947372495873
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:38Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36391
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/14900/06250625.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/14900/06250625.pdf)
+
+Da promulgação do decreto-lei n.º 35:962, de 20 de Novembro de 1946, resultou a transferência de dois funcionários do quadro privativo do Ministério das Colónias para a Inspecção Superior de Administração Colonial, sendo os lugares correspondentes e sua dotação orçamental extintos no quadro de origem desde 1 de Janeiro de 1947.
+
+Não ficou ressalvada a situação dos funcionários sobre quem havia de recair a transferência; e verificando-se que só a partir daquela data existiria cabimento de verba para os remunerar pelos novos lugares, houve que aguardar que se mostrasse existir rubrica orçamental por onde proceder ao abono e elaborar então o expediente da transferência para submeter ao Tribunal de Contas.
+
+Estas circunstâncias fizeram com que só em 17 de Janeiro pudessem ser empossados dos novos cargos na Inspecção Superior, ficando sem vencimentos por dezasseis dias.
+
+E não sendo justo que se lhes faça sofrer as consequências de actos de administração estranhos à sua vontade;
+
+Usando da faculdade conferida na 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os funcionários do quadro privativo do Ministério das Colónias que, por força do disposto no decreto-lei n.º 35:962, de 20 de Novembro de 1946, foram transferidos para a Inspecção Superior de Administração Colonial são considerados em exercício ininterrupto de funções naquele Ministério até à data da posse nos novos cargos, para todos os efeitos, incluindo o pagamento de vencimentos.
+
+Art. 2.º Pelo Ministério das Finanças será aberto o crédito necessário ao cumprimento do disposto no artigo anterior.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Julho de 1947. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

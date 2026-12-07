@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42138-1959-591726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42138-1959-591726
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/03000/01410141.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f25d2ac9cfab70e879fbbc58d71c114bb27479f1c57ceb1988fd06f83ef448fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:43Z'
+  checked_at: '2026-12-07T11:58:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42138
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/03000/01410141.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/03000/01410141.pdf)
+
+Entendeu o Governo que o V Centenário da Morte do Infante D. Henrique, o qual ocorre em 1960 e será objecto de solenes comemorações nacionais, deverá ficar assinalado por uma moeda comemorativa.
+
+A cunhagem de uma moeda com a efígie do infante de Sagres perpetuará a homenagem dos portugueses de hoje ao extraordinário vulto da nossa história, inspirado intérprete da missão de Portugal no Mundo.
+
+Nestes termos:
+
+Ouvido o Banco de Portugal, de harmonia com o disposto no § 2.º do artigo 3.º do Decreto n.º 19 869, de 9 de Junho de 1931;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Ministro das Finanças a mandar proceder na Casa da Moeda à cunhagem de moeda de prata comemorativa do V Centenário da Morte do Infante D. Henrique, no valor total de 10 000 contos, sendo 2000 contos em moedas do valor facial de 10$ cada, 4000 contos em moedas do valor facial de 5$ e igual montante em moedas do valor facial de 2$50, e a elevar a, respectivamente, 104 000 contos e 124 000 contos os actuais limites da circulação das duas últimas.
+
+§ 1.º Estas moedas serão do toque estabelecido para as de igual valor facial no Decreto-Lei n.º 39 508, de 2 de Janeiro de 1954, e terão a tolerância e demais características estabelecidas naquele diploma.
+
+§ 2.º As mesmas moedas terão no anverso a efígie do infante, a legenda «V Centenário da Morte do Infante D. Henrique» e a data «1960» e no reverso as armas e a divisa do infante.
+
+Art. 2.º A moeda a que se refere o presente diploma será posta em circulação em 1 de Janeiro de 1960.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Fevereiro de 1959. — Américo Deus Rodrigues Thomaz — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

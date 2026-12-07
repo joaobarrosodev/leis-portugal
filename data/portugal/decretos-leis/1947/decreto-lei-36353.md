@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36353-1947-184243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36353-1947-184243
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/13700/05370537.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:40:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c5d118efef34ca45f4507cb4c9997377a0d6d8959ef95f7c123b2e1092057e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,51 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:40:01Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36353
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13700/05370537.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13700/05370537.pdf)
+
+Verificando-se a conveniência de simplificar as normas estabelecidas pelo decreto n.º 19:881, de 12 de Junho de 1931, para a apreciação e aprovação dos projectos de obras públicas;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A execução das obras da competência do Ministério das Obras Públicas depende da aprovação prévia dos respectivos projectos, nos termos do presente diploma.
+
+Art. 2.º Os projectos cujo orçamento não exceda a importância de 100.000$ poderão ser aprovados pelo director geral mediante parecer do chefe do serviço responsável.
+
+Art. 3.º Os projectos de obras tècnicamente normalizadas de importância superior a 100.000$ e os de quaisquer outras obras de importância compreendida entre 100.000$ e 400.000$ poderão ser aprovados pelo Ministro das Obras Públicas mediante parecer de uma comissão constituída pelo director geral ou chefe dos serviços respectivos e por dois engenheiros ou por um engenheiro e um arquitecto dos mesmos serviços que não tenham interferido na elaboração do projecto.
+
+§ 1.º Consideram-se tècnicamente normalizados os projectos de obras que obedeçam a preceitos técnicos legais ou regulamentares concretamente definidos ou a tipos de construção corrente sancionados pela prática.
+
+§ 2.º A comissão a que alude o presente artigo procederá à revisão minuciosa das diferentes peças do projecto, verificando a sua correcção e a adaptabilidade da obra ao fim a que se destina.
+
+Art. 4.º Os projectos de obras não compreendidas nos artigos 2.º e 3.º serão aprovados pelo Ministro das Obras Públicas, mediante parecer do Conselho Superior de Obras Públicas, depois de sobre eles se terem pronunciado comissões com a composição indicada no artigo 3.º
+
+§ único. Quando o Ministro das Obras Públicas o entender, poderão ser também submetidos à apreciação do Conselho Superior de Obras Públicas, ou a parecer de um dos seus vogais, os projectos das obras a que se refere o artigo 3.º
+
+Art. 5.º A responsabilidade do autor ou autores do projecto de uma obra, na parte referente à correcção das disposições adoptadas e ao cumprimento dos preceitos legais ou regulamentares aplicáveis, não cessa por efeito de o mesmo projecto ter merecido parecer favorável dos técnicos ou das comissões a que se referem os artigos 2.º e 3.º
+
+Da mesma forma não cessa a responsabilidade destes pelo facto de o projecto merecer parecer favorável do Conselho Superior de Obras Públicas.
+
+Art. 6.º Da aprovação ministerial do projecto de uma obra para cuja execução seja necessário proceder a expropriações resulta imediatamente o reconhecimento da utilidade pública para todos os efeitos legais.
+
+Art. 7.º Fica revogado o decreto n.º 19:881, de 12 de Junho de 1931.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Junho de 1947. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

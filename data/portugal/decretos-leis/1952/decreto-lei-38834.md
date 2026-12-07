@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38834-1952-669141
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38834-1952-669141
+  content_url: https://files.diariodarepublica.pt/1s/1952/07/16100/07710771.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 365eddde941916910c85772e48ce1a10914ced1530b918a5e1ce5615a32788b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:23Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38834
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/07/16100/07710771.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/07/16100/07710771.pdf)
+
+Considerando que o princípio estabelecido no artigo 188.º do Código de Processo Civil, segundo o qual a conta nas cartas precatórias é feita no tribunal deprecante, levanta dificuldades no tocante à contagem das cartas precatórias e comunicações equivalentes trocadas entre os tribunais da metrópole e do ultramar, em virtude da diversidade dos respectivos sistemas legais em matéria de custas judiciais;
+
+Atendendo a que, enquanto não se realizar a adaptação do Código das Custas Judiciais da metrópole ao ultramar, convém providenciar, transitòriamente, no sentido de pôr termo às dificuldades apontadas;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constitaição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. As cartas e comunicações equivalentes expedidas pelos tribunais da metrópole para os do ultramar, e vice-versa, serão contadas no tribunal deprecado, de harmonia com a lei ali vigente, antes da sua devolução ao tribunal deprecante, onde a conta será paga na altura devida.
+
+§ 1.º O prazo para a conta é de quarenta e oito horas.
+
+§ 2.º Ficará traslado da conta no tribunal deprecado e a remessa, pelo tribunal deprecante, da importância paga será acompanhada da indicação dos números de registo da carta ou da comunicação e da respectiva conta no tribunal deprecado.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Julho de 1952. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — Oliveira Salazar.

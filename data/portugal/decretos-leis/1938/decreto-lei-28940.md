@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28940-1938-348352
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28940-1938-348352
+  content_url: https://files.diariodarepublica.pt/1s/1938/08/19700/12391240.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:59:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e8d4ded76c8c702d66f889fde9e6b9a63a13603a30400a19af57a30943af84b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:59:39Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28940
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/19700/12391240.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/19700/12391240.pdf)
+
+Convindo assegurar condições práticas de cooperação entre os diversos serviços do Estado que têm de intervir na escolha e execução das fórmulas de franquia postal;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º A criação, circulação e inutilização das fórmulas de franquia postal são determinadas por portaria do Ministro das Obras Públicas e Comunicações, sob proposta do administrador geral dos C. T. T.
+
+Art. 2.º O Ministro das Obras Públicas e Comunicações determinará, em cada caso, o processo administrativo a seguir para se obterem os desenhos das mesmas fórmulas de franquia:
+
+a) Mediante concurso público, aberto entre artistas portugueses;
+
+b) Mediante concurso limitado a alguns dos mesmos artistas;
+
+c) Mediante ajuste directo com artista ou artistas portugueses de reconhecido mérito.
+
+§ único. Quando fôr preferido o processo designado na alínea c), a indicação do artista ou dos artistas a incumbir da execução dos desenhos será feita sob proposta do administrador geral dos C. T. T., ouvida a comissão permanente a que se refere o artigo 4.º do presente decreto-lei.
+
+Art. 3.º A escolha dos assuntos para os desenhos das referidas fórmulas de franquia será feita pelo Ministro das Obras Públicas e Comunicações, sob proposta do administrador geral dos C. T. T., fundamentada em informação da mesma comissão permanente.
+
+Art. 4.º Junto da Administração Geral dos C. T. T. é criada uma comissão permanente constituída pelo administrador geral dos C. T. T., que servirá de presidente, por um representante da 6.ª secção da Junta Nacional da Educação e pelo administrador da Casa da Moeda, a qual terá como funções:
+
+a) Informar sôbre os assuntos escolhidos para os desenhos das franquias postais, ou tomar a iniciativa de os propor;
+
+b) Elaborar os cadernos de encargos para a execução dos desenhos, bem como os programas dos coucursos, quando os houver;
+
+c) Apreciar os desenhos apresentados em concurso ou obtidos por ajuste directo e formular as respectivas informações.
+
+§ 1.º Além da informação de conjunto, os membros da comissão permanente elaborarão, para cada caso, informações em separado, como peritos das especialidades correspondentes, versando principal e respectivamente os aspectos filatélico e administrativo, artístico e de fabricação.
+
+§ 2.º No caso de ajuste directo a comissão permanente terá o direito de aconselhar ao artista ou artistas encarregados do trabalho as correcções ou alterações que entender necessárias.
+
+Art. 5.º A informação de conjunto e a que em separado fôr formulada sôbre o aspecto artístico pelo delegado da 6.ª secção da Junta Nacional da Educação serão submetidas a consulta da mesma Junta.
+
+§ único. Para êste efeito os membros da comissão permanente são considerados vogais natos da 6.ª secção da Junta Nacional da Educação.
+
+Art. 6.º As informações da comissão permanente e o parecer da Junta Nacional da Educação, devidamente homologado êste último pelo Ministro da Educação Nacional, serão apresentados ao Ministro das Obras Públicas e Comunicações, que decidirá sôbre a escolha dos desenhos e a execução e emissão das franquias postais.
+
+Art. 7.º Os processos submetidos à Junta Nacional da Educação serão apreciados normalmente nos trinta dias seguintes ao da sua recepção no Ministério da Educação Nacional.
+
+§ único. Nos casos de urgência, prèviamente reconhecida pelo Ministro das Obras Públicas e Comunicações, a falta de parecer da Junta Nacional da Educação, decorrido aquele prazo, é considerada, para os efeitos do presente decreto-lei, como se houvesse parecer favorável.
+
+Art. 8.º Pelo presente decreto-lei é alterado o disposto no § 1.º do artigo 10.º e no n.º 12.º do § 1.º do artigo 21.º do regimento da Junta Nacional da Educação, aprovado pelo decreto-lei n.º 26:611, de 19 de Maio de 1936, e é revogado o decreto n.º 28:479, de 18 de Fevereiro de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Agosto de 1938. — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

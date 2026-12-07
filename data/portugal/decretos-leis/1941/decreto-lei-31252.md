@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31252-1941-328233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31252-1941-328233
+  content_url: https://files.diariodarepublica.pt/1s/1941/05/10200/03990400.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d16f7efb5858fa30a38673e3621086319b9d87d7536aaae8ac27ef7f067935c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:43Z'
+  checked_at: '2026-12-07T11:58:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31252
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/10200/03990400.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/10200/03990400.pdf)
+
+Pelo decreto n.º 27:564, de 13 de Março de 1937, foi autorizada a Comissão Reguladora do Comércio de Bacalhau a contrair na Caixa Geral de Depósitos, Crédito e Previdência um ou mais empréstimos até ao montante de 7.000:000$, para a construção de armazéns frigoríficos destinados à conservação de peixe sêco.
+
+Verificou-se, porém, que havia manifesta vantagem em ampliar os referidos armazéns, com o fim de prover à conservação de frutas destinadas à exportação e ao mercado interno. Êste facto e o encarecimento dos materiais, devido às circunstâncias derivadas da guerra, tornaram insuficientes a verba acima indicada para o acabamento da obra.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica autorizada a Comissão Reguladora do Comércio de Bacalhau a contratar com a Caixa Geral de Depósitos, Crédito e Previdência, nas condições a acordar com esta, um ou mais empréstimos até ao montante de 13.000:000$, destinados à liquidação do empréstimo em vigor e à conclusão das instalações dos armazéns frigoríficos.
+
+Art. 2.º A Comissão Reguladora do Comércio de Bacalhau fica igualmente autorizada a consignar à Caixa Geral de Depósitos, Crédito e Previdência as suas receitas líquidas, designadamente a cota parte das taxas destinadas à construção dos armazéns frigoríficos, para garantia e segurança dos empréstimos a que se refere o artigo anterior.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Maio de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

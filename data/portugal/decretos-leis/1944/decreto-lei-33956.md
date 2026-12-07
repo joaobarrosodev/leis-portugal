@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33956-1944-565984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33956-1944-565984
+  content_url: https://files.diariodarepublica.pt/1s/1944/09/20400/09220922.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a25af4d1151ac32fa12ecab1e5d1535c53cf306ca8bb79df34ad9e7cd7180d4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:13Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33956
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/09/20400/09220922.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/09/20400/09220922.pdf)
+
+São conhecidas as circunstâncias anormais que se verificaram no decorrer dos exames do 2.º ciclo e dos cursos complementares liceais na última época.
+
+A divulgação antecipada dos pontos impôs a suspensão dos exames numa fase já adiantada, a elaboração de novos pontos e a obrigação para os alunos de se sujeitarem à fatigante repetição das provas já prestadas.
+
+Apesar das medidas tomadas no sentido de se reduzir ao mínimo a perturbação resultante da fraude, do cuidado pôsto na elaboração dos novos pontos e do escrúpulo de que, como sempre, se usou no julgamento das provas, certo é que os dados estatísticos já recolhidos convencem de que, para a percentagem relativamente elevada de reprovações, verificada, pelo menos, em algumas disciplinas, não devem ter deixado de contribuir às condições especiais em que se realizaram os exames.
+
+Parece, por isso, justo oferecer aos alunos que porventura tenham sentido mais duramente as conseqüências da fraude, à qual foram inteiramente estranhos, a possibilidade de reparação do prejuízo sofrido.
+
+A isso visa o presente diploma, pelo qual se permite a realização na época de Outubro de exames de duas disciplinas aos alunos que assim possam concluir o 2.º ciclo ou os cursos complementares.
+
+Trata-se de uma medida de emergência. As soluções definitivas para os vários e delicados problemas que a complexa questão dos exames suscita serão adoptadas oportunamente, de harmonia com estudos em via de conclusão.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os alunos a quem faltem duas disciplinas, numa das quais, pelo menos, tenham obtido freqüência, para conclusão do 2.º ciclo ou de qualquer dos cursos complementares liceais poderão fazer na próxima época de Outubro exames dessas disciplinas, ainda que em repetição.
+
+§ único. No caso de não terem freqüência numa das disciplinas serão admitidos a fazer os exames como alunos externos, independentemente de inscrição.
+
+Art. 2.º Os maiores ou emancipáveis aos quais faltem duas disciplinas para conclusão do 2.º ciclo ou de qualquer dos cursos complementares liceais poderão também realizar os respectivos exames na próxima época de Outubro.
+
+Art. 3.º O prazo dentro do qual devem ser requeridos os exames a que se referem os artigos anteriores será fixado por despacho ministerial.
+
+Art. 4.º O Ministro da Educação Nacional resolverá as dúvidas que surgirem na execução dêste decreto-lei.
+
+Art. 5.º Êste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Setembro de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

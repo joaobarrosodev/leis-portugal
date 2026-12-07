@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22756-1933-318545
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22756-1933-318545
+  content_url: https://files.diariodarepublica.pt/1s/1933/06/14400/11201120.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72b16a3bf5ed1b13782ec08fcb3e4d53ec0d50f2653ab97b55f6627514620b87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:33Z'
+  checked_at: '2026-12-07T11:58:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22756
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/14400/11201120.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/14400/11201120.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os artigos 5.º e 7.º do decreto-lei n.º 22:469, de 11 de Abril de 1933, passam a ter a seguinte redacção:
+
+Artigo 5.º As comissões de censura ficam subordinadas ao Ministro do Interior, por intermédio da Direcção Geral dos Serviços de Censura.
+
+Artigo 7.º Das decisões da comissão de censura haverá recurso em todos os distritos, à excepção de Lisboa e Pôrto, para o respectivo governador civil.
+
+§ 1.º Em Lisboa os recursos serão decididos por uma comissão composta pelo governador civil, director geral dos serviços de censura e por uma pessoa idónea que o Govêrno nomeará. No Pôrto a comissão de recurso será constituída pelo governador civil, presidente da respectiva comissão de censura e por uma pessoa idónea nomeada pelo Govêrno.
+
+§ 2.º Junto de cada comissão de recurso haverá um representante da imprensa.
+
+§ 3.º As comissões de recurso poderão funcionar com a maioria dos seus membros.
+
+§ 4.º O recurso será interposto por meio de exposição fundamentada, em papel comum, acompanhada da prova ou original censurado e com indicação da comissão de censura que proïbiu a publicação.
+
+§ 5.º Quando em recurso fôr autorizada a publicação do escrito censurado, a entidade que julgar o recurso, ponderando as circunstâncias que ocorreram, poderá propor ao Govêrno que a emprêsa jornalística ou o proprietário da publicação seja indemnizado dos prejuízos, propondo também o quantitativo da indemnização.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Junho de 1933.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39575-1954-216912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39575-1954-216912
+  content_url: https://files.diariodarepublica.pt/1s/1954/03/06200/03770377.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:56:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8eb34ea2c5b3ab1418239f4ea8a7710b1af9177dec7e147627416d74f39041bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:56:15Z'
+  checked_at: '2026-12-07T11:58:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39575
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/03/06200/03770377.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/03/06200/03770377.pdf)
+
+Considerando o extraordinário desenvolvimento que nos últimos anos se verificou nos serviços de viação do distrito de Angra do Heroísmo, provocado pela execução do plano da rede de estradas nacionais, a que se referem os Decretos-Leis n.os 32 299, de 1 de Outubro de 1942, 35 988, de 23 de Novembro de 1946, e 39 023, de 4 de Dezembro de 1952;
+
+Considerando que estão a concluir-se as obras de aproveitamentos hidroeléctricos da ilha Terceira, a que se refere o Decreto-Lei n.º 38 770, de 31 de Maio de 1952, e que à Junta Geral competirá proceder à respectiva exploração;
+
+Considerando que das circunstâncias expostas resulta a conveniência de os serviços industriais, eléctricos e de viação da Junta Geral do Distrito Autónomo de Angra do Heroísmo serem desintegrados da Direcção de Obras Públicas;
+
+Considerando a necessidade imperiosa, exposta por aquela Junta Geral, de dotar com um analista o laboratório distrital, cujo pessoal maior é, agora, constituído apenas por um médico;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criada na Junta Geral do Distrito Autónomo de Angra do Heroísmo a Direcção dos Serviços Industriais, Eléctricos e de Viação, cujo quadro fica constituído nos termos seguintes:
+
+1 director, engenheiro electrotécnico ou mecânico | 2.250$00
+1 agente técnico de engenharia electrotécnica ou de máquinas | 1.200$00
+1 mecânico electricista | 900$00
+1 fiscal do trabalho industrial e de pesos e medidas | 700$00
+
+§ único. Ao director e ao agente técnico de engenharia é aplicável o regime previsto, respectivamente, nas notas (c) e (d) aos quadros aprovados pelo Decreto-Lei n.º 37 051, de 9 de Setembro de 1948.
+
+Art. 2.º A Direcção de Obras Públicas e dos Serviços Industriais, Eléctricos e de Viação da Junta Geral do Distrito Autónomo de Angra do Heroísmo passa a designar-se Direcção de Obras Públicas e são abatidos ao seu quadro os lugares de agente técnico de engenharia electrotécnica ou de máquinas e de fiscal do trabalho industrial e de pesos e medidas.
+
+Art. 3.º É criado no laboratório distrital de Angra do Heroísmo um lugar de analista, com o ordenado de 1.000$.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 25 de Março de 1954. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

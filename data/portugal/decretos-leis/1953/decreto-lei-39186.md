@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39186-1953-528239
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39186-1953-528239
+  content_url: https://files.diariodarepublica.pt/1s/1953/04/08300/06070607.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:19:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8c26b228ff14232ac1590136904c91e9593fd85f3caff6b6323016bbea029d3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:57Z'
+  checked_at: '2026-12-07T11:58:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39186
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/08300/06070607.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/08300/06070607.pdf)
+
+Atendendo ao que representou à maioria absoluta dos chefes de família eleitores com residência habitual na povoação de Ermidas, freguesia de Alvalade, concelho de Santiago do Cacém, no sentido de ser criada uma freguesia com sede na referida povoação, que passará a designar-se Ermidas-Sado;
+
+Considerando que a circunscrição a criar, com uma população de cerca de 2 800 habitantes, já constitui paróquia religiosa e possui igreja, escolas e cemitério próprios;
+
+Considerando que a povoação de Ermidas dista cerca de 12 km de Alvalade;
+
+Considerando o seu notável desenvolvimento comercial e industrial;
+
+Considerando que tanto a freguesia de origem como a que se pretende criar ficarão a dispor dos recursos indispensáveis para satisfazer os seus encargos;
+
+Considerando que se verificam todas as demais condições referidas no artigo 9.º do Código Administrativo e se cumpriram as formalidades exigidas pela mesma disposição legal;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criada no concelho de Santiago do Cacém, distrito de Setúbal, a freguesia de Ermidas-Sado, com sede na actual povoação de Ermidas.
+
+§ único. A freguesia de Ermidas-Sado é classificada de 2.ª ordem.
+
+Art. 2.º Os limites da nova freguesia são constituídos, a norte, este e oeste pelos actuais limites da freguesia de Alvalade e a sul pela ribeira do Roxo até à sua confluência com o rio Sado, na Herdade do Faial, seguindo pelo mesmo rio até ao cruzamento com o caminho que liga Mal Assentado ao Sobral do Meio-Dia, continuando por uma linha que vai de Atalaia a Sesmarias (2.º).
+
+§ único. A Câmara Municipal de Santiago do Cacém procederá, no prazo de noventa dias a contar da publicação do presente decreto-lei, à colocação de marcos, na parte em que eles devam existir, por forma que fiquem bem patentes os limites fixados neste artigo.
+
+Art. 3.º A eleição da Junta de Freguesia de Ermidas-Sado realizar-se-á no dia que for designado pelo presidente da Câmara Municipal e serão eleitores os chefes de família da respectiva área inscritos no recenseamento eleitoral da freguesia de Alvalade.
+
+Art. 4.º A competência atribuída pelo Código Administrativo ao presidente da Junta, no que se refere a eleição e votação, será exercida pelo presidente da Câmara Municipal do concelho de Santiago do Cacém.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Abril de 1953. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26560-1936-362548
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26560-1936-362548
+  content_url: https://files.diariodarepublica.pt/1s/1936/04/10000/04670467.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d581b300b9ec6e0642e75f81bf3465a8bd1c3b1169b10a93789f6e863598a7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,41 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:57Z'
+  checked_at: '2026-12-07T11:58:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26560
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/10000/04670467.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/10000/04670467.pdf)
+
+A lei n.º 1:923, de 17 de Dezembro último, autorizando o Govêrno a promover a execução de obras novas ou complementares nos portos comerciais e de pesca mais importantes, permitiu inscrever no orçamento do corrente ano a verba julgada necessária para a continuação dos trabalhos em andamento e para o início doutros.
+
+Nestas condições torna-se necessário habilitar os respectivos serviços a darem execução ao plano de obras a fazer neste ano, e assim:
+
+Usando da faculdade conferida pela 2.ª parte no n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Direcção Geral dos Serviços Hidráulicos e Eléctricos a promover a abertura de concurso e a celebrar o respectivo contrato para a execução por empreitada geral das obras a efectuar no pôrto de Ponta Delgada.
+
+Art. 2.º A importância a despender com a execução dessas obras não deverá exceder 25:000.000$.
+
+Art. 3.º A importância concedida pelo decreto n.º 17:421, de 30 de Setembro de 1929, para as obras de quebramentos de rochas e dragagens a realizar nos portos do Douro e Leixões é elevada de 26:000.000$.
+
+Art. 4.º A importância concedida pelo decreto-lei n.º 24:289, de 2 de Agosto de 1934, para as obras a realizar no pôrto de Viana do Castelo é elevada de 2:900.000$.
+
+Art. 5.º A Direcção Geral dos Serviços Hidráulicos e Eléctricos providenciará para que dos contratos celebrados e a celebrar, cujos encargos sejam satisfeitos pelas dotações concedidas por êste decreto e pelos decretos n.ºs 17:421, de 30 de Setembro de 1929, 24:289, de 2 de Agosto de 1934, e 25:758, de 16 de Agosto de 1935, não resulte para o Estado, no corrente ano, encargo superior a 97:000.000$, a satisfazer pela verba do capítulo 14.º, artigo 134.º, do orçamento em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Abril de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

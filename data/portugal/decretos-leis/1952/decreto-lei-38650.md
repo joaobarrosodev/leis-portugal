@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38650-1952-596543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38650-1952-596543
+  content_url: https://files.diariodarepublica.pt/1s/1952/02/03800/03250326.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffa49d61446b20d106f98c08988193c16db4f617df78d6c146e7584cfb22b279
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,47 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:55Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38650
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/02/03800/03250326.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/02/03800/03250326.pdf)
+
+O Decreto-Lei n.º 38:290, de 7 de Junho de 1951, determinou a obrigatoriedade de os importadores ou armazenistas de metais entregarem à comissão liquidatária da Comissão Reguladora do Comércio de Metais as quantias que indevidamente retinham, correspondentes às diferenças entre o custo real de importação dos metais e o custo em armazém segundo o preçário constante da tabela em vigor.
+
+Os fundamentos desta medida constam do respectivo relatório preambular.
+
+Sem prejuízo, porém, da orientação adoptada, parece aconselhável facilitar aos interessados as consequentes liquidações e estabelecer, ao mesmo tempo, normas para melhor execução do referido diploma.
+
+Assim:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os devedores avisados nos termos e para os efeitos do artigo 3.º do Decreto-Lei n.º 38:290 poderão, dentro dos primeiros noventa dias do prazo de cento e vinte ali fixado, requerer à comissão liquidatária para fazerem o pagamento em prestações semestrais de igual montante e em número não superior a seis.
+
+§ 1.º Os devedores já avisados que ainda não tenham efectuado o pagamento poderão usar da faculdade concedida neste artigo dentro do prazo de trinta dias, a contar da publicação do presente diploma.
+
+§ 2.º A primeira prestação deverá ser paga dentro de quinze dias, a contar da notificação do despacho de deferimento.
+
+§ 3.º A falta de pagamento de qualquer das prestações envolve o imediato vencimento das restantes, devendo ser passada certidão da quantia ainda em dívida, para os fins do § único do artigo 3.º do Decreto-Lei n.º 38:290.
+
+Art. 2.º Em caso de mora acrescerão juros, calculados nos termos do artigo 139.º do Decreto n.º 16:731, de 13 de Abril de 1929.
+
+Art. 3.º As disposições deste diploma entram imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Fevereiro de 1952. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

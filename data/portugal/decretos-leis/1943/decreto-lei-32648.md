@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32648-1943-598080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32648-1943-598080
+  content_url: https://files.diariodarepublica.pt/1s/1943/01/02300/00690070.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 651c061c58394c9daf92094fc448359e6a132a27e9012ccb82daa8f2f6e64321
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +94,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:50Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32648
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/02300/00690070.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/02300/00690070.pdf)
+
+Atendendo a que, apesar de terem sido elevados os limites de emissão de moeda divisionária, esta continua a escassear, em grande parte, por ser desviada para fins industriais:
+
+Nestes termos e de acôrdo com o Banco de Portugal, conforme é preceituado no § 2.º do artigo 3.º do decreto n.º 19:869, de 9 de Junho de 1931;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São criados novos tipos de moeda metálica de $10 e $20, das ligas de 95 por cento CU, 3 por cento Zn e 2 por cento Sn, as primeiras com o diâmetro de 17mm,5 e o pêso de 2 gramas e as segundas com o diâmetro de 20mm,5 e 3 gramas de pêso, ambas com a tolerância de mais ou menos 2 por cento.
+
+§ único. Estas moedas não serão serrilhadas, terão no anverso as cinco quinas circundadas pela legenda «República Portuguesa» e a era da sua cunhagem, e no reverso o seu valor em algarismos romanos (X ou XX) seguido da palavra «centavos» e em baixo um motivo decorativo e simbólico (um ramo de oliveira).
+
+Art. 2.º Todos os actos preparatórios para a amoedação autorizada por êste diploma, ordenados pela Administração da Casa da Moeda, bem como os despachos do Ministro das Finanças para o mesmo fim, consideram-se legalizados por êste diploma.
+
+Art. 3.º As moedas dos novos tipos serão postas a circular à medida que forem fabricadas, mantendo-se em circulação conjuntamente com as que estão em vigor, de cupro-zinco.
+
+Art. 4.º O comércio e a exportação de moedas fora da circulação para fins numismáticos depende de autorização do Ministro das Finanças.
+
+Art. 5.º O Ministro das Finanças é autorizado a tomar as providências que considerar mais eficazes para impedir que as moedas em circulação sejam assambarcadas em mãos de particulares ou desviadas do seu fim legal.
+
+Art. 6.º Os limites de emissão dos novos tipos criados por êste diploma são os que constam do seguinte quadro:
+
+Moedas | Quantidades | Importâncias
+$10 | 50.000:000 | 5:000.000$00
+$20 | 25.000:000 | 5:000.000$00
+ | | 10:000.000$00
+
+Art. 7.º Êste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Janeiro de 1943. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

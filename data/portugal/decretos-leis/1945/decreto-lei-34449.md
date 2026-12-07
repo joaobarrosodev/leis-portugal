@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34449-1945-614125
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34449-1945-614125
+  content_url: https://files.diariodarepublica.pt/1s/1945/03/05700/01670168.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:49:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3ca3b58d5a881cead825d1401f6c20a8fdd36064948ee5584b51d220df143b6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:49:22Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34449
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05700/01670168.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05700/01670168.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Comissão Reguladora do Comércio de Carvões a contrair na Caixa Geral de Depósitos, Crédito e Previdência um empréstimo em conta corrente até ao montante de 18:000.000$, amortizável em sete anos, a partir de 1 de Julho próximo futuro.
+
+Art. 2.º Pelo produto dêste empréstimo a Comissão Reguladora do Comércio do Carvões:
+
+a) Satisfará o saldo devedor do empréstimo que tomou à Caixa Geral de Depósitos, Crédito e Previdência ao abrigo do disposto no artigo 7.º do decreto-lei n.º 32:270, de 19 de Setembro de 1942;
+
+b) Reintegrará o fundo resultante da cobrança da taxa de 5$ por cada tonelada de carvão importado, pela devolução a êsse fundo das quantias levantadas para ocorrer a despesas com a construção do caminho de ferro mineiro de Rio Maior a Vale de Santarém;
+
+c) Aplicará o sobrante na conclusão dêste caminho de ferro, nos termos do citado decreto-lei n.º 32:270.
+
+Art. 3.º A Comissão Reguladora do Comércio de Carvões consignará as suas receitas ao pagamento dos encargos do empréstimo, não podendo ser reduzida, emquanto o débito não estiver integralmente pago, a taxa de 5$ a que se refere a alínea b) do artigo anterior e que resultou fixada por despacho ministerial de 28 de Janeiro de 1941.
+
+Art. 4.º O Estado responderá pelo cumprimento pontual das obrigações emergentes do empréstimo autorizado pelo presente diploma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Março de 1945. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

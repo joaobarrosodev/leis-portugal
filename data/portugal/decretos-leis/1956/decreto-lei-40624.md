@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40624-1956-231280
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40624-1956-231280
+  content_url: https://files.diariodarepublica.pt/1s/1956/05/11000/06440644.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05d127cb99913c01c02230903be7b4dbdae0a76b8b579d9c9ba90c6098168638
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:13Z'
+  checked_at: '2026-12-07T11:58:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40624
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/05/11000/06440644.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/05/11000/06440644.pdf)
+
+Resolveu o Governo dar solução ao importante problema da ligação rodoviária entre o Sul e o Norte do País, na travessia do Douro, junto à cidade do Porto.
+
+Tratando-se de uma obra de grande vulto, de cuja realização foi incumbida a Junta Autónoma de Estradas, a qual, tendo em atenção o elevado custo daquela importantíssima obra de arte, não dispõe no corrente ano de disponibilidades que lhe permitam celebrar o respectivo contrato, em vista dos limites, quanto aos encargos a assumir, estabelecidos no artigo 22.º do Decreto-Lei n.º 35 434, de 31 de Dezembro de 1945, torna-se necessário facultar-lhe os meios indispensáveis.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É autorizada a Junta Autónoma de Estradas a celebrar o contrato referente à construção da Ponte da Arrábida, sobre o rio Douro, na cidade do Porto, pelo valor de 69:536.000$, podendo para isso tomar o necessário encargo sem observância dos limites estabelecidos no artigo 22.º do Decreto-Lei n.º 35 434, de 31 de Dezembro de 1945, continuando, todavia, a não poder despender em cada ano quantia superior às suas dotações, adicionadas dos saldos dos anos anteriores.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Maio de 1956. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Marcello Caetuno — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

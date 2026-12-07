@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37831-1950-657818
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37831-1950-657818
+  content_url: https://files.diariodarepublica.pt/1s/1950/05/09400/02970298.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:01:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bedaecce3b5921e8a8a218f244cb1c90acd316299f9f55e49876f515ccbed91f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:01:32Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/05/09400/02970298.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/05/09400/02970298.pdf)
+
+Considerando que continuam a subsistir as razões que justificaram a publicação dos Decretos-Leis n.ºs 32:404, de 21 de Novembro de 1942, e 36:197, de 26 de Março de 1947, que prorrogaram a aplicação de um regime mais favorável à remição dos foros e censos incorporados no património do Estado por força do disposto no Decreto-Lei n.º 30:615, de 25 de Julho de 1940;
+
+Considerando também que não foi possível concluir e publicar completamente a lista dos prédios onerados com tais foros no prazo fixado no artigo 2.º do citado Decreto-Lei n.º 36:197, por virtude do seu grande número e das dificuldades encontradas na sua publicação, e que convém dar continuidade a este serviço;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Beneficiarão dos descontos concedidos pelo artigo 4.º do Decreto-Lei n.º 29:840, de 19 de Agosto de 1939, as remições dos ónus enfitêuticos e censíticos incorporados no património do Estado por força do disposto no artigo 45.º do Decreto-Lei n.º 30:615, de 25 de Julho de 1940, requeridas no prazo de três anos, a contar da publicação do presente diploma.
+
+Art. 2.º É prorrogado por mais três anos o prazo para elaboração, pela Direcção-Geral da Fazenda Pública, da lista dos prédios onerados com os ónus enfitêuticos e censíticos, a que se refere o artigo 5.º do Decreto-Lei n.º 32:404, de 21 de Novembro de 1942.
+
+§ único. A lista será organizada por concelhos e afixada à porta das direcções e secções de finanças em que os bens forem situados, afixação que será anunciada, para todos os efeitos legais, simultâneamente no Diário do Governo e em dois jornais de grande circulação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Maio de 1950. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

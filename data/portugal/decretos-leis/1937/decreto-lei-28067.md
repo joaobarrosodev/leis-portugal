@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28067-1937-433982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28067-1937-433982
+  content_url: https://files.diariodarepublica.pt/1s/1937/10/23500/10651066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42ce9c27e7ac4e71f79be40fde08d681db21c222d7b7a5a81836ba82ef6f5396
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:42Z'
+  checked_at: '2026-12-07T11:58:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28067
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/10/23500/10651066.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/10/23500/10651066.pdf)
+
+A Associação dos Amigos do Monumento a D. Gualdim Pais tomou a iniciativa da construção por subscrição pública, em uma praça da cidade de Tomar, de um monumento àquele guerreiro, companheiro de armas de D. Afonso Henriques. Não conseguindo porém reünir toda a soma precisa, pediu o auxílio do Govêrno para que pudesse levar a cabo tam patriótica iniciativa, que, demais, tem elevado sentido nacionalista. Consistia o auxílio solicitado na oferta, por parte do Govêrno, do bronze necessário para a fundição da estátua, e a êste pedido se acedeu há anos, com a condição de mostrar a Assoçiação referida possuir mèios para satisfazer todas as outras despesas.
+
+Todavia, não devendo impor-se ao Arsenal do Exército a cessão gratuita do bronze, julga-se mais de harmonia com os bons princípios administrativos conceder um subsídio equivalente ao preço do metal necessário para a fundição da estátua.
+
+Ao mesmo tempo assegura-se a reversão para o Tesouro do subsídio concedido no caso de a Associação dos Amigos do Monumento não concluir a obra.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Govêrno, pelo Ministério das Finanças, a subsidiar a construção do monumento a D. Gualdim Pais, na cidade de Tomar, com a soma de 9.000$, destinada a custear a despesa com a compra do bronze para a fundição do referido monumento.
+
+Art. 2.º O subsídio fixado no artigo 1.º será entregue à Associação dos Amigos do Monumento a D. Gualdim Pais.
+
+§ único. A Associação obrigar-se-á, em auto a lavrar na Direcção Geral da Fazenda Pública, a aprontar o monumento no prazo de seis meses a contar da publicação dêste decreto, revertendo para o Tesouro a importância do subsídio concedido pelo Estado na falta de cumprimento da obrigação assumida.
+
+Art. 3.º É o Govêrno autorizado, pelo Ministério das Finanças, a inscrever no Orçamento Geral do Estado para o corrente ano a verba necessária para pagamento do subsídio a que se refere êste diploma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Outubro de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

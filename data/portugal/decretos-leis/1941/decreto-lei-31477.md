@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31477-1941-356880
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31477-1941-356880
+  content_url: https://files.diariodarepublica.pt/1s/1941/08/19600/07740775.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:07:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 653d95bb40c160e0c1c0c50b48d639664be23ff61d81a44c3d474ddc812c0ad2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +94,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:07:15Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31477
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/19600/07740775.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/19600/07740775.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os funcionários do quadro privativo da Secretaria de Estado que, em virtude do disposto na parte final do § 3.º do artigo 4.º do decreto-lei n.º 29:319, de 30 de Dezembro de 1938, forem destacados para prestar serviço nas embaixadas, legações e consulados manterão o seu lugar no mesmo quadro, com direito à percepção dos seus vencimentos de categoria e exercício, que serão satisfeitos pelas dotações dos postos onde prestarem serviço, e continuarão a descontar as cotas legais para a Caixa Geral de Aposentações, sendo-lhes contado para aposentação o tempo de serviço prestado no estrangeiro sem qualquer aumento, a não ser o estabelecido no n.º 4.º do artigo 154.º do regulamento do Ministério dos Negócios Estrangeiros, aprovado por decreto n.º 29:970, de 13 de Outubro de 1939.
+
+§ único. Não poderão ser destacados para serviço no estrangeiro funcionários casados.
+
+Art. 2.º Quando seja necessário substituir, no serviço da Secretaria de Estado, os funcionários destacados nos termos do artigo 1.º dêste decreto, serão admitidos, provisòriamente, como contratados, mediante concurso nos precisos termos do artigo 84.º do regulamento do Ministério, indivíduos estranhos ao serviço da mesma Secretaria, na categoria inferior do respectivo quadro, sem prejuízo do disposto no decreto-lei n.º 27:199, de 16 de Novembro de 1936.
+
+§ 1.º Os contratos deverão conter a cláusula de poderem ser rescindidos em qualquer ocasião, satisfazendo-se os vencimentos em relação apenas ao tempo de serviço prestado, e considerar-se-ão rescindidos logo que regresse ao quadro o funcionário destacado para serviço no estrangeiro se êste não fôr substituído por outro do mesmo quadro.
+
+§ 2.º Os contratados provisórios com boas informações de serviço terão preferência para preenchimento das vagas que se verificarem no respectivo quadro.
+
+Art. 3.º Aos funcionários destacados para serviço no estrangeiro nas condições do artigo 1.º dêste decreto-lei será abonada, pela dotação do respectivo pôsto, uma importância para despesas de residência, fixada para cada caso pelo Ministro dos Negócios Estrangeiros.
+
+Art. 4.º Os funcionários de que tratam os artigos 1.º e 3.º terão direito ao abono para despesas de viagem apenas para si próprios e não terão direito a transporte de móveis. A título de abono para instalação ser-lhes-á abonado um duodécimo do vencimento e residência que lhes competir no lugar que vão ocupar.
+
+Art. 5.º É extinto um dos lugares actualmente existentes de chanceler, a que se refere o artigo 45.º do regulamento do Ministério dos Negócios Estrangeiros de 13 de Outubro de 1939, e fica transformado em lugar de chanceler o de chefe do expediente da Chancelaria Portuguesa em Genebra.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Agosto de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

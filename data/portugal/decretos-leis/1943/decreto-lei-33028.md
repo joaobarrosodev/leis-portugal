@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33028-1943-400273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33028-1943-400273
+  content_url: https://files.diariodarepublica.pt/1s/1943/09/19300/05910591.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c986d4e4294f83b2f2d9f5151f78769988838c5687a3213276736c3467e1fbce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:19Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33028
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/19300/05910591.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/19300/05910591.pdf)
+
+Atendendo a que se reconhece ser inconveniente colocar novamente no mesmo concelho funcionário que tenha sido punido por facto nêle ocorrido;
+
+Atendendo a que por esta razão não foi promovido o candidato aprovado no concurso para tesoureiro da Fazenda Pública de 2.ª classe realizado em 1939, ao qual competia normalmente a promoção na data em que estava a terminar o prazo de validade dêsse concurso, e se promoveu o candidato que se lhe seguia porque o lugar não podia ficar vago sem inconveniente;
+
+Atendendo a que esta prática da Administração não pode prevalecer com prejuízo dêsse candidato, porque se o fôsse êste sofreria arbitràriamente um novo castigo;
+
+Atendendo a que lògicamente, de harmonia com esta orientação, se justifica a promoção do referido candidato na primeira vaga aberta depois de expirado o período legal do concurso, e bem assim o adiamento do comêço da validade do concurso seguinte a partir daquela promoção:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É mantido o direito à promoção ao candidato colocado em n.º 11.º na lista dos candidatos aprovados no concurso realizado em 1939 para tesoureiro da Fazenda Pública de 2.ª classe, competindo-lhe a primeira vaga nessa classe não provida por transferência ocorrida posteriormente a 23 de Dezembro último.
+
+Art. 2.º É contado a partir do preenchimento da vaga de tesoureiro da Fazenda Pública de 2.ª classe, nos termos do artigo 1.º, o período legal de validade do concurso para esta classe cujo resultado veio publicado no Diário do Govêrno, 2.ª série, de 23 de Dezembro de 1939.
+
+Art. 3.º Êste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Setembro de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

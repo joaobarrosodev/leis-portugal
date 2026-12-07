@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36059-1946-148035
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36059-1946-148035
+  content_url: https://files.diariodarepublica.pt/1s/1946/12/29300/13111311.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:27:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6543b5d76713610484b5e729acd17581133fcd7286567775425aa777c0dd0a3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,107 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:27:05Z'
+  checked_at: '2026-12-07T11:58:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36059
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/29300/13111311.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/29300/13111311.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Além do pessoal assalariado, fixado em quadro aprovado pelos Ministros das Finanças e da Guerra, até à publicação da reforma do Instituto Profissional dos Pupilos dos Exércitos de Terra e Mar o pessoal do mesmo estabelecimento de ensino será o seguinte:
+
+a) Pessoal de nomeação vitalícia:
+
+1 director (oficial superior de engenharia ou de artilharia, engenheiro fabril, no activo ou na situação de reserva).
+
+2 chefes de secção (majores ou capitães de qualquer arma).
+
+1 secretário e presidente do conselho administrativo (major ou capitão de qualquer arma, no activo ou na situação de reserva).
+
+1 chefe da contabilidade (capitão ou tenente do serviço de administração militar).
+
+1 tesoureiro-pagador (subalterno do Q. S. A. E. ou dos extintos quadros auxiliares).
+
+1 almoxarife (subalterno do Q. S. A. E. ou dos extintos quadros auxiliares).
+
+2 comandantes de companhia (capitães ou tenentes de infantaria).
+
+6 subalternos das companhias (subalternos de qualquer quadro ou capitães ou subalternos na situação de reserva).
+
+20 professores dos cursos médios, técnicos, comercial e industrial.
+
+14 professores dos cursos complementares de comércio e indústria.
+
+1 instrutor militar (capitão ou tenente).
+
+1 mestre de educação física (capitão ou tenente).
+
+1 adjunto do mestre de educação física (subalterno especializado).
+
+1 médico (capitão ou subalterno do respectivo quadro ou médico civil contratado).
+
+b) Pessoal contratado:
+
+1 professor de educação moral e cívica.
+
+1 professor civil de desenho.
+
+1 professor de canto coral.
+
+1 mestre de dactilografia e estenografia.
+
+1 mestre de caligrafia.
+
+1 mestre serralheiro, torneiro mecânico e fresador.
+
+1 mestre carpinteiro de construção civil.
+
+1 mestre carpinteiro de moldes.
+
+1 mestre fundidor.
+
+1 mestre ferreiro.
+
+1 mestre tipógrafo.
+
+1 mestre de trabalhos manuais oficinais.
+
+2 conservadores de gabinetes, laboratórios e museus.
+
+1 escriturário de 1.ª classe.
+
+3 amanuenses ou escriturários de 2.ª classe.
+
+6 amanuenses e vigilantes de internato.
+
+1 chefe de serviçais.
+
+1 dispenseiro.
+
+2 encarregadas de rouparia.
+
+1 porteiro-telefonista.
+
+Art. 2.º O oficial de maior graduação ou antiguidade investido nas funções de chefe de secção exerce simultâneamente as funções de subdirector. O oficial médico pode ser substituído, quando tal se julgue conveniente ou necessário, por um médico civil contratado.
+
+Art. 3.º O pessoal civil do quadro do Instituto Profissional dos Pupilos dos Exércitos de Terra e Mar mantém até à promulgação da reforma do ensino técnico os vencimentos que presentemente lhe estão fixados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Dezembro de 1946. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assembleia Nacional.

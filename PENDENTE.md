@@ -24,8 +24,13 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
 Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/2026». O índice novo é o `rag/indice/indice-0212.sqlite` no checkout principal. Leva os 14 consolidados recolhidos de novo, a atualização até 30/11 e o leitor das revogações. As iniciativas da AR ficam fora.
 
 - **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
-- **Nas 1.298:** a medição está a correr (desde 07/12).
-- **Por decidir (João), depois das 1.298:**
+- **Nas 1.298:** não se mediu. A corrida de 7/12 foi parada às 12:00, sem resultado. O índice de 1/12 vai ser substituído por outro que leva os textos do OCR do DRE (6.642 diplomas de 1910 a 1959), e esse é que tem de ser medido.
+- **Próximo passo (o João pede a outra sessão quando o OCR estiver no main):**
+  - export e reconstrução, uma de cada vez e no Terminal, com outro nome de saída (por exemplo `rag/indice/indice-0712.sqlite`);
+  - depois, medir as 221 e as 1.298 com a configuração da 0.1.2 (`--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`), contra `app012-ue-s2` e `app012`.
+
+  As 221 levaram cerca de 13 horas nesta máquina, com outras sessões a correr: convém medir sem mais nada a correr.
+- **Por decidir (João), depois disso:**
   - se passa a ser o índice de uso;
   - se vai para o Hugging Face. Não foi pedido, e a regra é não publicar enquanto a auditoria não fechar.
 - **Por medir, depois:** o aviso de vigência e, à parte, `RAG_VIGENCIA_PRIOR=1`; o texto alterado pelo bloco 3 da consolidação, antes e depois (`consolidacao/README.md`).
@@ -104,7 +109,10 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 
 ## Atualização diária: o que falta ver
 
-- **Horário (passou para as 01:23 UTC a 30/11):** não está medido se o atraso do GitHub é o mesmo de madrugada. Ver as horas de arranque ao fim de uma semana (`gh run list --workflow atualizacao-diaria.yml`). Também não se sabe se a hora muda a frequência das recusas do TC.
+- **Horário (passou para as 01:23 UTC a 30/11):** a primeira semana mostra que o atraso continua. As execuções arrancaram a 01/12 às 17:31, a 02/12 às 22:50, a 04/12 às 02:04, a 05/12 às 09:14, a 06/12 às 08:58 e a 07/12 às 09:56 (UTC). Também não se sabe se a hora muda a frequência das recusas do TC.
+- **Um dia saltado (02/12), visto a 7/12:** nenhuma execução arrancou a 03/12, e o script recolhe «ontem» à hora a que arranca. Por isso o DR n.º 233, de 02/12, ficou sem a 1.ª Série e só com 7 documentos da 2.ª. A 01/12 é feriado e não há DR.
+  - **Relançado à mão a 7/12** (`gh workflow run atualizacao-diaria.yml -f from=2026-12-02 -f to=2026-12-02`, execução 47813554681). Confirmar que acabou bem e que o commit «de 2026-12-02» está no main.
+  - **Corrigido a 7/12** (`scripts/atualizacao_intervalo.py`, com testes). Por omissão, a recolha vai do dia a seguir ao último recolhido (`reports/atualizacao_ultimo_dia.txt`, começa em 2026-12-06) até ontem, no máximo 14 dias. O registo só avança se o DRE e o EUR-Lex correrem sem falhas, se a validação passar e se os dias vierem logo a seguir ao registado. Ensaiado com um coletor falso, mas ainda não numa execução verdadeira: conferir a primeira execução agendada depois de 7/12 (o commit deve trazer o `reports/atualizacao_ultimo_dia.txt`).
 - **Lacunas conferidas:** uma falha nova não tem `nota`, e a execução fica a vermelho até alguém abrir a página, confirmar que é a fonte e escrever a nota (`reports/*_failures.jsonl`). É de propósito.
 - **3 só existem no sitemap** (o Regulamento n.º 470-A/2015, uma Declaração de Rectificação n.º 7/2022 `…-180477395` e o Decreto n.º 2069-D/1916, que é o 2609-D): não se sabe se existem; ficam com nota.
 

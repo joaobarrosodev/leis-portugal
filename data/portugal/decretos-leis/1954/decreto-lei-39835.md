@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39835-1954-678576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39835-1954-678576
+  content_url: https://files.diariodarepublica.pt/1s/1954/10/22000/11661167.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:13:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a8bb886c1809c8da444d962970ecdedd697503458a24d41436f9b3ef84b192f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:13:57Z'
+  checked_at: '2026-12-07T11:58:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39835
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/22000/11661167.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/22000/11661167.pdf)
+
+Atendendo ao que representou a maioria absoluta dos chefes de família eleitores com residência habitual nas povoações de Pretarouca e Dornas, freguesia de Bigorne, concelho de Lamego, no sentido de ser criada uma freguesia com sede na primeira das referidas povoações;
+
+Considerando que a freguesia a criar já constitui paróquia religiosa e possui igreja, escola e cemitério próprios;
+
+Considerando que a distância entre a mais populosa das mencionadas povoações e a sede da actual freguesia é de cerca de 7 km;
+
+Considerando que tanto a freguesia de origem como a que se pretende criar ficam a dispor dos recursos indispensáveis para satisfazer os seus encargos;
+
+Considerando que se verificam todas as demais condições referidas no artigo 9.º do Código Administrativo e se cumpriram as formalidades exigidas pela mesma disposição legal;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criada no concelho de Lamego, distrito de Viseu, a freguesia de Pretarouca, com sede na povoação do mesmo nome e constituída por Pretarouca e Dornas, a desanexar da freguesia de Bigorne, do mesmo concelho.
+
+§ único. A freguesia de Pretarouca é classificada de 3.ª ordem.
+
+Art. 2.º A nova freguesia é limitada a nascente e sul pelo concelho de Castro Daire, a poente pelo concelho de Resende e a norte pela freguesia de Magueija, do concelho de Lamego, conforme consta da planta junta ao respectivo processo.
+
+Art. 3.º A eleição da Junta de Freguesia de Pretarouca realizar-se-á no dia que for designado pelo presidente da Câmara Municipal e serão eleitores os chefes de família da respectiva área inscritos no recenseamento da freguesia de Bigorne.
+
+Art. 4.º A competência atribuída pelo Código Administrativo ao presidente da Junta, no que se refere a eleição e votação, será exercida pelo presidente da Câmara Municipal de Lamego.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Outubro de 1954. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Águedo de Oliveira — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

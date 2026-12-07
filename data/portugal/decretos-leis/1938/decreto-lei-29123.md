@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29123-1938-349508
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29123-1938-349508
+  content_url: https://files.diariodarepublica.pt/1s/1938/11/26500/14971498.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e4a891a5baa6df4ece826dee94af10b95be78deec4774041dc41ab0df565d26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:39Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29123
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/11/26500/14971498.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/11/26500/14971498.pdf)
+
+No orçamento do Ministério da Justiça relativo ao corrente ano e anteriores foram inscritas duas verbas para transferência ou remoção e transporte de presos, uma sob a rubrica «Conselho Superior Judiciário», constituindo o n.º 3) do artigo 28.º, capítulo 4.º, e a outra sob a de «Serviços Prisionais», alínea b), n.º 3) do artigo 102.º, capítulo 5.º
+
+Considerando a conveniência de concentrar numa só estação os serviços referentes ao pagamento de transferência de presos, quer condenados quer detidos;
+
+Considerando a necessidade de incumbir a Direcção Geral dos Serviços Prisionais dêsse encargo, em vista do disposto nos artigos 254.º e seguintes, 366.º e seguintes e 429.º do decreto-lei n.º 26:643, de 28 de Maio de 1936;
+
+Considerando que, dêste modo, se evita a incongruência, até agora seguida, de, por meio daquela Direcção Geral, se autorizarem transferências de detidos sem elementos para informação do cabimento ou carência da verba;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A partir de 1 de Janeiro de 1939, o pagamento das despesas relativas à transferência de presos e ao das prisões dentro da área da comarca ou do julgado será feito ùnicamente por intermédio da Direcção Geral dos Serviços Prisionais, à qual deverão ser remetidas, até ao dia 5 de cada mês, as fôlhas referentes ao mês anterior.
+
+Art. 2.º A dotação para êste fim consignada no Conselho Superior Judiciário é adicionada à verba inscrita na Direcção Geral dos Serviços Prisionais para transporte de presos em caminhos de ferro, pelas vias marítimas e outras despesas da mesma natureza.
+
+Art. 3.º A Direcção Geral dos Serviços Prisionais dará as instruções necessárias aos delegados do Procurador da República no sentido de se uniformizar em todas as comarcas o modêlo e processamento das fôlhas relativas ao serviço de transferência e transporte de presos.
+
+Art. 4.º Fica revogado o artigo 175.º da tabela dos emolumentos judiciais na parte abrangida pelas disposições dêste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Novembro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

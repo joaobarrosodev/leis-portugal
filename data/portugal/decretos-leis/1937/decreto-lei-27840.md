@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27840-1937-429040
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27840-1937-429040
+  content_url: https://files.diariodarepublica.pt/1s/1937/07/15800/06640664.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6283fb9bdb0842fe5d00667fc0a92277b695827e79ac7c7673c2aa2a3a85e1ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:00Z'
+  checked_at: '2026-12-07T11:58:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27840
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/15800/06640664.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/15800/06640664.pdf)
+
+Tendo-se reconhecido não haver conveniência em proceder à construção do caminho de ferro ligando a vila de Sezimbra por um lado com a cidade de Setúbal e por outro lado com a vila de Cacilhas, e tendo o Govêrno e a Companhia Caminho de Ferro Tejo-Oceano-Sado chegado a acôrdo quanto à rescisão do respectivo contrato de concessão, celebrado em 6 de Maio de 1927, com o aditamento de 28 de Janeiro de 1930;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É o Govêrno autorizado, pelo Ministério das Obras Públicas e Comunicações, a contratar com a Companhia Caminho de Ferro Tejo-Oceano-Sado, concessionária da construção e exploração da linha férrea destinada a ligar Sezimbra por um lado com a cidade de Setúbal e por outro com a vila de Cacilhas, a rescisão do contrato de 6 de Maio de 1927 e respectiva alteração de 28 de Janeiro de 1930, nos termos seguintes:
+
+a) A referida rescisão será efectuada mediante a indemnização, dada pelo Estado à mesma Companhia, da quantia de 700.000$ como compensação quer dos prejuízos sofridos pela Companhia, quer dos estudos e projectos e mais bens mobiliários desta última, o que tudo foi avaliado e passa para a posse do Estado;
+
+b) Para efeitos de liquidação e partilha da Companhia deverá entender-se que a importância da compensação ou indemnização ficará subrogada ao actual activo da mesma Companhia e que êste fica reduzido a essa importância de 700.000$;
+
+c) A importância referida será satisfeita à Companhia por uma só vez e por via de cheque entregue no acto da assinatura do contrato de rescisão.
+
+Art. 2.º São aprovadas as alterações dos artigos 11.º, 12.º e 26.º dos estatutos da citada Companhia, constantes da escritura de 8 de Julho de 1925, a fl. 54 v do competente liv. n.º 25-B das notas do notário da cidade de Lisboa, António Tavares de Carvalho, que passam a ter a seguinte redacção:
+
+Artigo 11.º A administração da sociedade será exercida por um administrador, eleito, de entre os accionistas, pela assemblea geral.
+
+Artigo 12.º Compete ao administrador representar a sociedade em juízo e fora dêle, activa e passivamente, e gerir todos os negócios pela forma que melhor entender.
+
+Art. 26.º A liquidação social será feita pelo administrador no prazo de três meses, a contar da data do registo da escritura de dissolução.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Julho de 1937. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

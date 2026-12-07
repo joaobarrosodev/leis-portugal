@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23831-1934-463227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23831-1934-463227
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/10600/05930594.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fcd4b00156550fe03821b3552a30fe511eeb64cf8833ebd4721bd8a5f929937d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:43Z'
+  checked_at: '2026-12-07T11:58:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/10600/05930594.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/10600/05930594.pdf)
+
+Considerando que se torna necessário habilitar a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado com as verbas indispensáveis para a realização das obras e instalações complementares do pôrto e para a aquisição do material de equipamento necessário para uma eficiente exploração das obras já executadas;
+
+Considerando que tanto as receitas actuais como as previstas da mesma Junta Autónoma lhe permitem uma operação de crédito suficiente para êsse fim, sem ficar impossibilitada de poder ocorrer às suas despesas ordinárias e de desempenhar a missão que lhe compete;
+
+Tendo em atenção que o disposto no artigo 16.º do decreto n.º 14:718, de 8 de Dezembro de 1927, que promulgou a lei orgânica das juntas autónomas, prevê que as juntas, devidamente autorizadas pelo Govêrno, possam negociar empréstimos para a rápida execução das obras e dos melhoramentos a efectuar nos portos;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado autorizada a contrair na Caixa Geral de Depósitos, Crédito e Previdência um empréstimo até à importância de 3:000.000$ a fim de ser aplicado na realização das obras e instalações complementares do seu pôrto e na aquisição do indispensável material de equipamento.
+
+§ 1.º O empréstimo será realizado a uma taxa de juro não superior a 6 por cento e será amortizado em seis anos. O seu quantitativo será conservado em conta corrente até ao final do ano económico de 1935-1936.
+
+§ 2.º Os juros da conta corrente serão liquidados no final de cada semestre.
+
+Art. 2.º A Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado consignará ao pagamento dos encargos dêste empréstimo a parte necessária das suas receitas ordinárias constantes do seu orçamento.
+
+§ 1.º A referida Junta remeterá, até ao dia 10 do mês seguinte àquele em que o pagamento do encargo fôr devido, à 8.ª Repartição da Direcção Geral da Contabilidade Pública, por intermédio da Administração Geral dos Serviços Hidráulicos e Eléctricos, processados a favor do tesoureiro da Caixa Geral de Depósitos, Crédito e Previdência, os respectivos documentos de pagamento.
+
+§ 2.º O Govêrno, por intermédio da citada Repartição de Contabilidade, reterá sempre das receitas da Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado a importância necessária para fazer face aos encargos do empréstimo, cujo quantitativo deverá ser comunicado à referida Repartição pela Caixa Geral de Depósitos, Crédito e Previdência.
+
+Art. 3.º A Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado poderá antecipar a liquidação de todo ou parte do empréstimo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Maio de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

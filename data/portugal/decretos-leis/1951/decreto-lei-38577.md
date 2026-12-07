@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38577-1951-593946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38577-1951-593946
+  content_url: https://files.diariodarepublica.pt/1s/1951/12/27100/11731173.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a2bb7a4acc49c207a008e1b7a3a3239fe98d65d6f5d0f2eceecee2d7f8a43e60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:09Z'
+  checked_at: '2026-12-07T11:58:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38577
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/27100/11731173.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/27100/11731173.pdf)
+
+A assistência aos funcionários públicos tuberculosos, que concede especial protecção aos funcionários doentes, implica o pagamento integral dos vencimentos pelos respectivos serviços.
+
+A substituição do funcionário assistido faz-se usual e correntemente por medidas ou instruções hierárquicas de natureza admininistrativa.
+
+São estas porém ineficazes com os serviços judiciais de 1.ª instância.
+
+Na verdade, as garantias de que a Constituição quis cercar o exercício da judicatura são dificilmente conciliáveis com a avocação, com carácter de permanência por medida administrativa, da competência judicial a quaisquer funcionários que, aliás, em comarcas de grande movimento processual não assegurariam o normal despacho dos processos. E a solução de nova distribuição dos processos não é viável nos tribunais de 1.ª instância, por não terem organização colegial.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Serão declarados vagos os lugares nos tribunais de 1.ª instância exercidos por magistrados judiciais ou do Ministério Público que se encontrem há mais de três meses na situação de assistidos da Direcção-Geral da Assistência.
+
+§ 1.º Estes magistrados serão colocados na situação de adidos, mas ser-lhes-á processado o vencimento de categoria e exercício que recebiam na data em que passaram à situação de assistidos.
+
+§ 2.º Os encargos resultantes do presente decreto-lei serão custeados pelas disponibilidades das respectivas verbas do Orçamento Geral do Estado destinadas ao pagamento de vencimentos a magistrados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Dezembro de 1951. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

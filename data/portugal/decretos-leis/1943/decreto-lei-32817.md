@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32817-1943-396347
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32817-1943-396347
+  content_url: https://files.diariodarepublica.pt/1s/1943/05/10900/03130314.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 843f0a0bbc99a64c110b882698c3b734e1b33beb4992f0562a87e11d80833924
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +89,49 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:58Z'
+  checked_at: '2026-12-07T11:58:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32817
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/05/10900/03130314.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/05/10900/03130314.pdf)
+
+A criação, nos últimos anos, de novos e complexos serviços respeitantes a contribuïções e impostos, o aperfeiçoamento dos existentes e a rigorosa e permanente fiscalização exercida pela Direcção Geral no sentido de se manter na execução dos mesmos a regularidade já alcançada têm evidenciado a insuficiência dos quadros para o seu desempenho.
+
+As circunstâncias actuais não permitem, porém, que se dê execução ao estudo feito com vista à revisão a que alude o § único do artigo 13.º do decreto n.º 18:176, de 8 de Abril de 1930, reconhecendo-se, todavia, ser indispensável desde já um aumento nos quadros do funcionalismo daquela Direcção Geral.
+
+Procura-se, por esta forma, acudir às necessidades mais urgentes, o que permitirá a execução dos serviços em melhores condições, com apreciáveis vantagens não só para o Estado como para os contribuintes. Assim:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aumentado o quadro da Direcção Geral das Contribuïções e Impostos dos seguintes funcionários: um chefe de secção; dois primeiros, três segundos e trinta e três terceiros oficiais; um secretário de finanças de 1.ª classe, dez de 2.ª e dois de 3.ª; cento e trinta e cinco aspirantes; oito informadores fiscais, e sete dactilógrafos.
+
+§ único. A distribuïção dêstes funcionários pelas repartições, direcções e secções, incluindo a do bairro a que alude o artigo seguinte, e bem assim às demais alterações a efectuar nos quadros, é aplicável o disposto no artigo 5.º e seu § único do decreto-lei n.º 27:846, de 12 de Julho de 1937, e artigo 12.º do decreto n.º 26:155, de 24 de Dezembro de 1935.
+
+Art. 2.º É criado a partir de 1 de Julho de 1943 um 3.º bairro fiscal na cidade do Pôrto, constituído pelas freguesias de Santo Ildefonso e Cedofeita.
+
+§ 1.º Para a montagem dos serviços tomará a Direcção Geral as providências necessárias, observando-se, na parte aplicável, as disposições do decreto n.º 28:476, de 18 de Fevereiro de 1938.
+
+§ 2.º A Direcção Geral da Fazenda Pública, cujo quadro se considera aumentado de um tesoureiro, um proposto e os auxiliares respectivos, providenciará sôbre os serviços respeitantes à tesouraria do bairro criado por êste artigo.
+
+Art. 3.º Os lugares de sub-chefes dos bairros de Lisboa e Pôrto passam a ser exercidos por secretários de finanças de 2.ª classe, propostos pela Direcção Geral, considerando-se reduzido o quadro dos de 3.ª em igual número, à medida que forem sendo preenchidos, nessas condições, os respectivos cargos.
+
+Art. 4.º São criados lugares de sub-chefes nas Secções de Finanças de Castelo Branco, Guimarãis e 3.º bairro do Pôrto e extinto um na do 1.º bairro desta mesma cidade na data a que alude o artigo 2.º
+
+Art. 5.º No actual ano económico a remuneração dos funcionários aumentados e nomeados será efectuada pelas sobras dos vencimentos orçamentais atribuídos ao pessoal dos quadros da Direcção Geral das Contribuïções e Impostos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Maio de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

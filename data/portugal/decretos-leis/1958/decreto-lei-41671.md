@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41671-1958-352739
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41671-1958-352739
+  content_url: https://files.diariodarepublica.pt/1s/1958/06/12400/04530454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd6e207687055523d312f9a96dc4f3dfa505ebecf6a7410048cb03e42bea05a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +94,59 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:13Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41671
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/12400/04530454.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/12400/04530454.pdf)
+
+Pelo Decreto-Lei n.º 41 523, de 6 de Fevereiro último, foram unificados, pelo máximo, os quantitativos do abono de família atribuído aos servidores do Estado, dando-se assim cumprimento ao disposto no artigo 11.º da Lei n.º 2090, de 21 de Dezembro de 1957.
+
+Com o presente diploma completa-se a revisão do regime legal do abono de família, modificando-se alguns dos preceitos vigentes, em ordem, especialmente, a assegurar uma maior protecção aos servidores de modesta remuneração e de família numerosa e a conseguir um mais justo equilíbrio na atribuição do abono aos cônjuges empregados.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As disposições abaixo indicadas do Decreto-Lei n.º 39 844, de 7 de Outubro de 1954, passam a ter a seguinte redacção:
+
+Art. 5.º ...
+
+3) ...
+
+b) Sendo do sexo feminino, que não exerçam actividade remunerada; quando casados, que os maridos não possuam meios de subsistência e se encontrem impossibilitados de os angariar pelo trabalho, e, existindo separação, judicial ou não, que não tenham possibilidade de exigir dos cônjuges pensão de alimentos.
+
+§ 3.º Os menores sujeitos a tutela e os menores julgados em perigo moral são equiparados aos filhos, para efeito de atribuição do abono de família, respectivamente, aos tutores legalmente estabelecidos e àqueles a quem por sentença judicial forem confiados.
+
+Art. 6.º O limite de idade de 14 anos referido nos n.ºs 1) e 2) do artigo anterior é ampliado para 18 anos em relação aos estudantes que estejam matriculados num curso secundário e para 21 e 24 anos em relação aos que estejam seguindo, respectivamente, um curso médio ou superior.
+
+§ 2.º Até 31 de Dezembro de cada ano os beneficiários terão de entregar nos respectivos serviços documento, passado pelo estabelecimento de ensino respectivo, comprovando a frequência até final do ano lectivo anterior e a matrícula no seguinte.
+
+Art. 10.º Não têm direito ao abono de família os servidores que, além do seu vencimento principal, percebem por acumulação de cargos, por qualquer actividade ou como rendimento de bens próprios ou dos cônjuges, quantia superior a 2.000$ mensais, salvo se for superior a três o número de pessoas a seu cargo nas condições de ao mesmo abono darem direito, caso em que o abono será atribuído em relação às pessoas que excederem aquele número.
+
+Art. 11.º Não têm direito ao abono de família os servidores cujos cônjuges prestem igualmente serviço ao Estado ou sejam empregados por conta de outrem, uma vez que vivam na mesma localidade, a não ser na hipótese prevista na segunda parte do corpo do artigo anterior ou quando, na totalidade, as suas remunerações e rendimentos não excedam 5.000$ mensais. Se, porém, os cônjuges residirem em localidades diferentes, será o abono atribuído ao chefe de família relativamente a todas as pessoas que ao mesmo abono confiram direito, seja qual for o cônjuge a cargo de quem se encontrem e com quem coabitem.
+
+Art. 2.º É acrescentada ao § 2.º do artigo 5.º do Decreto-Lei n.º 39 844, de 7 de Outubro de 1954, a seguinte alínea:
+
+e) Aos filhos que não vivam com o servidor do Estado, em consequência de separação dos pais, judicial ou não, desde que aquele contribua para o seu sustento com pensão de alimentos, a cujo quantitativo, voluntária ou judicialmente fixado, deve acrescer o do abono de família.
+
+Art. 3.º Os servidores abrangidos pelas disposições do presente diploma devem apresentar novos boletins do modelo a que se refere o artigo 13.º do Decreto-Lei n.º 39 844, de 7 de Outubro de 1954.
+
+Art. 4.º A vigência deste decreto-lei considera-se reportada a 1 de Junho de 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Junho de 1958. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

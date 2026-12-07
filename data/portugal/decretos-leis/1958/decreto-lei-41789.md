@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41789-1958-351958
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41789-1958-351958
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/17300/07640765.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7139cac37ab89c4d0f7c2c092e3e0764dcbb99133a1349b4df7d350e07f557a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:52Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41789
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17300/07640765.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17300/07640765.pdf)
+
+A Siderurgia Nacional, sociedade anónima de responsabilidade limitada, com sede em Lisboa, Largo da Biblioteca Pública, 3, titular do exclusivo da exploração da indústria siderúrgica em Portugal, foi autorizada pelo Governo a implantar as suas instalações fabris na região do Seixal, sem prejuízo do cumprimento das disposições contidas no Regulamento das Indústrias Insalubres, Incómodas, Perigosas ou Tóxicas.
+
+Não tendo conseguido chegar a acordo com os proprietários de parte dos terrenos compreendidos na área que pretende ocupar, a empresa requereu a expropriação urgente por utilidade pública desses mesmos terrenos, ao abrigo do disposto no Decreto n.º 36 824, de 9 de Abril de 1948.
+
+A Lei n.º 2005, de 14 de Março de 1945, faculta as empresas exploradoras de indústrias de interesse nacional o direito de expropriação por utilidade pública dos imóveis indispensáveis à sua conveniente instalação e acesso; e o citado Decreto n.º 36 824 regulamenta a forma de dar cumprimento àquela disposição legal.
+
+Observados os trâmites legais, o Conselho de Ministros deliberou deferir o pedido da empresa, devendo, nos termos do Decreto n.º 36 824, fazer-se por decreto-lei a declaração por utilidade pública, sem embargo de na fase judicial do processo se seguirem os preceitos da Lei n.º 2030 e legislação complementar.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É declarada a utilidade pública e a urgência da expropriação, requerida pela Siderurgia Nacional, S. A. R. L., dos prédios de que necessita para implantação das suas instalações fabris na região do Seixal e cuja descrição consta de relação assinada pelo secretário-geral da Presidência do Conselho, a publicar na 2.ª série do Diário do Governo.
+
+Art. 2.º No processo de expropriação serão observados os trâmites prescritos na legislação geral sobre expropriações por utilidade pública.
+
+Art. 3.º A Siderurgia Nacional deverá dar cumprimento, nos prazos que lhe forem fixados, às condições de instalação já estabelecidas, ou que a todo o tempo vierem a sê-lo, pelo Conselho Superior da Indústria, designadamente no que se refere à defesa da salubridade pública e à observância das normas da higiene industrial.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Agosto de 1958. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

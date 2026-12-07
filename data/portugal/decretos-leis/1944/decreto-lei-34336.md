@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34336-1944-568715
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34336-1944-568715
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28600/13261327.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 16e72be8d275cf16517df928286be1b558a913e3328b08f57c37f440e35b05a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,66 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:28Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34336
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28600/13261327.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28600/13261327.pdf)
+
+Verificando-se a necessidade de alargar o quadro do pessoal civil do Hospital da Marinha, estabelecido pelo decreto-lei n.º 29:810, de 7 de Agosto de 1939, e de modificar as condições da prestação de serviço dos farmacêuticos;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São introduzidas as seguintes alterações no decreto-lei n.º 29:810, de 7 de Agosto de 1939:
+
+I — O quadro do pessoal para o Hospital da Marinha, referido no artigo 1.º, passa a ser o seguinte:
+
+Farmacêuticos (a) | 4
+Ajudantes de farmácia | 4
+Terceiro oficial | 1
+Escriturários ou dactilógrafos | 11
+Preparadores | 2
+Costureiras | 2
+Lavandeiras | 2
+Cozinheiro chefe | 1
+Cozinheiros | 2
+Contínuos | 3
+Porteiros | 3
+Serventes, dois dos quais desempenharão as funções de barbeiro | 45
+Maquinista | 1
+Fogueiros | 3
+
+(a) Estes lugares irão sendo providos à modida que os actuais oficiais farmacêuticos deixarem o sorviço.
+
+II — É adicionado o seguinte parágrafo ao artigo 2.º, passando o seu actual § único a § 1.º:
+
+§ 2.º Os farmacêuticos são equiparados a oficiais, com as regalias dos oficiais do extinto quadro de farmacêuticos e os vencimentos previstos para os oficiais de saúde naval, podendo ser graduados até ao pôsto de capitão-tenente pela seguinte forma: um em capitão-tenente, um em primeiro tenente e dois em segundos tenentes. Os actuais oficiais farmacêuticos passam também a vencer como os oficiais do quadro de saúde naval.
+
+III — É substituído pelo seguinte o corpo do artigo 4.º:
+
+Artigo 4.º Os vencimentos do pessoal civil da Repartição de Saúde Naval e do Hospital da Marinha, com excepção dos farmacêuticos, são fixados, de harmonia com o decreto-lei n.º 26:115, de 23 de Novémbro de 1935, no mapa anexo ao presente decreto-lei.
+
+IV — São eliminadas as letras M e O no mapa a que alude o citado artigo 4.º, adicionando-se a letra Q (terceiro oficial).
+
+Art. 2.º O lugar de terceiro oficial do quadro do pessoal para o Hospital da Marinha é preenchido por escolha entre os escriturários de 1.ª classe do mesmo quadro.
+
+Art. 3.º Êste decreto-lei entra em vigor no dia 1 de Janeiro de 1945.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Dezembro de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assemblea Nacional.

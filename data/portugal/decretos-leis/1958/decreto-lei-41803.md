@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41803-1958-351950
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41803-1958-351950
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/17300/08080808.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fae84628365e5f2fe57328b3db069f08582bdfa88a06005506f9e02113bdffc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -99,18 +103,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:47Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41803
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17300/08080808.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17300/08080808.pdf)
+
+Pelo Decreto-Lei n.º 41 580, de 3 de Abril de 1958, foi reformado o regime de abono de família dos militares das forças terrestres ultramarinas, tendo em atenção o regime que então figurava para o funcionalismo civil.
+
+Em 12 de Julho de 1958 foi publicado o Decreto n.º 41 732, que estendeu ao ultramar novos benefícios que, a respeito de abono de família, tinham sido estabelecidos na metrópole pelos Decretos-Leis n.º 41 523, de 6 de Fevereiro de 1958, e n.º 41 671, de 11 de Junho de 1958.
+
+Tornando-se por isso necessário modificar as tabelas de quantitativos do abono do pessoal das forças terrestres ultramarinas, visto que os restantes benefícios do funcionalismo civil se lhe tornaram automàticamente extensivos;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A tabela constante do artigo 2.º do Decreto-Lei n.º 41 580, de 3 de Abril de 1958, é substituída pela seguinte:
+
+Grupos | Províncias e abono mensal por pessoa: Cabo Verde, Índia e Timor | Guiné | S. Tomé | Angola e Moçambique | Macau
+Oficiais | 100$00 | 250$00 | 250$00 | 400$00 | (a)
+Sargentos e furriéis | 100$00 | 200$00 | 200$00 | 350$00 | (a)
+Cabos e soldados readmitidos | 100$00 | 100$00 | 100$00 | 300$00 | (a)
+
+(a) Artigo 9.º do Decreto-Lei n.º 41 580, de 3 de Abril de 1958.
+
+Art. 2.º A partir da data referida no artigo 10.º do Decreto-Lei n.º 41 580, os abonos serão pagos de harmonia com a tabela aprovada pelo artigo anterior.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Agosto de 1958. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — R. Ventura.

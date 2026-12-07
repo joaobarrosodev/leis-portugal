@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37851-1950-479962
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37851-1950-479962
+  content_url: https://files.diariodarepublica.pt/1s/1950/06/11000/03490349.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fbb88cb7b2867191f691f3991ca3f77e163e8fc3d9e69aae7ab91b217b93ddd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:24Z'
+  checked_at: '2026-12-07T11:58:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37851
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/06/11000/03490349.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/06/11000/03490349.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os serviços de acção social do Instituto Nacional do Trabalho e Previdência estão a cargo de um chefe dos serviços e de primeiros e segundos-assistentes.
+
+§ único. Compete ao chefe dos serviços:
+
+a) Dirigir e coordenar os serviços a seu cargo, distribuindo pelos assistentes os trabalhos e missões de estudo;
+
+b) Estabelecer a ligação entre os serviços de acção social e os restantes serviços do Instituto;
+
+c) Submeter a despacho do presidente do Instituto os assuntos que careçam de resolução superior;
+
+d) Executar os restantes serviços que lhe forem confiados.
+
+Art. 2.º Ao provimento dos lugares de chefe dos serviços de acção social e de segundos-assistentes é aplicável o disposto no artigo 23.º do Decreto-Lei n.º 37:244, de 27 de Dezembro de 1948.
+
+Os lugares de primeiros-assistentes são providos, por escolha, de entre os segundos-assistentes ou outros funcionários dos quadros de categoria igual ou superior.
+
+Art. 3.º No mapa do pessoal anexo ao Decreto-Lei n.º 37:244, de 27 de Dezembro de 1948, são eliminados os lugares de terceiros-assistentes e feitas as seguintes modificações:
+
+Número de funcionários | Categoria | Grupo de vencimento
+1 | Chefe dos serviços de acção social | F
+4 | Primeiros-assistentes | I
+7 | Segundos-assistentes | K
+
+Art. 4.º (transitório). Os actuais segundos e terceiros-assistentes são providos, respectivamente, nos lugares de primeiros e segundos-assistentes.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Junho de 1950. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

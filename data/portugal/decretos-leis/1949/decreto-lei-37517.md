@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37517-1949-264932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37517-1949-264932
+  content_url: https://files.diariodarepublica.pt/1s/1949/08/17800/05750575.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:14:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15229a77ca3e22786309e135ad66910e8b95e54fc2028a2d5c1edf1a6545f8ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:14:44Z'
+  checked_at: '2026-12-07T11:58:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37517
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17800/05750575.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17800/05750575.pdf)
+
+O artigo 5.º do Decreto com força de lei n.º 17:746, de 12 de Dezembro de 1929, com a redacção que lhe foi dada pelo artigo 1.º do Decreto também com força de lei n.º 20:625, de 17 de Dezembro de 1931, criou na Intendência-Geral da Segurança Pública um conselho, ao qual ficou a competir propor a concessão da medalha de serviços distintos aos agentes da força pública. Esse conselho era constituído pelo intendente-geral da Segurança Pública, 2.º comandante-geral da Guarda Nacional Republicana, comandante da Polícia de Segurança Pública de Lisboa e chefe da Repartição dos Serviços de Segurança, servindo o primeiro de presidente.
+
+Extinto há muito o cargo de intendente-geral da Segurança Pública e tendo, pelo Decreto-Lei n.º 36:978, de 21 de Julho de 1948, o lugar de comandante-geral da Polícia de Segurança Pública deixado de ser inerente ao de comandante da Polícia de Lisboa, impõe-se constituir de modo diverso o referido conselho.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Para a concessão da medalha de serviços distintos, a que se refere o regulamento aprovado pelo Decreto n.º 17:746, de 12 de Dezembro de 1929, é criado um conselho constituído pelo secretário-geral do Ministério do Interior, que servirá de presidente, pelo comandante-geral da Polícia de Segurança Pública e pelo 2.º comandante-geral da Guarda Nacional Republicana, exercendo as funções de secretário, sem voto, o adjunto do Comando-Geral da Polícia de Segurança Pública.
+
+§ único. Quando a concessão respeitar a agentes da Polícia Internacional e de Defesa do Estado funcionará também como vogal do conselho o director da mesma Polícia.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Agosto de 1949. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

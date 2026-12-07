@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39399-1953-653099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39399-1953-653099
+  content_url: https://files.diariodarepublica.pt/1s/1953/10/23400/13151315.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:00:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b93ec351fdf2a035ea55db3ee4e5e4a75ccb598ff9f4e6a2998f00361eebe90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:00:17Z'
+  checked_at: '2026-12-07T11:58:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39399
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/23400/13151315.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/23400/13151315.pdf)
+
+Tendo sido autorizada a Sociedade Anónima Concessionária da Refinação de Petróleos em Portugal (Sacor) a importar, até certas quantidades, produtos refinados durante o período em que estiver paralisada a sua refinaria de Cabo Ruivo por motivo de ampliação e renovação;
+
+E gozando aquela Sociedade, nos termos do artigo 32.º, alínea d), do Decreto n.º 29 034, de 1 de Outubro de 1938, e do alvará concedido de harmonia com a Lei n.º 1 947, de 12 de Fevereiro de 1937, de isenção de contribuição industrial pelo exercício da actividade de que é concessionária durante um período de quinze anos, que terminam em fins de 1954;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. São excepcionalmente considerados como óleos brutos para os efeitos de isenção de contribuição industrial, nos termos da Lei n.º 1 947, de 12 de Fevereiro de 1937, e artigo 32.º, alínea d), do Decreto n.º 29 034, de 1 de Outubro de 1938, os produtos refinados que sejam importados pela Sociedade Anónima Concessionária da Refinação de Petróleos em Portugal durante o período em que estiver paralisada a sua refinaria de Cabo Ruivo por virtude de ampliação e renovação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Outubro de 1953. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — José Soares da Fonseca.

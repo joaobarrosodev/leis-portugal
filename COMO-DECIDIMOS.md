@@ -5,8 +5,10 @@ Este ficheiro diz como se tomam decisões no leis-portugal, para que o projeto p
 ## Princípios
 
 1. **Os dados primeiro.** Uma base de dados sólida vem antes de qualquer melhoria da pesquisa, da aplicação ou da comunicação.
-   - Enquanto uma auditoria aos dados estiver aberta, não se reconstrói o índice nem se publica.
-   - «Fechado» quer dizer que cada registo ou está feito e verificado, ou tem o motivo registado. Não há «se valer a pena».
+   - Enquanto uma auditoria aos dados estiver aberta, o índice em uso não se troca e nada se publica. Reconstruir em local para medir pode-se sempre: a medição ajuda a fechar a auditoria.
+   - Cada auditoria tem o âmbito e o fim escritos no [`PENDENTE.md`](PENDENTE.md) quando começa: que registos cobre e o que conta como feito. O acervo cresce todos os dias, e uma auditoria sem fim bloqueava tudo para sempre.
+   - «Fechado» quer dizer que cada registo do âmbito ou está feito e verificado, ou tem o motivo registado. Não há «se valer a pena». Tirar registos do âmbito é uma decisão de quem mantém o projeto e fica escrita com o motivo.
+   - Uma lacuna que não aparece em lado nenhum é um defeito, como um erro no texto. Por exemplo, um dia do Diário da República que ficou por recolher sem nada a vermelho. Corrige-se a causa, não só o caso, e as lacunas verificam-se com regularidade.
 2. **A fonte oficial é a referência.** Cada texto liga à sua fonte (Diário da República, EUR-Lex, Tribunal Constitucional, CNPD).
    - O que o projeto consolida está marcado como sem valor oficial.
    - Não se inventa cobertura: o que falta diz-se que falta.
@@ -27,7 +29,9 @@ Este ficheiro diz como se tomam decisões no leis-portugal, para que o projeto p
 
 ## Como se mede uma mudança
 
-- **Pesquisa e respostas:** `python -m rag.avaliar` nas 1.298 perguntas, com a configuração da aplicação, contra a última medição publicada (`rag/resultados/`). Uma mudança só entra no índice publicado se não piorar o total de certas.
+- **Pesquisa e respostas:** `python -m rag.avaliar`, com a configuração da aplicação, contra a última medição publicada (`rag/resultados/`).
+  - **Confirma-se num conjunto que não serviu para a desenhar.** As 1.298 perguntas incluem as reais, que afinaram as regras da pesquisa e escolheram o limiar. Por isso servem para ver se nada se partiu, não para confirmar um ganho. Para confirmar, usam-se perguntas escritas depois da mudança e às cegas para ela, com as mesmas regras dos casos: cada conjunto de confirmação tem prazo.
+  - **Uma mudança só entra no índice publicado se as certas não descerem e as erradas não subirem,** nas 1.298 e no conjunto de confirmação. Uma resposta errada é pior do que um «não sei», por isso mais certas com mais erradas não chega.
 - **Análise de caso:** os casos de `avaliacao/casos/`.
   - **Desenhar e confirmar em conjuntos diferentes.** Uma mudança desenha-se num conjunto e confirma-se noutro, com casos escritos depois e às cegas para a mudança.
   - **Cada conjunto de confirmação tem prazo.** Um conjunto que já serviu para confirmar duas mudanças passa a ser de desenho, e escrevem-se casos novos.
@@ -42,7 +46,8 @@ Este ficheiro diz como se tomam decisões no leis-portugal, para que o projeto p
 ## Como se trabalha
 
 - **Commits:** em português de Portugal, descritivos, só com os ficheiros da tarefa.
-  - Antes do push, correm-se os testes e o `ruff`, e faz-se `git fetch` e `git pull --no-rebase`.
+  - Antes do push, correm-se os testes e o `ruff`, e faz-se `git fetch` e `git pull --no-rebase --no-edit` (sem o `--no-edit`, o pull abre um editor que pode ficar parado no Terminal).
+  - Um merge interrompido nunca se commita às cegas: confere-se o que entra (`git diff --cached MERGE_HEAD`) ou aborta-se (`git merge --abort`). Um merge feito assim já deitou fora um commit inteiro (a recolha do Parlamento, a 1/12/2026).
   - Nunca force-push: o `main` está protegido.
 - **O `data/` só muda no checkout principal,** e cada lote depois das verificações da sua ronda. A atualização diária (GitHub Actions) é a única que escreve no `data/` sem uma ronda.
 - **O índice reconstrói-se uma vez de cada vez,** no terminal e fora do sandbox, e só quando nenhuma outra sessão estiver a mudar dados.
@@ -52,6 +57,7 @@ Este ficheiro diz como se tomam decisões no leis-portugal, para que o projeto p
   - cada um tem a sua pasta temporária e não escreve fora dela;
   - as saídas conferem-se contra as entradas antes de se juntarem;
   - no máximo 8 de cada vez, em Opus;
+  - o consumo conta: antes de lançar trabalho grande (várias sessões, ou uma corrida longa), estima-se quanto gasta do limite semanal, e no fim escreve-se quanto gastou. Quando o limite não chega para tudo, vai primeiro o que segue estes princípios pela ordem;
   - as sessões filhas só falam ao coordenador quando uma ronda fecha, quando há um problema ou quando há uma decisão a tomar.
 - **Quando algo falha:**
   - lê-se o registo antes de dizer de onde vem a falha;

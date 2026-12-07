@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32193-1942-315170
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32193-1942-315170
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/18800/10291029.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 92ea7e794fc2282dad12d5a01152c470c8231834e763f73e51e295c36aae6478
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,47 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:46Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32193
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/18800/10291029.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/18800/10291029.pdf)
+
+Considerando que as actuais circunstâncias da vida económica e social impõem a todos a obrigação de intensificar ao máximo o rendimento da sua actividade;
+
+Considerando que o alargamento do número de horas do trabalho diário pode permitir o aumento da remuneração efectiva do trabalhador sem se agravarem as condições gerais da produção;
+
+Considerando, além disso, que o período de trabalho diário ou semanal pode ser reduzido ou aumentado por deliberação do Govêrno, em face de circunstâncias excepcionais e quando assim o impuser o interêsse público, ao abrigo do disposto no artigo 4.º do decreto-lei n.º 24:402, de 24 de Agosto de 1934, na redacção que lhe foi dada pelo decreto-lei n.º 26:917, de 24 de Agosto de 1936;
+
+Considerando, no entanto, que tal alteração do período de trabalho não deve fazer-se para todas as actividades, mas apenas para aquelas em que seja reconhecida a sua necessidade.
+
+Por outro lado,
+
+Atendendo a que é justo fazer reverter para o Fundo nacional do abono de família, e, portanto, para a generalidade dos trabalhadores, a parte em que a remuneração do trabalho prestado fora do horário normal excede a percentagem proposta pela Convenção de Washington, ratificada por Portugal em 15 de Junho de 1928;
+
+Atendendo, por último, a que as actividades em condições de intensificar o seu esfôrço, mercê de circunstâncias excepcionais, devem concorrer de modo particular para a realização da política social do Govêrno, cooperando activamente na execução do regime do abono de família;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A faculdade atribuída ao Govêrno pelo artigo 4.º do decreto-lei n.º 24:402, de 24 de Agosto de 1934, na redacção que lhe foi dada pelo decreto-lei n.º 26:917, de 24 de Agosto de 1936, será exercida, para cada caso, por intermédio do Sub-Secretário de Estado das Corporações e Previdência Social.
+
+Art. 2.º Metade do aumento sôbre a remuneração normal do trabalho, a que se referem o artigo 15.º e o § 2.º do artigo 17.º do decreto-lei n.º 24:402, de 24 de Agosto de 1934, reverterá desde 1 de Setembro de 1942 para o Fundo nacional do abono de família.
+
+§ único. As importâncias a que se refere êste artigo serão deduzidas pelas emprêsas e entregues até ao dia 8 do mês seguinte àquele a que respeita o trabalho prestado nas condições referidas ao Fundo nacional do abono de família.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Agosto de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

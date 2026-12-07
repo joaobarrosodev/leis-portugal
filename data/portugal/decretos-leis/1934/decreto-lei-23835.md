@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23835-1934-463236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23835-1934-463236
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/10700/05950596.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 60d9b1991aff042690d7e5c5e4913f2f07e0bd0655263834e0884aab1c47b60a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:48Z'
+  checked_at: '2026-12-07T11:58:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23835
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/10700/05950596.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/10700/05950596.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Ao pessoal da armada que embarque nos navios construídos nos estaleiros da Sociedade de Construções e Reparações Navais quando se tenham de realizar experiências navegando, antes de os mesmos serem entregues ao Govêrno, é abonado diàriamente o «subsídio de fiscalização no mar», acumulável com os vencimentos que perceba nos navios ou estabelecimentos de marinha de onde destaque, em diligência, pela seguinte tabela:
+
+Presidente de comissão de recepção | 55$00
+Outros oficiais superiores | 45$00
+Oficiais subalternos | 35$00
+Sargentos | 15$00
+Praças | 6$00
+
+§ único. O presente artigo é aplicável ao pessoal que embarcou no contra-torpedeiro que não chegou a ser aumentado ao efectivo da armada e que teve o nome de Tejo.
+
+Art. 2.º Aos oficiais da armada nomeados por portaria para comporem a missão encarregada de fiscalizar os navios em construção nos mencionados estaleiros é abonada, mensalmente, a «gratificação de fiscalização em terra», nos seguintes quantitativos:
+
+a) Quando não exerçam outra comissão:
+
+Chefe de missão | 400$00
+Outros oficiais | 300$00
+
+b) Quando acumularem com outra ou outras comissões:
+
+Chefe de missão | 150$00
+Outros oficiais | 100$00
+
+§ único. O presente artigo é aplicável aos oficiais desde a data em que começaram fazendo parte da actual missão.
+
+Art. 3.º As despesas relativas ao presente decreto-lei são classificadas pela verba do orçamento do Ministério da Marinha que tem a rubrica «Aquisição de navios de guerra, respectivo armamento e munições e despesas com as missões de fiscalização inerentes à mesma aquisição».
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Maio de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

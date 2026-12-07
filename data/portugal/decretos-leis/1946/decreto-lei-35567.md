@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35567-1946-339611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35567-1946-339611
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/06800/01980198.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 316ed9fe6d5b85153a616053f8bf0d90c80eeac006678e01e3cde2f4eda8dc7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:17Z'
+  checked_at: '2026-12-07T11:58:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35567
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06800/01980198.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06800/01980198.pdf)
+
+Sendo necessário adoptar providências especiais que, facilitando o provimento dos cargos de delegado do Procurador da República nas colónias, possam, sem prejuízo dos indispensáveis requisitos de preparação e de idoneidade profissional, evitar os graves inconvenientes que resultam do facto, verificado em concursos sucessivos, de o número de candidatos ser muito inferior ao das vagas;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O tempo de serviço efectivo prestado nas comarcas de Barlavento, Guiné, S. Tomé, Cabinda, Cuanza-Norte, Cuanza-Sul e Malange como delegado do Procurador da República de nomeação ministerial será acrescido de 30 por cento para todos os efeitos legais, excepto o de antiguidade para os concursos de habilitação aos cargos de juízes de Direito do ultramar.
+
+Art. 2.º Aos concursos para preenchimento das vagas de delegado do Procurador da República nas colónias poderão ser admitidos os delegados efectivos nas comarcas da metrópole, independentemente do limite de idade legal, contando-se-lhes para efeitos do concurso referido no artigo antecedente todo o tempo de serviço efectivo prestado no exercício do cargo.
+
+§ 1.º O provimento dos lugares de que trata este artigo pode também ser feito em comissão de serviço, a que se aplicará o disposto no artigo 99.º da Carta Orgânica do Império Colonial Português.
+
+§ 2.º As nomeações em comissão devem recair em delegado do Procurador da República, efectivo, da metrópole, em uma de cada três vagas, o máximo, e sem prejuízo do disposto no artigo 130.º da Organização Judiciária das Colónias, modificado pelo artigo 26.º do decreto n.º 17:880, de 15 de Janeiro de 1930.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Governo da República, 30 de Março de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

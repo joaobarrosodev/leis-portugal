@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35652-1946-158209
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35652-1946-158209
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/11000/03820382.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:34:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e5852e93f4471aad4f01712899c27657dccc4078d7f603ed056754a31e5177f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:34:40Z'
+  checked_at: '2026-12-07T11:58:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35652
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/11000/03820382.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/11000/03820382.pdf)
+
+Sendo de prever para breve a liquidação da Comissão de Seguros de Guerra e tornando-se necessário estabelecer algumas normas para esse efeito;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A Comissão de Seguros de Guerra poderá liquidar logo que estejam definitivamente resolvidas todas as questões em que possa ter responsabilidade.
+
+Art. 2.º A Comissão poderá, por proposta do presidente, distribuir desde já a parte das reservas de que não necessite para fazer face às suas responsabilidades actuais e potenciais, calculadas com a necessária margem de segurança.
+
+Art. 3.º Os navios que forem vendidos para o estrangeiro deixam de ter inerente qualquer direito ou obrigação, em relação à Comissão.
+
+Art. 4.º O saldo final da Comissão será distribuído nos termos do artigo 35.º e seu § único do decreto-lei n.º 31:454, com as alterações constantes dos decretos-leis n.ºs 31:922 e 32:421.
+
+§ único. Os armadores que tenham fundos para a aquisição de navios, constituídos por força de lei, terão de levar a parte que lhes competir no saldo a esses fundos.
+
+Art. 5.º Os membros da actual Comissão continuarão em funções até à liquidação definitiva, mesmo com prejuízo do disposto no § 1.º do artigo 5.º do decreto-lei n.º 31:454.
+
+Art. 6.º O património da Comissão no momento da liquidação passará para a Junta Nacional da Marinha Mercante.
+
+Art. 7.º Todas as demais questões não especialmente previstas que se levantem durante a liquidação serão resolvidas pela Comissão, com despacho favorável dos Ministros das Finanças e da Marinha.
+
+Art. 8.º Ficam revogados os artigos 34.º, 36.º e respectivo § único do decreto-lei n.º 31:454.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Maio de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

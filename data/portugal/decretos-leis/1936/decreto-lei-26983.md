@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26983-1936-364743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26983-1936-364743
+  content_url: https://files.diariodarepublica.pt/1s/1936/09/20900/10731074.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:14:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8e2c78019fdd1603464a28b73fccf098c5be8b8f9676e4e6c4cf7de97c1fbb14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:14:28Z'
+  checked_at: '2026-12-07T11:58:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26983
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/20900/10731074.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/20900/10731074.pdf)
+
+A Junta Autónoma do distrito do Funchal solicitou do Govêrno várias providências no intuito de se promover o aformoseamento da cidade e a melhoria de instalação de importantes serviços públicos ou de interêsse público.
+
+Concordando com a idea geral das realizações propostas, em que tomarão parte notável o Estado, a Administração Geral dos Correios e o Banco de Portugal, e prosseguindo na orientação de há muito traçada, vai o Govêrno, uma vez mais, fazer ao desenvolvimento e progresso da Madeira o sacrifício de importantes bens e rendimentos, convencido de que assim contribue para o embelezamento da ilha e intensificação de obras que aproveitam desde já às classes trabalhadoras.
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É feita à Junta Geral Autónoma do distrito do Funchal, para a construção do novo liceu, a cedência gratuita do edifício e terrenos ocupados pelo hospital militar naquela cidade e autorizada a expropriação dos outros terrenos adjacentes até complemento da área indispensável ao referido estabelecimento de ensino.
+
+Art. 2.º Para alargamento da Avenida Gonçalves Zarco, nos termos do plano aprovado para as respectivas obras, é cedida à mesma Junta a faixa de terreno do jardim do comando militar da Madeira julgada necessária, apenas com o encargo da reconstrução, no novo alinhamento, do muro e gradeamento de vedação.
+
+Art. 3.º É autorizada a Junta Geral Autónoma do distrito do Funchal a adquirir à The Western Company Limited o prédio denominado Santa Clara, compreendendo a casa, terreno anexo e dez penas de água, com destino à nova instalação do actual Asilo das Hortas e internamento dos alienados em condições de ali serem recolhidos. O pagamento do preço será feito em quatro prestações anuais, não podendo cada prestação ser superior a 115.000$.
+
+Art. 4.º É autorizada a mesma Junta a ceder gratuitamente à Administração Geral dos Correios e Telégrafos o terreno que possue a oeste do prolongamento projectado da Avenida Gonçalves Zarco, para nêle ser construído o edifício dos Correios.
+
+Art. 5.º São declaradas de utilidade pública as expropriações autorizadas e isentas do pagamento de sisa as cedências, aquisições e indemnizações a pagar pelos terrenos ou edifícios adquiridos ou expropriados nos termos do presente decreto-lei.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Setembro de 1936. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

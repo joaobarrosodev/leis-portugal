@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34082-1944-563223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34082-1944-563223
+  content_url: https://files.diariodarepublica.pt/1s/1944/11/24300/10691069.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 19b6ddcd0a927f81510e633a6150b5008704dbe5116fb534e4e2f2f163419513
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:37Z'
+  checked_at: '2026-12-07T11:58:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34082
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/24300/10691069.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/24300/10691069.pdf)
+
+Atendendo a que a Câmara Municipal de Macedo de Cavaleiros, privada do edifício dos Paços do Concelho, destruído pelo incêndio ocorrido em 16 de Março de 1943, se vê forçada a suportar o enorme dispêndio de construção de um edifício que o substitua e à necessidade de não suspender a realização de outras despesas e obras inadiáveis;
+
+Atendendo a que é indispensável que o Estado — aliás directo beneficiário de parte das instalações do novo edifício para os seus serviços de finanças — adiante ao referido corpo administrativo, sem encargos e por um longo prazo, a importância precisa para a realização da obra, contando com a comparticipação pelo Fundo de Desemprêgo;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Ministro das Finanças a mandar colocar a quantia de 1:000.000$ à disposição da Direcção Geral da Fazenda Pública para fazer face exclusivamente às despesas com a construção do novo edifício dos Paços do Concelho da Câmara Municipal de Macedo de Cavaleiros.
+
+§ 1.º A quantia adiantada será devolvida aos cofres do Tesouro, pela Câmara Municipal de Macedo de Cavaleiros, em vinte anuïdades, sem juro, a começar no ano seguinte ao da conclusão da obra.
+
+§ 2.º O saldo da quantia indicada no corpo dêste artigo, se o houver, será devolvido imediatamente aos cofres do Tesouro.
+
+Art. 2.º O edifício será construído no prazo máximo de um ano, a partir da aprovação do projecto definitivo pelo Ministério das Obras Públicas e Comunicações, que fiscalizará a obra pela Direcção Geral dos Edifícios e Monumentos Nacionais.
+
+Art. 3.º O encargo das anuïdades a que se refere o § 1.º do artigo 1.º dêste diploma constitue, para os efeitos legais, despesa obrigatória da Câmara Municipal.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Novembro de 1944. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

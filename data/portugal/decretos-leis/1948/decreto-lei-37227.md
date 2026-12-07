@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37227-1948-370464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37227-1948-370464
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/29500/16751675.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68fbceee7f130dd99fd398d9a27938037d19b16a9ff101b78bf0da2c906cd923
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:25Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37227
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/29500/16751675.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/29500/16751675.pdf)
+
+Tendo o Museu de Marinha sido enriquecido com o legado da preciosa colecção de modelos e de fotografias que pertenceu e se deve ao falecido e benemérito cidadão Henrique Mauffroy de Seixas, que à sua organização dedicou, durante mais de trinta anos, além de avultadas somas, um carinho e uma meticulosidade verdadeiramente inexcedíveis;
+
+Convindo aproveitar no Museu de Marinha o pessoal especializado que há muito trabalhava na confecção e conservação dos modelos dessa valiosa colecção;
+
+Sendo, por outro lado, conveniente prosseguir nos trabalhos de restauração e acabamento dos modelos existentes no Museu de Marinha, bem como proceder às possíveis reconstituições dos modelos dos nossos antigos navios, em grande parte perdidos ou danificados no incêndio da Escola Naval em 1916;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O mapa I anexo ao Decreto-Lei n.º 36:081, de 31 de Dezembro de 1946, respeitante ao quadro do pessoal civil do Ministério da Marinha, é aumentado do seguinte:
+
+C) Desenhadores:
+
+1 desenhador de 1.ª classe.
+
+O) Pessoal de outras categorias:
+
+1 conservador da colecção Seixas.
+
+Q) Mestrança e operários:
+
+2 operários especiais.
+
+1 operário de 1.ª classe.
+
+1 aprendiz com prática.
+
+Art. 2.º Os vencimentos e salários do pessoal a que se refere o artigo anterior são os que se encontram fixados para os serventuários de idêntica categoria no Decreto-Lei n.º 36:081, de 31 de Dezembro de 1946, devendo considerar-se inscrita no grupo N do mapa II anexo ao citado diploma a categoria de conservador da colecção Seixas.
+
+Art. 3.º O Ministro da Marinha pode mandar admitir no quadro do pessoal civil do Ministério da Marinha, para preenchimento de qualquer das vagas resultantes do aumento estabelecido no artigo 1.º, os indivíduos que o falecido benemérito Henrique Mauffroy de Seixas tinha ao serviço, na data do sen falecimento, para confecção e conservação dos modelos da sua colecção.
+
+Art. 4.º Os vencimentos e salários do pessoal admitido em conformidade com o disposto neste decreto-lei serão liquidados, no corrente ano económico, pelas disponibilidades existentes na dotação do artigo 181.º do orçamento da despesa do Ministério da Marinha.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Dezembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

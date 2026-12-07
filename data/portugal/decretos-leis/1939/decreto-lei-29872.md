@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29872-1939-187153
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29872-1939-187153
+  content_url: https://files.diariodarepublica.pt/1s/1939/09/20600/09430944.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc5f58c1f9dde8202bc99e1880f4be1ccad8566b619673d29b9ca7794f8a268c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:11Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29872
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20600/09430944.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20600/09430944.pdf)
+
+Considerando que o decreto n.º 29:733, de 5 de Julho de 1939, submeteu a indústria dos resinosos às regras do condicionamento das indústrias;
+
+Considerando que as medidas assim tomadas para facilitar a transformação das instalações industriais existentes, de forma a dotar o País com fábricas em condições de produzirem resinosos susceptíveis de mais fácil colocação nos mercados externos, carecem de ser completadas por uma protecção fiscal tendente à consecução do mesmo objectivo;
+
+Considerando ainda que essa protecção, favorecendo o equipamento da indústria pela integração dos elementos técnicos mais valiosos num conjunto de maior rendimento produtivo e de mais perfeita laboração, contribue, como factor de prosperidade, para o desenvolvimento da economia nacional;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo único. São isentas de sisa e de sêlo de traspasse as operações de fusão entre emprêsas que explorem a fabricação de resinosos, quando a fusão se destine a requerer agrupadamente a transformação das fábricas, nos termos do artigo 9.º do decreto n.º 29:733, de 5 de Julho de 1939.
+
+§ único. A isenção de que trata o corpo do artigo aplica-se apenas às emprêsas que se fundirem no prazo de dois anos e será dada pelo Ministro das Finanças depois de autorizada a operação e a transformação das fábricas pelo Ministro do Comércio e Indústria, sob parecer do Conselho Superior da Indústria, que ouvirá sempre a Junta Nacional dos Resinosos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Setembro de 1939.— ANTÓNIO DE OLIVEIRA SALAZAR — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

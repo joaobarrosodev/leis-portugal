@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22505-1933-320768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22505-1933-320768
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/10200/07200720.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:35:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0997e9ab8e4d5f6d66575c67a117b326e728c3deebb84b42b1a5f51850ccf32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:35:02Z'
+  checked_at: '2026-12-07T11:58:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22505
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10200/07200720.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10200/07200720.pdf)
+
+Atendendo ao que foi representado pela Moagem Micaelense, Limitada, no sentido de obter um melhor lote de farinha do que aquele que pode produzir o trigo que tem adquirido e ainda venha a adquirir nos termos do decreto n.º 22:279, de 6 de Março de 1933;
+
+Atendendo ainda a que a Moagem Terceirense, Limitada, reclama contra o quantitativo de trigo que lhe foi distribuído pelo mesmo decreto, por exceder o consumo local;
+
+Usando da faculdade conferida pela segunda parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É facultado às fábricas de moagem de Ponta Delgada, Angra do Heroísmo e Horta importarem do continente, além das quantidades de trigo que lhe foram fixadas pelo artigo 1.º do decreto n.º 22:279, de 6 de Março de 1933, mais 900:000 quilogramas, da qualidade que acharem mais conveniente para o melhoramento da farinha resultante.
+
+Art. 2.º Dos 900:000 quilogramas de trigo a que se refere o artigo anterior destinam-se 400:000 quilogramas a Ponta Delgada, 250:000 quilogramas a Angra do Heroísmo e 250:000 quilogramas a Horta, e a importação far-se-á, em função da respectiva cota de rateio, pelas fábricas que queiram aproveitar a faculdade que lhes é concedida.
+
+Art. 3.º É deminuído para 500:000 quilogramas o quantitativo de 800:000 quilogramas fixado para o distrito de Angra do Heroísmo pelo artigo 1.º do decreto n.º 22:279, de 6 de Março de 1933.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Maio de 1933. — ANTÓNIO OSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

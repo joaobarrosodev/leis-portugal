@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24472-1934-444901
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24472-1934-444901
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/21100/16831684.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:51:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 254acde61f1adaf30c84c50ef48d4ea7efbca90d54991a3108ce0ca6c48f14ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:51:19Z'
+  checked_at: '2026-12-07T11:58:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24472
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21100/16831684.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21100/16831684.pdf)
+
+Convindo sujeitar a um princípio único as normas para o provimento dos cargos de direcção dos estabelecimentos de ensino dependentes do Ministério [ilegível] Pública;
+
+E considerando que o regime de provimento do cargo de director nas Escolas de Belas Artes difere do que está em vigor em todos os outros estabelecimentos de ensino;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O govêrno das Escolas de Belas Artes pertence ao conselho escolar e ao director.
+
+Art. 2.º O director será escolhido livremente pelo Govêrno de entre professores das Escolas de Belas Artes ou vogais da Academia Nacional de Belas Artes.
+
+Art. 3.º Na falta ou impedimento do director exercerá as suas funções o sub-director.
+
+Art. 4.º Ao conselho escolar compete a eleição do sub-director, em sessão expressamente convocada para êsse fim, a que não assistirão os professores nomeados a título provisório. A votação realizar-se-á por escrutínio secreto, em lista tríplice, e os nomes dos três candidatos mais votados serão comunicados ao Ministério da Instrução Pública, sem indicação do número de votos obtidos.
+
+§ 1.º O sub-director é eleito por três anos e pode ser reeleito por mais um triénio.
+
+§ 2.º A eleição do sub-director realizar-se-á normalmente na segunda quinzena de Junho.
+
+§ 3.º Quando as funções do sub-director cessarem por qualquer motivo, assumirá essas funções o professor mais antigo em exercício.
+
+§ 4.º Se as funções do sub-director cessarem definitivamente, deverá proceder-se a nova eleição dentro do prazo de um mês; se êsse facto se der em período de férias, realizar-se-á a eleição nos primeiros quinze dias após a abertura da escola.
+
+Art. 5.º Os cargos de director e de sub-director são obrigatórios para os professores das Escolas de Belas Artes.
+
+Art. 6.º Ao director e aos seus substitutos legais compete a gratificação fixada por lei.
+
+Art. 7.º Ficam revogados os artigos 115.º a 119.º do decreto n.º 19:760, de 20 de Maio de 1931, e os artigos 150.º a 154.º do decreto n.º 21:662, de 12 de Setembro de 1932.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Setembro de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

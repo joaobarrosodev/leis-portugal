@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37236-1948-370591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37236-1948-370591
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/29600/16851685.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bda527015b355abc428d98f472d0c271e028cd1c707fdcadb193a5aa13e51df5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:40Z'
+  checked_at: '2026-12-07T11:58:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37236
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/29600/16851685.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/29600/16851685.pdf)
+
+Por despacho ministerial de 3 de Abril de 1947 foi nomeada uma comissão, na qual se delegou o encargo de «apresentar um estudo sobre a capacidade, localização e forma de exploração de frigoríficos, silos e armazéns destinados à conservação das reservas alimentares, bem como do volume necessário dessas reservas».
+
+A comissão apresentou em Novembro do ano passado o seu relatório, que abrange o exame dos problemas relativos a diversos géneros de primeira necessidade.
+
+De entre eles destaca-se o que se refere à armazenagem de batata, uma vez que se reconhece indispensável e urgente garantir a normalidade do abastecimento desse produto nos grandes centros de Lisboa e Porto, assegurando a conservação em boas condições de quantidades imediatamente disponíveis em equação com as exigências do consumo.
+
+Entende-se que só por esta forma pode ser atingido o fim que se tem em vista.
+
+Para tanto, e porque não se afigura possível contar nesse aspecto com a iniciativa dos comerciantes, confia-se à Junta Nacional das Frutas a instalação dos armazéns que, no plano a estabelecer, forem reputados indispensáveis, facultando-se-lhe os meios financeiros de que para o efeito carece.
+
+Oportunamente se definirá o regime de utilização desses armazéns, com vista ao perfeito preenchimento da função que se lhes atribui.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Incumbe à Junta Nacional das Frutas, com vista à garantia do normal abastecimento de batata dos centros consumidores de Lisboa e Porto, criar instalações apropriadas à armazenagem do produto, em harmonia com o plano que vier a ser superiormente aprovado.
+
+Art. 2.º Para o efeito de aquisição ou construção e equipamento dos armazéns previstos no artigo anterior, poderá a Junta, mediante prévia autorização ministerial, contrair os empréstimos que forem necessários.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Dezembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

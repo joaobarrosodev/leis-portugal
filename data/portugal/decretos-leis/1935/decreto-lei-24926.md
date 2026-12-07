@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24926-1935-467671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24926-1935-467671
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00800/00890090.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:09:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42c9dce495b1a4af088064523038e148233a56f76b2f4018ae2d793151caccd7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:09:38Z'
+  checked_at: '2026-12-07T11:58:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24926
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00800/00890090.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00800/00890090.pdf)
+
+Sendo necessário aumentar os quadros dos serviçais da armada estabelecidos pelo artigo 76.º do regulamento geral orgânico das brigadas da armada, aprovado pelo decreto n.º 10:062, de 2 de Setembro de 1924, alterado pelo decreto n.º 10:511, de 5 de Fevereiro de 1925, por a sua constituïção actual não satisfazer às exigências do serviço derivadas do aumento do número de unidades navais e do desenvolvimento que têm tido outros serviços de marinha;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os quadros dos serviçais da armada estabelecidos no artigo 76.º do regulamento geral orgânico das brigadas da armada, aprovado pelo decreto n.º 10:062, de 2 de Setembro de 1924, alterado pelo decreto n.º 10:511, de 5 de Fevereiro de 1925, são aumentados dos seguintes quantitativos:
+
+Despenseiros de 1.ª | 2
+Despenseiros de 2.ª | 5
+Despenseiros de 3.ª | 10
+Primeiros cozinheiros | 10
+Segundos cozinheiros | 20
+Criados de câmara | 25
+
+Art. 2.º Fica alterado o quadro dos serviçais da armada estabelecido pelo artigo 76.º do regulamento geral orgânico das brigadas da armada, aprovado pelo decreto n.º 10:062, de 2 de Setembro de 1924, alterado pelo decreto n.º 10:511, de 5 de Fevereiro de 1925.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Janeiro de 1935. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

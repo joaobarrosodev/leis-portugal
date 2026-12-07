@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26842-1936-360095
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26842-1936-360095
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/17500/08700870.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15e147fde4867ba889f12ca82c1bd93dc4c4176ceb4e0b653a1d4b80d30f517e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,41 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:07Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26842
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/17500/08700870.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/17500/08700870.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É o Govêrno, pelo Ministério das Colónias, autorizado a mandar agregar à Missão Geográfica de Moçambique um técnico de competência reconhecida para proceder a estudos antropológicos e arqueológicos nas regiões em que actualmente trabalha aquela Missão.
+
+§ único. São aplicáveis ao indivíduo sôbre que recair a escolha para o desempenho desta comissão de serviço as disposições do § 2.º do artigo 1.º do decreto-lei n.º 23:487, de 22 de Janeiro de 1934.
+
+Art. 2.º O técnico referido no artigo anterior deverá fazer o percurso Lisbóa–Moçambique por via Cabo–Salisbury, a fim de visitar as instalações científicas das Universidades da União Sul-Africana, podendo para êste efeito utilizar paquete estrangeiro.
+
+Art. 3.º O encarregado dos estudos autorizados por êste decreto terá direito a perceber os vencimentos que lhe competirem nos termos do disposto no artigo 5.º do referido decreto-lei n.º 23:487 e bem assim as ajudas de custo e subsídio fixados no artigo 24.º do decreto n.º 26:177, de 31 de Dezembro de 1935, para os adjuntos de missão, nas mesmas condições e pela mesma forma determinada no decreto-lei n.º 24:171, de 13 de Julho de 1934.
+
+Art. 4.º Os abonos fixados no artigo antecedente serão satisfeitos de conta da dotação atribuída à Missão Geográfica de Moçambique na partilha da dotação global inscrita no orçamento do Ministério das Colónias para despesas com missões de investigação a cargo da Junta das Missões Geográficas e de Investigações Coloniais.
+
+Art. 5.º A Junta das Missões Geográficas e de Investigações Coloniais, do Ministério das Colónias, providenciará como fôr necessário para habilitar o agregado à Missão Geográfica de Moçambique a seguir viagem, pela forma determinada no presente decreto, pondo à sua disposição os fundos julgados necessários para o efeito, de conta da mesma dotação indicada no artigo anterior.
+
+Art. 6.º Êste decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Julho de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

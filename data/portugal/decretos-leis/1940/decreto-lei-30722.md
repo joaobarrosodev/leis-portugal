@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30722-1940-194038
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30722-1940-194038
+  content_url: https://files.diariodarepublica.pt/1s/1940/08/20200/10141015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7c33d467faa696509caed68cc582741c337e4c4c78bd01172ae3c2daee03bcef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:17Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30722
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/20200/10141015.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/20200/10141015.pdf)
+
+Tendo-se reconhecido a conveniência de adoptar, em relação aos emolumentos nos serviços de natureza civil do Ministério da Marinha, os princípios já aplicados noutros serviços do Estado;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O disposto no artigo 28.º do decreto-lei n.º 30:249, de 30 de Dezembro de 1939, não abrangerá os emolumentos pessoais por serviços prestados a pedido dos interessados fora da sede e fora das horas normais do expediente.
+
+§ 1.º Consideram-se emolumentos pessoais as gratificações, honorários e quaisquer outros abonos cobrados por fôrça de disposições legais em vigor pelos funcionários do Ministério da Marinha em retribuïção de serviços prestados a particulares.
+
+§ 2.º As importâncias referidas no § 4.º do artigo 8.º do decreto n.º 9:704, de 21 de Maio de 1924, e nas observações VI, VIII e IX do decreto n.º 12:822, de 1 de Novembro de 1926, não são consideradas emolumentos, podendo ser percebidas pelos funcionários que a elas tinham direito sem serem computadas para efeito dos limites fixados no artigo seguinte.
+
+Art. 2.º Os emolumentos referidos no corpo do artigo anterior não podem exceder 25 por cento do vencimento mensal do respectivo funcionário no continente e 40 por cento nas ilhas adjacentes.
+
+Art. 3.º As disposições dêste decreto aplicam-se igualmente a funcionários de Ministério diferente do da Marinha que tenham direito a emolumentos pessoais liquidados pelos serviços dêste Ministério.
+
+Art. 4.º As dúvidas e omissões serão resolvidas nos termos do artigo 37.º do decreto-lei n.º 30:249, de 30 de Dezembro de 1939.
+
+Art. 5.º Êste decreto considera-se em vigor a partir de 1 de Agosto corrente.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Agosto de 1940. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

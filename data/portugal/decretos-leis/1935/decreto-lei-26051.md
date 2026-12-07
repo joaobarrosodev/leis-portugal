@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26051-1935-537778
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26051-1935-537778
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/26500/16811681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5eb8900ef3b61ee2b0128d96a589f08de7b1a06d4e40befc671f088a69959a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:34Z'
+  checked_at: '2026-12-07T11:58:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26051
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26500/16811681.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26500/16811681.pdf)
+
+Considerando as dificuldades que, atento o grande número de inscritos marítimos, se antepõem à execução do disposto nos artigos 119.º e 120.º e seus parágrafos do decreto-lei n.º 23:764, de 13 de Abril de 1934, e à condição 2.ª do artigo 4.º do regulamento para o exercício da profissão de mergulhador;
+
+Considerando ainda que a execução dos citados artigos e condição acarreta avultadas despesas para os inscritos marítimos e para o Estado;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os artigos 119.º e 120.º e seus parágrafos do decreto-lei n.º 23:764, de 13 de Abril de 1934, passam a ter a seguinte redacção:
+
+Artigo 119.º O certificado de aptidão física é passado pela Direcção da Marinha Mercante, conforme o indicado no presente diploma e com fundamento na opinião médica a que se refere o artigo 120.º
+
+Art. 120.º A aptidão física é verificada nas capitanias das sedes dos departamentos marítimos pelo médico em serviço no departamento, que declara na guia de inspecção se o inscrito está ou não nas condições exigidas.
+
+§ 1.º Nas restantes capitanias a aptidão física é julgada pelo médico da unidade militar com sede na localidade, se houver, e, não o havendo, é avaliada pelo atestado do subdelegado de saúde da mesma localidade acêrca das condições físicas exigidas para o exercício da profissão do inscrito.
+
+§ 2.º Quando o inscrito marítimo não se conformar com a opinião do médico quer do departamento, quer da unidade militar, e o requeira, é presente a uma junta médica composta:
+
+No primeiro caso pelo médico do departamento e dois médicos da armada ou, na falta dêstes últimos, por médicos do exército;
+
+No segundo caso pelo médico que fez a inspecção e dois médicos militares ou civis.
+
+§ 3.º Os capitãis e oficiais da marinha mercante são sempre inspeccionados nas capitanias das sedes dos departamentos ou nas capitanias insulares, e o resultado dessas inspecções é remetido à Direcção da Marinha Mercante para registo e passagem do certificado respectivo com fundamento nas aludidas inspecções.
+
+Art. 2.º A prova exigida na condição 2.ª do artigo 4.º do decreto n.º 25:592, de 5 de Julho de 1935, é substituída pelo disposto nos artigos 119.º e 120.º do decreto-lei n.º 23:764, de 13 de Abril de 1934, agora alterados, e lhes passam a ser aplicáveis.
+
+Art. 3.º A tabela emolumentar para as juntas será de 25$ de têrmo, de 25$ para o presidente e de 20$ para cada vogal.
+
+Art. 4.º Pelo certificado a que se refere o artigo 119.º, alterado pelo artigo 1.º do presente decreto-lei, será cobrada a importância do custo, ao Estado, do impresso, devendo no mesmo ser colada uma estampilha fiscal da taxa de 2$50, que será inutilizada pela entidade que o assinar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Novembro de 1935. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

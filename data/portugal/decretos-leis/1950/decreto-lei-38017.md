@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38017-1950-486972
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38017-1950-486972
+  content_url: https://files.diariodarepublica.pt/1s/1950/10/21800/09350936.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c1cc266b95df3b49ac6f2c4e583007f817c834d21cd6e43fbf1f4a2cf2d59f8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:55Z'
+  checked_at: '2026-12-07T11:58:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38017
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/10/21800/09350936.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/10/21800/09350936.pdf)
+
+No orçamento da despesa do Ministério da Economia para o corrente ano foram inscritas sob uma rubrica única, «Campanhas de sanidade vegetal», as verbas que em orçamentos anteriores eram inscritas sob rubricas diversas e destinadas a cobrir os encargos de combate à formiga argentina, ao escaravelho americano, aos acrídios e a epidemias imprevistas.
+
+A nova forma de inscrição obedeceu não só ao desejo de simplificar a técnica orçamental mas também e principalmente ao de permitir maior amplitude na aplicação da verba disponível, de forma a fazer face a todas as despesas com os tratamentos de combate às diferentes epifitias que estão causando graves estragos nas culturas.
+
+Não sendo possível antever as espécies e o correspondente montante das despesas a efectuar com a organização e realização dos trabalhos fitossanitários, pois uns e outros dependem da maior ou menor extensão das áreas atacadas e do maior ou menor grau de desenvolvimento das pragas, torna-se necessário conceder aos serviços liberdade de acção idêntica à que já se lhes permitiu no aproveitamento das verbas orçamentadas para combate ao escaravelho americano e aos acrídios.
+
+Por isso, com o presente diploma se estabelecem, para o aproveitamento da nova dotação orçamental unificada, os mesmos princípios que foram fixados pelos Decretos-Leis n.os 32:877, de 28 de Junho de 1943, e 34:563, de 1 de Maio de 1945.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Pela verba inscrita no orçamento do Ministério da Economia sob a rubrica «Campanhas de sanidade vegetal» serão efectuadas todas as despesas necessárias à execução dos respectivos serviços, e designadamente o pagamento de pessoal e material, de subsídios aos postos de sanidade vegetal e de indemnizações por destruição de plantas, imposta pelos tratamentos fitossanitários.
+
+Art. 2.º A realização de despesas em conta da dotação referida no artigo anterior dependerá sòmente de despacho do Ministro da Economia, com dispensa de qualquer outra formalidade.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Outubro de 1950. — António Óscar de Fragoso Carmona — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40912-1956-299203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40912-1956-299203
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/27600/19301930.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 303b8cfc28838654a75ea012729f45f33f80dcf1d761887d89e3b8abfeda99de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,57 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:56Z'
+  checked_at: '2026-12-07T11:58:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40912
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/27600/19301930.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/27600/19301930.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As receitas do Fundo de Turismo, criado pela Lei n.º 2082, de 4 de Junho de 1956, serão escrituradas em receita do Estado como «Consignação de receitas — Fundos especiais para fomento — Fundo de Turismo» e a sua arrecadação far-se-á nos termos seguintes:
+
+1.º Os serviços dos órgãos locais de turismo do continente e ilhas adjacentes farão entrega, até ao dia 10 de cada mês, nas tesourarias da Fazenda Pública, mediante guias em quadruplicado, das receitas cobradas no mês anterior destinadas ao Fundo de Turismo;
+
+2.º As empresas concessionárias da exploração de jogos de fortuna ou azar farão entrega do imposto sobre o jogo nas tesourarias da Fazenda Pública, mediante guias em quadruplicado passadas pelo Conselho da Inspecção de Jogos e com observância das disposições do artigo 19.º do Decreto-Lei n.º 36 889, de 29 de Maio de 1948, e do artigo 1.º do Decreto-Lei n.º 37 614, de 16 de Novembro de 1949;
+
+3.º Todas as restantes receitas, à excepção dos subsídios do Estado e dos saldos de anos económicos findos, serão entregues nos cofres do Estado, com destino ao Fundo de Turismo, mediante guias de depósito de tipo especial a aprovar pela Presidência do Conselho, sob proposta do Ministro das Finanças.
+
+§ único. As direcções de finanças comunicarão até ao dia 15 de cada mês à comissão administrativa do Fundo de Turismo o montante das receitas arrecadadas no mês anterior.
+
+Art. 2.º Em contrapartida das receitas a que se refere o artigo anterior será inscrita anualmente, no orçamento de despesa do Ministério das Finanças, dotação correspondente para as despesas do Fundo de Turismo.
+
+Art. 3.º O Fundo de Turismo poderá requisitar mensalmente, por conta da dotação a que se refere o artigo anterior, as quantias efectivamente cobradas nos termos do artigo 1.º deste diploma e que não excedam o duodécimo da referida dotação.
+
+Art. 4.º O Fundo de Turismo depositará na Caixa Geral de Depósitos, Crédito e Previdência as importâncias que requisitar à 2.ª Repartição da Direcção-Geral da Contabilidade Pública para satisfação dos encargos a realizar por conta do seu orçamento de despesas, não se aplicando aos saldos em depósito o disposto na parte final do artigo 25.º do Decreto com força de lei n.º 18 381, de 24 de Maio de 1930, pelo que poderão ser despendidos no ano ou anos económicos seguintes.
+
+Art. 5.º O Ministério das Finanças promoverá que sejam escrituradas em receita do ano seguinte todas as importâncias efectivamente cobradas nos termos da base XVII da Lei n.º 2082 que excedam as dotações correspondentes e não tenham servido de contrapartida para o seu reforço.
+
+Art. 6.º As dívidas das empresas que constituam receita do Fundo de Turismo ficam sujeitas ao disposto no § único do artigo 13.º do Decreto-Lei n.º 35 165, de 23 de Novembro de 1945, vencendo os juros de mora estabelecidos para as dívidas ao Estado e que constituirão receita do Fundo.
+
+§ único. Terão força executiva as certidões negativas de pagamento passadas pela comissão administrativa do Fundo de Turismo, acompanhadas dos avisos de recepção da notificação feita às empresas devedoras.
+
+Art. 7.º Podem ser autorizadas pela comissão administrativa do Fundo as despesas que couberem nos limites fixados por lei para a competência dos serviços com autonomia administrativa e financeira.
+
+Art. 8.º O presidente e os vogais da comissão administrativa do Fundo terão direito a uma gratificação mensal, a fixar por despacho da Presidência do Conselho, com a anuência do Ministro das Finanças.
+
+Art. 9.º As contas anuais do Fundo serão submetidas, até 15 de Março do ano seguinte, ao julgamento do Tribunal de Contas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Dezembro de 1956. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+Para ser presente à Assembleia Nacional.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27929-1937-427615
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27929-1937-427615
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/18100/07970798.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:39:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50d565be3b0074775dfd9718a301d8a0fbef6ffc33e00dcf5a535c02437a2784
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:39:54Z'
+  checked_at: '2026-12-07T11:58:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27929
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18100/07970798.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18100/07970798.pdf)
+
+Tendo-se reconhecido serem insuficientes as ajudas de custo previstas no decreto-lei n.º 27:169, de 10 de Novembro de 1936, para o pessoal do corpo especial de polícia de trânsito nas estradas, em virtude das deslocações periódicas a que o mesmo pessoal está sujeito pela função especial do serviço que desempenha;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Além dos vencimentos normais fixados para a polícia de segurança pública, o pessoal do corpo especial de polícia de trânsito nas estradas terá direito às seguintes gratificações mensais:
+
+Chefes de esquadra | 200$00
+Sub-chefes de esquadra | 150$00
+Ajudantes de esquadra | 100$00
+Guardas | 75$00
+
+Art. 2.º O pessoal do corpo especial de polícia de trânsito nas estradas usará uniforme de tipo especial, devidamente aprovado, para auxílio do qual lhe será abonada a gratificação mensal de 45$.
+
+§ único. Os artigos impermeáveis fornecidos ao pessoal das brigadas móveis que se transportam em motociclos durante a época invernosa serão adquiridos por conta da respectiva dotação orçamental e terão a duração mínima de dois anos.
+
+Art. 3.º O pessoal nomeado para prestar serviço de fiscalização nas estradas terá direito ao abono diário das seguintes ajudas de custo pelas deslocações para além de 10 quilómetros da sede que lhe esteja estabelecida:
+
+a) Pelas deslocações por dias sucessivos a ajuda de custo diária de:
+
+1) Chefes de esquadra | 25$00
+2) Sub-chefes, ajudantes de esquadra e guardas | 20$00
+
+b) Pelas deslocações em que a saída e entrada na sede se observem no mesmo dia a ajuda de custo diária de:
+
+1) Chefes de esquadra | 12$50
+2) Sub-chefes, ajudantes de esquadra e guardas | 10$00
+
+Art. 4.º Quando por motivo de serviço especial fôr ordenada a deslocação para localidade diferente da da sua sede por período superior a trinta dias, o pessoal terá direito à ajuda de custo durante êsses trinta dias e findo êles fixar-se-á a sede da sua residência nessa localidade, passando a ter direito a ajudas de custo apenas pelas deslocações da nova sede ou serviço de fiscalização nas estradas, de harmonia com o disposto no artigo 3.º
+
+§ 1.º As deslocações por períodos inferiores a seis horas não dão direito ao abono de ajudas de custo.
+
+§ 2.º Sòmente as transferências ou deslocações que sejam efectuadas por conveniência de serviço dão direito ao abono de ajudas de custo.
+
+Art. 5.º Quando as deslocações não se fizerem em transportes requisitados ou fornecidos pelo Estado, além das ajudas de custo o pessoal terá também direito a subsídios de marcha, que serão abonados nos termos do decreto n.º 22:150, de 23 de Janeiro de 1933.
+
+Art. 6.º É revogado o decreto-lei n.º 27:169, de 10 de Novembro de 1936.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Agosto de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

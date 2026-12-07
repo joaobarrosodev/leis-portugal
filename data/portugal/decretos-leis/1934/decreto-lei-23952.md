@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23952-1934-464581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23952-1934-464581
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/12800/07600760.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:02:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f901564f69b9f15b61a7ffba2cd41cd06a6c16130cf674c9c4095cf6126bb3a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,47 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:02:29Z'
+  checked_at: '2026-12-07T11:58:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23952
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/12800/07600760.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/12800/07600760.pdf)
+
+A comissão administrativa de Cabeceiras de Basto, do distrito de Braga, lançou determinadas taxas e impostos sôbre gados caprino e bovino existentes no concelho,
+
+Os povos atingidos pelas novas imposições representaram à Câmara, expondo as dificuldades que atravessavam e pedindo a revogação da medida camarária, Porém a Câmara não atendeu as representações.
+
+Levado o facto ao conhecimento do governador civil, procurou êste magistrado, sem prejuízo dos interêsses municipais, dar satisfação a algumas das reclamações dos povos, que continuavam a demonstrar, até certo ponto, impossibilidade do pagamento dos impostos e taxas lançados sôbre o gado caprino, acabando a comissão administrativa municipal, devido à sua intransigência, por ser substituída. Não abandonou porém o exercício das suas funções sem ter deliberado o relaxe dos impostos e taxas em dívida.
+
+Vem agora a nova comissão administrativa do Município de Cabeceiras de Basto, secundada pelo governador civil de Braga, solicitar a ampliação do prazo de pagamento voluntário das taxas e impostos lançados pela comissão anterior sôbre gados caprino e bovino.
+
+E assim:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º E prorrogado o prazo de cobrança voluntária das taxas e impostos municipais sôbre gados caprino e bovino no concelho de Cabeceiras de Basto até 15 de Junho de 1934.
+
+Art. 2.º Até à data fixada no artigo anterior ficam suspensas todas as execuções por falta de pagamento voluntário das taxas e impostos camarários sôbre gados caprino e bovino, no referido concelho, arquivando-se oficiosamente todos os processos respeitantes aos contribuintes que venham a efectivar o pagamento.
+
+§ único. Esgotado o prazo marcado no artigo 1.º, prosseguirão os processos respeitantes aos contribuintes que não efectivem o pagamento, com todas as conseqüências previstas na legislação vigente.
+
+Art. 3.º A comissão administrativa do Município de Cabeceiras de Basto fornecerá, até 20 de Junho de 1934, relação dos contribuintes que até ao último dia do prazo marcado no artigo 1.º não efectivarem o pagamento dos impostos e taxas sôbre gados caprino e bovino.
+
+Art. 4.º Êste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Junho de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

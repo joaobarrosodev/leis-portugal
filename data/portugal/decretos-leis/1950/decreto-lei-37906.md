@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37906-1950-481163
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37906-1950-481163
+  content_url: https://files.diariodarepublica.pt/1s/1950/07/15100/04870487.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:13:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed22199090050e8cf1a5a6e41e6e5235919edf1a3e01bc8dd2b09034b3ce85de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:13:24Z'
+  checked_at: '2026-12-07T11:58:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37906
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/07/15100/04870487.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/07/15100/04870487.pdf)
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O serviço de guarda e isolamento da Colónia Penal de Cabo Verde passa a ser feito por pessoal do corpo de guardas da Direcção-Geral dos Serviços Prisionais do Ministério da Justiça, o qual será coadjuvado pelos auxiliares de vigilância a que se refere o artigo 3.º
+
+Art. 2.º Para o efeito do disposto no artigo anterior é aumentado o quadro único do corpo de guardas com seis guardas de 3.ª classe e serão admitidos quarenta auxiliares de vigilância.
+
+Art. 3.º Os auxiliares de vigilância destinados ao serviço exclusivo da Colónia Penal a admitir e dispensar pelo director, sem dependência de formalidades, serão recrutados entre os naturais de Cabo Verde ou outros indivíduos nos quais se reconheça as qualidades necessárias ao exercício da função. A admissão considera-se provisória até à confirmação do Ministro da Justiça e a dispensa será justificada perante o mesmo Ministro.
+
+Art. 4.º O pessoal referido no artigo anterior terá direito, logo que entre em exercício, à remuneração que for fixada por despacho do Ministro da Justiça, dentro dos limites estabelecidos no § 2.º do artigo 10.º do Decreto-Lei n.º 35:969, de 22 de Novembro de 1946.
+
+Art. 5.º A Colónia Penal de Cabo Verde assegurará a alimentação e o fornecimento dos artigos de fardamento estritamente indispensáveis aos auxiliares de vigilância e providenciará para que pelas remunerações destes sejam satisfeitas as respectivas despesas.
+
+Art. 6.º A admissão dos auxiliares de vigilância será feita com a antecedência necessária, de modo que os serviços de guarda da Colónia Penal fiquem assegurados em 1 de Outubro de 1950, data em que se considera revogado o Decreto-Lei n.º 33:890, de 26 de Agosto de 1944.
+
+Art. 7.º O Ministro da Justiça aprovará por despacho as instruções que se tornarem necessárias à execução deste decreto-lei.
+
+Art. 8.º Os encargos resultantes da criação dos lugares de guardas de 3.ª classe e da admissão de auxiliares de vigilância serão satisfeitos no corrente ano económico, respectivamente, por força das dotações dos artigos 243.º, n.º 1), e 244.º, n.º 1), para os primeiros, e da dotação do artigo 245.º, n.º 2), para os últimos, inscritas no orçamento do Ministério da Justiça em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Cabo Verde.
+
+Paços do Governo da República, 31 de Julho de 1950. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

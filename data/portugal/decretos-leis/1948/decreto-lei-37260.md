@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37260-1948-355084
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37260-1948-355084
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/30200/17891790.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:07:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cddf6a5c6ae1b0c4b6d5cbff1524b5a656b40aa6cf31e58f48b41ea57894b829
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:07:10Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37260
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/30200/17891790.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/30200/17891790.pdf)
+
+Atendendo a que o terreno do Estado, sito no Largo da Alfândega da cidade do Porto, conhecido pela designação de «Ilha do Ferro», foi dispensado pelos serviços alfandegários e interessa à Câmara Municipal, para o adaptar a jardim público;
+
+Atendendo a que, por esse motivo, se justifica a cessão do mesmo prédio àquele Município, a título definitivo, directamente, mediante uma compensação já concertada com o referido corpo administrativo;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral da Fazenda Pública a efectuar a cessão, a título definitivo, à Câmara Municipal do Porto, para um jardim público, do prédio do Estado, sito no Largo da Alfândega, daquela cidade, conhecido pela designação de «Ilha do Ferro», constituído por terreno com a área de 1:870 metros quadrados aproximadamente, em que se ergue uma pequena casa medindo 61 metros quadrados, algumas barracas e seis árvores, tudo conforme consta da planta que se publica com este diploma e que dele faz parte integrante.
+
+§ 1.º A cessão operar-se-á por auto a lavrar na Direcção de Finanças distrital, contra a entrega da quantia de 200.000$, como compensação para o Estado, e fica isenta de sisa.
+
+§ 2.º Ao Estado continuará a pertencer um cano ou conduta de água de uma mina afecta à Alfândega, que passa sob o terreno cedido, com as consequências de direito por motivo desta servidão.
+
+Art. 2.º A Câmara Municipal do Porto fica obrigada a dar ao prédio a aplicação prevista dentro do prazo a combinar com o Ministério das Finanças, através da Direcção-Geral da Fazenda Pública, implicando a caducidade da cessão a inobservância do mesmo prazo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Dezembro de 1948. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.
+
+CANALIZAÇÃO DAS AGUAS PLUVIAIS
+
+" DOS S. M. A. S.
+
+TERRENO DO ESTADO

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30241-1939-175117
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30241-1939-175117
+  content_url: https://files.diariodarepublica.pt/1s/1939/12/30400/16691670.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:37:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94e258e4714e32228aa8577ca87888c8900bfe79fc8e4e52cddccbbdd82b10c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:37:10Z'
+  checked_at: '2026-12-07T11:58:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30241
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/30400/16691670.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/30400/16691670.pdf)
+
+Considerando a utilidade da abertura da biblioteca da Escola Superior Colonial, já devidamente instalada, que não poderá efectuar-se sem a existência de um funcionário encarregado da sua manutenção e vigilância;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São criados no quadro do pessoal da Escola Superior Colonial os seguintes lugares:
+
+a) No quadro do pessoal da secretaria:
+
+Um de terceiro oficial.
+
+b) No quadro do pessoal menor:
+
+Um contínuo de 2.ª classe.
+
+Art. 2.º Aos indivíduos habilitados com o curso superior colonial professado na Escola Superior Colonial será passado pela secretaria da Escola um diploma conforme o modêlo apenso a êste decreto-lei.
+
+§ único. Além do sêlo que lhe competir pela respectiva verba da tabela do imposto do sêlo, será cobrada por cada diploma a quantia de 100$, por meio de estampilha que será nêle colada e inutilizada.
+
+Art. 3.º Pelas certidões passadas pela secretaria da Escola Superior Colonial será cobrada a taxa de 5$ por cada lauda, paga por meio de estampilhas nas mesmas coladas e inutilizadas, além do sêlo que lhes competir nos termos da tabela referida no § único do artigo antecedente.
+
+Art. 4.º As propinas a pagar na Escola Superior Colonial passam a ser, na totalidade, de quantitativo igual ao estabelecido na lei para as Faculdades de Direito.
+
+Art. 5.º O primeiro provimento dos lugares criados pelo presente diploma será livremente feito pelo Ministro das Colónias.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Dezembro de 1939. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.
+
+Escola Superior Colonial
+
+Carta de curso
+
+____ Director da Escola Superior Colonial:
+
+Faço saber que ____ filho de ____ natural de ____ obteve aprovação em tôdas as cadeiras que constituem o Curso Superior Colonial, segundo os Decretos n.ºs ____ com a média final de ____ valores.
+
+E para que conste onde convier ao interessado e êste possa gozar dos direitos e vantagens que as leis lhe conferem mandei passar a presente Carta de curso, por mim assinada, subscrita pelo Secretário e selada com o Sêlo Branco desta Escola.
+
+Lisboa, Secretaria da Escola Superior Colonial, em __ de ____ de 19__.
+
+O Director da Escola, ____
+
+O Secretário da Escola, ____

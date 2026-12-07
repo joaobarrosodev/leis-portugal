@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35614-1946-340439
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35614-1946-340439
+  content_url: https://files.diariodarepublica.pt/1s/1946/04/09100/03070307.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa5966b57f39d7448818cc3bd77b66664732e2e1031be65b91b7fb7ab6ad4853
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:42Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35614
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/09100/03070307.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/09100/03070307.pdf)
+
+Considerando que os oficiais de diligências dos tribunais fiscais das alfândegas são obrigados a despender quantias elevadas, em relação aos seus vencimentos, com as despesas de transportes;
+
+Considerando que aquelas despesas só são reembolsadas depois de findos os processos e pago o respectivo imposto de justiça, o que só acontece decorridos meses, e até anos;
+
+Considerando que nos processos que terminam sem condenação tais quantias não chegam a ser-lhes restituídas, por não haver quem possa responsabilizar-se pelo seu pagamento;
+
+Considerando que não é justo que aqueles modestos servidores do Estado estejam desembolsados de quantias relativamente importantes e nalguns casos não sejam sequer reembolsados das importâncias despendidas;
+
+Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É alterada a redacção do artigo 82.º do Contencioso Aduaneiro, aprovado pelo decreto-lei n.º 31:664, de 22 de Novembro de 1941, que passa a ser a seguinte:
+
+Ao imposto de justiça acrescem as quantias referentes aos transportes dos oficiais de diligências, que, como aquele, constituem receita do Estado, e as referentes a indemnizações a testemunhas, remunerações aos peritos e intérpretes e despesas de transportes das autoridades instrutoras e respectivos escrivães.
+
+Art. 2.º É acrescentado ao referido artigo 82.º do Contencioso Aduaneiro um novo parágrafo, com a seguinte redacção:
+
+§ 4.º As despesas de transportes dos oficiais de diligências são pagas mensalmente de conta da correspondente verba orçamental do Ministério das Finanças, podendo ser concedidos passes de eléctrico àqueles funcionários quando a média mensal das despesas o justifique.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Abril de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — Clotário Luiz Supico Ribeiro Pinto.

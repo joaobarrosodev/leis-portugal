@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29105-1938-351726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29105-1938-351726
+  content_url: https://files.diariodarepublica.pt/1s/1938/11/25900/14711471.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e3c239ed4511256054ffa094926527bd52f0902d0f13d7cec84a1ba6364f4b9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:27Z'
+  checked_at: '2026-12-07T11:58:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29105
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/11/25900/14711471.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/11/25900/14711471.pdf)
+
+Considerando que com a publicação do decreto-lei n.º 28:088, de 18 de Outubro de 1937, cessaram todas as restrições impostas ao comércio de câmbios, permitindo-se aos exportadores e reexportadores que disponham livremente do valor, em escudos ou divisas, das suas transacções;
+
+Considerando que, portanto, já não há motivos que justifiquem penalidades diferentes para as declarações inexactas de valor das mercadorias exportadas para países estrangeiros ou para as colónias portuguesas;
+
+Considerando que, segundo dispõe o citado decreto, deixaram as alfândegas de exigir aos exportadores os documentos destinados a assegurar a aplicação dos preceitos restritivos da liberdade do comércio cambial;
+
+Considerando que ao Banco de Portugal deixou conseqüentemente de competir a elaboração da tabela de valores de exportação e reexportação, conforme dispunha o decreto n.º 15:508, de 26 de Maio de 1928;
+
+Considerando que são deminutos os encargos alfandegários que presentemente oneram as exportações livres de direitos e as tributadas especìficamente;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os valores para a cobrança dos direitos de exportação das mercadorias sujeitas a tributação ad valorem são os constantes de uma tabela oficial de valores médios.
+
+§ único. A tabela será elaborada por uma comissão constituída por um delegado dos seguintes organismos: Instituto Nacional de Estatística, Conselho Técnico Corporativo do Comércio e da Indústria e Direcção Geral das Alfândegas, servindo de secretário um funcionário desta Direcção Geral.
+
+Art. 2.º À referida comissão compete rever a tabela trimestralmente, ou mais cedo se algum acontecimento excepcional o aconselhar, e estudar as reclamações que lhe sejam apresentadas pelos exportadores, propondo ao Ministro das Finanças as modificações que julgar convenientes.
+
+Art. 3.º As tabelas serão publicadas por portaria.
+
+Art. 4.º São eliminados respectivamente os §§ 2.º e único dos artigos 6.º e 8.º das instruções preliminares das pautas, bem como o § 1.º do artigo 6.º, que passa a § único, e do § 2.º do artigo 7.º se eliminam as palavras «e seu § único» e do artigo 8.º as palavras «para as colónias portuguesas».
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Novembro de 1938. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32199-1942-315285
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32199-1942-315285
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/18900/10311032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcf648d3bbb79069c155ea36df7ed80bbb66f16b2cedfd851f7517b085223e56
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:48Z'
+  checked_at: '2026-12-07T11:58:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32199
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/18900/10311032.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/18900/10311032.pdf)
+
+Tem o Govêrno conhecimento de que pessoas sem escrúpulos e apenas animadas por propósitos de lucros condenáveis estão desenvolvendo uma actividade reprovada, criando dificuldades sérias a quem necessita aproveitar-se dos combóios e dos automóveis das carreiras de serviço público.
+
+Tornando-se, por isso, urgente impedir o agravamento injustificado de situações que os reflexos da guerra tornam já difíceis;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Considera-se crime, punido nos termos dêste decreto-lei, a compra, para revenda, de bilhetes de passageiros em caminho de ferro ou em automóveis de carreiras de serviço público.
+
+Art. 2.º Os agentes do crime previsto no artigo anterior serão punidos com prisão correccional nunca inferior a um ano.
+
+§ único. A prisão correccional a que se refere êste artigo em caso algum poderá ser suspensa ou substituída por multa.
+
+Art. 3.º A condenação de qualquer funcionário ou empregado das companhias de caminhos de ferro e das emprêsas concessionárias de carreiras de serviço público pelo crime previsto no artigo 1.º importará sempre a perda dos seus cargos e a incapacidade permanente de poderem, de novo, exercê-los.
+
+Art. 4.º Nos casos de reincidência, serão os agentes do crime previsto neste decreto-lei punidos ainda com a pena de destêrro de um a seis anos.
+
+Art. 5.º Os argüidos presos em flagrante delito serão imediatamente enviados ao tribunal competente, aguardando, sob prisão, o seu julgamento.
+
+Art. 6.º O conhecimento e o julgamento dos crimes de que trata êste decreto-lei pertencem, nas comarcas de Lisboa e Pôrto, ao Tribunal Militar Especial, criado pelo artigo 13.º do decreto-lei n.º 23:203, e, nas restantes comarcas, aos tribunais da comarca.
+
+Art. 7.º O Ministro das Obras Públicas e Comunicações determinará as providências que entender necessárias para assegurar, por forma regular e conveniente, a venda de bilhetes ao público e resolverá quaisquer dúvidas que a aplicação dêste diploma possa suscitar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Agosto de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

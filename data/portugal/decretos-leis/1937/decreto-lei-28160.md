@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28160-1937-434999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28160-1937-434999
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/26500/12021203.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b9504a2efdcb3c285c3038a995e950f824a2d4d0814c35227d87b5707f1fc110
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +80,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:38Z'
+  checked_at: '2026-12-07T11:58:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28160
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26500/12021203.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26500/12021203.pdf)
+
+Atendendo a que o preceito do § único do artigo 61.º da Carta Orgânica do Império Colonial, aprovada pelo decreto-lei n.º 23:228, de 15 de Novembro de 1933, não tem sido interpretado nalgumas colónias de conformidade com o seu espírito, nem com os princípios que informam as eleições indirectas, pois tem-se admitido, nas eleições dos vogais para os Conselhos de Govêrno, a intervenção de cada um dos membros das direcções dos organismos e associações económicas, quando é certo que a cada uma dessas entidades só um voto pode ser atribuído;
+
+Atendendo a que nas mesmas eleições se não observa rigorosamente o disposto no § único do artigo 7.º e na última parte do artigo 18.º da Constituïção, aplicáveis nas colónias por fôrça do artigo 1.º do Acto Colonial;
+
+Tendo em vista o n.º 19.º do § 1.º do artigo 11.º da citada Carta Orgânica;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É interpretado o § único do artigo 61.º da Carta Orgânica do Império Colonial no sentido de um só voto ser conferido a cada uma das direcções dos organismos corporativos e das associações económicas, literárias e científicas que, por lei, tiverem direito a intervir nas eleições dos vogais efectivos e suplentes para o Conselho do Govêrno, sendo vedado aos estrangeiros e a entidades estrangeiras, embora representadas por nacionais portugueses, o exercício do direito de voto nessas eleições.
+
+Art. 2.º São declaradas nulas, de pleno direito, as eleições em que não se observaram os princípios consignados no artigo antecedente.
+
+§ único. Dentro de noventa dias, contados da vigência do presente diploma, deverá proceder-se a novas eleições, competindo aos governadores das colónias respectivas tomar todas as providências, incluindo as de ordem legislativa, que para o efeito forem necessárias.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 13 de Novembro de 1937. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

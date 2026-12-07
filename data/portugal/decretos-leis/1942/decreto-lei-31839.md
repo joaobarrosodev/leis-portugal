@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31839-1942-138872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31839-1942-138872
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/00300/00090010.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:26:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f94d1585b1fe745f279ab285afd46bcabe3655a75656e608a0016fcc7d41f5d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:26:55Z'
+  checked_at: '2026-12-07T11:58:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31839
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/00300/00090010.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/00300/00090010.pdf)
+
+Considerando que o decreto de 31 de Agosto de 1912 e o decreto n.º 216, de 12 de Novembro de 1913, extinguiram nas colónias as ordens de pagamento;
+
+Considerando que essa extinção se fundamentou no facto de as ordens de pagamento representarem pràticamente uma duplicação de serviço e trabalho inútil para os funcionários a quem êle é cometido;
+
+Considerando que as despesas das colónias efectuadas na metrópole estavam sujeitas, pelo disposto no artigo 1.º da lei de 30 de Junho de 1913 e no artigo 7.º do decreto n.º 696, de 29 de Julho de 1914, ao regime das ordens de pagamento e aos demais preceitos reguladores da contabilidade pública da metrópole;
+
+Considerando, porém, que pelo decreto n.º 5:519, de 8 de Maio de 1919, foram extintas as ordens de pagamento na contabilidade pública metropolitana, não se justificando, por conseqüência, que elas continuem existindo para as despesas das colónias na metrópole;
+
+Tendo em consideração o que foi exposto por alguns governos coloniais quanto aos inconvenientes que resultam para o ajustamento das contas entre as diferentes colónias da execução do disposto no artigo 65.º e seus parágrafos e no artigo 66.º do decreto n.º 17:881, de 11 de Janeiro de 1930;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São extintas a partir de 1 de Janeiro de 1942 as ordens de pagamento para a realização das despesas das colónias na metrópole.
+
+Art. 2.º A partir de 1 de Janeiro de 1942 o processamento no Ministério das Colónias de despesas referentes a mais de uma colónia será feito em tantos títulos quantas forem as colónias que suportarem a despesa.
+
+§ único. Os descontos para o Montepio dos Servidores do Estado, cofres de previdência e outras instituïções semelhantes serão feitos no título de maior quantitativo.
+
+Publique-se e cumpre-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 5 de Janeiro de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22836-1933-317940
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22836-1933-317940
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/15900/13931393.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5a2cf33691e6791f9b785a522704102d04514de3a6adf90c4cbba3a7b97c5e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:47Z'
+  checked_at: '2026-12-07T11:58:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22836
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15900/13931393.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15900/13931393.pdf)
+
+Tendo-se reconhecido que a comissão liquidatária da casa bancária Henrique Figueira da Silva, com sede no Funchal, não pode desempenhar o mandato que lhe foi conferido, nos termos e para os fins dos decretos n.ºs 19:212, de 8 de Janeiro de 1931, 20:316, de 16 de Setembro de 1931, e 20:736, de 11 de Janeiro de 1932, devido às constantes divergências que se têm suscitado quanto à forma de liquidação e ao uso e abuso, sem fundamento legal, da faculdade de recurso que o artigo 17.º do decreto n.º 19:212, de 8 de Janeiro de 1931, permite a qualquer dos membros da comissão, obstando-se assim a que sejam liquidados os valores existentes no prazo fixado;
+
+Considerando que os interêsses a acautelar não podem estar à mercê de critérios diferentes, ditados por espírito de oposição, pelo desejo de entravar a marcha regular da liquidação da casa ou conseguir vantagens injustificadas;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os poderes conferidos à comissão liquidatária da casa bancária Henrique Figueira da Silva pelos decretos n.ºs 19:212, 20:316 e 20:736, respectivamente de 8 de Janeiro de 1931, 16 de Setembro de 1931 e 11 de Janeiro de 1932, passam a ser atribuïção exclusiva do presidente.
+
+Art. 2.º O comissário do Govêrno desempenhará na comissão funções meramente fiscalizadoras e os representantes dos credores e do banqueiro apenas funções consultivas.
+
+Art. 3.º O comissário do Govêrno, quando entenda que as deliberações do presidente da comissão liquidatária são contrárias à lei, recorrerá para a Inspecção do Comércio Bancário, que resolverá no prazo de três dias.
+
+§ único. Êste recurso tem efeito suspensivo e nenhum outro é admissível.
+
+Art. 4.º As remunerações do presidente da comissão, do comissário do Govêrno e dos representantes dos credores e do banqueiro serão fixadas pela Inspecção do Comércio Bancário.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Julho de 1933.— ANTÓNIO OSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Olivetra — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

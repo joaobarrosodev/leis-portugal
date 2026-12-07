@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23593-1934-671947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23593-1934-671947
+  content_url: https://files.diariodarepublica.pt/1s/1934/02/04400/02500250.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:06:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca4576b77fc3199f7511c8fb0348e93b3522befc944451bccf451306c078ebc8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,43 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:06:07Z'
+  checked_at: '2026-12-07T11:58:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23593
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/02/04400/02500250.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/02/04400/02500250.pdf)
+
+Terminou em Novembro a cunhagem da moeda de prata emitida em conformidade com o decreto n.º 19:871, de 9 de Junho de 1931, e cujos limites de emissão foram alterados pelo decreto-lei n.º 22:683, de 14 de Junho de 1933, por se considerar, nesse momento, suficiente o quantitativo das moedas de 10$ já cunhadas, o que permitiu, sem se alterar a importância global primitivamente prevista, aumentar as quantidades das moedas de 2$50 e 5$, que maior facilidade dão aos trocos.
+
+Recolhidas pelo Banco de Portugal todas as notas de 10$, 5$ e 2$50 em 31 de Dezembro passado, conforme determinava a reforma monetária de 1931, começou a sentir-se a falta de moeda dêstes valores e principalmente da de 10$, que fôra a que primitivamente maior relutância houvera em aceitar. Era lógica essa falta dada a tendência da população rural para amealhar as pequenas economias na moeda que considera de maior valor intrínseco.
+
+Seja porém êste ou outro o motivo, o inquérito feito à existência de moeda de prata no Banco de Portugal e nas tesourarias e as reclamações do público demonstram a insuficiência daquela moeda em circulação.
+
+Nestes termos e de acôrdo com o Banco de Portugal, conforme é preceituado no § 2.º do artigo 3.º do decreto n.º 19:869, de 9 de Junho de 1931:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É fixado em 120:000.000$ o limite máximo de 100:000.000$ estabelecido para a emissão da moeda de prata nos decretos n.os 19:871, de 9 de Junho de 1931, e 22:683, de 14 de Junho de 1933, de harmonia com o quadro seguinte:
+
+Designação das moedas | Número de moedas | Importâncias
+10$00 | 6.500:000 | 65:000.000$00
+5$00 | 8.500:000 | 42:500.000$00
+2$50 | 5.000:000 | 12:500.000$00
+ | 20.000:000 | 120:000.000$00
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Fevereiro de 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

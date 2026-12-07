@@ -1334,7 +1334,7 @@ Os 18 artigos com perguntas a menos são os 18 revogados a que o commit `18ce555
   - as 19 revogadas com o aviso e o diploma revogatório certos.
 
   Não se compararam pergunta a pergunta.
-- **Nas 1.298:** a medição está a correr desde 07/12. A primeira corrida parou sem resultado quando o separador do Terminal fechou. O resultado fica aqui quando acabar.
+- **Nas 1.298:** não se mediu. A primeira corrida parou quando o separador do Terminal fechou, e a segunda foi parada a 07/12, porque este índice vai ser substituído por outro que leva os textos do OCR do DRE (`PENDENTE.md`).
 
 **Ressalvas:**
 - As 221 não têm artigos com perguntas. Mostram que nada piorou nelas, mas não mostram o efeito das perguntas nem o das revogações novas.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32316-1942-340212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32316-1942-340212
+  content_url: https://files.diariodarepublica.pt/1s/1942/10/23500/12381238.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ddcbb9709664996ea56874ec68e05cfbea3571afeb064cf78a3166da22ab1db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:27Z'
+  checked_at: '2026-12-07T11:58:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32316
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/23500/12381238.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/23500/12381238.pdf)
+
+A carência de meios de transporte e de combustíveis, designadamente dos importados, obriga o Govêrno a alterar as regras de distribuïção do arroz para descasque, suspendendo ou deminuindo a laboração de algumas fábricas. Procedimento semelhante foi já previsto em relação às fábricas de moagem de farinhas espoadas, embora com objectivos diferentes, no decreto n.º 27:952, de 14 de Agosto de 1937, de que terá de fazer-se agora mais larga aplicação.
+
+Assegura-se, porém, às emprêsas que tiverem de suspender ou de reduzir a sua laboração uma indemnização equitativa, que, em relação às fábricas de descasque de arroz, será paga pelas outras por intermédio do Grémio.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A distribuïção de arroz às fábricas para descasque será efectuada, emquanto durarem as circunstâncias derivadas do estado de guerra, segundo o plano proposto pela Comissão Reguladora do Comércio de Arroz (C. R. C. A.) e aprovado pelo Ministro da Economia.
+
+§ único. O referido plano será elaborado tendo em vista a possível economia de transportes e de combustíveis.
+
+Art. 2.º As emprêsas que, por efeito do disposto neste decreto, laborarem mais do que a sua cota indemnizarão as que suspenderem a laboração ou as que receberem menos do que lhes pertenceria segundo a sua cota.
+
+§ 1.º As fábricas que não estejam em condições de laborar a totalidade ou parte da sua cota não têm direito a ser indemnizadas ou só podem sê-lo pela parte que efectivamente poderiam laborar.
+
+§ 2.º A indemnização será fixada pela Comissão Reguladora do Comércio de Arroz, sob proposta do Grémio dos Industriais Descascadores de Arroz, ouvido o conselho geral, e será calculada por quilograma de arroz.
+
+§ 3.º As respectivas importâncias serão cobradas pelo Grémio das fábricas que laborarem mais do que a sua cota e pagas por êle às outras.
+
+Art. 3.º As dúvidas ou omissões serão resolvidas por despacho do Ministro da Economia.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Outubro de 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

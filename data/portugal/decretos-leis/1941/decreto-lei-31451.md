@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31451-1941-358709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31451-1941-358709
+  content_url: https://files.diariodarepublica.pt/1s/1941/08/18300/07150716.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27de226b7ea8809a696de6fa7e58e533acca5c4ac078f62b8456d6d0f334ef9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:46Z'
+  checked_at: '2026-12-07T11:58:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18300/07150716.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18300/07150716.pdf)
+
+Tornando-se necessário regular a forma de arrecadação das taxas de sêlo referidas no artigo 148 da tabela geral aprovada pelo decreto n.º 21:916, de 28 de Novembro de 1932, quanto a assinaturas em assentos de casamento e menção de procurações quando o acto apenas tenha lugar canònicamente e não respeite a contraentes abrangidos pelos artigos 31.º e 32.º do decreto-lei n.º 30:615, de 25 de Julho de 1940;
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º As taxas referidas no artigo 148 da tabela geral do imposto do sêlo aprovada pelo decreto n.º 21:916, de 28 de Novembro de 1932, devidas por assinaturas e menção de procurações nos assentos de casamentos celebrados só canònicamente, quanto a contraentes não abrangidos pelos artigos 31.º e 32.º do decreto-lei n.º 30:615, de 25 de Julho de 1940, serão pagas pela forma determinada no artigo seguinte.
+
+Art. 2.º O conservador do registo civil, uma vez efectuada a transcrição do duplicado a que alude o artigo 9.º do decreto-lei n.º 30:615, avisará os contraentes referidos no artigo anterior para, no prazo de dez dias, efectuarem na repartição do registo civil o pagamento das taxas que em face do citado duplicado e do artigo 148 da tabela geral do imposto do sêlo se verificar serem devidas pelas assinaturas ou menção de procurações.
+
+§ único. A falta de pagamento no prazo indicado no presente artigo importará procedimento coercivo por intermédio dos tribunais das execuções fiscais, em face de certidão passada pelo conservador do registo civil onde teve lugar a transcrição.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Agosto de 1941. — ANTÓNIO DE OLIVEIRA SALAZAR — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

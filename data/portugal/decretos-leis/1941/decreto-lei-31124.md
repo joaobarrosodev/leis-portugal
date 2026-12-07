@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31124-1941-415391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31124-1941-415391
+  content_url: https://files.diariodarepublica.pt/1s/1941/02/02800/01430143.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:32:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce45751d85383af3b5efa834111ad0aad3c2f2a7c6c8f225c4909ddc3b619e05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,39 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:32:11Z'
+  checked_at: '2026-12-07T11:58:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31124
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/02800/01430143.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/02800/01430143.pdf)
+
+A Caixa Geral de Depósitos, Crédito e Previdência, após ter empregado, inùtilmente, todos os esforços no sentido de adquirir, por compra, o prédio necessário à construção do edifício que destina à instalação dos serviços da sua agência em Santa Comba Dão, apresentou proposta de expropriação do mesmo prédio, ao abrigo do artigo 2.º do decreto com fôrça de lei n.º 17:508, de 25 de Outubro de 1929.
+
+A proposta é de aceitar, pelo que se decreta a utilidade pública urgente.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É atribuído o carácter de urgência, para o efeito de lhe ser aplicável o disposto no decreto com fôrça de lei n.º 17:508, à expropriação por utilidade pública do prédio necessário à construção do edifício destinado à instalação dos serviços da agência da Caixa Geral de Depósitos, Crédito e Previdência, sito na Rua da Estrada, ou Rua de Santa Columba, em Santa Comba Dão, prédio que pertence a António Gomes e mulher, Maria Cândida da Costa, ou Maria Cândida Gomes, do Couto do Mosteiro, concelho daquela vila, e se compõe de casas térreas, destinadas a oficinas de serralheiro e sapateiro, e confronta actualmente do norte com a Associação dos Bombeiros Voluntários, do sul com a Rua de Nossa Senhora da Assunção, do nascente com a Rua de Santa Columba e do poente com o Beco da Madragoa e herdeiros de Francisco Rodrigues da Costa e se acha descrito na respectiva Conservatória do Registo Predial sob o n.º 23:450, a fl. 23 do livro B-60, e inscrito na respectiva matriz predial sob o n.º 167.
+
+Art. 2.º A execução das obras de construção do edifício a que se refere o artigo anterior terá início dentro do prazo de cento e oitenta dias, contado da data do presente decreto, e deverá estar concluída findos que sejam dezóito meses, contados a partir do seu início.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Fevereiro de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

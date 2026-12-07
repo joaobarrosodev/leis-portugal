@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-07): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30051-1939-192782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30051-1939-192782
+  content_url: https://files.diariodarepublica.pt/1s/1939/11/26600/11991200.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a0ee0bda2dfcbf3884288d0000fe884b337c70b1b4498cb43ce0cdea72f13058
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:13Z'
+  checked_at: '2026-12-07T11:58:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30051
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/26600/11991200.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/26600/11991200.pdf)
+
+Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É reforçada com a quantia de 2:200.000$ a verba de 10:500.000$ inscrita no artigo 270.º «Despesas com o pessoal», capítulo 9.º «Arsenal do Alfeite», do orçamento do Ministério da Marinha para o actual ano económico.
+
+Art. 2.º São anuladas no mesmo orçamento as seguintes importâncias:
+
+CAPÍTULO 4.º
+
+Superintendência dos Serviços da Armada
+
+Oficiais da corporação da armada
+
+Artigo 39.º, n.º 1), alínea a) «Pessoal dos quadros aprovados por lei» | 300.000$00
+
+Corpo de marinheiros da armada
+
+Praças do activo
+
+Artigo 45.º, n.º 1) «Pessoal dos quadros aprovados por lei» | 363.402$00
+
+CAPÍTULO 9.º
+
+Arsenal do Alfeite
+
+Artigo 271.º — «Material e outras despesas» — Importância correspondente à dedução de 10 por cento estabelecida pelo artigo 6.º do decreto n.º 29:320, de 30 de Dezembro de 1938 | 1:232.364$00
+Artigo 272.º — «Verbas necessárias ao aumento do seu capital, quer em instalações, etc.» — Importância correspondente à dedução de 10 por cento estabelecida pelo artigo 6.º do decreto n.º 29:320, de 30 de Dezembro de 1938 | 279.234$00
+Artigo 273.º — «Transporte de cais a cais de todas as máquinas, etc.» — Importância correspondente à dedução de 10 por cento estabelecida pelo artigo 6.º do decreto n.º 29:320, de 30 de Dezembro de 1938 | 25.000$00
+ | 2:200.000$00
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Novembro de 1939. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
