@@ -5,7 +5,9 @@
 # Portugal–UE, validação e relatórios.
 #
 # Uso: scripts/atualizacao_diaria.sh [DE] [ATÉ]
-#   DE/ATÉ em AAAA-MM-DD; por omissão, o dia anterior em Lisboa.
+#   DE/ATÉ em AAAA-MM-DD. Por omissão, do dia a seguir ao último recolhido
+#   (reports/atualizacao_ultimo_dia.txt) até ontem em Lisboa: uma execução atrasada ou perdida
+#   é apanhada pela seguinte (scripts/atualizacao_intervalo.py).
 #
 # Códigos de saída:
 #   0  tudo correu bem
@@ -19,12 +21,20 @@
 #     TC_ACCESS_GRACE dias seguidos (fica um aviso na execução). Ver o PENDENTE.md.
 set -uo pipefail
 
-yesterday() {
-  TZ=Europe/Lisbon date -d yesterday +%F 2>/dev/null || TZ=Europe/Lisbon date -v-1d +%F
-}
+PYTHON="${PYTHON:-python3}"
+HERE="$(cd "$(dirname "$0")" && pwd)"
+ULTIMO_DIA=reports/atualizacao_ultimo_dia.txt
 
-FROM="${1:-$(yesterday)}"
-TO="${2:-$FROM}"
+if [[ -n "${1:-}" ]]; then
+  FROM="$1"
+  TO="${2:-$FROM}"
+  CORTADO=0
+else
+  read -r FROM TO CORTADO < <("$PYTHON" "$HERE/atualizacao_intervalo.py" intervalo "$ULTIMO_DIA")
+  if [[ "${CORTADO:-0}" == "1" ]]; then
+    echo "::warning::Faltam mais dias do que os que uma execução recolhe: recolhe-se de $FROM a $TO. Os dias depois de $(cat "$ULTIMO_DIA") e antes de $FROM recolhem-se à mão (workflow_dispatch com as datas); até lá, o último dia recolhido não avança."
+  fi
+fi
 for value in "$FROM" "$TO"; do
   if [[ ! "$value" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
     echo "Data inválida: $value (esperado AAAA-MM-DD)" >&2
@@ -53,16 +63,19 @@ run() {
     echo "::error::Falhou (código $code): $*"
     status=1
   fi
+  return $code
 }
 
 echo "Atualização de $FROM a $TO"
-run leis-portugal collect dre --from "$FROM" --to "$TO"
+# O último dia recolhido só avança se a recolha por datas (DRE e EUR-Lex) correr sem falhas.
+por_datas_ok=1
+run leis-portugal collect dre --from "$FROM" --to "$TO" || por_datas_ok=0
 # 2.ª Série: os cinco tipos mais prováveis de ter regras gerais (regulamentos,
 # deliberações, ACT, editais e declarações; ~17 por dia útil em 2026) chegam pelos
 # sitemaps do DRE, não pela lista diária da 1.ª Série. --limit trava a recolha se
 # houver um atraso grande acumulado.
 run leis-portugal collect dre --missing --types regulamento,deliberacao,acordo-coletivo-trabalho,edital,declaracao --limit 300
-run leis-portugal collect eurlex --from "$FROM" --to "$TO" --workers 4
+run leis-portugal collect eurlex --from "$FROM" --to "$TO" --workers 4 || por_datas_ok=0
 # O TC e a CNPD não se pesquisam por data de publicação: relê-se a listagem dos
 # anos e recolhe-se só o que ainda não está no acervo.
 FROM_YEAR=$(( 10#${FROM:0:4} - 1 ))
@@ -84,6 +97,12 @@ if ! leis-portugal validate; then
 fi
 echo "::endgroup::"
 output valid true
+
+if [[ $por_datas_ok -eq 1 ]]; then
+  "$PYTHON" "$HERE/atualizacao_intervalo.py" registar "$ULTIMO_DIA" "$FROM" "$TO"
+else
+  echo "::warning::A recolha por datas falhou: o último dia recolhido fica em $(cat "$ULTIMO_DIA" 2>/dev/null || echo '(sem registo)'), e a próxima execução tenta de novo."
+fi
 
 run leis-portugal reports
 exit $status
