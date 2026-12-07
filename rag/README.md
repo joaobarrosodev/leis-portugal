@@ -1340,7 +1340,35 @@ Os 18 artigos com perguntas a menos são os 18 revogados a que o commit `18ce555
 - As 221 não têm artigos com perguntas. Mostram que nada piorou nelas, mas não mostram o efeito das perguntas nem o das revogações novas.
 - O tempo não se mediu: as 221 levaram cerca de 13 horas, com a máquina ocupada noutros trabalhos.
 
-## O acervo em páginas estáticas, com o assistente de quem pergunta (07/12/2026)
+## Índice de 07/12/2026: com o OCR do DRE
+
+Construído a 7/12 no checkout principal, sobre `0e36e3819dd`: os textos do OCR do DRE (6.642 diplomas de 1910 a 1959) e o `structure` que se lhe seguiu (288 registos, 27 dos 65 que o DRE dava em vigor passam a revogados). Export, construção e medições correram uma de cada vez, no Terminal, sem outras sessões; o registo está em `rag/indice/construir-0712.log` (fora do git). O ficheiro é `rag/indice/indice-0712.sqlite`.
+
+| | Publicado (27/11) | Novo (07/12) |
+|---|--:|--:|
+| Diplomas | 357.410 | 364.242 |
+| Pedaços | 2.682.254 | 2.726.384 |
+| Redações anteriores | 46.319 | 46.678 |
+| Artigos com perguntas | 14.453 | 14.435 |
+| Atos só pela referência | 90.156 | 90.253 |
+
+**Medição, sem LLM e com a configuração da 0.1.2** (`--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`):
+- **Nas 221 da UE e da 2.ª Série** (`indice0712-ue-s2` contra `app012-ue-s2`): iguais em tudo. 189 certas em 193 respondidas, as 25 «sem resposta» com «não sei», as 19 revogadas com o aviso e o diploma revogatório certos. Levaram 48 minutos.
+- **Nas 1.298** (`indice0712` contra `app012`): iguais em certas (784 em 986 respondidas), em «não sei» (312, 75 das 80 «sem resposta») e em todos os tipos, nas reais incluídas (177 em 226). A única diferença é uma pergunta composta em que o artigo certo saiu dos 10 primeiros (79 para 78). Levaram 3 h 51 min.
+
+**Ressalvas:**
+- Não se compararam pergunta a pergunta: os resultados guardam só os totais por tipo.
+- As perguntas quase não tocam nos diplomas de 1910 a 1959. A medição mostra que o OCR e a vigência nova não estragam nada, não mostra que ajudam.
+
+**Publicado no Hugging Face a 7/12** (decisão do João), como delta de `2026-11-27` para `2026-12-07` (53,5 MB), com `--com-so-referencia --com-perguntas`. Não se apagou nenhum ficheiro do alojamento. A versão descarregada como a aplicação faz (`python -m rag.dados descarregar`, 73 minutos: a completa de 16/11 e os sete deltas) dá o mesmo índice que o `dist/dados/publicado.sqlite`:
+- as mesmas contagens de diplomas, pedaços, relações, perguntas e atos só pela referência;
+- a mesma impressão (`rag.dados.impressoes`) nos 364.242 diplomas.
+
+Duas diferenças que não mudam respostas:
+- **Na tabela `meta`**, as contagens (`documentos`, `pedacos`, `com_historico` e outras) ficam as da completa de 16/11: aplicar um delta só atualiza `versao` e `construido`. A pesquisa só lê o `metodo_termos`, que é igual.
+- **Os ids dos pedaços** mudam ao aplicar o delta. Em 8 pesquisas BM25, as pontuações são iguais, mas em 2 muda a ordem dos pedaços empatados. Numa delas muda qual dos empatados entra no 50.º lugar.
+
+A `vigencia-revista.jsonl` e a `revogados-por-prova.jsonl` continuam sem ir para o HF (`PENDENTE.md`)., com o assistente de quem pergunta (07/12/2026)
 
 Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`): o assistente da pessoa abre páginas estáticas ligadas entre si e segue as ligações até ao artigo, e o projeto não recebe as perguntas. Mediu-se com as mesmas 120 perguntas, as mesmas regras e o mesmo critério estrito da variante b da lexifina (`avaliacao/estatico/`, resultado em `rag/resultados/estatico-2026-12-07.json`). Agentes Claude Opus 5.5 (`claude-opus-5-5`), com o esforço alto, fizeram de assistente: só podiam abrir a entrada e as ligações que viam, no máximo 8 páginas por pergunta.
 

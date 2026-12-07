@@ -29,16 +29,14 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
 Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/2026». O índice novo é o `rag/indice/indice-0212.sqlite` no checkout principal. Leva os 14 consolidados recolhidos de novo, a atualização até 30/11 e o leitor das revogações. As iniciativas da AR ficam fora.
 
 - **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
-- **Nas 1.298:** não se mediu. A corrida de 7/12 foi parada às 12:00, sem resultado. O índice de 1/12 vai ser substituído por outro que leva os textos do OCR do DRE (6.642 diplomas de 1910 a 1959), e esse é que tem de ser medido.
-- **Próximo passo (o João pede a outra sessão quando o OCR estiver no main):**
-  - o `structure` depois do OCR já correu a 7/12 (`0e36e3819dd`, 288 registos, os 27 revogados incluídos);
-  - export e reconstrução, uma de cada vez e no Terminal, com outro nome de saída (por exemplo `rag/indice/indice-0712.sqlite`);
-  - depois, medir as 221 e as 1.298 com a configuração da 0.1.2 (`--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`), contra `app012-ue-s2` e `app012`.
+- **Nas 1.298:** não se mediu; ficou substituído pelo índice de 7/12, abaixo.
 
-  As 221 levaram cerca de 13 horas nesta máquina, com outras sessões a correr: convém medir sem mais nada a correr.
-- **Por decidir (João), depois disso:**
-  - se passa a ser o índice de uso;
-  - se vai para o Hugging Face. Não foi pedido, e a regra é não publicar enquanto a auditoria não fechar.
+## Índice de 7/12, com o OCR do DRE: publicado no HF
+
+O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `structure` de `0e36e3819dd`. Números no `rag/README.md`, secção «Índice de 07/12/2026».
+- **Medido com a configuração da 0.1.2:** igual à `app012` nas 221 e nas 1.298 (784 certas em 986 respondidas, 75 das 80 «sem resposta» com «não sei»). Só uma composta perde o artigo nos 10 primeiros.
+- **Publicado no Hugging Face a 7/12** como versão `2026-12-07` (delta de 53,5 MB), por decisão do João. A descarga como a aplicação faz dá o mesmo índice.
+- **Por decidir (João):** se passa também a ser o índice de uso local (`rag/indice/indice.sqlite`, ainda o de 27/11).
 - **Por medir, depois:** o aviso de vigência e, à parte, `RAG_VIGENCIA_PRIOR=1`; o texto alterado pelo bloco 3 da consolidação, antes e depois (`consolidacao/README.md`).
 
 ## Aplicação, HF e MCP: o que falta ligar
