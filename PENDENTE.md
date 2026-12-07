@@ -31,12 +31,12 @@ Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/
 - **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
 - **Nas 1.298:** não se mediu; ficou substituído pelo índice de 7/12, abaixo.
 
-## Índice de 7/12, com o OCR do DRE: publicado no HF
+## Índice de 7/12, com o OCR do DRE: publicado no HF e em uso
 
 O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `structure` de `0e36e3819dd`. Números no `rag/README.md`, secção «Índice de 07/12/2026».
 - **Medido com a configuração da 0.1.2:** igual à `app012` nas 221 e nas 1.298 (784 certas em 986 respondidas, 75 das 80 «sem resposta» com «não sei»). Só uma composta perde o artigo nos 10 primeiros.
 - **Publicado no Hugging Face a 7/12** como versão `2026-12-07` (delta de 53,5 MB), por decisão do João. A descarga como a aplicação faz dá o mesmo índice.
-- **Por decidir (João):** se passa também a ser o índice de uso local (`rag/indice/indice.sqlite`, ainda o de 27/11).
+- **É também o índice de uso local desde 7/12** (decisão do João): `rag/indice/indice.sqlite` é uma cópia do `indice-0712.sqlite`; o de 27/11 ficou em `rag/indice/indice-2711.sqlite`.
 - **Por medir, depois:** o aviso de vigência e, à parte, `RAG_VIGENCIA_PRIOR=1`; o texto alterado pelo bloco 3 da consolidação, antes e depois (`consolidacao/README.md`).
 
 ## Aplicação, HF e MCP: o que falta ligar
