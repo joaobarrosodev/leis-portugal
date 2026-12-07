@@ -1342,7 +1342,7 @@ Os 18 artigos com perguntas a menos são os 18 revogados a que o commit `18ce555
 
 ## O acervo em páginas estáticas, com o assistente de quem pergunta (07/12/2026)
 
-Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`): o assistente da pessoa abre páginas estáticas ligadas entre si e segue as ligações até ao artigo, e o projeto não recebe as perguntas. Mediu-se com as mesmas 120 perguntas, as mesmas regras e o mesmo critério estrito da variante b da lexifina (`avaliacao/estatico/`, resultado em `rag/resultados/estatico-2026-12-07.json`). Agentes Claude Opus fizeram de assistente: só podiam abrir a entrada e as ligações que viam, no máximo 8 páginas por pergunta.
+Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`): o assistente da pessoa abre páginas estáticas ligadas entre si e segue as ligações até ao artigo, e o projeto não recebe as perguntas. Mediu-se com as mesmas 120 perguntas, as mesmas regras e o mesmo critério estrito da variante b da lexifina (`avaliacao/estatico/`, resultado em `rag/resultados/estatico-2026-12-07.json`). Agentes Claude Opus 5.5 (`claude-opus-5-5`), com o esforço alto, fizeram de assistente: só podiam abrir a entrada e as ligações que viam, no máximo 8 páginas por pergunta.
 
 | Grupo | n | Páginas estáticas (7/12) | Nossa pesquisa, BM25 (1/12) | lexifina (1/12) |
 |---|--:|--:|--:|--:|
@@ -1360,6 +1360,7 @@ Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`
 Nas compostas, o «em 1.º» não se aplica (são vários artigos); conta-se se todos estão nos 10 primeiros. Os agentes abriram em média 3,2 páginas por pergunta. Os 201 endereços dados vieram todos de páginas abertas na sessão.
 
 **Ressalvas, que pesam:**
+- **O assistente é o mais forte que há: Opus 5.5 com o esforço alto.** Para saber o que dá a uma pessoa com um assistente mais fraco (Sonnet, Haiku, ou o esforço baixo), mede-se outra vez com as mesmas regras.
 - **O assistente sabe direito.** As perguntas foram escritas por sessões do Claude sobre o nosso acervo, e muitas citam o diploma. Um Opus sabe que diploma e que artigo procurar, e as páginas só lhe dão o texto. Com um assistente mais fraco, ou com perguntas reais sem o diploma, o número pode ser bem mais baixo. As perguntas reais não se usaram, porque não vão para lado nenhum.
 - **Os três lados não correram ao mesmo tempo:** a nossa pesquisa e a lexifina a 1/12, as páginas a 7/12, sobre o índice em uso.
 - n = 105 com fonte, uma corrida. A diferença de 88 para 87 não quer dizer nada: as páginas e a nossa pesquisa empatam nestas perguntas.

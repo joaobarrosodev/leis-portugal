@@ -32,7 +32,7 @@ Em qualquer alojamento, quem regista os acessos é o alojamento, como em qualque
 
 ## Medir
 
-`avaliacao/estatico/`: as mesmas 120 perguntas e as mesmas regras da variante b da medição da lexifina, com agentes Claude Opus a fazer de assistente. Só podem abrir a entrada e as ligações que viram (`abrir.py`), no máximo 8 páginas por pergunta.
+`avaliacao/estatico/`: as mesmas 120 perguntas e as mesmas regras da variante b da medição da lexifina, com agentes Claude Opus 5.5 (`claude-opus-5-5`), com o esforço alto, a fazer de assistente. Só podem abrir a entrada e as ligações que viram (`abrir.py`), no máximo 8 páginas por pergunta.
 
 ```bash
 python3 rag/navegador/estatico/construir.py --indice rag/indice/indice.sqlite --catalogo exports/catalogo.jsonl.gz

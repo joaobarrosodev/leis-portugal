@@ -103,7 +103,7 @@ O estudo e a recomendação estão em [`reports/usar-sem-instalar.md`](reports/u
 ## Usar sem instalar sem receber perguntas: páginas estáticas (7/12)
 
 O João não quer tratar dados de clientes, e um servidor MCP ou uma API recebem a consulta. Protótipo sem servidor em `rag/navegador/estatico/`: o assistente da pessoa lê páginas estáticas ligadas entre si.
-- **Medido** (n = 105 com fonte, agentes Opus, as 120 da comparação com a lexifina): o artigo da fonte em 1.º em 88, contra 87 da nossa pesquisa e 24 da lexifina, a 1/12. As ressalvas estão no `rag/README.md`: o Opus sabe que diploma procurar, e as perguntas foram escritas sobre o nosso acervo.
+- **Medido** (n = 105 com fonte, agentes Opus 5.5 com o esforço alto, as 120 da comparação com a lexifina): o artigo da fonte em 1.º em 88, contra 87 da nossa pesquisa e 24 da lexifina, a 1/12. As ressalvas estão no `rag/README.md`: o Opus sabe que diploma procurar, e as perguntas foram escritas sobre o nosso acervo.
 - **Por decidir (João):**
   - onde alojar 4,0 GB em 413 mil ficheiros, que não cabem no GitHub Pages. Pede uma conta, e as condições leem-se antes;
   - se se corta o tamanho, por exemplo sem as redações anteriores ou só com os diplomas em vigor, medindo antes;
