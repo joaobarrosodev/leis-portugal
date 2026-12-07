@@ -98,11 +98,13 @@ O estudo e a recomendação estão em [`reports/usar-sem-instalar.md`](reports/u
 
 **Decisões do João, para ligar:**
 - **Pesquisa de diplomas no site:** não custa nada e não recebe perguntas. Pô-la no site, e com que variante? A do sumário ainda ordena por data e não por relevância.
-- **Servidor MCP remoto e API:** o servidor recebe as consultas de pesquisa (não as guarda), o que muda o princípio 6 do `COMO-DECIDIMOS.md`. Há duas escolhas:
+- **Servidor MCP remoto e API:** decidido a 7/12 que pode haver um, em `leis-portugal.joaobarroso.dev`, sem guardar as consultas (princípio 6 do `COMO-DECIDIMOS.md`). Falta escolher o alojamento e se leva o reranker:
   - **sem o reranker:** ~6 € + IVA ou 9 USD por mês, mas a pesquisa é pior (nas reais, 59 % contra 78 % nos 5 primeiros);
   - **com o reranker:** uma máquina de ~8 vCPU, ~31 USD por mês.
 
   Em ambos os casos, um preço fixo, onde o abuso dá «ocupado» e não fatura. Os passos estão na secção 6 da proposta.
+
+  Antes de ligar: o `mcp/servidor_http.py` regista só o método, o caminho sem a consulta, o estado e o tempo, mas nos pedidos mal formados o `log_error` do `BaseHTTPRequestHandler` ainda escreve o IP e a linha do pedido. Tirar isso, com teste.
 
 ## Usar sem instalar sem receber perguntas: páginas estáticas (7/12)
 

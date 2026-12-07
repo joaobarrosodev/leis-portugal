@@ -23,7 +23,8 @@ Este ficheiro diz como se tomam decisões no leis-portugal, para que o projeto p
    - O pormenor está no `COMUNICACAO.md`.
 6. **O produto trabalha com o LLM de quem o usa.** A aplicação e o servidor MCP correm no computador de cada pessoa, com o Claude, o ChatGPT ou o Gemini que ela já tem.
    - O projeto não tem um serviço a responder a casos.
-   - O projeto não recebe nem guarda as perguntas das pessoas.
+   - **Pode haver um servidor MCP remoto** (decisão do João, 7/12), para quem liga o seu assistente por um endereço. Recebe as consultas de pesquisa que o assistente lhe manda, só para responder. A conversa fica no assistente de cada pessoa.
+   - O projeto não guarda as perguntas das pessoas. O servidor remoto e o que estiver à frente dele não registam as consultas nem os endereços IP: no máximo, o método, o caminho, o estado e o tempo de cada pedido.
 7. **O técnico e os dados antes da interface e do piloto.** Ao escolher o próximo trabalho, vem primeiro o que melhora o acervo e o sistema: cobertura, consolidação, leitura dos textos, pesquisa e medições.
 8. **Não se mostra o produto a advogados antes de estar bom.** Nem o produto nem os casos de teste vão a um advogado enquanto o sistema não responder bem a perguntas escritas de forma simples. Uma má primeira impressão não se recupera.
 
