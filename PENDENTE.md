@@ -449,6 +449,12 @@ São 10.514 diplomas em vigor, de 1910 a 1959, que o DRE só tem em PDF digitali
   Os 71 valores da 1.ª verificação estão no texto dos dois modelos. Gastou cerca de 1,49 milhões de tokens, contra 1,75 milhões do Opus; o preço por token é menor, mas não está medido aqui. Veredictos em `avaliacao/ocr-dre/amostra-2026-12-01-visao-sonnet.jsonl`.
 - **Decisão do João (1/12): o Sonnet não compensa.** Gasta só menos 15 % de tokens e erra muito mais, e falha da forma mais perigosa para um advogado: acrescenta texto que não está no diploma. A correção por visão faz-se com o Opus.
 - **Decidido (João, 1/12): corre nos 10,5 mil com o Opus.** Primeiro o PDF, o OCR e o corte em local (`.cache/ocr-dre/`), depois a correção por visão em lotes de 8, e por fim os textos nos registos, no checkout principal, com o aviso de OCR. O estado da corrida fica aqui.
+- **Estado a 7/12 (parado até ao fim da semana, decisão do João):**
+  - preparo feito: 10.471 dos 10.473 com PDF e OCR; 9.585 com rascunho e 886 sem (o OCR não encontrou o título; 4.330 páginas);
+  - corrigidos pelo Opus: 6.670 (11.996 páginas), em `.cache/ocr-dre/corrida/corrigido/` do worktree; faltam 2.915 com rascunho (7.481 páginas), ou seja, **292 lotes de 10**, e mais 89 lotes se se fizerem os 886 sem rascunho (não medido: transcrição de raiz);
+  - consumo medido: 132 milhões de tokens nos 6.515 dos dois primeiros workflows (≈ 20 mil por diploma, ≈ 11 mil por página). O limite semanal bateu duas vezes (1–2/12). Um lote de medição a 7/12 passou o uso semanal de 2 % para 8 %, mas calhou-lhe 254 páginas (dois códigos de 100+ páginas, divididos por 22 subagentes) e a outra sessão estava a trabalhar ao mesmo tempo, por isso não serve como medida. Repetir com um lote normal e sem outra sessão a correr;
+  - para retomar: libertar os lotes com saídas em falta, relançar o workflow (8 faixas, `scripts/ocr/lotes.py --reclamar`) e, no fim, `scripts/ocr/aplicar.py` (já ensaiado: os 6.653 de então passavam todos) no checkout principal, combinado com a sessão coordenadora, depois de uma verificação cega de uma amostra do resultado;
+  - nada escrito no `data/`.
 
 ## Medir a pesquisa da lexifina: feito em local, sem aceitar os termos (1/12)
 
