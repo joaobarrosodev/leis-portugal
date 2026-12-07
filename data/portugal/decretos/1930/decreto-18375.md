@@ -26,7 +26,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1930/05/11800/09270928.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 19.º do Decreto-Lei n.º 40701.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:232121:por'
+    detail: 19.º Fica revogado o Decreto n.º 18 375, de 17 de Maio de 1930.
 notes: []
 language: por
 version:

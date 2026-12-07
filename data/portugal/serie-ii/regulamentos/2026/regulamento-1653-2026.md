@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 358 - 364
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/236000000/0035800364.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-12'
+entry_into_force:
+  date: '2026-12-12'
+  rule: no quinto dia após a sua publicação no Diário da República, salvo se o ato de publicação fixar data posterior
+  method: clausula
+  article: art-31
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

@@ -22,7 +22,18 @@ publication:
   supplement: null
   pages: 356 - 359
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/235000000/0035600359.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-05'
+entry_into_force:
+  date: '2026-12-05'
+  rule: no dia seguinte ao da sua publicação na 2.ª série do Diário da República, após aprovação em Assembleia de Freguesia
+    e decurso do período legal de consulta pública de 30 dias úteis
+  method: clausula
+  article: art-12
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

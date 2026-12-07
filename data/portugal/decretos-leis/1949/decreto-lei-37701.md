@@ -24,7 +24,18 @@ publication:
   supplement: null
   pages: 977 - 978
   pdf_url: https://files.diariodarepublica.pt/1s/1949/12/27800/09770978.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1950-01-01'
+entry_into_force:
+  date: '1950-01-01'
+  rule: no dia 1 de Janeiro de 1950, ficando por ele revogados e substituídos os artigos 2.º, 4.º, 5.º e 6.º do Decreto n.º
+    10:112, de 24 de Setembro de 1924
+  method: clausula
+  article: art-4
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

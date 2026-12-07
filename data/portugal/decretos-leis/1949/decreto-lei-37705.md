@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 980 - 980
   pdf_url: https://files.diariodarepublica.pt/1s/1949/12/27800/09800980.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1950-01-01'
+entry_into_force:
+  date: '1950-01-01'
+  rule: no dia 1 de Janeiro de 1950 e revoga o Decreto-Lei n.º 37:264, de 30 de Dezembro de 1948
+  method: clausula
+  article: art-4
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

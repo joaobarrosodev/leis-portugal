@@ -23,6 +23,16 @@ publication:
   pages: 877 - 877
   pdf_url: https://files.diariodarepublica.pt/1s/1957/09/20600/08770877.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: a partir do ano lectivo de 1957-1958, aplicando-se aos alunos actuais das Escolas do Exército e Naval sòmente o disposto
+    no artigo 1.º
+  method: clausula
+  article: art-3
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

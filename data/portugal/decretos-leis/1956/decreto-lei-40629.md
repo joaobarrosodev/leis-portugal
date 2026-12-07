@@ -24,6 +24,16 @@ publication:
   pages: 649 - 659
   pdf_url: https://files.diariodarepublica.pt/1s/1956/06/11200/06490659.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: um mês depois de o Governo da Suíça a ter ratificado, bem como ao Protocolo adicional citado na alínea c) do artigo
+    7, desde que as acções pertencentes às administrações de caminho de ferro dos Govern
+  method: clausula
+  article: art-15-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

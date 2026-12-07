@@ -34,7 +34,17 @@ entry_into_force:
   end_date: null
   end_rule: null
 end_of_validity_date: null
-legal_status: in_force
+legal_status: not_in_force
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: O Decreto-Lei n.º 356/88 cria e regula o FEARC; o Decreto-Lei n.º 13/2000 (art. 12.º, n.º 1, do DL 356/88, na nova
+    redação) extingue-o em 31 de Dezembro de 2001, sem prorrogação. Camada 1, onda 2, segunda leitura da ronda 119.
+  evidence:
+  - status: not_in_force
+    provenance: 'prova manual: pt:dre:414405:por'
+    detail: 1 - O FEARC extinguir-se-á em 31 de Dezembro de 2001, sem qualquer outra possibilidade de prorrogação, e a sua
+      liquidação, a cargo da comissão directiva, deverá estar encerrada no prazo de seis meses.
 notes: []
 language: por
 version:
@@ -138,6 +148,12 @@ relationships:
     DR.IS-A [43]
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/13-2000-414405
   date: '2000-02-21'
+- type: repealed_by
+  target: pt:dre:414405:por
+  label: O Decreto-Lei n.º 356/88 cria e regula o FEARC; o Decreto-Lei n.º 13/2000 (art. 12.º, n.º 1, do DL 356/88, na nova
+    redação) extingue-o em 31 de Dezembro de 2001, sem prorrogação. Camada 1, onda 2, segunda leitura da ronda 119.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '2001-12-31'
 article_structure:
   article_count: 12
   section_count: 0

@@ -24,6 +24,15 @@ publication:
   pages: 1011 - 1020
   pdf_url: https://files.diariodarepublica.pt/1s/1956/06/12300/10111020.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: doze meses depois de as ratificações por dois membros terem sido registadas pelo director-geral
+  method: clausula
+  article: art-28-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

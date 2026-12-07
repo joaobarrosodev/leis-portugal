@@ -26,7 +26,17 @@ publication:
   supplement: null
   pages: 1021 - 1026
   pdf_url: https://files.diariodarepublica.pt/1s/1957/10/24400/10211026.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1958-01-01'
+entry_into_force:
+  date: '1958-01-01'
+  rule: no dia 1 de Janeiro de 1958
+  method: clausula
+  article: art-13
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

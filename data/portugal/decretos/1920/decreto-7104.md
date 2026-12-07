@@ -25,7 +25,17 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1920/11/22900/15611565.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 49.º, n.º 1, do Decreto-Lei n.º 227/83; a ressalva dos n.os 2 e 3 do art. 47.º remete para os
+    Decretos-Leis n.os 32078 e 32087, não para este decreto.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:451790:por'
+    detail: 'Sem prejuízo do disposto nos n.os 2 e 3 do artigo 47.º, são revogados os seguintes diplomas: Decreto n.º 7104,
+      de 12 de Novembro de 1920;'
 notes: []
 language: por
 version:

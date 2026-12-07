@@ -24,7 +24,17 @@ publication:
   supplement: null
   pages: 1315 - 1316
   pdf_url: https://files.diariodarepublica.pt/1s/1946/12/29500/13151316.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1947-01-01'
+entry_into_force:
+  date: '1947-01-01'
+  rule: em 1 de Janeiro de 1947 e em harmonia com ele se elaborarão as tabelas de despesa para vigorarem no respectivo ano
+  method: clausula
+  article: art-7
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

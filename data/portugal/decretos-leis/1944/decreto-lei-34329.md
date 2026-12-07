@@ -24,7 +24,18 @@ publication:
   supplement: null
   pages: 1315 - 1317
   pdf_url: https://files.diariodarepublica.pt/1s/1944/12/28500/13151317.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1945-01-01'
+entry_into_force:
+  date: '1945-01-01'
+  rule: em 1 de Janeiro de 1945 e revoga os decretos-leis n.ºs 26:370, de 24 de Fevereiro de 1936, 26:418, de 13 de Março
+    de 1936, 27:975, de 19 de Agosto de 1937, 30:209, de 22 de Dezembro de 1939, 30:794, d
+  method: clausula
+  article: art-29
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 1212 - 1217
   pdf_url: https://files.diariodarepublica.pt/1s/1945/12/28800/12121217.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1946-01-01'
+entry_into_force:
+  date: '1946-01-01'
+  rule: no dia 1 de Janeiro de 1946
+  method: clausula
+  article: art-49
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

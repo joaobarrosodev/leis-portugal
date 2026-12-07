@@ -25,7 +25,13 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/2s/2024/07/130000000/0010900109.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: unknown
+legal_status: repealed
+legal_status_basis:
+  source: norma_revogatoria
+  evidence:
+  - status: repealed
+    provenance: 'norma revogatória: pt:dre:1201986757:por#n-6'
+    detail: a) A [Deliberação n.º 873/2024], de 8 de julho
 notes: []
 language: por
 version:

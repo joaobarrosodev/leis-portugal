@@ -25,6 +25,15 @@ publication:
   pages: 422 - 422
   pdf_url: https://files.diariodarepublica.pt/1s/1951/06/12100/04220422.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: simultâneamente com a Lei de revisão constitucional n.º 2:048, de 11 de Junho de 1951
+  method: clausula
+  article: art-5
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

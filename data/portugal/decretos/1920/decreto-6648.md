@@ -24,7 +24,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1920/05/11000/07370738.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 3.º do Decreto n.º 81/82.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:395297:por'
+    detail: 3.º É revogado o Decreto n.º 6648, de 28 de Maio de 1920.
 notes: []
 language: por
 version:

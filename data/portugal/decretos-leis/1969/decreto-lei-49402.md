@@ -26,7 +26,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1969/11/27501/16671668.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: not_in_force
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: O Decreto-Lei n.º 49402 regula o subsídio mensal e as senhas de presença dos membros da Assembleia Nacional e da
+    Câmara Corporativa; a Lei n.º 2/74, art. 1.º, extinguiu os dois órgãos. Camada 1, onda 2, segunda leitura da ronda 120.
+  evidence:
+  - status: not_in_force
+    provenance: 'prova manual: pt:dre:623394:por'
+    detail: São extintas a Assembleia Nacional e a Câmara Corporativa.
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
 language: por
@@ -127,6 +136,12 @@ relationships:
   target: pt:dre:649563:por
   label: null
   source: null
+- type: repealed_by
+  target: pt:dre:623394:por
+  label: O Decreto-Lei n.º 49402 regula o subsídio mensal e as senhas de presença dos membros da Assembleia Nacional e da
+    Câmara Corporativa; a Lei n.º 2/74, art. 1.º, extinguiu os dois órgãos. Camada 1, onda 2, segunda leitura da ronda 120.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '1974-05-14'
 article_structure:
   article_count: 0
   section_count: 0

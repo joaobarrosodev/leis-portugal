@@ -23,7 +23,18 @@ publication:
   supplement: null
   pages: 882 - 882
   pdf_url: https://files.diariodarepublica.pt/1s/1957/09/20700/08820882.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1957-10-01'
+entry_into_force:
+  date: '1957-10-01'
+  rule: no dia 1 de Outubro de 1957, ficando autorizada a alteração do orçamento da concessão no caso de se verificar que
+    o quantitativo global inscrito para o serviço da inspecção é insuficiente para ocorrer
+  method: clausula
+  article: art-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

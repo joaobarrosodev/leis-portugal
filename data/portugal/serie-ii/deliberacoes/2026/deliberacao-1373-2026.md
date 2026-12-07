@@ -24,7 +24,14 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/234000000/0018300184.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: unknown
+legal_status: not_in_force
+legal_status_basis:
+  source: clausula_vigencia
+  evidence:
+  - status: not_in_force
+    provenance: 'cláusula de vigência: texto'
+    detail: até 30 de setembro de 2026, cessando antecipadamente, relativamente aos serviços abrangidos, caso as decisões,
+      referidas no número anterior, sejam proferidas antes daquela data
 notes: []
 language: por
 version:

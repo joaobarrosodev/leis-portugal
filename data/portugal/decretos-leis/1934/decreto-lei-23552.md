@@ -24,7 +24,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1934/02/03000/01900191.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 7.º do Decreto-Lei n.º 26985.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:364745:por'
+    detail: 7.º São revogadas as leis n.os 89 e 1:657, respectivamente de 13 de Agosto de 1913 e 3 de Setembro de 1924, a
+      portaria n.º 528-A, de 27 de Novembro de 1915, e o decreto-lei n.º 23:552, de 6 de Fevereiro de 1934.
 notes: []
 language: por
 version:

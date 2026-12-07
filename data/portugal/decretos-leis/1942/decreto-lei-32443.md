@@ -22,7 +22,18 @@ publication:
   supplement: null
   pages: 1437 - 1440
   pdf_url: https://files.diariodarepublica.pt/1s/1942/11/27201/14371440.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1943-01-01'
+entry_into_force:
+  date: '1943-01-01'
+  rule: no dia 1 de Janeiro de 1943 e revoga os decretos-leis n.ºs 23:053, de 23 de Setembro de 1933, 26:387, de 3 de Março
+    de 1936, 26:454, de 26 de Março de 1936, 26:649, de 3 de Junho de 1936, 26:883, de 1
+  method: clausula
+  article: art-45
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

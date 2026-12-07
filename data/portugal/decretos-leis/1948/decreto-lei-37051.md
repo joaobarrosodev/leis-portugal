@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 961 - 964
   pdf_url: https://files.diariodarepublica.pt/1s/1948/09/21100/09610964.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1948-10-01'
+entry_into_force:
+  date: '1948-10-01'
+  rule: no dia 1 de Outubro de 1948
+  method: clausula
+  article: art-15
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

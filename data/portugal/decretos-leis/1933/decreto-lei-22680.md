@@ -24,7 +24,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1933/06/13100/09900992.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 46.º do Decreto-Lei n.º 29214; o DRE dá a revogação a partir de 01.01.1939.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:350169:por'
+    detail: 46.º São revogados os decretos n.ºs 18:177, 22:680 e 26:157, respectivamente de 8 de Abril de 1930, 14 de Junho
+      de 1933 e 26 de Dezembro de 1935.
 notes: []
 language: por
 version:
@@ -78,6 +87,11 @@ relationships:
   label: "Revogado, a partir de 01.01.1939, pelo DEC LEI.29214.06.12.1938.MF, DG.IS [282] de 06.12.1938\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/29214-1938-350169
   date: '1938-12-06'
+- type: repealed_by
+  target: pt:dre:350169:por
+  label: Revogado pelo art. 46.º do Decreto-Lei n.º 29214; o DRE dá a revogação a partir de 01.01.1939.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '1939-01-01'
 article_structure:
   article_count: 0
   section_count: 0

@@ -24,7 +24,17 @@ publication:
   supplement: null
   pages: 1352 - 1355
   pdf_url: https://files.diariodarepublica.pt/1s/1958/12/26400/13521355.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1959-01-01'
+entry_into_force:
+  date: '1959-01-01'
+  rule: 'no dia 1 de Janeiro de 1959 e revoga a seguinte legislação:'
+  method: clausula
+  article: art-46
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -34,7 +34,17 @@ entry_into_force:
   end_date: null
   end_rule: null
 end_of_validity_date: null
-legal_status: in_force
+legal_status: not_in_force
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: O Decreto-Lei n.º 355/90 cria a Escola Superior de Tecnologia e Gestão de Castelo Branco; o Decreto-Lei n.º 153/97,
+    art. 6.º, extingue-a. Camada 1, onda 2, segunda leitura da ronda 121.
+  evidence:
+  - status: not_in_force
+    provenance: 'prova manual: pt:dre:164634:por'
+    detail: É extinta a Escola Superior de Tecnologia e Gestão de Castelo Branco, criada pelo Decreto-Lei n.º 355/90, de 10
+      de Novembro, alterado pelo Decreto-Lei n.º 304/94, de 19 de Dezembro.
 notes: []
 language: por
 version:
@@ -109,6 +119,11 @@ relationships:
     ]\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/153-1997-164634
   date: '1997-06-20'
+- type: repealed_by
+  target: pt:dre:164634:por
+  label: O Decreto-Lei n.º 355/90 cria a Escola Superior de Tecnologia e Gestão de Castelo Branco; o Decreto-Lei n.º 153/97,
+    art. 6.º, extingue-a. Camada 1, onda 2, segunda leitura da ronda 121.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:571177:por
   label: "Revogados os nºs 2 e 3 do art. 5º, pelo DEC LEI.304/94.1994.12.19.ME, DR.IS-A [291]\0\0"

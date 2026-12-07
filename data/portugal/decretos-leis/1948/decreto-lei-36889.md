@@ -23,6 +23,15 @@ publication:
   pages: 471 - 473
   pdf_url: https://files.diariodarepublica.pt/1s/1948/05/12400/04710473.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: em 1 de Junho próximo
+  method: clausula
+  article: art-32
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -1,56 +1,56 @@
 {
- "gerado_em": "2026-11-23",
+ "gerado_em": "2026-12-07",
  "artigos": {
-  "registos": 405894,
-  "com_texto": 303334,
+  "registos": 406121,
+  "com_texto": 310201,
   "por_unidade": {
-   "artigos": 89545,
-   "nenhum": 137522,
-   "numeros": 74381,
-   "so_anexos": 1886
+   "artigos": 96288,
+   "nenhum": 137588,
+   "numeros": 74436,
+   "so_anexos": 1889
   },
-  "com_artigos": 89545,
-  "com_artigos_ou_numeros": 163926,
-  "em_vigor_com_texto": 135226,
-  "em_vigor_com_artigos": 39228,
-  "em_vigor_com_artigos_ou_numeros": 79068,
-  "artigos_identificados": 1742001,
-  "numeros_identificados": 400692,
-  "com_anexos": 10478,
-  "com_numeracao_repetida": 1531,
+  "com_artigos": 96288,
+  "com_artigos_ou_numeros": 170724,
+  "em_vigor_com_texto": 141904,
+  "em_vigor_com_artigos": 45884,
+  "em_vigor_com_artigos_ou_numeros": 85731,
+  "artigos_identificados": 1786104,
+  "numeros_identificados": 400997,
+  "com_anexos": 10577,
+  "com_numeracao_repetida": 1592,
   "ids_duplicados": 0,
-  "so_texto_corrido": 99309,
-  "com_titulos": 66503,
-  "artigos_antes": 63591
+  "so_texto_corrido": 105967,
+  "com_titulos": 66646,
+  "artigos_antes": 63731
  },
  "entrada_em_vigor": {
-  "com_texto": 303334,
+  "com_texto": 310201,
   "por_metodo": {
-   "clausula_com_data": 41351,
-   "clausula_so_regra": 10605,
-   "sem_clausula": 198952,
-   "supletiva": 52426
+   "clausula_com_data": 41519,
+   "clausula_so_regra": 10665,
+   "sem_clausula": 205574,
+   "supletiva": 52443
   },
-  "calculadas_do_texto": 41351,
-  "so_regra": 10605,
-  "supletivas": 52426,
-  "sem_clausula": 198952,
-  "com_data_de_efeitos": 13676,
-  "com_regra_de_efeitos_sem_data": 5857,
-  "com_fim_de_vigencia": 271,
-  "com_clausulas_parciais": 25526,
+  "calculadas_do_texto": 41519,
+  "so_regra": 10665,
+  "supletivas": 52443,
+  "sem_clausula": 205574,
+  "com_data_de_efeitos": 13730,
+  "com_regra_de_efeitos_sem_data": 5876,
+  "com_fim_de_vigencia": 273,
+  "com_clausulas_parciais": 25765,
   "regras_mais_frequentes_sem_data": [
    [
     "no dia útil seguinte ao da sua publicação no diário da república",
-    173
+    174
    ],
    [
     "no dia útil seguinte ao da sua publicação",
-    169
+    170
    ],
    [
     "no primeiro dia útil seguinte ao da sua publicação no diário da república",
-    160
+    161
    ],
    [
     "no dia seguinte ao da sua assinatura",
@@ -69,11 +69,11 @@
     108
    ],
    [
-    "no N.º dia útil seguinte ao da sua publicação",
-    95
+    "no primeiro dia útil após a sua publicação no diário da república",
+    96
    ],
    [
-    "no primeiro dia útil após a sua publicação no diário da república",
+    "no N.º dia útil seguinte ao da sua publicação",
     95
    ],
    [
@@ -103,57 +103,57 @@
   ],
   "por_jurisdicao_e_serie": {
    "portugal / série I": {
-    "clausula_com_data": 23234,
-    "clausula_so_regra": 3323,
-    "sem_clausula": 80455,
-    "supletiva": 52426
+    "clausula_com_data": 23372,
+    "clausula_so_regra": 3359,
+    "sem_clausula": 86978,
+    "supletiva": 52443
    },
    "portugal / série II": {
-    "clausula_com_data": 13281,
-    "clausula_so_regra": 6936,
-    "sem_clausula": 111953
+    "clausula_com_data": 13306,
+    "clausula_so_regra": 6960,
+    "sem_clausula": 112044
    },
    "regional / série ?": {
     "sem_clausula": 5
    },
    "regional / série I": {
-    "clausula_com_data": 4756,
+    "clausula_com_data": 4757,
     "clausula_so_regra": 334,
-    "sem_clausula": 6112
+    "sem_clausula": 6117
    },
    "regional / série II": {
-    "clausula_com_data": 80,
+    "clausula_com_data": 84,
     "clausula_so_regra": 12,
-    "sem_clausula": 427
+    "sem_clausula": 430
    }
   }
  },
  "vigencia": {
-  "desconhecidos": 204869,
+  "desconhecidos": 205058,
   "por_categoria": {
-   "caducado": 26,
+   "caducado": 27,
    "conflito": 7,
-   "historico_so_pdf": 61890,
-   "revogacao_parcial": 168,
+   "historico_so_pdf": 61891,
+   "revogacao_parcial": 169,
    "revogacao_por_confirmar": 51,
-   "revogado": 671,
-   "sem_prova": 142056
+   "revogado": 673,
+   "sem_prova": 142240
   },
   "estado_proposto": {
-   "not_in_force": 26,
-   "repealed": 671
+   "not_in_force": 27,
+   "repealed": 673
   },
-  "resolvidos": 697,
-  "revogacoes_lidas_no_texto": 17635,
-  "diplomas_revogados_no_texto": 15538,
+  "resolvidos": 700,
+  "revogacoes_lidas_no_texto": 17639,
+  "diplomas_revogados_no_texto": 15542,
   "precisao_nos_estados_conhecidos": {
    "texto": {
     "repealed": 295,
-    "not_in_force": 9606,
-    "em_vigor": 828,
-    "concordam": 9901,
-    "total": 10729,
-    "taxa": 0.9228
+    "not_in_force": 9604,
+    "em_vigor": 832,
+    "concordam": 9899,
+    "total": 10731,
+    "taxa": 0.9225
    },
    "relacao": {
     "repealed": 0,
@@ -167,10 +167,10 @@
   "inferidos_em_vigor": {
    "regra": "Diploma legislativo da 1.ª Série publicado de 2014 em diante, com texto, sem revogação conhecida (nenhuma relação «revogado por» no DRE e nenhuma norma revogatória lida no acervo), sem vigência limitada no sumário ou no texto e com a data de entrada em vigor, quando conhecida, já passada.",
    "fonte": "sem_revogacao_conhecida",
-   "diplomas": 1893,
+   "diplomas": 1897,
    "por_tipo": {
     "decreto-legislativo-regional": 321,
-    "decreto-lei": 913,
+    "decreto-lei": 917,
     "decreto-regulamentar": 49,
     "lei": 583,
     "lei-organica": 27
@@ -199,23 +199,23 @@
    "ligada": true
   },
   "texto_contra_dre": {
-   "diplomas": 736,
-   "provas": 743,
+   "diplomas": 740,
+   "provas": 747,
    "por_segmento": {
-    "a": 511,
+    "a": 514,
     "b": 34,
-    "c": 198
+    "c": 199
    },
    "por_segmento_e_tipo": {
     "a": {
      "declaracao": 1,
      "decreto": 69,
      "decreto-lei": 61,
-     "decreto-regulamentar": 16,
+     "decreto-regulamentar": 17,
      "despacho": 3,
      "despacho-normativo": 33,
      "lei": 2,
-     "portaria": 317,
+     "portaria": 319,
      "regulamento": 8,
      "resolucao-conselho-ministros": 1
     },
@@ -242,7 +242,7 @@
      "deliberacao": 1,
      "despacho-normativo": 16,
      "lei": 7,
-     "portaria": 98,
+     "portaria": 99,
      "regulamento": 1,
      "resolucao": 1,
      "resolucao-conselho-ministros": 1
@@ -332,155 +332,191 @@
     }
    }
   },
-  "provas_manuais": 259
+  "provas_manuais": 292
  },
  "validacao": {
-  "amostra": 177,
-  "consolidados_no_acervo": 8577,
+  "amostra": 167,
+  "consolidados_no_acervo": 8685,
   "atual": {
-   "diplomas": 177,
-   "mesmo_numero_de_artigos": 171,
-   "tudo_igual": 169,
-   "partes_iguais": 172,
-   "artigos_dre": 5825,
-   "artigos_parser": 5768,
-   "epigrafes_iguais": 5568
+   "diplomas": 167,
+   "mesmo_numero_de_artigos": 160,
+   "tudo_igual": 159,
+   "partes_iguais": 166,
+   "artigos_dre": 6473,
+   "artigos_parser": 6463,
+   "epigrafes_iguais": 6251
   },
   "original": {
-   "diplomas": 149,
-   "mesmo_numero_de_artigos": 148,
-   "tudo_igual": 146,
-   "partes_iguais": 145,
-   "artigos_dre": 4885,
-   "artigos_parser": 4887,
-   "epigrafes_iguais": 4735
+   "diplomas": 145,
+   "mesmo_numero_de_artigos": 142,
+   "tudo_igual": 142,
+   "partes_iguais": 142,
+   "artigos_dre": 5782,
+   "artigos_parser": 5776,
+   "epigrafes_iguais": 5647
   },
   "diferencas": [
    {
-    "path": "data/portugal/despachos-normativos/1984/despacho-normativo-131-84.md",
-    "artigos_parser": 0,
-    "artigos_dre": 21,
+    "path": "data/portugal/decretos-leis/2007/decreto-lei-8-2007.md",
+    "artigos_parser": 27,
+    "artigos_dre": 25,
     "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 0,
-    "epigrafes_iguais": 0,
-    "partes_iguais": false,
-    "primeira_diferenca": null
-   },
-   {
-    "path": "data/portugal/despachos-normativos/1984/despacho-normativo-150-84.md",
-    "artigos_parser": 0,
-    "artigos_dre": 2,
-    "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 0,
-    "epigrafes_iguais": 0,
-    "partes_iguais": false,
-    "primeira_diferenca": null
-   },
-   {
-    "path": "data/portugal/leis/2004/lei-55-b-2004.md",
-    "artigos_parser": 79,
-    "artigos_dre": 79,
-    "mesmo_numero_de_artigos": true,
-    "numeros_iguais": 79,
-    "epigrafes_iguais": 78,
+    "numeros_iguais": 1,
+    "epigrafes_iguais": 1,
     "partes_iguais": true,
     "primeira_diferenca": {
-     "posicao": 44,
+     "posicao": 1,
      "parser": [
       "",
-      "45.º",
-      ""
+      "2.º",
+      "Âmbito de aplicação"
      ],
      "dre": [
       "",
-      "45.º",
-      "Transposição da Directiva n.º 2003/123/CE, do Conselho, de 22 de Dezembro, que altera a Directiva n.º 90/435/CEE, de 23 de Julho, relativa ao regime fiscal comum aplicável às sociedades mãe e sociedades afiliadas de Estados membros diferentes"
+      "3.º",
+      "Modelos"
      ]
     }
    },
    {
-    "path": "data/portugal/portarias/1999/portaria-564-99.md",
-    "artigos_parser": 5,
-    "artigos_dre": 33,
+    "path": "data/portugal/decretos-leis/2015/decreto-lei-4-2015.md",
+    "artigos_parser": 213,
+    "artigos_dre": 212,
     "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 2,
-    "epigrafes_iguais": 2,
+    "numeros_iguais": 106,
+    "epigrafes_iguais": 106,
     "partes_iguais": true,
     "primeira_diferenca": {
-     "posicao": 2,
+     "posicao": 106,
      "parser": [
-      "Anexo — PROTOCOLO DO CENTRO DE REABILITAÇÃO PROFISSIONAL DE GAIA",
-      "XX",
-      "Plano de atividades, orçamento e relatórios de controlo orçamental"
+      "Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO",
+      "96.º",
+      "Objeto"
      ],
      "dre": [
-      "Anexo — PROTOCOLO DO CENTRO DE REABILITAÇÃO PROFISSIONAL DE GAIA",
+      "Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO",
+      "97.º",
+      "Petições"
+     ]
+    }
+   },
+   {
+    "path": "data/portugal/decretos-leis/2018/decreto-lei-33-2018.md",
+    "artigos_parser": 184,
+    "artigos_dre": 183,
+    "mesmo_numero_de_artigos": false,
+    "numeros_iguais": 168,
+    "epigrafes_iguais": 168,
+    "partes_iguais": true,
+    "primeira_diferenca": {
+     "posicao": 168,
+     "parser": [
+      "",
+      "169.º",
+      "Alteração à Portaria n.º 145/2014, de 16 de julho"
+     ],
+     "dre": [
+      "",
+      "170.º",
+      "Alteração à Portaria n.º 283/2014, de 31 de dezembro"
+     ]
+    }
+   },
+   {
+    "path": "data/portugal/decretos-leis/2021/decreto-lei-113-2021.md",
+    "artigos_parser": 35,
+    "artigos_dre": 34,
+    "mesmo_numero_de_artigos": false,
+    "numeros_iguais": 13,
+    "epigrafes_iguais": 13,
+    "partes_iguais": true,
+    "primeira_diferenca": {
+     "posicao": 13,
+     "parser": [
+      "",
+      "14.º",
+      "Organização"
+     ],
+     "dre": [
+      "",
+      "15.º",
+      "Serviços locais de saúde mental"
+     ]
+    }
+   },
+   {
+    "path": "data/portugal/decretos/1980/decreto-50-80.md",
+    "artigos_parser": 51,
+    "artigos_dre": 51,
+    "mesmo_numero_de_artigos": true,
+    "numeros_iguais": 26,
+    "epigrafes_iguais": 51,
+    "partes_iguais": true,
+    "primeira_diferenca": {
+     "posicao": 26,
+     "parser": [
+      "Convention on International Trade in Endangered Species of Wild Fauna and Flora",
       "I",
-      "Denominação"
-     ]
-    }
-   },
-   {
-    "path": "data/portugal/portarias/2003/portaria-953-2003.md",
-    "artigos_parser": 0,
-    "artigos_dre": 3,
-    "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 0,
-    "epigrafes_iguais": 0,
-    "partes_iguais": false,
-    "primeira_diferenca": null
-   },
-   {
-    "path": "data/portugal/portarias/2005/portaria-590-a-2005.md",
-    "artigos_parser": 0,
-    "artigos_dre": 5,
-    "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 0,
-    "epigrafes_iguais": 0,
-    "partes_iguais": false,
-    "primeira_diferenca": null
-   },
-   {
-    "path": "data/portugal/portarias/2008/portaria-1532-2008.md",
-    "artigos_parser": 359,
-    "artigos_dre": 357,
-    "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 166,
-    "epigrafes_iguais": 166,
-    "partes_iguais": true,
-    "primeira_diferenca": {
-     "posicao": 166,
-     "parser": [
-      "Anexo — Regulamento técnico de segurança contra incêndio em edifícios",
-      "162.º",
-      "Critérios de segurança"
+      "Definitions"
      ],
      "dre": [
-      "Anexo — Regulamento técnico de segurança contra incêndio em edifícios",
-      "163.º",
-      "Utilização de meios portáteis e móveis de extinção"
+      "Convention on International Trade in Endangered Species of Wild Fauna and Flora",
+      "Article I",
+      "Definitions"
      ]
     }
    },
    {
-    "path": "data/portugal/portarias/2025/portaria-219-2025-1.md",
-    "artigos_parser": 24,
-    "artigos_dre": 24,
-    "mesmo_numero_de_artigos": true,
-    "numeros_iguais": 24,
-    "epigrafes_iguais": 21,
+    "path": "data/portugal/leis/2021/lei-36-2021.md",
+    "artigos_parser": 56,
+    "artigos_dre": 54,
+    "mesmo_numero_de_artigos": false,
+    "numeros_iguais": 16,
+    "epigrafes_iguais": 16,
     "partes_iguais": true,
     "primeira_diferenca": {
      "posicao": 16,
      "parser": [
-      "Anexo — Republicação da Portaria n.º 243/2020, de 14 de outubro",
-      "9.º",
-      ""
+      "",
+      "17.º",
+      "Norma transitória"
      ],
      "dre": [
-      "Anexo — Republicação da Portaria n.º 243/2020, de 14 de outubro",
-      "9.º",
-      "Circulação para fora de uma área demarcada, e a partir das respetivas zonas infetadas para as zonas-tampão, de vegetais especificados que tenham sido cultivados em locais de produção autorizados situados nessa área demarcada"
+      "",
+      "18.º",
+      "Referências legais"
+     ]
+    }
+   },
+   {
+    "path": "data/portugal/portarias/2004/portaria-786-2004.md",
+    "artigos_parser": 0,
+    "artigos_dre": 10,
+    "mesmo_numero_de_artigos": false,
+    "numeros_iguais": 0,
+    "epigrafes_iguais": 0,
+    "partes_iguais": false,
+    "primeira_diferenca": null
+   },
+   {
+    "path": "data/portugal/resolucoes-conselho-ministros/1997/resolucao-conselho-ministros-13-97.md",
+    "artigos_parser": 1,
+    "artigos_dre": 8,
+    "mesmo_numero_de_artigos": false,
+    "numeros_iguais": 0,
+    "epigrafes_iguais": 0,
+    "partes_iguais": true,
+    "primeira_diferenca": {
+     "posicao": 0,
+     "parser": [
+      "",
+      "6.º",
+      "Natureza e cálculo dos incentivos a fundo perdido"
+     ],
+     "dre": [
+      "",
+      "1.º",
+      "Candidaturas"
      ]
     }
    }

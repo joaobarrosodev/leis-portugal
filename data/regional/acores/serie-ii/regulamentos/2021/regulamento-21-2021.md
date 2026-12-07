@@ -25,7 +25,17 @@ publication:
   supplement: null
   pages: 15144-15157
   pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2021/12/22/176404972.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2021-12-23'
+entry_into_force:
+  date: '2021-12-23'
+  rule: no dia seguinte ao da sua publicação no Jornal Oficial da Região Autónoma dos Açores
+  method: clausula
+  article: art-41
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

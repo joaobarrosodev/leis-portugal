@@ -35,7 +35,14 @@ entry_into_force:
   end_date: null
   end_rule: null
 end_of_validity_date: null
-legal_status: unknown
+legal_status: repealed
+legal_status_basis:
+  source: norma_revogatoria
+  evidence:
+  - status: repealed
+    provenance: 'norma revogatória: pt:dre:1201986757:por#n-6'
+    detail: b) A [Deliberação n.º 1040/2026], de 1 de setembro, publicada no Diário da República, 2.ª série, n.º 174, de 8
+      de setembro de 2026.
 notes: []
 language: por
 version:

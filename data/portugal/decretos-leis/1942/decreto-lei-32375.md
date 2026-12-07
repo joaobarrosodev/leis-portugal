@@ -29,7 +29,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1942/11/26000/13761376.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 1.º do Decreto-Lei n.º 35459.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:310202:por'
+    detail: Artigo 1.º É revogado o decreto-lei n.º 32:375, de 10 de Novembro de 1942.
 notes: []
 language: por
 version:

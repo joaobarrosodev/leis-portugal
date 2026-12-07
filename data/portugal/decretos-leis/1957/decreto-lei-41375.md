@@ -25,7 +25,17 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1957/11/26200/11261129.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 28.º do Decreto-Lei n.º 211/79 (a exceção dos arts. 10.º e 11.º é do Decreto-Lei n.º 48234, não
+    deste); volta a constar da lista do art. 57.º do Decreto-Lei n.º 155/92.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:380551:por'
+    detail: São revogados pelo presente diploma o Decreto-Lei n.º 41375, de 19 de Novembro de 1957, e o Decreto-Lei n.º 48234,
+      de 31 de Janeiro de 1968, com excepção dos seus artigos 10.º e 11.º
 notes: []
 language: por
 version:

@@ -24,7 +24,17 @@ publication:
   supplement: null
   pages: 1056 - 1056
   pdf_url: https://files.diariodarepublica.pt/1s/1949/12/27900/10561056.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1950-01-01'
+entry_into_force:
+  date: '1950-01-01'
+  rule: no dia 1 de Janeiro de 1950
+  method: clausula
+  article: art-3
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -23,6 +23,16 @@ publication:
   pages: 259 - 310
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/235000000/0025900310.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no primeiro dia útil seguinte à data do seu registo pela Autoridade para a Prevenção e o Combate à Violência no Desporto
+    (APCVD)
+  method: clausula
+  article: art-32
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

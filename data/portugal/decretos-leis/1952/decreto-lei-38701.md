@@ -23,7 +23,18 @@ publication:
   supplement: null
   pages: 463 - 467
   pdf_url: https://files.diariodarepublica.pt/1s/1952/03/07100/04630467.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1952-05-01'
+entry_into_force:
+  date: '1952-05-01'
+  rule: no dia 1 de Maio de 1952 no continente e no ultramar, mas as disposições dos artigos 3.º e 5.º serão já aplicadas
+    ao rateio a estabelecer para o ano cultural de 1952-1953
+  method: clausula
+  article: art-16
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

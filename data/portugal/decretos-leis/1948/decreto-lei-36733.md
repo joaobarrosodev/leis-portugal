@@ -25,7 +25,17 @@ publication:
   supplement: null
   pages: 79 - 80
   pdf_url: https://files.diariodarepublica.pt/1s/1948/01/01900/00790080.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1948-01-01'
+entry_into_force:
+  date: '1948-01-01'
+  rule: no dia 1 de Janeiro de 1948
+  method: clausula
+  article: art-4
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

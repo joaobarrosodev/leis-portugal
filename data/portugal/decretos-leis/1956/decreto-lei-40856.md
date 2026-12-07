@@ -23,6 +23,15 @@ publication:
   pages: 1763 - 1767
   pdf_url: https://files.diariodarepublica.pt/1s/1956/11/24600/17631767.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: de acordo com o parágrafo precedente
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

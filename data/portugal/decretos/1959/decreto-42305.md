@@ -24,7 +24,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1959/06/12800/06550657.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 13.º da Lei n.º 44/2004 (assistência a banhistas), com a entrada em vigor dessa lei.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:480525:por'
+    detail: Com a entrada em vigor da presente lei são revogados o Decreto n.º 42305, de 5 de Junho de 1959, e o Decreto n.º
+      49007, de 13 de Maio de 1969, bem como todas as disposições legais e regulamentares complementares.
 notes: []
 language: por
 version:

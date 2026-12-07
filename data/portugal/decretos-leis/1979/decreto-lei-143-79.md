@@ -24,7 +24,19 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1979/05/11800/10241042.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: 'Revogado pelo art. 14.º, n.º 2, alínea a), do Decreto-Lei n.º 77/97, na data de entrada em vigor da portaria prevista
+    no n.º 4 do art. 1.º: a Portaria n.º 1196-C/97, de 24 de Novembro, que aprova o RPE ao abrigo desse número. Sem data exata
+    no acervo (a portaria não diz quando entra em vigor). Camada 1, onda 2, segunda leitura da ronda 119.'
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:457066:por'
+    detail: a) Decreto-Lei n.º 143/79, de 23 de Maio, e Portarias n.os 346/84, de 7 de Junho, 367/86, de 17 de Julho (na parte
+      aplicável ao transporte rodoviário), 977/87, de 31 de Dezembro, 686/88, de 14 de Outubro, e 695/88, de 15 de Outubro,
+      na data da entrada em vigor da portaria prevista no n.º 4 do artigo 1.º;
 notes: []
 language: por
 version:
@@ -164,6 +176,12 @@ relationships:
   label: Rectificado pela DECL.DD7260.20.08.1979.PCM, DR.IS [191] de 20.08.1979
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/1979-378952
   date: '1979-08-20'
+- type: repealed_by
+  target: pt:dre:457066:por
+  label: 'Revogado pelo art. 14.º, n.º 2, alínea a), do Decreto-Lei n.º 77/97, na data de entrada em vigor da portaria prevista
+    no n.º 4 do art. 1.º: a Portaria n.º 1196-C/97, de 24 de Novembro, que aprova o RPE ao abrigo desse número. Sem data exata
+    no acervo (a portaria não diz quando entra em vigor). Camada 1, onda 2, segunda leitura da ronda 119.'
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:457066:por
   label: "Revogado, na parte aplicável ao transporte rodoviário, pelo DEC LEI.77/97.1997.04.05.MEPAT, DR.IS-A [80], na data\

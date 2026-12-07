@@ -24,6 +24,15 @@ publication:
   pages: 286 - 294
   pdf_url: https://files.diariodarepublica.pt/2s/2026/11/231000000/0028600294.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no dia útil seguinte ao da sua publicação
+  method: clausula
+  article: art-20
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

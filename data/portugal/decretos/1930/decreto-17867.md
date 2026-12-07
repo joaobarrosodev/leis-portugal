@@ -25,7 +25,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1930/01/01000/00560056.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado, a partir de 1 de janeiro de 1962, pelo artigo único do Decreto-Lei n.º 43736, que aplica a estes terrenos
+    o regime geral do porto de Lisboa.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:172078:por'
+    detail: Fica revogado, a partir de 1 de Janeiro de 1962, o Decreto n.º 17867, de 10 de Janeiro de 1930, tornando-se extensivo
+      à ocupação dos terrenos nele referidos o regime geral aplicável na área de jurisdição da Administração-Geral do Porto
+      de Lisboa.
 notes: []
 language: por
 version:
@@ -78,6 +89,12 @@ relationships:
     \ de Lisboa.\0.\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/43736-1961-172078
   date: '1961-06-17'
+- type: repealed_by
+  target: pt:dre:172078:por
+  label: Revogado, a partir de 1 de janeiro de 1962, pelo artigo único do Decreto-Lei n.º 43736, que aplica a estes terrenos
+    o regime geral do porto de Lisboa.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '1962-01-01'
 article_structure:
   article_count: 0
   section_count: 0

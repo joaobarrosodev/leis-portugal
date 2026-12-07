@@ -25,6 +25,16 @@ publication:
   pages: 995 - 1004
   pdf_url: https://files.diariodarepublica.pt/1s/1956/06/11900/09951004.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: seis meses depois do depósito dos instrumentos de ratificação por cinco Estados e para cada um dos outros signatários
+    seis meses depois do depósito do seu próprio instrumento de ratificação
+  method: clausula
+  article: art-8
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

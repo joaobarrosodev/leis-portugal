@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 74 - 75
   pdf_url: https://files.diariodarepublica.pt/1s/1934/01/01500/00740075.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1934-02-01'
+entry_into_force:
+  date: '1934-02-01'
+  rule: no dia 1 de Fevereiro de 1934
+  method: clausula
+  article: art-10
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

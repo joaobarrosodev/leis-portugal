@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 1283 - 1284
   pdf_url: https://files.diariodarepublica.pt/1s/1957/12/27800/12831284.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1958-01-01'
+entry_into_force:
+  date: '1958-01-01'
+  rule: em 1 de Janeiro de 1958
+  method: clausula
+  article: art-11
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

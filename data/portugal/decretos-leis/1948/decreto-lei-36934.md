@@ -24,7 +24,17 @@ publication:
   supplement: null
   pages: 552 - 558
   pdf_url: https://files.diariodarepublica.pt/1s/1948/06/14500/05520558.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1948-07-01'
+entry_into_force:
+  date: '1948-07-01'
+  rule: no dia 1 de Julho de 1948
+  method: clausula
+  article: art-66
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

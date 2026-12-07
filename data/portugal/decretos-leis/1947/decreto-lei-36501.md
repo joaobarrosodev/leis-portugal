@@ -23,6 +23,15 @@ publication:
   pages: 857 - 858
   pdf_url: https://files.diariodarepublica.pt/1s/1947/09/20900/08570858.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: em 1 de Setembro do corrente ano
+  method: clausula
+  article: art-4
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -25,7 +25,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1956/09/18600/13421342.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogada pelo art. 34.º do Decreto-Lei n.º 90/86.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:227576:por'
+    detail: 34.º É revogada a Portaria n.º 15954, de 1 de Setembro de 1956.
 notes: []
 language: por
 version:

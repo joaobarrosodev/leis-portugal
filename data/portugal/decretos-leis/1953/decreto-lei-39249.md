@@ -24,6 +24,15 @@ publication:
   pages: 851 - 854
   pdf_url: https://files.diariodarepublica.pt/1s/1953/06/12800/08510854.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: uma vez satisfeitas as exigências constitucionais de ambas as Partes Contratantes
+  method: clausula
+  article: art-13
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

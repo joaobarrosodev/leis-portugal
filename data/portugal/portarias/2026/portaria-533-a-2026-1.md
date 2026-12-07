@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 2 - 39
   pdf_url: https://files.diariodarepublica.pt/1s/2026/11/22901/0000200039.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2027-05-25'
+entry_into_force:
+  date: '2027-05-25'
+  rule: seis meses após a data da sua publicação
+  method: clausula
+  article: art-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

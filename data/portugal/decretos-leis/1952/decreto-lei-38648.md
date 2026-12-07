@@ -24,6 +24,16 @@ publication:
   pages: 315 - 323
   pdf_url: https://files.diariodarepublica.pt/1s/1952/02/03700/03150323.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: depois de depositados os instrumentos de ratificação de quatro Governos signatários e, com respeito a cada Governo
+    que subsequentemente a ratifique, na data do depósito do respectivo instrumento de ra
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

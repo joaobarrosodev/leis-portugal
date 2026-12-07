@@ -24,6 +24,16 @@ publication:
   pages: 421 - 422
   pdf_url: https://files.diariodarepublica.pt/1s/1956/04/08300/04210422.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: provisòriamente no dia da sua assinatura e definitivamente no dia em que se efectuar a troca dos instrumentos de ratificação,
+    que se efectuará em Lisboa
+  method: clausula
+  article: art-9
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

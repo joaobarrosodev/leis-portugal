@@ -24,6 +24,16 @@ publication:
   pages: 1171 - 1186
   pdf_url: https://files.diariodarepublica.pt/1s/1952/11/26400/11711186.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: na data do depósito dos seus instrumentos de adesão, mas não antes da sua entrada em vigor, tal como está fixada no
+    artigo XVIII (a)
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

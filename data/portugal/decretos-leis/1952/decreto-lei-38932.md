@@ -25,6 +25,16 @@ publication:
   pages: 943 - 949
   pdf_url: https://files.diariodarepublica.pt/1s/1952/09/21300/09430949.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: entre os Estados que tenham assinado, notificado a sua adesão ou enviado as suas ratificações no momento em que o
+    total das quotizações anuais a pagar por esses Governos ao Bureau Internacional das Pa
+  method: clausula
+  article: art-10-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

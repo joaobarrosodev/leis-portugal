@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 1197 - 1197
   pdf_url: https://files.diariodarepublica.pt/1s/1948/10/24900/11971197.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1948-11-01'
+entry_into_force:
+  date: '1948-11-01'
+  rule: em 1 de Novembro de 1948, data em que se considera revogado o Decreto-Lei n.º 35:887, de 1 de Outubro de 1946
+  method: clausula
+  article: art-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 171 - 172
   pdf_url: https://files.diariodarepublica.pt/1s/1942/02/03700/01710172.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1942-02-15'
+entry_into_force:
+  date: '1942-02-15'
+  rule: no dia 15 de Fevereiro de 1942
+  method: clausula
+  article: art-11
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

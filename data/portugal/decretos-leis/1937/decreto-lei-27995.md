@@ -24,7 +24,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1937/08/20000/08910896.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 22.º do Decreto-Lei n.º 31095 (Código Administrativo), na lista dos diplomas que revoga.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:158453:por'
+    detail: O decreto n.º 27:995, de 27 de Agosto de 1937;
 notes: []
 language: por
 version:

@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 829 - 830
   pdf_url: https://files.diariodarepublica.pt/1s/1947/08/19800/08290830.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1947-10-01'
+entry_into_force:
+  date: '1947-10-01'
+  rule: em 1 de Outubro de 1947
+  method: clausula
+  article: art-13
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

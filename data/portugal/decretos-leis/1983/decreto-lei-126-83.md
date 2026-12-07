@@ -24,7 +24,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1983/03/05600/08640867.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: O Decreto-Lei n.º 141/93, art. 24.º, n.º 1, al. a), revoga os restantes artigos do Decreto-Lei n.º 126/83; o art.
+    1.º deste só dava nova redação a artigos do Decreto-Lei n.º 211/81. Camada 1, onda 2, segunda leitura da ronda 121.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:665341:por'
+    detail: a) O Decreto-Lei n.º 211/81, de 13 de Julho, excepto os seus artigos 5.º, 6.º, 7.º e 29.º e o seu capítulo III,
+      com as alterações introduzidas pelo artigo 1.º do Decreto-Lei n.º 126/83, de 9 de Março, e os restantes artigos deste
+      último diploma;
 notes: []
 language: por
 version:
@@ -100,6 +111,11 @@ relationships:
   target: pt:dre:580164:por
   label: null
   source: null
+- type: repealed_by
+  target: pt:dre:665341:por
+  label: O Decreto-Lei n.º 141/93, art. 24.º, n.º 1, al. a), revoga os restantes artigos do Decreto-Lei n.º 126/83; o art.
+    1.º deste só dava nova redação a artigos do Decreto-Lei n.º 211/81. Camada 1, onda 2, segunda leitura da ronda 121.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:549390:por
   label: "Revogado pelo DEC LEI.361/89.18.10.1989.ME, DR.IS [240] de 18.10.1989, em tudo o que for incompatível com o disposto\

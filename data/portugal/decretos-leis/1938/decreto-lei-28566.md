@@ -25,7 +25,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1938/04/07600/06260626.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 2.º do Decreto-Lei n.º 29461.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:424758:por'
+    detail: 2.º Fica revogado o decreto-lei n.º 28:566, de 2 de Abril de 1938.
 notes: []
 language: por
 version:

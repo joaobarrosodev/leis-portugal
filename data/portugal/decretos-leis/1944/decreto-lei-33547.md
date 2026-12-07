@@ -23,6 +23,15 @@ publication:
   pages: 151 - 260
   pdf_url: https://files.diariodarepublica.pt/1s/1944/02/03701/01510260.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: em todo o continente e ilhas adjacentes em 15 de Março próximo futuro
+  method: clausula
+  article: art-715
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

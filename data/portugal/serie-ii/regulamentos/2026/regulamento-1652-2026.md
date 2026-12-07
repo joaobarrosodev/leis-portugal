@@ -23,6 +23,15 @@ publication:
   pages: 352 - 355
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/236000000/0035200355.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: após a sua aprovação pela Assembleia de Freguesia e respetiva publicitação
+  method: clausula
+  article: art-15
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

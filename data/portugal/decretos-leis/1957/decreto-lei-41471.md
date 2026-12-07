@@ -24,7 +24,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1957/12/29100/13601360.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 2.º do Decreto-Lei n.º 48383.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:271803:por'
+    detail: 2.º É revogado o Decreto-Lei n.º 41471, de 23 de Dezembro de 1957.
 notes: []
 language: por
 version:

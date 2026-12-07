@@ -28,7 +28,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1929/12/28200/24852487.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 57.º, n.º 1, do Decreto-Lei n.º 155/92 (regime da administração financeira do Estado); o n.º
+    2 só manteve, durante o ano económico de 1993, as normas necessárias à transição.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:275619:por'
+    detail: Decreto com força de lei n.º 17730, de 7 de Dezembro de 1929;
 notes: []
 language: por
 version:

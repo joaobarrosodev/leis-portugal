@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 1365 - 1367
   pdf_url: https://files.diariodarepublica.pt/1s/1953/11/24700/13651367.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1954-01-01'
+entry_into_force:
+  date: '1954-01-01'
+  rule: em 1 de Janeiro de 1954
+  method: clausula
+  article: art-8
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

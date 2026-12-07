@@ -27,7 +27,17 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1970/08/19100/10791080.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: O Decreto-Lei n.º 241/75 revoga o Decreto-Lei n.º 389/70 (cursos especiais de Aeronáutica na Academia Militar),
+    ressalvando só os alunos que então frequentavam os cursos. Camada 1, onda 2, segunda leitura da ronda 121.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:336165:por'
+    detail: Artigo único. É revogado o Decreto-Lei n.º 389/70, de 12 de Agosto, mantendo-se, porém, em vigor, na parte aplicável,
+      em relação aos alunos que frequentem actualmente os cursos previstos naquele diploma.
 notes: []
 language: por
 version:

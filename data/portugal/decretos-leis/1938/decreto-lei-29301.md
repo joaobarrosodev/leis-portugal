@@ -26,7 +26,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1938/12/30100/17401740.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 2.º do Decreto-Lei n.º 29758, que autoriza a cedência de outro terreno, por o do Decreto-Lei
+    n.º 29301 ser insuficiente.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:202188:por'
+    detail: Art. 2.º Fica revogado o decreto-lei n.º 29:301, de 28 de Dezembro de 1938.
 notes: []
 language: por
 version:

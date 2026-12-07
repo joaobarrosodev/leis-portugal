@@ -24,7 +24,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1957/09/21500/09060907.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 18.º do Decreto-Lei n.º 443/70, que regula de novo as federações de Casas do Povo; o DRE dá a
+    revogação a partir de 28.09.1970.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:666347:por'
+    detail: Art. 18.º É revogado o Decreto-Lei n.º 41286, de 23 de Setembro de 1957.
 notes: []
 language: por
 version:
@@ -78,6 +87,12 @@ relationships:
   label: "Revogado, a partir de 28.09.1970, pelo DEC LEI.443/70.23.09.1970.MCPS, DG.IS [221-Supl] de 23.09.1970\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/443-1970-666347
   date: '1970-09-23'
+- type: repealed_by
+  target: pt:dre:666347:por
+  label: Revogado pelo art. 18.º do Decreto-Lei n.º 443/70, que regula de novo as federações de Casas do Povo; o DRE dá a
+    revogação a partir de 28.09.1970.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '1970-09-28'
 article_structure:
   article_count: 0
   section_count: 0

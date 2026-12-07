@@ -23,7 +23,18 @@ publication:
   supplement: null
   pages: 488 - 490
   pdf_url: https://files.diariodarepublica.pt/1s/1947/05/12400/04880490.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1947-06-01'
+entry_into_force:
+  date: '1947-06-01'
+  rule: no dia 1 de Junho de 1947 e os encargos resultantes da sua aplicação até ao fim do corrente ano serão suportados pelas
+    sobras do artigo 51.º e das verbas consignadas a estudos e projectos no n.º 1.º d
+  method: clausula
+  article: art-14
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

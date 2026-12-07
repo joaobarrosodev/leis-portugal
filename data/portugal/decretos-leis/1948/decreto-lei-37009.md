@@ -22,7 +22,18 @@ publication:
   supplement: null
   pages: 805 - 807
   pdf_url: https://files.diariodarepublica.pt/1s/1948/08/18700/08050807.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1948-09-01'
+entry_into_force:
+  date: '1948-09-01'
+  rule: no dia 1 de Setembro de 1948 e os encargos resultantes da sua aplicação até ao fim do corrente ano serão suportados
+    pelas sobras do artigo 86.º e da verba consignada a estudos e projectos no n.º 1) do
+  method: clausula
+  article: art-8
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

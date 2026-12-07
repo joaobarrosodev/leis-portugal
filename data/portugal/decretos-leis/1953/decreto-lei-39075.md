@@ -24,6 +24,15 @@ publication:
   pages: 7 - 20
   pdf_url: https://files.diariodarepublica.pt/1s/1953/01/00300/00070020.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: relativamente a esses Governos
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

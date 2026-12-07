@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 1573 - 1577
   pdf_url: https://files.diariodarepublica.pt/1s/1938/12/28200/15731577.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1939-01-01'
+entry_into_force:
+  date: '1939-01-01'
+  rule: no dia 1 de Janeiro de 1939
+  method: clausula
+  article: art-47
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

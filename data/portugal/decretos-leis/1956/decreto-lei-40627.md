@@ -24,7 +24,17 @@ publication:
   supplement: null
   pages: 646 - 648
   pdf_url: https://files.diariodarepublica.pt/1s/1956/06/11100/06460648.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1956-07-01'
+entry_into_force:
+  date: '1956-07-01'
+  rule: em 1 de Julho de 1956, data a partir da qual fica revogado o Decreto n.º 16 070, de 25 de Setembro de 1928
+  method: clausula
+  article: art-9
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

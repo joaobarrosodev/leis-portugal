@@ -25,7 +25,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1942/02/04500/01890190.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 3.º do Decreto-Lei n.º 33252, que nomeia expressamente o Decreto-Lei n.º 31892; o DRE dá a revogação
+    a partir de 20.11.1943.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:253806:por'
+    detail: 3.º Fica revogado o Código Penal e Disciplinar da Marinha Mercante, aprovado pela carta de lei de 4 de Julho de
+      1864, e toda a legislação que posteriormente alterou ou completou êste diploma, nomeadamente o § 3.º do artigo 1.º do
+      decreto-lei n.º 23:764, de 13 de Abril de 1934, e o decreto-lei n.º 31:892, de 25 de Fevereiro de 1942
 notes: []
 language: por
 version:

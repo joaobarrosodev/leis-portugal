@@ -23,7 +23,18 @@ publication:
   supplement: null
   pages: 272 - 275
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/236000000/0027200275.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-08'
+entry_into_force:
+  date: '2026-12-08'
+  rule: no dia seguinte ao da sua publicação oficial no Diário da República, sem prejuízo da produção de efeitos reportada
+    ao ano letivo de 2026/2027 nos termos definidos no Artigo 8.º do presente texto
+  method: clausula
+  article: art-11
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

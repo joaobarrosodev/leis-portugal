@@ -24,7 +24,17 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1946/08/17400/07090712.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 5.º do Decreto-Lei n.º 82/91, que funde as estruturas anteriores; produz efeitos desde 1 de janeiro
+    de 1991 (art. 6.º).
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:487696:por'
+    detail: São revogados os Decretos-Leis n.os 223/73, de 11 de Maio, 177/73, de 17 de Abril, 21105, de 19 de Março de 1932,
+      e 35781, de 5 de Agosto de 1946, e toda a demais legislação incompatível com o disposto no presente diploma.
 notes: []
 language: por
 version:
@@ -99,6 +109,12 @@ relationships:
     \ DEC LEI.34/2008.26.02.2008.MJ, DR.IS [40] de 26.02.2008\08\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/34-2008-247448
   date: '2008-02-26'
+- type: repealed_by
+  target: pt:dre:487696:por
+  label: Revogado pelo art. 5.º do Decreto-Lei n.º 82/91, que funde as estruturas anteriores; produz efeitos desde 1 de janeiro
+    de 1991 (art. 6.º).
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '1991-01-01'
 - type: repealed_by
   target: pt:dre:487696:por
   label: "Revogado pelo DEC LEI.82/91.1991.02.19.ME, DR.IS-A [41]\0\0"

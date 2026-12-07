@@ -23,7 +23,18 @@ publication:
   supplement: null
   pages: 204 - 204
   pdf_url: https://files.diariodarepublica.pt/1s/1948/03/06800/02040204.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1948-06-01'
+entry_into_force:
+  date: '1948-06-01'
+  rule: 'no dia 1 de Junho de 1948, transitando nessa data para cargo da Comissão as obras referidas no artigo 2.º presentemente
+    adstritas à Direcção Geral dos Edifícios e Monumentos Nacionais, e bem assim os '
+  method: clausula
+  article: art-5
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -26,7 +26,15 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1933/12/29800/22292230.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo Decreto-Lei n.º 37951.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:481539:por'
+    detail: É revogado o Decreto-Lei n.º 23:428, de 30 de Dezembro de 1933.
 notes: []
 language: por
 version:

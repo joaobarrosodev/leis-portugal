@@ -24,6 +24,16 @@ publication:
   pages: 1771 - 1773
   pdf_url: https://files.diariodarepublica.pt/1s/1956/11/24800/17711773.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: na data em que os instrumentos de ratificação tenham sido entregues ao Governo dos Estados Unidos da América, ou em
+    que este Governo tenha recebido por escrito as notificações de adesão por parte de t
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

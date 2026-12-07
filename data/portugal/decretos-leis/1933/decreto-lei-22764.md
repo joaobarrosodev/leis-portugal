@@ -23,6 +23,15 @@ publication:
   pages: 1123 - 1124
   pdf_url: https://files.diariodarepublica.pt/1s/1933/06/14400/11231124.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no dia 1 de Julho do corrente ano e revoga o decreto n.º 22:615, de 2 de Junho de 1933
+  method: clausula
+  article: art-9
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:
