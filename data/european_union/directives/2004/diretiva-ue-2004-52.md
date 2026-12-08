@@ -310,6 +310,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/2202c83c-51ec-11e9-a8ed-01aa75ed71a1
   date: '2019-03-29'
 - type: transposed_by
+  target: pt:dre:1202480846:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:438726:por
   label: null
   source: null

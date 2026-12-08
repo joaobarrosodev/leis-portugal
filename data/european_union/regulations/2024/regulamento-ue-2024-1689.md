@@ -155,6 +155,10 @@ relationships:
   target: pt:dre:1179331375:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:1202480843:por
+  label: null
+  source: null
 - type: cites
   target: celex:12016E261
   label: null

@@ -194,6 +194,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/6278e5e6-024f-4e1b-89c8-946245dac0cb
   date: '2004-07-14'
 - type: transposed_by
+  target: pt:dre:1202480846:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:204552603:por
   label: null
   source: null
