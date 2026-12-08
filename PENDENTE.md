@@ -98,7 +98,7 @@ O estudo e a recomendação estão em [`reports/usar-sem-instalar.md`](reports/u
 
 **Decisões do João, para ligar:**
 - **Pesquisa de diplomas no site:** não custa nada e não recebe perguntas. Pô-la no site, e com que variante? A do sumário ainda ordena por data e não por relevância.
-- **Servidor MCP remoto e API:** decidido a 7/12 que pode haver um, em `leis-portugal.joaobarroso.dev`, sem guardar as consultas (princípio 6 do `COMO-DECIDIMOS.md`). Falta escolher o alojamento e se leva o reranker:
+- **Servidor MCP remoto e API:** decidido a 7/12 que pode haver um, em `leis-portugal.joaobarroso.dev`, sem guardar as consultas (princípio 6 do `COMO-DECIDIMOS.md`). **Parado a 8/12 por decisão do João:** não se faz nada por agora, nem alojamento nem DNS. Fica aqui o que estava por escolher, para quando se retomar, o alojamento e se leva o reranker:
   - **sem o reranker:** ~6 € + IVA ou 9 USD por mês, mas a pesquisa é pior (nas reais, 59 % contra 78 % nos 5 primeiros);
   - **com o reranker:** uma máquina de ~8 vCPU, ~31 USD por mês.
 
