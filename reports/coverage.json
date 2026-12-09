@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 461472,
+    "documents": 461490,
     "sources_registered": 6,
     "sources_operational": 5,
-    "validated_documents": 461472
+    "validated_documents": 461490
   },
   "by_jurisdiction": {
-    "european_union": 55340,
-    "portugal": 374234,
+    "european_union": 55347,
+    "portugal": 374245,
     "regional": 31898
   },
   "by_document_type": {
@@ -21,7 +21,7 @@
     "acordao-tribunal-constitucional": 169,
     "acordao-tribunal-contas": 4,
     "acordo": 7,
-    "acordo-coletivo-trabalho": 2144,
+    "acordo-coletivo-trabalho": 2146,
     "aditamento": 1,
     "alvara": 5,
     "alvara-extrato": 8,
@@ -39,7 +39,7 @@
     "contrato-extrato": 25,
     "convenio": 2,
     "decisao": 3,
-    "decision": 21130,
+    "decision": 21132,
     "declaracao": 25768,
     "declaracao-extrato": 21,
     "declaracao-retificacao": 17452,
@@ -55,7 +55,7 @@
     "decreto-regulamentar": 1933,
     "decreto-regulamentar-regional": 2603,
     "decreto-representante-republica": 69,
-    "deliberacao": 23597,
+    "deliberacao": 23599,
     "deliberacao-assembleia-republica": 1,
     "deliberacao-extracto": 8,
     "deliberacao-extrato": 79,
@@ -71,7 +71,7 @@
     "despacho-regional": 1,
     "despacho-reitoral": 1,
     "diploma-legislativo-colonial": 3,
-    "directive": 4193,
+    "directive": 4194,
     "diretiva": 53,
     "edital": 39378,
     "edital-extrato": 2,
@@ -108,11 +108,11 @@
     "regimento": 22,
     "regimento-assembleia-republica": 6,
     "regimento-conselho-estado": 2,
-    "regulamento": 18932,
+    "regulamento": 18939,
     "regulamento-cmvm": 198,
     "regulamento-extracto": 2,
     "regulamento-extrato": 5,
-    "regulation": 30017,
+    "regulation": 30021,
     "relatorio": 1,
     "resolucao": 15239,
     "resolucao-assembleia-legislativa-regional": 1874,
@@ -126,8 +126,8 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 406132,
-    "eurlex-cellar": 55340
+    "dre": 406143,
+    "eurlex-cellar": 55347
   },
   "by_year": {
     "1833": 2,
@@ -287,54 +287,54 @@
     "2023": 11126,
     "2024": 11262,
     "2025": 11467,
-    "2026": 9566
+    "2026": 9584
   },
   "by_territory": {
     "acores": 28328,
     "madeira": 3570,
-    "nacional": 429574
+    "nacional": 429592
   },
   "by_version_kind": {
     "consolidated": 14795,
-    "original": 445433,
+    "original": 445451,
     "translation": 1244
   },
   "by_legal_status": {
-    "in_force": 203384,
-    "not_in_force": 38858,
+    "in_force": 203389,
+    "not_in_force": 38862,
     "partially_in_force": 790,
     "repealed": 15234,
-    "unknown": 203206
+    "unknown": 203215
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 461471
+    "recolha_direta": 461489
   },
   "by_text_quality": {
     "metadados": 27324,
-    "pdf": 69891,
-    "texto": 364257
+    "pdf": 69893,
+    "texto": 364273
   },
   "with_version_history": 11070,
   "relationships_by_type": {
     "amended_by": 171576,
-    "amends": 36639,
-    "based_on": 77306,
-    "cited_by": 29369,
-    "cites": 996821,
+    "amends": 36648,
+    "based_on": 77316,
+    "cited_by": 29371,
+    "cites": 996897,
     "corrected_by": 27247,
     "corrects": 828,
     "implicitly_repeals": 8190,
     "interpreted_by": 9670,
     "repealed_by": 47203,
-    "repeals": 11001,
+    "repeals": 11002,
     "republished_by": 36,
     "republishes": 13,
     "transposed_by": 2540,
     "transposes": 2547
   },
   "by_validation_status": {
-    "validated": 461472
+    "validated": 461490
   },
   "documents_listed": false,
   "documents": []
