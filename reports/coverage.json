@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 461505,
+    "documents": 461537,
     "sources_registered": 6,
     "sources_operational": 5,
-    "validated_documents": 461505
+    "validated_documents": 461537
   },
   "by_jurisdiction": {
-    "european_union": 55354,
-    "portugal": 374253,
-    "regional": 31898
+    "european_union": 55358,
+    "portugal": 374280,
+    "regional": 31899
   },
   "by_document_type": {
     "acordao": 457,
@@ -39,23 +39,23 @@
     "contrato-extrato": 25,
     "convenio": 2,
     "decisao": 3,
-    "decision": 21133,
-    "declaracao": 25768,
+    "decision": 21134,
+    "declaracao": 25769,
     "declaracao-extrato": 21,
-    "declaracao-retificacao": 17453,
+    "declaracao-retificacao": 17454,
     "declaracao-retificacao-extrato": 8,
     "decreto": 47479,
     "decreto-aprovacao-constituicao": 1,
     "decreto-governo": 293,
     "decreto-legislativo-regional": 2440,
-    "decreto-lei": 31733,
+    "decreto-lei": 31738,
     "decreto-ministro-republica": 49,
     "decreto-presidente-republica": 6075,
     "decreto-regional": 280,
     "decreto-regulamentar": 1933,
     "decreto-regulamentar-regional": 2603,
     "decreto-representante-republica": 69,
-    "deliberacao": 23599,
+    "deliberacao": 23603,
     "deliberacao-assembleia-republica": 1,
     "deliberacao-extracto": 8,
     "deliberacao-extrato": 79,
@@ -108,16 +108,16 @@
     "regimento": 22,
     "regimento-assembleia-republica": 6,
     "regimento-conselho-estado": 2,
-    "regulamento": 18944,
+    "regulamento": 18954,
     "regulamento-cmvm": 198,
     "regulamento-extracto": 2,
     "regulamento-extrato": 5,
-    "regulation": 30027,
+    "regulation": 30030,
     "relatorio": 1,
     "resolucao": 15239,
-    "resolucao-assembleia-legislativa-regional": 1874,
+    "resolucao-assembleia-legislativa-regional": 1875,
     "resolucao-assembleia-nacional": 91,
-    "resolucao-assembleia-republica": 4913,
+    "resolucao-assembleia-republica": 4919,
     "resolucao-conselho-ministros": 6933,
     "resolucao-conselho-ministros-assuntos-economicos": 1,
     "resolucao-conselho-revolucao": 2,
@@ -126,8 +126,8 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 406151,
-    "eurlex-cellar": 55354
+    "dre": 406179,
+    "eurlex-cellar": 55358
   },
   "by_year": {
     "1833": 2,
@@ -287,54 +287,54 @@
     "2023": 11126,
     "2024": 11262,
     "2025": 11467,
-    "2026": 9599
+    "2026": 9631
   },
   "by_territory": {
     "acores": 28328,
-    "madeira": 3570,
-    "nacional": 429607
+    "madeira": 3571,
+    "nacional": 429638
   },
   "by_version_kind": {
     "consolidated": 14795,
-    "original": 445466,
+    "original": 445498,
     "translation": 1244
   },
   "by_legal_status": {
-    "in_force": 203392,
-    "not_in_force": 38867,
+    "in_force": 203397,
+    "not_in_force": 38870,
     "partially_in_force": 790,
     "repealed": 15234,
-    "unknown": 203222
+    "unknown": 203246
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 461504
+    "recolha_direta": 461536
   },
   "by_text_quality": {
     "metadados": 27324,
     "pdf": 69893,
-    "texto": 364288
+    "texto": 364320
   },
   "with_version_history": 11070,
   "relationships_by_type": {
     "amended_by": 171576,
-    "amends": 36651,
-    "based_on": 77322,
-    "cited_by": 29373,
-    "cites": 996931,
+    "amends": 36671,
+    "based_on": 77327,
+    "cited_by": 29385,
+    "cites": 997113,
     "corrected_by": 27247,
-    "corrects": 828,
+    "corrects": 829,
     "implicitly_repeals": 8190,
     "interpreted_by": 9670,
     "repealed_by": 47203,
-    "repeals": 11002,
+    "repeals": 11004,
     "republished_by": 36,
     "republishes": 13,
     "transposed_by": 2540,
     "transposes": 2547
   },
   "by_validation_status": {
-    "validated": 461505
+    "validated": 461537
   },
   "documents_listed": false,
   "documents": []
