@@ -90,6 +90,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/bfd5eba8-2058-11ea-95ab-01aa75ed71a1
   date: '2019-12-17'
+- type: cited_by
+  target: pt:dre:1203684947:por
+  label: null
+  source: null
 - type: cites
   target: celex:32018R0858
   label: null
