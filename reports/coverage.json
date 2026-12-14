@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 461566,
+    "documents": 461576,
     "sources_registered": 6,
     "sources_operational": 5,
-    "validated_documents": 461566
+    "validated_documents": 461576
   },
   "by_jurisdiction": {
     "european_union": 55370,
-    "portugal": 374297,
+    "portugal": 374307,
     "regional": 31899
   },
   "by_document_type": {
@@ -55,7 +55,7 @@
     "decreto-regulamentar": 1933,
     "decreto-regulamentar-regional": 2603,
     "decreto-representante-republica": 69,
-    "deliberacao": 23603,
+    "deliberacao": 23608,
     "deliberacao-assembleia-republica": 1,
     "deliberacao-extracto": 8,
     "deliberacao-extrato": 79,
@@ -108,7 +108,7 @@
     "regimento": 22,
     "regimento-assembleia-republica": 6,
     "regimento-conselho-estado": 2,
-    "regulamento": 18954,
+    "regulamento": 18959,
     "regulamento-cmvm": 198,
     "regulamento-extracto": 2,
     "regulamento-extrato": 5,
@@ -126,7 +126,7 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 406196,
+    "dre": 406206,
     "eurlex-cellar": 55370
   },
   "by_year": {
@@ -287,16 +287,16 @@
     "2023": 11126,
     "2024": 11262,
     "2025": 11467,
-    "2026": 9660
+    "2026": 9670
   },
   "by_territory": {
     "acores": 28328,
     "madeira": 3571,
-    "nacional": 429667
+    "nacional": 429677
   },
   "by_version_kind": {
     "consolidated": 14795,
-    "original": 445527,
+    "original": 445537,
     "translation": 1244
   },
   "by_legal_status": {
@@ -304,24 +304,24 @@
     "not_in_force": 38870,
     "partially_in_force": 790,
     "repealed": 15234,
-    "unknown": 203271
+    "unknown": 203281
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 461565
+    "recolha_direta": 461575
   },
   "by_text_quality": {
     "metadados": 27324,
     "pdf": 69893,
-    "texto": 364349
+    "texto": 364359
   },
   "with_version_history": 11070,
   "relationships_by_type": {
     "amended_by": 171576,
     "amends": 36685,
     "based_on": 77340,
-    "cited_by": 29401,
-    "cites": 997202,
+    "cited_by": 29402,
+    "cites": 997233,
     "corrected_by": 27247,
     "corrects": 829,
     "implicitly_repeals": 8190,
@@ -334,7 +334,7 @@
     "transposes": 2551
   },
   "by_validation_status": {
-    "validated": 461566
+    "validated": 461576
   },
   "documents_listed": false,
   "documents": []
