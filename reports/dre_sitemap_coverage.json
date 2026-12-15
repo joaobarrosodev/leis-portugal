@@ -1,8 +1,8 @@
 {
  "checked": "2026-10-27",
- "listed": 1078801,
- "present": 385550,
- "missing": 693251,
+ "listed": 1078808,
+ "present": 385560,
+ "missing": 693248,
  "types": [
   {
    "type": "lei-constitucional",
@@ -244,7 +244,7 @@
    "listed": 25764,
    "present": 25764,
    "missing": 0,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "type": "acordao-tribunal-constitucional",
@@ -325,7 +325,7 @@
    "listed": 39377,
    "present": 39377,
    "missing": 0,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "type": "mapa-oficial",
@@ -363,10 +363,10 @@
    "type": "regulamento",
    "label": "Regulamento",
    "optional": true,
-   "listed": 18960,
-   "present": 18954,
-   "missing": 6,
-   "checked": "2026-12-14"
+   "listed": 18962,
+   "present": 18959,
+   "missing": 3,
+   "checked": "2026-12-15"
   },
   {
    "type": "regulamento-cmvm",
@@ -388,19 +388,19 @@
    "type": "deliberacao",
    "label": "Deliberação",
    "optional": true,
-   "listed": 23591,
-   "present": 23586,
-   "missing": 5,
-   "checked": "2026-12-14"
+   "listed": 23593,
+   "present": 23591,
+   "missing": 2,
+   "checked": "2026-12-15"
   },
   {
    "type": "acordo-coletivo-trabalho",
    "label": "Acordo Coletivo de Trabalho",
    "optional": true,
-   "listed": 2145,
+   "listed": 2148,
    "present": 2145,
-   "missing": 0,
-   "checked": "2026-12-14"
+   "missing": 3,
+   "checked": "2026-12-15"
   }
  ]
 }
