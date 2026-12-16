@@ -19,9 +19,13 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
 - **65 com «Revogado pelo …» na nota do DRE, embora a vigência diga em vigor** (`reports/ocr-dre-revogados-pela-nota.jsonl`): ficaram fora do OCR. Revistos a 7/12 contra o texto do diploma revogador, com o resultado de cada um no campo `revisao_2026_12_07`:
   - **27 com revogação total no texto do revogador:** a citação está letra a letra no acervo, e a prova vai para `reports/vigencia-manual.jsonl`. Passaram a «revogado» no `structure` de 7/12 (`0e36e3819dd`);
   - **12 com revogação só parcial no texto** (exceções, «na parte que for contrária», «no que se refere a centeio», ou outro diploma que ainda remete para eles): ficam como o DRE os dá;
-  - **8 com revogação condicional**, à espera de uma portaria ou regulamentação cuja entrada em vigor o acervo não confirma: por confirmar;
-  - **13 cujo revogador só tem o PDF** e **1 cujo revogador não o nomeia** (Decreto n.º 3473): por confirmar;
-  - **4 em que o DRE só regista revogações parciais ou condicionais:** ficam como estão.
+  - **4 em que o DRE só regista revogações parciais ou condicionais:** ficam como estão;
+  - **os outros 22 (8 condicionais, 13 com o revogador só em PDF e o Decreto n.º 3473), revistos a 16/12** (campo `revisao_2026_12_16`), lendo o revogador no acervo, no OCR da corrida ou no PDF do DRE:
+    - **4 provados**, com a prova em `reports/vigencia-manual.jsonl`: Decreto n.º 17258, DL 37191, DL 41248 e Lei n.º 81. **Só passam a «revogado» no próximo `structure`** (checkout principal, no Terminal);
+    - **3 revogados no PDF, sem prova possível por agora** (DL 28483, DL 29110 e DL 28749): os revogadores (DL 29301, Lei n.º 2086 e DL 29491) não têm texto no acervo, e a prova exige a citação no texto. Entram quando esses três tiverem texto;
+    - **6 cartas orgânicas de 1917 voltaram a estar em vigor** (o Decreto n.º 5779, de 1919, declara-as em vigor e revoga o 4627): ficam;
+    - **2 erros de relação no DRE** (o 3261 está no lugar do 3621, o 3473 no lugar do 3382): ficam;
+    - **7 ficam como o DRE os dá, com o motivo no relatório:** 2 parciais (9306, 21702), 1 duvidoso (15798, art. 7.º tratado como vigente até 1996), 2 com a ressalva do art. 6.º do DL 347/81 (19281, 20944) e 2 cuja condição o acervo não confirma (Portaria 10134, Decreto 3026).
 - **O Sonnet não compensa** (João, 1/12): gasta só menos 15 % de tokens e acrescenta texto que não está no diploma.
 
 ## Índice reconstruído a 1/12: local, não publicado
