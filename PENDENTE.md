@@ -21,7 +21,7 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
   - **12 com revogação só parcial no texto** (exceções, «na parte que for contrária», «no que se refere a centeio», ou outro diploma que ainda remete para eles): ficam como o DRE os dá;
   - **4 em que o DRE só regista revogações parciais ou condicionais:** ficam como estão;
   - **os outros 22 (8 condicionais, 13 com o revogador só em PDF e o Decreto n.º 3473), revistos a 16/12** (campo `revisao_2026_12_16`), lendo o revogador no acervo, no OCR da corrida ou no PDF do DRE:
-    - **4 provados**, com a prova em `reports/vigencia-manual.jsonl`: Decreto n.º 17258, DL 37191, DL 41248 e Lei n.º 81. **Só passam a «revogado» no próximo `structure`** (checkout principal, no Terminal);
+    - **4 provados**, com a prova em `reports/vigencia-manual.jsonl`: Decreto n.º 17258, DL 37191, DL 41248 e Lei n.º 81. Passaram a «revogado» no `structure` de 16/12 (`1c8622f39ff`);
     - **3 revogados no PDF, sem prova possível por agora** (DL 28483, DL 29110 e DL 28749): os revogadores (DL 29301, Lei n.º 2086 e DL 29491) não têm texto no acervo, e a prova exige a citação no texto. Entram quando esses três tiverem texto;
     - **6 cartas orgânicas de 1917 voltaram a estar em vigor** (o Decreto n.º 5779, de 1919, declara-as em vigor e revoga o 4627): ficam;
     - **2 erros de relação no DRE** (o 3261 está no lugar do 3621, o 3473 no lugar do 3382): ficam;
