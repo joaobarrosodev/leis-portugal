@@ -269,3 +269,27 @@ def test_collection_date_stays_when_collected_again(repo_root: Path):
     again = apply_history(collect_history(ENTRY, TodayClient(), today="2026-10-29"), acervo=acervo, dre_source=None, today="2026-10-29")
     assert again[1] == "unchanged"
     assert acervo.read_history(record)["versions"][-1]["date"] == "2026-10-22"
+
+
+def test_future_text_given_for_today_is_not_a_collection_version():
+    """O DRE dá para hoje o texto de uma alteração que só entra em vigor depois (CPC, DL 222/2026)."""
+
+    class FutureClient(FakeClient):
+        def consolidated_timeline(self, legis_id, frag_id):
+            future = {"IsDiplomaOriginal": False, "DiplomaLegisId": "1202922852", "Title": "Decreto-Lei n.º 222/2026 - 1.ª Série",
+                      "DataPublicacao": "2026-12-09", "ModificacaoList": {"List": [
+                          {"DataEntradaVigor": "2027-06-10", "TipoModificacao": "Adita", "FragmentoDestinoModificacao": "Artigo 3.º"}]}}
+            return [future, *super().consolidated_timeline(legis_id, frag_id)]
+
+        def consolidated_snapshot(self, tipo, ano, frag_id, legis_id, when, header):
+            if when >= "2026-01-01":
+                self.dates.append(when)
+                return [PREAMBLE, CHAPTER, ART1, ART2_NEW, ART2A, ART3_TODAY]
+            return super().consolidated_snapshot(tipo, ano, frag_id, legis_id, when, header)
+
+    client = FutureClient()
+    history = collect_history(ENTRY, client, today="2026-12-16").history
+    assert client.dates[-2:] == ["2026-12-16", "2027-06-10"]
+    assert [(version["date"], version["future"]) for version in history["versions"]] == [("2009-06-15", False), ("2024-11-23", False), ("2027-06-10", True)]
+    assert all("date_note" not in version for version in history["versions"])
+    assert "305" not in version_at(history, "2026-12-16")["fragments"]

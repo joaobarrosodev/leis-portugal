@@ -115,19 +115,28 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
     if extra_today:
         dates = sorted([*dates, today])
 
-    fragments: dict[str, dict[str, Any]] = {}
-    versions: list[dict[str, Any]] = []
+    def ids(snapshot: list[dict[str, Any]]) -> list[str]:
+        return [key for item in snapshot if (key := str((item.get("FragmentoVersao") or {}).get("Id") or ""))]
+
+    snapshots: dict[str, list[dict[str, Any]]] = {}
     unavailable: list[str] = []
-    latest_raw = b""
     for when in dates:
         snapshot = client.consolidated_snapshot(entry.tipo, entry.ano, entry.frag_id, legis_id, when, header)
-        if not snapshot and extra_today and when == today:
-            continue
-        if not snapshot:
+        if snapshot:
+            snapshots[when] = snapshot
+        elif not (extra_today and when == today):
             # O DRE às vezes não tem texto para uma das datas (p. ex. a original, ou uma
             # alteração ainda por consolidar): salta-se essa data e fica registada.
             unavailable.append(when)
-            continue
+    if extra_today and today in snapshots and any(ids(snapshots[when]) == ids(snapshots[today]) for when in snapshots if when > today):
+        # O DRE dá para hoje o texto de uma alteração que só entra em vigor depois: fica a
+        # versão com a data dessa alteração, e o pedido de hoje não conta.
+        del snapshots[today]
+
+    fragments: dict[str, dict[str, Any]] = {}
+    versions: list[dict[str, Any]] = []
+    latest_raw = b""
+    for when, snapshot in sorted(snapshots.items()):
         keys: list[str] = []
         for item in snapshot:
             version_id = str((item.get("FragmentoVersao") or {}).get("Id") or "")
