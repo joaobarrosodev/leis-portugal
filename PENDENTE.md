@@ -54,13 +54,12 @@ O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `st
 O pormenor está em `reports/verificacao-dre.md`. Medido a 1/12 na Constituição e em 37 códigos: 99,8 % dos artigos iguais palavra a palavra ao texto consolidado do DRE.
 
 - **Antes de ir para o README ou o site:** a frase pública passa pelo `COMUNICACAO.md`, com as duas ressalvas (mede a recolha e a conversão, não a consolidação do DRE; só 38 dos 8.039 consolidados).
-- **Duvidosos, por decidir** (36 diferenças):
-  - **O DRE dá para hoje um texto que não dá para a data da última versão (35):** 26 do CCP (`data/portugal/decretos-leis/2008/decreto-lei-18-2008.md`), o art. 78.º-A do CIRS (`data/portugal/leis/2014/lei-82-e-2014.md`), 7 preâmbulos (CPC, CIRS, CIRC, CE, LTFP, Código Cooperativo e CPI) e o art. 96.º do CPA, que está duas vezes no `.md` (`data/portugal/decretos-leis/2015/decreto-lei-4-2015.md`, linhas 1394 a 1402).
-    - A causa: `collect_history` guarda cada id de versão com o texto da primeira data pedida, e o DRE devolve, para o mesmo id, outro texto conforme a data, e tem versões novas (CCP) sem data na cronologia.
-    - **Decisão em aberto:** pedir também o texto de hoje e guardar a versão com que data. A recomendada: o texto do último id visto e, quando há ids novos sem data, uma versão com a data da recolha e uma nota a dizer que a data é da recolha.
-  - **HTML mal formado no próprio DRE (1): CIRC, art. 95.º** (`data/portugal/leis/2014/lei-2-2014.md`).
+- **Os 35 duvidosos resolvidos a 16/12** (decisão do João, a opção recomendada). A recolha (`db194544156`, `54ab5b6e40e`) pede também o texto de hoje: cada id fica com o texto da última data pedida, e uma versão com ids novos sem data na cronologia fica com a data da recolha e a nota `date_note`. Se o texto de hoje for o de uma versão futura, não conta. Os 9 diplomas foram recolhidos de novo (`f9936679821`). Na verificação de 16/12, nesses 9, há 4.337 unidades iguais ao DRE em 4.347:
+  - **9 do CPC:** o DRE já mostra como em vigor o DL 222/2026, que só entra em vigor a 2027-06-10. O acervo guarda-o como versão futura;
+  - **o CIRC, art. 95.º:** o HTML mal formado vem do próprio DRE (`data/portugal/leis/2014/lei-2-2014.md`);
+  - **os 7 preâmbulos** ficam com o texto que o DRE dá hoje, sem o número e o sumário do diploma, que estão no título do registo.
 - **Por fazer no código:**
-  - um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico;
+  - um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico (já há uma: o CPC a 2027-06-10);
   - a atualização diária não recolhe a legislação consolidada, e o `--stale` não vê mudanças que o DRE faz sem mudar o `lastmod`: decidir com que frequência se recolhem os códigos todos;
   - a recolha por `--url` reescreve o `reports/dre_consolidated_failures.jsonl` só com as falhas dessa corrida;
   - 511 `.md` fora dos 38 têm `<a href=` cru (2.561 linhas): só se resolvem com uma nova recolha desses diplomas.

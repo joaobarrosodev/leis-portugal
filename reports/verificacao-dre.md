@@ -61,6 +61,28 @@ Sobram 36 diferenças: 35 unidades do DRE, mais a Secção IV do CCP, que só o 
 
 O número de palavras do acervo baixou de 2.076.779 para 2.076.237: são as etiquetas HTML que saíram.
 
+## Os 35 duvidosos, a 16/12
+
+A recolha passou a pedir também o texto de hoje (`db194544156`, `54ab5b6e40e`), por decisão do João:
+- cada id de versão fica com o texto da última data pedida;
+- uma versão com ids novos sem data na cronologia fica com a data da recolha e a nota `date_note`;
+- se o texto de hoje for o de uma versão futura, não conta.
+
+Os 9 diplomas dos 35 foram recolhidos de novo no checkout principal (`f9936679821`): CCP, CIRS, CPA, CPC, CIRC, Código da Estrada, LTFP, Código Cooperativo e CPI. O `recolher` e o `comparar` correram para 16/12, só nesses 9 (n = 9 diplomas, não os 38):
+
+| | Unidades |
+|---|--:|
+| Iguais ao DRE | 4.337 de 4.347 |
+| O DRE com uma versão que o acervo não tem | 0 (eram 27 nos 9) |
+| O DRE mudou o texto sem nova versão | 0 (eram 8) |
+| O acervo mostra outra versão que tem no histórico | 9, todas do CPC |
+| HTML por converter (CIRC, art. 95.º) | 1 |
+
+- **As 9 do CPC estão certas no acervo.** O DRE dá para 16/12 o texto do DL 222/2026, que só entra em vigor a 2027-06-10. O acervo guarda-o como versão futura.
+- **No CCP**, a versão nova é a da Declaração de Retificação n.º 39-A/2026, de 3/11. Não tem data na cronologia do DRE, por isso fica com a data da recolha (2026-12-16).
+- **Os 7 preâmbulos** ficam com o texto que o DRE dá hoje, sem o número e o sumário do diploma. Estes ficam no título do registo.
+- **Ressalva:** os outros 29 dos 38 não se mediram outra vez a 16/12.
+
 ## Como se compara
 
 1. **O conjunto.** A Constituição e os diplomas dos blocos dos códigos principais (`PILOTO` e `OUTROS_CODIGOS` em `rag/perguntas_por_artigo.py`), um por diploma. O IMI e o IMT estão os dois no DL 287/2003, o ISV e o IUC na Lei 22-A/2007, e o Código Civil e o arrendamento no DL 47344. O diploma inteiro conta: o articulado que aprova o código, o código e os anexos.
