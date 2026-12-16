@@ -25,7 +25,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1957/08/19600/08450848.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 67.º do Decreto-Lei n.º 478/72, a partir da entrada em vigor do seu regulamento, que é o Decreto
+    n.º 363/73, de 18 de julho («Regulamenta o Decreto-Lei n.º 478/72»); o decreto não fixa data de entrada em vigor, por
+    isso a data fica em branco. Revisto a 16/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:686581:por'
+    detail: Art. 67.º Este decreto-lei entra em vigor com o diploma que o regulamentar, considerando-se revogados, a partir
+      dessa data, o Decreto-Lei n.º 41248, de 31 de Agosto de 1957, e o Decreto n.º 41307, de 3 de Outubro de 1957.
 notes: []
 language: por
 version:
@@ -69,6 +80,12 @@ subjects:
 - Agência de Turismo
 - Presidência do Conselho
 relationships:
+- type: repealed_by
+  target: pt:dre:686581:por
+  label: Revogado pelo art. 67.º do Decreto-Lei n.º 478/72, a partir da entrada em vigor do seu regulamento, que é o Decreto
+    n.º 363/73, de 18 de julho («Regulamenta o Decreto-Lei n.º 478/72»); o decreto não fixa data de entrada em vigor, por
+    isso a data fica em branco. Revisto a 16/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:686581:por
   label: "Revogado pelo DEC LEI.478/72.28.11.1972.PC, DG.IS [277] de 28.11.1972, nos termos do seu artigo 67.º \0\0"

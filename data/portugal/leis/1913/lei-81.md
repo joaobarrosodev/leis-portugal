@@ -24,7 +24,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1913/07/17000/27292729.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogada pelo art. 19.º do Decreto-Lei n.º 42935, com o decreto regulamentar do art. 17.º, que é o Decreto n.º 42967,
+    de 5 de maio de 1960 («Com fundamento no disposto no artigo 17.º do Decreto-Lei n.º 42935»); a data exata de entrada em
+    vigor não está no texto, por isso fica em branco. Revisto a 16/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:281604:por'
+    detail: Art. 19.º Com o presente diploma e o decreto regulamentar a que se refere o artigo 17.º ficarão revogados a Lei
+      n.º 81, de 23 de Julho de 1913,
 notes: []
 language: por
 version:
@@ -79,6 +90,12 @@ relationships:
     \ único, pelo DEC.3382.22.09.1917.MI, DG.IS [163] de 22.09.1917\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto/3473-1917-496283
   date: '1917-09-22'
+- type: repealed_by
+  target: pt:dre:281604:por
+  label: Revogada pelo art. 19.º do Decreto-Lei n.º 42935, com o decreto regulamentar do art. 17.º, que é o Decreto n.º 42967,
+    de 5 de maio de 1960 («Com fundamento no disposto no artigo 17.º do Decreto-Lei n.º 42935»); a data exata de entrada em
+    vigor não está no texto, por isso fica em branco. Revisto a 16/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:281604:por
   label: "Revogada pelo DEC LEI.42935.21.04.1960.MECO, DG.IS [93] de 21.04.1960, nos termos do seu artigo 19.º\0\0"

@@ -22,7 +22,18 @@ publication:
   supplement: null
   pages: 559 - 614
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/242000000/0055900614.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-21'
+entry_into_force:
+  date: '2026-12-21'
+  rule: no quinto dia após a sua publicação no Diário da República, salvo se o próprio ato de publicação fixar data posterior,
+    e aplica-se aos factos tributários ocorridos depois da sua entrada em vigor
+  method: clausula
+  article: art-34
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

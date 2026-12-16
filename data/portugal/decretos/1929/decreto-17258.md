@@ -24,7 +24,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1929/08/19200/18821885.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 2.º do Decreto-Lei n.º 93/94, com efeitos na entrada em vigor da portaria do art. 1.º (art. 3.º).
+    Essa portaria é a Portaria n.º 1/96, de 3 de janeiro, publicada «nos termos do disposto no artigo 1.º do Decreto-Lei n.º
+    93/94»; não fixa data de entrada em vigor, por isso a data fica em branco. Revisto a 16/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:253861:por'
+    detail: São revogados o Decreto de 17 de Dezembro de 1903, publicado em 22 desse mês, e o Decreto n.º 17258, de 23 de
+      Agosto de 1929.
 notes: []
 language: por
 version:
@@ -90,6 +101,12 @@ relationships:
     \ DG.IS [150] de 30.06.1961\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/43763-1961-172901
   date: '1961-06-30'
+- type: repealed_by
+  target: pt:dre:253861:por
+  label: Revogado pelo art. 2.º do Decreto-Lei n.º 93/94, com efeitos na entrada em vigor da portaria do art. 1.º (art. 3.º).
+    Essa portaria é a Portaria n.º 1/96, de 3 de janeiro, publicada «nos termos do disposto no artigo 1.º do Decreto-Lei n.º
+    93/94»; não fixa data de entrada em vigor, por isso a data fica em branco. Revisto a 16/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:253861:por
   label: "Revogado pelo DEC LEI.93/94.1994.04.07.MA, DR.IS-A [81], a partir da data da entrada em vigor da Port prevista no\

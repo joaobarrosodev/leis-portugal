@@ -23,7 +23,17 @@ publication:
   supplement: null
   pages: 19 - 53
   pdf_url: https://files.diariodarepublica.pt/1s/2026/12/23800/0001900053.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2027-01-09'
+entry_into_force:
+  date: '2027-01-09'
+  rule: 30 dias após a data da sua publicação, com exceção do disposto no número seguinte
+  method: clausula
+  article: art-8
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

@@ -24,7 +24,18 @@ publication:
   supplement: null
   pages: 2 - 4
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/236000001/0000200004.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-07'
+entry_into_force:
+  date: '2026-12-07'
+  rule: 'na data da sua publicação e aplica-se a todos os procedimentos de abertura de novas farmácias, de transferência da
+    localização de farmácias com pedidos conflituantes e de autorização de instalação de '
+  method: clausula
+  article: n-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

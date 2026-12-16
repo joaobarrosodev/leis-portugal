@@ -23,6 +23,16 @@ publication:
   pages: 443 - 452
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/240000000/0044300452.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no dia seguinte após a sua publicação nos termos legais, após a sua aprovação pela Junta de Freguesia e Assembleia
+    de Freguesia de Moimenta da Beira
+  method: clausula
+  article: art-24
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

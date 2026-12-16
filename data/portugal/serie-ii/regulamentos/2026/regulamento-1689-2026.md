@@ -24,7 +24,18 @@ publication:
   supplement: null
   pages: 656 - 658
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/242000000/0065600658.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-17'
+entry_into_force:
+  date: '2026-12-17'
+  rule: no dia seguinte ao da sua publicação no Diário da República
+  method: clausula
+  article: art-11
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: no dia da mudança dos eleitos locais elegíveis no mandato 2025/2029, sendo renovável apenas se a nova equipa eleita
+    ser favorável a este apoio, com as devidas adaptações
 end_of_validity_date: null
 legal_status: unknown
 notes: []

@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 2 - 2
   pdf_url: https://files.diariodarepublica.pt/1s/2026/12/24000/0000200002.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-15'
+entry_into_force:
+  date: '2026-12-15'
+  rule: no dia seguinte ao da sua publicação e
+  method: clausula
+  article: n-3
+  effects_date: '2026-12-29'
+  effects_rule: a partir de 29 de dezembro de 2026
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes: []

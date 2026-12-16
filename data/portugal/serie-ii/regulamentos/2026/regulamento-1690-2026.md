@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 661 - 676
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/242000000/0066100676.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-21'
+entry_into_force:
+  date: '2026-12-21'
+  rule: 5 dias após a sua publicação de acordo com artigo 140.º do CPA (Código do Procedimento Administrativo)
+  method: clausula
+  article: art-47
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

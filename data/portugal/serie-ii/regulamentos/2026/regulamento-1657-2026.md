@@ -24,6 +24,15 @@ publication:
   pages: 599 - 603
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/237000000/0059900603.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no dia imediato à sua aprovação pela Assembleia de Freguesia, revogando-se, desta forma, toda a regulamentação anterior
+  method: clausula
+  article: art-19
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

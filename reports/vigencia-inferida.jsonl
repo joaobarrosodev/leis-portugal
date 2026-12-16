@@ -407,7 +407,13 @@
 {"id": "pt:dre:1197651238:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-216-2026.md", "title": "Decreto-Lei n.º 216/2026", "document_type": "decreto-lei", "publication_date": "2026-11-25"}
 {"id": "pt:dre:119847701:por", "path": "data/portugal/leis/2019/lei-19-2019.md", "title": "Lei n.º 19/2019", "document_type": "lei", "publication_date": "2019-02-19"}
 {"id": "pt:dre:1200665673:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-218-2026.md", "title": "Decreto-Lei n.º 218/2026", "document_type": "decreto-lei", "publication_date": "2026-11-26"}
+{"id": "pt:dre:1202480792:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-219-a-2026.md", "title": "Decreto-Lei n.º 219-A/2026", "document_type": "decreto-lei", "publication_date": "2026-12-03"}
+{"id": "pt:dre:1202480842:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-220-2026.md", "title": "Decreto-Lei n.º 220/2026", "document_type": "decreto-lei", "publication_date": "2026-12-07"}
+{"id": "pt:dre:1202480843:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-221-2026.md", "title": "Decreto-Lei n.º 221/2026", "document_type": "decreto-lei", "publication_date": "2026-12-07"}
 {"id": "pt:dre:120272924:por", "path": "data/portugal/leis/2019/lei-22-2019.md", "title": "Lei n.º 22/2019", "document_type": "lei", "publication_date": "2019-02-26"}
+{"id": "pt:dre:1203684886:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-225-2026.md", "title": "Decreto-Lei n.º 225/2026", "document_type": "decreto-lei", "publication_date": "2026-12-10"}
+{"id": "pt:dre:1203684953:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-228-2026.md", "title": "Decreto-Lei n.º 228/2026", "document_type": "decreto-lei", "publication_date": "2026-12-11"}
+{"id": "pt:dre:1203684954:por", "path": "data/portugal/decretos-leis/2026/decreto-lei-229-2026.md", "title": "Decreto-Lei n.º 229/2026", "document_type": "decreto-lei", "publication_date": "2026-12-11"}
 {"id": "pt:dre:120454166:por", "path": "data/portugal/decretos-leis/2019/decreto-lei-32-2019.md", "title": "Decreto-Lei n.º 32/2019", "document_type": "decreto-lei", "publication_date": "2019-03-04"}
 {"id": "pt:dre:120690683:por", "path": "data/portugal/decretos-leis/2019/decreto-lei-34-2019.md", "title": "Decreto-Lei n.º 34/2019", "document_type": "decreto-lei", "publication_date": "2019-03-08"}
 {"id": "pt:dre:120696372:por", "path": "data/portugal/decretos-leis/2019/decreto-lei-35-2019.md", "title": "Decreto-Lei n.º 35/2019", "document_type": "decreto-lei", "publication_date": "2019-03-11"}
@@ -1870,7 +1876,6 @@
 {"id": "pt:dre:918999081:por", "path": "data/portugal/decretos-leis/2025/decreto-lei-81-2025.md", "title": "Decreto-Lei n.º 81/2025", "document_type": "decreto-lei", "publication_date": "2025-05-22"}
 {"id": "pt:dre:919309471:por", "path": "data/portugal/decretos-leis/2025/decreto-lei-81-a-2025.md", "title": "Decreto-Lei n.º 81-A/2025", "document_type": "decreto-lei", "publication_date": "2025-05-23"}
 {"id": "pt:dre:920796196:por", "path": "data/portugal/decretos-leis/2025/decreto-lei-83-2025.md", "title": "Decreto-Lei n.º 83/2025", "document_type": "decreto-lei", "publication_date": "2025-06-06"}
-{"id": "pt:dre:922231851:por", "path": "data/portugal/decretos-leis/2025/decreto-lei-85-2025.md", "title": "Decreto-Lei n.º 85/2025", "document_type": "decreto-lei", "publication_date": "2025-06-24"}
 {"id": "pt:dre:925904929:por", "path": "data/portugal/leis/2025/lei-55-a-2025.md", "title": "Lei n.º 55-A/2025", "document_type": "lei", "publication_date": "2025-07-22"}
 {"id": "pt:dre:925904931:por", "path": "data/portugal/leis/2025/lei-55-c-2025.md", "title": "Lei n.º 55-C/2025", "document_type": "lei", "publication_date": "2025-07-22"}
 {"id": "pt:dre:926481290:por", "path": "data/regional/madeira/decretos-legislativos-regionais/2025/decreto-legislativo-regional-3-2025-m.md", "title": "Decreto Legislativo Regional n.º 3/2025/M", "document_type": "decreto-legislativo-regional", "publication_date": "2025-07-28"}

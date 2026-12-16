@@ -22,7 +22,18 @@ publication:
   supplement: null
   pages: 164 - 170
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/239000000/0016400170.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-12'
+entry_into_force:
+  date: '2026-12-12'
+  rule: no dia seguinte ao da sua publicação no Diário da República, em conformidade com o disposto nos artigos 139.º e 140.º
+    do Código do Procedimento Administrativo
+  method: clausula
+  article: art-15
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

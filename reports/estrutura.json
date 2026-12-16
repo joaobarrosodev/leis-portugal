@@ -1,48 +1,48 @@
 {
- "gerado_em": "2026-12-07",
+ "gerado_em": "2026-12-16",
  "artigos": {
-  "registos": 406121,
-  "com_texto": 310201,
+  "registos": 406234,
+  "com_texto": 310309,
   "por_unidade": {
-   "artigos": 96288,
-   "nenhum": 137588,
-   "numeros": 74436,
-   "so_anexos": 1889
+   "artigos": 96345,
+   "nenhum": 137608,
+   "numeros": 74466,
+   "so_anexos": 1890
   },
-  "com_artigos": 96288,
-  "com_artigos_ou_numeros": 170724,
-  "em_vigor_com_texto": 141904,
-  "em_vigor_com_artigos": 45884,
-  "em_vigor_com_artigos_ou_numeros": 85731,
-  "artigos_identificados": 1786104,
-  "numeros_identificados": 400997,
-  "com_anexos": 10577,
-  "com_numeracao_repetida": 1592,
+  "com_artigos": 96345,
+  "com_artigos_ou_numeros": 170811,
+  "em_vigor_com_texto": 141923,
+  "em_vigor_com_artigos": 45894,
+  "em_vigor_com_artigos_ou_numeros": 85749,
+  "artigos_identificados": 1787406,
+  "numeros_identificados": 401126,
+  "com_anexos": 10583,
+  "com_numeracao_repetida": 1591,
   "ids_duplicados": 0,
-  "so_texto_corrido": 105967,
-  "com_titulos": 66646,
-  "artigos_antes": 63731
+  "so_texto_corrido": 105996,
+  "com_titulos": 66705,
+  "artigos_antes": 63788
  },
  "entrada_em_vigor": {
-  "com_texto": 310201,
+  "com_texto": 310309,
   "por_metodo": {
-   "clausula_com_data": 41519,
-   "clausula_so_regra": 10665,
-   "sem_clausula": 205574,
-   "supletiva": 52443
+   "clausula_com_data": 41561,
+   "clausula_so_regra": 10679,
+   "sem_clausula": 205622,
+   "supletiva": 52447
   },
-  "calculadas_do_texto": 41519,
-  "so_regra": 10665,
-  "supletivas": 52443,
-  "sem_clausula": 205574,
-  "com_data_de_efeitos": 13730,
-  "com_regra_de_efeitos_sem_data": 5876,
-  "com_fim_de_vigencia": 273,
-  "com_clausulas_parciais": 25765,
+  "calculadas_do_texto": 41561,
+  "so_regra": 10679,
+  "supletivas": 52447,
+  "sem_clausula": 205622,
+  "com_data_de_efeitos": 13738,
+  "com_regra_de_efeitos_sem_data": 5880,
+  "com_fim_de_vigencia": 275,
+  "com_clausulas_parciais": 25782,
   "regras_mais_frequentes_sem_data": [
    [
     "no dia útil seguinte ao da sua publicação no diário da república",
-    174
+    175
    ],
    [
     "no dia útil seguinte ao da sua publicação",
@@ -50,7 +50,7 @@
    ],
    [
     "no primeiro dia útil seguinte ao da sua publicação no diário da república",
-    161
+    162
    ],
    [
     "no dia seguinte ao da sua assinatura",
@@ -78,7 +78,7 @@
    ],
    [
     "no primeiro dia útil do mês seguinte ao da sua publicação",
-    89
+    90
    ],
    [
     "no dia seguinte ao da sua aprovação",
@@ -103,23 +103,23 @@
   ],
   "por_jurisdicao_e_serie": {
    "portugal / série I": {
-    "clausula_com_data": 23372,
-    "clausula_so_regra": 3359,
-    "sem_clausula": 86978,
-    "supletiva": 52443
+    "clausula_com_data": 23392,
+    "clausula_so_regra": 3360,
+    "sem_clausula": 87003,
+    "supletiva": 52447
    },
    "portugal / série II": {
-    "clausula_com_data": 13306,
-    "clausula_so_regra": 6960,
-    "sem_clausula": 112044
+    "clausula_com_data": 13327,
+    "clausula_so_regra": 6973,
+    "sem_clausula": 112066
    },
    "regional / série ?": {
     "sem_clausula": 5
    },
    "regional / série I": {
-    "clausula_com_data": 4757,
+    "clausula_com_data": 4758,
     "clausula_so_regra": 334,
-    "sem_clausula": 6117
+    "sem_clausula": 6118
    },
    "regional / série II": {
     "clausula_com_data": 84,
@@ -129,48 +129,48 @@
   }
  },
  "vigencia": {
-  "desconhecidos": 205058,
+  "desconhecidos": 205150,
   "por_categoria": {
    "caducado": 27,
    "conflito": 7,
    "historico_so_pdf": 61891,
-   "revogacao_parcial": 169,
+   "revogacao_parcial": 171,
    "revogacao_por_confirmar": 51,
-   "revogado": 673,
-   "sem_prova": 142240
+   "revogado": 674,
+   "sem_prova": 142329
   },
   "estado_proposto": {
    "not_in_force": 27,
-   "repealed": 673
+   "repealed": 674
   },
-  "resolvidos": 700,
-  "revogacoes_lidas_no_texto": 17639,
-  "diplomas_revogados_no_texto": 15542,
+  "resolvidos": 701,
+  "revogacoes_lidas_no_texto": 17657,
+  "diplomas_revogados_no_texto": 15558,
   "precisao_nos_estados_conhecidos": {
    "texto": {
     "repealed": 295,
     "not_in_force": 9604,
-    "em_vigor": 832,
+    "em_vigor": 835,
     "concordam": 9899,
-    "total": 10731,
-    "taxa": 0.9225
+    "total": 10734,
+    "taxa": 0.9222
    },
    "relacao": {
     "repealed": 0,
     "not_in_force": 20605,
-    "em_vigor": 1132,
+    "em_vigor": 1137,
     "concordam": 20605,
-    "total": 21737,
-    "taxa": 0.9479
+    "total": 21742,
+    "taxa": 0.9477
    }
   },
   "inferidos_em_vigor": {
    "regra": "Diploma legislativo da 1.ª Série publicado de 2014 em diante, com texto, sem revogação conhecida (nenhuma relação «revogado por» no DRE e nenhuma norma revogatória lida no acervo), sem vigência limitada no sumário ou no texto e com a data de entrada em vigor, quando conhecida, já passada.",
    "fonte": "sem_revogacao_conhecida",
-   "diplomas": 1897,
+   "diplomas": 1902,
    "por_tipo": {
     "decreto-legislativo-regional": 321,
-    "decreto-lei": 917,
+    "decreto-lei": 922,
     "decreto-regulamentar": 49,
     "lei": 583,
     "lei-organica": 27
@@ -178,9 +178,9 @@
    "fora_da_regra": {
     "ainda_sem_entrada_em_vigor": 5,
     "anterior_a_2014": 7,
-    "com_revogacao_ou_caducidade_conhecida": 45,
+    "com_revogacao_ou_caducidade_conhecida": 47,
     "temporario_pelo_sumario": 348,
-    "vigencia_limitada_no_texto": 140
+    "vigencia_limitada_no_texto": 139
    },
    "amostra_verificada": {
     "data": "2026-11-20",
@@ -199,23 +199,23 @@
    "ligada": true
   },
   "texto_contra_dre": {
-   "diplomas": 740,
-   "provas": 747,
+   "diplomas": 743,
+   "provas": 750,
    "por_segmento": {
-    "a": 514,
+    "a": 517,
     "b": 34,
     "c": 199
    },
    "por_segmento_e_tipo": {
     "a": {
      "declaracao": 1,
-     "decreto": 69,
-     "decreto-lei": 61,
+     "decreto": 70,
+     "decreto-lei": 62,
      "decreto-regulamentar": 17,
      "despacho": 3,
      "despacho-normativo": 33,
      "lei": 2,
-     "portaria": 319,
+     "portaria": 320,
      "regulamento": 8,
      "resolucao-conselho-ministros": 1
     },
@@ -332,28 +332,28 @@
     }
    }
   },
-  "provas_manuais": 292
+  "provas_manuais": 296
  },
  "validacao": {
   "amostra": 167,
   "consolidados_no_acervo": 8685,
   "atual": {
    "diplomas": 167,
-   "mesmo_numero_de_artigos": 160,
-   "tudo_igual": 159,
+   "mesmo_numero_de_artigos": 161,
+   "tudo_igual": 160,
    "partes_iguais": 166,
    "artigos_dre": 6473,
-   "artigos_parser": 6463,
-   "epigrafes_iguais": 6251
+   "artigos_parser": 6462,
+   "epigrafes_iguais": 6357
   },
   "original": {
    "diplomas": 145,
-   "mesmo_numero_de_artigos": 142,
-   "tudo_igual": 142,
+   "mesmo_numero_de_artigos": 143,
+   "tudo_igual": 143,
    "partes_iguais": 142,
    "artigos_dre": 5782,
-   "artigos_parser": 5776,
-   "epigrafes_iguais": 5647
+   "artigos_parser": 5775,
+   "epigrafes_iguais": 5753
   },
   "diferencas": [
    {
@@ -375,28 +375,6 @@
       "",
       "3.º",
       "Modelos"
-     ]
-    }
-   },
-   {
-    "path": "data/portugal/decretos-leis/2015/decreto-lei-4-2015.md",
-    "artigos_parser": 213,
-    "artigos_dre": 212,
-    "mesmo_numero_de_artigos": false,
-    "numeros_iguais": 106,
-    "epigrafes_iguais": 106,
-    "partes_iguais": true,
-    "primeira_diferenca": {
-     "posicao": 106,
-     "parser": [
-      "Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO",
-      "96.º",
-      "Objeto"
-     ],
-     "dre": [
-      "Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO",
-      "97.º",
-      "Petições"
      ]
     }
    },

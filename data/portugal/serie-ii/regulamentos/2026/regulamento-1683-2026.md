@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 391 - 414
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/241000000/0039100414.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2026-12-15'
+entry_into_force:
+  date: '2026-12-15'
+  rule: após a publicação no Diário da República
+  method: clausula
+  article: art-41
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

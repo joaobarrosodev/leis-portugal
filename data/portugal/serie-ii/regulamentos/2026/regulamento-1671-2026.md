@@ -22,7 +22,17 @@ publication:
   supplement: null
   pages: 351 - 370
   pdf_url: https://files.diariodarepublica.pt/2s/2026/12/239000000/0035100370.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '2027-01-01'
+entry_into_force:
+  date: '2027-01-01'
+  rule: no dia 1 de janeiro de 2027, desde que tenha sido previamente publicado no Diário da República
+  method: clausula
+  article: art-67
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
 notes: []

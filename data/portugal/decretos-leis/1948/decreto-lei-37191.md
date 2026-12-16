@@ -24,7 +24,18 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1948/11/27400/13061308.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 36.º do Decreto-Lei n.º 45331 quando entrassem em vigor os regimes tributários correspondentes;
+    o art. 97.º do Decreto n.º 46066 (regulamento do DL 45331) fixou essa entrada em vigor em 1 de janeiro de 1965. Revisto
+    a 16/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:687852:por'
+    detail: Art. 36.º Ficam revogados o Decreto-Lei n.º 37191, de 24 de Novembro de 1948, e o Decreto-Lei n.º 43708, de 22
+      de Maio de 1961, a partir do momento em que entrarem em vigor as correspondentes disposições do presente decreto-lei.
 notes: []
 language: por
 version:
@@ -111,6 +122,13 @@ relationships:
     \ do presente diploma\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/45331-1963-687852
   date: '1963-10-28'
+- type: repealed_by
+  target: pt:dre:687852:por
+  label: Revogado pelo art. 36.º do Decreto-Lei n.º 45331 quando entrassem em vigor os regimes tributários correspondentes;
+    o art. 97.º do Decreto n.º 46066 (regulamento do DL 45331) fixou essa entrada em vigor em 1 de janeiro de 1965. Revisto
+    a 16/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
+  date: '1965-01-01'
 article_structure:
   article_count: 0
   section_count: 0

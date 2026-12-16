@@ -34,7 +34,13 @@ entry_into_force:
   end_date: null
   end_rule: null
 end_of_validity_date: null
-legal_status: unknown
+legal_status: repealed
+legal_status_basis:
+  source: norma_revogatoria
+  evidence:
+  - status: repealed
+    provenance: 'norma revogatória: pt:dre:1204759033:por#art-11'
+    detail: É revogado o [Decreto Regulamentar Regional n.º 3/2023/M], de 10 de janeiro.
 notes: []
 language: por
 version:
