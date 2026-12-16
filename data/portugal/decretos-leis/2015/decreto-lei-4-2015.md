@@ -93,18 +93,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/4/2015/p/cons/20230228/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-105602322
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-105602322
-  retrieved_at: '2026-10-22T12:09:22Z'
+  retrieved_at: '2026-12-16T15:21:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4bb73cffbc8cf62a22135dcb41dc3777d4a6be64ad5ca5a79c4438eae4ea7693
+  source_sha256: 80a20a72d3ee27643201000e428d058a27f6e478c26c63657fb1a60bb6b38e5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:09:22Z'
+  generated_at: '2026-12-16T15:21:33Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-4-2015.versoes.json.
 reuse:
   status: permitted
@@ -178,7 +178,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:09:22Z'
+  checked_at: '2026-12-16T15:21:33Z'
   warnings: []
   errors: []
 ---
@@ -967,6 +967,8 @@ a) A falta de introdução dos respetivos valores ou fórmulas de cálculo nas p
 
 b) No prazo de cinco dias contados do início do procedimento, sejam inseridos os respetivos valores ou fórmulas de cálculo nas plataformas e notificado o interessado para proceder ao seu pagamento.
 
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
 
 ###### Artigo 63.º — Comunicações por telefax, telefone ou meios eletrónicos
@@ -1365,6 +1367,8 @@ d) A decisão final não seja proferida dentro dos 180 dias seguintes à instaur
 
 7 - O parecer não pode ser emitido após o decurso do prazo previsto no n.º 3.
 
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+
 > Nota: [Artigo 11.º, Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583) O disposto no artigo 92.º do Código do Procedimento Administrativo, na redação que lhes é dada pela presente lei, aplica-se aos procedimentos administrativos que se iniciem após 1 de dezembro de 2020.
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
@@ -1390,12 +1394,6 @@ O procedimento extingue-se pela tomada da decisão final ou por qualquer dos out
 2 - A declaração da extinção a que se refere o número anterior é sempre fundamentada, podendo ser impugnada nos termos gerais.
 
 ## Título II — Procedimento do regulamento e do ato administrativo
-
-Artigo 96.º
-
-Objeto
-
-Além do disposto no título anterior, o procedimento do regulamento e do ato administrativo regem-se, respetivamente, pelos capítulos I e II do presente título.
 
 ###### Artigo 96.º — Objeto
 
@@ -1540,6 +1538,8 @@ O disposto na presente secção é aplicável, com as devidas adaptações, às 
 3 - Sem prejuízo do disposto no n.º 1, devem os órgãos e agentes administrativos procurar suprir oficiosamente as deficiências dos requerimentos, de modo a evitar que os interessados sofram prejuízos por virtude de simples irregularidades ou de mera imperfeição na formulação dos seus pedidos.
 
 4 - São liminarmente rejeitados os requerimentos não identificados e aqueles cujo pedido seja ininteligível.
+
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
 
@@ -1699,6 +1699,8 @@ d) For suscetível de causar dano moral ou material ao próprio interessado ou a
 
 4 - As situações previstas no n.º 2 só suspendem a contagem de prazos a partir do décimo dia após a sua receção pelo interessado sem que este as observe.
 
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
 
 ###### Artigo 118.º — Forma da prestação de informações ou da apresentação de provas
@@ -1734,6 +1736,8 @@ d) For suscetível de causar dano moral ou material ao próprio interessado ou a
 4 - O disposto no número anterior não prejudica a realização de audiência prévia adicional em virtude de ocorrência de factos supervenientes que alterem o sentido da decisão.
 
 5 - A realização da audiência não suspende a contagem de prazos em procedimentos administrativos.
+
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
 
@@ -1801,6 +1805,8 @@ Salvo se outra coisa resultar da lei ou da natureza das relações a estabelecer
 
 6 - Os procedimentos de iniciativa oficiosa, passíveis de conduzir à emissão de uma decisão com efeitos desfavoráveis para os interessados caducam, na ausência de decisão, no prazo de 120 dias.
 
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+
 > Nota: [Artigo 11.º, Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583) O disposto no artigo 128.º do Código do Procedimento Administrativo, na redação que lhes é dada pela presente lei, aplica-se aos procedimentos administrativos que se iniciem após 1 de dezembro de 2020.
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
@@ -1824,6 +1830,8 @@ Sem prejuízo do disposto no n.º 2 do artigo 13.º e no artigo seguinte, a falt
 5 - A interpelação a que se refere o número anterior deve ser efetuada decorridos 10 dias, a contar do termo do prazo para a autorização ou aprovação, devendo o órgão competente, nesse caso, emiti-las no prazo de 20 dias.
 
 6 - A falta de pagamento de taxas ou despesas não impede a formação de deferimento tácito.
+
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
 

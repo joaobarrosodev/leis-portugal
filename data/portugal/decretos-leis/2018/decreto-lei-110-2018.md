@@ -76,7 +76,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/110/2018/12/10/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-117279941
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-117279941
-  retrieved_at: '2026-10-22T13:57:37Z'
+  retrieved_at: '2026-12-16T15:22:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-09-29T00:00:00Z'
@@ -87,7 +87,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:57:37Z'
+  generated_at: '2026-12-16T15:22:28Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-110-2018.versoes.json.
 reuse:
   status: permitted
@@ -185,16 +185,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:57:37Z'
+  checked_at: '2026-12-16T15:22:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 110/2018
-
-Decreto-Lei n.º 110/2018
-
-de 10 de dezembro
 
 A propriedade industrial assume hoje um papel de enorme relevância para o crescimento económico, para a criação de emprego e para o desenvolvimento do sistema de inovação, conquistando uma importância crescente no valor das empresas, tanto de caráter tecnológico como comercial, ao permitir garantir o retorno dos investimentos que estas realizam em inovação e ao criar vantagens competitivas que lhes permitem responder, com maior eficácia e segurança, aos desafios impostos pela globalização dos mercados.
 
@@ -4116,9 +4112,7 @@ b) Usar ou aplicar, indevidamente, as indicações de patente, de modelo de util
 
 ### Capítulo IV — Processo
 
-#### Secção I
-
-Medidas e procedimentos que visam garantir o respeito pelos direitos de propriedade industrial e pelos segredos comerciais
+#### Secção I — Medidas e procedimentos que visam garantir o respeito pelos direitos de propriedade industrial e pelos segredos comerciais
 
 ##### Subsecção I — Disposições gerais
 

@@ -42,10 +42,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-10-01'
+  consolidation_date: '2026-12-16'
 version_history:
   file: decreto-lei-18-2008.versoes.json
-  count: 19
+  count: 20
   source_lastmod: '2026-11-11'
   versions:
   - date: '2008-01-29'
@@ -363,6 +363,11 @@ version_history:
     - Altera Artigo 1.º-A
     - Altera Artigo 2.º
     - Altera Artigo 5.º
+  - date: '2026-12-16'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/18/2008/p/cons/20251023/pt/html
@@ -377,19 +382,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/18/2008/p/cons/20251023/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475
-  retrieved_at: '2026-12-01T11:55:26Z'
+  retrieved_at: '2026-12-16T15:21:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-11T00:00:00Z'
 integrity:
-  source_sha256: 5d7e4b9034d404729be4f062295d7e75c312c96d0badd7ce9ffd147c69c46e6b
+  source_sha256: 2ab6f80641ea36abf6766498409ec84a127f314cde5234819839e88525e59969
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-01T11:55:26Z'
-  notes: 19 versão(ões); histórico completo em decreto-lei-18-2008.versoes.json.
+  generated_at: '2026-12-16T15:21:27Z'
+  notes: 20 versão(ões); histórico completo em decreto-lei-18-2008.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -706,14 +711,14 @@ relationships:
   source: null
 article_structure:
   article_count: 588
-  section_count: 129
+  section_count: 128
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-01T11:55:26Z'
+  checked_at: '2026-12-16T15:21:27Z'
   warnings: []
   errors: []
 ---
@@ -819,6 +824,8 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621) A partir de 01-01-2018, onde se lê: «Instituto da Construção e do Imobiliário, I. P.» e «Inspeção-Geral das Obras Públicas, Transportes e Comunicações» deve ler-se «Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.»; «Ministro» ou «ministros» deve ler-se «membro do Governo» ou «membros do Governo», respetivamente; «Portaria conjunta» deve ler-se «portaria»; «Pública-privada» ou «públicas-privadas» deve ler-se «público-privada» ou «público-privadas», respetivamente; «Trabalhos a mais» e «trabalhos de suprimento de erros e omissões» deve ler-se «trabalhos complementares»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30
 
 ### Capítulo I — Disposições gerais
 
@@ -1232,9 +1239,11 @@ O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
 2 - As entidades adjudicantes devem pautar-se por critérios de economicidade e de qualidade, de modo a alcançar o resultado mais vantajoso para a satisfação das suas necessidades, e, quando tal se revele adequado, prosseguir objetivos de desenvolvimento sustentável, de inovação e de responsabilidade social.
 
-3 - No respeito pelos limites e vinculações legais aplicáveis, as entidades devem procurar adotar as soluções mais simples e menos onerosas para os operadores económicos e evitar a imposição de formalidades inúteis, bem como de exigências de documentação sobre factos e qualidades a que possam aceder por outras vias.
+3 - No respeito pelos limites e vinculações legais aplicáveis, as entidades adjudicantes devem procurar adotar as soluções mais simples e menos onerosas para os operadores económicos e evitar a imposição de formalidades inúteis, bem como de exigências de documentação sobre factos e qualidades a que possam aceder por outras vias.
 
 4 - As entidades adjudicantes devem assegurar, na formação e na execução dos contratos públicos, que os operadores económicos respeitam as normas aplicáveis em vigor em matéria social, laboral, ambiental, de igualdade de género e de prevenção e combate à corrupção, decorrentes do direito internacional, da União Europeia, nacional ou regional.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -1730,7 +1739,7 @@ f) Sociedade.
 
 ###### Artigo 17.º — Valor estimado do contrato
 
-1 - O valor estimado do contrato corresponde ao preço estimado a pagar pela entidade adjudicante e por terceiros, bem como ao valor de quaisquer contraprestações a efetuar em favor do adjudicatário e ainda ao valor das vantagens que decorram diretamente para este da execução do contrato e que possam ser configuradas como contrapartidas das prestações que lhe incumbem.
+1 - O valor estimado do contrato corresponde ao preço estimado a pagar pela entidade adjudicante e por terceiros, bem como ao valor estimado de quaisquer contraprestações a efetuar em favor do adjudicatário e ainda ao valor estimado das vantagens que decorram diretamente para este da execução do contrato e que possam ser configuradas como contrapartidas das prestações que lhe incumbem.
 
 2 - O valor estimado do contrato, que deve ser indicado no convite ou no programa do procedimento, condiciona a escolha do procedimento, quando esta deva ser feita tendo por base aquele valor, e determina o órgão competente para autorizar a despesa decorrente da celebração do contrato.
 
@@ -1747,6 +1756,8 @@ f) Sociedade.
 8 - [Revogado.]
 
 9 - [Revogado.]
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -1956,9 +1967,11 @@ c) A produção, realização e divulgação de artes do espetáculo ou do audio
 
 11 - As entidades adjudicantes podem recorrer ao procedimento de ajuste direto, nos termos da alínea c) do n.º 1 e desde que verificados os respetivos pressupostos, designadamente, na aquisição de bens e na prestação de serviços no domínio dos sistemas e tecnologias de informação.
 
-12 - Considera-se estarem preenchidos os pressupostos para o recurso ao ajuste direto nos termos da alínea c) do n.º 1, na formação de contratos de empreitada de obras públicas, de locação e de aquisição de bens ou serviços, os que tenham por objeto a realização das intervenções necessárias à reconstrução e reabilitação de áreas afetadas e à prestação de apoio a pessoas singulares e coletivas na sequência da verificação de eventos que impliquem uma declaração de estado de sítio, de estado de emergência ou de situação de calamidade.
+12 - Considera-se estarem preenchidos os pressupostos para o recurso ao ajuste direto nos termos da alínea c) do n.º 1, na formação de contratos de empreitada de obras públicas, de locação e de aquisição de bens ou serviços que tenham por objeto a realização das intervenções necessárias à reconstrução e reabilitação de áreas afetadas e à prestação de apoio a pessoas singulares e coletivas na sequência da verificação de eventos que impliquem uma declaração de estado de sítio, de estado de emergência ou de situação de calamidade.
 
 13 - O ajuste direto pode ser adotado com fundamento no número anterior apenas pelo período de um ano após o termo da vigência da declaração de estado de sítio, de estado de emergência ou de situação de calamidade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -2386,6 +2399,8 @@ g) O impacto previsível no desenvolvimento ou na reconversão do país ou da re
 
 Quando o contrato a celebrar por uma das entidades adjudicantes referidas nas alíneas a), b) e d) do n.º 1 do artigo 2.º configure, nos termos de legislação própria, uma parceria público-privada, a decisão de contratar compete, conjuntamente, ao membro do Governo ou ao membro do Governo Regional responsável pela área das finanças e ao membro do Governo ou ao membro do Governo Regional da tutela sectorial, consoante o caso.
 
+> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à décima primeira alteração ao Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, é repristinado o artigo 37.º na redação do Decreto-Lei n.º 18/2008, de 29 de janeiro.
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01.
 
 ###### Artigo 38.º — Decisão de escolha do procedimento
@@ -2572,7 +2587,7 @@ f) Do plano de prevenção e gestão de resíduos de construção e demolição,
 
 a) Não seja integrado pelo projeto de execução previsto no n.º 1 ou pelo programa preliminar previsto na parte final do n.º 1 do artigo 43.º-A;
 
-b) Seja elaborado em violação do disposto no n.º 2;
+b) [Revogada.]
 
 c) O projecto de execução nele integrado não esteja acompanhado dos elementos previstos no n.º 5;
 
@@ -2591,6 +2606,8 @@ c) Se, no prazo de cinco dias após notificação pelo tribunal para, querendo, 
 11 - [Revogado.]
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 112/2025 - Diário da República n.º 205/2025, Série I de 2025-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2025-941702850) As alterações ao presente artigo produzidas pelo Decreto-Lei n.º 112/2025 são aplicáveis aos procedimentos de formação de contratos públicos iniciados após 28 de outubro de 2025.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -2822,13 +2839,15 @@ b) Micro, pequenas ou médias empresas devidamente certificadas nos termos da le
 
 i) Contratos de locação ou aquisição de bens móveis ou de aquisição de serviços de valor inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º, consoante o caso;
 
-ii) Contratos de empreitada e de concessão de obras públicas e de concessão de serviços e de obras públicas de valor estimado inferior a 500 000 €;
+ii) Contratos de empreitada e de concessão de obras públicas e de concessão de serviços de valor estimado inferior a 500 000 €;
 
 c) Entidades com sede e atividade efetiva no território da entidade intermunicipal em que se localize a entidade adjudicante, em procedimentos promovidos por entidades intermunicipais, associações de autarquias locais, autarquias locais ou empresas locais para a formação de contratos de locação ou aquisição de bens ou móveis ou aquisição de serviços de uso corrente, de valor inferior ao limiar referido na alínea c) do n.º 3 do artigo 474.º, e desde que os mesmos não revelem interesse transfronteiriço certo;
 
 d) Startups reconhecidas nos termos do artigo 2.º da [Lei n.º 21/2023](https://diariodarepublica.pt/dr/detalhe/lei/21-2023-213498830), de 25 de maio, em procedimentos para a formação de contratos de locação ou aquisição de bens móveis ou de aquisição de serviços de valor estimado inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º, consoante o caso, e desde que os mesmos não revelem interesse transfronteiriço certo.
 
 2 - Quando a participação no procedimento se encontrar reservada nos termos do número anterior, o anúncio deve fazer referência ao presente artigo.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -3258,7 +3277,7 @@ l) Que sejam apresentadas por concorrentes em violação do disposto nas regras 
 
 m) Nos casos de incumprimento da obrigação a que se refere o n.º 3 do artigo 56.º ou de prestação de falsas declarações, nos termos do n.º 4 do mesmo artigo;
 
-n) Que não sejam constituídas pelos documentos comprovativos do preenchimento de requisitos mínimos de capacidade técnica ou financeira, nos casos previstos no artigo 161.º-D do presente diploma.
+n) Que não sejam constituídas pelos documentos comprovativos do preenchimento de requisitos mínimos de capacidade técnica ou financeira, nos casos previstos no artigo 161.º-D.
 
 3 - São igualmente excluídas as propostas cuja análise revele:
 
@@ -3287,6 +3306,8 @@ i) Que, na avaliação técnica prevista no artigo 161.º-E, não atingem a pont
 6 - Nos casos previstos nas alíneas f) e i) do n.º 2 deve ser proposta a exclusão de todas as propostas variantes, a qual não implica a exclusão da proposta base.
 
 7 - A exclusão de quaisquer propostas com fundamento no disposto na alínea e) do n.º 3, devido ao facto de o operador económico ter obtido um auxílio estatal e não poder provar que o mesmo é compatível com o mercado interno na aceção do artigo 107.º do Tratado sobre o Funcionamento da União Europeia, deve ser comunicada à Autoridade da Concorrência e, quando o anúncio do respetivo procedimento tenha sido publicado no Jornal Oficial da União Europeia, também à Comissão Europeia.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -4380,11 +4401,9 @@ Os concorrentes devem fazer-se representar nas sessões de negociação pelos se
 
 > Alterado pelo/a Artigo 27.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
-#### Secção II — Regime geral
+#### Secção II — Consulta prévia especial
 
-#### Secção III — Consulta prévia especial
-
-> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 ###### Artigo 127.º-A — Noção e regime de consulta prévia especial
 
@@ -4392,7 +4411,9 @@ Os concorrentes devem fazer-se representar nas sessões de negociação pelos se
 
 2 - A consulta prévia especial rege-se, com as necessárias adaptações, pelas disposições que regulam a consulta prévia de regime geral, em tudo o que não esteja especialmente previsto na presente secção.
 
-3 - À consulta prévia especial é aplicável o disposto nos n.ºs 2 a 6 do artigo 161.º-B.
+3 - À consulta prévia especial é aplicável o disposto no artigo 161.º-B.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -4428,11 +4449,11 @@ b) Igual ou superior aos limiares referidos nas alíneas b) ou c) do n.º 3 ou n
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
-#### Secção IV — Ajuste direto simplificado
+#### Secção III — Ajuste direto simplificado
 
-> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
 ###### Artigo 128.º — Tramitação
 
@@ -4954,11 +4975,13 @@ b) A reduzir para três dias o prazo de pronúncia dos concorrentes sobre o rela
 
 a) Proceder ao depósito em dinheiro por falta de liquidez, comprovada por termo de revisor oficial de contas ou de contabilista certificado; e
 
-b) Obtenha seguro da execução do contrato a celebrar ou declaração de assunção de responsabilidade solidária, nos termos do disposto no n.º 4 do artigo 88.º, junto de, pelo menos, duas entidades seguradoras ou bancárias.
+b) Obter seguro da execução do contrato a celebrar ou declaração de assunção de responsabilidade solidária, nos termos do disposto no n.º 4 do artigo 88.º, junto de, pelo menos, duas entidades seguradoras ou bancárias.
 
 3 - Quando, no caso previsto no número anterior, não tenha sido exigida a prestação de caução, é aplicável o disposto no n.º 3 do artigo 88.º
 
 4 - Os prazos de apresentação de impugnações, de pronúncia dos contrainteressados e de decisão de impugnações administrativas previstos nos artigos 270.º, 273.º e 274.º são de três dias.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -4966,9 +4989,11 @@ b) Obtenha seguro da execução do contrato a celebrar ou declaração de assun�
 
 Além dos elementos indicados no artigo 132.º, sendo adotado o regime de flexibilização do concurso público, o programa do concurso deve indicar as regras específicas que a entidade adjudicante decida adotar, bem como, quando seja o caso:
 
-a) Os requisitos mínimos de capacidade técnica e ou financeira que os candidatos devem preencher e a exigência de apresentação, conjuntamente com a proposta, dos documentos comprovativos do preenchimento dos referidos requisitos;
+a) Os requisitos mínimos de capacidade técnica e ou financeira que os concorrentes devem preencher e a exigência de apresentação, conjuntamente com a proposta, dos documentos comprovativos do preenchimento dos referidos requisitos;
 
 b) A pontuação mínima na avaliação técnica, se for adotada a avaliação faseada das propostas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -4986,9 +5011,11 @@ b) A pontuação mínima na avaliação técnica, se for adotada a avaliação f
 
 2 - Entende-se por:
 
-a) Avaliação técnica da proposta, a avaliação, efetuada nos termos do n.º 2 do artigo 74.º, dos fatores correspondentes a aspetos da execução do contrato a celebrar submetidos à concorrência pelo caderno de encargos diferentes do preço ou do custo;
+a) Avaliação técnica da proposta, a avaliação, efetuada nos termos do n.º 2 do artigo 74.º, nos fatores correspondentes a aspetos da execução do contrato a celebrar submetidos à concorrência pelo caderno de encargos diferentes do preço ou do custo;
 
 b) Avaliação global das propostas, a avaliação, efetuada de acordo com o modelo previsto no artigo 139.º, em todos os fatores correspondentes a aspetos da execução do contrato a celebrar submetidos à concorrência pelo caderno de encargos, das propostas que tenham atingido a pontuação mínima na avaliação técnica.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -5066,7 +5093,9 @@ u) A indicação de que se trata de um contrato reservado, nos termos dos artigo
 
 5 - [Revogado.]
 
-6 - O programa do concurso pode ainda conter regras destinadas a proteger o caráter confidencial das informações contidas nas peças do procedimento, bem como quaisquer regras específicas sobre o procedimento de concursos públicos consideradas convenientes pela entidade adjudicante, desde que não tenham por efeito impedir, restringir ou falsear a concorrência.
+6 - O programa do concurso pode ainda conter regras destinadas a proteger o caráter confidencial das informações contidas nas peças do procedimento, bem como quaisquer regras específicas sobre o procedimento consideradas convenientes pela entidade adjudicante, desde que não tenham por efeito impedir, restringir ou falsear a concorrência.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -5114,7 +5143,9 @@ e) [Revogada.]
 
 ###### Artigo 165.º-A — Recurso às capacidades de terceiros
 
-Para efeitos da verificação do cumprimento dos requisitos mínimos de capacidade técnica, os candidatos podem recorrer às capacidades de outras entidades, independentemente do vínculo que com elas estabeleça.
+Para efeitos da verificação do cumprimento dos requisitos mínimos de capacidade técnica, os candidatos podem recorrer às capacidades de outras entidades, independentemente do vínculo que com elas estabeleçam.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -5422,7 +5453,7 @@ a) Apresentar os documentos comprovativos do cumprimento dos requisitos mínimos
 
 b) Confirmar, se for o caso, os compromissos assumidos por terceiras entidades relativos aos requisitos referidos na alínea anterior.
 
-3 - A decisão de qualificação caduca quanto ao candidato que, no prazo fixado no programa do concurso ou na notificação a que se refere o n.º 1:
+3 - A decisão de qualificação caduca quanto ao candidato que, no prazo fixado no programa do concurso ou na notificação a que se refere o n.º 2:
 
 a) Não apresente qualquer um dos documentos comprovativos do cumprimento dos requisitos mínimos de capacidade técnica e financeira exigidos no programa do concurso;
 
@@ -5433,6 +5464,8 @@ c) Não apresente a confirmação dos compromissos assumidos por terceiras entid
 4 - Sempre que se verifique um facto que determine a caducidade da qualificação nos termos do número anterior, o órgão competente para a decisão de contratar deve notificar o candidato relativamente ao qual o facto ocorreu, fixando-lhe um prazo, não superior a cinco dias, para que se pronuncie, por escrito, ao abrigo do direito de audiência prévia, sendo aplicável, com as necessárias adaptações, o disposto nos n.ºs 1, 4 e 6 do artigo 86.º
 
 5 - Os candidatos qualificados passam à fase seguinte em condições de igualdade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -5470,11 +5503,13 @@ k) [Revogada.]
 
 3 - [Revogado.]
 
-4 - O convite pode ainda conter quaisquer regras destinadas a proteger o caráter confidencial das informações contidas nas peças do procedimento, bem como quaisquer específicas sobre o procedimento de concurso público consideradas convenientes pela entidade adjudicante, desde que não tenham por efeito impedir, restringir ou falsear a concorrência.
+4 - O convite pode ainda conter quaisquer regras destinadas a proteger o caráter confidencial das informações contidas nas peças do procedimento, bem como quaisquer regras específicas sobre o procedimento consideradas convenientes pela entidade adjudicante, desde que não tenham por efeito impedir, restringir ou falsear a concorrência.
 
 5 - [Revogado.]
 
 6 - As normas do convite prevalecem sobre quaisquer indicações constantes dos anúncios com elas desconformes, mas as normas contidas no programa do concurso prevalecem sobre aquelas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -5660,9 +5695,11 @@ c) Apresentação e análise das propostas e adjudicação.
 
 1 - O procedimento do diálogo concorrencial é publicitado no Diário da República através de anúncio conforme modelo aprovado por portaria dos ministros responsáveis pela edição do Diário da República e pelas áreas das finanças e das obras públicas.
 
-2 - No caso de contratos de empreitada ou de concessão de obras públicas, de concessão de serviços, de contratos de locação ou de aquisição de bens móveis ou de contratos de aquisição de serviços, deve ainda ser publicado anúncio do diálogo concorrencial nos termos do disposto nos n.ºs 1 e 2 ou no n.º 2 do artigo 131.º
+2 - No caso de contratos de empreitada ou de concessão de obras públicas, de concessão de serviços, de contratos de locação ou de aquisição de bens móveis ou de contratos de aquisição de serviços, deve ainda ser publicado anúncio do diálogo concorrencial nos termos do disposto nos n.ºs 1 a 3 do artigo 131.º
 
 3 - Ao anúncio referido no número anterior é aplicável, com as necessárias adaptações, o disposto nos n.ºs 5 a 7 do artigo 131.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -7086,7 +7123,9 @@ O contraente público não pode assumir direitos ou obrigações manifestamente 
 
 3 - [Revogado.]
 
-4 - O efeito anulatório previsto no n.º 2 pode ser afastado por decisão judicial ou arbitral, quando, ponderados os interesses públicos e privados em presença e a gravidade da ofensa geradora do vício do ato procedimental em causa, tais efeitos se revelem desproporcionados ou contrários à boa-fé.
+4 - O efeito anulatório previsto no n.º 2 pode ser afastado por decisão judicial ou arbitral, quando, ponderados os interesses públicos e privados em presença e a gravidade da ofensa geradora do vício do ato procedimental em causa, tal efeito se revele desproporcionado ou contrário à boa-fé.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -7414,6 +7453,8 @@ m) Totais da fatura.
 
 5 - A regulamentação dos aspetos complementares da faturação eletrónica é feita por portaria dos membros do Governo responsáveis pelas áreas das finanças e das obras públicas.
 
+> Nota: [Decreto-Lei n.º 14-A/2020 - Diário da República n.º 69/2020, 1º Suplemento, Série I de 2020-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-a-2020-131228424) Com a presente publicação, é aplicável até 31 de dezembro de 2020, os cocontratantes poderem utilizar mecanismos de faturação diferentes dos previstos no artigo 299.º-B do Código dos Contratos Públicos. O prazo é alargado até 30 de junho de 2021 para as pequenas e médias empresas e até 31 de dezembro de 2021 para as microempresas, definidas nos termos da Recomendação 2003/361/CE, da Comissão Europeia, de 6 de maio de 2003, e para as entidades públicas enquanto entidades cocontratantes.
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 ###### Artigo 300.º — Revisão de preços
@@ -7580,13 +7621,15 @@ e) Se, independentemente do seu valor, não for uma modificação substancial.
 
 2 - Para os efeitos previstos na alínea c) do número anterior, entende-se por trabalhos, serviços ou bens complementares aqueles cuja espécie ou quantidade não esteja prevista no contrato e cuja realização ou aquisição se revele necessária.
 
-3 - Para os efeitos previstos na alínea e) do número anterior, entende-se como substancial a modificação que torna o contrato materialmente diferente do contrato inicial e, em qualquer caso, aquela que implicar uma das seguintes situações:
+3 - Para os efeitos previstos na alínea e) do n.º 1, entende-se como substancial a modificação que torna o contrato materialmente diferente do contrato inicial e, em qualquer caso, aquela que implicar uma das seguintes situações:
 
 a) Introduz condições que, se inicialmente previstas no caderno de encargos, teriam ocasionado no procedimento pré-contratual, de forma objetivamente demonstrável, a alteração da qualificação dos candidatos, a alteração da ordenação das propostas avaliadas, a não exclusão ou a apresentação de outras candidaturas ou propostas;
 
-b) Altera o equilíbrio económico do contrato a favor do cocontratante, colocando-o numa situação mais favorável do que a resultante do equilíbrio economicamente estabelecido;
+b) Altera o equilíbrio económico do contrato a favor do cocontratante, colocando-o numa situação mais favorável do que a resultante do equilíbrio inicialmente estabelecido;
 
 c) Alarga consideravelmente o âmbito do contrato.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -7634,9 +7677,11 @@ c) Alarga consideravelmente o âmbito do contrato.
 
 ###### Artigo 314.º-A — Alteração das circunstâncias
 
-1 - Se as circunstâncias em que as partes fundaram a decisão de contratar tiverem sofrido uma alteração anormal e imprevisível, tem a parte lesada direito a uma compensação financeira, desde que a exigência das obrigações por ela assumida afete gravemente os princípios da boa-fé e não esteja coberta pelos riscos próprios do contrato.
+1 - Se as circunstâncias em que as partes fundaram a decisão de contratar tiverem sofrido uma alteração anormal e imprevisível, tem a parte lesada direito a uma compensação financeira, desde que a exigência das obrigações por ela assumidas afete gravemente os princípios da boa-fé e não esteja coberta pelos riscos próprios do contrato.
 
 2 - A compensação financeira a que se refere o número anterior é fixada segundo critérios de equidade, por acordo entre as partes ou por decisão judicial ou arbitral.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -7760,7 +7805,7 @@ b) Do preenchimento, por parte do potencial cessionário, dos requisitos de habi
 
 2 - Por razões relativas ao respetivo objeto, o contrato pode exigir que determinadas prestações contratuais críticas sejam executadas diretamente pelo cocontratante.
 
-3 - A estipulação contratual referida no n.º 1 deve ser adequada e limitada ao necessário e não pode ter por efeito restringir, limitar ou falsear a concorrência garantida pelo disposto no presente Código relativamente à formação do contrato.
+3 - A estipulação contratual referida no n.º 2 deve ser adequada e limitada ao necessário e não pode ter por efeito restringir, limitar ou falsear a concorrência garantida pelo disposto no presente Código relativamente à formação do contrato.
 
 4 - A autorização da subcontratação depende sempre:
 
@@ -7775,6 +7820,8 @@ b) Do preenchimento, por parte do potencial subcontratado, de requisitos mínimo
 7 - O contraente público deve pronunciar-se sobre a proposta do cocontratante no prazo de 30 dias a contar da respetiva apresentação, desde que regularmente instruída.
 
 8 - Se o contraente público não efetuar nenhuma comunicação ao cocontratante dentro do prazo previsto no número anterior, considera-se que a proposta deste foi atendida.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -8029,6 +8076,8 @@ b) O acompanhamento do contrato, tendo por objetivo a avaliação dos seus custo
 2 - A modificação do contrato que configure uma parceria público-privada depende de decisão conjunta dos membros do Governo ou dos membros do Governo Regional responsáveis pelas áreas das finanças e da tutela setorial.
 
 3 - No âmbito da administração indireta do Estado ou das Regiões Autónomas, a decisão de modificação depende de parecer favorável do membro do Governo ou do membro do Governo Regional da tutela setorial.
+
+> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à décima primeira alteração ao Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, é respristinado o artigo 340.º na redação do Decreto-Lei n.º 18/2008, de 29 de janeiro.
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01.
 
@@ -8436,9 +8485,11 @@ b) Tratando-se de trabalhos de espécie diferente ou da mesma espécie de outros
 
 1 - Definidos todos os termos e condições a que deve obedecer a execução dos trabalhos complementares, o dono da obra e o empreiteiro devem proceder à respetiva formalização por escrito.
 
-2 - Quando os trabalhos complementares são executados nos termos do disposto no n.º 7 do artigo 373.º, a publicitação prevista no artigo 315.º é feita através de uma declaração unilateral do dono da obra, da qual deve constar o preço e o prazo indicados na contraproposta referida no n.º 5 do artigo 373.º
+2 - Quando os trabalhos complementares são executados nos termos do disposto no n.º 7 do artigo 373.º, a publicitação prevista no artigo 315.º é feita através de uma declaração unilateral do dono da obra, da qual devem constar o preço e o prazo indicados na contraproposta referida no n.º 5 do artigo 373.º
 
 3 - Sem prejuízo da publicitação referida no número anterior, logo que haja um eventual acordo entre o dono da obra e o empreiteiro sobre o preço e prazo para execução dos trabalhos complementares, esse acordo deve ser publicitado nos termos e para os efeitos do disposto no artigo 315.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -8590,9 +8641,11 @@ f) O prazo de execução das prestações objecto do subcontrato.
 
 2 - Quando as particularidades da obra justifiquem uma especial qualificação técnica do empreiteiro e a mesma tenha sido exigida ao empreiteiro na fase de formação do contrato, o contrato pode subordinar expressamente a subcontratação na fase de execução a autorização do dono da obra, dependente da verificação da capacidade técnica do potencial subcontratado em moldes semelhantes aos que hajam sido exigidos em relação ao empreiteiro.
 
-3 - Salvo nos casos previstos no número anterior, aos quais é aplicável, com as necessárias adaptações, o disposto nos n.ºs 2 a 5 do artigo 320.º, o empreiteiro deve, no prazo de cinco dias após a celebração de cada contrato de subempreitada, comunicar esse facto por escrito ao dono da obra, remetendo-lhe cópia do contrato em causa.
+3 - Salvo nos casos previstos no número anterior, aos quais é aplicável, com as necessárias adaptações, o disposto nos n.ºs 2 a 5 do artigo 319.º-A, o empreiteiro deve, no prazo de cinco dias após a celebração de cada contrato de subempreitada, comunicar esse facto por escrito ao dono da obra, remetendo-lhe cópia do contrato em causa.
 
 4 - Na comunicação prevista no número anterior, o empreiteiro fundamenta a decisão de recorrer à subempreitada e atesta a observância dos limites fixados no artigo 383.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -8858,13 +8911,15 @@ g) Se ocorrerem desvios ao plano de trabalhos nos termos do disposto no n.º 3 d
 
 h) Se não foram corrigidos os defeitos detetados no período de garantia da obra ou se não for repetida a execução da obra com defeito ou substituídos os equipamentos defeituosos, nos termos do disposto no artigo 397.º
 
-2 - Em caso de resolução, o dono da obra deve informar, no prazo de 10 dias após ato de resolução se tornar inimpugnável, o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., para publicitação de tal facto na área pública do portal dos contratos públicos, e, no caso previsto na alínea a) do número anterior, a Autoridade para as Condições de Trabalho.
+2 - Em caso de resolução, o dono da obra deve informar, no prazo de 10 dias após o ato de resolução se tornar inimpugnável, o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., para publicitação de tal facto na área pública do portal dos contratos públicos, e, no caso previsto na alínea a) do número anterior, a Autoridade para as Condições de Trabalho.
 
 3 - O Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., sendo o caso, dá conhecimento da resolução do contrato à entidade que comprova a inscrição na lista oficial de empreiteiros aprovados do país de que seja nacional ou no qual se situe o estabelecimento principal do empreiteiro.
 
 4 - O disposto nos números anteriores não prejudica a aplicação das sanções que se mostrem devidas nos termos da legislação que regula o exercício da atividade de construção.
 
 5 - Resolvido o contrato, o dono da obra toma logo, com a assistência do empreiteiro, posse administrativa da obra.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
@@ -8926,7 +8981,7 @@ A presente secção é aplicável, subsidiariamente, ao contrato de concessão d
 
 ###### Artigo 409.º — Exercício de poderes e prerrogativas de autoridade
 
-1 - As entidades adjudicantes podem conceder a execução ou a conceção e execução de obras públicas, bem como gestão e exploração de serviços, incluindo serviços públicos.
+1 - As entidades adjudicantes podem conceder a execução ou a conceção e execução de obras públicas, bem como a gestão e exploração de serviços, incluindo serviços públicos.
 
 2 - Mediante estipulação contratual, o concessionário pode ser autorizado a exercer os seguintes poderes e prerrogativas de autoridade:
 
@@ -8935,6 +8990,8 @@ a) Expropriação por utilidade pública;
 b) Utilização, proteção e gestão das infraestruturas afetas aos serviços concedidos;
 
 c) Licenciamento e concessão, nos termos da legislação aplicável à utilização do domínio público, da ocupação ou do exercício de qualquer actividade nos terrenos, edificações e outras infra-estruturas que lhe estejam afectas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2026/1 - Diário da República n.º 213/2026, Suplemento, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186), com efeitos a partir de 2026-10-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01.
 
