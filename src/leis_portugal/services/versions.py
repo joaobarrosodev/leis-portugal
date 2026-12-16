@@ -58,6 +58,11 @@ from leis_portugal.sources.dre.source import DreSource
 # ------------------------------------------------------------------------- recolha
 
 
+# Versão que o DRE dá como em vigor hoje sem data de entrada em vigor na cronologia
+# (ids de fragmento novos, como no CCP): fica com a data da recolha e esta nota.
+COLLECTION_DATE_NOTE = "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+
+
 @dataclass
 class HistoryResult:
     history: dict[str, Any]
@@ -103,6 +108,12 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
 
     original = clean_date(diploma.get("DataPublicacao"))
     dates = sorted(set(acts_by_date) | ({original} if original else set())) or [today]
+    # O DRE pode dar para hoje um texto que não dá para a data da última alteração: o mesmo
+    # id de fragmento com outro texto, ou ids novos sem data na cronologia. Pede-se também
+    # o texto de hoje; se trouxer fragmentos novos, fica uma versão com a data da recolha.
+    extra_today = today not in dates and dates[0] < today
+    if extra_today:
+        dates = sorted([*dates, today])
 
     fragments: dict[str, dict[str, Any]] = {}
     versions: list[dict[str, Any]] = []
@@ -110,6 +121,8 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
     latest_raw = b""
     for when in dates:
         snapshot = client.consolidated_snapshot(entry.tipo, entry.ano, entry.frag_id, legis_id, when, header)
+        if not snapshot and extra_today and when == today:
+            continue
         if not snapshot:
             # O DRE às vezes não tem texto para uma das datas (p. ex. a original, ou uma
             # alteração ainda por consolidar): salta-se essa data e fica registada.
@@ -120,17 +133,18 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
             version_id = str((item.get("FragmentoVersao") or {}).get("Id") or "")
             if not version_id:
                 continue
-            if version_id not in fragments:
-                fragments[version_id] = render_fragment(item)
+            # O mesmo id pode vir com outro texto noutra data: fica o da última data pedida.
+            fragments[version_id] = render_fragment(item)
             keys.append(version_id)
         if versions and versions[-1]["fragments"] == keys:
             # Nada mudou no texto nesta data (p. ex. alteração só de efeitos): o ato fica
             # registado, mas não é apresentado como autor da versão anterior.
             versions[-1].setdefault("acts_without_text_change", []).extend({**act, "date": when} for act in acts_by_date.get(when, []))
             continue
-        versions.append(
-            {"date": when, "future": when > today, "acts": list(acts_by_date.get(when, [])), "changes": changes_by_date.get(when, []), "fragments": keys}
-        )
+        version = {"date": when, "future": when > today, "acts": list(acts_by_date.get(when, [])), "changes": changes_by_date.get(when, []), "fragments": keys}
+        if extra_today and when == today:
+            version["date_note"] = COLLECTION_DATE_NOTE
+        versions.append(version)
         if when <= today or not latest_raw:
             latest_raw = json.dumps(
                 [[(item.get("FragmentoVersao") or {}).get("Id"), (item.get("FragmentoVersao") or {}).get("Texto")] for item in snapshot],
@@ -175,10 +189,12 @@ def apply_history(result: HistoryResult, *, acervo: Acervo, dre_source: DreSourc
         record, _ = acervo.read(path)
 
     history_file = acervo.history_path(path)
+    previous = None if created else acervo.read_history(path)
+    keep_collection_dates(history, previous)
     current = version_at(history, today) or history["versions"][0]
     body, number_notes = fix_article_numbers(render_version(history, current, title=record.title))
     summary = summarize(history, history_file.name)
-    if not created and record.version_history == summary and acervo.read_history(path) == json.loads(acervo.render_history(history)):
+    if not created and record.version_history == summary and previous == json.loads(acervo.render_history(history)):
         return path, "unchanged"
 
     now = utc_now()
@@ -232,6 +248,19 @@ def apply_history(result: HistoryResult, *, acervo: Acervo, dre_source: DreSourc
     acervo.write_history(path, history)
     acervo.write(record, body, path)
     return path, "created" if created else "written"
+
+
+def keep_collection_dates(history: dict[str, Any], previous: dict[str, Any] | None) -> None:
+    """Uma versão com a data da recolha que já estava no histórico anterior (os mesmos
+    fragmentos) mantém a data de então: recolher outra vez não a muda de dia."""
+    if not previous:
+        return
+    earlier = {tuple(version["fragments"]): version["date"] for version in previous.get("versions", []) if version.get("date_note")}
+    versions = history["versions"]
+    for index, version in enumerate(versions):
+        old = earlier.get(tuple(version["fragments"])) if version.get("date_note") else None
+        if old and old < version["date"] and (index == 0 or versions[index - 1]["date"] < old):
+            version["date"] = old
 
 
 # ----------------------------------------------------------------------- orquestração

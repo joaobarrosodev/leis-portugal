@@ -51,6 +51,7 @@ def summarize(history: dict[str, Any], file_name: str) -> VersionHistory:
                 amending=version["acts"][0]["id"] if version["acts"] else None,
                 amending_title="; ".join(act["title"] for act in version["acts"] if act.get("title")) or None,
                 changes=version["changes"][:40],
+                date_note=version.get("date_note"),
             )
             for version in history["versions"]
         ],

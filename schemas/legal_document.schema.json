@@ -445,6 +445,9 @@
                 "items": {
                   "type": "string"
                 }
+              },
+              "date_note": {
+                "type": "string"
               }
             }
           }

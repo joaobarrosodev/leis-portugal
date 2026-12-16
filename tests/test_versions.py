@@ -7,7 +7,7 @@ from conftest import record_dict
 from leis_portugal.infrastructure.markdown import read_markdown_record, render_markdown
 from leis_portugal.infrastructure.repository import Acervo
 from leis_portugal.services.validation import validate_repository
-from leis_portugal.services.versions import apply_history, collect_history, render_version, version_at
+from leis_portugal.services.versions import COLLECTION_DATE_NOTE, apply_history, collect_history, render_version, version_at
 from leis_portugal.sources.dre.consolidated import ConsolidatedEntry, parse_sitemap, render_fragment
 
 
@@ -84,7 +84,8 @@ def test_collect_history_deduplicates_versions_and_fragments():
     client = FakeClient()
     result = collect_history(ENTRY, client, today="2026-10-22")
     history = result.history
-    assert client.dates == ["2009-06-15", "2023-02-11", "2024-11-23"]
+    # Também se pede o texto de hoje; é igual ao da última versão e não cria outra.
+    assert client.dates == ["2009-06-15", "2023-02-11", "2024-11-23", "2026-10-22"]
     assert [version["date"] for version in history["versions"]] == ["2009-06-15", "2024-11-23"]
     # A alteração de 2023 não mudou o texto: o ato fica associado à versão anterior.
     assert history["versions"][0]["acts"] == []
@@ -210,3 +211,61 @@ def test_badly_closed_link_in_plain_text_is_left_as_is():
     # CIRC, art. 95.º: o próprio DRE não fecha o `title`; tirar as etiquetas à força apagava «2011/96/CE».
     texto = 'Diretiva n.º <a href="eurlex.asp?id=1" title="Link!�2011/96/CE</a>, do Conselho.'
     assert render_fragment(_fragment("201", "21", 11, "Artigo 95.º", "", texto))["markdown"].endswith(texto)
+
+
+ART1_TODAY = _fragment("102", "12", 11, "Artigo 1.º", "Objeto", "O presente decreto-lei estabelece o regime, com o texto que o DRE dá hoje.")
+ART3_TODAY = _fragment("305", "15", 11, "Artigo 3.º", "Sem data", "Versão nova sem data na cronologia.")
+
+
+class TodayClient(FakeClient):
+    """O DRE dá para hoje outro texto do mesmo id e um fragmento novo sem data na cronologia."""
+
+    def __init__(self, *, new_fragment: bool = True) -> None:
+        super().__init__()
+        self.new_fragment = new_fragment
+
+    def consolidated_snapshot(self, tipo, ano, frag_id, legis_id, when, header):
+        if when >= "2026-01-01":
+            self.dates.append(when)
+            return [PREAMBLE, CHAPTER, ART1_TODAY, ART2_NEW, ART2A, *([ART3_TODAY] if self.new_fragment else [])]
+        return super().consolidated_snapshot(tipo, ano, frag_id, legis_id, when, header)
+
+
+def test_same_fragment_id_keeps_the_text_of_the_last_date():
+    history = collect_history(ENTRY, TodayClient(new_fragment=False), today="2026-10-22").history
+    assert [version["date"] for version in history["versions"]] == ["2009-06-15", "2024-11-23"]
+    assert "com o texto que o DRE dá hoje" in history["fragments"]["102"]["markdown"]
+    assert all("date_note" not in version for version in history["versions"])
+
+
+def test_new_fragments_today_get_the_collection_date_and_a_note(repo_root: Path):
+    history = collect_history(ENTRY, TodayClient(), today="2026-10-22").history
+    last = history["versions"][-1]
+    assert [version["date"] for version in history["versions"]] == ["2009-06-15", "2024-11-23", "2026-10-22"]
+    assert (last["acts"], last["date_note"], last["future"]) == ([], COLLECTION_DATE_NOTE, False)
+    assert "305" in last["fragments"] and "305" not in history["versions"][1]["fragments"]
+
+
+def test_collection_date_stays_when_collected_again(repo_root: Path):
+    record = repo_root / "data/portugal/decretos-leis/2009/decreto-lei-140-2009.md"
+    record.parent.mkdir(parents=True)
+    metadata = record_dict(
+        "pt:dre:494543:por", title="Decreto-Lei n.º 140/2009", official_number="140/2009", publication_date="2009-06-15",
+        identifiers={"dre": "494543", "dre_path": "/dr/detalhe/decreto-lei/140-2009-494543", "eli": None},
+    )
+    record.write_text(render_markdown(metadata, "# Texto antigo"), encoding="utf-8")
+    acervo = Acervo(repo_root)
+
+    apply_history(collect_history(ENTRY, TodayClient(), today="2026-10-22"), acervo=acervo, dre_source=None, today="2026-10-22")
+    updated, body = read_markdown_record(record)
+    assert updated["version_history"]["versions"][-1] == {
+        "date": "2026-10-22", "amending": None, "amending_title": None, "changes": [], "date_note": COLLECTION_DATE_NOTE,
+    }
+    assert "date_note" not in updated["version_history"]["versions"][0]
+    assert "Versão nova sem data na cronologia." in body
+    assert validate_repository(acervo) == []
+
+    # Uma semana depois, o mesmo texto: a versão fica com a data da primeira recolha.
+    again = apply_history(collect_history(ENTRY, TodayClient(), today="2026-10-29"), acervo=acervo, dre_source=None, today="2026-10-29")
+    assert again[1] == "unchanged"
+    assert acervo.read_history(record)["versions"][-1]["date"] == "2026-10-22"

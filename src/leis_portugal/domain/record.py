@@ -104,6 +104,10 @@ class VersionHistoryEntry(_Block):
     amending: str | None = None
     amending_title: str | None = None
     changes: list[str] = field(default_factory=list)
+    # Só quando a data não é a de entrada em vigor (p. ex. a data da recolha).
+    date_note: str | None = None
+
+    _optional_keys = frozenset({"date_note"})
 
 
 @dataclass
