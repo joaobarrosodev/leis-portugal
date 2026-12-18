@@ -99,7 +99,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/854/1994/p/cons/20140314/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1994-115596636
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1994-115596636
-  retrieved_at: '2026-12-18T10:31:31Z'
+  retrieved_at: '2026-12-18T10:46:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -110,7 +110,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:31:31Z'
+  generated_at: '2026-12-18T10:46:08Z'
   notes: 4 versão(ões); histórico completo em portaria-854-94.versoes.json.
 reuse:
   status: permitted
@@ -166,7 +166,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:31:31Z'
+  checked_at: '2026-12-18T10:46:08Z'
   warnings: []
   errors: []
 ---
@@ -291,7 +291,7 @@ ii) No caso de assumir a gestão da exploração de que era trabalhador: em pelo
 
 iii) No caso de primeira instalação: em pelo menos 15%, devendo a nova empresa agrícola ter uma dimensão igual ou superior a quatro unidades de dimensão europeia (UDE).
 
-2 - Para efeitos da alínea f) do número anterior, entende-se por UDE o disposto no artigo 8.º da Decisão da Comissão n.º <a href="eurlex.asp?ano=1985&id=385D0377" title="Link para Decisão da Comunidade Europeia">85/377/CEE</`�, de 7 de Junho.
+2 - Para efeitos da alínea f) do número anterior, entende-se por UDE o disposto no artigo 8.º da Decisão da Comissão n.º 85/377/CEE, de 7 de Junho.
 
 3 - O novo titular poderá ser pessoa colectiva, desde que reúna as condições estabelecidas no n.º 1, com excepção da alínea c), que é exigida para o administrador ou gerente responsável pela exploração.
 

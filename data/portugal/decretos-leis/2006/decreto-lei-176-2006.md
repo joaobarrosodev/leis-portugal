@@ -239,7 +239,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/2006/p/cons/20260617/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575
-  retrieved_at: '2026-12-18T10:15:20Z'
+  retrieved_at: '2026-12-18T10:43:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -250,7 +250,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:15:20Z'
+  generated_at: '2026-12-18T10:43:53Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-176-2006.versoes.json.
 reuse:
   status: permitted
@@ -420,6 +420,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/reg/2004/726/oj
 - type: cites
+  target: celex:32005L0028
+  label: null
+  source: null
+- type: cites
   target: celex:32007R1394
   label: null
   source: null
@@ -472,7 +476,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:15:20Z'
+  checked_at: '2026-12-18T10:43:53Z'
   warnings: []
   errors: []
 ---
@@ -951,7 +955,7 @@ q) Relatório de avaliação dos riscos ambientais colocados pelo medicamento, a
 
 r) [Revogada];
 
-s) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!��141/2000</`�, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
+s) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!��141/2000</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
 
 t) Versão não confidencial dos documentos abrangidos pelo disposto na alínea anterior;
 
@@ -6075,7 +6079,7 @@ No entanto, os documentos podem ser conservados durante mais tempo se os requisi
 
 O promotor ou outro proprietário dos dados deve conservar toda a restante documentação relativa ao ensaio durante o período em que o medicamento é autorizado. Estes dados devem abranger: o protocolo do ensaio, incluindo a fundamentação, os objectivos e a concepção estatística e a metodologia do ensaio, as condições ao abrigo das quais este se processa e é gerido, bem como informações sobre o medicamento experimental, o medicamento de referência e/ou o placebo utilizados; os processos operativos normalizados; todos os pareceres escritos relativos ao protocolo e aos processos; a brochura do investigador; os formulários de notificação de casos relativos a cada um dos participantes no ensaio; o relatório final; o ou os certificados de auditoria, se disponíveis. O promotor ou proprietário subsequente deve conservar o relatório final durante cinco anos após a autorização do medicamento ter sido cancelada.
 
-Além dos ensaios realizados no território da Comunidade Europeia, o titular da autorização de introdução no mercado toma as medidas adicionais necessárias para arquivar a documentação em conformidade com o disposto na Lei n.º 46/2004, de 19 de Agosto, e na Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0028" title="Link para Directiva da Comunidade Europeia">2005/28/CE</`� e aplica as orientações pormenorizadas.
+Além dos ensaios realizados no território da Comunidade Europeia, o titular da autorização de introdução no mercado toma as medidas adicionais necessárias para arquivar a documentação em conformidade com o disposto na Lei n.º 46/2004, de 19 de Agosto, e na Directiva n.º 2005/28/CE e aplica as orientações pormenorizadas.
 
 Deve ser documentada qualquer mudança de propriedade dos dados.
 
@@ -6393,7 +6397,7 @@ c) Avaliação e certificação.
 
 - Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º  da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º 726/2004.
 
-As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</`���.
+As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º 1085/2003.
 
 - Numa segunda fase, no seguimento das disposições dos primeiro, segundo, terceiro e quarto travessões, a autoridade competente que concederá ou concedeu a autorização de introdução no mercado deve ter em conta a certificação, a nova certificação ou a alteração do PMF relativas ao ou aos medicamentos em causa.
 
@@ -6443,7 +6447,7 @@ c) Avaliação e certificação.
 
 - O disposto no primeiro travessão também se aplica a cada vacina que consista numa nova combinação de antigéneos, independentemente de um ou mais desses antigéneos fazerem ou não parte de vacinas já autorizadas na Comunidade.
 
-- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objecto de uma avaliação científica e técnica efectuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!������1085/2003</`�� da Comissão.
+- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objecto de uma avaliação científica e técnica efectuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!������1085/2003</a> da Comissão.
 
 No caso de uma avaliação positiva, a Agência emitirá um certificado de conformidade com a legislação comunitária para o VAMF. O certificado emitido é aplicável em toda a Comunidade.
 
@@ -6599,7 +6603,7 @@ No que respeita ao desenvolvimento da formulação, deve ser fornecido um resumo
 
 5 - Medicamentos órfãos.
 
-- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!���141/2000</`��, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
+- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!���141/2000</a>, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
 
 - Quando um requerente de uma autorização de introdução no mercado para um medicamento órfão invocar as disposições do artigo 20.º e do ponto 1 da parte II do presente anexo (finalidade terapêutica já explorada), a utilização sistemática e documentada da substância em causa pode dizer respeito - como forma de derrogação - à utilização dessa substância de acordo com as disposições da legislação referida na alínea d) do n.º 3 do artigo 2.º
 

@@ -91,7 +91,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/183/2009/p/cons/20201210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518175
-  retrieved_at: '2026-12-18T10:20:23Z'
+  retrieved_at: '2026-12-18T10:44:01Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -102,7 +102,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:20:23Z'
+  generated_at: '2026-12-18T10:44:01Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-183-2009.versoes.json.
 reuse:
   status: permitted
@@ -208,7 +208,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:20:23Z'
+  checked_at: '2026-12-18T10:44:01Z'
   warnings: []
   errors: []
 ---
@@ -1187,7 +1187,7 @@ Em tudo o que não estiver especialmente regulado no presente decreto-lei em mat
 
 ###### Artigo 53.º — Envio de relatórios à Comissão Europeia
 
-1 - A APA elabora, cada três anos, um relatório sobre a execução do presente decreto-lei, nos termos definidos na Decisão n.º <a href="eurlex.asp?ano=2000&id=300D0738" title="Link para Decisão da Comunidade Europeia!�2000/738/CE</`�, da Comissão, de 17 de Novembro.
+1 - A APA elabora, cada três anos, um relatório sobre a execução do presente decreto-lei, nos termos definidos na Decisão n.º <a href="eurlex.asp?ano=2000&id=300D0738" title="Link para Decisão da Comunidade Europeia!�2000/738/CE</a>, da Comissão, de 17 de Novembro.
 
 2 - O relatório referido no número anterior é enviado à Comissão Europeia no prazo máximo de nove meses sobre o período a que respeita.
 

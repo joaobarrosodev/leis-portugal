@@ -105,7 +105,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/36-a/2011/p/cons/20181231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34565875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34565875
-  retrieved_at: '2026-12-18T10:22:29Z'
+  retrieved_at: '2026-12-18T10:44:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -116,7 +116,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:22:29Z'
+  generated_at: '2026-12-18T10:44:25Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-36-a-2011.versoes.json.
 reuse:
   status: permitted
@@ -210,7 +210,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:22:29Z'
+  checked_at: '2026-12-18T10:44:25Z'
   warnings: []
   errors: []
 ---
@@ -267,7 +267,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 3 - O presente decreto-lei transpõe para a ordem jurídica nacional:
 
-a) A Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0049" title="Link para Directiva da Comunidade Europeia">2009/49/CE</`�, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa a determinados requisitos de divulgação para as médias sociedades e à obrigação de apresentar contas consolidadas;
+a) A Directiva n.º 2009/49/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa a determinados requisitos de divulgação para as médias sociedades e à obrigação de apresentar contas consolidadas;
 
 b) A Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0066" title="Link para Directiva da Comunidade Europeia!�2010/66/UE</a>, do Conselho, de 14 de Outubro, relativa às modalidades do reembolso do imposto sobre o valor acrescentado (IVA).
 

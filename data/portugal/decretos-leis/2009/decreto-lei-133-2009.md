@@ -87,7 +87,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/133/2009/p/cons/20250911/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518975
-  retrieved_at: '2026-12-18T10:20:31Z'
+  retrieved_at: '2026-12-18T10:44:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -98,7 +98,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:20:31Z'
+  generated_at: '2026-12-18T10:44:03Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-133-2009.versoes.json.
 reuse:
   status: permitted
@@ -191,14 +191,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:20:31Z'
+  checked_at: '2026-12-18T10:44:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 133/2009
 
-A Directiva n.º <a href="eurlex.asp?ano=1987&id=387L0102" title="Link para Directiva da Comunidade Europeia">87/102/CEE</a>, do Conselho, de 22 de Dezembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros relativas ao crédito ao consumo, alterada pela Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0088" title="Link para Directiva da Comunidade Europeia">90/88/CEE</`�, do Conselho, de 22 de Fevereiro, e pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0007" title="Link para Directiva da Comunidade Europeia">98/7/CE</`�, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, estabeleceu regras comunitárias para os contratos de crédito ao consumo, tendo sido transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 359/91, de 21 de Setembro.
+A Directiva n.º 87/102/CEE, do Conselho, de 22 de Dezembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros relativas ao crédito ao consumo, alterada pela Directiva n.º 90/88/CEE, do Conselho, de 22 de Fevereiro, e pela Directiva n.º 98/7/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, estabeleceu regras comunitárias para os contratos de crédito ao consumo, tendo sido transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 359/91, de 21 de Setembro.
 
 Os aspectos inovadores que então foram introduzidos respeitam ao dever de informação clara, completa e verdadeira, às condições a que deve obedecer a publicidade, aos requisitos do contrato, ao direito de revogação e à instituição da taxa anual de encargos efectiva global (TAEG), uniformizada no quadro da Comunidade Europeia, cujo método normalizado de cálculo foi anexado ao referido decreto-lei, possibilitando a apresentação de exemplos representativos da sua aplicação, requeridos na fase pré-contratual.
 
@@ -260,7 +260,7 @@ g) Contratos de crédito em que o crédito deva ser reembolsado no prazo de trê
 
 h) Contratos de crédito cujo crédito é concedido por um empregador aos seus empregados, a título subsidiário, sem juros ou com TAEG inferior às taxas praticadas no mercado, e que não sejam propostos ao público em geral;
 
-i) Contratos de crédito celebrados com empresas de investimento, tal como definidas no n.º 1 do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, ou com instituições de crédito, tal como definidas no artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia!���2006/48/CE</`�, do Parlamento Europeu e do Conselho, de 14 de Junho, que tenham por objecto autorizar um investidor a realizar uma transacção que incida sobre um ou mais dos instrumentos especificados na secção C do anexo i da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</`��, sempre que a empresa de investimento ou a instituição de crédito que concede o crédito intervenha nessa transacção;
+i) Contratos de crédito celebrados com empresas de investimento, tal como definidas no n.º 1 do artigo 4.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, ou com instituições de crédito, tal como definidas no artigo 4.º da Directiva n.º , do Parlamento Europeu e do Conselho, de 14 de Junho, que tenham por objecto autorizar um investidor a realizar uma transacção que incida sobre um ou mais dos instrumentos especificados na secção C do anexo i da Directiva n.º 2004/39/CE, sempre que a empresa de investimento ou a instituição de crédito que concede o crédito intervenha nessa transacção;
 
 j) Contratos de crédito que resultem de transacção em tribunal ou perante outra autoridade pública;
 

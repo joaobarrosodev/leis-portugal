@@ -127,7 +127,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/76-a/2006/p/cons/20121123/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34553775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34553775
-  retrieved_at: '2026-12-18T10:15:32Z'
+  retrieved_at: '2026-12-18T10:43:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -138,7 +138,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:15:32Z'
+  generated_at: '2026-12-18T10:43:55Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-76-a-2006.versoes.json.
 reuse:
   status: permitted
@@ -260,7 +260,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:15:32Z'
+  checked_at: '2026-12-18T10:43:55Z'
   warnings: []
   errors: []
 ---
@@ -319,7 +319,7 @@ Além disso, impõe-se também uma ampliação de normas permissivas, em reforç
 
 A eliminação das distorções injustificadas entre modelos de governação é também um dos propósitos desta revisão do Código das Sociedades Comerciais. Cada modelo de governação oferece características próprias, que decorrem nomeadamente do contexto histórico em que surge e das necessidades funcionais a que visa responder. Sucede que, em Portugal, o modelo dualista, além de denotar especificidades, tem sido objecto de algumas distorções, que o tornaram quase inaplicado nas sociedades portuguesas. Ora, uma vez que os modelos de governação não constituem fórmulas organizativas imutáveis, procurou-se eliminar tais elementos de distorção de modo que a liberdade de escolha de modelo de governo societário passasse a ser efectiva. Mantém-se, em todo o caso, a proibição de combinações de elementos típicos de modelos distintos (cherry-picking) nos órgãos de existência obrigatória.
 
-O aproveitamento dos textos comunitários concluídos com relevo directo sobre a questão dos modelos de governação e direcção de sociedades anónimas esteve igualmente na base da preparação deste decreto-lei. Na Europa, sobretudo na sequência do Plano de Acção sobre Direito das Sociedades, aprovado pela Comissão Europeia em 21 de Maio de 2003, foram iniciadas diversas medidas normativas relacionadas com o governo das sociedades. Destaca-se a revisão de alguns textos comunitários fundamentais, como a 4.ª, 7.ª e 8.ª Directivas de Direito das Sociedades, a que acrescem a Recomendação da Comissão Europeia n.º <a href="eurlex.asp?ano=2005&id=305H0162" title="Link para Recomendação da Comunidade Europeia">2005/162/CE</a>, de 15 de Fevereiro, sobre o papel dos administradores não executivos, e a Recomendação da Comissão Europeia n.º <a href="eurlex.asp?ano=2004&id=304H0913" title="Link para Recomendação da Comunidade Europeia">2004/913/CE</a>, de 14 de Dezembro, sobre a remuneração dos administradores. Outros instrumentos comunitários recentes apresentam implicações em matéria de governo das sociedades, tais como a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0025" title="Link para Directiva da Comunidade Europeia">2004/25/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, sobre ofertas públicas de aquisição, e o Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</`�, do Conselho, de 8 de Outubro, e a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0086" title="Link para Directiva da Comunidade Europeia">2001/86/CE</`�, do Conselho, de 8 de Outubro, sobre sociedades anónimas europeias, transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 2/2005, de 4 de Janeiro.
+O aproveitamento dos textos comunitários concluídos com relevo directo sobre a questão dos modelos de governação e direcção de sociedades anónimas esteve igualmente na base da preparação deste decreto-lei. Na Europa, sobretudo na sequência do Plano de Acção sobre Direito das Sociedades, aprovado pela Comissão Europeia em 21 de Maio de 2003, foram iniciadas diversas medidas normativas relacionadas com o governo das sociedades. Destaca-se a revisão de alguns textos comunitários fundamentais, como a 4.ª, 7.ª e 8.ª Directivas de Direito das Sociedades, a que acrescem a Recomendação da Comissão Europeia n.º 2005/162/CE, de 15 de Fevereiro, sobre o papel dos administradores não executivos, e a Recomendação da Comissão Europeia n.º 2004/913/CE, de 14 de Dezembro, sobre a remuneração dos administradores. Outros instrumentos comunitários recentes apresentam implicações em matéria de governo das sociedades, tais como a Directiva n.º 2004/25/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, sobre ofertas públicas de aquisição, e o Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, e a Directiva n.º 2001/86/CE, do Conselho, de 8 de Outubro, sobre sociedades anónimas europeias, transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 2/2005, de 4 de Janeiro.
 
 Importa ainda apontar o atendimento das especificidades das pequenas sociedades anónimas como preocupação que esteve subjacente à preparação deste decreto-lei. O regime nacional sobre fiscalização de sociedades anónimas tem negligenciado o relevo da dimensão das sociedades fiscalizadas, o que é, em alguma medida, dissonante com as indicações comunitárias, em particular provindas da 4.ª Directiva sobre Direito das Sociedades. Propõe-se que tal seja submetido a uma modificação, dada a condenação generalizada das soluções de governação que desconsiderem a dimensão das sociedades (one size fits all), antes se buscando uma diferenciação de regimes entre pequenas sociedades anónimas e grandes sociedades anónimas.
 

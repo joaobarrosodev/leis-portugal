@@ -89,7 +89,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/180/2009/p/cons/20170316/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-67267490
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-67267490
-  retrieved_at: '2026-12-18T10:20:44Z'
+  retrieved_at: '2026-12-18T10:44:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -100,7 +100,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:20:44Z'
+  generated_at: '2026-12-18T10:44:09Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-180-2009.versoes.json.
 reuse:
   status: permitted
@@ -159,7 +159,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:20:44Z'
+  checked_at: '2026-12-18T10:44:09Z'
   warnings: []
   errors: []
 ---
@@ -542,7 +542,7 @@ h) As temáticas principais a que se referem os conjuntos e serviços de dados g
 
 ###### Artigo 13.º — Criação e publicação de metadados
 
-1 - Compete ao Gestor de Metadados de cada entidade zelar pela criação e publicação dos metadados referentes aos conjuntos e serviços de dados geográficos, em conformidade com as disposições de execução da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</`�, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), previstas no artigo 8.º
+1 - Compete ao Gestor de Metadados de cada entidade zelar pela criação e publicação dos metadados referentes aos conjuntos e serviços de dados geográficos, em conformidade com as disposições de execução da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), previstas no artigo 8.º
 
 2 - (Revogado.)
 

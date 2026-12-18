@@ -111,7 +111,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/205/2003/p/cons/20190121/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34520875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34520875
-  retrieved_at: '2026-12-18T10:12:08Z'
+  retrieved_at: '2026-12-18T10:43:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -122,7 +122,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:12:08Z'
+  generated_at: '2026-12-18T10:43:23Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-205-2003.versoes.json.
 reuse:
   status: permitted
@@ -217,7 +217,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:12:08Z'
+  checked_at: '2026-12-18T10:43:23Z'
   warnings: []
   errors: []
 ---
@@ -502,7 +502,7 @@ Verificando-se dificuldades temporárias de abastecimento do mercado nacional em
 
 1 - Sem prejuízo do disposto no artigo 13.º e do número seguinte, os MFR das espécies e híbridos artificiais identificados nas partes A e B do anexo I não estão sujeitos a quaisquer restrições de comercialização para além das previstas no presente diploma, no que se refira às características do material e às exigências relativas a exame, inspeção, rotulagem e selagem.
 
-2 - Em casos excepcionais devidamente autorizados pela Comissão Europeia, pode ser proibida, dentro do território nacional, a comercialização ao utilizador final de MFR específicos, nos termos do estabelecido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1602" title="Link para Regulamento da Comunidade Europeia">1602/2002</`�, da Comissão, de 9 de Setembro.
+2 - Em casos excepcionais devidamente autorizados pela Comissão Europeia, pode ser proibida, dentro do território nacional, a comercialização ao utilizador final de MFR específicos, nos termos do estabelecido no Regulamento (CE) n.º 1602/2002, da Comissão, de 9 de Setembro.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22
 
@@ -662,7 +662,7 @@ d) O número de sementes germinadas por quilograma de produto comercializado com
 
 3 - Exceptua-se das alíneas b) e d) no número anterior o primeiro acto de comercialização de sementes da campanha em curso, após a submissão, mas antes de obtidos os resultados das respectivas análises, a fim de ser assegurado o rápido abastecimento desse material, devendo para o efeito o fornecedor entregar ao comprador os dados em falta logo que lhes sejam disponibilizados.
 
-4 - Ficam exceptuadas da aplicação das alíneas b) e d) do n.º 2 pequenas quantidades de sementes, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2301" title="Link para Regulamento da Comunidade Europeia">2301/2002</`�, da Comissão, de 20 de Dezembro.
+4 - Ficam exceptuadas da aplicação das alíneas b) e d) do n.º 2 pequenas quantidades de sementes, nos termos do Regulamento (CE) n.º 2301/2002, da Comissão, de 20 de Dezembro.
 
 5 - A comercialização de partes de plantas da espécie Populus spp. carece de indicação expressa no documento de fornecedor do número CE de classificação correspondente ao material, de acordo com o disposto na alínea b) do n.º 2 da parte C do anexo VII.
 
