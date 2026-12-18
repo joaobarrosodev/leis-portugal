@@ -315,3 +315,42 @@ def test_entry_date_before_publication_drops_the_text_of_today():
     assert [version["date"] for version in history["versions"]] == ["2009-06-15", "2024-11-23"]
     assert history["suspect_dates"] == [{"act": "Decreto-Lei n.º 222/2026", "date": "2026-06-09", "published": "2026-12-09"}]
     assert "305" not in history["fragments"]
+
+
+def test_future_version_goes_into_force_without_collecting(repo_root: Path):
+    """Uma versão futura do histórico passa para o .md quando chega a data (CPC: DL 222/2026, 2027-06-10)."""
+    from leis_portugal.services.versions import advance_due_versions
+
+    class FutureOnlyClient(FakeClient):
+        def consolidated_timeline(self, legis_id, frag_id):
+            future = {"IsDiplomaOriginal": False, "DiplomaLegisId": "1202922852", "Title": "Decreto-Lei n.º 222/2026 - 1.ª Série",
+                      "DataPublicacao": "2026-12-09", "ModificacaoList": {"List": [
+                          {"DataEntradaVigor": "2027-06-10", "TipoModificacao": "Adita", "FragmentoDestinoModificacao": "Artigo 3.º"}]}}
+            return [future, *super().consolidated_timeline(legis_id, frag_id)]
+
+        def consolidated_snapshot(self, tipo, ano, frag_id, legis_id, when, header):
+            if when == "2027-06-10":
+                return [PREAMBLE, CHAPTER, ART1, ART2_NEW, ART2A, ART3_TODAY]
+            return super().consolidated_snapshot(tipo, ano, frag_id, legis_id, when, header)
+
+    record = repo_root / "data/portugal/decretos-leis/2009/decreto-lei-140-2009.md"
+    record.parent.mkdir(parents=True)
+    metadata = record_dict(
+        "pt:dre:494543:por", title="Decreto-Lei n.º 140/2009", official_number="140/2009", publication_date="2009-06-15",
+        identifiers={"dre": "494543", "dre_path": "/dr/detalhe/decreto-lei/140-2009-494543", "eli": None},
+    )
+    record.write_text(render_markdown(metadata, "# Texto antigo"), encoding="utf-8")
+    acervo = Acervo(repo_root)
+    apply_history(collect_history(ENTRY, FutureOnlyClient(), today="2026-12-18"), acervo=acervo, dre_source=None, today="2026-12-18")
+    assert "Versão nova sem data" not in read_markdown_record(record)[1]
+
+    assert advance_due_versions(acervo, today="2027-06-09") == []
+    assert [path.resolve() for path in advance_due_versions(acervo, today="2027-06-10")] == [record.resolve()]
+    updated, body = read_markdown_record(record)
+    assert updated["version"]["consolidation_date"] == "2027-06-10"
+    assert updated["article_structure"]["article_count"] == 4
+    assert "###### Artigo 3.º — Sem data" in body
+    assert acervo.read_history(record)["versions"][-1]["future"] is False
+    assert validate_repository(acervo) == []
+    # Já em vigor: a corrida seguinte não lhe toca.
+    assert advance_due_versions(acervo, today="2027-06-11") == []

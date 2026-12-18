@@ -40,7 +40,7 @@ from leis_portugal.domain.record import (
 )
 from leis_portugal.domain.relations import eu_relationships
 from leis_portugal.errors import LeisPortugalError, NoSourceText
-from leis_portugal.infrastructure.repository import Acervo
+from leis_portugal.infrastructure.repository import HISTORY_SUFFIX, Acervo
 from leis_portugal.services.common import Progress, failure, note_source_gap, run_parallel, silent
 from leis_portugal.sources.dre.client import DreClient
 from leis_portugal.sources.dre.consolidated import (
@@ -278,6 +278,46 @@ def keep_collection_dates(history: dict[str, Any], previous: dict[str, Any] | No
         old = earlier.get(tuple(version["fragments"])) if version.get("date_note") else None
         if old and old < version["date"] and (index == 0 or versions[index - 1]["date"] < old):
             version["date"] = old
+
+
+def advance_due_versions(acervo: Acervo, *, today: str | None = None, progress: Progress = silent) -> list[Path]:
+    """Os registos do DRE cujo histórico tem uma versão futura que já chegou: o `.md` passa a
+    mostrar a versão em vigor hoje, sem nova recolha (o texto já está no histórico).
+
+    Devolve os caminhos dos registos reescritos."""
+    today = today or date.today().isoformat()
+    written: list[Path] = []
+    for history_file, index in acervo.histories():
+        if not str(index.get("id") or "").startswith("pt:") or not any(v.get("future") and v["date"] <= today for v in index.get("versions", [])):
+            continue
+        path = history_file.with_name(history_file.name.removesuffix(HISTORY_SUFFIX) + ".md")
+        history = acervo.read_history(path)
+        if history is None or not path.exists():
+            continue
+        for version in history["versions"]:
+            if version.get("future") and version["date"] <= today:
+                version["future"] = False
+        record, _ = acervo.read(path)
+        current = version_at(history, today) or history["versions"][0]
+        body, number_notes = fix_article_numbers(render_version(history, current, title=record.title))
+        fragments = history["fragments"]
+        current_types = [fragments[key]["type"] for key in current["fragments"]]
+        now = utc_now()
+        record.version = Version(kind="consolidated", label="Versão consolidada pelo DRE", language="por", consolidation_date=current["date"])
+        record.version_history = summarize(history, history_file.name)
+        record.article_structure = ArticleStructure(
+            article_count=sum(1 for kind in current_types if kind in ARTICLE_TYPES),
+            section_count=sum(1 for kind in current_types if FRAGMENT_LEVELS.get(kind) in DIVISION_LEVELS),
+            extraction_method="Fragmentos da legislação consolidada do DRE (TipoFragmentoId)",
+        )
+        record.notes.extend(note for note in number_notes if note not in record.notes)
+        record.validation = Validation(checked_at=now)
+        acervo.validate(record)
+        acervo.write_history(path, history)
+        acervo.write(record, body, path)
+        written.append(path)
+        progress(f"versão de {current['date']} em vigor: {acervo.relative(path)}")
+    return written
 
 
 # ----------------------------------------------------------------------- orquestração

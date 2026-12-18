@@ -88,6 +88,8 @@ run leis-portugal collect tc --from-year "$FROM_YEAR" --to-year "$TO_YEAR" --acc
 run leis-portugal collect tc --sumarias --from-year "$FROM_YEAR" --to-year "$TO_YEAR" --access-grace "$TC_ACCESS_GRACE"
 run leis-portugal collect cnpd --from-year "$FROM_YEAR" --to-year "$TO_YEAR"
 run leis-portugal link
+# Consolidados com uma versão futura (já no histórico) cuja data de entrada em vigor chegou.
+run leis-portugal versoes-futuras
 
 echo "::group::leis-portugal validate"
 if ! leis-portugal validate; then
