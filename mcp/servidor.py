@@ -7,7 +7,7 @@ Hugging Face. Não precisa de clonar o repositório nem de chave de IA: o LLM é
     RAG_INDICE=~/leis-portugal-indice python mcp/servidor.py          # fala MCP por stdin/stdout
 
 Ferramentas:
-- `pesquisar`: os artigos mais próximos de uma pergunta ou consulta (BM25; com `reranker` se o extra `rag` estiver
+- `pesquisar`: os artigos mais próximos de uma pergunta ou consulta (BM25; com o reranker da aplicação, que lê as perguntas do artigo, se o extra `rag` estiver
   instalado), com o rótulo, o texto e os avisos de vigência (revogado, redação antiga, texto original);
 - `ler_artigo`: o texto de um artigo de um diploma, com as notas e as datas da redação;
 - `diploma`: os metadados de um diploma pelo título ou número («Lei n.º 7/2009», «Código do Trabalho»);
@@ -63,15 +63,17 @@ def pesquisa():
             raise RuntimeError("Falta o radical Snowball com que o índice foi feito: pip install 'leis-portugal[mcp]' "
                                "(ou pip install py-rust-stemmers).")
 
-        reranker = None
+        _pesquisa = None
         if os.environ.get("RAG_RERANKER", "1") != "0":
             try:
-                from rag.modelos import Reranker
+                from rag.pesquisa import abrir
 
-                reranker = Reranker("cruzado")
+                # A mesma pesquisa da aplicação desde a 0.1.2: notas estáveis e o reranker lê as perguntas do artigo.
+                _pesquisa = abrir()
             except Exception:  # sem o extra `rag` (torch, transformers): fica só o BM25
-                reranker = None
-        _pesquisa = Pesquisa(reranker=reranker)
+                _pesquisa = None
+        if _pesquisa is None:
+            _pesquisa = Pesquisa()
     return _pesquisa
 
 

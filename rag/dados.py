@@ -9,7 +9,13 @@ A aplicação não tem o repositório nem o git. Lê o manifesto `versao.json` d
     {"versao": "2026-11-20", "metodo_termos": "…",
      "completo": {"versao": "2026-11-13", "nome": "completo-2026-11-13.sqlite.gz", "url": "…", "bytes": N, "sha256": "…", "bytes_descomprimido": M},
      "deltas": [{"de": "2026-11-13", "para": "2026-11-20", "nome": "delta-….sqlite.gz", "url": "…", "bytes": n, "sha256": "…"}],
-     "anterior": {… a versão completa anterior, só para voltar atrás …}}
+     "anterior": {… a versão completa anterior, só para voltar atrás …},
+     "extras": [{"nome": "vigencia-revista.jsonl", "url": "…", "bytes": n, "sha256": "…"}, …]}
+
+**Extras.** Os ficheiros da auditoria que a pesquisa lê da pasta do índice (`EXTRAS`: a vigência
+revista, `rag.vigencia`, e os artigos revogados por prova, `rag.fontes`). Vão inteiros em cada
+publicação, e a aplicação descarrega-os quando o sha256 muda, mesmo sem índice novo. Uma aplicação
+antiga ignora a chave.
 
 **Delta.** É por diploma, não pelo ficheiro: a lista dos diplomas novos ou alterados, com as suas
 linhas (`documentos`, `pedacos` sem o id, `relacoes`), e a dos que saíram. Aplicar um delta apaga as
@@ -48,6 +54,9 @@ BLOCO = 1024 * 1024
 LIMITE_DELTA = 0.3  # acima desta fração da versão completa, publica-se uma completa nova
 PUBLICACAO = Path("dist") / "dados"
 CARTAO = Path(__file__).resolve().parent / "dados_cartao.md"
+# Os únicos nomes que se aceitam como extras (o nome vem do manifesto e é o do ficheiro na pasta).
+EXTRAS = ("vigencia-revista.jsonl", "revogados-por-prova.jsonl")
+EXTRAS_NO_REPOSITORIO = Path(__file__).resolve().parents[1] / "consolidacao" / "auditoria"
 
 
 @dataclass
@@ -322,7 +331,8 @@ def descarregar(pasta: Path, progresso: Progresso | None = None, manifesto: dict
         livre = shutil.disk_usage(pasta).free
         if livre < precisa:
             raise RuntimeError(f"Falta espaço em disco: são precisos {precisa / 1e9:.1f} GB livres e há {livre / 1e9:.1f} GB.")
-    progresso.total = sum(f["bytes"] for f in ([manifesto["completo"]] if completa else []) + deltas)
+    extras = _extras_em_falta(pasta, manifesto)
+    progresso.total = sum(f["bytes"] for f in ([manifesto["completo"]] if completa else []) + deltas + extras)
     progresso.feito = 0
     if completa:
         c = manifesto["completo"]
@@ -348,8 +358,39 @@ def descarregar(pasta: Path, progresso: Progresso | None = None, manifesto: dict
             aplicar_delta(pasta / "indice.sqlite", aberto)
         comprimido.unlink()
         _gravar_versao_local(pasta, delta["para"])
+    _descarregar_extras(pasta, extras, progresso)
     progresso.fase = "pronto"
     return manifesto
+
+
+def _extras_em_falta(pasta: Path, manifesto: dict) -> list[dict]:
+    """Os extras do manifesto que faltam na pasta ou mudaram (sha256 diferente). Nunca um nome
+    fora de `EXTRAS`: viria do alojamento para um caminho local."""
+    return [
+        extra
+        for extra in manifesto.get("extras") or []
+        if extra.get("nome") in EXTRAS and not ((pasta / extra["nome"]).exists() and _sha256(pasta / extra["nome"]) == extra["sha256"])
+    ]
+
+
+def _descarregar_extras(pasta: Path, extras: list[dict], progresso: Progresso) -> None:
+    for extra in extras:
+        destino = pasta / extra["nome"]
+        parte = pasta / (extra["nome"] + ".parte")
+        parte.unlink(missing_ok=True)  # pequeno: não se retoma uma parte de outra versão
+        _descarregar_ficheiro(extra, parte, progresso)
+        os.replace(parte, destino)
+    if extras:
+        try:  # a pesquisa guarda os revogados por prova em memória; a vigência relê pelo texto
+            from rag.fontes import revogados_por_prova
+
+            revogados_por_prova.cache_clear()
+        except ImportError:
+            pass
+
+
+def extras_do_repositorio() -> list[Path]:
+    return [EXTRAS_NO_REPOSITORIO / nome for nome in EXTRAS if (EXTRAS_NO_REPOSITORIO / nome).exists()]
 
 
 # ---------------------------------------------------------------------------------------- publicação
@@ -402,7 +443,7 @@ def _base(pasta: Path, anterior: dict) -> Path:
 
 def publicar(
     indice: Path, pasta: Path, versao: str, *, url_base: str = URL_BASE, completo: bool = False, limite: float = LIMITE_DELTA, remoto: bool = True,
-    com_so_referencia: bool = False, com_perguntas: bool = False,
+    com_so_referencia: bool = False, com_perguntas: bool = False, extras: list[Path] | None = None,
 ) -> tuple[dict, list[Path]]:
     """Prepara em `pasta` a versão `versao`: um delta desde a última publicada ou uma completa nova.
 
@@ -459,6 +500,17 @@ def publicar(
             "anterior": anterior["completo"] if anterior else None,
         }
         enviar.append(comprimido)
+    manifesto.pop("extras", None)
+    if extras:
+        entradas = []
+        for origem in extras:
+            if origem.name not in EXTRAS:
+                raise RuntimeError(f"{origem.name} não é um extra conhecido ({', '.join(EXTRAS)}).")
+            copia = pasta / origem.name
+            shutil.copyfile(origem, copia)
+            entradas.append(_entrada(copia, url_base))
+            enviar.append(copia)
+        manifesto["extras"] = entradas
     os.replace(novo, publicado)
     (pasta / "versao.json").write_text(json.dumps(manifesto, ensure_ascii=False, indent=1), encoding="utf-8")
     enviar.append(pasta / "versao.json")
@@ -470,7 +522,7 @@ def nomes_a_manter(manifesto: dict) -> set[str]:
     nomes = {"versao.json", "README.md", ".gitattributes", manifesto["completo"]["nome"]} | {d["nome"] for d in manifesto["deltas"]}
     if manifesto.get("anterior"):
         nomes.add(manifesto["anterior"]["nome"])
-    return nomes
+    return nomes | {e["nome"] for e in manifesto.get("extras") or []}
 
 
 def enviar_hf(manifesto: dict, ficheiros: list[Path], *, repositorio: str = REPOSITORIO, cartao: Path | None = CARTAO, api=None) -> list[str]:
@@ -517,6 +569,10 @@ def main(argv: list[str] | None = None) -> int:
         "--com-perguntas", action="store_true",
         help="Publicar um índice com a tabela perguntas_artigo (só depois de lançar a aplicação que a conhece).",
     )
+    p.add_argument(
+        "--sem-extras", action="store_true",
+        help=f"Não publicar os extras da auditoria ({', '.join(EXTRAS)}, de consolidacao/auditoria/).",
+    )
     d = sub.add_parser("descarregar", help="Descarregar a versão publicada (como faz a aplicação).")
     d.add_argument("--pasta", type=Path, required=True)
     args = parser.parse_args(argv)
@@ -525,7 +581,7 @@ def main(argv: list[str] | None = None) -> int:
 
         manifesto, enviar = publicar(
             args.indice or PASTA_INDICE / "indice.sqlite", args.pasta, args.versao, completo=args.completo, com_so_referencia=args.com_so_referencia,
-            com_perguntas=args.com_perguntas,
+            com_perguntas=args.com_perguntas, extras=None if args.sem_extras else extras_do_repositorio(),
         )
         for f in enviar:
             print(f"{f}: {f.stat().st_size / 1e6:.1f} MB")
