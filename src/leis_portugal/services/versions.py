@@ -282,6 +282,8 @@ class VersionsSummary:
     created: int = 0
     unchanged: int = 0
     failures: list[dict[str, str]] = field(default_factory=list)
+    # As ligações pedidas nesta corrida (depois do --stale e do --limit).
+    urls: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -316,6 +318,16 @@ def stale_entries(acervo: Acervo, entries: list[ConsolidatedEntry]) -> list[Cons
     return [entry for entry in entries if entry.frag_id not in stored or not entry.lastmod or stored[entry.frag_id] != entry.lastmod]
 
 
+def merge_failures(previous: list[dict[str, Any]], failures: list[dict[str, Any]], processed: list[str] | None) -> list[dict[str, Any]]:
+    """As falhas a gravar depois de uma corrida. Numa corrida parcial (`processed`: as ligações
+    pedidas), as falhas anteriores dos outros diplomas ficam; as dos pedidos agora saem ou são
+    substituídas. Numa corrida completa (`processed=None`), ficam só as desta."""
+    if processed is None:
+        return failures
+    asked = set(processed)
+    return [item for item in previous if item.get("url") not in asked] + failures
+
+
 def collect_versions(
     acervo: Acervo,
     *,
@@ -337,7 +349,7 @@ def collect_versions(
     if limit:
         entries = entries[:limit]
     acervo.index()  # uma leitura do índice antes de abrir as threads
-    summary = VersionsSummary(total=len(entries))
+    summary = VersionsSummary(total=len(entries), urls=[entry.url for entry in entries])
 
     def context() -> _Context:
         client = client_factory()

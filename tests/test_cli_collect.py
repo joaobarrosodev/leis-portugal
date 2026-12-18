@@ -171,3 +171,31 @@ def test_entries_for_urls():
     [entrada] = entries_for_urls([ENTRY.url], [replace(ENTRY, lastmod="2026-11-20")])
     assert entrada.lastmod == "2026-11-20" and entrada.frag_id == ENTRY.frag_id
     assert entries_for_urls([ENTRY.url], [])[0].lastmod is None
+
+
+def test_partial_consolidated_run_keeps_the_other_failures(repo_root: Path, monkeypatch):
+    """Uma recolha por --url não apaga as falhas dos diplomas que não pediu."""
+    record = repo_root / "data/portugal/decretos-leis/2009/decreto-lei-140-2009.md"
+    record.parent.mkdir(parents=True)
+    record.write_text(
+        render_markdown(record_dict("pt:dre:494543:por", title="Decreto-Lei n.º 140/2009", identifiers={"dre": "494543", "internal": "pt:dre:494543:por"}), "# x"),
+        encoding="utf-8",
+    )
+    failures = repo_root / "reports/dre_consolidated_failures.jsonl"
+    failures.parent.mkdir(parents=True, exist_ok=True)
+    other = {"url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-122680075", "motivo": "sem_texto_na_fonte", "error": "x"}
+    mine = {"url": ENTRY.url, "motivo": "sem_texto_na_fonte", "error": "antiga"}
+    failures.write_text("".join(json.dumps(item) + "\n" for item in (other, mine)), encoding="utf-8")
+    monkeypatch.setattr("leis_portugal.cli.collect.collect_versions", partial(versions_service.collect_versions, client_factory=FakeClient))
+    monkeypatch.setattr("leis_portugal.cli.collect.consolidated_sitemap", lambda: [])
+    assert run(repo_root, "collect", "dre-consolidated", "--url", ENTRY.url, "--workers", "1") == 0
+    # A do diploma pedido, que agora correu bem, sai; a do outro fica.
+    assert [json.loads(line) for line in failures.read_text(encoding="utf-8").splitlines()] == [other]
+
+
+def test_merge_failures():
+    from leis_portugal.services.versions import merge_failures
+
+    old = [{"url": "a"}, {"url": "b"}]
+    assert merge_failures(old, [{"url": "b", "error": "nova"}], ["b"]) == [{"url": "a"}, {"url": "b", "error": "nova"}]
+    assert merge_failures(old, [], None) == []

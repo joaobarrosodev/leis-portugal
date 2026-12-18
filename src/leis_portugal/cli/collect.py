@@ -19,7 +19,7 @@ from leis_portugal.services.dre import DreIngestion, imported_references
 from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
-from leis_portugal.services.versions import collect_versions, entries_for_urls
+from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
 from leis_portugal.sources import cnpd, parlamento, tc
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
@@ -427,7 +427,11 @@ def collect_consolidated(args) -> int:
     repository = acervo(args)
     entries = entries_for_urls(args.url, consolidated_sitemap()) if args.url else None
     summary = collect_versions(repository, entries=entries, stale_only=args.stale, limit=args.limit, workers=args.workers, progress=progress)
-    write_failures(repository.root / "reports" / "dre_consolidated_failures.jsonl", summary.failures)
+    failures_path = repository.root / "reports" / "dre_consolidated_failures.jsonl"
+    # Uma corrida parcial (--url, --stale, --limit) não apaga as falhas dos diplomas que não pediu.
+    partial = bool(args.url or args.stale or args.limit)
+    previous = read_failures(failures_path) if partial else []
+    write_failures(failures_path, merge_failures(previous, summary.failures, summary.urls if partial else None))
     print(
         f"Diplomas: {summary.total}; atualizados: {summary.written}; novos: {summary.created}; "
         f"inalterados: {summary.unchanged}; falhas: {len(summary.failures)}"
