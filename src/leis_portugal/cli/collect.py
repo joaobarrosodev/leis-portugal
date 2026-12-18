@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import sys
 from datetime import date
 from pathlib import Path
@@ -35,6 +36,10 @@ def register(commands) -> None:
     target.add_argument("--date", type=date.fromisoformat, help="Data de publicação (AAAA-MM-DD).")
     target.add_argument("--from", dest="date_from", type=date.fromisoformat, help="Início do intervalo (AAAA-MM-DD); usar com --to.")
     target.add_argument("--ref", help="Caminho DRE de um diploma, por exemplo /dr/detalhe/lei/29-2026-1135578391.")
+    target.add_argument(
+        "--refs", type=Path, metavar="FICHEIRO",
+        help="Recolher de novo os diplomas de uma lista: um caminho DRE por linha, ou JSONL com o campo dre_path.",
+    )
     target.add_argument("--imported", action="store_true", help="Recolher de novo do DRE os registos que ainda têm o texto da importação inicial.")
     target.add_argument("--missing", action="store_true", help="Comparar o acervo com os sitemaps do DRE e recolher os documentos em falta.")
     target.add_argument(
@@ -44,7 +49,7 @@ def register(commands) -> None:
     dre.add_argument("--no-relations", action="store_true", help="Não recolher alterações e retificações (análise jurídica).")
     dre.add_argument("--no-subjects", action="store_true", help="Não recolher os descritores temáticos.")
     dre.add_argument("--workers", type=int, default=1, help="Sessões DRE em paralelo (por omissão: 1).")
-    dre.add_argument("--limit", type=int, default=None, help="Com --imported, --missing ou --referenced: recolher no máximo N diplomas.")
+    dre.add_argument("--limit", type=int, default=None, help="Com --refs, --imported, --missing ou --referenced: recolher no máximo N diplomas.")
     dre.add_argument("--types", default=None, help="Com --imported ou --missing: só estes tipos, separados por vírgulas (p. ex. lei,decreto-lei).")
     dre.add_argument("--all", action="store_true", help="Com --missing: recolher também os tipos sobretudo da 2.ª Série (despachos, avisos...).")
     dre.add_argument("--dry-run", action="store_true", help="Com --missing ou --referenced: só contar, sem recolher.")
@@ -192,6 +197,19 @@ def register(commands) -> None:
     ar_parser.set_defaults(handler=collect_parlamento)
 
 
+def _refs_from_file(path: Path) -> list[str]:
+    """Os caminhos DRE de uma lista: um por linha (# para comentários) ou JSONL com `dre_path`, sem repetidos."""
+    refs: list[str] = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        ref = json.loads(line).get("dre_path") if line.startswith("{") else line
+        if ref:
+            refs.append(ref)
+    return list(dict.fromkeys(refs))
+
+
 def collect_dre(args) -> int:
     repository = acervo(args)
     service = DreIngestion(repository, with_relations=not args.no_relations, with_subjects=not args.no_subjects)
@@ -224,6 +242,14 @@ def collect_dre(args) -> int:
             return 0
         print(f"{result.action}: {repository.relative(result.path)}")
         return 0
+    if args.refs:
+        refs = _refs_from_file(args.refs)
+        progress(f"{len(refs)} diploma(s) da lista {args.refs}")
+        summary = service.ingest_many(refs[: args.limit] if args.limit else refs, workers=args.workers, progress=progress)
+        write_failures(repository.root / "reports" / "dre_refs_failures.jsonl", summary.failures)
+        changed = sum(1 for result in summary.documents if result.changed)
+        print(f"Diplomas: {len(summary.documents)}; atualizados: {changed}; ignorados: {len(summary.skipped)}; falhas: {len(summary.failures)}")
+        return 1 if summary.failures and not summary.documents else 0
     if args.imported:
         refs = imported_references(repository)
         types = _requested_types(args, repository)
