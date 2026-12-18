@@ -25,7 +25,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1938/06/13100/09570958.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 2.º do Decreto-Lei n.º 29491, de 21 de março de 1939 (texto por OCR do PDF oficial, corrigido
+    a 18/12/2026); o texto não fixa a data de entrada em vigor, por isso fica em branco. Revisto a 18/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:424705:por'
+    detail: Art. 2.º É revogado o decreto-lei n.º 28:749, de 8 de Junho de 1938,
 notes: []
 language: por
 version:
@@ -78,6 +87,11 @@ subjects:
 - Ministro das Finanças
 - Pagamento
 relationships:
+- type: repealed_by
+  target: pt:dre:424705:por
+  label: Revogado pelo art. 2.º do Decreto-Lei n.º 29491, de 21 de março de 1939 (texto por OCR do PDF oficial, corrigido
+    a 18/12/2026); o texto não fixa a data de entrada em vigor, por isso fica em branco. Revisto a 18/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:424705:por
   label: "Revogado pelo DEC LEI.29491.21.03.1939.MF, DG.IS [66] de 21.03.1939\0\0"

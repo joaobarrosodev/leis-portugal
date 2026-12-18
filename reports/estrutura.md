@@ -1,34 +1,34 @@
 # Estrutura, entrada em vigor e vigência: cobertura
 
-Gerado por `leis-portugal structure --dry-run` em 2026-12-16. Nenhum registo foi alterado.
+Gerado por `leis-portugal structure --dry-run` em 2026-12-18. Nenhum registo foi alterado.
 
 ## Artigos
 
 | | Diplomas | % dos com texto |
 | --- | --: | --: |
-| Registos portugueses e regionais | 406.234 | |
-| Com texto | 310.309 | 100% |
-| Com artigos identificados (artigos, bases ou cláusulas) | 96.345 | 31,0% |
-| Só com números do dispositivo (`1.º`, `1 -`) | 74.466 | 24,0% |
+| Registos portugueses e regionais | 406.263 | |
+| Com texto | 310.643 | 100% |
+| Com artigos identificados (artigos, bases ou cláusulas) | 96.662 | 31,1% |
+| Só com números do dispositivo (`1.º`, `1 -`) | 74.473 | 24,0% |
 | Artigos só nos anexos | 1.890 | 0,6% |
-| Sem divisão (texto único) | 137.608 | 44,3% |
+| Sem divisão (texto único) | 137.618 | 44,3% |
 
-- Diplomas com artigos identificados por títulos `######` (o que o export conta hoje): 63.788; só em texto corrido (novos): 105.996.
-- Em vigor com texto: 141.923; com artigos: 45.894 (32,3%); com artigos ou números: 85.749 (60,4%).
-- Artigos com id: 1.787.406; números com id: 401.126.
-- Diplomas com anexos com artigos: 10.583; com numeração repetida na mesma parte (chave `art-5-2`): 1.591; com ids repetidos: 0.
+- Diplomas com artigos identificados por títulos `######` (o que o export conta hoje): 63.810; só em texto corrido (novos): 106.298.
+- Em vigor com texto: 142.237; com artigos: 46.197 (32,5%); com artigos ou números: 86.053 (60,5%).
+- Artigos com id: 1.790.779; números com id: 401.171.
+- Diplomas com anexos com artigos: 10.600; com numeração repetida na mesma parte (chave `art-5-2`): 1.598; com ids repetidos: 0.
 
 ## Entrada em vigor
 
 | | Diplomas | % dos com texto |
 | --- | --: | --: |
-| Data calculada a partir da cláusula | 41.561 | 13,4% |
-| Só a regra (não dá para calcular) | 10.679 | 3,4% |
-| Regra supletiva (5.º dia após a publicação) | 52.447 | 16,9% |
-| Sem cláusula e sem regra supletiva | 205.622 | 66,3% |
+| Data calculada a partir da cláusula | 41.580 | 13,4% |
+| Só a regra (não dá para calcular) | 10.693 | 3,4% |
+| Regra supletiva (5.º dia após a publicação) | 52.449 | 16,9% |
+| Sem cláusula e sem regra supletiva | 205.921 | 66,3% |
 
-- Produção de efeitos: 13.738 com data; 5.880 só com a regra.
-- Com fim de vigência no texto: 275; com cláusulas parciais (só alguns artigos): 25.782.
+- Produção de efeitos: 13.738 com data; 5.883 só com a regra.
+- Com fim de vigência no texto: 275; com cláusulas parciais (só alguns artigos): 25.798.
 
 Regras mais frequentes que ficam sem data:
 
@@ -52,15 +52,15 @@ Por jurisdição e série:
 
 | | Com data | Só regra | Supletiva | Sem cláusula |
 | --- | --: | --: | --: | --: |
-| portugal / série I | 23.392 | 3.360 | 52.447 | 87.003 |
-| portugal / série II | 13.327 | 6.973 | 0 | 112.066 |
+| portugal / série I | 23.406 | 3.372 | 52.449 | 87.297 |
+| portugal / série II | 13.332 | 6.975 | 0 | 112.071 |
 | regional / série ? | 0 | 0 | 0 | 5 |
 | regional / série I | 4.758 | 334 | 0 | 6.118 |
 | regional / série II | 84 | 12 | 0 | 430 |
 
 ## Vigência desconhecida
 
-Diplomas com `legal_status: unknown`: 205.150. Estado proposto com prova: **701** (not_in_force: 27, repealed: 674).
+Diplomas com `legal_status: unknown`: 205.169. Estado proposto com prova: **701** (not_in_force: 27, repealed: 674).
 
 | Categoria | Diplomas |
 | --- | --: |
@@ -70,7 +70,7 @@ Diplomas com `legal_status: unknown`: 205.150. Estado proposto com prova: **701*
 | Só revogação parcial: o resto continua desconhecido | 171 |
 | Revogação sem âmbito conhecido (relação sem etiqueta) | 51 |
 | Revogado (prova de revogação total) | 674 |
-| Sem prova | 142.329 |
+| Sem prova | 142.348 |
 
 Revogações lidas nas normas revogatórias: 17.657 (sobre 15.558 diplomas).
 
@@ -79,7 +79,7 @@ Precisão das provas de revogação total nos diplomas cujo estado o DRE conhece
 | Prova | DRE: revogado | DRE: sem vigência | DRE: em vigor | Concordam |
 | --- | --: | --: | --: | --: |
 | Norma revogatória (texto) | 295 | 9.604 | 835 | 92,2% |
-| Relação do DRE (etiqueta) | 0 | 20.605 | 1.137 | 94,8% |
+| Relação do DRE (etiqueta) | 0 | 20.605 | 1.140 | 94,8% |
 
 **Texto contra o DRE.** 743 diplomas que o DRE dá em vigor têm uma revogação total lida na norma revogatória de outro diploma do acervo (750 provas). Cada prova tem um segmento: a identidade do diploma ligado (o número do rótulo, a data citada até 20 dias antes da publicação, a entidade e a série) e os sinais contra (alteração registada no DRE depois do revogador, outro revogador ou revogação parcial no DRE, repristinação, declaração de retificação, "legislação em contrário").
 

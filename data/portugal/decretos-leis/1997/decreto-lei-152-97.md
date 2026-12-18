@@ -103,7 +103,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/152/1997/p/cons/20210827/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-75044039
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-75044039
-  retrieved_at: '2026-12-18T10:07:02Z'
+  retrieved_at: '2026-12-18T10:42:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -114,7 +114,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:07:02Z'
+  generated_at: '2026-12-18T10:42:37Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-152-97.versoes.json.
 reuse:
   status: permitted
@@ -205,7 +205,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:07:02Z'
+  checked_at: '2026-12-18T10:42:37Z'
   warnings: []
   errors: []
 ---
@@ -554,7 +554,7 @@ i) Lagos, cursos de água e afluentes de lagos/albufeiras/baías fechadas cujas 
 
 ii) Estuários, baías e outras águas costeiras cujas águas têm uma fraca renovação ou que recebem grandes quantidades de nutrientes. As descargas de pequenas aglomerações têm geralmente pouca importância nessas zonas, mas, no caso de grandes aglomerações, deve proceder-se à remoção do fósforo e ou azoto, excepto se se demonstrar que a remoção não terá qualquer efeito no nível de eutrofização;
 
-b) Águas doces de superfície destinadas à captação de água potável cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva n.º  <a href="eurlex.asp?ano=1975&id=375L0440" title="  Link para Directiva da Comunidade Europeia">75/440/CEE</`����������������,  de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável, se não forem tomadas medidas de protecção;
+b) Águas doces de superfície destinadas à captação de água potável cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva n.º  75/440/CEE,  de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável, se não forem tomadas medidas de protecção;
 
 c) Zonas em que é necessário outro tratamento para além do previsto no artigo 5.º para cumprir o disposto nas directivas do Conselho.
 

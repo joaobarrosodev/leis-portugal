@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-18): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17246-1929-293167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17246-1929-293167
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/19000/18671867.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c04c19c2f1c7cf3cd83cab5e9e02e1632acfe800b86b66251dd4c35cfee31fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +90,35 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:07Z'
+  checked_at: '2026-12-18T11:24:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17246
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19000/18671867.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19000/18671867.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aprovado para ser ratificado pelo Poder Executivo o Protocolo relativo à proïbição do emprêgo na guerra de gases asfixiantes, tóxicos ou similares e de meios bacteriológicos, assinado em Genebra, em 17 de Junho de 1925, com as seguintes reservas:
+
+1.ª O referido Protocolo não obriga o Govêrno da República Portuguesa senão perante os Estados que o assinaram e ratificaram ou a êle aderiram;
+
+2.ª O referido Protocolo deixará de pleno direito de ser obrigatório para o Govêrno da República Portuguesa em relação a qualquer Estado inimigo cujas fôrças armadas ou cujos aliados não respeitem as proïbições constantes do mesmo Protocolo.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 10 de Agosto de 1929. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Artur Ivens Ferraz — Luís Maria Lopes da Fonseca — António de Oliveira Salazar — Hamilcar Barcínio Pinto — Luís António de Magalhães Correia — Henrique Trindade Coelho — João Antunes Guimarães — Eduardo Augusto Marques — Francisco Xavier da Silva Teles — Henrique Linhares de Lima.

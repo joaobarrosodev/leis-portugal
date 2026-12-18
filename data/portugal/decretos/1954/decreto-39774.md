@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-18): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39774-1954-638679
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39774-1954-638679
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/18100/08600860.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:33:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46f676e759e951e64518bd9aa26384e554d3207c034550a28d275abd176a51dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +93,55 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:33:45Z'
+  checked_at: '2026-12-18T11:24:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39774
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/18100/08600860.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/18100/08600860.pdf)
+
+Foram reconhecidos como próprios para a execução da Lei n.º 1971, de 15 de Junho de 1938, os terrenos baldios que constituem o perímetro florestal denominado «Serra de Montemuro», situados nos concelhos de Arouca, distrito de Aveiro, Castro Daire e Cinfães, do distrito de Viseu.
+
+Cumpridas as formalidades prescritas nas bases V, VII, IX e XI da citada lei;
+
+Atendendo ao parecer favorável do Conselho Técnico Florestal e Aquícola;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São submetidos ao regime florestal parcial os terrenos baldios, com a superfície total de 8825 ha, pertencentes às Câmaras Municipais de Arouca e Cinfães e às Juntas de Freguesia de Cabril, Ermida, Ester, Parada de Ester e Pinheiro, do concelho de Castro Daire, distritos de Aveiro e Viseu.
+
+Art. 2.º A arborização e exploração dos mesmos terrenos efectuar-se-á por conta do Estado e a partilha dos lucros líquidos entre este e os referidos corpos administrativos será feita proporcionalmente às despesas custeadas pelo Estado e ao valor médio atribuído aos terrenos, o qual foi arbitrado, por hectare, em 400$ para o concelho de Arouca e 300$ para o concelho de Cinfães e freguesias citadas do concelho de Castro Daire.
+
+Art. 3.º Serão concedidos aos povos limítrofes, sem prejuízo dos trabalhos de arborização e segundo as prescrições a estabelecer:
+
+a) O direito de apascentar gados;
+
+b) A roça de matos e a exploração de pedra e saibro;
+
+c) Os despojos das primeiras limpezas, no todo ou em parte, conforme as necessidades locais;
+
+d) As lenhas secas até 0,06 m de diâmetro;
+
+e) O aproveitamento de águas para o respectivo abastecimento, sem prejuízo das necessidades dos serviços florestais;
+
+f) Os direitos sobre pesquisas e exploração de minérios, nos termos da legislação vigente;
+
+g) A manutenção das serventias indispensáveis para o trânsito de pessoas, veículos e gados, cujo traçado se poderá, no entanto, alterar como for julgado vantajoso.
+
+Art. 4.º A arborização será levada a efeito de conformidade com o preceituado na Lei n.º 1971, de 15 de Junho de 1938.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 18 de Agosto de 1954. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — Ulisses Cruz de Aguiar Cortês.

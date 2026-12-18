@@ -120,7 +120,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/199/2006/p/cons/20221209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-120875665
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-120875665
-  retrieved_at: '2026-12-18T10:14:08Z'
+  retrieved_at: '2026-12-18T10:43:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -131,7 +131,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:14:08Z'
+  generated_at: '2026-12-18T10:43:32Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-199-2006.versoes.json.
 reuse:
   status: permitted
@@ -221,7 +221,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:14:08Z'
+  checked_at: '2026-12-18T10:43:32Z'
   warnings: []
   errors: []
 ---
@@ -678,7 +678,7 @@ Se o Banco de Portugal considerar necessária a aplicação de uma ou mais medid
 
 ###### Artigo 26.º — Saneamento e liquidação
 
-1 - O Banco de Portugal deve informar as autoridades competentes dos Estados membros em que tenham sido estabelecidas sucursais constantes da lista referida no artigo 11.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</`�, do Parlamento Europeu e do Conselho, de 20 de Março, relativa ao acesso à actividade das instituições de crédito e seu exercício, por instituições com sede em países não membros da União Europeia, da adopção de medidas de saneamento ou da instauração de processos de liquidação relativamente a sucursal dessas instituições estabelecida em Portugal.
+1 - O Banco de Portugal deve informar as autoridades competentes dos Estados membros em que tenham sido estabelecidas sucursais constantes da lista referida no artigo 11.º da Directiva n.º 2000/12/CE, do Parlamento Europeu e do Conselho, de 20 de Março, relativa ao acesso à actividade das instituições de crédito e seu exercício, por instituições com sede em países não membros da União Europeia, da adopção de medidas de saneamento ou da instauração de processos de liquidação relativamente a sucursal dessas instituições estabelecida em Portugal.
 
 2 - O Banco de Portugal e o tribunal competente para a liquidação da sucursal em Portugal coordenam as suas acções com as autoridades administrativas ou judiciais dos Estados membros a que se refere o número anterior, devendo o liquidatário nomeado no âmbito do processo de liquidação, incluindo, se for o caso, os administradores pré-judiciais, proceder da mesma maneira em relação aos seus congéneres.
 

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-18): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2698-1916-259454
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2698-1916-259454
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/21600/09670967.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d518afc49d1bdbd39c2d8056269c1edb7e6d7fa8736792e5d9fa79fa09fe6a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -105,18 +109,41 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:46Z'
+  checked_at: '2026-12-18T11:24:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2698
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21600/09670967.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21600/09670967.pdf)
+
+Tendo a Câmara Municipal do concelho de Ílhavo resolvido, em sua sessão de 13 de Setembro de 1913, ceder ao Estado todos os terrenos baldios que possui nos areais móveis da Gafanha;
+
+Tendo em atenção que, na conformidade dessa deliberação, se lavrou em 27 de Junho do corrente ano o respectivo auto de cedência dos referidos areais que ocupam, conforme a planta dêles levantada, a que foi presente o referido acto, 808h,69;
+
+Considerando que, nos termos do artigo 28.º da parte VI, do decreto com fôrça de lei, de 24 de Dezembro de 1901, os terrenos baldios dos corpos e corporações administrativas devem ser de direito e de facto submetidos ao regime florestal, quando se achem nas condições expressas no artigo 25.º do mesmo decreto, no qual se encontram compreendidos os areais do litoral marítimo;
+
+Tendo em atenção o disposto no § único do artigo 188.º das disposições aditadas no Código Administrativo em vigor e promulgadas por lei de 7 de Agosto de 1913;
+
+Atendendo a que, no presente caso, se trata duma cedência ao Estado de terrenos baldios, aos quais se não pode computar qualquer valor, nem dos quais a referida Câmara aufira rendimento algum, por serem constituídos por dunas móveis, despidas de vegetação, pelo que não tem aplicação o determinado no § único do artigo 28.º, do decreto de 24 de Dezembro de 1901, já referido;
+
+Tendo em consideração que as estações oficiais competentes não vêem inconveniente em que, na conformidade com as garantias dadas pelo Estado aos habitantes pobres doutras matas sujeitas ao regime florestal, se conceda aos moradores necessitados do concelho de Ílhavo, a apanha de lenhas sêcas da futura mata durante um dia em cada semana, e em local e horas designadas pelos serviços florestais, ficando contudo proibida a extracção de caruma (agulhas do pinheiro);
+
+Tendo precedido consulta favorável do Conselho Superior Técnico, em sessão conjunta da Comissão Executiva da Junta Consultiva de Agricultura; e
+
+Sob proposta do Ministro do Fomento;
+
+Hei por bem ordenar a inclusão no regime florestal total dos areais móveis, na superfície de 808h,69, cedidos ao Estado, na Gafanha, pela Câmara Municipal de Ílhavo, a fim de serem arborizados, ficando garantido aos moradores necessitados do concelho de Ílhavo a apanha de lenhas sêcas da futura mata, durante um dia em cada semana, em local e horas designadas pelos serviços florestais, sem que tal autorização envolva a apanha de caruma.
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Paços do Govêrno da República, 26 de Outubro de 1916.— BERNARDINO MACHADO — Francisco José Fernandes Costa.

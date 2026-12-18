@@ -1,44 +1,44 @@
 {
- "gerado_em": "2026-12-16",
+ "gerado_em": "2026-12-18",
  "artigos": {
-  "registos": 406234,
-  "com_texto": 310309,
+  "registos": 406263,
+  "com_texto": 310643,
   "por_unidade": {
-   "artigos": 96345,
-   "nenhum": 137608,
-   "numeros": 74466,
+   "artigos": 96662,
+   "nenhum": 137618,
+   "numeros": 74473,
    "so_anexos": 1890
   },
-  "com_artigos": 96345,
-  "com_artigos_ou_numeros": 170811,
-  "em_vigor_com_texto": 141923,
-  "em_vigor_com_artigos": 45894,
-  "em_vigor_com_artigos_ou_numeros": 85749,
-  "artigos_identificados": 1787406,
-  "numeros_identificados": 401126,
-  "com_anexos": 10583,
-  "com_numeracao_repetida": 1591,
+  "com_artigos": 96662,
+  "com_artigos_ou_numeros": 171135,
+  "em_vigor_com_texto": 142237,
+  "em_vigor_com_artigos": 46197,
+  "em_vigor_com_artigos_ou_numeros": 86053,
+  "artigos_identificados": 1790779,
+  "numeros_identificados": 401171,
+  "com_anexos": 10600,
+  "com_numeracao_repetida": 1598,
   "ids_duplicados": 0,
-  "so_texto_corrido": 105996,
-  "com_titulos": 66705,
-  "artigos_antes": 63788
+  "so_texto_corrido": 106298,
+  "com_titulos": 66727,
+  "artigos_antes": 63810
  },
  "entrada_em_vigor": {
-  "com_texto": 310309,
+  "com_texto": 310643,
   "por_metodo": {
-   "clausula_com_data": 41561,
-   "clausula_so_regra": 10679,
-   "sem_clausula": 205622,
-   "supletiva": 52447
+   "clausula_com_data": 41580,
+   "clausula_so_regra": 10693,
+   "sem_clausula": 205921,
+   "supletiva": 52449
   },
-  "calculadas_do_texto": 41561,
-  "so_regra": 10679,
-  "supletivas": 52447,
-  "sem_clausula": 205622,
+  "calculadas_do_texto": 41580,
+  "so_regra": 10693,
+  "supletivas": 52449,
+  "sem_clausula": 205921,
   "com_data_de_efeitos": 13738,
-  "com_regra_de_efeitos_sem_data": 5880,
+  "com_regra_de_efeitos_sem_data": 5883,
   "com_fim_de_vigencia": 275,
-  "com_clausulas_parciais": 25782,
+  "com_clausulas_parciais": 25798,
   "regras_mais_frequentes_sem_data": [
    [
     "no dia útil seguinte ao da sua publicação no diário da república",
@@ -103,15 +103,15 @@
   ],
   "por_jurisdicao_e_serie": {
    "portugal / série I": {
-    "clausula_com_data": 23392,
-    "clausula_so_regra": 3360,
-    "sem_clausula": 87003,
-    "supletiva": 52447
+    "clausula_com_data": 23406,
+    "clausula_so_regra": 3372,
+    "sem_clausula": 87297,
+    "supletiva": 52449
    },
    "portugal / série II": {
-    "clausula_com_data": 13327,
-    "clausula_so_regra": 6973,
-    "sem_clausula": 112066
+    "clausula_com_data": 13332,
+    "clausula_so_regra": 6975,
+    "sem_clausula": 112071
    },
    "regional / série ?": {
     "sem_clausula": 5
@@ -129,7 +129,7 @@
   }
  },
  "vigencia": {
-  "desconhecidos": 205150,
+  "desconhecidos": 205169,
   "por_categoria": {
    "caducado": 27,
    "conflito": 7,
@@ -137,7 +137,7 @@
    "revogacao_parcial": 171,
    "revogacao_por_confirmar": 51,
    "revogado": 674,
-   "sem_prova": 142329
+   "sem_prova": 142348
   },
   "estado_proposto": {
    "not_in_force": 27,
@@ -158,10 +158,10 @@
    "relacao": {
     "repealed": 0,
     "not_in_force": 20605,
-    "em_vigor": 1137,
+    "em_vigor": 1140,
     "concordam": 20605,
-    "total": 21742,
-    "taxa": 0.9477
+    "total": 21745,
+    "taxa": 0.9476
    }
   },
   "inferidos_em_vigor": {
@@ -332,7 +332,7 @@
     }
    }
   },
-  "provas_manuais": 296
+  "provas_manuais": 299
  },
  "validacao": {
   "amostra": 167,

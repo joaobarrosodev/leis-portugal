@@ -84,7 +84,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/38/2013/p/cons/20200406/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-105778952
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-105778952
-  retrieved_at: '2026-12-18T10:24:12Z'
+  retrieved_at: '2026-12-18T10:53:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -95,7 +95,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:24:12Z'
+  generated_at: '2026-12-18T10:53:31Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-38-2013.versoes.json.
 reuse:
   status: permitted
@@ -225,7 +225,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:24:12Z'
+  checked_at: '2026-12-18T10:53:31Z'
   warnings: []
   errors: []
 ---
@@ -418,7 +418,7 @@ b) Assegurar a gestão das contas nacionais no Registo Português de Licenças d
 
 1 - Cabe à entidade competente pelo processo de licenciamento da atividade remeter à APA, I.P., os pedidos de TEGEE, nos termos do artigo 7.º.
 
-2 - Compete à Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., doravante designado IGCP, praticar todos os atos inerentes à função de leiloeiro, conforme definido no Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</`�, da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de GEE.
+2 - Compete à Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., doravante designado IGCP, praticar todos os atos inerentes à função de leiloeiro, conforme definido no Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de GEE.
 
 3 - O montante devido pela APA, I. P., ao IGCP, E. P. E., pelo desempenho das funções referidas no número anterior, nos termos previstos no n.º 3 do artigo 6.º do Decreto-Lei n.º 200/2012, de 27 de agosto, é suportado através das receitas previstas na alínea c) do n.º 3 do artigo 17.º
 
@@ -428,7 +428,7 @@ a) Acreditar e supervisionar os verificadores de relatórios de emissões das in
 
 b) Elaborar, em coordenação com a APA, I.P., o regulamento referido na alínea anterior.
 
-5 - Compete à Comissão do Mercado de Valores Mobiliários o exercício das competências previstas no artigo 43.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</`�, da Comissão, de 12 de novembro de 2010, bem como a supervisão das entidades previstas nos n.os 2 e 3 do artigo 18.º do mesmo regulamento e no âmbito das atividades aí referidas, nos termos fixados em legislação própria, sem prejuízo das competências atribuídas ao Banco de Portugal e a outras autoridades.
+5 - Compete à Comissão do Mercado de Valores Mobiliários o exercício das competências previstas no artigo 43.º do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, bem como a supervisão das entidades previstas nos n.os 2 e 3 do artigo 18.º do mesmo regulamento e no âmbito das atividades aí referidas, nos termos fixados em legislação própria, sem prejuízo das competências atribuídas ao Banco de Portugal e a outras autoridades.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -690,7 +690,7 @@ As regras de utilização de URE e RCE são as definidas no anexo III ao present
 
 1 - A partir de 1 de janeiro de 2013, as licenças de emissão que não sejam atribuídas a título gratuito ficam sujeitas a venda em leilão.
 
-2 - As regras do funcionamento dos leilões de licenças de emissão referentes ao calendário, administração e outros aspetos são definidas através do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia!�1031/2010</a>, da Comissão, de 12 de novembro de 2010, e de legislação própria aplicável.
+2 - As regras do funcionamento dos leilões de licenças de emissão referentes ao calendário, administração e outros aspetos são definidas através do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, e de legislação própria aplicável.
 
 3 - As receitas geradas pelos leilões das licenças de emissão constituem receita do Fundo Ambiental e devem ser utilizadas na seguinte proporção:
 
