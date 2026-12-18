@@ -84,7 +84,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/38/2013/p/cons/20200406/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-105778952
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-105778952
-  retrieved_at: '2026-12-18T10:44:31Z'
+  retrieved_at: '2026-12-18T10:53:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -95,7 +95,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:44:31Z'
+  generated_at: '2026-12-18T10:53:31Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-38-2013.versoes.json.
 reuse:
   status: permitted
@@ -225,7 +225,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:44:31Z'
+  checked_at: '2026-12-18T10:53:31Z'
   warnings: []
   errors: []
 ---
@@ -690,7 +690,7 @@ As regras de utilização de URE e RCE são as definidas no anexo III ao present
 
 1 - A partir de 1 de janeiro de 2013, as licenças de emissão que não sejam atribuídas a título gratuito ficam sujeitas a venda em leilão.
 
-2 - As regras do funcionamento dos leilões de licenças de emissão referentes ao calendário, administração e outros aspetos são definidas através do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia!�1031/2010</a>, da Comissão, de 12 de novembro de 2010, e de legislação própria aplicável.
+2 - As regras do funcionamento dos leilões de licenças de emissão referentes ao calendário, administração e outros aspetos são definidas através do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, e de legislação própria aplicável.
 
 3 - As receitas geradas pelos leilões das licenças de emissão constituem receita do Fundo Ambiental e devem ser utilizadas na seguinte proporção:
 

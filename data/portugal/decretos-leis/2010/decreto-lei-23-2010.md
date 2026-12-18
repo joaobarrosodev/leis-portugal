@@ -130,7 +130,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/23/2010/p/cons/20200910/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-117641524
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-117641524
-  retrieved_at: '2026-12-18T10:21:07Z'
+  retrieved_at: '2026-12-18T10:53:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -141,7 +141,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:21:07Z'
+  generated_at: '2026-12-18T10:53:48Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-23-2010.versoes.json.
 reuse:
   status: permitted
@@ -229,7 +229,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:21:07Z'
+  checked_at: '2026-12-18T10:53:48Z'
   warnings: []
   errors: []
 ---
@@ -1060,7 +1060,7 @@ b) Auditorias realizadas a instalações de cogeração, pela EEGO ou por audito
 
 2 - A análise do potencial nacional de cogeração de elevada eficiência, a realizar nos termos do número anterior, deve, nomeadamente:
 
-a) Basear-se em dados científicos bem documentados e respeitar os critérios previstos no anexo iv da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0008" title="Link para Directiva da Comunidade Europeia!�2004/8/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Fevereiro;
+a) Basear-se em dados científicos bem documentados e respeitar os critérios previstos no anexo iv da Directiva n.º 2004/8/CE, do Parlamento Europeu e do Conselho, de 11 de Fevereiro;
 
 b) Identificar o potencial em matéria de procura de calor e frio úteis, adequados à cogeração de elevada eficiência, bem como a disponibilidade de combustíveis e de outras fontes de energia a utilizar em cogeração;
 

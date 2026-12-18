@@ -109,7 +109,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/152/2009/p/cons/20141106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-58847777
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-58847777
-  retrieved_at: '2026-12-18T10:44:07Z'
+  retrieved_at: '2026-12-18T10:53:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -120,7 +120,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:44:07Z'
+  generated_at: '2026-12-18T10:53:43Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-152-2009.versoes.json.
 reuse:
   status: permitted
@@ -262,7 +262,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:44:07Z'
+  checked_at: '2026-12-18T10:53:43Z'
   warnings: []
   errors: []
 ---
@@ -371,7 +371,7 @@ o) «Espécie sensível» a espécie na qual foi diagnosticada uma infecção po
 
 p) «Espécie vectora» a espécie que não é sensível a uma doença mas que é susceptível de propagar a infecção por transportar os agentes patogénicos de um hospedeiro para outro;
 
-q) «Estabelecimento de transformação autorizado» qualquer empresa do sector alimentar aprovada nos termos do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia!�853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, para a transformação de animais de aquicultura que se destinem ao consumo humano e autorizada nos termos dos artigos 5.º e 6.º do presente decreto-lei;
+q) «Estabelecimento de transformação autorizado» qualquer empresa do sector alimentar aprovada nos termos do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, para a transformação de animais de aquicultura que se destinem ao consumo humano e autorizada nos termos dos artigos 5.º e 6.º do presente decreto-lei;
 
 r) «Exploração» ou «estabelecimento aquícola» qualquer local, zona vedada ou instalação de funcionamento de uma empresa de produção aquícola em que se criem animais de aquicultura com vista à sua colocação no mercado, à excepção daqueles em que os animais aquáticos selvagens colhidos ou capturados para fins de consumo humano permaneçam temporariamente sem ser alimentados, aguardando o abate;
 
@@ -409,9 +409,9 @@ jj) «Zona ou compartimento infectado» a zona ou compartimento onde se sabe que
 
 2 - Para efeitos do presente decreto-lei, aplicam-se sempre que necessário as definições constantes das disposições seguintes:
 
-a) Artigos 2.º e 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia!�178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
+a) Artigos 2.º e 3.º do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
-b) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia!�852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+b) Artigo 2.º do Regulamento (CE) n.º 852/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
 c) Artigo 2.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 

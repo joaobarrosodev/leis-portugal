@@ -239,7 +239,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/2006/p/cons/20260617/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575
-  retrieved_at: '2026-12-18T10:43:53Z'
+  retrieved_at: '2026-12-18T10:53:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -250,7 +250,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:43:53Z'
+  generated_at: '2026-12-18T10:53:39Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-176-2006.versoes.json.
 reuse:
   status: permitted
@@ -467,6 +467,10 @@ relationships:
   target: celex:31990L0220
   label: null
   source: null
+- type: transposes
+  target: celex:32001L0018
+  label: null
+  source: null
 article_structure:
   article_count: 237
   section_count: 51
@@ -476,7 +480,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:43:53Z'
+  checked_at: '2026-12-18T10:53:39Z'
   warnings: []
   errors: []
 ---
@@ -955,7 +959,7 @@ q) Relatório de avaliação dos riscos ambientais colocados pelo medicamento, a
 
 r) [Revogada];
 
-s) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!��141/2000</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
+s) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º 141/2000, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
 
 t) Versão não confidencial dos documentos abrangidos pelo disposto na alínea anterior;
 
@@ -5217,7 +5221,7 @@ Introdução e princípios gerais.
 
 (10) Os ensaios realizados com animais devem decorrer em conformidade com o disposto na legislação nacional e comunitária aplicável e respeitante à protecção dos animais utilizados para fins experimentais e outros fins científicos.
 
-(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º  ou (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!�1085/2003 da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
+(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º 1084/2003 ou (CE) n.º 1085/2003 da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
 
 O presente anexo divide-se em quatro partes distintas:
 
@@ -5289,7 +5293,7 @@ Os requisitos específicos para os diferentes tipos de pedidos são tratados na 
 
 1.6 - Avaliação do risco ambiental.
 
-Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na acepção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de Abril que transpõe para a ordem jurídica interna a Directiva n.º  do Parlamento Europeu e do Conselho de 12 de Março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Directiva n.º 90/220/CEE do Conselho.
+Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na acepção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de Abril que transpõe para a ordem jurídica interna a Directiva n.º 2001/18/CE do Parlamento Europeu e do Conselho de 12 de Março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Directiva n.º 90/220/CEE do Conselho.
 
 A informação relativa ao risco ambiental deve ser apresentada como apêndice ao módulo 1.
 
@@ -6395,7 +6399,7 @@ c) Avaliação e certificação.
 
 - O PMF deve ser actualizado e sujeito a nova certificação anualmente.
 
-- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º  da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º 726/2004.
+- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º 1085/2003 da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º 726/2004.
 
 As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º 1085/2003.
 
@@ -6447,7 +6451,7 @@ c) Avaliação e certificação.
 
 - O disposto no primeiro travessão também se aplica a cada vacina que consista numa nova combinação de antigéneos, independentemente de um ou mais desses antigéneos fazerem ou não parte de vacinas já autorizadas na Comunidade.
 
-- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objecto de uma avaliação científica e técnica efectuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!������1085/2003</a> da Comissão.
+- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objecto de uma avaliação científica e técnica efectuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º 1085/2003 da Comissão.
 
 No caso de uma avaliação positiva, a Agência emitirá um certificado de conformidade com a legislação comunitária para o VAMF. O certificado emitido é aplicável em toda a Comunidade.
 
@@ -6603,7 +6607,7 @@ No que respeita ao desenvolvimento da formulação, deve ser fornecido um resumo
 
 5 - Medicamentos órfãos.
 
-- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!���141/2000</a>, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
+- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º 141/2000, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
 
 - Quando um requerente de uma autorização de introdução no mercado para um medicamento órfão invocar as disposições do artigo 20.º e do ponto 1 da parte II do presente anexo (finalidade terapêutica já explorada), a utilização sistemática e documentada da substância em causa pode dizer respeito - como forma de derrogação - à utilização dessa substância de acordo com as disposições da legislação referida na alínea d) do n.º 3 do artigo 2.º
 

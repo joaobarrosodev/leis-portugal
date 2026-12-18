@@ -161,7 +161,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1102-e/2000/p/cons/20230711/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-106448696
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-106448696
-  retrieved_at: '2026-12-18T10:46:18Z'
+  retrieved_at: '2026-12-18T10:54:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -172,7 +172,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:46:18Z'
+  generated_at: '2026-12-18T10:54:15Z'
   notes: 13 versão(ões); histórico completo em portaria-1102-e-2000.versoes.json.
 reuse:
   status: permitted
@@ -276,7 +276,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:46:18Z'
+  checked_at: '2026-12-18T10:54:15Z'
   warnings: []
   errors: []
 ---
@@ -381,7 +381,7 @@ b) A composição das capturas efectuadas com essa rede e mantidas a bordo deve 
 
 c) Sem prejuízo do estabelecido na alínea anterior, é permitida a utilização de redes de arrasto de portas de malhagens superiores às malhagens para as quais a embarcação está licenciada, desde que sejam cumpridas as percentagens mínimas e máximas de espécies alvo e acessórias previstas para a classe ou classes de malhagem para as quais a embarcação possui licença.
 
-2 - As percentagens referidas no anexo ao presente Regulamento e na alínea b) do número anterior são calculadas em percentagem de peso de todos os peixes, crustáceos e moluscos escolhidos ou desembarcados, tendo em conta as quantidades que tenham sido transbordadas para outras embarcações, podendo ser calculadas com base numa ou várias amostras representativas, cujas regras de amostragem estão estabelecidas no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1987&id=387R0954" title="Link para Regulamento da Comunidade Europeia!�954/87</a>, de 1 de Abril.
+2 - As percentagens referidas no anexo ao presente Regulamento e na alínea b) do número anterior são calculadas em percentagem de peso de todos os peixes, crustáceos e moluscos escolhidos ou desembarcados, tendo em conta as quantidades que tenham sido transbordadas para outras embarcações, podendo ser calculadas com base numa ou várias amostras representativas, cujas regras de amostragem estão estabelecidas no Regulamento (CEE) n.º 954/87, de 1 de Abril.
 
 3 - A triagem das capturas deve ser efectuada imediatamente após a alagem das redes, devendo os exemplares com dimensão inferior à legalmente fixada ser imediatamente devolvidos ao mar.
 
