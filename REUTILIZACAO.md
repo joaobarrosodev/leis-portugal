@@ -45,7 +45,7 @@ Decisões em `data/entidades/cnpd/` (pareceres, deliberações, diretrizes, regu
 - **Atribuição:** "Comissão Nacional de Proteção de Dados (www.cnpd.pt) — todos os direitos reservados".
 - **Atenção:** são decisões de uma entidade administrativa independente, não legislação. Só a cópia certificada tem valor legal. O texto é extraído do PDF; os PDF digitalizados ficam só com os metadados e a ligação ao PDF.
 - **Dados pessoais:** os registos e as autorizações anteriores ao RGPD identificam o responsável pelo tratamento, por vezes um empresário em nome individual.
-- **Pedido à CNPD:** a CNPD foi notificada em 12/11/2026; à espera de resposta.
+- **Pedido à CNPD:** a CNPD foi notificada em 12/11/2026, com lembrete a 18/12/2026; à espera de resposta.
 
 ### Tribunal Constitucional
 
@@ -54,7 +54,7 @@ Acórdãos em `data/jurisprudencia/tribunal-constitucional/`.
 - **Base:** o site do Tribunal Constitucional declara todos os direitos reservados e autoriza a reprodução **para fins privados**, com citação da fonte e da natureza não autêntica do texto. Por isso, o bloco `reuse` destes registos tem `status: restricted`.
 - **Atribuição:** "Tribunal Constitucional (www.tribunalconstitucional.pt) — todos os direitos reservados".
 - **Atenção:** o texto do site não tem carácter autêntico. A versão oficial é a dos arquivos do Tribunal e, para os acórdãos publicados no Diário da República, a do DR (o registo liga-lhe com `published_in`). Antes de reutilizar estes textos fora do uso privado, confirme as condições com o Tribunal.
-- **Pedido ao Tribunal:** o Tribunal foi notificado em 12/11/2026; à espera de resposta. Enquanto não houver resposta, o estado mantém-se `restricted`.
+- **Pedido ao Tribunal:** o Tribunal foi notificado em 12/11/2026 e acusou a receção a 13/11; lembrete a 18/12/2026, à espera de resposta. Enquanto não houver resposta, o estado mantém-se `restricted`.
 
 ## Boas práticas
 

@@ -159,7 +159,7 @@ Falhas da camada 1 que ficam como estão. Voltam a abrir-se se houver regra segu
 
 ## À espera de terceiros
 
-- **TC e CNPD:** a resposta ao pedido de confirmação da reutilização, notificados a 12/11/2026. Só a CNPD pode repor as 308 decisões cuja ligação devolve «não foi encontrado».
+- **TC e CNPD:** a resposta ao pedido de confirmação da reutilização, notificados a 12/11/2026; lembrete a 18/12/2026. Só a CNPD pode repor as 308 decisões cuja ligação devolve «não foi encontrado».
 - **Chave da API:** para testar as respostas escritas com o LLM.
-- **ANACOM:** autorização para recolher as decisões (sobretudo as contraordenações). Pedido enviado pelo João a 1/12/2026 para info@anacom.pt, com o texto de `reports/pedido-anacom.md`. Sem resposta, não se recolhe nada.
-- **IGFEJ e CSM:** autorização para recolher os acórdãos do STJ e das Relações (dgsi.pt e o portal de jurisprudência do CSM). Pedidos enviados pelo João a 23/11/2026. Sem resposta, não se recolhe nada: ver `reports/jurisprudencia-tribunais-comuns.md`.
+- **ANACOM:** autorização para recolher as decisões (sobretudo as contraordenações). Pedido enviado pelo João a 1/12/2026 para info@anacom.pt, com o texto de `reports/pedido-anacom.md`. A 2/12 responderam só que o pedido foi encaminhado; lembrete a 18/12/2026. Sem resposta, não se recolhe nada.
+- **IGFEJ e CSM:** autorização para recolher os acórdãos do STJ e das Relações (dgsi.pt e o portal de jurisprudência do CSM). Pedidos enviados pelo João a 23/11/2026; lembrete a 18/12/2026. Sem resposta, não se recolhe nada: ver `reports/jurisprudencia-tribunais-comuns.md`.

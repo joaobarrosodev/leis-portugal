@@ -873,6 +873,20 @@ Cada registo guarda estas condições no bloco `reuse` (estado, atribuição e r
 
 Este resumo não é aconselhamento jurídico: antes de redistribuir conteúdos recolhidos, confirme as condições em vigor de cada fonte.
 
+### Pedidos de autorização às fontes
+
+Quando as condições de uma fonte não cobrem esta reutilização, pedimos autorização ou confirmação à entidade antes de recolher (ou, no caso do TC e da CNPD, antes de divulgar o projeto). Estado a 18/12/2026:
+
+| Entidade | O que se pediu | Pedido | Resposta | Lembrete |
+|---|---|---|---|---|
+| Comissão Nacional de Proteção de Dados | Confirmação de que a reprodução das decisões de www.cnpd.pt é aceite, e indicação sobre os registos e autorizações anteriores ao RGPD que identificam o responsável pelo tratamento | 12/11/2026 | Nenhuma | 18/12/2026 |
+| Tribunal Constitucional | Autorização para reutilizar os acórdãos do site (texto e dados da listagem), que só autoriza a reprodução para fins privados | 12/11/2026 | Aviso de receção a 13/11/2026 (reencaminhado para o serviço competente) | 18/12/2026 |
+| IGFEJ (bases jurídico-documentais, dgsi.pt) | Autorização para recolher os acórdãos do STJ e dos Tribunais da Relação, e que dados se podem guardar e mostrar | 23/11/2026 | Nenhuma | 18/12/2026 |
+| Conselho Superior da Magistratura | Condições de reutilização das decisões do portal jurisprudencia.csm.org.pt, e se há exportação em bloco ou API | 23/11/2026 | Nenhuma | 18/12/2026 |
+| ANACOM | Autorização para recolher as decisões publicadas no site (sobretudo contraordenações) | 1/12/2026 | A 2/12/2026, que o pedido foi encaminhado para os serviços competentes (ref.ª XEO8448476811) | 18/12/2026 |
+
+Nenhuma entidade autorizou nem recusou até agora. Do STJ, das Relações e da ANACOM não se recolhe nada sem resposta. Os acórdãos do TC e as decisões da CNPD já estão no acervo e serão ajustados ou retirados conforme a resposta de cada entidade.
+
 ## Agradecimentos
 
 Este projeto inspira-se em iniciativas de disponibilização aberta de legislação, incluindo o repositório brasileiro [`ctresb/leis`](https://github.com/ctresb/leis), e procura adaptar essa abordagem à realidade jurídica e documental portuguesa.
