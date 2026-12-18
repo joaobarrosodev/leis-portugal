@@ -88,6 +88,9 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
 
     acts_by_date: dict[str, list[dict[str, Any]]] = defaultdict(list)
     changes_by_date: dict[str, list[str]] = defaultdict(list)
+    # Datas de entrada em vigor anteriores à publicação do próprio ato: erro do DRE
+    # (no CIRE, o DL 222/2026, publicado a 2026-12-09, aparece em vigor a 2026-06-09).
+    suspect: list[dict[str, Any]] = []
     for act in client.consolidated_timeline(legis_id, entry.frag_id):
         if act.get("IsDiplomaOriginal"):
             continue
@@ -96,6 +99,8 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
             when = clean_date(modification.get("DataEntradaVigor"))
             if not when:
                 continue
+            if info["published"] and when < info["published"] and not any(item["act"] == info["title"] and item["date"] == when for item in suspect):
+                suspect.append({"act": info["title"], "date": when, "published": info["published"]})
             if info not in acts_by_date[when]:
                 acts_by_date[when].append(info)
             label = " ".join(
@@ -128,9 +133,10 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
             # O DRE às vezes não tem texto para uma das datas (p. ex. a original, ou uma
             # alteração ainda por consolidar): salta-se essa data e fica registada.
             unavailable.append(when)
-    if extra_today and today in snapshots and any(ids(snapshots[when]) == ids(snapshots[today]) for when in snapshots if when > today):
-        # O DRE dá para hoje o texto de uma alteração que só entra em vigor depois: fica a
-        # versão com a data dessa alteração, e o pedido de hoje não conta.
+    if extra_today and today in snapshots and (suspect or any(ids(snapshots[when]) == ids(snapshots[today]) for when in snapshots if when > today)):
+        # O DRE dá para hoje o texto de uma alteração que só entra em vigor depois (fica a
+        # versão com a data dessa alteração), ou a cronologia tem datas impossíveis e o texto
+        # de hoje pode ser o de uma alteração futura: o pedido de hoje não conta.
         del snapshots[today]
 
     fragments: dict[str, dict[str, Any]] = {}
@@ -176,6 +182,8 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
     }
     if unavailable:
         history["unavailable_dates"] = unavailable
+    if suspect:
+        history["suspect_dates"] = suspect
     return HistoryResult(history=history, latest_raw=latest_raw)
 
 

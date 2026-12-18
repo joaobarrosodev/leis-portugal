@@ -293,3 +293,25 @@ def test_future_text_given_for_today_is_not_a_collection_version():
     assert [(version["date"], version["future"]) for version in history["versions"]] == [("2009-06-15", False), ("2024-11-23", False), ("2027-06-10", True)]
     assert all("date_note" not in version for version in history["versions"])
     assert "305" not in version_at(history, "2026-12-16")["fragments"]
+
+
+def test_entry_date_before_publication_drops_the_text_of_today():
+    """No CIRE, o DRE dá ao DL 222/2026 (publicado a 2026-12-09) a entrada em vigor a 2026-06-09,
+    e mostra já o texto novo: não se cria uma versão com a data da recolha."""
+
+    class WrongDateClient(TodayClient):
+        def consolidated_timeline(self, legis_id, frag_id):
+            wrong = {"IsDiplomaOriginal": False, "DiplomaLegisId": "1202922852", "Title": "Decreto-Lei n.º 222/2026 - 1.ª Série",
+                     "DataPublicacao": "2026-12-09", "ModificacaoList": {"List": [
+                         {"DataEntradaVigor": "2026-06-09", "TipoModificacao": "Altera", "FragmentoDestinoModificacao": "Artigo 3.º"}]}}
+            return [wrong, *super().consolidated_timeline(legis_id, frag_id)]
+
+        def consolidated_snapshot(self, tipo, ano, frag_id, legis_id, when, header):
+            if when == "2026-06-09":
+                return [PREAMBLE, CHAPTER, ART1, ART2_NEW, ART2A]
+            return super().consolidated_snapshot(tipo, ano, frag_id, legis_id, when, header)
+
+    history = collect_history(ENTRY, WrongDateClient(), today="2026-12-18").history
+    assert [version["date"] for version in history["versions"]] == ["2009-06-15", "2024-11-23"]
+    assert history["suspect_dates"] == [{"act": "Decreto-Lei n.º 222/2026", "date": "2026-06-09", "published": "2026-12-09"}]
+    assert "305" not in history["fragments"]
