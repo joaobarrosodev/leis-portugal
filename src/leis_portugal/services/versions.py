@@ -297,9 +297,13 @@ def advance_due_versions(acervo: Acervo, *, today: str | None = None, progress: 
         for version in history["versions"]:
             if version.get("future") and version["date"] <= today:
                 version["future"] = False
-        record, _ = acervo.read(path)
+        record, old_body = acervo.read(path)
         current = version_at(history, today) or history["versions"][0]
         body, number_notes = fix_article_numbers(render_version(history, current, title=record.title))
+        if record.version and record.version.consolidation_date == current["date"] and old_body.strip() == body.strip():
+            # O .md já mostrava esta versão (p. ex. a única do histórico): só a marca muda.
+            acervo.write_history(path, history)
+            continue
         fragments = history["fragments"]
         current_types = [fragments[key]["type"] for key in current["fragments"]]
         now = utc_now()

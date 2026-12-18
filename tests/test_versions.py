@@ -354,3 +354,27 @@ def test_future_version_goes_into_force_without_collecting(repo_root: Path):
     assert validate_repository(acervo) == []
     # Já em vigor: a corrida seguinte não lhe toca.
     assert advance_due_versions(acervo, today="2027-06-11") == []
+
+
+def test_due_version_already_shown_only_clears_the_mark(repo_root: Path):
+    """Um histórico só com uma versão futura: o .md já a mostra, e só a marca do histórico muda."""
+    import json as _json
+
+    from leis_portugal.services.versions import advance_due_versions
+
+    record = repo_root / "data/portugal/decretos-leis/2009/decreto-lei-140-2009.md"
+    record.parent.mkdir(parents=True)
+    metadata = record_dict(
+        "pt:dre:494543:por", title="Decreto-Lei n.º 140/2009", official_number="140/2009", publication_date="2009-06-15",
+        identifiers={"dre": "494543", "dre_path": "/dr/detalhe/decreto-lei/140-2009-494543", "eli": None},
+    )
+    record.write_text(render_markdown(metadata, "# Texto antigo"), encoding="utf-8")
+    acervo = Acervo(repo_root)
+    apply_history(collect_history(ENTRY, FakeClient(), today="2000-01-01"), acervo=acervo, dre_source=None, today="2000-01-01")
+    before = record.read_text(encoding="utf-8")
+    history_file = acervo.history_path(record)
+    assert _json.loads(history_file.read_text(encoding="utf-8"))["versions"][0]["future"] is True
+
+    assert advance_due_versions(acervo, today="2009-06-15") == []
+    assert record.read_text(encoding="utf-8") == before
+    assert _json.loads(history_file.read_text(encoding="utf-8"))["versions"][0]["future"] is False
