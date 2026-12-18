@@ -59,10 +59,13 @@ O pormenor está em `reports/verificacao-dre.md`. Medido a 1/12 na Constituiçã
   - **o CIRC, art. 95.º:** o HTML mal formado vem do próprio DRE (`data/portugal/leis/2014/lei-2-2014.md`);
   - **os 7 preâmbulos** ficam com o texto que o DRE dá hoje, sem o número e o sumário do diploma, que estão no título do registo.
 - **Por fazer no código:**
-  - um passo que volte a escrever o `.md` quando chega a data de uma versão futura que já está no histórico (já há uma: o CPC a 2027-06-10);
   - a atualização diária não recolhe a legislação consolidada, e o `--stale` não vê mudanças que o DRE faz sem mudar o `lastmod`: decidir com que frequência se recolhem os códigos todos;
-  - a recolha por `--url` reescreve o `reports/dre_consolidated_failures.jsonl` só com as falhas dessa corrida;
   - 511 `.md` fora dos 38 têm `<a href=` cru (2.561 linhas): só se resolvem com uma nova recolha desses diplomas.
+- **Feito a 18/12:**
+  - **o passo das versões futuras:** `leis-portugal versoes-futuras`, que também corre na atualização diária. Na primeira corrida, 2 portarias passaram ao texto de dezembro (`a9327f6501c`): a 10/2008, do acesso ao direito, e a 1386/2004, da tabela de honorários. Há 17 consolidados com versões futuras, entre eles o CPC a 2027-06-10;
+  - **as falhas da recolha:** uma recolha parcial (`--url`, `--stale` ou `--limit`) já não apaga as falhas dos outros diplomas;
+  - **a medição repetida nos 38 a 18/12:** 16.929 de 16.940 unidades iguais ao DRE. Das que sobram, 9 são do CPC e estão certas, 1 é o HTML do CIRC e a outra é o art. 164.º do CIRE;
+  - **o CIRE:** a cronologia do DRE dá ao DL 222/2026 a entrada em vigor a 2026-06-09, antes da publicação (2026-12-09). O art. 6.º desse DL diz seis meses depois da publicação. A recolha passou a guardar estas datas em `suspect_dates` e, com elas, a não aceitar o texto de hoje (`75250a82d5e`, `f781f50f894`). O texto em vigor fica o de 2024. O art. 164.º alterado entra quando chegar a data certa; por agora não entra por nenhum caminho automático, porque o DRE não a dá. **Rever o CIRE em junho de 2027.**
 - **Repetir a medição** noutra data, com `recolher` e `comparar` e o mesmo conjunto.
 
 ## Assembleia da República e ANACOM
