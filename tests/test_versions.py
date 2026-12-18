@@ -207,10 +207,25 @@ def test_links_in_plain_text_fragments_become_markdown():
     )
 
 
-def test_badly_closed_link_in_plain_text_is_left_as_is():
-    # CIRC, art. 95.º: o próprio DRE não fecha o `title`; tirar as etiquetas à força apagava «2011/96/CE».
-    texto = 'Diretiva n.º <a href="eurlex.asp?id=1" title="Link!�2011/96/CE</a>, do Conselho.'
-    assert render_fragment(_fragment("201", "21", 11, "Artigo 95.º", "", texto))["markdown"].endswith(texto)
+def test_badly_closed_link_title_is_repaired():
+    # CIRC, art. 95.º: o DRE manda `!\ufffd` em vez de `">` no fim do `title`; o texto da ligação fica.
+    texto = 'Diretiva n.º <a href="eurlex.asp?id=1" title="Link!\ufffd2011/96/CE</a>, do Conselho.'
+    markdown = render_fragment(_fragment("201", "21", 11, "Artigo 95.º", "", texto))["markdown"]
+    assert markdown.endswith("Diretiva n.º 2011/96/CE, do Conselho.")
+
+
+def test_link_split_across_lines_becomes_markdown():
+    # O DRE parte às vezes a ligação com uma mudança de linha; cada metade ficava em HTML cru.
+    texto = 'Revogado pelo <a href=https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-1>Decreto-Lei\r\nn.º 50/2019</a>, de 1 de abril.'
+    assert render_fragment(_fragment("204", "24", 11, "Artigo 97.º", "", texto))["markdown"].endswith(
+        "Revogado pelo [Decreto-Lei n.º 50/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-1), de 1 de abril."
+    )
+
+
+def test_other_badly_closed_tag_in_plain_text_is_left_as_is():
+    # Outra etiqueta mal fechada: tirar as etiquetas à força apagava texto, por isso a linha fica como veio.
+    texto = 'Diretiva n.º <a href="eurlex.asp?id=1" title="Link 2011/96/CE</a>, do Conselho.'
+    assert render_fragment(_fragment("203", "23", 11, "Artigo 96.º", "", texto))["markdown"].endswith(texto)
 
 
 def test_link_closed_with_backtick_and_replacement_characters_becomes_markdown():

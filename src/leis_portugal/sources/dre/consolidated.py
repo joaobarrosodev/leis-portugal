@@ -114,14 +114,20 @@ def _plain_line(line: str) -> str:
 # O DRE manda às vezes o fecho da ligação estragado: `</` + acento grave + caracteres de substituição
 # (`</`\ufffd, da Comissão`), em vez de `</a>`. Medido a 18/12/2026: 57 diplomas consolidados.
 _BROKEN_LINK_CLOSE = re.compile("</`\ufffd+")
+# O mesmo estrago no fecho do `title` da ligação: `title="Link…!\ufffd2011/96/CE</a>` em vez de `">`.
+_BROKEN_TITLE_CLOSE = re.compile("(<a\\b[^>]*?title=\"[^\"<>]*?)!\ufffd+")
 
 
 def _body_text(value: str) -> str:
     text = _BROKEN_LINK_CLOSE.sub("</a>", (value or "").replace("\x00", ""))
+    text = _BROKEN_TITLE_CLOSE.sub(r'\1">', text)
     if not text.strip():
         return ""
     if re.search(r"<(p|table|br|div|ul|ol)\b", text, re.IGNORECASE):
         return DreHtmlConverter().convert(text).markdown
+    # Uma ligação pode vir partida por uma mudança de linha («pelo <a href=…>Decreto-Lei\nn.º 50/2019</a>»):
+    # converte-se no texto todo antes de o partir em linhas, senão cada metade ficava em HTML cru.
+    text = re.sub(r"<a\b[^>]*>[^<]*</a>", lambda m: _LINK.sub(_link, m.group(0)) if "\n" in m.group(0) or "\r" in m.group(0) else m.group(0), text)
     lines = [_plain_line(line) for line in re.split(r"\r\n|\r|\n", text)]
     return "\n\n".join(line for line in lines if line)
 
