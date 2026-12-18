@@ -24,6 +24,15 @@ publication:
   pages: 852 - 859
   pdf_url: https://files.diariodarepublica.pt/1s/1955/10/21700/08520859.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: quando três dos países a que se refere o artigo 12, parágrafo 1, se tiverem tornado suas Partes Contratantes
+  method: clausula
+  article: art-14-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

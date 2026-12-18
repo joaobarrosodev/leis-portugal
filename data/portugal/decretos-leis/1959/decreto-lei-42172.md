@@ -26,6 +26,15 @@ publication:
   pages: 232 - 238
   pdf_url: https://files.diariodarepublica.pt/1s/1959/03/04700/02320238.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: na data em que dois Estados se tenham tornado partes
+  method: clausula
+  article: art-13-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

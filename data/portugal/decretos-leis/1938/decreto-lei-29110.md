@@ -25,7 +25,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1938/11/26300/14811484.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pela Base XVII da Lei n.º 2086, de 22 de agosto de 1956 (texto por OCR do PDF oficial, corrigido a 18/12/2026);
+    o texto não fixa a data de entrada em vigor, por isso fica em branco. Revisto a 18/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:232331:por'
+    detail: É revogado o Decreto-Lei n.º 29 110, de 12 de Novembro de 1938.
 notes: []
 language: por
 version:
@@ -69,6 +78,11 @@ subjects:
 - Interesse Público
 - Sindicato
 relationships:
+- type: repealed_by
+  target: pt:dre:232331:por
+  label: Revogado pela Base XVII da Lei n.º 2086, de 22 de agosto de 1956 (texto por OCR do PDF oficial, corrigido a 18/12/2026);
+    o texto não fixa a data de entrada em vigor, por isso fica em branco. Revisto a 18/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:232331:por
   label: "Revogado pela Lei.2086.22.08.1956.PR, DG.IS [177] de 22.08.1956\0\0"

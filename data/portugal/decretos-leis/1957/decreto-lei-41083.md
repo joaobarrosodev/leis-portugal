@@ -24,6 +24,15 @@ publication:
   pages: 455 - 462
   pdf_url: https://files.diariodarepublica.pt/1s/1957/04/09400/04550462.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: trinta dias após a troca dos instrumentos de ratificação
+  method: clausula
+  article: art-23
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

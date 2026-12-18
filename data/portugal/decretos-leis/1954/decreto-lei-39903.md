@@ -24,6 +24,15 @@ publication:
   pages: 1285 - 1288
   pdf_url: https://files.diariodarepublica.pt/1s/1954/11/25400/12851288.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: para cada um dos países signatários, no próprio dia do depósito do seu acto de ratificação
+  method: clausula
+  article: art-4-4
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

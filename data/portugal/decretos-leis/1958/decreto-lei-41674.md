@@ -24,6 +24,16 @@ publication:
   pages: 455 - 462
   pdf_url: https://files.diariodarepublica.pt/1s/1958/06/12400/04550462.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no nonagésimo dia seguinte à data do depósito do décimo quinto instrumento de ratificação ou adesão, quer sem reservas,
+    quer com reservas aceites nas condições previstas no artigo 20.º
+  method: clausula
+  article: art-16-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

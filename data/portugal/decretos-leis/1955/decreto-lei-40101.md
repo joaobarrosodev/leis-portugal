@@ -24,6 +24,16 @@ publication:
   pages: 221 - 229
   pdf_url: https://files.diariodarepublica.pt/1s/1955/03/06300/02210229.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: logo que o director-geral tenha recebido as notificações de aceitação de seis Estados Membros da Organização ou do
+    Office, contanto que a contribuição global dos ditos Estados represente 30 por cento,
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

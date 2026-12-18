@@ -24,6 +24,16 @@ publication:
   pages: 281 - 292
   pdf_url: https://files.diariodarepublica.pt/1s/1956/02/04000/02810292.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: em relação a qualquer outro Governo no trigésimo dia que se seguir ao depósito do seu instrumento de ratificação,
+    aceitação ou adesão
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

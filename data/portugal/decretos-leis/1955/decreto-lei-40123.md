@@ -24,6 +24,15 @@ publication:
   pages: 309 - 316
   pdf_url: https://files.diariodarepublica.pt/1s/1955/04/07900/03090316.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: entre as Partes Contratantes quando tiver sido ratificada por três dos Estados signatários
+  method: clausula
+  article: art-unico
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: in_force
 notes:

@@ -28,10 +28,10 @@ publication:
 entry_into_force_dates:
 - '2013-10-07'
 entry_into_force:
-  date: '2013-10-07'
-  rule: '5.º dia após a publicação (regra supletiva: Lei n.º 74/98, art. 2.º, n.º 2)'
-  method: supletiva
-  article: null
+  date: '2013-10-03'
+  rule: no dia seguinte ao da sua publicação, sem prejuízo do disposto no número seguinte
+  method: clausula
+  article: art-13
   effects_date: null
   effects_rule: null
   end_date: null

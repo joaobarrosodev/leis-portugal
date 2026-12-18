@@ -26,7 +26,16 @@ publication:
   pdf_url: https://files.diariodarepublica.pt/1s/1938/02/04100/04850485.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
-legal_status: in_force
+legal_status: repealed
+legal_status_basis:
+  source: prova_manual
+  dre_status: in_force
+  reason: Revogado pelo art. 2.º do Decreto-Lei n.º 29301, de 28 de dezembro de 1938 (texto por OCR do PDF oficial, corrigido
+    a 1/12/2026); o texto não fixa a data de entrada em vigor, por isso fica em branco. Revisto a 18/12/2026.
+  evidence:
+  - status: repealed
+    provenance: 'prova manual: pt:dre:151171:por'
+    detail: Art. 2.º Fica revogado o decreto-lei n.º 28:483, de 19 de Fevereiro último.
 notes: []
 language: por
 version:
@@ -72,6 +81,11 @@ subjects:
 - Câmara Municipal
 - VILA NOVA de GAIA
 relationships:
+- type: repealed_by
+  target: pt:dre:151171:por
+  label: Revogado pelo art. 2.º do Decreto-Lei n.º 29301, de 28 de dezembro de 1938 (texto por OCR do PDF oficial, corrigido
+    a 1/12/2026); o texto não fixa a data de entrada em vigor, por isso fica em branco. Revisto a 18/12/2026.
+  source: leis-portugal structure (reports/vigencia-manual.jsonl)
 - type: repealed_by
   target: pt:dre:151171:por
   label: "Revogado pelo DEC LEI.29301.28.12.1938.MI, DG.IS [301] de 28.12.1938\08\0"
