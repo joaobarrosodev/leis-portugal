@@ -213,6 +213,17 @@ def test_badly_closed_link_in_plain_text_is_left_as_is():
     assert render_fragment(_fragment("201", "21", 11, "Artigo 95.º", "", texto))["markdown"].endswith(texto)
 
 
+def test_link_closed_with_backtick_and_replacement_characters_becomes_markdown():
+    # DL 38/2013 e mais 56: o DRE manda `</`\ufffd` em vez de `</a>`; a linha ficava toda em HTML.
+    texto = (
+        'Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link">1031/2010</`\ufffd, da Comissão, '
+        'e o <a href="/dr/detalhe/lei/2-2014-1">artigo 2.º</a>.'
+    )
+    assert render_fragment(_fragment("202", "22", 11, "Artigo 3.º", "", texto))["markdown"].endswith(
+        "Regulamento (UE) n.º 1031/2010, da Comissão, e o [artigo 2.º](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-1)."
+    )
+
+
 ART1_TODAY = _fragment("102", "12", 11, "Artigo 1.º", "Objeto", "O presente decreto-lei estabelece o regime, com o texto que o DRE dá hoje.")
 ART3_TODAY = _fragment("305", "15", 11, "Artigo 3.º", "Sem data", "Versão nova sem data na cronologia.")
 

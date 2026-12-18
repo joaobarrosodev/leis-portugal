@@ -111,8 +111,13 @@ def _plain_line(line: str) -> str:
     return html.unescape(converted)
 
 
+# O DRE manda às vezes o fecho da ligação estragado: `</` + acento grave + caracteres de substituição
+# (`</`\ufffd, da Comissão`), em vez de `</a>`. Medido a 18/12/2026: 57 diplomas consolidados.
+_BROKEN_LINK_CLOSE = re.compile("</`\ufffd+")
+
+
 def _body_text(value: str) -> str:
-    text = (value or "").replace("\x00", "")
+    text = _BROKEN_LINK_CLOSE.sub("</a>", (value or "").replace("\x00", ""))
     if not text.strip():
         return ""
     if re.search(r"<(p|table|br|div|ul|ol)\b", text, re.IGNORECASE):
