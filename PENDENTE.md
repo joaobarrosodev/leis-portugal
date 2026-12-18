@@ -9,20 +9,24 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 - **Nada vai a um advogado, nem os casos, enquanto o produto não responder bem**, mesmo quando o advogado escreve de forma simples.
 - **Ordem a seguir:** fechar a auditoria, depois reconstruir o índice e depois publicá-lo.
 
-## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12; o resto parado (João)
+## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12 e a 18/12
 
 São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado. Método: OCR (Tesseract; o Vision quando falha o título), corte do diploma e correção pelo Claude Opus a ler as páginas (`avaliacao/ocr-dre/CORRIGIR.md`). Cada registo diz isto na nota, na ficha e no aviso do texto.
 
 - **Escritos a 7/12 (`8af3e4d447e`): 6.642 diplomas.** Verificação às cegas: 63/63 na amostra de 1/12 e 40/40 numa amostra dos 6.642 (`avaliacao/ocr-dre/verificacao-final-2026-12-07.jsonl`), sem números errados. Ressalva: quem corrige e quem verifica é o mesmo modelo; num código de 110 páginas o verificador só conferiu amostras. Validação do acervo sem erros.
 - **Índice:** o de 1/12 não leva estes textos. A reconstrução fica com a sessão coordenadora, quando o João decidir.
-- **Parados (decisão do João, 7/12): 289 lotes por corrigir (2.885 diplomas) e os 886 sem rascunho.** Numa amostra de 50 dos que faltavam, 47 estavam caducados ou substituídos e 2 podiam ter efeito (`avaliacao/ocr-dre/vigencia-amostra-2026-12-07.jsonl`). Ficam com a ligação ao PDF. Se se retomar: um filtro barato pela ficha e pelo sumário, medido antes nestes 50; o estado está em `.cache/ocr-dre/corrida/` do worktree, com `scripts/ocr/lotes.py` e `aplicar.py`.
+- **Parados a 7/12 (decisão do João): 289 lotes por corrigir (2.885 diplomas) e os 886 sem rascunho.** Numa amostra de 50 dos que faltavam, 47 estavam caducados ou substituídos e 2 podiam ter efeito (`avaliacao/ocr-dre/vigencia-amostra-2026-12-07.jsonl`).
+- **Retomados a 18/12 com o filtro barato pela ficha e pelo sumário** (`avaliacao/ocr-dre/FILTRO.md`). Nos 50 da amostra, às cegas, o filtro apanhou os 5 positivos e escolheu 9 (n=50, só 5 positivos). Nos 3.765 escolheu 326 (`avaliacao/ocr-dre/filtro-2026-12-18.jsonl`):
+  - **302 escritos no `data/`:** 248 corrigidos a partir do rascunho e 54 transcritos diretamente das páginas (método novo). Verificação às cegas numa amostra de 20, 10 de cada grupo (`avaliacao/ocr-dre/verificacao-2026-12-18.jsonl`): 20 com corte e ordem certos, nada em falta a meio e nenhum número errado. Ressalvas: n=20; quem corrige e quem verifica é o mesmo modelo; nos diplomas compridos (34 e 56 páginas) o verificador leu páginas por amostragem. Ficaram 5 «[ilegível]» nos 302;
+  - **24 sem PDF ou sem número oficial:** ficam com a ligação ao PDF, ou sem nada;
+  - **os 3.439 que o filtro saltou** ficam com a ligação ao PDF. O filtro pode deixar escapar algum com efeito: só se mediu em 50.
 - **65 com «Revogado pelo …» na nota do DRE, embora a vigência diga em vigor** (`reports/ocr-dre-revogados-pela-nota.jsonl`): ficaram fora do OCR. Revistos a 7/12 contra o texto do diploma revogador, com o resultado de cada um no campo `revisao_2026_12_07`:
   - **27 com revogação total no texto do revogador:** a citação está letra a letra no acervo, e a prova vai para `reports/vigencia-manual.jsonl`. Passaram a «revogado» no `structure` de 7/12 (`0e36e3819dd`);
   - **12 com revogação só parcial no texto** (exceções, «na parte que for contrária», «no que se refere a centeio», ou outro diploma que ainda remete para eles): ficam como o DRE os dá;
   - **4 em que o DRE só regista revogações parciais ou condicionais:** ficam como estão;
   - **os outros 22 (8 condicionais, 13 com o revogador só em PDF e o Decreto n.º 3473), revistos a 16/12** (campo `revisao_2026_12_16`), lendo o revogador no acervo, no OCR da corrida ou no PDF do DRE:
     - **4 provados**, com a prova em `reports/vigencia-manual.jsonl`: Decreto n.º 17258, DL 37191, DL 41248 e Lei n.º 81. Passaram a «revogado» no `structure` de 16/12 (`1c8622f39ff`);
-    - **3 revogados no PDF, sem prova possível por agora** (DL 28483, DL 29110 e DL 28749): os revogadores (DL 29301, Lei n.º 2086 e DL 29491) não têm texto no acervo, e a prova exige a citação no texto. Entram quando esses três tiverem texto;
+    - **3 revogados no PDF** (DL 28483, DL 29110 e DL 28749): os revogadores (DL 29301, Lei n.º 2086 e DL 29491) passaram a ter texto pelo OCR a 18/12 (`8b90f8ca41f`), com a prova em `reports/vigencia-manual.jsonl` (`32a3e445439`). Passaram a «revogado» no `structure` de 18/12 (`883987de3d2`);
     - **6 cartas orgânicas de 1917 voltaram a estar em vigor** (o Decreto n.º 5779, de 1919, declara-as em vigor e revoga o 4627): ficam;
     - **2 erros de relação no DRE** (o 3261 está no lugar do 3621, o 3473 no lugar do 3382): ficam;
     - **7 ficam como o DRE os dá, com o motivo no relatório:** 2 parciais (9306, 21702), 1 duvidoso (15798, art. 7.º tratado como vigente até 1996), 2 com a ressalva do art. 6.º do DL 347/81 (19281, 20944) e 2 cuja condição o acervo não confirma (Portaria 10134, Decreto 3026).
@@ -45,8 +49,8 @@ O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `st
 
 ## Aplicação, HF e MCP: o que falta ligar
 
-- **O HF e a aplicação não levam a `vigencia-revista.jsonl` nem a `revogados-por-prova.jsonl`.** Copiá-las para a pasta do índice ao publicar não chega: o `rag.dados` não as envia nem as descarrega, e o `nomes_a_manter` apagá-las-ia do repositório do HF na publicação seguinte. Sem elas, a aplicação não dá os avisos de vigência revista nem conta como revogados os 37 artigos da lista por prova. Há dois caminhos: o `rag.dados` publicar e descarregar os dois ficheiros com o índice, ou a aplicação levá-los no pacote (`app/leis-portugal.spec` e o sparse-checkout do `aplicacao.yml`). Qualquer deles pede medir outra vez.
-- **O servidor MCP (`mcp/servidor.py`)** continua com o reranker da 0.1.1: lotes de 16, sem ler as perguntas.
+- **A `vigencia-revista.jsonl` e a `revogados-por-prova.jsonl` já seguem com o índice (18/12, `8fef5cdec4e`):** o `rag.dados` publica-as no manifesto (`extras`) e descarrega-as quando o sha256 muda; `--sem-extras` publica sem elas. Só chegam a quem usa a aplicação na próxima publicação no HF, que é decisão do João, e pedem medir outra vez antes.
+- **O servidor MCP (`mcp/servidor.py`)** passou a usar o `rag.pesquisa.abrir()` (18/12): o mesmo reranker da aplicação, a ler as perguntas.
 - **A leitura nova das revogações** só chega a quem usa a aplicação com uma versão nova, que é decisão do João (`reports/revogacoes-por-ler-no-indice.md`).
 
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)
@@ -59,12 +63,15 @@ O pormenor está em `reports/verificacao-dre.md`. Medido a 1/12 na Constituiçã
   - **o CIRC, art. 95.º:** o HTML mal formado vem do próprio DRE (`data/portugal/leis/2014/lei-2-2014.md`);
   - **os 7 preâmbulos** ficam com o texto que o DRE dá hoje, sem o número e o sumário do diploma, que estão no título do registo.
 - **Por fazer no código:**
-  - a atualização diária não recolhe a legislação consolidada, e o `--stale` não vê mudanças que o DRE faz sem mudar o `lastmod`: decidir com que frequência se recolhem os códigos todos;
-  - 511 `.md` fora dos 38 têm `<a href=` cru (2.561 linhas): só se resolvem com uma nova recolha desses diplomas.
+  - **a Lei 32-B/2002 (OE 2003) fora do `structure` de 18/12:** na versão consolidada que o DRE dá hoje, o «QUADRO ANEXO» vem antes dos art. 75.º e 76.º. O leitor de artigos põe-nos no anexo e perde a cláusula do art. 76.º (1 de janeiro de 2003), por isso o registo ficou fora do commit. Cada `structure` volta a mudá-lo até se resolver no leitor (um artigo depois de um anexo que continua a numeração do diploma) ou na recolha;
+  - **2 consolidados com `<a href=` cru no corpo** (DL 152/2009 e Lei 38/2012), onde o próprio DRE não fecha a ligação, e 38 nas notas do frontmatter (`notes:`), que vêm da ficha do DRE e não do texto.
 - **Feito a 18/12:**
   - **o passo das versões futuras:** `leis-portugal versoes-futuras`, que também corre na atualização diária. Na primeira corrida, 2 portarias passaram ao texto de dezembro (`a9327f6501c`): a 10/2008, do acesso ao direito, e a 1386/2004, da tabela de honorários. Há 17 consolidados com versões futuras, entre eles o CPC a 2027-06-10;
   - **as falhas da recolha:** uma recolha parcial (`--url`, `--stale` ou `--limit`) já não apaga as falhas dos outros diplomas;
   - **a medição repetida nos 38 a 18/12:** 16.929 de 16.940 unidades iguais ao DRE. Das que sobram, 9 são do CPC e estão certas, 1 é o HTML do CIRC e a outra é o art. 164.º do CIRE;
+  - **a recolha semanal dos consolidados** (`354a32c5aa5`): `.github/workflows/consolidados-semanais.yml`, ao domingo às 03:41 UTC (a primeira a 20/12), com `scripts/consolidados_semanais.sh`. Recolhe os `--stale` e depois roda os 300 mais antigos, com os 38 de `config/consolidados-prioritarios.txt` primeiro quando têm mais de 7 dias; `--max-minutes 110` adia o resto. Com 8.149 consolidados, os 38 voltam todas as semanas e os outros 262 lugares dão a volta completa em umas 31 semanas, se o tempo chegar;
+  - **o HTML cru nos consolidados:** os 502 `.md` com `<a href=` cru foram recolhidos de novo (`981eb396c66`). O conversor passou a reparar três estragos do DRE: o fecho `</a>` estragado, o `title` mal fechado e a ligação partida por linhas (`331b00647d3`, `9867c5971a2`). Com mais duas recolhas (`a636f55434c`, `1e3a67850e0`) ficaram 2 com HTML cru no corpo;
+  - **os números do site, do README e do `COMUNICACAO.md`** passaram a ~364 mil com texto e ~70 mil só com PDF, os do `reports/COBERTURA.md` (`b03e8f661a9`);
   - **o CIRE:** a cronologia do DRE dá ao DL 222/2026 a entrada em vigor a 2026-06-09, antes da publicação (2026-12-09). O art. 6.º desse DL diz seis meses depois da publicação. A recolha passou a guardar estas datas em `suspect_dates` e, com elas, a não aceitar o texto de hoje (`75250a82d5e`, `f781f50f894`). O texto em vigor fica o de 2024. O art. 164.º alterado entra quando chegar a data certa; por agora não entra por nenhum caminho automático, porque o DRE não a dá. **Rever o CIRE em junho de 2027.**
 - **Repetir a medição** noutra data, com `recolher` e `comparar` e o mesmo conjunto.
 
