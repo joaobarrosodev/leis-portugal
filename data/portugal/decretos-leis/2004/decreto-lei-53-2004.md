@@ -46,7 +46,7 @@ version:
 version_history:
   file: decreto-lei-53-2004.versoes.json
   count: 15
-  source_lastmod: '2024-06-25'
+  source_lastmod: '2026-12-09'
   versions:
   - date: '2004-03-18'
     amending: null
@@ -282,10 +282,10 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/53/2004/p/cons/20241107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34529075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34529075
-  retrieved_at: '2026-12-01T11:57:04Z'
+  retrieved_at: '2026-12-18T02:11:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-09T00:00:00Z'
 integrity:
   source_sha256: ff82b46716efbc72a7e30a810f1daef045dcd0ee1450bef4449bfc6ce215e683
   source_sha256_scope: official_source_content_bytes
@@ -293,7 +293,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-01T11:57:04Z'
+  generated_at: '2026-12-18T02:11:43Z'
   notes: 15 versão(ões); histórico completo em decreto-lei-53-2004.versoes.json.
 reuse:
   status: permitted
@@ -423,6 +423,11 @@ relationships:
   label: Altera Artigo 37.º; Altera Artigo 129.º; Altera Artigo 256.º; Altera Artigo 261.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368
   date: '2024-11-07'
+- type: amended_by
+  target: pt:dre:1202922852:por
+  label: Altera Artigo 37.º; Altera Artigo 129.º; Altera Artigo 256.º; Altera Artigo 261.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2026-1202922852
+  date: '2026-12-09'
 - type: cites
   target: celex:31986L0635
   label: null
@@ -452,7 +457,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-01T11:57:04Z'
+  checked_at: '2026-12-18T02:11:43Z'
   warnings: []
   errors: []
 ---
@@ -718,6 +723,12 @@ Foram observados os procedimentos decorrentes da participação das organizaçõ
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 39/2003, de 22 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15
 
 ###### Artigo 1.º — Aprovação do Código da Insolvência e Recuperação de Empresas
 
