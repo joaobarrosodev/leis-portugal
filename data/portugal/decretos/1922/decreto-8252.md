@@ -30,6 +30,10 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-18): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8252-1922-174335
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8252-1922-174335
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/13800/06980698.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:22:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 91967a1a50b59fafe0fccdfdf2ccdefc8640ffc2d319b4b641ee1781ebbb7f91
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -102,18 +106,55 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:22:12Z'
+  checked_at: '2026-12-18T11:24:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8252
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13800/06980698.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13800/06980698.pdf)
+
+Convindo assegurar a conservação e guarda dos imóveis de valor artístico, arqueológico ou histórico:
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, que, nos termos do artigo 45.º do decreto com fôrça de lei de 26 de Maio de 1911, sejam classificados como edifícios de valor artístico, arqueológico e histórico e inscritos em cadastro especial, não podendo realizar-se neles nenhuma obra de conservação ou restauração sem que o respectivo projecto haja sido aprovado pela Comissão de Monumentos do Conselho de Arte e Arqueologia da 1.ª Circunscrição, os seguintes imóveis:
+
+Distrito de Évora
+
+Tôrre sineira do convento do Salvador.
+
+Caixa de água da Rua Nova.
+
+Escada e varandim à entrada do Pátio de S. Miguel (porta n.º 2).
+
+Mirante do prédio com o n.º 26 de polícia, às portas de Moura.
+
+Janelas da frontaria do antigo palácio dos Sepúlvedas, Rua da Lagoa, 78.
+
+Janela manuelina no prédio n.os 31 e 33 da Rua da Moeda.
+
+Portal renascença no edifício do antigo Colégio do Espírito Santo, Largo do Seminário.
+
+Distrito de Lisboa
+
+O pórtico da igreja matriz (manuelino) de S. João das Lampas, concelho de Sintra.
+
+O pórtico da igreja matriz (manuelino) de Belas, concelho de Sintra.
+
+O pórtico da antiga igreja (gótico floreado) de Palhais, concelho do Barreiro.
+
+O pórtico da igreja (manuelino) de Póvoa de Santo Adrião, concelho de Loures.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 10 de Julho de 1922. — ANTÓNIO JOSÉ DE ALMEIDA — Augusto Pereira Nobre.

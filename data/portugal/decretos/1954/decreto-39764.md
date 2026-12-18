@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-18): OCR das páginas do PDF oficial (Tesseract; o Vision
+  quando o Tesseract não encontra o título), corrigido por um modelo de linguagem (Claude Opus) a ler as imagens das páginas,
+  linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md); verificação às cegas em amostras de 63 e 40
+  diplomas, sem números errados; cortado do título do diploma ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39764-1954-638082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39764-1954-638082
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/17900/08480849.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:33:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6844c92950fc4ee6c203561b28da7731ca63cb460dfa102602b74cd0639dc80b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,51 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial, corrigido por modelo de visão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR das páginas do PDF oficial (Tesseract; o Vision quando o Tesseract não encontra o título), corrigido
+    por um modelo de linguagem (Claude Opus) a ler as imagens das páginas, linha a linha, sem modernizar nem completar (avaliacao/ocr-dre/CORRIGIR.md);
+    verificação às cegas em amostras de 63 e 40 diplomas, sem números errados, cortado do título do diploma ao título seguinte;
+    o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:33:10Z'
+  checked_at: '2026-12-18T11:24:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39764
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/17900/08480849.pdf)
+> Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/17900/08480849.pdf)
+
+Foram reconhecidos como próprios para a execução da Lei n.º 1971, de 15 de Junho de 1938, os terrenos baldios que constituem a parte ainda não submetida do perímetro florestal denominado «Serra de Arga», situados no concelho de Ponte de Lima, do distrito de Viana do Castelo.
+
+Cumpridas as formalidades prescritas nas bases V, VII, IX e XI da citada lei;
+
+Atendendo ao parecer favorável do Conselho Técnico Florestal e Aquícola;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São submetidos ao regime florestal parcial os terrenos baldios pertencentes às Juntas de Freguesia de Cabração e de Santa Maria de Arcozelo, concelho de Ponte de Lima, distrito de Viana do Castelo.
+
+Art. 2.º A arborização e exploração dos mesmos terrenos efectuar-se-á por conta do Estado e a partilha dos lucros líquidos entre este e as referidas autarquias locais será feita proporcionalmente às despesas custeadas pelo Estado e ao valor médio arbitrado ao terreno, de 200$ por hectare.
+
+Art. 3.º Serão concedidas aos povos limítrofes, sem prejuízo dos trabalhos de arborização, as seguintes regalias, a regulamentar pelos serviços florestais, e que terão por objecto salvaguardar os direitos que as autarquias e populações rurais vinham usufruindo, para equilíbrio da agricultura e pecuária da região:
+
+a) Manutenção das servidões públicas existentes para trânsito de pessoas, veículos e gados, podendo, no entanto, alterar-se o seu traçado como se julgar mais conveniente;
+
+b) Apascentamento de gados nos terrenos não semeados ou plantados;
+
+c) Aproveitamento de águas, de conformidade com as necessidades da lavoura local;
+
+d) Exploração de minérios, pedreiras e saibreiras, cumpridas as formalidades legais perante a Direcção-Geral de Minas e Serviços Geológicos e nos termos da legislação vigente;
+
+e) Concessão de matos e lenhas secas até 0,06 m de diâmetro e dos despojos das primeiras limpezas, no tôdo ou em parte, conforme as necessidades locais.
+
+Art. 4.º A arborização será levada a efeito de conformidade com o preceituado na Lei n.º 1971, de 15 de Junho de 1938.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 16 de Agosto de 1954. — FRANCISCO HIGINO CRAVEIRO LOPES — António de Oliveira Salazar — Ulisses Cruz de Aguiar Cortês.
