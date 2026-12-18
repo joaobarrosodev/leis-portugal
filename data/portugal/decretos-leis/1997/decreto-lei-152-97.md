@@ -103,18 +103,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/152/1997/p/cons/20210827/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-75044039
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-75044039
-  retrieved_at: '2026-10-22T12:07:25Z'
+  retrieved_at: '2026-12-18T10:07:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 74d90a1b7f838d006b1cbf3163b67e462ad15a8d30b9d6625f53255b6f28ad64
+  source_sha256: 0c0ff9d934788aa694edccc0e40a06935f28ef8feecb1c420c365406dade5f57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:07:25Z'
+  generated_at: '2026-12-18T10:07:02Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-152-97.versoes.json.
 reuse:
   status: permitted
@@ -192,6 +192,10 @@ relationships:
   target: celex:31993D0481
   label: null
   source: http://data.europa.eu/eli/dec/1993/481/oj
+- type: transposes
+  target: celex:31991L0271
+  label: null
+  source: null
 article_structure:
   article_count: 20
   section_count: 2
@@ -201,22 +205,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:07:25Z'
+  checked_at: '2026-12-18T10:07:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 152/97
 
-Decreto-Lei n.º 152/97
-
-de 19 de Junho
-
 Pelo Decreto-Lei n.º 74/90, de 7 de Março, ficaram definidas as normas de qualidade a que as águas superficiais devem obedecer, em função dos respectivos usos.
 
 Com a publicação dos Decretos-Leis n.os 45/94, 46/94 e 47/94, de 22 de Fevereiro, ficaram definidos respectivamente o processo de planeamento dos recursos hídricos, o regime de licenciamento das utilizações do domínio hídrico e o regime económico e financeiro das utilizações do domínio público hídrico.
 
-A Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0271" title="Link para Directiva da Comunidade Europeia">91/271/CEE</a>, do Conselho, de 21 de Maio, na parte relativa à concepção dos sistemas de drenagem e de tratamento, bem como ao regime de licenciamento das descargas de águas residuais urbanas e industriais, encontra-se já transposta através das normas constantes respectivamente do Decreto Regulamentar n.º 23/95, de 23 de Agosto, e dos diplomas legais a que acima se fez referência.
+A Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio, na parte relativa à concepção dos sistemas de drenagem e de tratamento, bem como ao regime de licenciamento das descargas de águas residuais urbanas e industriais, encontra-se já transposta através das normas constantes respectivamente do Decreto Regulamentar n.º 23/95, de 23 de Agosto, e dos diplomas legais a que acima se fez referência.
 
 O presente diploma legal, pelo qual se efectua a restante transposição para o direito interno da mencionada directiva, diz respeito a algumas das condições gerais a que uma dada utilização do domínio hídrico, a descarga de águas residuais urbanas nos meios aquáticos, deve observar.
 
@@ -236,7 +236,7 @@ Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - As disposições do presente diploma aplicam-se à recolha, tratamento e descarga de águas residuais urbanas no meio aquático, procedendo à transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0271" title="Link para Directiva da Comunidade Europeia">91/271/CEE</a>, do Conselho, de 21 de Maio de 1991.
+1 - As disposições do presente diploma aplicam-se à recolha, tratamento e descarga de águas residuais urbanas no meio aquático, procedendo à transposição para o direito interno da Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio de 1991.
 
 2 - A aplicação das normas constantes no presente diploma não poderá, em caso algum, pôr em causa o cumprimento das normas de qualidade das águas constantes do Decreto-Lei n.º 74/90, de 7 de Março.
 
@@ -338,9 +338,9 @@ a) A descarga receba pelo menos um tratamento primário tal como é definido no 
 
 b) Se demonstre, mediante a apresentação à entidade licenciadora de um estudo técnico devidamente fundamentado, que tal descarga não deteriora o ambiente.
 
-2 - A entidade licenciadora remeterá ao Instituto da Água os elementos referidos na alínea b) do número anterior, a fim de que este dê cumprimento ao disposto no n.º 2 do artigo 6.º da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0271" title="Link para Directiva da Comunidade Europeia">91/271/CEE</a>, do Conselho, de 21 de Maio.
+2 - A entidade licenciadora remeterá ao Instituto da Água os elementos referidos na alínea b) do número anterior, a fim de que este dê cumprimento ao disposto no n.º 2 do artigo 6.º da Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio.
 
-3 - Relativamente a descargas provenientes de aglomerados com um e. p. superior a 150000 efectuadas em águas costeiras classificadas como zonas menos sensíveis, pode a entidade licenciadora propor ao Instituto da Água a adopção do procedimento previsto no n.º 5 do artigo 8.º da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0271" title="Link para Directiva da Comunidade Europeia">91/271/CEE</a>, do Conselho, de 21 de Maio, por forma que as referidas descargas possam ser autorizadas nos termos do n.º 1 deste artigo.
+3 - Relativamente a descargas provenientes de aglomerados com um e. p. superior a 150000 efectuadas em águas costeiras classificadas como zonas menos sensíveis, pode a entidade licenciadora propor ao Instituto da Água a adopção do procedimento previsto no n.º 5 do artigo 8.º da Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio, por forma que as referidas descargas possam ser autorizadas nos termos do n.º 1 deste artigo.
 
 ###### Artigo 7.º-A — Licenciamento de descargas de águas residuais
 
@@ -380,7 +380,7 @@ As águas residuais tratadas, bem como as lamas, devem ser reutilizadas, sempre 
 
 2 - Compete igualmente à entidade licenciadora proceder ao controlo da qualidade do meio aquático nos casos em que haja fundados receios de que este esteja a ser deteriorado por descargas das águas residuais a que se reporta o presente diploma, excepto quanto às águas costeiras, relativamente às quais esta competência será exercida pelo Instituto da Água.
 
-3 - A entidade licenciadora, conjuntamente com o Instituto da Água, adoptará os procedimentos que se revelem necessários para o controlo do meio aquático receptor, a fim de que possa ser dado cumprimento ao disposto no n.os 3 e 4 do artigo 15.º da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0271" title="Link para Directiva da Comunidade Europeia">91/271/CEE</a>, do Conselho, de 21 de Maio.
+3 - A entidade licenciadora, conjuntamente com o Instituto da Água, adoptará os procedimentos que se revelem necessários para o controlo do meio aquático receptor, a fim de que possa ser dado cumprimento ao disposto no n.os 3 e 4 do artigo 15.º da Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio.
 
 ###### Artigo 13.º — Fiscalização
 
@@ -400,13 +400,13 @@ A fiscalização do cumprimento do disposto no presente diploma compete à entid
 
 ###### Artigo 15.º — Programação de execução de medidas e elaboração de relatórios
 
-1 - Ao Instituto da Água compete elaborar um programa de execução das medidas previstas no presente diploma, de acordo com a metodologia estabelecida na Decisão da Comissão n.º <a href="eurlex.asp?ano=1993&id=393D0481" title="Link para Decisão da Comunidade Europeia">93/481/CEE</a>, de 28 de Julho.
+1 - Ao Instituto da Água compete elaborar um programa de execução das medidas previstas no presente diploma, de acordo com a metodologia estabelecida na Decisão da Comissão n.º 93/481/CEE, de 28 de Julho.
 
 2 - O programa referido no número anterior deverá ser actualizado de dois em dois anos e as informações nele contidas transmitidas à Comissão Europeia até ao dia 30 de Junho subsequente.
 
 3 - Do programa referido no número anterior deverá constar a definição dos limites marítimos dos estuários.
 
-4 - Compete ainda ao Instituto da Água elaborar os relatórios de situação das lamas e das águas residuais urbanas previstos no artigo 16.º da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0271" title="Link para Directiva da Comunidade Europeia">91/271/CEE</a>, do Conselho, de 21 de Maio.
+4 - Compete ainda ao Instituto da Água elaborar os relatórios de situação das lamas e das águas residuais urbanas previstos no artigo 16.º da Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio.
 
 ###### Artigo 16.º — Comissão de acompanhamento
 

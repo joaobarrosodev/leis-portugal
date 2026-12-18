@@ -91,18 +91,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/86/2010/p/cons/20200929/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-211846479
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-211846479
-  retrieved_at: '2026-10-22T12:56:13Z'
+  retrieved_at: '2026-12-18T10:21:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c5238704d4dcba961c0776274b89a67418f77b95dcac6f593fcdf2de58c9b3ed
+  source_sha256: 90f0110f43c4bf6357639aa3ea24579544e12286b3b69c57b87c0f1cd3bd04c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:56:13Z'
+  generated_at: '2026-12-18T10:21:19Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-86-2010.versoes.json.
 reuse:
   status: permitted
@@ -151,6 +151,14 @@ relationships:
   target: celex:32009L0128
   label: null
   source: http://data.europa.eu/eli/dir/2009/128/oj
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0128
+  label: null
+  source: null
 article_structure:
   article_count: 23
   section_count: 8
@@ -160,14 +168,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:56:13Z'
+  checked_at: '2026-12-18T10:21:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 86/2010
-
-Decreto-Lei n.º 86/2010
 
 de 15 de Julho
 
@@ -179,7 +185,7 @@ No que respeita à aplicação de produtos fitofarmacêuticos autorizados para u
 
 A habilitação destes aplicadores baseia-se, para a maioria dos casos, na frequência de acções de formação sobre aplicação de produtos fitofarmacêuticos, as quais têm, entre outras componentes, a relativa à adequada utilização e manutenção dos equipamentos de aplicação destes produtos.
 
-A Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0128" title="Link para Directiva da Comunidade Europeia">2009/128/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, veio estabelecer um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas, definindo, além do mais, a obrigatoriedade de os equipamentos de aplicação de produtos fitofarmacêuticos passarem a ser objecto de inspecções técnicas periódicas como condição necessária a uma adequada utilização profissional, visando alcançar um elevado nível de segurança e protecção da saúde humana e do ambiente e garantia da eficácia dos tratamentos fitossanitários através do funcionamento adequado dos dispositivos e funcionalidades dos equipamentos.
+A Directiva n.º 2009/128/CE, do Parlamento Europeu e do Conselho, de 21 de Outubro, veio estabelecer um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas, definindo, além do mais, a obrigatoriedade de os equipamentos de aplicação de produtos fitofarmacêuticos passarem a ser objecto de inspecções técnicas periódicas como condição necessária a uma adequada utilização profissional, visando alcançar um elevado nível de segurança e protecção da saúde humana e do ambiente e garantia da eficácia dos tratamentos fitossanitários através do funcionamento adequado dos dispositivos e funcionalidades dos equipamentos.
 
 Salienta-se, contudo, que nos termos da citada directiva as medidas a adoptar incidem obrigatoriamente sobre equipamentos de aplicação de produtos fitofarmacêuticos com determinadas características, prevendo-se a possibilidade de ser concedida isenção de inspecção periódica a outros equipamentos face à avaliação da sua escala de utilização no quadro de uma avaliação de risco para a saúde humana e ambiente. Por outro lado, importa evidenciar que tais medidas não são, na sua globalidade, de aplicação imediata, mas antes projectadas no tempo, tendo particularmente em consideração os aspectos logísticos a criar e implementar e o universo dos equipamentos de aplicação de produtos fitofarmacêuticos a considerar.
 
@@ -191,7 +197,7 @@ Salienta-se, igualmente, o papel preponderante dos centros de inspecção de equ
 
 Tendo em conta estes antecedentes, é expectável uma significativa e abrangente adesão à constituição de centros de inspecção de equipamentos de aplicação de produtos fitofarmacêuticos, nos moldes agora estabelecidos.
 
-Por fim, importa referir que tendo em conta as várias vertentes do novo e amplo enquadramento legislativo comunitário, o presente decreto-lei procede à transposição da parte relativa aos equipamentos de aplicação de produtos fitofarmacêuticos, prevista no artigo 8.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0128" title="Link para Directiva da Comunidade Europeia">2009/128/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, que estabelece um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas.
+Por fim, importa referir que tendo em conta as várias vertentes do novo e amplo enquadramento legislativo comunitário, o presente decreto-lei procede à transposição da parte relativa aos equipamentos de aplicação de produtos fitofarmacêuticos, prevista no artigo 8.º da Directiva n.º 2009/128/CE, do Parlamento Europeu e do Conselho, de 21 de Outubro, que estabelece um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas.
 
 Foi promovida a consulta ao Conselho Nacional do Consumo.
 
@@ -205,7 +211,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime de inspecção obrigatória dos equipamentos de aplicação de produtos fitofarmacêuticos autorizados para uso profissional, transpondo para a ordem jurídica interna, na parte relativa aos equipamentos de aplicação de produtos fitofarmacêuticos, a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0128" title="Link para Directiva da Comunidade Europeia">2009/128/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, que estabelece um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas e transpõe a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro.
+O presente decreto-lei estabelece o regime de inspecção obrigatória dos equipamentos de aplicação de produtos fitofarmacêuticos autorizados para uso profissional, transpondo para a ordem jurídica interna, na parte relativa aos equipamentos de aplicação de produtos fitofarmacêuticos, a Directiva n.º 2009/128/CE, do Parlamento Europeu e do Conselho, de 21 de Outubro, que estabelece um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas e transpõe a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

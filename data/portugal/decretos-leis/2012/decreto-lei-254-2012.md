@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/254/2012/p/cons/20250331/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-73486081
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-73486081
-  retrieved_at: '2026-10-22T13:34:12Z'
+  retrieved_at: '2026-12-18T10:24:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-09-29T00:00:00Z'
 integrity:
-  source_sha256: 05938f4be36866a4ebc9dc8d58491d94e6dbb8f5a05155942acf7ffb3963877d
+  source_sha256: 219fa450c86b6f3159afe255add297f070e2f5cbf38ee74829180d37b40e1621
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:34:12Z'
+  generated_at: '2026-12-18T10:24:05Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-254-2012.versoes.json.
 reuse:
   status: permitted
@@ -165,14 +165,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:34:12Z'
+  checked_at: '2026-12-18T10:24:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 254/2012
-
-Decreto-Lei n.º 254/2012
 
 de 28 de novembro
 
@@ -188,7 +186,7 @@ Nesta linha, o presente decreto-lei preceitua, de modo sistemático, o quadro ju
 
 O presente decreto-lei vem, assim, regular o regime do licenciamento do uso privativo dos bens do domínio público aeroportuário e do exercício de atividades e serviços nos aeroportos e aeródromos públicos nacionais, bem como as respetivas taxas conexas a tais operações.
 
-Adicionalmente, o presente decreto-lei regula um conjunto de taxas cuja aplicação se estende a todos os aeroportos e aeródromos situados em território português, os quais abrangem quer os aeroportos e aeródromos públicos nacionais quer os aeroportos e aeródromos públicos regionais. Concretamente, é regulada a taxa de segurança devida pelos passageiros embarcados e estabelece-se as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida. De igual modo, o presente decreto-lei estabelece os princípios e regras comuns aplicáveis às taxas que se encontram sujeitas a regulação económica, mantendo-se, por esta via, a Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0012" title="Link para Directiva da Comunidade Europeia">2009/12/CE</a>, do Parlamento Europeu e do Conselho, de 11 de março, relativa às taxas aeroportuárias, transposta no ordenamento jurídico nacional.
+Adicionalmente, o presente decreto-lei regula um conjunto de taxas cuja aplicação se estende a todos os aeroportos e aeródromos situados em território português, os quais abrangem quer os aeroportos e aeródromos públicos nacionais quer os aeroportos e aeródromos públicos regionais. Concretamente, é regulada a taxa de segurança devida pelos passageiros embarcados e estabelece-se as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida. De igual modo, o presente decreto-lei estabelece os princípios e regras comuns aplicáveis às taxas que se encontram sujeitas a regulação económica, mantendo-se, por esta via, a Diretiva n.º 2009/12/CE, do Parlamento Europeu e do Conselho, de 11 de março, relativa às taxas aeroportuárias, transposta no ordenamento jurídico nacional.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.
 
@@ -206,7 +204,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 3 - O presente decreto-lei procede, também, à regulação da taxa de segurança devida por cada passageiro embarcado nos aeroportos e aeródromos, situados em território português, constantes de lista publicada por portaria do membro do Governo responsável pela área dos transportes.
 
-4 - O presente decreto-lei estabelece, ainda, as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida, no que respeita a voos com partida ou destino nos aeroportos e aeródromos situados em território português.
+4 - O presente decreto-lei estabelece, ainda, as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida, no que respeita a voos com partida ou destino nos aeroportos e aeródromos situados em território português.
 
 5 - O presente decreto-lei define, por fim, as regras e os princípios comuns aplicáveis às taxas sujeitas a regulação económica, e fixa os indicadores de qualidade de serviço a observar nos aeroportos e aeródromos situados em território português.
 
@@ -1014,13 +1012,13 @@ Em tudo o que não se encontre previsto no presente capítulo é aplicável o re
 
 ###### Artigo 57.º — Âmbito objetivo da assistência
 
-No presente capítulo são estabelecidas as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida no transporte aéreo, nomeadamente quanto à designação do organismo responsável pelo seu cumprimento e fiscalização, bem como o regime sancionatório aplicável às situações de incumprimento.
+No presente capítulo são estabelecidas as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida no transporte aéreo, nomeadamente quanto à designação do organismo responsável pelo seu cumprimento e fiscalização, bem como o regime sancionatório aplicável às situações de incumprimento.
 
 ###### Artigo 58.º — Organismo responsável
 
-1 - Em cumprimento do disposto no n.º 1 do artigo 14.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, o INAC, I. P., é o organismo responsável por assegurar o cumprimento e execução do mencionado regulamento comunitário, no que respeita a voos com partida ou destino nos aeroportos e aeródromos situados em território português, sem prejuízo das competências atribuídas por lei a outras entidades, que devem comunicar ao INAC, I. P., o resultado da sua atividade.
+1 - Em cumprimento do disposto no n.º 1 do artigo 14.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, o INAC, I. P., é o organismo responsável por assegurar o cumprimento e execução do mencionado regulamento comunitário, no que respeita a voos com partida ou destino nos aeroportos e aeródromos situados em território português, sem prejuízo das competências atribuídas por lei a outras entidades, que devem comunicar ao INAC, I. P., o resultado da sua atividade.
 
-2 - Compete, ainda, ao INAC, I. P., fiscalizar o cumprimento do disposto no presente capítulo e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho.
+2 - Compete, ainda, ao INAC, I. P., fiscalizar o cumprimento do disposto no presente capítulo e no Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho.
 
 ###### Artigo 59.º — Prestação de assistência nos aeroportos e aeródromos situados em território português
 
@@ -1080,61 +1078,61 @@ c) P x n = número previsto de passageiros taxáveis para o ano n.
 
 1 - Para efeitos de aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constituem contraordenações muito graves:
 
-a) A recusa, por parte da transportadora aérea, de uma reserva para um voo com partida num aeroporto ou aeródromo situado no território português, com fundamento na deficiência ou na mobilidade reduzida, em violação do disposto na alínea a) do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, desde que a recusa não se enquadre no n.º 1 do artigo 4.º desse mesmo regulamento;
+a) A recusa, por parte da transportadora aérea, de uma reserva para um voo com partida num aeroporto ou aeródromo situado no território português, com fundamento na deficiência ou na mobilidade reduzida, em violação do disposto na alínea a) do artigo 3.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, desde que a recusa não se enquadre no n.º 1 do artigo 4.º desse mesmo regulamento;
 
-b) A recusa, por parte da transportadora aérea, de embarque de uma pessoa com deficiência ou com mobilidade reduzida num aeroporto ou aeródromo situado no território português, quando a pessoa em causa tenha um bilhete e uma reserva válidos, em violação do disposto na alínea b) do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, desde que a recusa não se enquadre no n.º 1 do artigo 4.º desse mesmo regulamento;
+b) A recusa, por parte da transportadora aérea, de embarque de uma pessoa com deficiência ou com mobilidade reduzida num aeroporto ou aeródromo situado no território português, quando a pessoa em causa tenha um bilhete e uma reserva válidos, em violação do disposto na alínea b) do artigo 3.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, desde que a recusa não se enquadre no n.º 1 do artigo 4.º desse mesmo regulamento;
 
-c) A prestação da assistência prevista no anexo i em violação das normas de qualidade previstas no n.º 1 do artigo 9.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+c) A prestação da assistência prevista no anexo i em violação das normas de qualidade previstas no n.º 1 do artigo 9.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-d) A falta de disponibilização ao público, por parte das transportadoras aéreas ou dos seus representantes ou agentes, das regras de segurança aplicáveis ao transporte de pessoas com deficiência e de pessoas com mobilidade reduzida, bem como de eventuais restrições ao seu transporte ou ao transporte do seu equipamento de mobilidade devido às dimensões da aeronave, nos termos e condições previstos no n.º 3 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+d) A falta de disponibilização ao público, por parte das transportadoras aéreas ou dos seus representantes ou agentes, das regras de segurança aplicáveis ao transporte de pessoas com deficiência e de pessoas com mobilidade reduzida, bem como de eventuais restrições ao seu transporte ou ao transporte do seu equipamento de mobilidade devido às dimensões da aeronave, nos termos e condições previstos no n.º 3 do artigo 4.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-e) A falta de disponibilização, por parte dos operadores turísticos, das regras de segurança aplicáveis ao transporte de pessoas com deficiência e de pessoas com mobilidade reduzida, bem como de eventuais restrições ao seu transporte ou ao transporte do seu equipamento de mobilidade devido às dimensões da aeronave, relativamente aos voos que organizam, vendem ou oferecem para venda, integrados em viagens organizadas, férias organizadas ou circuitos organizados, em violação do disposto do n.º 3 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+e) A falta de disponibilização, por parte dos operadores turísticos, das regras de segurança aplicáveis ao transporte de pessoas com deficiência e de pessoas com mobilidade reduzida, bem como de eventuais restrições ao seu transporte ou ao transporte do seu equipamento de mobilidade devido às dimensões da aeronave, relativamente aos voos que organizam, vendem ou oferecem para venda, integrados em viagens organizadas, férias organizadas ou circuitos organizados, em violação do disposto do n.º 3 do artigo 4.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-f) A falta de informação, devidamente fundamentada, por parte das transportadoras aéreas, dos seus agentes ou dos operadores turísticos, à pessoa com deficiência ou à pessoa com mobilidade reduzida, da aplicação das derrogações previstas nos n.os 1 ou 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, em violação do n.º 4 desse mesmo artigo;
+f) A falta de informação, devidamente fundamentada, por parte das transportadoras aéreas, dos seus agentes ou dos operadores turísticos, à pessoa com deficiência ou à pessoa com mobilidade reduzida, da aplicação das derrogações previstas nos n.os 1 ou 2 do artigo 4.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, em violação do n.º 4 desse mesmo artigo;
 
-g) A não transmissão, por parte da transportadora aérea, do seu agente ou do operador turístico, da informação relativa à necessidade de assistência, em violação dos n.os 2 e 3 do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+g) A não transmissão, por parte da transportadora aérea, do seu agente ou do operador turístico, da informação relativa à necessidade de assistência, em violação dos n.os 2 e 3 do artigo 6.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-h) A falta de informação, por parte da transportadora aérea, à entidade gestora aeroportuária do destino, do número de pessoas com deficiência e com mobilidade reduzida que requerem assistência, bem como da natureza dessa assistência, em violação do disposto no n.º 4 do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+h) A falta de informação, por parte da transportadora aérea, à entidade gestora aeroportuária do destino, do número de pessoas com deficiência e com mobilidade reduzida que requerem assistência, bem como da natureza dessa assistência, em violação do disposto no n.º 4 do artigo 6.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-i) A entidade gestora aeroportuária não assegurar a prestação da assistência especificada no anexo i ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, sempre que um passageiro com deficiência ou com mobilidade reduzida chegue a um aeroporto para efetuar uma viagem, em violação do disposto no n.º 1 do artigo 7.º do mencionado regulamento;
+i) A entidade gestora aeroportuária não assegurar a prestação da assistência especificada no anexo i ao Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, sempre que um passageiro com deficiência ou com mobilidade reduzida chegue a um aeroporto para efetuar uma viagem, em violação do disposto no n.º 1 do artigo 7.º do mencionado regulamento;
 
-j) A falta de autorização, por parte da transportadora aérea, do seu agente ou do operador turístico, de assistência, quando for solicitada, de um cão auxiliar reconhecido, em conformidade com as normas nacionais aplicáveis ao transporte de cães auxiliares na cabina de aeronaves, em violação do n.º 2 do artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+j) A falta de autorização, por parte da transportadora aérea, do seu agente ou do operador turístico, de assistência, quando for solicitada, de um cão auxiliar reconhecido, em conformidade com as normas nacionais aplicáveis ao transporte de cães auxiliares na cabina de aeronaves, em violação do n.º 2 do artigo 7.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-k) A entidade gestora aeroportuária ou a empresa por ela contratada não assegurar a prestação da assistência especificada no anexo i ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, sempre que uma pessoa com deficiência ou com mobilidade reduzida esteja em trânsito num aeroporto ou aeródromo ou for transferida por uma transportadora aérea ou por um operador turístico do voo para o qual tem uma reserva para outro voo, em violação do n.º 5 do artigo 7.º do mencionado regulamento;
+k) A entidade gestora aeroportuária ou a empresa por ela contratada não assegurar a prestação da assistência especificada no anexo i ao Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, sempre que uma pessoa com deficiência ou com mobilidade reduzida esteja em trânsito num aeroporto ou aeródromo ou for transferida por uma transportadora aérea ou por um operador turístico do voo para o qual tem uma reserva para outro voo, em violação do n.º 5 do artigo 7.º do mencionado regulamento;
 
-l) A entidade gestora aeroportuária não assegurar a prestação de assistência prevista no n.º 6 do artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+l) A entidade gestora aeroportuária não assegurar a prestação de assistência prevista no n.º 6 do artigo 7.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-m) A falta de separação contabilística, em violação do disposto no n.º 5 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+m) A falta de separação contabilística, em violação do disposto no n.º 5 do artigo 8.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
 n) A falta de divulgação, a divulgação não atempada ou a divulgação deturpada dos dados relativos à previsão dos custos, por parte da entidade gestora aeroportuária, em violação do disposto no n.º 5 do artigo 61.º do presente decreto-lei;
 
-o) A falta de disponibilização do quadro anual das taxas recebidas e das despesas efetuadas nos termos e às entidades previstas no n.º 6 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+o) A falta de disponibilização do quadro anual das taxas recebidas e das despesas efetuadas nos termos e às entidades previstas no n.º 6 do artigo 8.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-p) A falta de estabelecimento de normas de qualidade, em violação do disposto no n.º 1 do artigo 9.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+p) A falta de estabelecimento de normas de qualidade, em violação do disposto no n.º 1 do artigo 9.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-q) A transportadora aérea e a entidade gestora aeroportuária não assegurarem que todo o seu pessoal, incluindo o pessoal empregado por subcontratantes, que preste assistência direta a pessoas com deficiência e a pessoas com mobilidade reduzida, disponha dos conhecimentos para satisfazer as necessidades das pessoas com as mais variadas deficiências ou tipos de mobilidade reduzida, em violação do disposto na alínea a) do artigo 11.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+q) A transportadora aérea e a entidade gestora aeroportuária não assegurarem que todo o seu pessoal, incluindo o pessoal empregado por subcontratantes, que preste assistência direta a pessoas com deficiência e a pessoas com mobilidade reduzida, disponha dos conhecimentos para satisfazer as necessidades das pessoas com as mais variadas deficiências ou tipos de mobilidade reduzida, em violação do disposto na alínea a) do artigo 11.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-r) A transportadora aérea e a entidade gestora aeroportuária não assegurarem nem proporcionarem formação específica a todo o pessoal que tenha contacto direto com pessoas com deficiência ou com mobilidade reduzida, em violação do disposto nas alíneas b) e c) do artigo 11.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+r) A transportadora aérea e a entidade gestora aeroportuária não assegurarem nem proporcionarem formação específica a todo o pessoal que tenha contacto direto com pessoas com deficiência ou com mobilidade reduzida, em violação do disposto nas alíneas b) e c) do artigo 11.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-s) O não cumprimento, por parte da entidade gestora aeroportuária, das modalidades de assistência previstas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+s) O não cumprimento, por parte da entidade gestora aeroportuária, das modalidades de assistência previstas no anexo i do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-t) O não cumprimento das modalidades de assistência previstas no anexo ii ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, por parte das transportadoras aéreas.
+t) O não cumprimento das modalidades de assistência previstas no anexo ii ao Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho, por parte das transportadoras aéreas.
 
 2 - Para efeitos de aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constituem contraordenações graves:
 
-a) A violação da forma e do prazo de cinco dias previstos no n.º 4 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+a) A violação da forma e do prazo de cinco dias previstos no n.º 4 do artigo 4.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-b) A falta de designação de pontos de chegada e de partida, por parte da entidade gestora aeroportuária, nos quais as pessoas com deficiência ou com mobilidade reduzida possam anunciar a sua chegada ao aeroporto e requerer assistência, em violação do n.º 1 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+b) A falta de designação de pontos de chegada e de partida, por parte da entidade gestora aeroportuária, nos quais as pessoas com deficiência ou com mobilidade reduzida possam anunciar a sua chegada ao aeroporto e requerer assistência, em violação do n.º 1 do artigo 5.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-c) A violação do prazo de antecedência mínima de 36 horas previsto no n.º 2 do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+c) A violação do prazo de antecedência mínima de 36 horas previsto no n.º 2 do artigo 6.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-d) A falta de prestação de informação ao INAC, I. P., sobre os critérios utilizados para o apuramento dos custos e para a separação contabilística a que se referem os n.os 4 e 5 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho.
+d) A falta de prestação de informação ao INAC, I. P., sobre os critérios utilizados para o apuramento dos custos e para a separação contabilística a que se referem os n.os 4 e 5 do artigo 8.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho.
 
 3 - Para efeitos de aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constituem contraordenações leves:
 
-a) A falta de identificação dos pontos de chegada e de partida, bem como das informações previstas no n.º 2 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho;
+a) A falta de identificação dos pontos de chegada e de partida, bem como das informações previstas no n.º 2 do artigo 5.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho;
 
-b) A falta de publicação das normas de qualidade, em violação do n.º 3 do artigo 9.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho.
+b) A falta de publicação das normas de qualidade, em violação do n.º 3 do artigo 9.º do Regulamento (CE) n.º 1107/2006, do Parlamento Europeu e do Conselho, de 5 de julho.
 
 ###### Artigo 64.º — Regime subsidiário
 

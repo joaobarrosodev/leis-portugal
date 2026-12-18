@@ -239,7 +239,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/2006/p/cons/20260617/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575
-  retrieved_at: '2026-10-22T11:50:07Z'
+  retrieved_at: '2026-12-18T10:15:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -250,7 +250,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:07Z'
+  generated_at: '2026-12-18T10:15:20Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-176-2006.versoes.json.
 reuse:
   status: permitted
@@ -459,6 +459,10 @@ relationships:
   target: eli:http://data.europa.eu/eli/dir/
   label: null
   source: http://data.europa.eu/eli/dir/
+- type: transposes
+  target: celex:31990L0220
+  label: null
+  source: null
 article_structure:
   article_count: 237
   section_count: 51
@@ -468,7 +472,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:07Z'
+  checked_at: '2026-12-18T10:15:20Z'
   warnings: []
   errors: []
 ---
@@ -515,7 +519,7 @@ Uma das vantagens deste mecanismo consiste no facto de todos os medicamentos ser
 
 7 - O objectivo de consolidação num diploma principal de um conjunto muito significativo de diplomas e matérias até hoje reguladas em legislação avulsa é ainda acompanhado de outro objectivo já assinalado, que é o de proceder a uma transposição coerente e sistemática das mais recentes directivas emanadas pelos órgãos competentes da Comunidade Europeia.
 
-Deste modo, partindo da codificação operada pela Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativamente aos medicamentos para uso humano, foi tido em conta o processo de revisão da legislação farmacêutica comunitária, que culminou na recente adopção da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0027" title="Link para Directiva da Comunidade Europeia">2004/27/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004.
+Deste modo, partindo da codificação operada pela Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativamente aos medicamentos para uso humano, foi tido em conta o processo de revisão da legislação farmacêutica comunitária, que culminou na recente adopção da Directiva n.º 2004/27/CE, do Parlamento Europeu e do Conselho, de 31 de Março de 2004.
 
 8 - Procurou ainda dotar-se o Instituto Nacional da Farmácia e do Medicamento (INFARMED), no plano interno, de competências e mecanismos que permitam uma acção mais eficaz, designadamente na fiscalização do respeito pela legislação nacional e no aconselhamento científico da indústria nacional, no plano externo, reforçando os instrumentos de cooperação com organizações e organismos internacionais, em especial no quadro europeu.
 
@@ -535,6 +539,8 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, nos termos da alínea c) do n.º 1 do artigo 198.º, o Governo decreta o seguinte:
 
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)
+
 ### Capítulo I — Disposições Gerais
 
 #### Secção I — Objecto, âmbito e definições
@@ -545,17 +551,17 @@ No desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 d
 
 2 - O presente decreto-lei transpõe:
 
-a) A Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano, adiante designada por Directiva n.º 2001/83;
+a) A Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano, adiante designada por Directiva n.º 2001/83;
 
-b) O artigo 31.º da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0098" title="Link para Directiva da Comunidade Europeia">2002/98/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Janeiro de 2003, que estabelece normas de qualidade e segurança em relação à colheita, análise, processamento, armazenamento e distribuição de sangue humano e de componentes sanguíneos e que altera a Directiva n.º 2001/83;
+b) O artigo 31.º da Directiva n.º 2002/98/CE, do Parlamento Europeu e do Conselho, de 27 de Janeiro de 2003, que estabelece normas de qualidade e segurança em relação à colheita, análise, processamento, armazenamento e distribuição de sangue humano e de componentes sanguíneos e que altera a Directiva n.º 2001/83;
 
-c) A Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0063" title="Link para Directiva da Comunidade Europeia">2003/63/CE</a>, da Comissão, de 25 de Junho de 2003, que altera a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+c) A Directiva n.º 2003/63/CE, da Comissão, de 25 de Junho de 2003, que altera a Directiva n.º 2001/83/CE;
 
-d) A Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0094" title="Link para Directiva da Comunidade Europeia">2003/94/CE</a>, da Comissão, de 8 de Outubro de 2003, que estabelece princípios e directrizes das boas práticas de fabrico de medicamentos para uso humano e de medicamentos experimentais para uso humano;
+d) A Directiva n.º 2003/94/CE, da Comissão, de 8 de Outubro de 2003, que estabelece princípios e directrizes das boas práticas de fabrico de medicamentos para uso humano e de medicamentos experimentais para uso humano;
 
-e) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0024" title="Link para Directiva da Comunidade Europeia">2004/24/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que altera, em relação aos medicamentos tradicionais à base de plantas, a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+e) A Directiva n.º 2004/24/CE, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que altera, em relação aos medicamentos tradicionais à base de plantas, a Directiva n.º 2001/83/CE;
 
-f) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0027" title="Link para Directiva da Comunidade Europeia">2004/27/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que alterou a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+f) A Directiva n.º 2004/27/CE, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que alterou a Directiva n.º 2001/83/CE;
 
 g) A Diretiva n.º 2008/29/CE, do Parlamento Europeu e do Conselho, de 11 de março de 2008, que altera a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano, no que diz respeito às competências de execução atribuídas à Comissão;
 
@@ -1493,7 +1499,7 @@ b) A pessoa em favor da qual a transferência deva ser efectuada não esteja est
 
 ###### Artigo 38.º — Alterações provisórias por motivos de saúde pública
 
-No caso de pandemia relacionada com um vírus, desde que devidamente reconhecida pela Organização Mundial de Saúde, ou no quadro da rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade Europeia, instituída pela Decisão n.º <a href="eurlex.asp?ano=1998&id=398D2119" title="Link para Decisão da Comunidade Europeia">2119/98/CE</a> do Parlamento Europeu e do Conselho, de 24 de Setembro, o INFARMED pode, a título excepcional e temporário, tomar uma decisão provisória relativa a um pedido de alteração dos termos de uma autorização de introdução no mercado, sem prejuízo da apresentação de dados completos relativos à segurança e eficácia clínicas do medicamento e da aplicação paralela do procedimento previsto no presente decreto-lei.
+No caso de pandemia relacionada com um vírus, desde que devidamente reconhecida pela Organização Mundial de Saúde, ou no quadro da rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade Europeia, instituída pela Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho, de 24 de Setembro, o INFARMED pode, a título excepcional e temporário, tomar uma decisão provisória relativa a um pedido de alteração dos termos de uma autorização de introdução no mercado, sem prejuízo da apresentação de dados completos relativos à segurança e eficácia clínicas do medicamento e da aplicação paralela do procedimento previsto no presente decreto-lei.
 
 > Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
@@ -5207,7 +5213,7 @@ Introdução e princípios gerais.
 
 (10) Os ensaios realizados com animais devem decorrer em conformidade com o disposto na legislação nacional e comunitária aplicável e respeitante à protecção dos animais utilizados para fins experimentais e outros fins científicos.
 
-(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1084" title="Link para Regulamento da Comunidade Europeia!�1084/2003</a> ou (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!�1085/2003</a> da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
+(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º  ou (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!�1085/2003 da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
 
 O presente anexo divide-se em quatro partes distintas:
 
@@ -5279,7 +5285,7 @@ Os requisitos específicos para os diferentes tipos de pedidos são tratados na 
 
 1.6 - Avaliação do risco ambiental.
 
-Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na acepção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de Abril que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia!��2001/18/CE</a> do Parlamento Europeu e do Conselho de 12 de Março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a> do Conselho.
+Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na acepção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de Abril que transpõe para a ordem jurídica interna a Directiva n.º  do Parlamento Europeu e do Conselho de 12 de Março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Directiva n.º 90/220/CEE do Conselho.
 
 A informação relativa ao risco ambiental deve ser apresentada como apêndice ao módulo 1.
 
@@ -5601,7 +5607,7 @@ No que respeita aos medicamentos biológicos, entende-se por substâncias de bas
 
 Um medicamento biológico é um medicamento cuja substância activa é uma substância biológica.
 
-Entende-se por substância biológica uma substância extraída ou produzida a partir de uma fonte biológica e cuja caracterização e definição de qualidade requerem a combinação de ensaios físicos, químicos e biológicos, em conjunto com o processo de fabrico e respectivo controlo. Devem considerar-se como medicamentos biológicos os seguintes medicamentos: medicamentos imunológicos e medicamentos derivados do sangue e plasma humanos, tal como definidos no presente diploma, os medicamentos abrangidos pelos n.os 1 e 2 do anexo ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a> e os medicamentos de terapia avançada definidos na parte IV do presente anexo.
+Entende-se por substância biológica uma substância extraída ou produzida a partir de uma fonte biológica e cuja caracterização e definição de qualidade requerem a combinação de ensaios físicos, químicos e biológicos, em conjunto com o processo de fabrico e respectivo controlo. Devem considerar-se como medicamentos biológicos os seguintes medicamentos: medicamentos imunológicos e medicamentos derivados do sangue e plasma humanos, tal como definidos no presente diploma, os medicamentos abrangidos pelos n.os 1 e 2 do anexo ao Regulamento (CE) n.º 726/2004 e os medicamentos de terapia avançada definidos na parte IV do presente anexo.
 
 Quaisquer outras substâncias utilizadas para o fabrico ou para a extracção da ou das substâncias activas,mas das quais esta(s) não é(são) directamente derivada(s), como reagentes, meios de cultura, soro fetal de vitelo, aditivos e soluções-tampão envolvidas em cromatografia, etc, são denominadas matérias-primas.
 
@@ -6385,7 +6391,7 @@ c) Avaliação e certificação.
 
 - O PMF deve ser actualizado e sujeito a nova certificação anualmente.
 
-- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!������������1085/2003</a> da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>.
+- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º  da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º 726/2004.
 
 As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</`���.
 

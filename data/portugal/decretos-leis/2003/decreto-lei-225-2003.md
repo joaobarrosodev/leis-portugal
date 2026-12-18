@@ -107,7 +107,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/225/2003/p/cons/20251229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156398003
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156398003
-  retrieved_at: '2026-10-22T13:28:53Z'
+  retrieved_at: '2026-12-18T10:11:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-11T00:00:00Z'
@@ -118,7 +118,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:53Z'
+  generated_at: '2026-12-18T10:11:32Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-225-2003.versoes.json.
 reuse:
   status: permitted
@@ -218,6 +218,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31975L0726
+  label: null
+  source: null
+- type: transposes
   target: celex:32001L0112
   label: null
   source: null
@@ -234,7 +238,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:53Z'
+  checked_at: '2026-12-18T10:11:32Z'
   warnings: []
   errors: []
 ---
@@ -247,13 +251,13 @@ de 24 de Setembro
 
 O Decreto-Lei n.º 159/90, de 18 de Maio, estabeleceu a regulamentação dos processos a observar na obtenção, composição, acondicionamento e rotulagem de sumos e néctares de frutos.
 
-A Portaria n.º 189/91, de 6 de Março, regulamentou o Decreto-Lei n.º 159/90, de 18 de Maio, transpondo, para o direito nacional, a Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0726" title="Link para Directiva da Comunidade Europeia">75/726/CEE</a>, do Conselho, de 17 de Novembro, modificada pelas Directivas n.os <a href="eurlex.asp?ano=1979&id=379L0168" title="Link para Directiva da Comunidade Europeia">79/168/CEE</a>, do Conselho, de 5 de Fevereiro, <a href="eurlex.asp?ano=1981&id=381L0487" title="Link para Directiva da Comunidade Europeia">81/487/CEE</a>, do Conselho, de 30 de Junho, e <a href="eurlex.asp?ano=1989&id=389L0394" title="Link para Directiva da Comunidade Europeia">89/394/CEE</a>, do Conselho, de 14 de Junho, fixando o regime a que deve obedecer a produção e comercialização dos sumos e néctares de frutos.
+A Portaria n.º 189/91, de 6 de Março, regulamentou o Decreto-Lei n.º 159/90, de 18 de Maio, transpondo, para o direito nacional, a Directiva n.º 75/726/CEE, do Conselho, de 17 de Novembro, modificada pelas Directivas n.os 79/168/CEE, do Conselho, de 5 de Fevereiro, 81/487/CEE, do Conselho, de 30 de Junho, e 89/394/CEE, do Conselho, de 14 de Junho, fixando o regime a que deve obedecer a produção e comercialização dos sumos e néctares de frutos.
 
-A Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0726" title="Link para Directiva da Comunidade Europeia">75/726/CEE</a>, do Conselho, de 17 de Novembro, por ter sido substancialmente alterada, teve de ser codificada, por uma questão de lógica e clareza, facto que ocorreu com a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0077" title="Link para Directiva da Comunidade Europeia">93/77/CEE</a>, do Conselho, de 21 de Setembro, por sua vez reformulada pela Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0112" title="Link para Directiva da Comunidade Europeia">2001/112/CE</a>, do Conselho, de 20 de Dezembro, por forma a tornar mais acessíveis as regras relativas às condições de fabrico e de comercialização dos sumos de frutos e determinados produtos similares destinados à alimentação humana.
+A Directiva n.º 75/726/CEE, do Conselho, de 17 de Novembro, por ter sido substancialmente alterada, teve de ser codificada, por uma questão de lógica e clareza, facto que ocorreu com a Directiva n.º 93/77/CEE, do Conselho, de 21 de Setembro, por sua vez reformulada pela Directiva n.º 2001/112/CE, do Conselho, de 20 de Dezembro, por forma a tornar mais acessíveis as regras relativas às condições de fabrico e de comercialização dos sumos de frutos e determinados produtos similares destinados à alimentação humana.
 
-Com a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0112" title="Link para Directiva da Comunidade Europeia">2001/112/CE</a>, do Conselho, de 20 de Dezembro, que revoga a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0077" title="Link para Directiva da Comunidade Europeia">93/77/CEE</a>, do Conselho, de 21 de Setembro, são fixados os requisitos essenciais a que devem estar sujeitos os sumos de frutos e determinados produtos similares destinados à alimentação humana para poderem circular livremente no mercado interno.
+Com a Directiva n.º 2001/112/CE, do Conselho, de 20 de Dezembro, que revoga a Directiva n.º 93/77/CEE, do Conselho, de 21 de Setembro, são fixados os requisitos essenciais a que devem estar sujeitos os sumos de frutos e determinados produtos similares destinados à alimentação humana para poderem circular livremente no mercado interno.
 
-Em cumprimento do artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0112" title="Link para Directiva da Comunidade Europeia">2001/112/CE</a>, do Conselho, de 20 de Dezembro, este diploma transpõe para a ordem jurídica interna as disposições comunitárias relativas às definições e características dos sumos de frutos e dos produtos a eles similares destinados à alimentação humana e ainda as regras que devem reger a sua rotulagem, fixando igualmente os tratamentos, substâncias e matérias-primas que devem ser utilizados no seu fabrico.
+Em cumprimento do artigo 10.º da Directiva n.º 2001/112/CE, do Conselho, de 20 de Dezembro, este diploma transpõe para a ordem jurídica interna as disposições comunitárias relativas às definições e características dos sumos de frutos e dos produtos a eles similares destinados à alimentação humana e ainda as regras que devem reger a sua rotulagem, fixando igualmente os tratamentos, substâncias e matérias-primas que devem ser utilizados no seu fabrico.
 
 Assim:
 

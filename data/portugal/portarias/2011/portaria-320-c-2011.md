@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/320-c/2011/12/30/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2011-128907275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2011-128907275
-  retrieved_at: '2026-10-22T12:30:35Z'
+  retrieved_at: '2026-12-18T10:33:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0657addacf5eecd10d7ece3dfbcbaf3efdb021b256478009461cba4c56a089e5
+  source_sha256: 6068920414c938a3d0d0095b7e280e0dffce33ef29c0a3f9a93662524f998df7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:30:35Z'
+  generated_at: '2026-12-18T10:33:28Z'
   notes: 4 versão(ões); histórico completo em portaria-320-c-2011.versoes.json.
 reuse:
   status: permitted
@@ -156,26 +156,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:30:35Z'
+  checked_at: '2026-12-18T10:33:28Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 320-C/2011
 
-Portaria n.º 320-C/2011
-
 de 30 de Dezembro
 
 A Tabela de Emolumentos Consulares estabelece os valores a cobrar pelos serviços externos do Ministério dos Negócios Estrangeiros.
 
-A entrada em vigor do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0810" title="Link para Regulamento da Comunidade Europeia">810/2009</a>, do Parlamento Europeu e do Conselho, de 13 de julho, que estabelece o Código Comunitário de Vistos; do Decreto-Lei n.º 99/2010, de 2 de setembro, que altera o Regulamento Emolumentar dos Registos e do Notariado; da Portaria n.º 992/2010, de 29 de setembro, que atualiza as taxas a cobrar pelos pedidos de cartão de cidadão; e da Portaria n.º 418/2011, de 16 de março, que altera a Portaria n.º 1245/2006, de 25 de agosto, por efeito da introdução da segunda versão do passaporte eletrónico (PEPv2), determina que se proceda à harmonização dos valores a cobrar pela Tabela de Emolumentos Consulares.
+A entrada em vigor do Regulamento (CE) n.º 810/2009, do Parlamento Europeu e do Conselho, de 13 de julho, que estabelece o Código Comunitário de Vistos; do Decreto-Lei n.º 99/2010, de 2 de setembro, que altera o Regulamento Emolumentar dos Registos e do Notariado; da Portaria n.º 992/2010, de 29 de setembro, que atualiza as taxas a cobrar pelos pedidos de cartão de cidadão; e da Portaria n.º 418/2011, de 16 de março, que altera a Portaria n.º 1245/2006, de 25 de agosto, por efeito da introdução da segunda versão do passaporte eletrónico (PEPv2), determina que se proceda à harmonização dos valores a cobrar pela Tabela de Emolumentos Consulares.
 
 Por outro lado, os valores emolumentares agora definidos contemplam os atuais custos de produção dos atos consulares, refletindo-se neles o processo de modernização consular implementado ao longo dos últimos anos com recurso às novas Tecnologias de Informação e Comunicação, contribuindo para a desmaterialização, simplificação processual, segurança e qualidade do trabalho realizado, assim como para uma maior celeridade e eficácia no atendimento dos utentes que necessitam dos serviços consulares portugueses.
 
 Assim:
 
 Ao abrigo do disposto no artigo 199.º alínea g) da Constituição e do artigo 59.º do Regulamento Consular, manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros, o seguinte:
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
 
 ###### Artigo 1.º — Aprovação
 

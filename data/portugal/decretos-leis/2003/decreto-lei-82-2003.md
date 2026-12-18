@@ -94,18 +94,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/82/2003/p/cons/20131105/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-75249018
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-75249018
-  retrieved_at: '2026-10-22T12:07:53Z'
+  retrieved_at: '2026-12-18T10:12:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: de2943f2ddec92415b3b011636f5f4d90ea4f1771b5348f427b6f850c267af9d
+  source_sha256: 3cea97a97037a15af48eea2354c5525555f830883ff0a03d1e70863253d57ad6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:07:53Z'
+  generated_at: '2026-12-18T10:12:22Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-82-2003.versoes.json.
 reuse:
   status: permitted
@@ -216,28 +216,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:07:53Z'
+  checked_at: '2026-12-18T10:12:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 82/2003
 
-Decreto-Lei n.º 82/2003
+O Decreto-Lei n.º 120/92, de 30 de Junho, e a Portaria n.º 1152/97, de 12 de Novembro, e respectivas alterações introduzidas pelo Decreto-Lei n.º 189/99, de 2 de Junho, estabeleceram as regras relativas à classificação, embalagem e rotulagem de preparações perigosas para a saúde humana ou para o ambiente, como forma de assegurar a prevenção dos possíveis riscos da sua utilização, em cumprimento do disposto na Directiva n.º 88/379/CEE, do Conselho, de 7 de Junho, e suas adaptações ao progresso técnico, na Directiva n.º 91/155/CEE, da Comissão, de 5 de Março, que define e estabelece, nos termos do artigo 10.º da Directiva n.º 88/379/CEE, as modalidades do sistema de informação específico relativo às preparações perigosas, e nas Directivas n.os 90/35/CEE e 91/442/CEE, da Comissão, de 19 de Dezembro e 23 de Julho, respectivamente, relativas às embalagens que devem ser munidas de um fecho de segurança para crianças e ou de uma indicação de perigo detectável ao tacto.
 
-de 23 de Abril
+Com a publicação da Directiva n.º 1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, foi revogada a Directiva n.º 88/379/CEE, dadas as significativas alterações introduzidas na legislação comunitária citada supra, das quais se destacam, designadamente, o alargamento do campo de aplicação aos produtos fitofarmacêuticos e biocidas, aos explosivos colocados no mercado com vista à produção de um efeito explosivo ou pirotécnico, a determinadas preparações que, apesar de não serem classificadas como perigosas, podem, ainda assim, representar um perigo para os utilizadores e a introdução de critérios de classificação e rotulagem de preparações perigosas para o ambiente.
 
-O Decreto-Lei n.º 120/92, de 30 de Junho, e a Portaria n.º 1152/97, de 12 de Novembro, e respectivas alterações introduzidas pelo Decreto-Lei n.º 189/99, de 2 de Junho, estabeleceram as regras relativas à classificação, embalagem e rotulagem de preparações perigosas para a saúde humana ou para o ambiente, como forma de assegurar a prevenção dos possíveis riscos da sua utilização, em cumprimento do disposto na Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0379" title="Link para Directiva da Comunidade Europeia">88/379/CEE</a>, do Conselho, de 7 de Junho, e suas adaptações ao progresso técnico, na Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0155" title="Link para Directiva da Comunidade Europeia">91/155/CEE</a>, da Comissão, de 5 de Março, que define e estabelece, nos termos do artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0379" title="Link para Directiva da Comunidade Europeia">88/379/CEE</a>, as modalidades do sistema de informação específico relativo às preparações perigosas, e nas Directivas n.os <a href="eurlex.asp?ano=1990&id=390L0035" title="Link para Directiva da Comunidade Europeia">90/35/CEE</a> e <a href="eurlex.asp?ano=1991&id=391L0442" title="Link para Directiva da Comunidade Europeia">91/442/CEE</a>, da Comissão, de 19 de Dezembro e 23 de Julho, respectivamente, relativas às embalagens que devem ser munidas de um fecho de segurança para crianças e ou de uma indicação de perigo detectável ao tacto.
+Por sua vez, a Directiva n.º 2001/58/CE, da Comissão, de 27 de Julho, veio alterar, pela segunda vez, a Directiva n.º 91/155/CEE, da Comissão, de 5 de Março, reflectindo as modificações introduzidas pela Directiva n.º 1999/45/CE, no que respeita às fichas de dados de segurança.
 
-Com a publicação da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, foi revogada a Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0379" title="Link para Directiva da Comunidade Europeia">88/379/CEE</a>, dadas as significativas alterações introduzidas na legislação comunitária citada supra, das quais se destacam, designadamente, o alargamento do campo de aplicação aos produtos fitofarmacêuticos e biocidas, aos explosivos colocados no mercado com vista à produção de um efeito explosivo ou pirotécnico, a determinadas preparações que, apesar de não serem classificadas como perigosas, podem, ainda assim, representar um perigo para os utilizadores e a introdução de critérios de classificação e rotulagem de preparações perigosas para o ambiente.
-
-Por sua vez, a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0058" title="Link para Directiva da Comunidade Europeia">2001/58/CE</a>, da Comissão, de 27 de Julho, veio alterar, pela segunda vez, a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0155" title="Link para Directiva da Comunidade Europeia">91/155/CEE</a>, da Comissão, de 5 de Março, reflectindo as modificações introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, no que respeita às fichas de dados de segurança.
-
-Acresce que a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a> foi ainda objecto de uma adaptação ao progresso técnico pela Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0060" title="Link para Directiva da Comunidade Europeia">2001/60/CE</a>, da Comissão, de 7 de Agosto, em resultado das alterações, entretanto introduzidas, à Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, relativa à classificação, embalagem e rotulagem de substâncias perigosas.
+Acresce que a Directiva n.º 1999/45/CE foi ainda objecto de uma adaptação ao progresso técnico pela Directiva n.º 2001/60/CE, da Comissão, de 7 de Agosto, em resultado das alterações, entretanto introduzidas, à Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, relativa à classificação, embalagem e rotulagem de substâncias perigosas.
 
 Em consequência de todas estas alterações, que urge acolher na nossa ordem jurídica, torna-se indispensável proceder à reformulação da regulamentação nacional das regras de classificação, embalagem, rotulagem e elaboração de fichas de dados de segurança de preparações perigosas e de produtos fitofarmacêuticos.
 
-Neste contexto, justifica-se que, por razões de clareza, simplificação de procedimentos e eficácia, sejam reunidas, num único decreto-lei, todas as regras técnicas a que devem obedecer a classificação, embalagem, rotulagem e elaboração de fichas de dados de segurança de preparações perigosas, nele incluindo a respectiva regulamentação como parte integrante. Nestes termos, o presente diploma procede à transposição das Directivas n.os <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, <a href="eurlex.asp?ano=2001&id=301L0060" title="Link para Directiva da Comunidade Europeia">2001/60/CE</a> e <a href="eurlex.asp?ano=2001&id=301L0058" title="Link para Directiva da Comunidade Europeia">2001/58/CE</a>, esta última no que se refere apenas às preparações perigosas.
+Neste contexto, justifica-se que, por razões de clareza, simplificação de procedimentos e eficácia, sejam reunidas, num único decreto-lei, todas as regras técnicas a que devem obedecer a classificação, embalagem, rotulagem e elaboração de fichas de dados de segurança de preparações perigosas, nele incluindo a respectiva regulamentação como parte integrante. Nestes termos, o presente diploma procede à transposição das Directivas n.os 1999/45/CE, 2001/60/CE e 2001/58/CE, esta última no que se refere apenas às preparações perigosas.
 
 Foram ouvidas as seguintes entidades: APFTV - Associação Portuguesa dos Fabricantes de Tintas e Vernizes, AISDPCL - Associação dos Industriais de Sabões, Detergentes e Produtos de Conservação e Limpeza, FIOVDE - Federação das Indústrias de Óleos Vegetais, Derivados e Equiparados, AICCS - Associação da Indústria e Comércio de Colas e Similares, GROQUIFAR - Associação de Grossistas de Produtos Químicos e Farmacêuticos, ANIPLA - Associação Nacional da Indústria para Protecção das Plantas e NORQUIFAR - Associação do Norte dos Importadores/Armazenistas de Produtos Químicos e Farmacêuticos.
 

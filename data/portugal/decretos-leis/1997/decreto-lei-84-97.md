@@ -101,18 +101,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/84/1997/p/cons/20241231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-150731524
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-150731524
-  retrieved_at: '2026-10-22T12:36:02Z'
+  retrieved_at: '2026-12-18T10:06:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: de5df5fff979a94fe0238c81eb3b44877753b1fce9efa4decc6ef7849779cd63
+  source_sha256: 3b791fa89e1fbc57a14b431d53464d4cb432ba72b4f1f482613eb2d27c12882a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:02Z'
+  generated_at: '2026-12-18T10:06:26Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-84-97.versoes.json.
 reuse:
   status: permitted
@@ -162,6 +162,10 @@ relationships:
   target: celex:31995L0030
   label: null
   source: http://data.europa.eu/eli/dir/1995/30/oj
+- type: transposes
+  target: celex:31995L0030
+  label: null
+  source: null
 article_structure:
   article_count: 23
   section_count: 5
@@ -171,20 +175,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:02Z'
+  checked_at: '2026-12-18T10:06:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 84/97
 
-Decreto-Lei n.º 84/97
-
-de 16 de Abril
-
 1. Os princípios gerais de promoção da segurança, higiene e saúde no trabalho, adoptados pelo Decreto-Lei n.º 441/91, de 14 de Novembro, são desenvolvidos através de legislação complementar aplicável em diversos sectores de actividade económica e resultante, designadamente, da transposição para o direito interno de directivas comunitárias.
 
-De acordo com esta orientação, o presente diploma estabelece as regras de protecção dos trabalhadores contra os riscos de exposição a agentes biológicos durante o trabalho, que procedem à transposição para o direito interno das Directivas n.os <a href="eurlex.asp?ano=1990&id=390L0679" title="Link para Directiva da Comunidade Europeia">90/679/CEE</a>, do Conselho, de 26 de Novembro, e <a href="eurlex.asp?ano=1993&id=393L0088" title="Link para Directiva da Comunidade Europeia">93/88/CEE</a>, do Conselho, de 12 de Outubro, e da Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0030" title="Link para Directiva da Comunidade Europeia">95/30/CE</a>, da Comissão, de 30 de Junho de 1995.
+De acordo com esta orientação, o presente diploma estabelece as regras de protecção dos trabalhadores contra os riscos de exposição a agentes biológicos durante o trabalho, que procedem à transposição para o direito interno das Directivas n.os 90/679/CEE, do Conselho, de 26 de Novembro, e 93/88/CEE, do Conselho, de 12 de Outubro, e da Directiva n.º 95/30/CE, da Comissão, de 30 de Junho de 1995.
 
 2. Os agentes biológicos com efeitos nocivos para a saúde das pessoas podem formar-se por diversos processos, designadamente em resultado do desenvolvimento das biotecnologias através das quais se procede à sua produção e utilização.
 
@@ -682,11 +682,7 @@ As vacinações preventivas devem ser efetuadas tendo em conta o estabelecido no
 
 Bactérias e afins
 
-Nota. - No que se refere aos agentes biológicos constantes da presente lista, a entrada da totalidade do género com a menção «spp.» refere-se às outras espécies que pertencem a esse género que não foram especificamente incluídas na lista, mas que são conhecidas por serem patogénicas para o homem. Ver notas introdutórias n.
-
-os
-
-3 e 11 para mais pormenores.
+Nota. - No que se refere aos agentes biológicos constantes da presente lista, a entrada da totalidade do género com a menção «spp.» refere-se às outras espécies que pertencem a esse género que não foram especificamente incluídas na lista, mas que são conhecidas por serem patogénicas para o homem. Ver notas introdutórias n.os 3 e 11 para mais pormenores.
 
 | Agente biológico | Classificação | Notas |
 | --- | --- | --- |
@@ -892,11 +888,7 @@ os
 
 Vírus
 
-Nota. - Os vírus foram listados em função da sua ordem (O), da sua família (F) e do seu género (G). Ver notas introdutórias n.
-
-os
-
-7 e 11.
+Nota. - Os vírus foram listados em função da sua ordem (O), da sua família (F) e do seu género (G). Ver notas introdutórias n.os 7 e 11.
 
 | Agente biológico (espécie de vírus ou ordem da taxonomia indicada) | Classificação | Notas |
 | --- | --- | --- |
@@ -1165,53 +1157,21 @@ os
 
 (3) Classificação de acordo com o Plano de Ação Mundial da OMS para minimizar os riscos de poliovírus associados à instalação, após erradicação de tipos específicos de poliovírus selva-gens e cessação sequencial da utilização da vacina oral contra a poliomielite.
 
-(
+(a) Encefalite transmitida por carraças.
 
-a
+(b) O vírus da hepatite delta só é patogénico para os trabalhadores na presença de uma infeção simultânea ou secundária provocada pelo vírus da hepatite B. A vacinação contra o vírus da he-patite B protegerá, por conseguinte, os trabalhadores não afetados pelo vírus da hepatite B con-tra os vírus da hepatite delta.
 
-) Encefalite transmitida por carraças.
+(c) Unicamente no que respeita aos tipos A e B.
 
-(
+(d) Para os trabalhos que impliquem um contacto direto com estes agentes.
 
-b
+(e) Nesta rubrica podem ser identificados dois vírus: um tipo de vírus da varíola de búfalo e uma variante do vírus Vaccinia.
 
-) O vírus da hepatite delta só é patogénico para os trabalhadores na presença de uma infeção simultânea ou secundária provocada pelo vírus da hepatite B. A vacinação contra o vírus da he-patite B protegerá, por conseguinte, os trabalhadores não afetados pelo vírus da hepatite B con-tra os vírus da hepatite delta.
+(f) Variante do vírus da varíola bovina.
 
-(
+(g) Variante de Vaccinia.
 
-c
-
-) Unicamente no que respeita aos tipos A e B.
-
-(
-
-d
-
-) Para os trabalhos que impliquem um contacto direto com estes agentes.
-
-(
-
-e
-
-) Nesta rubrica podem ser identificados dois vírus: um tipo de vírus da varíola de búfalo e uma variante do vírus Vaccinia.
-
-(
-
-f
-
-) Variante do vírus da varíola bovina.
-
-(
-
-g
-
-) Variante de Vaccinia.
-
-(
-
-h
-
-) Não existe atualmente nenhuma prova de doença em seres humanos provocada por outros retrovírus de origem símia. Como precaução, recomenda-se um confinamento de nível 3 para os trabalhos com tais retrovírus.
+(h) Não existe atualmente nenhuma prova de doença em seres humanos provocada por outros retrovírus de origem símia. Como precaução, recomenda-se um confinamento de nível 3 para os trabalhos com tais retrovírus.
 
 Agentes de doenças priónicas
 
@@ -1232,11 +1192,7 @@ Nota. - Ver nota introdutória n.º 11.
 
 Parasitas
 
-Nota. - No que se refere aos agentes biológicos constantes da presente lista, a entrada da totalidade do género com a menção ‘spp.’ refere-se às outras espécies que pertencem a esse género que não foram especificamente incluídas na lista, mas que são conhecidas por serem patogénicas para o homem. Ver notas introdutórias n.
-
-os
-
-3 e 11 para mais pormenores.
+Nota. - No que se refere aos agentes biológicos constantes da presente lista, a entrada da totalidade do género com a menção ‘spp.’ refere-se às outras espécies que pertencem a esse género que não foram especificamente incluídas na lista, mas que são conhecidas por serem patogénicas para o homem. Ver notas introdutórias n.os 3 e 11 para mais pormenores.
 
 | Agente biológico | Classificação | Notas |
 | --- | --- | --- |
@@ -1336,11 +1292,7 @@ os
 
 Fungos
 
-Nota. - No que se refere aos agentes biológicos constantes da presente lista, a entrada da totalidade do género com a menção ‘spp.’ refere-se às outras espécies que pertencem a esse género que não foram especificamente incluídas na lista, mas que são conhecidas por serem patogénicas para o homem. Ver notas introdutórias n.
-
-os
-
-3 e 11 para mais pormenores.
+Nota. - No que se refere aos agentes biológicos constantes da presente lista, a entrada da totalidade do género com a menção ‘spp.’ refere-se às outras espécies que pertencem a esse género que não foram especificamente incluídas na lista, mas que são conhecidas por serem patogénicas para o homem. Ver notas introdutórias n.os 3 e 11 para mais pormenores.
 
 | Agente biológico | Classificação | Notas |
 | --- | --- | --- |

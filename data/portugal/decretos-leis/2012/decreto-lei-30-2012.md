@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/30/2012/p/cons/20171020/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-73321181
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-73321181
-  retrieved_at: '2026-10-22T12:05:20Z'
+  retrieved_at: '2026-12-18T10:23:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0efb3090afbbbb9b922686fcaa0669307d360b901cbe13601137bd3e7c61bcb0
+  source_sha256: 212978db476a9a164f847afa94bf7e8f0bb53039baf2e3ebf205e9754cebab11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:05:20Z'
+  generated_at: '2026-12-18T10:23:58Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-30-2012.versoes.json.
 reuse:
   status: permitted
@@ -118,6 +118,10 @@ relationships:
   target: celex:32009L0071
   label: null
   source: http://data.europa.eu/eli/dir/2009/71/oj
+- type: transposes
+  target: celex:32009L0071
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 0
@@ -127,14 +131,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:05:20Z'
+  checked_at: '2026-12-18T10:23:58Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 30/2012
-
-Decreto-Lei n.º 30/2012
 
 de 9 de fevereiro
 
@@ -156,7 +158,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma transpõe para a ordem jurídica interna as disposições da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0071" title="Link para Directiva da Comunidade Europeia">2009/71/EURATOM</a>, do Conselho, de 25 de junho de 2009, que estabelece um quadro comunitário para a segurança nuclear das instalações nucleares, e cria a respetiva autoridade reguladora competente, estabelecendo o seu âmbito e atribuições.
+O presente diploma transpõe para a ordem jurídica interna as disposições da Diretiva n.º 2009/71/EURATOM, do Conselho, de 25 de junho de 2009, que estabelece um quadro comunitário para a segurança nuclear das instalações nucleares, e cria a respetiva autoridade reguladora competente, estabelecendo o seu âmbito e atribuições.
 
 ###### Artigo 2.º — Âmbito de aplicação e objetivos
 

@@ -98,7 +98,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/79/2011/p/cons/20220913/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-66423728
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-66423728
-  retrieved_at: '2026-10-22T11:57:57Z'
+  retrieved_at: '2026-12-18T10:22:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -109,7 +109,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:57Z'
+  generated_at: '2026-12-18T10:22:51Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-79-2011.versoes.json.
 reuse:
   status: permitted
@@ -178,9 +178,21 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1989/662/oj
 - type: cites
+  target: celex:31990D0424
+  label: null
+  source: null
+- type: cites
   target: celex:31990L0425
   label: null
   source: http://data.europa.eu/eli/dir/1990/425/oj
+- type: cites
+  target: celex:31992D0348
+  label: null
+  source: null
+- type: cites
+  target: celex:31992D0438
+  label: null
+  source: null
 - type: cites
   target: celex:32000R1760
   label: null
@@ -194,9 +206,17 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/reg/2002/1774/oj
 - type: cites
+  target: celex:32004R0853
+  label: null
+  source: null
+- type: cites
   target: celex:32005R0001
   label: null
   source: http://data.europa.eu/eli/reg/2005/1/oj
+- type: cites
+  target: celex:32005R1739
+  label: null
+  source: null
 - type: cites
   target: celex:32007R1234
   label: null
@@ -225,6 +245,10 @@ relationships:
   target: eli:http://data.europa.eu/eli/
   label: null
   source: http://data.europa.eu/eli/
+- type: transposes
+  target: celex:32008L0073
+  label: null
+  source: null
 article_structure:
   article_count: 271
   section_count: 161
@@ -234,14 +258,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:57Z'
+  checked_at: '2026-12-18T10:22:51Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 79/2011
-
-Decreto-Lei n.º 79/2011
 
 de 20 de Junho
 
@@ -251,7 +273,7 @@ Uma das formas encontradas pela legislação comunitária para garantir, no âmb
 
 As mencionadas listas assumem particular relevância no domínio das trocas intracomunitárias, na medida em que estas só podem consumar-se desde que o estabelecimento de origem do bem conste das mesmas.
 
-Face à existência de diferentes procedimentos de elaboração, actualização, transmissão e publicação das mencionadas listas, a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0073" title="Link para Directiva da Comunidade Europeia">2008/73/CE</a>, do Conselho, de 15 de Julho, veio harmonizar os procedimentos, de forma a assegurar um acesso mais simples a essas listas, por parte dos operadores económicos.
+Face à existência de diferentes procedimentos de elaboração, actualização, transmissão e publicação das mencionadas listas, a Directiva n.º 2008/73/CE, do Conselho, de 15 de Julho, veio harmonizar os procedimentos, de forma a assegurar um acesso mais simples a essas listas, por parte dos operadores económicos.
 
 E, para o efeito, as listas constituídas em cada Estado membro, deixam de ser remetidas à Comissão Europeia para efeitos de divulgação, passando a ser divulgadas directamente pelas respectivas autoridades nacionais
 
@@ -259,11 +281,11 @@ A simplificação dos procedimentos resultante da citada directiva abrange igual
 
 Por último, a simplificação dos procedimentos inclui as trocas de informação no domínio zootécnico, designadamente no que se refere aos concursos de equinos, bem como à criação e manutenção de livros genealógicos por parte das organizações e associações de produtores ou por empresas privadas.
 
-Da aplicação das normas constantes da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0073" title="Link para Directiva da Comunidade Europeia">2008/73/CE</a>, do Conselho, de 15 de Julho, resulta que cabe a cada Estado membro elaborar e manter actualizadas as listas dos estabelecimentos de saúde veterinária, bem como dos laboratórios nacionais e comunitários, bem como, a partir de agora, a disponibilização das mesmas aos outros Estados membros e ao público.
+Da aplicação das normas constantes da Directiva n.º 2008/73/CE, do Conselho, de 15 de Julho, resulta que cabe a cada Estado membro elaborar e manter actualizadas as listas dos estabelecimentos de saúde veterinária, bem como dos laboratórios nacionais e comunitários, bem como, a partir de agora, a disponibilização das mesmas aos outros Estados membros e ao público.
 
 Deste modo são eliminados alguns entraves às trocas intracomunitárias, dado que os operadores económicos podem de uma forma simples aceder à informação sobre os estabelecimentos com os quais podem estabelecer relações comerciais.
 
-Importa, assim, transpor a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0073" title="Link para Directiva da Comunidade Europeia">2008/73/CE</a>, do Conselho, de 15 de Julho, que altera diversas directivas do sector veterinário e zootécnico, bem como aprovar diversos regulamentos relativos a condições sanitárias, zootécnicas e de controlo veterinário.
+Importa, assim, transpor a Directiva n.º 2008/73/CE, do Conselho, de 15 de Julho, que altera diversas directivas do sector veterinário e zootécnico, bem como aprovar diversos regulamentos relativos a condições sanitárias, zootécnicas e de controlo veterinário.
 
 Assim:
 
@@ -273,7 +295,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0073" title="Link para Directiva da Comunidade Europeia">2008/73/CE</a>, do Conselho, de 15 de Julho, que simplifica procedimentos de elaboração de listas e de publicação de informações nos domínios veterinário e zootécnico.
+1 - O presente decreto-lei transpõe a Directiva n.º 2008/73/CE, do Conselho, de 15 de Julho, que simplifica procedimentos de elaboração de listas e de publicação de informações nos domínios veterinário e zootécnico.
 
 2 - O presente decreto-lei aprova ainda os regulamentos relativos às seguintes matérias:
 
@@ -575,7 +597,9 @@ Referendado em 6 de Junho de 2011.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
-## Anexo I — [a que se refere a alínea a) do n.º 2 do artigo 1.º] Fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína
+## Anexo I — Fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína
+
+[a que se refere a alínea a) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -605,7 +629,7 @@ b) Não apresentar qualquer sinal clínico de doença no controlo referido na al
 
 c) Ser provenientes de uma exploração ou de uma área que não seja objecto, por motivos sanitários, de qualquer proibição ou restrição que afecte as espécies em questão, de acordo com a legislação em vigor;
 
-d) Ser identificados nos termos do Decreto-Lei n.º 142/2006, de 27 de Julho, no caso dos animais da espécie suína, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, no caso dos animais da espécie bovina;
+d) Ser identificados nos termos do Decreto-Lei n.º 142/2006, de 27 de Julho, no caso dos animais da espécie suína, e do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, no caso dos animais da espécie bovina;
 
 e) Satisfazer o disposto nos artigos 5.º e 6.º
 
@@ -615,7 +639,7 @@ e) Satisfazer o disposto nos artigos 5.º e 6.º
 
 1 - Os bovinos e suínos abrangidos pelo presente regulamento não devem, em momento algum, desde a saída da exploração de origem até à chegada ao local de destino, ter estado em contacto com outros animais artiodáctilos que não tenham o mesmo estatuto sanitário.
 
-2 - Os bovinos e suínos abrangidos pelo presente regulamento devem ser transportados em meios de transporte de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004, e com o artigo 15.º
+2 - Os bovinos e suínos abrangidos pelo presente regulamento devem ser transportados em meios de transporte de acordo com o Regulamento (CE) n.º 1/2005, do Conselho, de 22 de Dezembro de 2004, e com o artigo 15.º
 
 3 - Durante o transporte para o local de destino, os bovinos e suínos abrangidos pelo presente regulamento devem ser acompanhados de um certificado sanitário.
 
@@ -691,7 +715,7 @@ d) Satisfazer as exigências do presente regulamento, não podendo ser integrado
 
 e) Ser provenientes de um efectivo bovino indemne de tuberculose e, se tiverem mais de seis semanas, reagirem negativamente a um teste intradérmico de tuberculina, quer nos 30 dias anteriores à saída do efectivo de origem, quer num lugar e em condições a definir pelo processo comunitariamente previsto;
 
-f) Ter obtido resultado negativo no teste do Rosa de Bengala e resultado inferior a 20 UI por ml no teste de fixação de complemento, realizado no período de 30 dias imediatamente anterior à saída do efectivo de origem e efectuada em conformidade com o disposto no anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008, no caso dos animais não castrados provenientes de um efectivo bovino indemne de brucelose e com mais de 12 meses de idade;
+f) Ter obtido resultado negativo no teste do Rosa de Bengala e resultado inferior a 20 UI por ml no teste de fixação de complemento, realizado no período de 30 dias imediatamente anterior à saída do efectivo de origem e efectuada em conformidade com o disposto no anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008, no caso dos animais não castrados provenientes de um efectivo bovino indemne de brucelose e com mais de 12 meses de idade;
 
 g) Ser provenientes de um efectivo indemne de leucose bovina enzoótica e, caso se trate de animais com mais de 12 meses de idade, ter reagido negativamente a um teste individual realizado nos 30 dias anteriores à sua saída do efectivo de origem;
 
@@ -733,7 +757,7 @@ b) Localização numa zona não sujeita a proibição ou restrição;
 
 c) Serem limpos e desinfectados antes de cada utilização, de acordo com as instruções do veterinário oficial;
 
-d) Cumprimento das disposições do Decreto-Lei n.º 64/2000, de 22 de Abril, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004;
+d) Cumprimento das disposições do Decreto-Lei n.º 64/2000, de 22 de Abril, e do Regulamento (CE) n.º 1/2005, do Conselho, de 22 de Dezembro de 2004;
 
 e) Inspecção periódica para verificação do preenchimento das condições que permitiram a sua aprovação.
 
@@ -775,7 +799,7 @@ b) O número de registo do transportador.
 
 ###### Artigo 15.º — Transportadores
 
-1 - Sem prejuízo do disposto no Decreto-Lei n.º 142/2006, de 27 de Julho, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004, os transportadores devem:
+1 - Sem prejuízo do disposto no Decreto-Lei n.º 142/2006, de 27 de Julho, e do Regulamento (CE) n.º 1/2005, do Conselho, de 22 de Dezembro de 2004, os transportadores devem:
 
 a) Utilizar para o transporte dos animais meios de transporte que sejam construídos de modo a que as fezes, a cama ou a forragem dos animais não possam verter ou cair para fora do veículo e, que sejam limpos e desinfectados imediatamente após cada transporte;
 
@@ -801,7 +825,7 @@ f) Duração prevista de cada viagem.
 
 5 - O presente artigo não é aplicável ao transporte de animais até uma distância máxima de 65 km, a contar do local de partida até ao local de destino.
 
-6 - Em caso de incumprimento das normas do presente artigo, são aplicáveis as disposições relativas às infracções e às notificações de infracção previstas no artigo 26.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004.
+6 - Em caso de incumprimento das normas do presente artigo, são aplicáveis as disposições relativas às infracções e às notificações de infracção previstas no artigo 26.º do Regulamento (CE) n.º 1/2005, do Conselho, de 22 de Dezembro de 2004.
 
 ###### Artigo 16.º — Comerciantes
 
@@ -969,7 +993,7 @@ b) Acomodar convenientemente os animais e dispensar-lhes os cuidados necessário
 
 c) Determinar o abate dos animais.
 
-3 - No caso referido na alínea c) do número anterior, o destino e utilização das carcaças dos animais são definidos de acordo com as normas previstas no Decreto-Lei n.º 111/2006, de 9 de Junho, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, se o estatuto sanitário dos animais não puder ser determinado ou se estes forem susceptíveis de representar um risco em matéria de saúde animal ou de saúde pública.
+3 - No caso referido na alínea c) do número anterior, o destino e utilização das carcaças dos animais são definidos de acordo com as normas previstas no Decreto-Lei n.º 111/2006, de 9 de Junho, e no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, se o estatuto sanitário dos animais não puder ser determinado ou se estes forem susceptíveis de representar um risco em matéria de saúde animal ou de saúde pública.
 
 4 - A DGV deve avisar a autoridade competente do Estado membro de origem após ter constatado qualquer infracção ao presente regulamento.
 
@@ -1067,9 +1091,9 @@ Os actos e os procedimentos necessários à execução do presente regulamento n
 
 a) Todos os animais estiverem isentos de sinais clínicos de tuberculose;
 
-b) Todos os bovinos com mais de seis semanas de idade tiverem reagido negativamente a pelo menos dois testes oficiais intradérmicas de tuberculina realizadas em conformidade com o anexo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1226" title="Link para Regulamento da Comunidade Europeia">1226/2002</a>, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações, a primeira seis meses após a eliminação de qualquer infecção do efectivo e a segunda seis meses mais tarde; ou no caso de o efectivo ter sido constituído unicamente com animais provenientes de efectivos oficialmente indemnes de tuberculose, sendo o primeiro teste realizado a partir do 60.º dia após a constituição do efectivo bovino e não sendo a segunda obrigatória;
+b) Todos os bovinos com mais de seis semanas de idade tiverem reagido negativamente a pelo menos dois testes oficiais intradérmicas de tuberculina realizadas em conformidade com o anexo do Regulamento (CE) n.º 1226/2002, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações, a primeira seis meses após a eliminação de qualquer infecção do efectivo e a segunda seis meses mais tarde; ou no caso de o efectivo ter sido constituído unicamente com animais provenientes de efectivos oficialmente indemnes de tuberculose, sendo o primeiro teste realizado a partir do 60.º dia após a constituição do efectivo bovino e não sendo a segunda obrigatória;
 
-c) Após a realização do primeiro teste referido na alínea anterior, não tiver sido introduzido no efectivo qualquer bovino com mais de seis semanas, a não ser que tenha reagido negativamente a um teste intradérmico de tuberculina realizada e avaliada em conformidade com o anexo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1226" title="Link para Regulamento da Comunidade Europeia">1226/2002</a>, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações, e efectuada nos 30 dias anteriores ou nos 30 dias posteriores à data da sua introdução no efectivo; neste último caso, o ou os animais em causa devem permanecer isolados fisicamente dos outros animais do efectivo de forma que evite qualquer contacto directo ou indirecto com os outros animais até prova de reacção negativa.
+c) Após a realização do primeiro teste referido na alínea anterior, não tiver sido introduzido no efectivo qualquer bovino com mais de seis semanas, a não ser que tenha reagido negativamente a um teste intradérmico de tuberculina realizada e avaliada em conformidade com o anexo do Regulamento (CE) n.º 1226/2002, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações, e efectuada nos 30 dias anteriores ou nos 30 dias posteriores à data da sua introdução no efectivo; neste último caso, o ou os animais em causa devem permanecer isolados fisicamente dos outros animais do efectivo de forma que evite qualquer contacto directo ou indirecto com os outros animais até prova de reacção negativa.
 
 3 - Um efectivo bovino só conserva o estatuto de oficialmente indemne de tuberculose se:
 
@@ -1077,7 +1101,7 @@ a) Continuarem a ser satisfeitas as condições das alíneas a) e c) do número 
 
 b) Todos os animais que entrarem na exploração forem provenientes de efectivos com estatuto de oficialmente indemnes de tuberculose;
 
-c) Todos os animais da exploração, excluindo os vitelos com menos de seis semanas que tiverem nascido na exploração, forem sujeitos a um teste de tuberculina de rotina, realizada anualmente, em conformidade com o anexo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1226" title="Link para Regulamento da Comunidade Europeia">1226/2002</a>, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações;
+c) Todos os animais da exploração, excluindo os vitelos com menos de seis semanas que tiverem nascido na exploração, forem sujeitos a um teste de tuberculina de rotina, realizada anualmente, em conformidade com o anexo do Regulamento (CE) n.º 1226/2002, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações;
 
 d) No entanto, pode decidir-se relativamente a uma região onde todos os efectivos bovinos sejam sujeitos a um programa oficial de luta contra a tuberculose, alterar a frequência dos testes de rotina do seguinte modo:
 
@@ -1099,9 +1123,9 @@ b) Se considerar que um ou mais animais tiveram uma reacção positiva ao teste 
 
 c) Se não se confirmar a presença de tuberculose, pode ser levantada a suspensão do estatuto de oficialmente indemne de tuberculose do efectivo de origem se um teste efectuado a todos os animais com mais de seis semanas de idade der resultado negativo pelo menos 42 dias depois da eliminação do ou dos animais com reacção positiva;
 
-d) O efectivo contiver animais de estatuto indeterminado nos termos do anexo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1226" title="Link para Regulamento da Comunidade Europeia">1226/2002</a>, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações. Neste caso, o estatuto do efectivo deve permanece suspenso até que o estatuto dos animais tenha sido esclarecido. Os animais nessas condições devem ser obrigatoriamente isolados dos restantes animais do efectivo até esclarecimento do seu estatuto, quer através de uma novo teste passados 42 dias quer através de uma inspecção post mortem e de análises laboratoriais;
+d) O efectivo contiver animais de estatuto indeterminado nos termos do anexo do Regulamento (CE) n.º 1226/2002, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações. Neste caso, o estatuto do efectivo deve permanece suspenso até que o estatuto dos animais tenha sido esclarecido. Os animais nessas condições devem ser obrigatoriamente isolados dos restantes animais do efectivo até esclarecimento do seu estatuto, quer através de uma novo teste passados 42 dias quer através de uma inspecção post mortem e de análises laboratoriais;
 
-e) Em derrogação aos requisitos da alínea b), nos Estados membros em que a autoridade competente realize testes regulares aos efectivos utilizando o teste de tuberculina de comparação descrita no anexo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1226" title="Link para Regulamento da Comunidade Europeia">1226/2002</a>, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações, e no caso de efectivos em que não tenham sido descobertos quaisquer animais com reacção positiva confirmada nos três anos anteriores, pelo menos, a DGV pode decidir não limitar as movimentações dos outros animais do efectivo, desde que o estatuto dos animais com reacção duvidosa seja esclarecido através de um novo teste realizado passados 42 dias e que nenhum animal do efectivo tenha acesso ao circuito comercial intracomunitário até ter sido clarificado o estatuto dos animais com reacção duvidosa. Se, neste novo teste, um animal apresentar reacção positiva ou continuar a apresentar uma reacção duvidosa, devem ser aplicadas as condições previstas na alínea b). Se posteriormente for confirmada a presença da doença, todos os animais que tenham abandonado a exploração desde o último teste com resultado totalmente negativo devem ser localizados e testados.
+e) Em derrogação aos requisitos da alínea b), nos Estados membros em que a autoridade competente realize testes regulares aos efectivos utilizando o teste de tuberculina de comparação descrita no anexo do Regulamento (CE) n.º 1226/2002, da Comissão, de 8 de Julho de 2002, com as necessárias adaptações, e no caso de efectivos em que não tenham sido descobertos quaisquer animais com reacção positiva confirmada nos três anos anteriores, pelo menos, a DGV pode decidir não limitar as movimentações dos outros animais do efectivo, desde que o estatuto dos animais com reacção duvidosa seja esclarecido através de um novo teste realizado passados 42 dias e que nenhum animal do efectivo tenha acesso ao circuito comercial intracomunitário até ter sido clarificado o estatuto dos animais com reacção duvidosa. Se, neste novo teste, um animal apresentar reacção positiva ou continuar a apresentar uma reacção duvidosa, devem ser aplicadas as condições previstas na alínea b). Se posteriormente for confirmada a presença da doença, todos os animais que tenham abandonado a exploração desde o último teste com resultado totalmente negativo devem ser localizados e testados.
 
 5 - O estatuto de oficialmente indemne de tuberculose do efectivo deve ser retirado se a presença de tuberculose for confirmada através do isolamento da bactéria M. bovis na análise laboratorial, sendo possível que a DGV retire o estatuto quando:
 
@@ -1143,11 +1167,11 @@ i) Dois testes serológicos especificados no n.º 10, efectuados com intervalos 
 
 ii) Três testes a amostras de leite, com intervalos de três meses, seguidos de um teste serológico especificado no n.º 11 efectuado pelo menos seis semanas depois.
 
-d) Todos os bovinos que tiverem entrado no efectivo forem provenientes de um efectivo com estatuto de oficialmente indemne de brucelose e, no caso dos animais com mais de 12 meses de idade, terem obtido resultado negativo no teste de Rosa de Bengala e resultado inferior a 20 UI/ml no teste de fixação de complemento nos termos do anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008, ou tiverem reagido negativamente a qualquer outro teste aprovado nos termos comunitariamente previstos, durante os 30 dias anteriores ou os 30 dias posteriores à data da sua introdução no efectivo: neste último caso, os animais em causa devem permanecer isolados fisicamente dos outros animais do efectivo de uma forma que evite qualquer contacto directo ou indirecto com os outros animais até prova de reacção negativa.
+d) Todos os bovinos que tiverem entrado no efectivo forem provenientes de um efectivo com estatuto de oficialmente indemne de brucelose e, no caso dos animais com mais de 12 meses de idade, terem obtido resultado negativo no teste de Rosa de Bengala e resultado inferior a 20 UI/ml no teste de fixação de complemento nos termos do anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008, ou tiverem reagido negativamente a qualquer outro teste aprovado nos termos comunitariamente previstos, durante os 30 dias anteriores ou os 30 dias posteriores à data da sua introdução no efectivo: neste último caso, os animais em causa devem permanecer isolados fisicamente dos outros animais do efectivo de uma forma que evite qualquer contacto directo ou indirecto com os outros animais até prova de reacção negativa.
 
 3 - Um efectivo bovino conserva o estatuto de oficialmente indemne de brucelose se:
 
-a) For realizado anualmente, com resultados negativos, segundo o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008, um dos seguintes programas de testes:
+a) For realizado anualmente, com resultados negativos, segundo o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008, um dos seguintes programas de testes:
 
 i) Três testes do anel do leite realizados com intervalos de, pelo menos, três meses;
 
@@ -1173,7 +1197,7 @@ d) Em derrogação ao disposto na alínea anterior, os bovinos provenientes de u
 
 a) As condições referidas nos n.os 2 e 3 não forem respeitadas;
 
-b) Na sequência de testes laboratoriais ou por motivos clínicos se suspeitar que um ou mais bovinos têm brucelose e os animais suspeitos tiverem sido abatidos ou isolados de uma forma que evite qualquer contacto directo ou indirecto com os outros animais. Se o animal tiver sido abatido e já não puder ser submetido a testes, a suspensão pode ser levantada desde que sejam realizados dois testes de Rosa de Bengala e dois testes de fixação do complemento segundo o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008, em todos os bovinos do efectivo com mais de 12 meses de idade, e neles apresentem resultados negativos. O primeiro conjunto de testes deve ser realizado pelo menos 30 dias após a eliminação do animal e o segundo pelo menos 60 dias depois.
+b) Na sequência de testes laboratoriais ou por motivos clínicos se suspeitar que um ou mais bovinos têm brucelose e os animais suspeitos tiverem sido abatidos ou isolados de uma forma que evite qualquer contacto directo ou indirecto com os outros animais. Se o animal tiver sido abatido e já não puder ser submetido a testes, a suspensão pode ser levantada desde que sejam realizados dois testes de Rosa de Bengala e dois testes de fixação do complemento segundo o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008, em todos os bovinos do efectivo com mais de 12 meses de idade, e neles apresentem resultados negativos. O primeiro conjunto de testes deve ser realizado pelo menos 30 dias após a eliminação do animal e o segundo pelo menos 60 dias depois.
 
 Se o animal tiver sido isolado em relação aos outros animais do efectivo, pode proceder-se à sua reintrodução no efectivo e o estatuto deste último pode ser restabelecido, se posteriormente num teste de seroaglutinação, apresentar um título inferior a 30 UI de aglutinação por mililitro e tiver apresentado um resultado negativo num teste de fixação do complemento, ou tiver apresentado um resultado negativo em qualquer outro conjunto de provas aprovado para o efeito nos termos do processo comunitariamente previsto.
 
@@ -1201,7 +1225,7 @@ a) For objecto de um dos programas de provas enumerados na alínea a) do n.º 3;
 
 b) Os bovinos que entrarem no efectivo respeitarem as condições da alínea b) do n.º 3 ou:
 
-i) Forem provenientes de efectivos com o estatuto de indemnes de brucelose e, no caso dos bovinos com mais de 12 meses de idade, apresentarem, nos 30 dias anteriores à introdução no efectivo, ou em isolamento após essa introdução, um resultado negativo no teste de Rosa de Bengala e resultado inferior a 20 UI por ml, no teste de fixação do complemento, segundo o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008;
+i) Forem provenientes de efectivos com o estatuto de indemnes de brucelose e, no caso dos bovinos com mais de 12 meses de idade, apresentarem, nos 30 dias anteriores à introdução no efectivo, ou em isolamento após essa introdução, um resultado negativo no teste de Rosa de Bengala e resultado inferior a 20 UI por ml, no teste de fixação do complemento, segundo o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008;
 
 ii) Forem provenientes de efectivos com o estatuto de indemne de brucelose, a sua idade for inferior a 30 meses e tiverem sido vacinados com uma estirpe S19 de vacina viva, se num teste de seroaglutinação apresentarem um resultado superior a 30 UI mas inferior a 80 UI de aglutinação por mililitro desde que, no teste de fixação do complemento, o resultado for inferior a 30 unidades CEE no caso das fêmeas vacinadas há menos de 12 meses ou inferior a 20 unidades CEE nos restantes casos.
 
@@ -1211,7 +1235,7 @@ a) As condições definidas nos n.os 4 e 5 supra não forem respeitadas; ou
 
 b) Na sequência de testes laboratoriais ou por motivos clínicos, se suspeitar da presença de brucelose num ou mais animais com idade superior a 30 meses e o animal ou animais suspeitos tiverem sido abatidos ou isolados de uma forma que evite qualquer contacto directo ou indirecto com os outros animais. Se o animal tiver sido isolado, pode proceder-se à sua reintrodução no efectivo e o estatuto deste último pode ser restabelecido se, posteriormente, o animal apresentar resultado negativo no teste do Rosa de Bengala e resultado inferior a 20 UI por ml, no teste de Fixação do Complemento ou noutro teste aprovado nos termos comunitariamente previstos.
 
-Se o animal tiver sido abatido e já não puder ser submetido a testes, a suspensão pode ser levantada caso dois testes de seroaglutinação, realizadas segundo o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008, em todos os bovinos do efectivo com mais de 12 meses de idade, apresentem um título inferior a 30 UI de aglutinação por mililitro. O primeiro teste deve ser realizado pelo menos 30 dias após a eliminação do animal e a segunda pelo menos 60 dias depois.
+Se o animal tiver sido abatido e já não puder ser submetido a testes, a suspensão pode ser levantada caso dois testes de seroaglutinação, realizadas segundo o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008, em todos os bovinos do efectivo com mais de 12 meses de idade, apresentem um título inferior a 30 UI de aglutinação por mililitro. O primeiro teste deve ser realizado pelo menos 30 dias após a eliminação do animal e a segunda pelo menos 60 dias depois.
 
 Se os animais a controlar ao abrigo dos dois parágrafos anteriores tiverem menos de 30 meses de idade e tiverem sido vacinados com uma estirpe S19 da vacina viva, pode considerar-se que tiveram reacção negativa se apresentarem um resultado no teste de seroaglutinação superior a 30 UI, mas inferior a 80 UI de aglutinação por mililitro desde que, no teste de fixação do complemento, apresentem um resultado inferior a 30 unidades CEE no caso das fêmeas vacinadas há menos de 12 meses ou inferior a 20 unidades CEE nos restantes casos.
 
@@ -1235,7 +1259,7 @@ c) Os casos de aborto sejam objecto de notificação obrigatória e de investiga
 
 a) Continuarem a ser satisfeitas as condições fixadas nas alíneas a) e b), e se os casos de aborto suspeitos de serem devidos à brucelose forem de notificação obrigatória e objecto de investigação pela DGV;
 
-b) Todos os anos, durante os cinco primeiros anos após obtenção do estatuto, todos os bovinos com mais de 24 meses de idade em pelo menos 20 % dos efectivos tiverem sido sujeitos e tiverem tido reacção negativa a um teste serológico efectuado de acordo com o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008, ou, no caso dos efectivos leiteiros, por análise de amostras de leite de acordo com o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008;
+b) Todos os anos, durante os cinco primeiros anos após obtenção do estatuto, todos os bovinos com mais de 24 meses de idade em pelo menos 20 % dos efectivos tiverem sido sujeitos e tiverem tido reacção negativa a um teste serológico efectuado de acordo com o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008, ou, no caso dos efectivos leiteiros, por análise de amostras de leite de acordo com o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008;
 
 c) Forem notificados à DGV todos os casos de bovinos suspeitos de estar infectados com Brucella, sendo esses animais submetidos a uma investigação epidemiológica oficial relativamente à brucelose, que deve incluir, pelo menos, dois testes serológicos de sangue, incluindo um teste de fixação do complemento, bem como um exame microbiológico de amostras adequadas;
 
@@ -1245,11 +1269,11 @@ e) Em caso de um foco de brucelose evolutiva, todos os bovinos tiverem sido abat
 
 12 - A Comissão deve ser notificada de todas as ocorrências de casos de brucelose. Caso existam indícios de uma mudança significativa da situação no que se refere à brucelose numa região, reconhecida como oficialmente indemne de brucelose, podem ser propostas nos termos comunitariamente previstos a suspensão ou revogação do estatuto até que sejam satisfeitos os requisitos da decisão.
 
-13 - Para efeitos do presente capítulo) entende-se por «teste serológico» um teste de seroaglutinação, um teste de antigénio brucélico tamponado, um teste de fixação do complemento, um teste de plasmoaglutinação, um teste do anel em plasma, um teste de microaglutinação ou um teste ELISA individual em sangue, como descrito no anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008.
+13 - Para efeitos do presente capítulo) entende-se por «teste serológico» um teste de seroaglutinação, um teste de antigénio brucélico tamponado, um teste de fixação do complemento, um teste de plasmoaglutinação, um teste do anel em plasma, um teste de microaglutinação ou um teste ELISA individual em sangue, como descrito no anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008.
 
-14 - Para efeitos do presente capítulo, deve ser igualmente aceite qualquer outro teste de diagnóstico aprovado nos termos comunitariamente previstos e descrito no anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008.
+14 - Para efeitos do presente capítulo, deve ser igualmente aceite qualquer outro teste de diagnóstico aprovado nos termos comunitariamente previstos e descrito no anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008.
 
-15 - Por 'teste do anel' entende-se um teste do anel do leite ou um teste ELISA do leite de acordo com o anexo da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0984" title="Link para Decisão da Comunidade Europeia">2008/984/CE</a>, da Comissão, de 10 de Dezembro de 2008.
+15 - Por 'teste do anel' entende-se um teste do anel do leite ou um teste ELISA do leite de acordo com o anexo da Decisão n.º 2008/984/CE, da Comissão, de 10 de Dezembro de 2008.
 
 ## Anexo B — Leucose bovina enzoótica
 
@@ -1543,50 +1567,6 @@ a) O método Elisa pode ser utilizado numa amostra de leite ou soro retirada de 
 
 b) Se for utilizado este método, devem ser tomadas medidas que garantam a correspondência entre as amostras recolhidas e os animais de que provêm o leite ou os soros analisados.
 
-ANEXO C (I)
-
-1 — Doenças dos bovinos:
-
-a) Febre aftosa;
-
-b) Raiva;
-
-c) Tuberculose;
-
-d) Brucelose;
-
-e) Peripneumonia contagiosa dos bovinos;
-
-f) Leucose bovina enzoótica;
-
-g) Carbúnculo bacterídeo.
-
-2 — Doenças dos suínos:
-
-a) Raiva;
-
-b) Brucelose;
-
-c) Peste suína clássica;
-
-d) Peste suína africana;
-
-e) Febre aftosa;
-
-f) Doença vesiculosa do suíno;
-
-g) Carbúnculo bacterídeo.
-
-ANEXO C (II)
-
-Doença de Aujeszky.
-
-Rinotraqueíte infecciosa dos bovinos.
-
-Infecção por Brucella suis.
-
-Gastroenterite transmissível.
-
 ## Anexo II — [a que se refere a alínea b) do n.º 2 do artigo 1.º] Animais reprodutores da espécie suína
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
@@ -1755,7 +1735,7 @@ Os actos e os procedimentos necessários à execução do presente regulamento n
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 
-## Anexo A — Critérios para o reconhecimento e de fiscalização das associações, organizações de criadores e empresas privadas que mantêm ou estabeleçam livros genealógicos ou registos zootécnicos relativos aos reprodutores suínos de raça pura ou híbridos.
+## Anexo A — Critérios para o reconhecimento e de fiscalização das associações, organizações de criadores e empresas privadas que mantêm ou estabeleçam livros genealógicos ou registos zootécnicos relativos aos reprodutores suínos de raça pura ou híbridos
 
 ### Capítulo I — Suínos de raça pura
 
@@ -2165,9 +2145,7 @@ e) O método utilizado para a apreciação do valor genético deve ser cientific
 
 Pode ser efectuado um controlo individual na exploração desde que, no final do teste, seja possível calcular um valor genético segundo os princípios zootécnicos estabelecidos.
 
-#### Secção C
-
-Controlo lácteo e apreciação do valor genético das fêmeas no que respeita aos parâmetros de produção de leite
+#### Secção C — Controlo lácteo e apreciação do valor genético das fêmeas no que respeita aos parâmetros de produção de leite
 
 1 - Deve ser indicado o nome do organismo ou da autoridade competente responsável pela testagem, bem como o nome da autoridade responsável pelo cálculo e publicação dos resultados.
 
@@ -2205,7 +2183,9 @@ b) Das características lácteas, devem ser especificadas as normas que regem o 
 
 5 - O método utilizado para a apreciação do valor genético deve ser cientificamente aceitável segundo os princípios zootécnicos estabelecidos.
 
-## Anexo IV — [a que se refere a alínea d) do n.º 2 do artigo 1.º] Condições de polícia sanitária aplicáveis às trocas intracomunitárias e às importações de embriões frescos de congelados de animais domésticos da espécie bovina provenientes de países terceiros.
+## Anexo IV — Condições de polícia sanitária aplicáveis às trocas intracomunitárias e às importações de embriões frescos de congelados de animais domésticos da espécie bovina provenientes de países terceiros
+
+[a que se refere a alínea d) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -2565,7 +2545,9 @@ b) Não deve apresentar sinais clínicos de doença.
 
 5 - O matadouro em que são colhidos os ovários e outros tecidos não deve estar situado numa zona objecto de medidas de interdição ou de quarentena.
 
-## Anexo V — [a que se refere a alínea e) do n.º 2 do artigo 1.º] Condições de polícia sanitária aplicáveis à circulação de equídeos e às importações de equídeos provenientes de países terceiros
+## Anexo V — Condições de polícia sanitária aplicáveis à circulação de equídeos e às importações de equídeos provenientes de países terceiros
+
+[a que se refere a alínea e) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -3171,7 +3153,7 @@ c) Os critérios gerais de utilização do sémen, oócitos ou embriões.
 
 ###### Artigo 9.º — Documento de identificação
 
-1 - Aquando da sua circulação, os equídeos devem ser acompanhados pelo documento de identificação e assegurar o cumprimento do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0504" title="Link para Regulamento da Comunidade Europeia">504/2008</a>, da Comissão, de 6 de Junho de 2008, e no Decreto-Lei n.º 142/2006, de 27 de Junho.
+1 - Aquando da sua circulação, os equídeos devem ser acompanhados pelo documento de identificação e assegurar o cumprimento do disposto no Regulamento (CE) n.º 504/2008, da Comissão, de 6 de Junho de 2008, e no Decreto-Lei n.º 142/2006, de 27 de Junho.
 
 2 - Para além das condições previstas no número anterior, deve também ser assegurado o cumprimento das condições de polícia sanitária que regem a circulação de equídeos e as importações de equídeos provenientes de países terceiros.
 
@@ -3295,7 +3277,9 @@ Os actos e os procedimentos necessários à execução do presente regulamento n
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 
-## Anexo VII — [a que se refere a alínea g) do n.º 2 do artigo 1.º] Condições de polícia sanitária aplicáveis às trocas comerciais intracomunitárias e às importações de sémen de animais da espécie suína
+## Anexo VII — Condições de polícia sanitária aplicáveis às trocas comerciais intracomunitárias e às importações de sémen de animais da espécie suína
+
+[a que se refere a alínea g) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -3659,7 +3643,9 @@ b) Ser transportado para o Estado membro de destino em recipientes que tenham si
 
 4 - Pode ser recusada a admissão no território nacional de sémen proveniente de centros de colheita em que sejam admitidos varrascos vacinados contra a doença de Aujeszky, quando o território nacional tiver sido reconhecido como indemne da doença de Aujeszky em conformidade com o disposto no artigo 12.º da legislação relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais da espécie bovina e suína.
 
-## Anexo VIII — [a que se refere a alínea h) do n.º 2 do artigo 1.º] Condições de polícia sanitária aplicáveis ao comércio intracomunitário e importações de aves de capoeira e de ovos para incubação provenientes de países terceiros
+## Anexo VIII — Condições de polícia sanitária aplicáveis ao comércio intracomunitário e importações de aves de capoeira e de ovos para incubação provenientes de países terceiros
+
+[a que se refere a alínea h) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -3741,7 +3727,7 @@ d) Tenham sido submetidos a inspecções sanitárias mensais, por um veterinári
 
 3 - Em caso de suspeita de doença, os bandos devem ser submetidos a um exame sanitário pelo veterinário oficial, a fim de excluir a possibilidade de doença contagiosa de aves de capoeira.
 
-4 - No momento da expedição, os ovos para incubação devem estar identificados de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0617" title="Link para Regulamento da Comunidade Europeia">617/2008</a>, da Comissão, de 27 de Junho, devendo ser submetidos a uma desinfecção, de acordo com as instruções do veterinário oficial.
+4 - No momento da expedição, os ovos para incubação devem estar identificados de acordo com o Regulamento (CE) n.º 617/2008, da Comissão, de 27 de Junho, devendo ser submetidos a uma desinfecção, de acordo com as instruções do veterinário oficial.
 
 5 - Caso tenham surgido no bando doenças contagiosas de aves de capoeira transmissíveis através dos ovos, o centro de incubação interessado, bem como as autoridades competentes responsáveis pelo centro de incubação e pelo bando de origem, devem ser notificados.
 
@@ -3915,9 +3901,9 @@ Os Estados membros destinatários podem, dentro do respeito das obrigações do 
 
 ###### Artigo 19.º — Disposições comuns
 
-1 - Ao comércio intracomunitário de aves de capoeira e de ovos para incubação aplicam-se as medidas de salvaguarda previstas na Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a>, do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno.
+1 - Ao comércio intracomunitário de aves de capoeira e de ovos para incubação aplicam-se as medidas de salvaguarda previstas na Directiva n.º 89/662/CEE, do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno.
 
-2 - As regras de controlo veterinário previstas na Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0425" title="Link para Directiva da Comunidade Europeia">90/425/CEE</a>, do Conselho, de 26 de Junho de 1990, são aplicáveis às trocas intracomunitárias de aves de capoeira e de ovos para incubação.
+2 - As regras de controlo veterinário previstas na Directiva n.º 90/425/CEE, do Conselho, de 26 de Junho de 1990, são aplicáveis às trocas intracomunitárias de aves de capoeira e de ovos para incubação.
 
 ###### Artigo 20.º — Controlos
 
@@ -4139,7 +4125,7 @@ ii) O registo, pelo empresário agrícola, de todas as informações necessária
 
 e) Conter apenas as aves de capoeira definidas no artigo 5.º do anexo VIII do presente regulamento.
 
-2 - A DGV atribui, a cada estabelecimento que satisfaça as condições definidas no número anterior, um número de aprovação que pode ser idêntico ao número já atribuído em aplicação do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro de 2007.
+2 - A DGV atribui, a cada estabelecimento que satisfaça as condições definidas no número anterior, um número de aprovação que pode ser idêntico ao número já atribuído em aplicação do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro de 2007.
 
 ### Capítulo II — Instalações e funcionamento
 
@@ -4341,7 +4327,9 @@ Abate sanitário a operação que consiste em destruir, com todas as garantias s
 
 2 - Os critérios de utilização de vacinas contra a doença de Newcastle, no âmbito de programas de vacinação de rotina, podem ser determinados pela Comissão.
 
-## Anexo IX — [a que se refere a alínea i) do n.º 2 do artigo 1.º] Organização dos controlos veterinários dos animais provenientes de países terceiros
+## Anexo IX — Organização dos controlos veterinários dos animais provenientes de países terceiros
+
+[a que se refere a alínea i) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -4391,7 +4379,7 @@ b) O seu destino;
 
 c) Que as menções dos certificados e documentos correspondem às garantias exigidas pela regulamentação comunitária ou, se se tratar de animais cujo comércio não tenha sido harmonizado a nível comunitário, às garantias exigidas pelas disposições nacionais;
 
-d) Que o lote não foi rejeitado de acordo com as informações fornecidas pelo regime previsto na Decisão n.º <a href="eurlex.asp?ano=1992&id=392D0438" title="Link para Decisão da Comunidade Europeia">92/438/CEE</a>, do Conselho, de 13 de Julho 1992.
+d) Que o lote não foi rejeitado de acordo com as informações fornecidas pelo regime previsto na Decisão n.º 92/438/CEE, do Conselho, de 13 de Julho 1992.
 
 2 - Sem prejuízo das isenções previstas nos artigos 9.º e 10.º, o veterinário oficial deve proceder ao controlo físico dos animais quando apresentados no posto de inspecção, devendo esse controlo incluir, nomeadamente:
 
@@ -4401,7 +4389,7 @@ b) Eventuais análises laboratoriais que se considerem necessárias ou previstas
 
 c) Eventuais recolhas de amostras oficiais para efeitos de pesquisa de resíduos, as quais devem ser mandadas analisar no mais curto prazo;
 
-d) Verificação do cumprimento dos requisitos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004.
+d) Verificação do cumprimento dos requisitos previstos no Regulamento (CE) n.º 1/2005, do Conselho, de 22 de Dezembro de 2004.
 
 3 - Para efeitos do controlo do transporte e, se for caso disso, do cumprimento dos requisitos suplementares da exploração de destino, o veterinário oficial deve comunicar as informações necessárias às autoridades competentes dos Estados membros de destino, por meio do sistema de permuta de informação previsto na Portaria n.º 575/93, de 4 de Junho.
 
@@ -4557,7 +4545,7 @@ O veterinário oficial ou a DGV, em caso de suspeita de não observância da leg
 
 2 - Em caso de reexpedição o veterinário oficial do posto de inspecção fronteiriço deve:
 
-a) Recorrer ao regime de informação previsto no primeiro travessão do n.º 1 do artigo 1.º da Decisão n.º <a href="eurlex.asp?ano=1992&id=392D0348" title="Link para Decisão da Comunidade Europeia">92/348/CEE</a>, do Conselho, de 13 de Julho de 1992;
+a) Recorrer ao regime de informação previsto no primeiro travessão do n.º 1 do artigo 1.º da Decisão n.º 92/348/CEE, do Conselho, de 13 de Julho de 1992;
 
 b) Anular o certificado ou documento veterinário que acompanha o lote a reexpedir, de acordo com regras especificadas nos termos do procedimento comunitariamente previsto.
 
@@ -4681,7 +4669,9 @@ b) Estar situada num local distante de explorações ou de outros locais em que 
 
 c) Dispor de um sistema de controlo eficaz que permita uma vigilância adequada dos animais.
 
-## Anexo X — [a que se refere a alínea j) do n.º 2 artigo 1.º] Controlo e medidas de luta contra a peste equina
+## Anexo X — Controlo e medidas de luta contra a peste equina
+
+[a que se refere a alínea j) do n.º 2 artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -4729,7 +4719,7 @@ b) Seja proibida toda a circulação de equídeos do interior da exploração pa
 
 c) Sejam utilizados os meios adequados de desinsectização nos locais de alojamento dos equídeos e nas zonas limítrofes;
 
-d) Os cadáveres dos equídeos mortos na exploração sejam destruídos, eliminados, incinerados ou enterrados em conformidade com o disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro.
+d) Os cadáveres dos equídeos mortos na exploração sejam destruídos, eliminados, incinerados ou enterrados em conformidade com o disposto no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro.
 
 6 - Durante a aplicação das medidas estabelecidas nos números anteriores, o proprietário ou o criador de qualquer animal que se suspeite estar infectado deve tomar todas as medidas cautelares adequadas para dar cumprimento ao disposto na alínea d) do número anterior.
 
@@ -4749,7 +4739,7 @@ A vacinação contra a peste equina só pode ser praticada em conformidade com o
 
 a) Mandar proceder de imediato ao abate dos equídeos infectados ou que apresentem sinais clínicos de peste equina;
 
-b) Mandar destruir, eliminar, incinerar ou enterrar os cadáveres desses equídeos, em conformidade com o disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002;
+b) Mandar destruir, eliminar, incinerar ou enterrar os cadáveres desses equídeos, em conformidade com o disposto no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002;
 
 c) Alargar as medidas previstas no artigo 5.º às explorações situadas num raio de 20 km, incluída a zona de protecção, definida no artigo 9.º, à volta da ou das explorações infectadas;
 
@@ -4839,7 +4829,7 @@ A DGV deve adoptar as medidas adequadas a fim de que todas as pessoas estabeleci
 
 3 - O laboratório comunitário de referência da peste equina é o indicado no anexo B ao presente regulamento, do qual faz parte integrante.
 
-4 - Sem prejuízo do disposto na Decisão n.º <a href="eurlex.asp?ano=1990&id=390D0424" title="Link para Decisão da Comunidade Europeia">90/424/CEE</a>, do Conselho, de 26 de Junho de 1990, com as necessárias adaptações, as funções do laboratório comunitário de referência estão definidas no anexo C ao presente regulamento, do qual faz parte integrante.
+4 - Sem prejuízo do disposto na Decisão n.º 90/424/CEE, do Conselho, de 26 de Junho de 1990, com as necessárias adaptações, as funções do laboratório comunitário de referência estão definidas no anexo C ao presente regulamento, do qual faz parte integrante.
 
 ###### Artigo 17.º — Plano de contingência
 
@@ -4991,7 +4981,9 @@ Os planos de intervenção devem prever pelo menos:
 
 10 - Disposições regulamentares necessárias à execução dos planos de contingência.
 
-## Anexo XI — [a que se refere a alínea l) do n.º 2 do artigo 1.º] Condições de polícia sanitária aplicáveis ao comércio e importações na comunidade de animais, sémen, óvulos e embriões
+## Anexo XI — Condições de polícia sanitária aplicáveis ao comércio e importações na comunidade de animais, sémen, óvulos e embriões
+
+[a que se refere a alínea l) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -5309,7 +5301,7 @@ a) Forem acompanhados de um certificado emitido pelo veterinário oficial;
 
 b) Tiverem passado os controlos previstos no Decreto-Lei n.º 210/2000, de 2 de Setembro, alterado pelo Decreto-Lei n.º 236/2007, de 19 de Junho, e no anexo IX ao presente regulamento;
 
-c) Tiverem sido sujeitos, antes de serem transportados para o território nacional, a um controlo efectuado por um veterinário oficial, que verifica que são respeitadas as condições de transporte previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004.
+c) Tiverem sido sujeitos, antes de serem transportados para o território nacional, a um controlo efectuado por um veterinário oficial, que verifica que são respeitadas as condições de transporte previstas no Regulamento (CE) n.º 1/2005, do Conselho, de 22 de Dezembro de 2004.
 
 d) No caso dos animais referidos nos artigos 5.º a 10.º, tenham sido submetidos antes da importação a uma quarentena.
 
@@ -5319,7 +5311,7 @@ As regras estabelecidas no Decreto-Lei n.º 210/2000, de 2 de Setembro, alterado
 
 ###### Artigo 26.º — Disposições específicas aplicáveis ao comércio
 
-1 - As condições específicas para a circulação de animais que acompanhem circos, número com animais, exposições itinerantes e outras manifestações similares, são as constantes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1739" title="Link para Regulamento da Comunidade Europeia">1739/2005</a>, da Comissão, de 21 de Outubro de 2005.
+1 - As condições específicas para a circulação de animais que acompanhem circos, número com animais, exposições itinerantes e outras manifestações similares, são as constantes do Regulamento (CE) n.º 1739/2005, da Comissão, de 21 de Outubro de 2005.
 
 2 - As condições específicas do comércio de animais, sémen, óvulos e embriões destinados a jardins zoológicos e afins são as constantes no Decreto-Lei n.º 59/2003, de 1 de Abril.
 
@@ -5655,7 +5647,9 @@ As disposições previstas na legislação relativa a problemas fiscalização s
 
 Além das exigências previstas na legislação relativa às condições de polícia sanitária que regem a circulação de equídeos e as importações de equídeos provenientes de países terceiros os equídeos devem, antes da colheita de óvulos ou embriões, ter sido mantidos em explorações indemnes de sinais clínicos de metrite contagiosa dos equídeos nos 60 dias precedentes. Não, devem ser utilizados para a reprodução natural nos 30 dias que precedem a colheita dos óvulos ou embriões.
 
-## Anexo XII — [a que se refere a alínea m) do n.º 2 do artigo 1.º] Medidas de luta contra a doença de Newcastle
+## Anexo XII — Medidas de luta contra a doença de Newcastle
+
+[a que se refere a alínea m) do n.º 2 do artigo 1.º]
 
 ### Capítulo I — Disposições gerais
 
@@ -6075,7 +6069,7 @@ A autorização emitida pela DGV para efeitos de transporte de ovos de uma explo
 
 1 - Para poderem sair da exploração suspeita, os ovos devem:
 
-a) Respeitar as exigências do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+a) Respeitar as exigências do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
 b) Ser directamente enviados da exploração suspeita para o estabelecimento designado e cada envio deve ser selado antes da partida pelo veterinário oficial da exploração suspeita e deve manter-se selado durante todo o transporte até ao estabelecimento designado.
 
@@ -6085,7 +6079,7 @@ b) Ser directamente enviados da exploração suspeita para o estabelecimento des
 
 a) Os ovos referidos na alínea b) do n.º 1 sejam mantidos isolados dos outros ovos desde a sua chegada até serem tratados;
 
-b) As cascas desses ovos sejam consideradas material de alto risco, em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, e sejam tratadas em conformidade com as exigências do capítulo II do mesmo regulamento;
+b) As cascas desses ovos sejam consideradas material de alto risco, em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, e sejam tratadas em conformidade com as exigências do capítulo II do mesmo regulamento;
 
 c) O material de embalagem, os veículos utilizados para o transporte dos ovos referidos na alínea b) do n.º 1 e todos os locais com que os ovos possam ter estado em contacto sejam limpos e desinfectados de forma a destruir qualquer vírus da doença de Newcastle;
 
@@ -6180,20 +6174,6 @@ O inconveniente destes testes é que não é possível examinar todos os locais 
 #### Secção B — Detecção de anticorpos em aves não vacinadas
 
 A maioria dos laboratórios ligados ao diagnóstico da doença de Newcastle estão familiarizados com o teste de inibição da hemaglutinação e a recomendação feita mais adiante aplica-se a este teste para a medição dos anticorpos do vírus. No entanto, o teste de imunoabsorção enzimática (Elisa) pode ser utilizado com êxito na detecção de anticorpos do vírus. Sugere-se que, caso se pretenda utilizar o teste Elisa ao nível de um laboratório regional, o teste seja controlado pelo laboratório nacional referido no anexo B ao presente regulamento, do qual faz parte integrante.
-
-Parte A
-
-Amostras
-
-Devem ser colhidas amostras de sangue de todas as aves se a dimensão do bando for inferior a 20, ou de 20 aves no caso de bandos maiores (tal dá origem a uma probabilidade superior a 99 % de detectar pelo menos um soro positivo se 25 % ou mais do bando for positivo, independentemente da dimensão do bando). Deve deixar-se o sangue coagular, utilizando-se o soro na realização do teste.
-
-Parte B
-
-Pesquisa de anticorpos
-
-As amostras individuais de soro devem ser submetidas a testes-padrão de inibição da hemaglutinação, como descritas no capítulo VI, a fim de determinar a sua capacidade para inibirem o antigénio hemaglutinante do vírus da doença de Newcastle.
-
-Existe alguma polémica sobre se devem ser utilizados quatro ou oito unidades de hemoglutinina nos testes de inibição da hemaglutinação. Aparentemente, ambas as doses são válidas e deveria caber aos laboratórios nacionais a escolha da dose a utilizar. Todavia, o antigénio utilizado afecta o nível em que um soro é considerado positivo; para quatro unidades de hemaglutinina, considera-se positivo o soro que apresenta um título igual ou superior a 2 4; para oito unidades de hemaglutinina, considera-se positivo o soro que apresenta um título igual ou superior a 2 3.
 
 ### Capítulo V — Teste de hemaglutinação (HA)
 

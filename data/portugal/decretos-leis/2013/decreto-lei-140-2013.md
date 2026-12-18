@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/140/2013/p/cons/20231004/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-222415503
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-222415503
-  retrieved_at: '2026-10-22T12:59:36Z'
+  retrieved_at: '2026-12-18T10:24:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 762ea7542fbb3b1117252185051c4ab51dd459b2dd91bfca2e799790e96efa2e
+  source_sha256: 4a0829cca9ffa37be9e3da7d088ece39f06cebdd97d78a0c5a6ecfe13f71a9ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:59:36Z'
+  generated_at: '2026-12-18T10:24:48Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-140-2013.versoes.json.
 reuse:
   status: permitted
@@ -181,14 +181,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:59:36Z'
+  checked_at: '2026-12-18T10:24:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 140/2013
-
-Decreto-Lei n.º 140/2013
 
 de 18 de outubro
 
@@ -566,7 +564,7 @@ Os pagamentos efetuados pela Agência, I.P., relativos aos fundos nacionais ou e
 
 2 -  (Revogado);
 
-3 - A aquisição de bens e serviços nos domínios dos sistemas de informação destinados à Agência pode realizar-se, durante o período de um ano a contar da data da entrada em vigor do presente decreto-lei, com recurso a procedimentos por negociação, sem prejuízo dos limiares previstos na Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços.
+3 - A aquisição de bens e serviços nos domínios dos sistemas de informação destinados à Agência pode realizar-se, durante o período de um ano a contar da data da entrada em vigor do presente decreto-lei, com recurso a procedimentos por negociação, sem prejuízo dos limiares previstos na Diretiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços.
 
 > Alterado pelo/a Artigo 85.º do/a [Decreto-Lei n.º 137/2014 - Diário da República n.º 176/2014, Série I de 2014-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2014-56747378), em vigor a partir de 2014-09-17
 

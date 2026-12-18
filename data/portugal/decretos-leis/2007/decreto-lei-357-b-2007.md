@@ -104,18 +104,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/357-b/2007/p/cons/20211210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-115749439
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-115749439
-  retrieved_at: '2026-10-22T12:20:30Z'
+  retrieved_at: '2026-12-18T10:16:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8f875febc6660877e4d1aa9d6ab4dc9654bf69387363c31efeb96c4eb4bf345a
+  source_sha256: ff3e46d84cc075f95904b0fc6d2c9942df7e8681e342433909888ebde6e369d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:20:30Z'
+  generated_at: '2026-12-18T10:16:22Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-357-b-2007.versoes.json.
 reuse:
   status: permitted
@@ -184,7 +184,19 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31993L0022
+  label: null
+  source: null
+- type: transposes
+  target: celex:32000L0012
+  label: null
+  source: null
+- type: transposes
   target: celex:32002L0092
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0039
   label: null
   source: null
 - type: transposes
@@ -204,18 +216,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:20:30Z'
+  checked_at: '2026-12-18T10:16:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 357-B/2007
 
-Decreto-Lei n.º 357-B/2007
-
 de 31 de Outubro
 
-O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, que altera as Directivas n.os <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, do Conselho, de 20 de Dezembro, e <a href="eurlex.asp?ano=1993&id=393L0006" title="Link para Directiva da Comunidade Europeia">93/6/CEE</a>, do Conselho, de 15 de Março, e a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março, e que revoga a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio, estabelecendo o regime jurídico aplicável às sociedades que têm por objecto exclusivo a prestação do serviço de consultoria para investimento em instrumentos financeiros e a recepção e transmissão de ordens por conta de outrem relativas àqueles.
+O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, que altera as Directivas n.os 85/611/CEE, do Conselho, de 20 de Dezembro, e 93/6/CEE, do Conselho, de 15 de Março, e a Directiva n.º 2000/12/CE, do Parlamento Europeu e do Conselho, de 20 de Março, e que revoga a Directiva n.º 93/22/CEE, do Conselho, de 10 de Maio, estabelecendo o regime jurídico aplicável às sociedades que têm por objecto exclusivo a prestação do serviço de consultoria para investimento em instrumentos financeiros e a recepção e transmissão de ordens por conta de outrem relativas àqueles.
 
 O regime agora consagrado não prejudica a manutenção de uma figura inteiramente regulada pelo direito interno - os consultores para investimento dedicados à consultoria para investimento em valores mobiliários.
 
@@ -234,6 +244,8 @@ Destaca-se, ainda, que, a fim de se garantir que a actividade de consultoria par
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 ###### Artigo 1.º — Objecto
 

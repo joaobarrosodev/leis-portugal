@@ -87,7 +87,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/133/2009/p/cons/20250911/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518975
-  retrieved_at: '2026-10-22T11:48:26Z'
+  retrieved_at: '2026-12-18T10:20:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -98,7 +98,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:26Z'
+  generated_at: '2026-12-18T10:20:31Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-133-2009.versoes.json.
 reuse:
   status: permitted
@@ -167,6 +167,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2008/48/oj
 - type: transposes
+  target: celex:31998L0007
+  label: null
+  source: null
+- type: transposes
   target: celex:32005L0029
   label: null
   source: null
@@ -187,7 +191,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:26Z'
+  checked_at: '2026-12-18T10:20:31Z'
   warnings: []
   errors: []
 ---
@@ -202,7 +206,7 @@ O balanço da aplicação deste acervo legislativo demonstra que o mesmo se reve
 
 Porém, verificou-se, entretanto, uma evolução profunda - social, política e económica - no espaço europeu. O mercado, ao longo de duas décadas, transformou-se radicalmente: consumidores mais informados e exigentes, novos actores e agentes intermediários, novos métodos na oferta e novas ferramentas - designadamente a Internet. Assim, surgiu a necessidade de uma nova legislação comunitária, que reflectisse, ao nível jurídico, a evolução verificada neste mercado.
 
-Deste modo, o Parlamento Europeu e o Conselho aprovaram a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0048" title="Link para Directiva da Comunidade Europeia">2008/48/CE</a>, de 23 de Abril, relativa a contratos de crédito aos consumidores, que exprime a urgência na realização de um mercado comunitário de produtos e serviços financeiros, quer prevendo a uniformização da forma de cálculo e dos elementos incluídos na TAEG, quer reforçando os direitos dos consumidores, nomeadamente o direito à informação pré-contratual. É esta directiva, que revoga os textos comunitários vigentes sobre esta matéria, que o presente decreto-lei vem transpor para o direito interno.
+Deste modo, o Parlamento Europeu e o Conselho aprovaram a Directiva n.º 2008/48/CE, de 23 de Abril, relativa a contratos de crédito aos consumidores, que exprime a urgência na realização de um mercado comunitário de produtos e serviços financeiros, quer prevendo a uniformização da forma de cálculo e dos elementos incluídos na TAEG, quer reforçando os direitos dos consumidores, nomeadamente o direito à informação pré-contratual. É esta directiva, que revoga os textos comunitários vigentes sobre esta matéria, que o presente decreto-lei vem transpor para o direito interno.
 
 Nesta transposição, destacam-se, de entre as várias medidas adoptadas, a obrigatoriedade, por parte do credor, de avaliar a solvabilidade do consumidor em momento prévio à celebração de contrato, o incentivo à realização de transacções transfronteiriças, assim como a maior eficácia do direito de revogação do contrato de crédito.
 
@@ -223,6 +227,8 @@ Foram ouvidos, a título facultativo, a Associação Portuguesa para a Defesa do
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição o Governo decreta o seguinte:
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 55/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/55-2009-493054)
 
 ### Capítulo I — Objecto, âmbito de aplicação e definições
 
@@ -912,9 +918,9 @@ c) (Revogada).
 
 1 - Sem prejuízo do disposto no artigo seguinte, são revogados:
 
-a) O Decreto-Lei n.º 359/91, de 21 de Setembro, que transpõe para a ordem jurídica interna as Directivas do Conselho e das Comunidades Europeias n.os <a href="eurlex.asp?ano=1987&id=387L0102" title="Link para Directiva da Comunidade Europeia">87/102/CEE</a>, de 22 de Dezembro de 1986 e <a href="eurlex.asp?ano=1990&id=390L0088" title="Link para Directiva da Comunidade Europeia">90/88/CEE</a>, de 22 de Fevereiro;
+a) O Decreto-Lei n.º 359/91, de 21 de Setembro, que transpõe para a ordem jurídica interna as Directivas do Conselho e das Comunidades Europeias n.os 87/102/CEE, de 22 de Dezembro de 1986 e 90/88/CEE, de 22 de Fevereiro;
 
-b) O Decreto-Lei n.º 101/2000, de 2 de Junho, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0007" title="Link para Directiva da Comunidade Europeia">98/7/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro;
+b) O Decreto-Lei n.º 101/2000, de 2 de Junho, que transpõe para a ordem jurídica interna a Directiva n.º 98/7/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro;
 
 c) O Decreto-Lei n.º 82/2006, de 3 de Maio, que altera os artigos 5.º e 17.º do Decreto-Lei n.º 359/91, de 21 de Setembro.
 

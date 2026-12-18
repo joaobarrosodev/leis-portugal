@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/20/2013/p/cons/20161118/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-70865589
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-70865589
-  retrieved_at: '2026-10-22T12:03:42Z'
+  retrieved_at: '2026-12-18T10:33:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0460671e0dfd0d6103e60e20d65fcb23f6b89b5edefc9e8ff3e2c509fe06b39a
+  source_sha256: 3d635b70d2db48bb92245070b2c50c70c560fd8343a30d2def5c29746af4ee6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:03:42Z'
+  generated_at: '2026-12-18T10:33:53Z'
   notes: 5 versão(ões); histórico completo em portaria-20-2013.versoes.json.
 reuse:
   status: permitted
@@ -143,14 +143,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:03:42Z'
+  checked_at: '2026-12-18T10:33:53Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 20/2013
-
-Portaria n.º 20/2013
 
 de 22 de janeiro
 
@@ -158,7 +156,7 @@ O estabelecimento de totais admissíveis de captura para determinadas unidades p
 
 Verifica-se, há alguns anos, que as quotas de pesca de que Portugal dispõe para várias dessas unidades populacionais não permitem acomodar as necessidades de captura das embarcações nacionais, determinando encerramentos da pesca ao longo do ano.
 
-Portugal tem, sempre que possível, recorrido a trocas de quotas com outros Estados-Membros para obter possibilidades de pesca adicionais, nos termos do procedimento previsto no artigo 20.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2371" title="Link para Regulamento da Comunidade Europeia">2371/2002</a>, do Conselho, de 20 de dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas.
+Portugal tem, sempre que possível, recorrido a trocas de quotas com outros Estados-Membros para obter possibilidades de pesca adicionais, nos termos do procedimento previsto no artigo 20.º do Regulamento (CE) n.º 2371/2002, do Conselho, de 20 de dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas.
 
 No entanto, tornando-se muitas vezes difícil reforçar as possibilidades de pesca, importa adotar medidas que, melhorando a gestão da pesca, evitem o fecho da mesma por esgotamento de quotas e, dentro do possível, as consequentes rejeições, em particular, nas pescarias mistas.
 

@@ -94,7 +94,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/73/2011/p/cons/20201210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34573075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34573075
-  retrieved_at: '2026-10-22T11:53:35Z'
+  retrieved_at: '2026-12-18T10:22:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -105,7 +105,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:35Z'
+  generated_at: '2026-12-18T10:22:30Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-73-2011.versoes.json.
 reuse:
   status: permitted
@@ -157,6 +157,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1991/689/oj
 - type: cites
+  target: celex:31996L0061
+  label: null
+  source: null
+- type: cites
   target: celex:31999L0045
   label: null
   source: http://data.europa.eu/eli/dir/1999/45/oj
@@ -200,6 +204,10 @@ relationships:
   target: pt:dre:540016:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/178/2006/09/05/p/dre
+- type: transposes
+  target: celex:32008L0098
+  label: null
+  source: null
 article_structure:
   article_count: 121
   section_count: 24
@@ -209,14 +217,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:35Z'
+  checked_at: '2026-12-18T10:22:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 73/2011
 
-O presente decreto-lei altera o regime geral da gestão de resíduos e transpõe a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0098" title="Link para Directiva da Comunidade Europeia">2008/98/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos.
+O presente decreto-lei altera o regime geral da gestão de resíduos e transpõe a Directiva n.º 2008/98/CE, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos.
 
 As alterações introduzidas pelo presente decreto-lei ao regime geral da gestão de resíduos prosseguem os objectivos do XVIII Governo Constitucional em matéria de resíduos. O Governo considera prioritário reforçar a prevenção da produção de resíduos e fomentar a sua reutilização e reciclagem com vista a prolongar o seu uso na economia antes de os devolver em condições adequadas ao meio natural. Além disso, considera importante promover o pleno aproveitamento do novo mercado organizado de resíduos como forma de consolidar a valorização dos resíduos, com vantagens para os agentes económicos, bem como estimular o aproveitamento de resíduos específicos com elevado potencial de valorização.
 
@@ -244,7 +252,7 @@ Em nono lugar, é introduzido o mecanismo da responsabilidade alargada do produt
 
 Em décimo lugar, alarga-se, em matéria de registo, o sistema integrado de registo electrónico de resíduos, integrado no Sistema Integrado de Registo da Agência Portuguesa do Ambiente (SIRAPA), passando a servir de suporte à informação relativa a produtos colocados no mercado no âmbito dos fluxos específicos de resíduos.
 
-Finalmente, ao nível dos resíduos perigosos, tornam-se mais claras as disposições em matéria de tratamento de resíduos constantes da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0689" title="Link para Directiva da Comunidade Europeia">91/689/CEE</a>, do Conselho, de 12 de Dezembro, designadamente quanto a operações de mistura. No que concerne, em particular, à gestão de óleos usados, actualizam-se os objectivos nacionais para a gestão dos mesmos, com destaque para a prioridade atribuída à regeneração.
+Finalmente, ao nível dos resíduos perigosos, tornam-se mais claras as disposições em matéria de tratamento de resíduos constantes da Directiva n.º 91/689/CEE, do Conselho, de 12 de Dezembro, designadamente quanto a operações de mistura. No que concerne, em particular, à gestão de óleos usados, actualizam-se os objectivos nacionais para a gestão dos mesmos, com destaque para a prioridade atribuída à regeneração.
 
 Foi promovida a audição da Comissão de Acompanhamento da Gestão de Resíduos.
 
@@ -254,7 +262,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei procede à terceira alteração ao Decreto-Lei n.º 178/2006, de 5 de Setembro, e transpõe a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0098" title="Link para Directiva da Comunidade Europeia">2008/98/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos.
+1 - O presente decreto-lei procede à terceira alteração ao Decreto-Lei n.º 178/2006, de 5 de Setembro, e transpõe a Directiva n.º 2008/98/CE, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos.
 
 2 - O presente decreto-lei procede, ainda, à alteração dos seguintes diplomas:
 
@@ -284,7 +292,7 @@ Os artigos 1.º, 2.º, 3.º, 4.º, 5.º, 6.º, 7.º, 9.º, 13.º, 14.º, 15.º, 
 
 [...]
 
-O presente decreto-lei estabelece o regime geral aplicável à prevenção, produção e gestão de resíduos, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0098" title="Link para Directiva da Comunidade Europeia">2008/98/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Novembro.
+O presente decreto-lei estabelece o regime geral aplicável à prevenção, produção e gestão de resíduos, transpondo para a ordem jurídica interna a Directiva n.º 2008/98/CE, do Parlamento Europeu e do Conselho, de 19 de Novembro.
 
 Artigo 2.º
 
@@ -314,9 +322,9 @@ a) As águas residuais;
 
 b) Resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais, bem como da exploração de pedreiras, abrangidos pelo Decreto-Lei n.º 10/2010, de 4 de Fevereiro;
 
-c) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, com excepção dos destinados à incineração, à deposição em aterros ou à utilização numa unidade de biogás ou de compostagem;
+c) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro, com excepção dos destinados à incineração, à deposição em aterros ou à utilização numa unidade de biogás ou de compostagem;
 
-d) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro.
+d) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro.
 
 Artigo 3.º
 
@@ -416,9 +424,9 @@ Princípio da auto-suficiência e da proximidade
 
 1 - As operações de tratamento devem decorrer em instalações adequadas com recurso às tecnologias e métodos apropriados para assegurar um nível elevado de protecção do ambiente e da saúde pública, preferencialmente em território nacional e obedecendo a critérios de proximidade.
 
-2 - A Autoridade Nacional de Resíduos (ANR) pode interditar as transferências de resíduos de e para o território nacional, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, executado na ordem jurídica interna pelo Decreto-Lei n.º 45/2008, de 11 de Março.
+2 - A Autoridade Nacional de Resíduos (ANR) pode interditar as transferências de resíduos de e para o território nacional, nos termos do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, executado na ordem jurídica interna pelo Decreto-Lei n.º 45/2008, de 11 de Março.
 
-3 - A ANR pode ainda para proteger a rede de instalações nacional, e em derrogação do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, limitar as entradas de resíduos destinados a incineradoras que sejam classificadas como operações de valorização caso se verifique que tais entradas implicam a eliminação dos resíduos nacionais ou o tratamento desses resíduos de modo incompatível com os respectivos planos de gestão de resíduos.
+3 - A ANR pode ainda para proteger a rede de instalações nacional, e em derrogação do disposto no Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, limitar as entradas de resíduos destinados a incineradoras que sejam classificadas como operações de valorização caso se verifique que tais entradas implicam a eliminação dos resíduos nacionais ou o tratamento desses resíduos de modo incompatível com os respectivos planos de gestão de resíduos.
 
 Artigo 5.º
 
@@ -1732,7 +1740,7 @@ O artigo 3.º do Decreto-Lei n.º 190/2004, de 17 de Agosto, passa a ter a segui
 
 6 - ...
 
-7 - Podem ainda ser colocadas no mercado as matérias fertilizantes que, não constando do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R2003" title="Link para Regulamento da Comunidade Europeia">2003/2003</a>, do Parlamento Europeu e do Conselho, de 13 de Outubro, obedeçam às especificações relativas a características e tolerâncias constantes da norma portuguesa NP 1048 ou do Decreto-Lei n.º 178/2006, de 5 de Setembro, no que se refere à utilização de composto como correctivo orgânico.
+7 - Podem ainda ser colocadas no mercado as matérias fertilizantes que, não constando do anexo i do Regulamento (CE) n.º 2003/2003, do Parlamento Europeu e do Conselho, de 13 de Outubro, obedeçam às especificações relativas a características e tolerâncias constantes da norma portuguesa NP 1048 ou do Decreto-Lei n.º 178/2006, de 5 de Setembro, no que se refere à utilização de composto como correctivo orgânico.
 
 8 - ...
 
@@ -2112,15 +2120,15 @@ H 15 - Resíduos susceptíveis de, após a sua eliminação, darem origem, por q
 
 Notas
 
-1 - A atribuição das características de perigosidade, «tóxico» (e «muito tóxico»), «nocivo», «corrosivo», «irritante», «cancerígeno», «tóxico para a reprodução», «mutagénico» e «ecotóxico», é feita com base nos critérios estabelecidos no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem das substâncias e misturas, que altera e revoga as Directivas n.os <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a> e <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, e altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>.
+1 - A atribuição das características de perigosidade, «tóxico» (e «muito tóxico»), «nocivo», «corrosivo», «irritante», «cancerígeno», «tóxico para a reprodução», «mutagénico» e «ecotóxico», é feita com base nos critérios estabelecidos no anexo i do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem das substâncias e misturas, que altera e revoga as Directivas n.os 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006.
 
-2 - Se relevante, são aplicáveis os valores limite enumerados no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro (1), adaptado ao progresso técnico e científico pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0790" title="Link para Regulamento da Comunidade Europeia">790/2009</a>, da Comissão, de 10 de Agosto.
+2 - Se relevante, são aplicáveis os valores limite enumerados no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro (1), adaptado ao progresso técnico e científico pelo Regulamento (CE) n.º 790/2009, da Comissão, de 10 de Agosto.
 
 3 - A reclassificação de resíduos perigosos em resíduos não perigosos não pode ser obtida por diluição ou mistura de resíduos de que resulte uma redução da concentração inicial em substâncias perigosas para valores inferiores aos limiares que definem o carácter perigoso de um resíduo.
 
 Métodos de ensaio
 
-Os métodos a utilizar são os descritos nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2008&id=308R0440" title="Link para Regulamento da Comunidade Europeia">440/2008</a>, da Comissão, de 30 de Maio, e 761/2009, da Comissão, de 23 de Julho.
+Os métodos a utilizar são os descritos nos Regulamentos (CE) n.os 440/2008, da Comissão, de 30 de Maio, e 761/2009, da Comissão, de 23 de Julho.
 
 (1) Na medida em que estejam disponíveis os métodos de ensaio.
 
@@ -2158,9 +2166,9 @@ Medidas com incidência na fase de concepção, produção e distribuição
 
 2 - Prestação de informações sobre técnicas de prevenção de resíduos tendo em vista facilitar a aplicação das melhores técnicas disponíveis por parte da indústria.
 
-3 - Organização de acções de formação destinadas às autoridades competentes sobre a inserção dos requisitos de prevenção de resíduos nas licenças concedidas ao abrigo do presente decreto-lei e da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>.
+3 - Organização de acções de formação destinadas às autoridades competentes sobre a inserção dos requisitos de prevenção de resíduos nas licenças concedidas ao abrigo do presente decreto-lei e da Directiva n.º 96/61/CE.
 
-4 - Inclusão de medidas de prevenção da produção de resíduos em instalações não abrangidas pela Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>. Se adequado, essas medidas podem incluir avaliações ou planos de prevenção de resíduos.
+4 - Inclusão de medidas de prevenção da produção de resíduos em instalações não abrangidas pela Directiva n.º 96/61/CE. Se adequado, essas medidas podem incluir avaliações ou planos de prevenção de resíduos.
 
 5 - Realização de campanhas de sensibilização ou prestação de apoio às empresas a nível financeiro, decisório ou outro. Estas medidas podem ser especialmente eficazes caso visem pequenas e médias empresas, estejam adaptadas às mesmas e funcionem através de redes comerciais estabelecidas.
 
@@ -2232,7 +2240,7 @@ Republicação do Decreto-Lei n.º 178/2006, de 5 de Setembro
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime geral aplicável à prevenção, produção e gestão de resíduos, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0098" title="Link para Directiva da Comunidade Europeia">2008/98/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Novembro.
+O presente decreto-lei estabelece o regime geral aplicável à prevenção, produção e gestão de resíduos, transpondo para a ordem jurídica interna a Directiva n.º 2008/98/CE, do Parlamento Europeu e do Conselho, de 19 de Novembro.
 
 > Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -2262,9 +2270,9 @@ a) As águas residuais;
 
 b) Resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais, bem como da exploração de pedreiras, abrangidos pelo Decreto-Lei n.º 10/2010, de 4 de Fevereiro;
 
-c) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, com excepção dos destinados à incineração, à deposição em aterros ou à utilização numa unidade de biogás ou de compostagem;
+c) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro, com excepção dos destinados à incineração, à deposição em aterros ou à utilização numa unidade de biogás ou de compostagem;
 
-d) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro.
+d) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro.
 
 > Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -2366,9 +2374,9 @@ qq) «Valorização» qualquer operação, nomeadamente as constantes no anexo i
 
 1 - As operações de tratamento devem decorrer em instalações adequadas com recurso às tecnologias e métodos apropriados para assegurar um nível elevado de protecção do ambiente e da saúde pública, preferencialmente em território nacional e obedecendo a critérios de proximidade.
 
-2 - A Autoridade Nacional de Resíduos (ANR) pode interditar as transferências de resíduos de e para o território nacional, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, executado na ordem jurídica interna pelo Decreto-Lei n.º 45/2008, de 11 de Março.
+2 - A Autoridade Nacional de Resíduos (ANR) pode interditar as transferências de resíduos de e para o território nacional, nos termos do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, executado na ordem jurídica interna pelo Decreto-Lei n.º 45/2008, de 11 de Março.
 
-3 - A ANR pode ainda para proteger a rede de instalações nacional e, em derrogação do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, limitar as entradas de resíduos destinados a incineradoras, que sejam classificadas como operações de valorização, caso se verifique que tais entradas implicam a eliminação dos resíduos nacionais ou o tratamento desses resíduos de modo incompatível com os respectivos planos de gestão de resíduos.
+3 - A ANR pode ainda para proteger a rede de instalações nacional e, em derrogação do disposto no Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, limitar as entradas de resíduos destinados a incineradoras, que sejam classificadas como operações de valorização, caso se verifique que tais entradas implicam a eliminação dos resíduos nacionais ou o tratamento desses resíduos de modo incompatível com os respectivos planos de gestão de resíduos.
 
 > Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -4136,15 +4144,15 @@ H 15 - Resíduos susceptíveis de, após a sua eliminação, darem origem, por q
 
 Notas
 
-1 - A atribuição das características de perigosidade, «tóxico» (e «muito tóxico»), «nocivo», «corrosivo», «irritante», «cancerígeno», «tóxico para a reprodução», «mutagénico» e «ecotóxico», é feita com base nos critérios estabelecidos no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem das substâncias e misturas, que altera e revoga as Directivas n.os <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a> e <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, e altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>.
+1 - A atribuição das características de perigosidade, «tóxico» (e «muito tóxico»), «nocivo», «corrosivo», «irritante», «cancerígeno», «tóxico para a reprodução», «mutagénico» e «ecotóxico», é feita com base nos critérios estabelecidos no anexo i do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem das substâncias e misturas, que altera e revoga as Directivas n.os 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006.
 
-2 - Se relevante, são aplicáveis os valores limite enumerados no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro (1), adaptado ao progresso técnico e científico pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0790" title="Link para Regulamento da Comunidade Europeia">790/2009</a>, da Comissão, de 10 de Agosto.
+2 - Se relevante, são aplicáveis os valores limite enumerados no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro (1), adaptado ao progresso técnico e científico pelo Regulamento (CE) n.º 790/2009, da Comissão, de 10 de Agosto.
 
 3 - A reclassificação de resíduos perigosos em resíduos não perigosos não pode ser obtida por diluição ou mistura de resíduos de que resulte uma redução da concentração inicial em substâncias perigosas para valores inferiores aos limiares que definem o carácter perigoso de um resíduo.
 
 Métodos de ensaio
 
-Os métodos a utilizar são os descritos nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2008&id=308R0440" title="Link para Regulamento da Comunidade Europeia">440/2008</a>, da Comissão, de 30 de Maio, e 761/2009, da Comissão, de 23 de Julho.
+Os métodos a utilizar são os descritos nos Regulamentos (CE) n.os 440/2008, da Comissão, de 30 de Maio, e 761/2009, da Comissão, de 23 de Julho.
 
 (1) Na medida em que estejam disponíveis os métodos de ensaio.
 
@@ -4182,9 +4190,9 @@ Medidas com incidência na fase de concepção, produção e distribuição
 
 2 - Prestação de informações sobre técnicas de prevenção de resíduos tendo em vista facilitar a aplicação das melhores técnicas disponíveis por parte da indústria.
 
-3 - Organização de acções de formação destinadas às autoridades competentes sobre a inserção dos requisitos de prevenção de resíduos nas licenças concedidas ao abrigo do presente decreto-lei e da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>.
+3 - Organização de acções de formação destinadas às autoridades competentes sobre a inserção dos requisitos de prevenção de resíduos nas licenças concedidas ao abrigo do presente decreto-lei e da Directiva n.º 96/61/CE.
 
-4 - Inclusão de medidas de prevenção da produção de resíduos em instalações não abrangidas pela Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>. Se adequado, essas medidas podem incluir avaliações ou planos de prevenção de resíduos.
+4 - Inclusão de medidas de prevenção da produção de resíduos em instalações não abrangidas pela Directiva n.º 96/61/CE. Se adequado, essas medidas podem incluir avaliações ou planos de prevenção de resíduos.
 
 5 - Realização de campanhas de sensibilização ou prestação de apoio às empresas a nível financeiro, decisório ou outro. Estas medidas podem ser especialmente eficazes caso visem pequenas e médias empresas, estejam adaptadas às mesmas e funcionem através de redes comerciais estabelecidas.
 

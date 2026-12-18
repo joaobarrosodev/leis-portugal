@@ -74,7 +74,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/115/2005/p/cons/20051104/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34448875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34448875
-  retrieved_at: '2026-10-22T11:42:29Z'
+  retrieved_at: '2026-12-18T10:13:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -85,7 +85,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:29Z'
+  generated_at: '2026-12-18T10:13:28Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-115-2005.versoes.json.
 reuse:
   status: permitted
@@ -129,7 +129,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:29Z'
+  checked_at: '2026-12-18T10:13:28Z'
   warnings: []
   errors: []
 ---
@@ -176,7 +176,7 @@ f) Não serem pensionistas de qualquer regime de protecção social nacional ou 
 
 ###### Artigo 3.º — Caracterização das unidades de dimensão europeia
 
-1 - As UDE, referidas no artigo anterior, são unidades que permitem, nos termos da Decisão da Comissão n.º <a href="eurlex.asp?ano=1985&id=385D0377" title="Link para Decisão da Comunidade Europeia">85/377/CEE</a>, de 7 de Junho, determinar, em cada ano, o valor monetário da produção agrícola bruta, deduzida de certos custos específicos a ela inerentes, correspondendo 1 UDE a (euro) 1200.
+1 - As UDE, referidas no artigo anterior, são unidades que permitem, nos termos da Decisão da Comissão n.º 85/377/CEE, de 7 de Junho, determinar, em cada ano, o valor monetário da produção agrícola bruta, deduzida de certos custos específicos a ela inerentes, correspondendo 1 UDE a (euro) 1200.
 
 2 - Para cálculo das UDE são utilizadas as margens brutas padrão de referência divulgadas pelo Gabinete de Planeamento e Política Agro-Alimentar.
 

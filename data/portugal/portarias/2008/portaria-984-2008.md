@@ -122,18 +122,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/984/2008/p/cons/20190517/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-108293877
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-108293877
-  retrieved_at: '2026-10-22T12:15:05Z'
+  retrieved_at: '2026-12-18T10:32:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2a170a96bf854cbfb58b6d6563251bd4c56f7f9437df56944887e465cf6572e1
+  source_sha256: 9b902a39e600660de7b0acb754c4da6820547af38f5f7c063b93ff158be14931
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:05Z'
+  generated_at: '2026-12-18T10:32:26Z'
   notes: 10 versão(ões); histórico completo em portaria-984-2008.versoes.json.
 reuse:
   status: permitted
@@ -226,14 +226,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:05Z'
+  checked_at: '2026-12-18T10:32:26Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 984/2008
-
-Portaria n.º 984/2008
 
 de 2 de Setembro
 
@@ -253,7 +251,7 @@ Assim, tendo em conta a necessidade de simplificação e consolidação das taxa
 
 Assim:
 
-Nos termos do artigo 8.º do Decreto-Lei n.º 213/90, de 28 de Junho, do artigo 43.º do Decreto-Lei n.º 94/98, de 15 de Abril, na redacção que lhe foi dada pelo Decreto-Lei n.º 22/2001, de 30 de Janeiro, do artigo 20.º do Decreto-Lei n.º 237/2000, de 26 de Setembro, do artigo 23.º do Decreto-Lei n.º 216/2001, de 3 de Agosto, do artigo 18.º do Decreto-Lei n.º 154/2004, de 30 de Junho, do artigo 37.º do Decreto-Lei n.º 144/2005, de 26 de Agosto, do artigo 24.º do Decreto-Lei n.º 173/2005, de 21 de Outubro, do artigo 35.º do Decreto-Lei n.º 194/2006, de 27 de Setembro, do artigo 37.º do Decreto-Lei n.º 329/2007, de 8 de Outubro, do artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0033" title="Link para Regulamento da Comunidade Europeia">33/2008</a>, da Comissão, de 17 de Janeiro, e com fundamento no n.º 5.º da Portaria n.º 117-A/2008, de 8 de Fevereiro, e nos n.os 5.º e 9.º da Portaria n.º 361-A/2008, de 12 de Maio:
+Nos termos do artigo 8.º do Decreto-Lei n.º 213/90, de 28 de Junho, do artigo 43.º do Decreto-Lei n.º 94/98, de 15 de Abril, na redacção que lhe foi dada pelo Decreto-Lei n.º 22/2001, de 30 de Janeiro, do artigo 20.º do Decreto-Lei n.º 237/2000, de 26 de Setembro, do artigo 23.º do Decreto-Lei n.º 216/2001, de 3 de Agosto, do artigo 18.º do Decreto-Lei n.º 154/2004, de 30 de Junho, do artigo 37.º do Decreto-Lei n.º 144/2005, de 26 de Agosto, do artigo 24.º do Decreto-Lei n.º 173/2005, de 21 de Outubro, do artigo 35.º do Decreto-Lei n.º 194/2006, de 27 de Setembro, do artigo 37.º do Decreto-Lei n.º 329/2007, de 8 de Outubro, do artigo 23.º do Regulamento (CE) n.º 33/2008, da Comissão, de 17 de Janeiro, e com fundamento no n.º 5.º da Portaria n.º 117-A/2008, de 8 de Fevereiro, e nos n.os 5.º e 9.º da Portaria n.º 361-A/2008, de 12 de Maio:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 

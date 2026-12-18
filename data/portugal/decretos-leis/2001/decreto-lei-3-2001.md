@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/3/2001/p/cons/20020411/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-168292622
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-168292622
-  retrieved_at: '2026-10-22T12:44:11Z'
+  retrieved_at: '2026-12-18T10:09:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6d5fe996141fd39d1e2a820b618d077ac74c1f4a9fe38a8a33620d87ae167b73
+  source_sha256: 307b7f5e241ad90a137059c157dcfc5cba8c8975f0b3b0cf96fc7719acde257b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:44:11Z'
+  generated_at: '2026-12-18T10:09:55Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-3-2001.versoes.json.
 reuse:
   status: permitted
@@ -144,6 +144,14 @@ relationships:
   target: celex:31998R0012
   label: null
   source: http://data.europa.eu/eli/reg/1998/12/oj
+- type: transposes
+  target: celex:31996L0026
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0076
+  label: null
+  source: null
 article_structure:
   article_count: 42
   section_count: 7
@@ -153,16 +161,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:44:11Z'
+  checked_at: '2026-12-18T10:09:55Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 3/2001
-
-Decreto-Lei n.º 3/2001
-
-de 10 de Janeiro
 
 O quadro legal dos transportes rodoviários em veículos pesados de passageiros encontra-se disperso por vários diplomas, consoante o âmbito territorial da actividade e o regime de acesso ao mercado nos vários tipos de serviços.
 
@@ -170,11 +174,11 @@ A aplicação ao longo dos anos destes normativos demonstrou a necessidade de un
 
 Assim, são estabelecidas regras comuns de acesso à actividade, tanto para os transportes nacionais de passageiros como para os internacionais, tendo em vista garantir níveis qualitativos mais elevados na prestação de serviços e no campo do acesso ao mercado, são introduzidas algumas medidas inovadoras, por forma a possibilitar o exercício efectivo da actividade.
 
-O regime consagrado no presente diploma procede à transposição da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0026" title="Link para Directiva da Comunidade Europeia">96/26/CE</a>, do Conselho, de 29 de Abril de 1996, com as alterações introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0076" title="Link para Directiva da Comunidade Europeia">98/76/CE</a>, do Conselho, de 1 de Outubro de 1998, no que se refere ao acesso à actividade de transportador rodoviário de passageiros.
+O regime consagrado no presente diploma procede à transposição da Directiva n.º 96/26/CE, do Conselho, de 29 de Abril de 1996, com as alterações introduzidas pela Directiva n.º 98/76/CE, do Conselho, de 1 de Outubro de 1998, no que se refere ao acesso à actividade de transportador rodoviário de passageiros.
 
 O diploma absorve as condições de verificação de aptidão profissional dos responsáveis das empresas que exercem ou pretendem exercer a actividade e as condições de avaliação da capacidade financeira, cujos detalhes estavam definidos por portarias. As matérias cujo conhecimento é obrigatório avaliar em exame de capacidade profissional e a organização dos exames constituem anexos ao presente diploma.
 
-É criado um regime sancionatório compatível com a estrutura do diploma e consentâneo com a realidade actual, tendo sido tipificados os ilícitos por violação das regras de mercado vertidas no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0684" title="Link para Regulamento da Comunidade Europeia">684/92</a>, do Conselho, de 16 de Março de 1992, relativo aos transportes internacionais de passageiros em autocarro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0011" title="Link para Regulamento da Comunidade Europeia">11/98</a>, do Conselho, de 11 de Dezembro de 1997, bem como no Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0012" title="Link para Regulamento da Comunidade Europeia">12/98</a>, do Conselho, da mesma data, que fixa as condições em que os transportadores não residentes podem efectuar serviços de transporte rodoviário de passageiros num Estado membro, e estabelecidas as coimas respectivas.
+É criado um regime sancionatório compatível com a estrutura do diploma e consentâneo com a realidade actual, tendo sido tipificados os ilícitos por violação das regras de mercado vertidas no Regulamento (CEE) n.º 684/92, do Conselho, de 16 de Março de 1992, relativo aos transportes internacionais de passageiros em autocarro, com as alterações introduzidas pelo Regulamento (CE) n.º 11/98, do Conselho, de 11 de Dezembro de 1997, bem como no Regulamento (CE) n.º 12/98, do Conselho, da mesma data, que fixa as condições em que os transportadores não residentes podem efectuar serviços de transporte rodoviário de passageiros num Estado membro, e estabelecidas as coimas respectivas.
 
 Foram ouvidas a Associação Nacional de Transportes Rodoviários de Pesados de Passageiros e a Associação Portuguesa das Agências de Viagens e Turismo, representativas do sector.
 
@@ -410,19 +414,19 @@ A realização de transportes públicos nacionais ou internacionais de passageir
 
 ###### Artigo 25.º — Infracções aos serviços regulares especializados
 
-1 - A realização de serviços regulares especializados sem o contrato a que se refere o artigo 13.º do presente diploma e o artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0012" title="Link para Regulamento da Comunidade Europeia">12/98</a>, de 11 de Dezembro de 1997, é punível com coima de 750 a 3750 euros.
+1 - A realização de serviços regulares especializados sem o contrato a que se refere o artigo 13.º do presente diploma e o artigo 6.º do Regulamento (CE) n.º 12/98, de 11 de Dezembro de 1997, é punível com coima de 750 a 3750 euros.
 
-2 - A falta de menção de qualquer dos elementos obrigatórios do contrato, referidos no artigo 13.º e no n.º 2 do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0012" title="Link para Regulamento da Comunidade Europeia">12/98</a>, de 11 de Dezembro de 1997, designadamente a categoria de utentes, itinerário, frequência ou paragens, é punível com coima de 375 a 1875 euros.
+2 - A falta de menção de qualquer dos elementos obrigatórios do contrato, referidos no artigo 13.º e no n.º 2 do artigo 2.º do Regulamento (CE) n.º 12/98, de 11 de Dezembro de 1997, designadamente a categoria de utentes, itinerário, frequência ou paragens, é punível com coima de 375 a 1875 euros.
 
 ###### Artigo 26.º — Infracções aos serviços ocasionais
 
-1 - A realização de serviços ocasionais sem a folha de itinerário a que se refere o artigo 14.º do presente diploma ou o artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0012" title="Link para Regulamento da Comunidade Europeia">12/98</a>, de 11 de Dezembro de 1997, é punível com coima de 500 a 2500 euros.
+1 - A realização de serviços ocasionais sem a folha de itinerário a que se refere o artigo 14.º do presente diploma ou o artigo 6.º do Regulamento (CE) n.º 12/98, de 11 de Dezembro de 1997, é punível com coima de 500 a 2500 euros.
 
 2 - O preenchimento incorrecto das folhas de itinerário a que se refere o número anterior é punível com coima de 250 a 1250 euros.
 
 ###### Artigo 27.º — Infracções à regulamentação comunitária
 
-As infracções às normas sobre transportes internacionais previstas no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0684" title="Link para Regulamento da Comunidade Europeia">684/92</a>, de 16 de Março, com a redacção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0011" title="Link para Regulamento da Comunidade Europeia">11/98</a>, de 11 de Dezembro de 1997, são puníveis nos seguintes termos:
+As infracções às normas sobre transportes internacionais previstas no Regulamento (CEE) n.º 684/92, de 16 de Março, com a redacção dada pelo Regulamento (CE) n.º 11/98, de 11 de Dezembro de 1997, são puníveis nos seguintes termos:
 
 a) A realização de transportes internacionais particulares ou por conta própria sem certificado, com coima de 500 a 2500 euros;
 
@@ -556,7 +560,7 @@ O Primeiro-Ministro, em exercício, Jaime José Matos da Gama.
 
 Os conhecimentos a tomar em consideração para efeitos de reconhecimento da capacidade profissional devem incidir, pelo menos, nas matérias abaixo mencionadas. Os candidatos a transportador devem possuir o nível de conhecimentos e aptidões práticas necessário para dirigir uma empresa de transporte rodoviário de passageiros.
 
-O nível mínimo de conhecimentos, a seguir indicado, não pode ser inferior ao nível 3 da estrutura dos níveis de formação previsto no anexo à Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, isto é, uma formação adquirida com a escolaridade obrigatória complementada por formação profissional ou formação técnica complementar, ou por formação técnica escolar ou de outro tipo de nível secundário.
+O nível mínimo de conhecimentos, a seguir indicado, não pode ser inferior ao nível 3 da estrutura dos níveis de formação previsto no anexo à Decisão n.º 85/368/CEE, isto é, uma formação adquirida com a escolaridade obrigatória complementada por formação profissional ou formação técnica complementar, ou por formação técnica escolar ou de outro tipo de nível secundário.
 
 A - Elementos de direito civil
 
@@ -580,7 +584,7 @@ C - Elementos de direito social
 
 3 - Conhecer as regras aplicáveis aos contratos de trabalho relativos às diferentes categorias de trabalhadores das empresas de transporte rodoviário (forma dos contratos, obrigações das partes, condições e tempo de trabalho, férias pagas, remuneração, rescisão do contrato, etc.).
 
-4 - Conhecer as disposições do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1985&id=385R3820" title="Link para Regulamento da Comunidade Europeia">3820/85</a> e do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1985&id=385R3821" title="Link para Regulamento da Comunidade Europeia">3821/85</a>, bem como as respectivas medidas práticas de aplicação.
+4 - Conhecer as disposições do Regulamento (CEE) n.º 3820/85 e do Regulamento (CEE) n.º 3821/85, bem como as respectivas medidas práticas de aplicação.
 
 D - Elementos de direito fiscal
 

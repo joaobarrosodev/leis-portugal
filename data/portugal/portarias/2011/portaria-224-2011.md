@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/224/2011/p/cons/20190919/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2011-124846739
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2011-124846739
-  retrieved_at: '2026-10-22T12:29:08Z'
+  retrieved_at: '2026-12-18T10:33:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 681b1d45e202c646cd828cb82eb9566ae3261199e2f338d142cc30dca85334fc
+  source_sha256: 89eb351ec233d6e164024de3745f4133870396c814992073349798a1bf8b5e7c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:29:08Z'
+  generated_at: '2026-12-18T10:33:25Z'
   notes: 2 versão(ões); histórico completo em portaria-224-2011.versoes.json.
 reuse:
   status: permitted
@@ -127,14 +127,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:29:08Z'
+  checked_at: '2026-12-18T10:33:25Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 224/2011
-
-Portaria n.º 224/2011
 
 de 3 de Junho
 
@@ -144,7 +142,7 @@ Este Fundo, dotado de autonomia administrativa e financeira, responde solidariam
 
 O Decreto-Lei n.º 209/97, de 13 de Agosto, que o Decreto-Lei n.º 61/2011, de 6 de Maio, veio revogar, estabelecia que a caução prestada por uma determinada agência de viagens e turismo só podia ser accionada em situações de incumprimento da responsabilidade dessa agência e que, sem prejuízo da possibilidade de recurso à via judicial, a responsabilidade de cada agência de viagens e turismo pelo pagamento dos créditos dos consumidores resultantes do incumprimento das relações jurídicas constituídas à luz daquele decreto-lei, tinha como limite o montante das cauções prestadas pelas agências vendedora e organizadora da viagem.
 
-O Decreto-Lei n.º 61/2011, de 6 de Maio, ao criar um sistema de pagamentos baseado num princípio de solidariedade, em que os montantes disponíveis no Fundo respondem de forma anónima e autónoma pelo pagamento dos créditos dos consumidores, independentemente da agência de viagens com quem tenham contratado, veio reforçar as garantias destes, aumentando consideravelmente o montante financeiro disponível para o seu ressarcimento. Este mecanismo vem reforçar o disposto na Directiva Comunitária n.º <a href="eurlex.asp?ano=1990&id=390L0314" title="Link para Directiva da Comunidade Europeia">90/314/CEE</a>, de 13 de Junho, relativa às viagens, férias e circuitos organizados, que obriga o operador ou agência a possuir meios de garantia suficientes para assegurar, em caso de insolvência ou de falência, o reembolso dos fundos depositados e o repatriamento do consumidor.
+O Decreto-Lei n.º 61/2011, de 6 de Maio, ao criar um sistema de pagamentos baseado num princípio de solidariedade, em que os montantes disponíveis no Fundo respondem de forma anónima e autónoma pelo pagamento dos créditos dos consumidores, independentemente da agência de viagens com quem tenham contratado, veio reforçar as garantias destes, aumentando consideravelmente o montante financeiro disponível para o seu ressarcimento. Este mecanismo vem reforçar o disposto na Directiva Comunitária n.º 90/314/CEE, de 13 de Junho, relativa às viagens, férias e circuitos organizados, que obriga o operador ou agência a possuir meios de garantia suficientes para assegurar, em caso de insolvência ou de falência, o reembolso dos fundos depositados e o repatriamento do consumidor.
 
 O novo decreto-lei estabelece o modo de financiamento do Fundo, o valor e o mecanismo de prestação das contribuições pelas agências de viagens e turismo, bem como as normas de accionamento do Fundo por parte dos consumidores. Estabelece, ainda, que a gestão do Fundo incumbe ao Estado, através do Turismo de Portugal, I. P., coadjuvado por um conselho geral, onde se encontram representados os consumidores e as empresas, numa relação de paridade, remetendo para portaria do membro do Governo responsável pela área do Turismo, a regulamentação do funcionamento e gestão deste Fundo.
 

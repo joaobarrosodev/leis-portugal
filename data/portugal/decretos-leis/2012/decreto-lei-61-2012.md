@@ -105,18 +105,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/61/2012/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-66762405
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-66762405
-  retrieved_at: '2026-10-22T11:58:15Z'
+  retrieved_at: '2026-12-18T10:24:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 409d565bdace628b9e607229d3242f12c61a5ebfa915af59dba2fcf70b0260a0
+  source_sha256: 890b883028c63220df57a3e8ab286cce53fc0961bc39e53d06fae3d7f48f0fb2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:15Z'
+  generated_at: '2026-12-18T10:24:00Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-61-2012.versoes.json.
 reuse:
   status: permitted
@@ -247,6 +247,14 @@ relationships:
   target: pt:dre:518467:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/58/2007/03/13/p/dre
+- type: transposes
+  target: celex:31995L0021
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0016
+  label: null
+  source: null
 article_structure:
   article_count: 45
   section_count: 22
@@ -256,28 +264,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:15Z'
+  checked_at: '2026-12-18T10:24:00Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 61/2012
 
-Decreto-Lei n.º 61/2012
-
 de 14 de março
 
-O Decreto-Lei n.º 195/98, de 10 de Julho, que aprovou o Regulamento de Inspecção de Navios Estrangeiros (RINE), transpôs para a ordem jurídica interna as Directivas n.os <a href="eurlex.asp?ano=1995&id=395L0021" title="Link para Directiva da Comunidade Europeia">95/21/CE</a>, do Conselho, de 19 de Junho de 1995, e <a href="eurlex.asp?ano=1996&id=396L0040" title="Link para Directiva da Comunidade Europeia">96/40/CE</a>, da Comissão, de 25 de Junho de 1996, relativas à inspecção de navios pelo Estado do porto.
+O Decreto-Lei n.º 195/98, de 10 de Julho, que aprovou o Regulamento de Inspecção de Navios Estrangeiros (RINE), transpôs para a ordem jurídica interna as Directivas n.os 95/21/CE, do Conselho, de 19 de Junho de 1995, e 96/40/CE, da Comissão, de 25 de Junho de 1996, relativas à inspecção de navios pelo Estado do porto.
 
-Posteriormente, o Decreto-Lei n.º 195/98, de 10 de Julho, foi alterado pelos Decretos-Leis n.os 156/2000, de 22 de Julho, e 284/2003, de 8 de Novembro, que transpuseram, respectivamente, as Directivas n.os <a href="eurlex.asp?ano=1998&id=398L0025" title="Link para Directiva da Comunidade Europeia">98/25/CE</a>, do Conselho, de 27 de Abril de 1998, <a href="eurlex.asp?ano=1998&id=398L0042" title="Link para Directiva da Comunidade Europeia">98/42/CE</a>, da Comissão, de 19 de Junho de 1998, <a href="eurlex.asp?ano=1999&id=399L0097" title="Link para Directiva da Comunidade Europeia">1999/97/CE</a>, da Comissão, de 13 de Dezembro de 1999, e <a href="eurlex.asp?ano=2001&id=301L0106" title="Link para Directiva da Comunidade Europeia">2001/106/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Dezembro de 2001, e <a href="eurlex.asp?ano=2002&id=302L0084" title="Link para Directiva da Comunidade Europeia">2002/84/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Dezembro de 2002.
+Posteriormente, o Decreto-Lei n.º 195/98, de 10 de Julho, foi alterado pelos Decretos-Leis n.os 156/2000, de 22 de Julho, e 284/2003, de 8 de Novembro, que transpuseram, respectivamente, as Directivas n.os 98/25/CE, do Conselho, de 27 de Abril de 1998, 98/42/CE, da Comissão, de 19 de Junho de 1998, 1999/97/CE, da Comissão, de 13 de Dezembro de 1999, e 2001/106/CE, do Parlamento Europeu e do Conselho, de 19 de Dezembro de 2001, e 2002/84/CE, do Parlamento Europeu e do Conselho, de 5 de Dezembro de 2002.
 
 Por se ter constatado a necessidade de serem aperfeiçoadas aquelas transposições, foi entretanto aprovado o Decreto-Lei n.º 58/2007, de 13 de Março, o qual introduz alterações no âmbito do regime legal aplicável à intervenção das entidades competentes e define um novo quadro regulamentar nacional que clarifica as práticas a seguir pela administração em conformidade com a regulamentação comunitária.
 
-Com vista a aumentar a segurança de navios que escalem portos comunitários e a diminuir as consequências de acidentes por eles provocados, foi adoptada pelo Parlamento Europeu e pelo Conselho a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0016" title="Link para Directiva da Comunidade Europeia">2009/16/CE</a>, de 23 de Abril de 2009.
+Com vista a aumentar a segurança de navios que escalem portos comunitários e a diminuir as consequências de acidentes por eles provocados, foi adoptada pelo Parlamento Europeu e pelo Conselho a Directiva n.º 2009/16/CE, de 23 de Abril de 2009.
 
-A Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0016" title="Link para Directiva da Comunidade Europeia">2009/16/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, introduz uma reforma profunda no sistema de inspecções vigente, substituindo o actual limite mínimo quantitativo de 25 % de navios inspeccionados anualmente por Estado-membro, por um objectivo colectivo: a inspecção de todos os navios que escalem os portos da União Europeia. Aumenta-se, assim, a frequência das inspecções aos navios com perfil de risco elevado, os quais passam a ser inspeccionados de seis em seis meses, e diminui-se o número de inspecções aos navios de qualidade e que não apresentem um perfil de alto risco. Ao mesmo tempo, o presente decreto-lei reformula as sucessivas alterações à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0021" title="Link para Directiva da Comunidade Europeia">95/21/CE</a>, do Conselho, de 19 de Junho de 1995, num texto consolidado, simplificando ou alterando determinadas disposições para reforçar a eficácia e a qualidade das inspecções dos navios pelo Estado do porto.
+A Directiva n.º 2009/16/CE, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, introduz uma reforma profunda no sistema de inspecções vigente, substituindo o actual limite mínimo quantitativo de 25 % de navios inspeccionados anualmente por Estado-membro, por um objectivo colectivo: a inspecção de todos os navios que escalem os portos da União Europeia. Aumenta-se, assim, a frequência das inspecções aos navios com perfil de risco elevado, os quais passam a ser inspeccionados de seis em seis meses, e diminui-se o número de inspecções aos navios de qualidade e que não apresentem um perfil de alto risco. Ao mesmo tempo, o presente decreto-lei reformula as sucessivas alterações à Directiva n.º 95/21/CE, do Conselho, de 19 de Junho de 1995, num texto consolidado, simplificando ou alterando determinadas disposições para reforçar a eficácia e a qualidade das inspecções dos navios pelo Estado do porto.
 
-Importa, portanto, pelo presente decreto-lei, transpor para a ordem jurídica interna a referida Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0016" title="Link para Directiva da Comunidade Europeia">2009/16/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto, que corresponde a uma reformulação da Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0021" title="Link para Directiva da Comunidade Europeia">95/21/CE</a>, de 7 de Julho de 1995.
+Importa, portanto, pelo presente decreto-lei, transpor para a ordem jurídica interna a referida Directiva n.º 2009/16/CE, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto, que corresponde a uma reformulação da Directiva n.º 95/21/CE, de 7 de Julho de 1995.
 
 Assim:
 
@@ -287,7 +293,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0016" title="Link para Directiva da Comunidade Europeia">2009/16/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto e destinada a contribuir para a redução drástica da presença, nas águas sob jurisdição nacional, de navios que não obedeçam às normas aplicáveis no domínio da segurança marítima, da protecção do transporte marítimo, da protecção do meio marinho e das condições de vida e de trabalho a bordo.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2009/16/CE, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto e destinada a contribuir para a redução drástica da presença, nas águas sob jurisdição nacional, de navios que não obedeçam às normas aplicáveis no domínio da segurança marítima, da protecção do transporte marítimo, da protecção do meio marinho e das condições de vida e de trabalho a bordo.
 
 2 - O presente decreto-lei estabelece ainda os critérios comuns para a inspecção pelo Estado do porto de navios estrangeiros que escalem portos e fundeadouros nacionais, bem como os procedimentos de inspecção, detenção e informação a observar pelas autoridades nacionais competentes neste âmbito.
 
@@ -581,7 +587,7 @@ b) A hora de chegada (ATA) e de partida (ATD) de todo e qualquer navio que faça
 
 1 - Na realização das inspecções previstas no presente decreto-lei, os inspectores seguem os procedimentos e as orientações especificados no anexo vii ao presente decreto-lei e que dele faz parte integrante.
 
-2 - Nas verificações de protecção, a DGRM aplica os procedimentos pertinentes estabelecidos no anexo vii a todos os navios referidos nos n.os 1, 2 e 3 do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0725" title="Link para Regulamento da Comunidade Europeia">725/2004</a> que façam escala nos portos e fundeadouros nacionais, salvo se arvorarem a bandeira nacional.
+2 - Nas verificações de protecção, a DGRM aplica os procedimentos pertinentes estabelecidos no anexo vii a todos os navios referidos nos n.os 1, 2 e 3 do artigo 3.º do Regulamento (CE) n.º 725/2004 que façam escala nos portos e fundeadouros nacionais, salvo se arvorarem a bandeira nacional.
 
 3 - (Revogado.)
 
@@ -633,7 +639,7 @@ b) Arvore a bandeira de um Estado cuja taxa de detenção justifique a sua inclu
 
 a) O navio arvorar a bandeira de um Estado cuja taxa de detenção não justifique a sua inclusão nem na lista negra nem na lista cinzenta a que se refere o n.º 1 do artigo anterior;
 
-b) Os certificados estatutários e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0391" title="Link para Regulamento da Comunidade Europeia">391/2009</a>, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo às regras comuns para as organizações de vistoria e inspecção dos navios;
+b) Os certificados estatutários e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º 391/2009, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo às regras comuns para as organizações de vistoria e inspecção dos navios;
 
 c) O navio for gerido por uma companhia com um desempenho elevado em conformidade com a parte i.1 do anexo ii;
 
@@ -825,7 +831,7 @@ c) Descrição das deficiências aparentes encontradas a bordo.
 
 1 - Para além das notificações previstas nos artigos 18.º e 33.º, as autoridades portuárias notificam ainda o capitão do porto e a DGRM das seguintes informações de que disponham:
 
-a) Informações relativas aos navios que não tenham comunicado qualquer informação segundo os requisitos previstos no presente decreto-lei, no Decreto-Lei n.º 165/2003, de 24 de Julho, alterado pelos Decretos-Leis n.os 197/2004, de 17 de Agosto, e 57/2009, de 3 de Março, no Decreto-Lei n.º 180/2004, de 27 de Julho, alterado pelos Decretos-Leis n.os 236/2004, de 18 de Dezembro, 51/2005, de 25 de Fevereiro, e 263/2009, de 28 de Setembro, no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0725" title="Link para Regulamento da Comunidade Europeia">725/2004</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, e no Decreto-Lei n.º 226/2006, de 15 de Novembro;
+a) Informações relativas aos navios que não tenham comunicado qualquer informação segundo os requisitos previstos no presente decreto-lei, no Decreto-Lei n.º 165/2003, de 24 de Julho, alterado pelos Decretos-Leis n.os 197/2004, de 17 de Agosto, e 57/2009, de 3 de Março, no Decreto-Lei n.º 180/2004, de 27 de Julho, alterado pelos Decretos-Leis n.os 236/2004, de 18 de Dezembro, 51/2005, de 25 de Fevereiro, e 263/2009, de 28 de Setembro, no Regulamento (CE) n.º 725/2004, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, e no Decreto-Lei n.º 226/2006, de 15 de Novembro;
 
 b) Informações relativas aos navios que tenham saído para o mar sem cumprir o disposto nos artigos 7.º ou 8.º do Decreto-Lei n.º 165/2003, de 24 de Julho, alterado pelos Decretos-Leis n.os 197/2004, de 17 de Agosto, e 57/2009, de 3 de Março;
 

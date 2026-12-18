@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/150/1990/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-137924821
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-137924821
-  retrieved_at: '2026-10-22T13:28:14Z'
+  retrieved_at: '2026-12-18T10:03:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-06T00:00:00Z'
 integrity:
-  source_sha256: 262e8bb92d52b1b496345f644771efa8fab3a81f2369728a3b6bcfca7b544849
+  source_sha256: 0965b35746cbdc2009c753e9091cdfac0263d0f41621dc883180216ccdd38476
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:14Z'
+  generated_at: '2026-12-18T10:03:30Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-150-90.versoes.json.
 reuse:
   status: permitted
@@ -117,6 +117,10 @@ relationships:
   label: Altera Artigo 3.º; Altera Artigo 5.º; Altera Artigo 6.º; Altera Artigo 7.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595
   date: '2021-01-29'
+- type: cites
+  target: celex:31987L0357
+  label: null
+  source: null
 article_structure:
   article_count: 9
   section_count: 0
@@ -126,16 +130,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:14Z'
+  checked_at: '2026-12-18T10:03:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 150/90
-
-Decreto-Lei n.º 150/90
-
-de 10 de Maio
 
 Segundo os estudos efectuados pela Comissão das Comunidades Europeias, é bastante elevado o número de pessoas que, anualmente, no espaço comunitário, são vítimas de acidentes com produtos de consumo, excluídos os acidentes de trabalho e viação.
 
@@ -143,7 +143,7 @@ Em Portugal, onde a protecção da saúde e da segurança constitui um direito d
 
 Pretende o presente diploma adoptar medidas tendentes a impedir o fabrico, a importação, a exportação ou a comercialização de produtos, vulgarmente conhecidos por imitações perigosas, contribuindo assim para a prevenção destes acidentes.
 
-Do mesmo passo, dá-se cumprimento ao disposto na Directiva n.º <a href="eurlex.asp?ano=1987&id=387L0357" title="Link para Directiva da Comunidade Europeia">87/357/CEE</a>, do Conselho, de 25 de Junho, respeitante aos produtos que, não possuindo a aparência do que são, comprometem a saúde ou a segurança dos consumidores.
+Do mesmo passo, dá-se cumprimento ao disposto na Directiva n.º 87/357/CEE, do Conselho, de 25 de Junho, respeitante aos produtos que, não possuindo a aparência do que são, comprometem a saúde ou a segurança dos consumidores.
 
 Assim:
 

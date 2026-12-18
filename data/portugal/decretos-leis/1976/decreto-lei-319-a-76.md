@@ -44,7 +44,7 @@ version:
   consolidation_date: '2026-07-24'
 version_history:
   file: decreto-lei-319-a-76.versoes.json
-  count: 21
+  count: 22
   source_lastmod: '2026-07-23'
   versions:
   - date: '1976-05-03'
@@ -64,6 +64,11 @@ version_history:
     amending_title: Decreto-Lei n.º 456-A/76
     changes:
     - Altera Artigo 70.º
+  - date: '1976-06-16'
+    amending: pt:dre:617158:por
+    amending_title: Decreto-Lei n.º 472-B/76
+    changes:
+    - Altera Artigo 37.º
   - date: '1976-06-25'
     amending: pt:dre:177474:por
     amending_title: Decreto-Lei n.º 495-A/76
@@ -312,7 +317,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/319-a/1976/p/cons/20260723/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1976-34568075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1976-34568075
-  retrieved_at: '2026-10-22T13:46:43Z'
+  retrieved_at: '2026-12-18T10:02:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-07-23T00:00:00Z'
@@ -323,8 +328,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:46:43Z'
-  notes: 21 versão(ões); histórico completo em decreto-lei-319-a-76.versoes.json.
+  generated_at: '2026-12-18T10:02:57Z'
+  notes: 22 versão(ões); histórico completo em decreto-lei-319-a-76.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -498,16 +503,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:46:43Z'
+  checked_at: '2026-12-18T10:02:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 319-A/76
-
-Decreto-Lei n.º 319-A/76
-
-de 3 de Maio
 
 O presente diploma regula a eleição do Presidente da República e adopta um esquema semelhante ao dos restantes diplomas eleitorais já publicados para a eleição da Assembleia da República, sem prejuízo da diversidade existente entre os órgãos de soberania de tão diferente estrutura.
 
@@ -1317,7 +1318,7 @@ Os presidentes das câmaras municipais procuram assegurar a cedência do uso par
 
 3 - As tabelas referidas no número anterior são fixadas por uma comissão arbitral composta por um representante da administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, um representante da Inspeção-Geral de Finanças e um representante de cada estação de rádio ou de televisão, consoante o caso.
 
-4 - A compensação das estações de radiodifusão de âmbito local pela utilização, devidamente comprovada, correspondente às emissões previstas na alínea e) do n.º 2 do artigo 52.º, realiza-se nos termos do artigo 61.º da <a href="https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039"><u>Lei Orgânica n.º 1/2001</u></a>, de 14 de agosto.
+4 - A compensação das estações de radiodifusão de âmbito local pela utilização, devidamente comprovada, correspondente às emissões previstas na alínea e) do n.º 2 do artigo 52.º, realiza-se nos termos do artigo 61.º da [Lei Orgânica n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039), de 14 de agosto.
 
 5 - Os proprietários das salas de espectáculos ou os que as explorem, quando fizerem a declaração prevista no n.º 1 do artigo 55.º ou quando tenha havido a requisição prevista no mesmo número, devem indicar o preço a cobrar pela sua utilização, o qual não poderá ser superior ao correspondente a um quarto da lotação da respectiva sala num espectáculo normal.
 
@@ -2530,6 +2531,8 @@ Promulgado em 3 de Maio de 1976.
 Publique-se.
 
 O Presidente da República, FRANCISCO DA COSTA GOMES.
+
+> Nota: [Lei n.º 45/80 - Diário da República n.º 280/1980, 1º Suplemento, Série I de 1980-12-04](https://diariodarepublica.pt/dr/detalhe/lei/45-1980-236685) A Lei nº 45/80, de 4 de Dezembro, estabeleceu, em aditamento ao Decreto-Lei n.º 319-A/76, de 3 de Maio, o seguinte: ARTIGO 1.º Com base nos resultados do escrutínio provisório, fornecidos pelo Secretariado Técnico para os Assuntos do Processo Eleitoral, o Presidente do Supremo Tribunal de Justiça, ouvida a Comissão Nacional de Eleições, indicará, até às vinte e quatro horas do dia seguinte ao da votação, os candidatos provisoriamente admitidos ao sufrágio, sem prejuízo do disposto no Decreto-Lei n.º 319-A/76, de 3 de Maio, quanto ao apuramento dos resultados definitivos e ao contencioso eleitoral. ARTIGO 2.º A desistência de qualquer candidato após a realização do primeiro sufrágio só pode ter lugar até às doze horas do segundo dia seguinte ao da votação. ARTIGO 3.º A campanha eleitoral para o segundo sufrágio terá início às vinte e quatro horas do segundo dia seguinte ao da votação e terminará às vinte e quatro horas da antevéspera do dia marcado para a eleição. ARTIGO 4.º 1. A todos os aspectos relacionados com a realização do segundo sufrágio não abrangidos pelas remissões do artigo 113.º do Decreto-Lei n.º 319-A/76, aplicar-se-ão as disposições constantes dos artigos 24.º, 30.º, 32.º, 36.º, 39.º a 43.º, 45.º a 50.º e 120.º a 159.º daquele diploma. 2. O sorteio das candidaturas admitidas ao segundo sufrágio efectuar-se-á no segundo dia seguinte ao da votação, cumprindo-se o preceituado no n.º 1 do artigo 21.º e no artigo 22.º do Decreto-Lei n.º 319-A/76. 3. Para o segundo sufrágio manter-se-ão a constituição e local de reunião das assembleias de voto, bem como a composição das respectivas mesas. 4. Até ao quinto dia anterior ao da realização do segundo sufrágio os candidatos ou os respectivos mandatários poderão designar delegados das candidaturas, entendendo-se, se o não fizerem, que confirmam os designados para o primeiro sufrágio, seguindo-se os termos previstos no artigo 37.º do Decreto-Lei n.º 319-A/76, nomeadamente no que se refere à assinatura e autenticação das credenciais. A Lei nº 45/80, de 4 de Dezembro, foi revogada pela Lei nº 145/83, de 26 de Novembro.
 
 ## Anexo — ELEIÇÃO PARA A PRESIDÊNCIA DA REPÚBLICA
 

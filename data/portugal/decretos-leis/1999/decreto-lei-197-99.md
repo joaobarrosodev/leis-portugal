@@ -170,7 +170,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/197/1999/p/cons/20260526/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34471675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34471675
-  retrieved_at: '2026-10-22T11:43:47Z'
+  retrieved_at: '2026-12-18T10:08:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -181,7 +181,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:47Z'
+  generated_at: '2026-12-18T10:08:33Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-197-99.versoes.json.
 reuse:
   status: permitted
@@ -316,6 +316,10 @@ relationships:
   target: celex:31998R1232
   label: null
   source: http://data.europa.eu/eli/reg/1998/1232/oj
+- type: transposes
+  target: celex:31997L0052
+  label: null
+  source: null
 article_structure:
   article_count: 210
   section_count: 64
@@ -325,7 +329,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:47Z'
+  checked_at: '2026-12-18T10:08:33Z'
   warnings: []
   errors: []
 ---
@@ -334,7 +338,7 @@ validation:
 
 1 - A aprovação de um novo regime jurídico de realização de despesas públicas e da contratação pública relativa à locação e aquisição de bens móveis e serviços constitui um momento fundamental da acção reformadora do Governo e tem por objectivos simplificar procedimentos, garantir a concorrência e assegurar a boa gestão dos dinheiros públicos.
 
-Com o presente diploma transpõe-se, na parte correspondente, para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0052" title="Link para Directiva da Comunidade Europeia">97/52/CE</a>, do Parlamento Europeu e do Conselho, de 13 de Outubro, e revoga-se o Decreto-Lei n.º 55/95, de 29 de Março, diploma que continha, em múltiplos aspectos, uma regulamentação desadequada e que foi objecto de críticas generalizadas por parte da Administração Pública, das autarquias locais e dos agentes económicos em geral.
+Com o presente diploma transpõe-se, na parte correspondente, para a ordem jurídica interna a Directiva n.º 97/52/CE, do Parlamento Europeu e do Conselho, de 13 de Outubro, e revoga-se o Decreto-Lei n.º 55/95, de 29 de Março, diploma que continha, em múltiplos aspectos, uma regulamentação desadequada e que foi objecto de críticas generalizadas por parte da Administração Pública, das autarquias locais e dos agentes económicos em geral.
 
 2 - A opção a nível de sistematização foi a de incluir no capítulo I as matérias comuns a todas as aquisições, desde as regras relativas à realização de despesas até às normas sobre celebração de contratos, passando pelas noções comuns aos diversos procedimentos e sua regulamentação. Nos capítulos seguintes apenas são regulados os aspectos específicos de cada um dos procedimentos, tendo havido a preocupação de densificar aqueles que se encontravam escassamente regulamentados no Decreto-Lei n.º 55/95.
 
@@ -403,6 +407,16 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açore
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 20.º da Lei n.º 87-B/98, de 31 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Resolução da Assembleia da República n.º 86/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), em vigor a partir de 2011-04-16
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 40/2011 - Diário da República n.º 57/2011, Série I de 2011-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), em vigor a partir de 2011-04-01
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 1/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2005-457213), em vigor a partir de 2005-01-19
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 245/2003 - Diário da República n.º 232/2003, Série I-A de 2003-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2003-482628), em vigor a partir de 2003-10-08
 
 ### Capítulo I — Disposições gerais comuns
 
@@ -1006,7 +1020,7 @@ e) Requisitos essenciais, as exigências relativas à segurança, saúde e certo
 
 a) Se as normas nacionais, as condições de homologação técnica europeias ou as especificações técnicas comuns não viabilizarem a verificação da sua conformidade com essas normas, condições ou especificações ou se não existirem meios técnicos que permitam estabelecer de forma satisfatória essa conformidade;
 
-b) Se a sua aplicação for incompatível com a aplicação da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0013" title="Link para Directiva da Comunidade Europeia">98/13/CE</a>, de 12 de Março, e da Decisão n.º <a href="eurlex.asp?ano=1987&id=387D0095" title="Link para Decisão da Comunidade Europeia">87/95/CEE</a>, de 27 de Dezembro, ambas do Conselho, referentes ao sector das telecomunicações, ou de outros instrumentos comunitários precisos, relativos a produtos ou prestações de serviços;
+b) Se a sua aplicação for incompatível com a aplicação da Directiva n.º 98/13/CE, de 12 de Março, e da Decisão n.º 87/95/CEE, de 27 de Dezembro, ambas do Conselho, referentes ao sector das telecomunicações, ou de outros instrumentos comunitários precisos, relativos a produtos ou prestações de serviços;
 
 c) Se as normas obrigarem a entidade adjudicante a adquirir fornecimentos incompatíveis com instalações já utilizadas ou acarretarem custos ou dificuldades técnicas desproporcionadas, mas unicamente no âmbito de uma estratégia claramente definida e estabelecida de forma a dar lugar, num prazo determinado, a normas europeias ou especificações técnicas comuns;
 
@@ -1014,7 +1028,7 @@ d) Se o projecto em causa for verdadeiramente inovador e não for possível o re
 
 8 - Na falta de normas europeias, de condições de homologação técnica europeias ou de especificações técnicas comuns, as especificações técnicas são definidas por referência:
 
-a) Às especificações técnicas nacionais reconhecidas como sendo conformes aos requisitos essenciais enunciados nas directivas relativas à harmonização técnica, nos termos dos processos nelas previstos e, em especial, nos termos dos processos previstos na Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a>, do Conselho, de 11 de Fevereiro;
+a) Às especificações técnicas nacionais reconhecidas como sendo conformes aos requisitos essenciais enunciados nas directivas relativas à harmonização técnica, nos termos dos processos nelas previstos e, em especial, nos termos dos processos previstos na Directiva n.º 89/106/CEE, do Conselho, de 11 de Fevereiro;
 
 b) Às especificações técnicas nacionais em matéria de concepção, de cálculo e de realização de obras e de utilização dos produtos;
 
@@ -1500,11 +1514,11 @@ f) Celebrados com um fornecedor de bens ou de serviços que seja, ele próprio, 
 
 g) Celebrados com um fornecedor de serviços que seja, ele próprio, uma das entidades referidas nos artigos 2.º e 3.º, desde que o valor do contrato seja igual ou superior, consoante o caso, ao fixado no artigo 191.º e exista um direito exclusivo estabelecido por lei ou regulamento;
 
-h) Celebrados no domínio da defesa, desde que abrangidos pelo disposto no artigo 223.º do <a href="eurlex/ec_cons_treaty_pt.asp">Tratado CEE</a>, sem prejuízo do disposto em legislação especial;
+h) Celebrados no domínio da defesa, desde que abrangidos pelo disposto no artigo 223.º do Tratado CEE, sem prejuízo do disposto em legislação especial;
 
 i) Que, nos termos da lei, sejam declarados secretos ou cuja execução deva ser acompanhada de medidas especiais de segurança, ou quando a protecção dos interesses essenciais de segurança do Estado Português o exigir;
 
-j) A que se aplique a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0038" title="Link para Directiva da Comunidade Europeia">93/38/CEE</a>, do Conselho, de 14 de Junho, para os sectores de água, energia, transportes e telecomunicações;
+j) A que se aplique a Directiva n.º 93/38/CEE, do Conselho, de 14 de Junho, para os sectores de água, energia, transportes e telecomunicações;
 
 l) Contratos-programas previstos em legislação especial;
 
@@ -3014,7 +3028,7 @@ Os contratos que tenham simultaneamente por objecto a aquisição de serviços c
 
 O disposto no presente capítulo é aplicável às locações ou aquisições de bens no domínio da defesa, cumulativamente com as disposições dos capítulos anteriores, nos seguintes casos:
 
-a) Relativamente aos produtos constantes do anexo II da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0036" title="Link para Directiva da Comunidade Europeia">93/36/CEE</a>, do Conselho, de 14 de Junho, publicada no Jornal Oficial das Comunidades Europeias, de 9 de Agosto de 1993, quando o valor estimado do contrato seja igual ou superior ao equivalente em euros a 130000 DSE;
+a) Relativamente aos produtos constantes do anexo II da Directiva n.º 93/36/CEE, do Conselho, de 14 de Junho, publicada no Jornal Oficial das Comunidades Europeias, de 9 de Agosto de 1993, quando o valor estimado do contrato seja igual ou superior ao equivalente em euros a 130000 DSE;
 
 b) Relativamente aos restantes produtos, quando o valor estimado do contrato seja igual ou superior ao equivalente em euros a 200000 DSE, sem prejuízo do disposto na alínea h) do n.º 1 do artigo 77.º
 
@@ -3118,7 +3132,7 @@ g) Razões para a escolha do procedimento por negociação, com ou sem publicaç
 
 ###### Artigo 200.º — Relatórios estatísticos
 
-1 - Compete à Direcção-Geral do Património elaborar e remeter à Comissão Europeia, até 31 de Outubro de cada ano, os relatórios estatísticos a que se referem os artigos 39.º e 31.º, respectivamente, das Directivas n.os <a href="eurlex.asp?ano=1992&id=392L0050" title="Link para Directiva da Comunidade Europeia">92/50/CEE</a>, do Conselho, de 18 de Junho, e <a href="eurlex.asp?ano=1993&id=393L0036" title="Link para Directiva da Comunidade Europeia">93/36/CEE</a>, do Conselho, de 14 de Junho, com a redacção que lhes foi introduzida pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0052" title="Link para Directiva da Comunidade Europeia">97/52/CE</a>, do Parlamento Europeu e do Conselho, de 13 de Outubro.
+1 - Compete à Direcção-Geral do Património elaborar e remeter à Comissão Europeia, até 31 de Outubro de cada ano, os relatórios estatísticos a que se referem os artigos 39.º e 31.º, respectivamente, das Directivas n.os 92/50/CEE, do Conselho, de 18 de Junho, e 93/36/CEE, do Conselho, de 14 de Junho, com a redacção que lhes foi introduzida pela Directiva n.º 97/52/CE, do Parlamento Europeu e do Conselho, de 13 de Outubro.
 
 2 - Para efeitos do disposto no número anterior, as entidades abrangidas pelo presente diploma devem remeter àquela Direcção-Geral, até 31 de Março de cada ano, todos os dados estatísticos necessários à elaboração dos relatórios.
 
@@ -3176,7 +3190,7 @@ São revogados o Decreto-Lei n.º 55/95, de 29 de Março, e o artigo 6.º do Dec
 
 ###### Artigo 208.º — Regime transitório
 
-As entidades a que se refere a alínea b) do artigo 2.º que se encontrem enumeradas no anexo I da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0036" title="Link para Directiva da Comunidade Europeia">93/36/CEE</a>, do Conselho, de 14 de Junho, publicada no Jornal Oficial das Comunidades Europeias, de 9 de Agosto de 1993, ficam sujeitas ao regime previsto para o Estado no capítulo XIII, enquanto figurarem no elenco desse anexo.
+As entidades a que se refere a alínea b) do artigo 2.º que se encontrem enumeradas no anexo I da Directiva n.º 93/36/CEE, do Conselho, de 14 de Junho, publicada no Jornal Oficial das Comunidades Europeias, de 9 de Agosto de 1993, ficam sujeitas ao regime previsto para o Estado no capítulo XIII, enquanto figurarem no elenco desse anexo.
 
 > Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 

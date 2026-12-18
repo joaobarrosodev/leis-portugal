@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/337/2001/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-117213969
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-117213969
-  retrieved_at: '2026-10-22T12:22:45Z'
+  retrieved_at: '2026-12-18T10:09:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0305bfdde089bcd5a76627aa709e197a877a5b5b7bfd004e34a0f7e01fca0320
+  source_sha256: 37f7d055dde6e0650f412e4f76ff70f2530815a4e626a4faea6bce4633c08240
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:22:45Z'
+  generated_at: '2026-12-18T10:09:50Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-337-2001.versoes.json.
 reuse:
   status: permitted
@@ -132,6 +132,14 @@ relationships:
   target: celex:31999L0003
   label: null
   source: http://data.europa.eu/eli/dir/1999/3/oj
+- type: transposes
+  target: celex:31999L0002
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0003
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 4
@@ -141,20 +149,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:22:45Z'
+  checked_at: '2026-12-18T10:09:50Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 337/2001
 
-Decreto-Lei n.º 337/2001
-
-de 26 de Dezembro
-
 O tratamento por radiação ionizante de géneros alimentícios e ingredientes alimentares é em alguns Estados-Membros autorizado, sendo noutros proibido, criando estas diferenças obstáculos à livre circulação dos géneros alimentícios irradiados.
 
-Com vista à criação de iguais condições de concorrência dentro do mercado interno, a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0002" title="Link para Directiva da Comunidade Europeia">1999/2/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, veio fixar as normas de fabrico, comercialização e importação de alimentos e ingredientes alimentares tratados por radiação ionizante, prevendo ainda a adopção de uma lista positiva comunitária dos referidos alimentos, harmonizando-se, deste modo, as legislações dos Estados-Membros.
+Com vista à criação de iguais condições de concorrência dentro do mercado interno, a Directiva n.º 1999/2/CE, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, veio fixar as normas de fabrico, comercialização e importação de alimentos e ingredientes alimentares tratados por radiação ionizante, prevendo ainda a adopção de uma lista positiva comunitária dos referidos alimentos, harmonizando-se, deste modo, as legislações dos Estados-Membros.
 
 Os géneros alimentícios só podem ser tratados por radiação ionizante - o processo não deve ser utilizado como substituto de uma boa prática de fabrico - se existir uma necessidade de higiene alimentar, uma vantagem para o consumidor e se os referidos géneros estiverem sãos e em boas condições, dado que as radiações ionizantes não podem ser utilizadas como substituto de práticas de higiene ou sanitárias ou de boas práticas agrícolas ou de produção.
 
@@ -162,17 +166,17 @@ As regras de utilização das radiações ionizantes no tratamento de géneros a
 
 Todo o género alimentício e ingrediente alimentar tratado por radiação ionizante deve ser rotulado de acordo com as disposições constantes deste diploma.
 
-Nos tratamentos por irradiação - a efectuar em unidades de irradiação aprovadas e sujeitas a controlo oficial - devem ser observadas as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes fixadas pela Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0029" title="Link para Directiva da Comunidade Europeia">96/29/Euratom</a>, do Conselho, de 13 de Maio.
+Nos tratamentos por irradiação - a efectuar em unidades de irradiação aprovadas e sujeitas a controlo oficial - devem ser observadas as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes fixadas pela Directiva n.º 96/29/Euratom, do Conselho, de 13 de Maio.
 
 Os géneros alimentícios e ingredientes alimentares importados de países terceiros só podem ser tratados por radiação ionizante em instalações aprovadas nos termos deste diploma.
 
-Dando execução ao previsto na referida Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0002" title="Link para Directiva da Comunidade Europeia">1999/2/CE</a>, a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0003" title="Link para Directiva da Comunidade Europeia">1999/3/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, estabelece uma lista positiva inicial comunitária de alimentos e ingredientes alimentares que podem ser tratados por radiação ionizante e fixa as doses máximas de irradiação autorizadas.
+Dando execução ao previsto na referida Directiva n.º 1999/2/CE, a Directiva n.º 1999/3/CE, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, estabelece uma lista positiva inicial comunitária de alimentos e ingredientes alimentares que podem ser tratados por radiação ionizante e fixa as doses máximas de irradiação autorizadas.
 
 As ervas aromáticas secas, as especiarias e os condimentos vegetais são, nesta fase, os únicos alimentos que integram a lista positiva inicial de géneros alimentícios que podem ser tratados por radiação ionizante.
 
 São alimentos frequentemente contaminados e ou infestados por organismos e seus metabolitos, prejudiciais à saúde pública, que não podem ser tratados por fumigação, por exemplo com óxido de etileno, devido ao potencial tóxico dos resíduos deste tipo de substâncias, constituindo a utilização de radiações ionizantes um meio eficaz para substituir as referidas substâncias.
 
-Importa, pois, transpor para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0002" title="Link para Directiva da Comunidade Europeia">1999/2/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, relativa à aproximação das legislações dos Estados-Membros respeitantes aos alimentos e ingredientes alimentares tratados por radiação ionizante, e a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0003" title="Link para Directiva da Comunidade Europeia">1999/3/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, relativa ao estabelecimento de uma lista comunitária de alimentos e ingredientes alimentares tratados por radiação ionizante, criando-se o quadro legal relativo ao fabrico, comercialização e importação de alimentos e ingredientes alimentares irradiados e estabelecendo-se uma lista positiva inicial de géneros alimentícios que podem ser tratados por radiação ionizante.
+Importa, pois, transpor para a ordem jurídica interna a Directiva n.º 1999/2/CE, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, relativa à aproximação das legislações dos Estados-Membros respeitantes aos alimentos e ingredientes alimentares tratados por radiação ionizante, e a Directiva n.º 1999/3/CE, do Parlamento Europeu e do Conselho, de 22 de Fevereiro, relativa ao estabelecimento de uma lista comunitária de alimentos e ingredientes alimentares tratados por radiação ionizante, criando-se o quadro legal relativo ao fabrico, comercialização e importação de alimentos e ingredientes alimentares irradiados e estabelecendo-se uma lista positiva inicial de géneros alimentícios que podem ser tratados por radiação ionizante.
 
 Assim:
 
@@ -200,7 +204,7 @@ b) Ao tratamento por irradiação de géneros alimentícios preparados, sob supe
 
 1 - A lista positiva dos géneros alimentícios que podem ser tratados por radiação ionizante, com exclusão de todos os outros, bem como as doses máximas de radiação autorizadas, será completada por legislação posterior, tendo em conta as condições de autorização enunciadas no anexo I.
 
-2 - A lista referida no número anterior será elaborada por fases, de acordo com o referido no n.º 2 do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0002" title="Link para Directiva da Comunidade Europeia">1999/2/CE</a>.
+2 - A lista referida no número anterior será elaborada por fases, de acordo com o referido no n.º 2 do artigo 4.º da Directiva n.º 1999/2/CE.
 
 3 - O anexo IV estabelece a lista positiva inicial de géneros alimentícios que podem ser tratados por radiação ionizante, bem como a dose global média a que podem ser submetidos.
 

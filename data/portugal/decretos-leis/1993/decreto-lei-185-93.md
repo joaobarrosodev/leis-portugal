@@ -139,7 +139,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/185/1993/p/cons/20150908/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34464775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34464775
-  retrieved_at: '2026-10-22T11:43:24Z'
+  retrieved_at: '2026-12-18T10:04:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -150,7 +150,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:24Z'
+  generated_at: '2026-12-18T10:04:58Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-185-93.versoes.json.
 reuse:
   status: permitted
@@ -210,7 +210,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:24Z'
+  checked_at: '2026-12-18T10:04:58Z'
   warnings: []
   errors: []
 ---
@@ -231,7 +231,7 @@ Criou-se e regulamentou-se a declaração judicial do estado de abandono que lev
 
 Os anos entretanto decorridos, a experiência acumulada e as contínuas transformações sociais ocorridas, se mantêm actual o interesse pela adopção como sadio instrumento utilizado pela comunidade a favor das crianças mais desprotegidas, aconselham a que se perspective novamente o instituto em ordem à sua actualização.
 
-A despeito das modificações ocorridas na composição e na estrutura da família, limitada agora àquilo a que alguém já chamou o seu «núcleo irredutível», ela continua a ser a principal instituição socializadora das crianças, sendo nela que se opera o «segundo nascimento do homem». Entre os princípios constitucionais do nosso direito da família incluem-se o direito de constituir família e a atribuição aos pais do poder dever de educação dos filhos; o Conselho da Europa em 1988, na Recomendação n.º <a href="eurlex.asp?ano=1988&id=388H1074" title="Link para Recomendação da Comunidade Europeia">88/1074/CEE</a>, relativa à política de família, reconhece-a como o lugar onde as relações familiares são mais densas e ricas, o lugar por excelência para a educação das crianças.
+A despeito das modificações ocorridas na composição e na estrutura da família, limitada agora àquilo a que alguém já chamou o seu «núcleo irredutível», ela continua a ser a principal instituição socializadora das crianças, sendo nela que se opera o «segundo nascimento do homem». Entre os princípios constitucionais do nosso direito da família incluem-se o direito de constituir família e a atribuição aos pais do poder dever de educação dos filhos; o Conselho da Europa em 1988, na Recomendação n.º 88/1074/CEE, relativa à política de família, reconhece-a como o lugar onde as relações familiares são mais densas e ricas, o lugar por excelência para a educação das crianças.
 
 Estes princípios harmonizam-se com outros que nacional e internacionalmente visam uma atenção activa para com os jovens em geral e em especial para com os mais desprotegidos, como o da protecção à infância e o da protecção à adopção, previstos, respectivamente, nos artigos 69.º e 36.º, n.º 7, da Constituição, tendo o último sido introduzido na revisão constitucional de 1982. A nível internacional, concluiu-se a Convenção das Nações Unidas sobre os Direitos da Criança, feita em 20 de Novembro de 1989, à qual Portugal foi dos primeiros aderentes e que foi ratificada pelo Decreto do Presidente da República n.º 49/90, de 12 de Setembro, nela se prevendo - artigos 20.º e 21.º - que os Estados partes assegurem à criança privada de meio familiar normal uma protecção alternativa que, satisfeitas certas condições, poderá consistir na adopção.
 
@@ -312,6 +312,8 @@ Confere-se ao Ministério Público legitimidade para requerer a revisão de deci
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 2/93, de 6 de Janeiro, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 103/93 - Diário da República n.º 151/1993, 4º Suplemento, Série I-A de 1993-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/103-1993-490024), em vigor a partir de 1993-08-22, produz efeitos a partir de 1993-08-22
 
 ### Capítulo I — Alterações ao Código Civil
 

@@ -137,7 +137,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/198/2001/p/cons/20021230/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34481775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34481775
-  retrieved_at: '2026-10-22T11:44:41Z'
+  retrieved_at: '2026-12-18T10:10:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -148,7 +148,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:41Z'
+  generated_at: '2026-12-18T10:10:13Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-198-2001.versoes.json.
 reuse:
   status: permitted
@@ -225,7 +225,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:41Z'
+  checked_at: '2026-12-18T10:10:13Z'
   warnings: []
   errors: []
 ---
@@ -2466,7 +2466,7 @@ São isentos de IRC os lucros realizados pelas pessoas colectivas e outras entid
 
 2 - Estão ainda isentos de IRC os empreiteiros ou arrematantes, nacionais ou estrangeiros, relativamente aos lucros derivados de obras e trabalhos das infra-estruturas comuns NATO a realizar em território português, de harmonia com o Decreto-Lei n.º 41561, de 17 de Março de 1958.
 
-3 - Estão isentos os lucros que uma entidade residente em território português, nas condições estabelecidas no artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0435" title="Link para Directiva da Comunidade Europeia">90/435/CEE</a>, de 23 de Julho, coloque à disposição de entidade residente noutro Estado membro da União Europeia que esteja nas mesmas condições e que detenha directamente uma participação no capital da primeira não inferior a 25% e desde que esta tenha permanecido na sua titularidade, de modo ininterrupto, durante dois anos.
+3 - Estão isentos os lucros que uma entidade residente em território português, nas condições estabelecidas no artigo 2.º da Directiva n.º 90/435/CEE, de 23 de Julho, coloque à disposição de entidade residente noutro Estado membro da União Europeia que esteja nas mesmas condições e que detenha directamente uma participação no capital da primeira não inferior a 25% e desde que esta tenha permanecido na sua titularidade, de modo ininterrupto, durante dois anos.
 
 4 - Para que seja imediatamente aplicável o disposto no número anterior, deve ser feita prova perante a entidade que se encontra obrigada a efectuar a retenção na fonte, anteriormente à data da colocação à disposição dos rendimentos ao respectivo titular, de que este se encontra nas condições de que depende a isenção aí prevista, sendo a relativa às condições estabelecidas no artigo 2.º da Directiva n.º 90/435/CEE, de 23 de Julho, efectuada através de declaração confirmada e autenticada pelas autoridades fiscais competentes do Estado membro da União Europeia de que é residente a entidade beneficiária dos rendimentos, sendo ainda de observar as exigências previstas no artigo 119.º do Código do IRS.
 
@@ -3112,7 +3112,7 @@ e) Sociedades financeiras de corretagem.
 
 4 - O disposto no n.º 1 é igualmente aplicável, verificando-se as condições nele referidas, ao valor atribuído aos associados na amortização de partes sociais sem redução de capital e, bem assim, às sociedades gestoras de participações sociais e a outros tipos de sociedades de acordo com o Estatuto dos Benefícios Fiscais, bem como, na associação em participação, ao associado constituído como sociedade comercial ou civil sob a forma comercial, cooperativa ou empresa pública, com sede ou direcção efectiva em território português, independentemente do valor da sua contribuição relativamente aos rendimentos que tenham sido efectivamente tributados, distribuídos por associantes residentes no mesmo território.
 
-5 - O disposto no n.º 1 é também aplicável quando uma entidade residente em território português detenha uma participação, nos termos e condições aí referidos, em entidade residente noutro Estado membro das Comunidades Europeias, desde que ambas essas entidades preencham os requisitos estabelecidos no artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0435" title="Link para Directiva da Comunidade Europeia">90/435/CEE</a>, de 23 de Julho.
+5 - O disposto no n.º 1 é também aplicável quando uma entidade residente em território português detenha uma participação, nos termos e condições aí referidos, em entidade residente noutro Estado membro das Comunidades Europeias, desde que ambas essas entidades preencham os requisitos estabelecidos no artigo 2.º da Directiva n.º 90/435/CEE, de 23 de Julho.
 
 6 - Para efeitos do disposto no número anterior:
 
@@ -4002,9 +4002,9 @@ Artigo 90.º
 
 ###### Artigo 89.º — Retenção na fonte - Directiva n.º 90/435/CEE
 
-1 - Há ainda lugar a retenção na fonte, a título definitivo, à taxa geral prevista no n.º 2 do artigo 80.º, relativamente aos lucros que uma entidade residente em território português, nas condições estabelecidas no artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0435" title="Link para Directiva da Comunidade Europeia">90/435/CEE</a>, de 23 de Julho, coloque à disposição de entidade residente noutro Estado membro da União Europeia que esteja nas mesmas condições e que detenha directamente uma participação no capital da primeira não inferior a 25% e quando esta participação não tenha permanecido na sua titularidade, de modo ininterrupto, durante os dois anos anteriores à data da sua colocação à disposição.
+1 - Há ainda lugar a retenção na fonte, a título definitivo, à taxa geral prevista no n.º 2 do artigo 80.º, relativamente aos lucros que uma entidade residente em território português, nas condições estabelecidas no artigo 2.º da Directiva n.º 90/435/CEE, de 23 de Julho, coloque à disposição de entidade residente noutro Estado membro da União Europeia que esteja nas mesmas condições e que detenha directamente uma participação no capital da primeira não inferior a 25% e quando esta participação não tenha permanecido na sua titularidade, de modo ininterrupto, durante os dois anos anteriores à data da sua colocação à disposição.
 
-2 - Nos casos em que o período de dois anos de detenção, de modo ininterrupto, da participação mínima mencionada no número anterior se complete após a data da colocação à disposição dos lucros, pode haver lugar a devolução do imposto que tenha sido retido na fonte durante aquele período, a solicitação da entidade beneficiária, dirigida aos serviços competentes da Direcção-Geral dos Impostos, feita no prazo de dois anos contados da data da verificação dos pressupostos, desde que seja feita a prova de que estão observadas as condições estabelecidas no artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0435" title="Link para Directiva da Comunidade Europeia">90/435/CEE</a>, de 23 de Julho, e dos demais requisitos exigidos pelo artigo 46.º, n.º 1.
+2 - Nos casos em que o período de dois anos de detenção, de modo ininterrupto, da participação mínima mencionada no número anterior se complete após a data da colocação à disposição dos lucros, pode haver lugar a devolução do imposto que tenha sido retido na fonte durante aquele período, a solicitação da entidade beneficiária, dirigida aos serviços competentes da Direcção-Geral dos Impostos, feita no prazo de dois anos contados da data da verificação dos pressupostos, desde que seja feita a prova de que estão observadas as condições estabelecidas no artigo 2.º da Directiva n.º 90/435/CEE, de 23 de Julho, e dos demais requisitos exigidos pelo artigo 46.º, n.º 1.
 
 3 - A restituição deve ser efectuada até ao fim do 3.º mês imediato ao da apresentação dos elementos e informações indispensáveis à comprovação das condições e requisitos legalmente exigidos e, em caso de incumprimento desse prazo, acrescem à quantia a restituir juros indemnizatórios a taxa idêntica à aplicável aos juros compensatórios a favor do Estado.
 

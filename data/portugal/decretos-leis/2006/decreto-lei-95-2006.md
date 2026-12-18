@@ -92,7 +92,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/95/2006/p/cons/20121107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34465475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34465475
-  retrieved_at: '2026-10-22T11:43:28Z'
+  retrieved_at: '2026-12-18T10:14:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -103,7 +103,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:28Z'
+  generated_at: '2026-12-18T10:14:43Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-95-2006.versoes.json.
 reuse:
   status: permitted
@@ -165,6 +165,14 @@ relationships:
   target: celex:32005L0029
   label: null
   source: http://data.europa.eu/eli/dir/2005/29/oj
+- type: transposes
+  target: celex:31997L0007
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0065
+  label: null
+  source: null
 article_structure:
   article_count: 44
   section_count: 12
@@ -174,14 +182,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:28Z'
+  checked_at: '2026-12-18T10:14:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 95/2006
 
-O Decreto-Lei n.º 143/2001, de 26 de Abril, procedeu à transposição para a ordem jurídica nacional da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Directiva da Comunidade Europeia">97/7/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Maio, relativa à protecção dos consumidores em matéria de contratos celebrados à distância, estabelecendo o regime jurídico aplicável à generalidade dos bens e serviços. Contudo, os serviços financeiros foram expressamente excluídos do âmbito de aplicação daquele diploma, pelo que surge a necessidade de consagrar um regime específico para os contratos à distância relativos a serviços financeiros. O presente decreto-lei vem, assim, transpor para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores.
+O Decreto-Lei n.º 143/2001, de 26 de Abril, procedeu à transposição para a ordem jurídica nacional da Directiva n.º 97/7/CE, do Parlamento Europeu e do Conselho, de 20 de Maio, relativa à protecção dos consumidores em matéria de contratos celebrados à distância, estabelecendo o regime jurídico aplicável à generalidade dos bens e serviços. Contudo, os serviços financeiros foram expressamente excluídos do âmbito de aplicação daquele diploma, pelo que surge a necessidade de consagrar um regime específico para os contratos à distância relativos a serviços financeiros. O presente decreto-lei vem, assim, transpor para a ordem jurídica nacional a Directiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de Setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores.
 
 O presente decreto-lei introduz, por um lado, deveres de informação pré-contratual específicos para os prestadores de serviços financeiros à distância, sem prejuízo de lhes impor que essa informação e os termos do contrato sejam depois comunicados, em papel, ao consumidor, ou noutros suporte duradouros, antes de este ficar vinculado pelo contrato. Por suporte duradouro entende-se, nomeadamente, disquetes informáticas, CD-ROM, DVD, bem como o disco duro do computador que armazene o correio electrónico.
 
@@ -205,6 +213,10 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 3/2006, de 21 de Fevereiro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
+
 ## Título I — Disposições gerais
 
 ### Capítulo I — Objecto e âmbito
@@ -213,7 +225,7 @@ No uso da autorização legislativa concedida pela Lei n.º 3/2006, de 21 de Fev
 
 1 - O presente decreto-lei estabelece o regime aplicável à informação pré-contratual e aos contratos relativos a serviços financeiros prestados a consumidores através de meios de comunicação à distância pelos prestadores autorizados a exercer a sua actividade em Portugal.
 
-2 - O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Setembro, relativa a comercialização à distância de serviços financeiros prestados a consumidores e que altera as Directivas n.os <a href="eurlex.asp?ano=1990&id=390L0619" title="Link para Directiva da Comunidade Europeia">90/619/CEE</a>, do Conselho, de 8 de Novembro, <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Directiva da Comunidade Europeia">97/7/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Maio, e <a href="eurlex.asp?ano=1998&id=398L0027" title="Link para Directiva da Comunidade Europeia">98/27/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, por sua vez alterada pela Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0029" title="Link para Directiva da Comunidade Europeia">2005/29/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Maio, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno.
+2 - O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de Setembro, relativa a comercialização à distância de serviços financeiros prestados a consumidores e que altera as Directivas n.os 90/619/CEE, do Conselho, de 8 de Novembro, 97/7/CE, do Parlamento Europeu e do Conselho, de 20 de Maio, e 98/27/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, por sua vez alterada pela Directiva n.º 2005/29/CE, do Parlamento Europeu e do Conselho, de 11 de Maio, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno.
 
 ###### Artigo 2.º — Definições
 
@@ -607,7 +619,7 @@ A escolha pelas partes da lei de um Estado não comunitário como lei aplicável
 
 ###### Artigo 42.º — Regime transitório
 
-As normas do presente decreto-lei são aplicáveis aos prestadores estabelecidos em Estados membros da União Europeia que prestem serviços financeiros a consumidores residentes em Portugal, enquanto o direito interno daqueles Estados membros não previr obrigações correspondentes às constantes da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Setembro.
+As normas do presente decreto-lei são aplicáveis aos prestadores estabelecidos em Estados membros da União Europeia que prestem serviços financeiros a consumidores residentes em Portugal, enquanto o direito interno daqueles Estados membros não previr obrigações correspondentes às constantes da Directiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de Setembro.
 
 ###### Artigo 43.º — Aplicação no tempo
 

@@ -568,7 +568,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 77/88\n\nde 1 de Julho\n\nLei Orgânica da Assembleia da República\n\nA Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:"
   },
   "163012744": {
    "fragment_id": "163036605",
@@ -1990,5 +1990,12 @@
    ],
    "markdown": "###### Artigo 63.º — Subvenções aos partidos e grupos parlamentares\n\n1 - Revogado\n\n2 - Revogado\n\n3 - Revogado\n\n4 - A cada grupo parlamentar é atribuída, anualmente, uma subvenção para encargos de assessoria aos Deputados não inferior a quatro vezes o salário mínimo nacional anual, mais metade do valor do mesmo por Deputado, a ser paga mensalmente, nos termos do n.º 6.\n\n5 - Os grupos parlamentares originários de partidos que tenham concorrido em determinada coligação ao acto eleitoral serão considerados como um só grupo parlamentar para os efeitos do número anterior.\n\n6 - As subvenções referidas no presente artigo são pagas em duodécimos, por conta de dotações especiais inscritas no orçamento da Assembleia da República.\n\n> Alterado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, 1º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-11-30\n\n> Alterado pelo/a Artigo 11.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração",
+   "date": "1988-07-06",
+   "published": "1988-08-16"
+  }
+ ]
 }

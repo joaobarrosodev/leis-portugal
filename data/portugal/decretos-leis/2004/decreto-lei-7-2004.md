@@ -111,7 +111,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/7/2004/p/cons/20260415/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-73199154
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-73199154
-  retrieved_at: '2026-10-22T12:05:10Z'
+  retrieved_at: '2026-12-18T10:12:52Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -122,7 +122,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:05:10Z'
+  generated_at: '2026-12-18T10:12:52Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-7-2004.versoes.json.
 reuse:
   status: permitted
@@ -196,6 +196,14 @@ relationships:
   target: celex:32022R2065
   label: null
   source: null
+- type: transposes
+  target: celex:32000L0031
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0058
+  label: null
+  source: null
 article_structure:
   article_count: 46
   section_count: 7
@@ -205,18 +213,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:05:10Z'
+  checked_at: '2026-12-18T10:12:52Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 7/2004
 
-Decreto-Lei n.º 7/2004
-
-de 7 de Janeiro
-
-1 - O presente diploma destina-se fundamentalmente a realizar a transposição da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0031" title="Link para Directiva da Comunidade Europeia">2000/31/CE</a>, do Parlamento Europeu e do Conselho, de 8 de Junho de 2000.
+1 - O presente diploma destina-se fundamentalmente a realizar a transposição da Directiva n.º 2000/31/CE, do Parlamento Europeu e do Conselho, de 8 de Junho de 2000.
 
 A directiva sobre comércio electrónico, não obstante a designação, não regula todo o comércio electrónico: deixa amplas zonas em aberto ou porque fazem parte do conteúdo de outras directivas ou porque não foram consideradas suficientemente consolidadas para uma harmonização comunitária ou, ainda, porque não carecem desta. Por outro lado, versa sobre matérias como a contratação electrónica, que só tem sentido regular como matéria de direito comum e não apenas comercial.
 
@@ -228,7 +232,7 @@ A transposição apresenta a dificuldade de conciliar categorias neutras própri
 
 Uma das finalidades principais da directiva é assegurar a liberdade de estabelecimento e de exercício da prestação de serviços da sociedade da informação na União Europeia, embora com as limitações que se assinalam. O esquema adoptado consiste na subordinação dos prestadores de serviços à ordenação do Estado membro em que se encontram estabelecidos. Assim se fez, procurando esclarecer quanto possível conceitos expressos em linguagem generalizada mas pouco precisa como «serviço da sociedade da informação». Este é entendido como um serviço prestado a distância por via electrónica, no âmbito de uma actividade económica, na sequência de pedido individual do destinatário - o que exclui a radiodifusão sonora ou televisiva.
 
-O considerando 57) da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0031" title="Link para Directiva da Comunidade Europeia">2000/31/CE</a> recorda que «o Tribunal de Justiça tem sustentado de modo constante que um Estado membro mantém o direito de tomar medidas contra um prestador de serviços estabelecido noutro Estado membro, mas que dirige toda ou a maior parte das suas actividades para o território do primeiro Estado membro, se a escolha do estabelecimento foi feita no intuito de iludir a legislação que se aplicaria ao prestador caso este se tivesse estabelecido no território desse primeiro Estado membro».
+O considerando 57) da Directiva n.º 2000/31/CE recorda que «o Tribunal de Justiça tem sustentado de modo constante que um Estado membro mantém o direito de tomar medidas contra um prestador de serviços estabelecido noutro Estado membro, mas que dirige toda ou a maior parte das suas actividades para o território do primeiro Estado membro, se a escolha do estabelecimento foi feita no intuito de iludir a legislação que se aplicaria ao prestador caso este se tivesse estabelecido no território desse primeiro Estado membro».
 
 3 - Outro grande objectivo da directiva consiste em determinar o regime de responsabilidade dos prestadores intermediários de serviços. Mais precisamente, visa-se estabelecer as condições de irresponsabilidade destes prestadores face à eventual ilicitude das mensagens que disponibilizam.
 
@@ -240,7 +244,7 @@ Introduz-se um esquema de resolução provisória de litígios que surjam quanto
 
 4 - A directiva regula também o que se designa como comunicações comerciais. Parece preferível falar de «comunicações publicitárias em rede», uma vez que é sempre e só a publicidade que está em causa.
 
-Aqui surge a problemática das comunicações não solicitadas, que a directiva deixa em grande medida em aberto. Teve-se em conta a circunstância de entretanto ter sido aprovada a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0058" title="Link para Directiva da Comunidade Europeia">2002/58/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e à protecção da privacidade no sector das comunicações electrónicas (directiva relativa à privacidade e às comunicações electrónicas), que aguarda transposição. O artigo 13.º desta respeita a comunicações não solicitadas, estabelecendo que as comunicações para fins de marketing directo apenas podem ser autorizadas em relação a destinatários que tenham dado o seu consentimento prévio. O sistema que se consagra inspira-se no aí estabelecido. Nessa medida este diploma também representa a transposição parcial dessa directiva no que respeita ao artigo 13.º (comunicações não solicitadas).
+Aqui surge a problemática das comunicações não solicitadas, que a directiva deixa em grande medida em aberto. Teve-se em conta a circunstância de entretanto ter sido aprovada a Directiva n.º 2002/58/CE, do Parlamento Europeu e do Conselho, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e à protecção da privacidade no sector das comunicações electrónicas (directiva relativa à privacidade e às comunicações electrónicas), que aguarda transposição. O artigo 13.º desta respeita a comunicações não solicitadas, estabelecendo que as comunicações para fins de marketing directo apenas podem ser autorizadas em relação a destinatários que tenham dado o seu consentimento prévio. O sistema que se consagra inspira-se no aí estabelecido. Nessa medida este diploma também representa a transposição parcial dessa directiva no que respeita ao artigo 13.º (comunicações não solicitadas).
 
 5 - A contratação electrónica representa o tema de maior delicadeza desta directiva. Esclarece-se expressamente que o preceituado abrange todo o tipo de contratos, sejam ou não qualificáveis como comerciais.
 
@@ -274,7 +278,7 @@ No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 7/200
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0031" title="Link para Directiva da Comunidade Europeia">2000/31/CE</a>, do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos legais dos serviços da sociedade de informação, em especial do comércio electrónico, no mercado interno (Directiva sobre Comércio Electrónico) bem como o artigo 13.º da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0058" title="Link para Directiva da Comunidade Europeia">2002/58/CE</a>, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e a protecção da privacidade no sector das comunicações electrónicas (Directiva relativa à Privacidade e às Comunicações Electrónicas).
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2000/31/CE, do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos legais dos serviços da sociedade de informação, em especial do comércio electrónico, no mercado interno (Directiva sobre Comércio Electrónico) bem como o artigo 13.º da Directiva n.º 2002/58/CE, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e a protecção da privacidade no sector das comunicações electrónicas (Directiva relativa à Privacidade e às Comunicações Electrónicas).
 
 ###### Artigo 2.º — Âmbito
 
@@ -340,9 +344,9 @@ Estão fora do âmbito de aplicação dos artigos 4.º, n.º 1, e 5.º, n.º 1:
 
 a) A propriedade intelectual, incluindo a protecção das bases de dados e das topografias dos produtos semicondutores;
 
-b) A emissão de moeda electrónica, por efeito de derrogação prevista no n.º 1 do artigo 8.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0046" title="Link para Directiva da Comunidade Europeia">2000/46/CE</a>;
+b) A emissão de moeda electrónica, por efeito de derrogação prevista no n.º 1 do artigo 8.º da Directiva n.º 2000/46/CE;
 
-c) A publicidade realizada por um organismo de investimento colectivo em valores mobiliários, nos termos do n.º 2 do artigo 44.º da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>;
+c) A publicidade realizada por um organismo de investimento colectivo em valores mobiliários, nos termos do n.º 2 do artigo 44.º da Directiva n.º 85/611/CEE;
 
 d) A actividade seguradora, quanto a seguros obrigatórios, alcance e condições da autorização da entidade seguradora e empresas em dificuldades ou em situação irregular;
 
@@ -447,6 +451,8 @@ As autoridades judiciárias ou administrativas competentes, nos termos legalment
 a) Determinar a prestação de informações pelos prestadores que lhes fornecem os serviços intermediários relevantes, nos termos previstos no artigo 4.º da Lei n.º 12-A/2026, de 15 de abril, e no artigo 10.º do Regulamento dos Serviços Digitais;
 
 b) Determinar aos prestadores que lhes fornecem os serviços intermediários relevantes que atuem sobre conteúdos ilegais relacionados com aquela prestação, nos termos previstos no artigo 3.º da Lei n.º 12-A/2026, de 15 de abril, e no artigo 9.º do Regulamento dos Serviços Digitais.
+
+> Aditado pelo/a Artigo 33.º do/a [Lei n.º 12-A/2026 - Diário da República n.º 73/2026, Suplemento, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524), em vigor a partir de 2026-04-20.
 
 ###### Artigo 14.º — Simples transporte
 

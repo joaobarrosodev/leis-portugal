@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/289/1999/p/cons/20031224/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-115343308
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-115343308
-  retrieved_at: '2026-10-22T12:19:12Z'
+  retrieved_at: '2026-12-18T10:08:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 30836ac45c665bcd7ed9f22e82892fa5c2f44fe3728c116f694a468402553a77
+  source_sha256: a6030fd6094a91bb4752c22bbef0d4e531e1501e69306206e3d2e743ba03f41c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:19:12Z'
+  generated_at: '2026-12-18T10:08:07Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-289-99.versoes.json.
 reuse:
   status: permitted
@@ -139,6 +139,14 @@ relationships:
   target: celex:31999L0020
   label: null
   source: http://data.europa.eu/eli/dir/1999/20/oj
+- type: transposes
+  target: celex:31996L0051
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0020
+  label: null
+  source: null
 article_structure:
   article_count: 51
   section_count: 16
@@ -148,16 +156,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:19:12Z'
+  checked_at: '2026-12-18T10:08:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 289/99
-
-Decreto-Lei n.º 289/99
-
-de 29 de Julho
 
 O Decreto-Lei n.º 440/89, de 27 de Dezembro, aprovou o Regulamento do Fabrico, Comercialização e Utilização de Aditivos nos Alimentos para Animais, diploma regulamentador da matéria relativa aos aditivos na alimentação animal após a adesão do País à Comunidade Económica Europeia.
 
@@ -175,17 +179,17 @@ Pela análise dos processos de autorização de aditivos pertencentes a determin
 
 A instauração do sistema de taxas deve ter como contrapartida a garantia de que as decisões sobre os pedidos de autorização de colocação em circulação dos aditivos serão tomadas dentro de determinados prazos preestabelecidos.
 
-No sentido de se pôr termo às disparidades entre Estados membros, ligadas ao sistema de admissão no respectivo território dos aditivos inscritos no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, julga-se conveniente alargar a toda a Comunidade a autorização provisória dos aditivos que satisfaçam um mínimo de condições.
+No sentido de se pôr termo às disparidades entre Estados membros, ligadas ao sistema de admissão no respectivo território dos aditivos inscritos no anexo II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, julga-se conveniente alargar a toda a Comunidade a autorização provisória dos aditivos que satisfaçam um mínimo de condições.
 
 Essas autorizações provisórias passarão a definitivas para determinados aditivos, ou são válidas por um período de 10 anos para outros aditivos, desde que estejam preenchidas todas as condições de elegibilidade, o que terá de acontecer o mais tardar quando caducar a autorização provisória.
 
 De modo a tornar funcional e compatível com as exigências do mercado a aplicação prática do presente diploma, considera-se indispensável a institucionalização de um regime transitório entre o sistema criado pelo Decreto-Lei n.º 440/89, de 27 de Dezembro, e o novo sistema de autorização criado pelo actual diploma, pelo que é imperioso antecipar a data de entrada em vigor das disposições relativas a este novo regime.
 
-Por razões de clareza e transparência, devido à supressão dos anexos I e II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, com as inevitáveis repercussões a nível do ordenamento jurídico nacional, torna-se necessário que a Comissão da União Europeia publique anualmente no Jornal Oficial das Comunidades Europeias a lista dos responsáveis pela colocação em circulação dos aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e dos factores de crescimento, a lista dos produtores que tenham recebido do beneficiário de uma autorização o direito do fabrico dos referidos aditivos, bem como a lista de todos os aditivos autorizados.
+Por razões de clareza e transparência, devido à supressão dos anexos I e II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, com as inevitáveis repercussões a nível do ordenamento jurídico nacional, torna-se necessário que a Comissão da União Europeia publique anualmente no Jornal Oficial das Comunidades Europeias a lista dos responsáveis pela colocação em circulação dos aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e dos factores de crescimento, a lista dos produtores que tenham recebido do beneficiário de uma autorização o direito do fabrico dos referidos aditivos, bem como a lista de todos os aditivos autorizados.
 
 Tendo em atenção que a partir da entrada em vigor do presente diploma as autorizações dos aditivos em alimentação animal passam a ser conferidas através de regulamento comunitário, julga-se pois conveniente, por razões de informação e transparência, publicar trienalmente a lista consolidada de todos os aditivos autorizados em alimentação animal.
 
-Por último, importa transpor para o direito interno as disposições comunitárias constantes da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0051" title="Link para Directiva da Comunidade Europeia">96/51/CE</a>, do Conselho, de 23 de Julho, relativa aos aditivos na alimentação animal, bem como as disposições aplicáveis constantes dos n.os 1 e 2 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0020" title="Link para Directiva da Comunidade Europeia">1999/20/CE</a>, do Conselho, de 22 de Março.
+Por último, importa transpor para o direito interno as disposições comunitárias constantes da Directiva n.º 96/51/CE, do Conselho, de 23 de Julho, relativa aos aditivos na alimentação animal, bem como as disposições aplicáveis constantes dos n.os 1 e 2 do artigo 1.º da Directiva n.º 1999/20/CE, do Conselho, de 22 de Março.
 
 Foram ouvidos os órgãos próprios do Governo das Regiões Autónomas.
 
@@ -301,7 +305,7 @@ e) Por sérias razões respeitantes à saúde pública ou animal o aditivo não 
 
 3 - A autoridade do Estado membro relator verificará, relativamente ao processo, o seguinte:
 
-a) Se o mesmo foi organizado nos termos da Directiva n.º <a href="eurlex.asp?ano=1987&id=387L0153" title="Link para Directiva da Comunidade Europeia">87/153/CEE</a>, do Conselho, de 16 de Fevereiro de 1987, que fixa as linhas directrizes para a avaliação dos aditivos na alimentação animal, transposta para o direito interno pela Portaria n.º 69/97, de 29 de Janeiro;
+a) Se o mesmo foi organizado nos termos da Directiva n.º 87/153/CEE, do Conselho, de 16 de Fevereiro de 1987, que fixa as linhas directrizes para a avaliação dos aditivos na alimentação animal, transposta para o direito interno pela Portaria n.º 69/97, de 29 de Janeiro;
 
 b) Se dos dados constantes do processo, a substância ou o preparado parecem satisfazer as condições de elegibilidade previstas nas alíneas a), b), c), d) e e) do artigo anterior.
 
@@ -495,7 +499,7 @@ b) Da data em que produz efeitos a primeira autorização concedida através de 
 
 1 - Os aditivos pertencentes aos grupos dos antioxidantes, aromatizantes e apetentes, emulsionantes, estabilizantes, espessantes e gelificantes, corantes, incluindo os pigmentos, agentes conservantes, vitaminas, provitaminas e substâncias de efeito análogo quimicamente bem definidas, oligoelementos, aglutinantes, antiaglomerantes e coagulantes, reguladores de acidez, enzimas, microorganismos e ligantes de radionuclídeos que satisfaçam as condições previstas no artigo 6.º são autorizados e inscritos na lista a que se refere a alínea c) do artigo 30.º
 
-2 - Os aditivos pertencentes aos grupos referidos no número anterior, inscritos no anexo I da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998, serão autorizados e inscritos na alínea c) do artigo 30.º (capítulo III) do presente diploma.
+2 - Os aditivos pertencentes aos grupos referidos no número anterior, inscritos no anexo I da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998, serão autorizados e inscritos na alínea c) do artigo 30.º (capítulo III) do presente diploma.
 
 ###### Artigo 22.º — Autorização provisória até quatro ou cinco anos
 
@@ -505,9 +509,9 @@ b) Da data em que produz efeitos a primeira autorização concedida através de 
 
 3 - O prazo de autorização provisória dos aditivos referidos no n.º 1 não deve exceder quatro anos a contar da data em que produz efeitos.
 
-4 - Os aditivos pertencentes aos grupos referidos no n.º 1 do artigo anterior, inscritos no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998, podem continuar a estar sujeitos a autorizações provisórias nacionais.
+4 - Os aditivos pertencentes aos grupos referidos no n.º 1 do artigo anterior, inscritos no anexo II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998, podem continuar a estar sujeitos a autorizações provisórias nacionais.
 
-5 - Os aditivos referidos no número anterior serão inscritos na lista a que se refere a alínea d) do artigo 30.º, não podendo o prazo da sua autorização provisória, exceder cinco anos, tendo em conta a data de inscrição no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro.
+5 - Os aditivos referidos no número anterior serão inscritos na lista a que se refere a alínea d) do artigo 30.º, não podendo o prazo da sua autorização provisória, exceder cinco anos, tendo em conta a data de inscrição no anexo II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro.
 
 #### Secção III
 
@@ -519,9 +523,9 @@ Regime transitório aplicável às autorizações dos aditivos pertencentes aos 
 
 ###### Artigo 24.º
 
-Aditivos inscritos no anexo I da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, antes de 1 de Janeiro de 1988
+Aditivos inscritos no anexo I da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, antes de 1 de Janeiro de 1988
 
-1 - Os aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e dos factores de crescimento, inscritos no anexo I da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, antes de 1 de Janeiro de 1988, são autorizados provisoriamente a partir da data de entrada em vigor do presente diploma e transferidos para o capítulo I do anexo B, com vista à sua reavaliação enquanto aditivos que vinculam um responsável pela colocação em circulação.
+1 - Os aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e dos factores de crescimento, inscritos no anexo I da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, antes de 1 de Janeiro de 1988, são autorizados provisoriamente a partir da data de entrada em vigor do presente diploma e transferidos para o capítulo I do anexo B, com vista à sua reavaliação enquanto aditivos que vinculam um responsável pela colocação em circulação.
 
 2 - Tendo em vista a sua reavaliação, os aditivos pertencentes aos grupos referidos no número anterior devem ser objecto de um novo pedido de autorização comunitária antes de 1 de Outubro de 1998.
 
@@ -545,9 +549,9 @@ b) Se, depois de verificados os documentos, se constatar que a monografia ou a f
 
 ###### Artigo 25.º
 
-Aditivos inscritos no anexo I da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, após 31 de Dezembro de 1987
+Aditivos inscritos no anexo I da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, após 31 de Dezembro de 1987
 
-1 - Os aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e factores de crescimento, inscritos no anexo I da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, após 31 de Dezembro de 1987, são autorizados provisoriamente a partir da data de entrada em vigor do presente diploma e transferidos para o capítulo II do anexo B, com vista à sua autorização por um período de 10 anos enquanto aditivos que vinculam um responsável pela colocação em circulação em conformidade com o disposto nos n.os 2 e 3 seguintes.
+1 - Os aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e factores de crescimento, inscritos no anexo I da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, após 31 de Dezembro de 1987, são autorizados provisoriamente a partir da data de entrada em vigor do presente diploma e transferidos para o capítulo II do anexo B, com vista à sua autorização por um período de 10 anos enquanto aditivos que vinculam um responsável pela colocação em circulação em conformidade com o disposto nos n.os 2 e 3 seguintes.
 
 2 - Tendo em vista uma nova autorização comunitária, os aditivos referidos no número anterior devem ser objecto de novo pedido de autorização antes de 1 de Outubro de 1998.
 
@@ -563,13 +567,13 @@ b) Substituídas por autorizações que vinculem o responsável pela colocação
 
 ###### Artigo 26.º
 
-Aditivos inscritos no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998
+Aditivos inscritos no anexo II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998
 
-1 - Os aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e dos factores de crescimento, inscritos no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998, continuam a estar sujeitos a autorizações provisórias nacionais.
+1 - Os aditivos pertencentes aos grupos dos antibióticos, coccidiostáticos e outras substâncias de efeitos específicos e dos factores de crescimento, inscritos no anexo II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro, antes de 1 de Abril de 1998, continuam a estar sujeitos a autorizações provisórias nacionais.
 
 2 - Os aditivos referidos no número anterior são autorizados e transferidos para o capítulo III do anexo B, com vista à respectiva autorização enquanto aditivos que vinculam um responsável pela colocação em circulação.
 
-3 - O prazo de autorização provisória concedida ao abrigo do n.º 1 não pode exceder cinco anos, tendo em conta a data de inscrição no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0524" title="Link para Directiva da Comunidade Europeia">70/524/CEE</a>, do Conselho, de 23 de Novembro.
+3 - O prazo de autorização provisória concedida ao abrigo do n.º 1 não pode exceder cinco anos, tendo em conta a data de inscrição no anexo II da Directiva n.º 70/524/CEE, do Conselho, de 23 de Novembro.
 
 4 - Os aditivos referidos no n.º 1 devem ser objecto de um novo pedido de autorização antes de 1 de Outubro de 1998.
 

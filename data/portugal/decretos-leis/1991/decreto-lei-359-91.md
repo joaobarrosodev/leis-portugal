@@ -83,7 +83,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/359/1991/p/cons/20090602/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34468375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34468375
-  retrieved_at: '2026-10-22T11:43:29Z'
+  retrieved_at: '2026-12-18T10:03:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -94,7 +94,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:29Z'
+  generated_at: '2026-12-18T10:03:47Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-359-91.versoes.json.
 reuse:
   status: permitted
@@ -144,7 +144,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:29Z'
+  checked_at: '2026-12-18T10:03:47Z'
   warnings: []
   errors: []
 ---
@@ -157,7 +157,7 @@ Não raro, certas modalidades de crédito ao consumo têm associadas, de modo ma
 
 Desde logo importa garantir uma informação completa e verdadeira, susceptível de contribuir para uma correcta formação da vontade de contratar. Para o efeito, afigura-se imprescindível regular as condições em que se realiza a publicitação do crédito, sendo igualmente necessário estabelecer mecanismos que permitam ao consumidor conhecer o verdadeiro custo total do crédito que lhe é oferecido.
 
-Foi com estes objectivos que a nível comunitário foram aprovadas as Directivas n.os <a href="eurlex.asp?ano=1987&id=387L0102" title="Link para Directiva da Comunidade Europeia">87/102/CEE</a>, de 22 de Dezembro de 1986, e <a href="eurlex.asp?ano=1990&id=390L0088" title="Link para Directiva da Comunidade Europeia">90/88/CEE</a>, de 22 de Fevereiro de 1990, transpostas para o direito interno pelo presente diploma, as quais, procurando harmonizar a legislação vigente nos diferentes Estados membros, contribuem para a eliminação de fenómenos indesejáveis de distorção da concorrência no espaço comunitário.
+Foi com estes objectivos que a nível comunitário foram aprovadas as Directivas n.os 87/102/CEE, de 22 de Dezembro de 1986, e 90/88/CEE, de 22 de Fevereiro de 1990, transpostas para o direito interno pelo presente diploma, as quais, procurando harmonizar a legislação vigente nos diferentes Estados membros, contribuem para a eliminação de fenómenos indesejáveis de distorção da concorrência no espaço comunitário.
 
 Decorre dos mencionados diplomas comunitários a adopção da taxa anual de encargos efectiva global, com base na qual será calculado o referido custo do crédito, tendo em atenção os encargos a suportar e o crédito a conceder, no contexto de uma mesma operação, em momentos diversos, permitindo-se, deste modo, uma análise comparativa de ofertas afins em todo o espaço comunitário.
 
@@ -177,7 +177,7 @@ Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma aplica-se aos contratos de crédito ao consumo e procede à transposição para o direito interno das Directivas do Conselho das Comunidades Europeias n.os <a href="eurlex.asp?ano=1987&id=387L0102" title="Link para Directiva da Comunidade Europeia">87/102/CEE</a>, de 22 de Dezembro de 1986, e <a href="eurlex.asp?ano=1990&id=390L0088" title="Link para Directiva da Comunidade Europeia">90/88/CEE</a>, de 22 de Fevereiro de 1990.
+O presente diploma aplica-se aos contratos de crédito ao consumo e procede à transposição para o direito interno das Directivas do Conselho das Comunidades Europeias n.os 87/102/CEE, de 22 de Dezembro de 1986, e 90/88/CEE, de 22 de Fevereiro de 1990.
 
 > Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01
 

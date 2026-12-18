@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/238/2000/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-156102020
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-156102020
-  retrieved_at: '2026-10-22T12:37:47Z'
+  retrieved_at: '2026-12-18T10:09:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6183d19467e10db4406bcc543d49d8525996c251ebe36e79f61982fd7dc3b382
+  source_sha256: 9a5494a26c44affc41949eafdf3c75d1272975379ba632b1feede194971a58d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:47Z'
+  generated_at: '2026-12-18T10:09:13Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-238-2000.versoes.json.
 reuse:
   status: permitted
@@ -125,20 +125,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:47Z'
+  checked_at: '2026-12-18T10:09:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 238/2000
 
-Decreto-Lei n.º 238/2000
-
-de 26 de Setembro
-
 A aguardente de medronho é uma aguardente de frutos, proveniente do arbusto Arbutus unedo L., com um habitat serrano próprio no nosso país, cujo cultivo pode combater a desertificação das serranias medronheiras tradicionais, revelando-se um bom complemento da produção agrícola.
 
-O Regulamento (CEE) n.º <a href="eurlex.asp?ano=1989&id=389R1576" title="Link para Regulamento da Comunidade Europeia">1576/89</a>, do Conselho, de 29 de Maio, e respectivas alterações estabelecem as regras gerais relativas à definição, designação e apresentação das bebidas espirituosas, sendo, por isso, aplicáveis à aguardente de medronho, como aguardente de fruto.
+O Regulamento (CEE) n.º 1576/89, do Conselho, de 29 de Maio, e respectivas alterações estabelecem as regras gerais relativas à definição, designação e apresentação das bebidas espirituosas, sendo, por isso, aplicáveis à aguardente de medronho, como aguardente de fruto.
 
 No entanto, o âmbito de aplicação do referido regulamento é muito amplo, não caracterizando, em particular, nenhuma bebida espirituosa, revelando-se insuficiente para caracterizar a aguardente de medronho, os teores mínimo do título alcoométrico volúmico e máximo de álcool metílico e ainda o teor máximo de substâncias voláteis, fixados no mesmo regulamento.
 
@@ -164,11 +160,11 @@ Para efeitos do disposto no presente diploma, entende-se por aguardente de medro
 
 ###### Artigo 3.º — Características
 
-1 - Sem prejuízo do disposto no n.º 1 da alínea a) e na alínea i) do n.º 4 do artigo 1.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1989&id=389R1576" title="Link para Regulamento da Comunidade Europeia">1576/89</a>, do Conselho, de 29 de Maio, a aguardente de medronho deve apresentar as características constantes do anexo ao presente diploma, do qual faz parte integrante.
+1 - Sem prejuízo do disposto no n.º 1 da alínea a) e na alínea i) do n.º 4 do artigo 1.º do Regulamento (CEE) n.º 1576/89, do Conselho, de 29 de Maio, a aguardente de medronho deve apresentar as características constantes do anexo ao presente diploma, do qual faz parte integrante.
 
 2 - Na aguardente de medronho o teor máximo admissível de cobre é de 15 mg/l.
 
-3 - No caso das aguardentes de medronho envelhecidas, o respectivo envelhecimento obedece ao disposto na alínea d) do n.º 2 do artigo 7.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1989&id=389R1576" title="Link para Regulamento da Comunidade Europeia">1576/89</a>, do Conselho, de 29 de Maio.
+3 - No caso das aguardentes de medronho envelhecidas, o respectivo envelhecimento obedece ao disposto na alínea d) do n.º 2 do artigo 7.º do Regulamento (CEE) n.º 1576/89, do Conselho, de 29 de Maio.
 
 ###### Artigo 4.º — Alteração das características
 
@@ -192,7 +188,7 @@ A aguardente de medronho só pode ser comercializada no mercado nacional nas cap
 
 ###### Artigo 8.º — Livre circulação
 
-O disposto no presente diploma é aplicável sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo EEE - Acordo sobre o Espaço Económico Europeu, na medida em que tais produtos não acarretem um risco para a saúde ou a vida das pessoas, na acepção dos artigos 36.º do <a href="eurlex/ec_cons_treaty_pt.asp">Tratado CE</a> e 13.º do Acordo EEE.
+O disposto no presente diploma é aplicável sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo EEE - Acordo sobre o Espaço Económico Europeu, na medida em que tais produtos não acarretem um risco para a saúde ou a vida das pessoas, na acepção dos artigos 36.º do Tratado CE e 13.º do Acordo EEE.
 
 ###### Artigo 9.º — Contraordenações
 

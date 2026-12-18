@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/390/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156249837
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156249837
-  retrieved_at: '2026-10-22T12:38:19Z'
+  retrieved_at: '2026-12-18T10:16:56Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2ba7f2b486d8d6d94704fd87b8ade416ebe8ee0d04c705794c56cc7e3ae59f41
+  source_sha256: 87ecf634256fd57b70e502c25836ccb56aac0efa7ffacd6ba4ffa79bbec5db13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:19Z'
+  generated_at: '2026-12-18T10:16:56Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-390-2007.versoes.json.
 reuse:
   status: permitted
@@ -125,6 +125,10 @@ relationships:
   target: pt:dre:534590:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/128/1999/04/21/p/dre
+- type: transposes
+  target: celex:31989L0106
+  label: null
+  source: null
 article_structure:
   article_count: 11
   section_count: 0
@@ -134,20 +138,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:19Z'
+  checked_at: '2026-12-18T10:16:56Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 390/2007
 
-Decreto-Lei n.º 390/2007
-
 de 10 de Dezembro
 
 A protecção eficaz e a segurança de pessoas e bens impõem que os empreendimentos de construção, incluindo os edifícios e outras obras de construção e de engenharia civil, devam ser concebidos e realizados de modo a satisfazer determinadas exigências essenciais, o que implica a não utilização de produtos de construção cujas características, por inadequadas, as possam comprometer.
 
-Foi, neste contexto, adoptada a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a>, do Conselho, de 21 de Dezembro de 1988, transposta para o direito interno pelo Decreto-Lei n.º 113/93, de 10 de Abril, alterado e republicado pelo Decreto-Lei n.º 4/2007, de 8 de Janeiro, a qual visa definir os procedimentos a adoptar com vista a garantir que os produtos de construção sejam adequados ao fim a que se destinam e possam vir a ser colocados no mercado com a marcação CE.
+Foi, neste contexto, adoptada a Directiva n.º 89/106/CEE, do Conselho, de 21 de Dezembro de 1988, transposta para o direito interno pelo Decreto-Lei n.º 113/93, de 10 de Abril, alterado e republicado pelo Decreto-Lei n.º 4/2007, de 8 de Janeiro, a qual visa definir os procedimentos a adoptar com vista a garantir que os produtos de construção sejam adequados ao fim a que se destinam e possam vir a ser colocados no mercado com a marcação CE.
 
 O n.º 3 do artigo 3.º do referido decreto-lei estabelece que, na ausência de normas harmonizadas e de aprovações técnicas europeias, os produtos que satisfaçam disposições nacionais relativas à certificação obrigatória podem ser colocados no mercado, embora sem marcação CE.
 
@@ -157,7 +159,7 @@ A experiência adquirida e os resultados obtidos com a aplicação do Decreto-Le
 
 Tendo em conta estes factos e a inexistência de norma harmonizada aplicável a este tipo de produtos a nível comunitário, procede-se à revogação do Decreto-Lei n.º 128/99, de 21 de Abril, alterado pelo Decreto-Lei n.º 441/99, de 2 de Novembro, substituindo-o pelas disposições normativas do presente acto, com redacção actualizada e com um âmbito dos produtos abrangidos mais alargado, de forma que fiquem sujeitos a certificação obrigatória, todos os produtos em aço utilizados como armaduras em betão, complementando, também, desta forma, as disposições previstas no artigo 23.º do Decreto-Lei n.º 349-C/83, de 30 de Julho, relativas à obrigação de classificação ou homologação das armaduras de aço para betão.
 
-O presente decreto-lei foi notificado à Comissão Europeia na fase de projecto, em cumprimento do disposto na Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa ao procedimento de informação no domínio das normas e regras técnicas.
+O presente decreto-lei foi notificado à Comissão Europeia na fase de projecto, em cumprimento do disposto na Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa ao procedimento de informação no domínio das normas e regras técnicas.
 
 Foram consultadas as associações do sector e outras entidades com interesses na matéria.
 
@@ -189,7 +191,7 @@ O aço para utilização em armaduras para betão armado, definido no artigo ant
 
 2 - Nos processos de certificação, a recolha de amostras, a realização dos ensaios de controlo externo, bem como a elaboração dos relatórios de apreciação dos resultados dos ensaios de controlo interno e externo, ficam a cargo de entidades devidamente acreditadas para o efeito, no âmbito do Sistema Português da Qualidade.
 
-3 - O reconhecimento dos relatórios e dos certificados de conformidade emitidos como resultado de ensaios e inspecções num Estado membro da União Europeia, na Turquia, ou num Estado subscritor do Acordo sobre o Espaço Económico Europeu, deve efectuar-se de acordo com o disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 113/93, de 10 de Abril, que transpõe a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a>, do Conselho, de 21 de Dezembro de 1988, relativa aos produtos de construção, alterado e republicado pelo Decreto-Lei n.º 4/2007, de 8 de Janeiro.
+3 - O reconhecimento dos relatórios e dos certificados de conformidade emitidos como resultado de ensaios e inspecções num Estado membro da União Europeia, na Turquia, ou num Estado subscritor do Acordo sobre o Espaço Económico Europeu, deve efectuar-se de acordo com o disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 113/93, de 10 de Abril, que transpõe a Directiva n.º 89/106/CEE, do Conselho, de 21 de Dezembro de 1988, relativa aos produtos de construção, alterado e republicado pelo Decreto-Lei n.º 4/2007, de 8 de Janeiro.
 
 ###### Artigo 6.º — Fiscalização
 

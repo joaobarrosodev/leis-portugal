@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/55/2009/p/cons/20231229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-114453849
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-114453849
-  retrieved_at: '2026-10-22T12:16:26Z'
+  retrieved_at: '2026-12-18T10:19:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6214ba58ef087a14f73a0420232c0ea02b99dad4f2d345462c0708552ddb7221
+  source_sha256: a27163d90091eab995648c1e7cb5a5688d3b2061c81df04f093d45fba11a44fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:16:26Z'
+  generated_at: '2026-12-18T10:19:47Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-55-2009.versoes.json.
 reuse:
   status: permitted
@@ -172,14 +172,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:16:26Z'
+  checked_at: '2026-12-18T10:19:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 55/2009
-
-Decreto-Lei n.º 55/2009
 
 de 2 de Março
 
@@ -325,7 +323,7 @@ c) A promoção de acções no âmbito da educação e higiene alimentar.
 
 1 - As actividades escolares devem promover, com a participação activa dos alunos, hábitos alimentares saudáveis.
 
-2 - Os princípios dietéticos de qualidade e variedade a que devem obedecer as refeições servidas nos refeitórios escolares são definidos por orientações emanadas da Direcção-Geral de Inovação e Desenvolvimento Curricular e com observância das normas gerais de higiene e segurança alimentar a que estão sujeitos os géneros alimentícios, de acordo com o disposto nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, de 28 de Janeiro, e <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, de 29 de Abril, do Parlamento Europeu e do Conselho.
+2 - Os princípios dietéticos de qualidade e variedade a que devem obedecer as refeições servidas nos refeitórios escolares são definidos por orientações emanadas da Direcção-Geral de Inovação e Desenvolvimento Curricular e com observância das normas gerais de higiene e segurança alimentar a que estão sujeitos os géneros alimentícios, de acordo com o disposto nos Regulamentos (CE) n.os 178/2002, de 28 de Janeiro, e 852/2004, de 29 de Abril, do Parlamento Europeu e do Conselho.
 
 3 - Cabe às direcções regionais de educação apoiar e acompanhar a introdução e observância dos princípios e normas a que se refere o número anterior.
 

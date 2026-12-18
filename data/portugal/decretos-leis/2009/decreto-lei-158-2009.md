@@ -107,7 +107,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/158/2009/p/cons/20251205/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34517175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34517175
-  retrieved_at: '2026-10-22T11:48:17Z'
+  retrieved_at: '2026-12-18T10:20:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -118,7 +118,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:17Z'
+  generated_at: '2026-12-18T10:20:18Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-158-2009.versoes.json.
 reuse:
   status: permitted
@@ -217,6 +217,18 @@ relationships:
   target: celex:32021L2101
   label: null
   source: null
+- type: transposes
+  target: celex:31983L0349
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0065
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0051
+  label: null
+  source: null
 article_structure:
   article_count: 30
   section_count: 1
@@ -226,7 +238,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:17Z'
+  checked_at: '2026-12-18T10:20:18Z'
   warnings: []
   errors: []
 ---
@@ -237,17 +249,17 @@ O actual modelo nacional de normalização contabilística para as empresas come
 
 O POC foi, entretanto, objecto de sucessivas alterações, essencialmente motivadas pela necessidade de adaptação do modelo contabilístico nacional a instrumentos jurídicos comunitários. Assim:
 
-A adesão de Portugal à Comunidade Económica Europeia, em 1986, implicou, em relação às matérias contabilísticas, a obrigatoriedade de ajustamento dos nossos normativos à Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a> (Quarta Directiva), pelo que foi publicado, em 1989, o Decreto-Lei n.º 410/89, de 21 de Novembro, que procedeu a diversos ajustamentos e melhorias ao Plano Oficial de Contabilidade de 1977.
+A adesão de Portugal à Comunidade Económica Europeia, em 1986, implicou, em relação às matérias contabilísticas, a obrigatoriedade de ajustamento dos nossos normativos à Directiva n.º 78/660/CEE (Quarta Directiva), pelo que foi publicado, em 1989, o Decreto-Lei n.º 410/89, de 21 de Novembro, que procedeu a diversos ajustamentos e melhorias ao Plano Oficial de Contabilidade de 1977.
 
-Dois anos mais tarde, foi publicado o Decreto-Lei n.º 238/91, de 2 de Julho, que transpôs para a ordem jurídica interna o tratamento contabilístico de consolidação de contas, em consonância com o estabelecido na Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a> (Sétima Directiva) e introduziu novos ajustamentos ao POC de 1989, que consistiram em algumas modificações e no aditamento dos capítulos 13 e 14, respeitantes a normas de consolidação de contas e demonstrações financeiras consolidadas, respectivamente.
+Dois anos mais tarde, foi publicado o Decreto-Lei n.º 238/91, de 2 de Julho, que transpôs para a ordem jurídica interna o tratamento contabilístico de consolidação de contas, em consonância com o estabelecido na Directiva n.º 83/349/CEE (Sétima Directiva) e introduziu novos ajustamentos ao POC de 1989, que consistiram em algumas modificações e no aditamento dos capítulos 13 e 14, respeitantes a normas de consolidação de contas e demonstrações financeiras consolidadas, respectivamente.
 
-Outras alterações relevantes ao POC de 1989 foram introduzidas pelo Decreto-Lei n.º 44/99, de 12 de Fevereiro, que acolheu o sistema de inventário permanente e a demonstração dos resultados por funções, e pelo Decreto-Lei n.º 79/2003, de 23 de Abril, que introduziu a demonstração dos fluxos de caixa, pelo Decreto-Lei n.º 88/2004, de 20 de Abril, que estabeleceu as condições de aplicação do justo valor, transpondo para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0065" title="Link para Directiva da Comunidade Europeia">2001/65/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Setembro.
+Outras alterações relevantes ao POC de 1989 foram introduzidas pelo Decreto-Lei n.º 44/99, de 12 de Fevereiro, que acolheu o sistema de inventário permanente e a demonstração dos resultados por funções, e pelo Decreto-Lei n.º 79/2003, de 23 de Abril, que introduziu a demonstração dos fluxos de caixa, pelo Decreto-Lei n.º 88/2004, de 20 de Abril, que estabeleceu as condições de aplicação do justo valor, transpondo para a ordem jurídica nacional a Directiva n.º 2001/65/CE, do Parlamento Europeu e do Conselho, de 27 de Setembro.
 
-O Decreto-Lei n.º 35/2005, de 17 de Fevereiro, transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0051" title="Link para Directiva da Comunidade Europeia">2003/51/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à modernização das directivas contabilísticas, que alterou as Directivas n.os <a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a>, <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, <a href="eurlex.asp?ano=1986&id=386L0365" title="Link para Directiva da Comunidade Europeia">86/365/CEE</a> e <a href="eurlex.asp?ano=1991&id=391L0674" title="Link para Directiva da Comunidade Europeia">91/674/CEE</a>, do Conselho, relativas às contas anuais e às contas consolidadas de certas formas de sociedades, bancos e outras instituições financeiras e empresas de seguros visando assegurar a coerência entre a legislação contabilística comunitária e as normas internacionais de contabilidade (NIC), em vigor desde 1 de Maio de 2002. Através deste decreto-lei, o Estado Português exerceu a opção prevista no artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, com respeito à aplicação das normas internacionais de contabilidade.
+O Decreto-Lei n.º 35/2005, de 17 de Fevereiro, transpôs para a ordem jurídica interna a Directiva n.º 2003/51/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à modernização das directivas contabilísticas, que alterou as Directivas n.os 78/660/CEE, 83/349/CEE, 86/365/CEE e 91/674/CEE, do Conselho, relativas às contas anuais e às contas consolidadas de certas formas de sociedades, bancos e outras instituições financeiras e empresas de seguros visando assegurar a coerência entre a legislação contabilística comunitária e as normas internacionais de contabilidade (NIC), em vigor desde 1 de Maio de 2002. Através deste decreto-lei, o Estado Português exerceu a opção prevista no artigo 5.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, com respeito à aplicação das normas internacionais de contabilidade.
 
 No presente decreto-lei reafirma-se tal opção, agora no quadro do Sistema de Normalização Contabilística.
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a> veio estabelecer a adopção e a utilização, na Comunidade, das normas internacionais de contabilidade - International Accounting Standards (IAS) e International Financial Reporting Standards (IFRS) e interpretações conexas - International Financial Reporting Interpretations Committee (SIC/IFRIC), dando, assim, resposta às crescentes necessidades em matéria de relato financeiro no contexto das profundas alterações ocorridas nos últimos anos na conjuntura económica e financeira e que se traduzem, designadamente, por:
+O Regulamento (CE) n.º 1606/2002 veio estabelecer a adopção e a utilização, na Comunidade, das normas internacionais de contabilidade - International Accounting Standards (IAS) e International Financial Reporting Standards (IFRS) e interpretações conexas - International Financial Reporting Interpretations Committee (SIC/IFRIC), dando, assim, resposta às crescentes necessidades em matéria de relato financeiro no contexto das profundas alterações ocorridas nos últimos anos na conjuntura económica e financeira e que se traduzem, designadamente, por:
 
 Concentração de actividades empresariais a nível nacional, europeu e mundial;
 

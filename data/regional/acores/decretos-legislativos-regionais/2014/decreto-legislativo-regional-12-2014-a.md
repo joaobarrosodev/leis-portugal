@@ -94,18 +94,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/12/2014/a/cons/20230531/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2014-74477736
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2014-74477736
-  retrieved_at: '2026-10-22T12:06:25Z'
+  retrieved_at: '2026-12-18T10:02:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 52dc416b46889d296d32fcdd8a732e49c9525dee7b14c59eb2afe9206402ce46
+  source_sha256: ec3b69035110603c8fb81660335ade977c93e6c52c2a1ba9c8bc62e500932382
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:06:25Z'
+  generated_at: '2026-12-18T10:02:34Z'
   notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-12-2014-a.versoes.json.
 reuse:
   status: permitted
@@ -187,14 +187,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:06:25Z'
+  checked_at: '2026-12-18T10:02:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 12/2014/A
-
-Decreto Legislativo Regional n.º 12/2014/A
 
 SISTEMA DE INCENTIVOS PARA A COMPETITIVIDADE EMPRESARIAL - COMPETIR+
 
@@ -219,6 +217,8 @@ Neste contexto, o Governo Regional dos Açores decidiu criar o Sistema de Incent
 O COMPETIR+ encontra-se estruturado em subsistemas de incentivos que traduzem linhas de apoio específicas e adequadas ao estádio de desenvolvimento regional, procurando, nomeadamente, responder a necessidades das empresas nas vertentes do fomento do alargamento da base económica de exportação, da internacionalização, do urbanismo sustentável integrado, da inovação e qualificação, do empreendedorismo, do desenvolvimento local e, por último, da eficiência empresarial.
 
 Assim, a Assembleia Legislativa da Região Autónoma dos Açores, nos termos das disposições conjugadas do n.º 4 do artigo 112.º e da alínea a) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e dos artigos 37.º, da alínea g) do n.º 2 do artigo 54.º e da alínea j) do artigo 67.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, decreta o seguinte:
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
 
 ###### Artigo 1.º — Objeto
 
@@ -416,7 +416,7 @@ l) Transações ocorridas entre entidades participantes no projeto.
 
 ###### Artigo 8.º — Incentivos
 
-1 - O valor máximo do incentivo a conceder ao promotor, por projeto, não pode ser superior ao limite máximo do auxílio, indicado em percentagem de equivalente de subvenção bruta (ESB), constante do Mapa Nacional dos Auxílios Estatais com Finalidade Regional para o período de 2014-2020, ou ultrapassar o limite previsto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1407" title="Link para Regulamento da Comunidade Europeia">1407/2013</a>, da Comissão, de 18 de dezembro, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, relativo aos auxílios de minimis, consoante o enquadramento aplicável ao respetivo Subsistema de Incentivos.
+1 - O valor máximo do incentivo a conceder ao promotor, por projeto, não pode ser superior ao limite máximo do auxílio, indicado em percentagem de equivalente de subvenção bruta (ESB), constante do Mapa Nacional dos Auxílios Estatais com Finalidade Regional para o período de 2014-2020, ou ultrapassar o limite previsto no Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, relativo aos auxílios de minimis, consoante o enquadramento aplicável ao respetivo Subsistema de Incentivos.
 
 2 - Os incentivos a conceder podem revestir a forma de incentivo não reembolsável, de incentivo reembolsável sem juros e de prémio de realização.
 
@@ -712,11 +712,11 @@ a) Orientações Comunitárias relativas aos auxílios estatais com finalidade r
 
 b) Regulamento Geral de Isenção por Categoria que declara certas categorias de auxílios compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia;
 
-c) Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1407" title="Link para Regulamento da Comunidade Europeia">1407/2013</a>, da Comissão, de 18 de dezembro, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis;
+c) Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis;
 
-d) Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1301" title="Link para Regulamento da Comunidade Europeia">1301/2013</a>, do Parlamento Europeu e do Conselho, de 17 de dezembro, relativo ao Fundo Europeu de Desenvolvimento Regional e que estabelece disposições específicas relativas ao objetivo de investimento no crescimento e no emprego;
+d) Regulamento (UE) n.º 1301/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, relativo ao Fundo Europeu de Desenvolvimento Regional e que estabelece disposições específicas relativas ao objetivo de investimento no crescimento e no emprego;
 
-e) Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1303" title="Link para Regulamento da Comunidade Europeia">1303/2013</a>, do Parlamento Europeu e do Conselho, de 17 de dezembro, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas.
+e) Regulamento (UE) n.º 1303/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas.
 
 > Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
 

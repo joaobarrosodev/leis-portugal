@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/50/2013/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-58361867
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-58361867
-  retrieved_at: '2026-10-22T11:55:38Z'
+  retrieved_at: '2026-12-18T10:25:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 334055edbf9fb7a20390f085efdadab579a6f2aa989b25b93c406e03781c16fc
+  source_sha256: c28ebce6851d73efc45d2a02225b75f411927406835f969d51ce32fa367fe87a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:38Z'
+  generated_at: '2026-12-18T10:25:05Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-50-2013.versoes.json.
 reuse:
   status: permitted
@@ -149,14 +149,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:38Z'
+  checked_at: '2026-12-18T10:25:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 50/2013
-
-Decreto-Lei n.º 50/2013
 
 de 16 de abril
 
@@ -196,7 +194,7 @@ Para efeitos do presente decreto-lei, considera-se:
 
 a) «Bebidas alcoólicas», cerveja, vinhos, outras bebidas fermentadas, produtos intermédios, bebidas espirituosas ou equiparadas e bebidas não espirituosas tal como definidas na alínea c);
 
-b) «Bebida espirituosa», toda a bebida que seja como tal definida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0110" title="Link para Regulamento da Comunidade Europeia">110/2008</a>, do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, ou toda a bebida a esta equiparada nos termos do artigo 66.º do Código dos Impostos Especiais de Consumo, aprovado pelo Decreto-Lei n.º 73/2010, de 21 de junho;
+b) «Bebida espirituosa», toda a bebida que seja como tal definida pelo Regulamento (CE) n.º 110/2008, do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, ou toda a bebida a esta equiparada nos termos do artigo 66.º do Código dos Impostos Especiais de Consumo, aprovado pelo Decreto-Lei n.º 73/2010, de 21 de junho;
 
 c) «Bebida não espirituosa», toda a bebida que, por fermentação, destilação ou adição, contenha um título alcoométrico superior a 0,5 % vol, mas inferior ao definido para as bebidas referidas na alínea anterior;
 

@@ -93,7 +93,8 @@
     "174689014",
     "174689015",
     "174689016"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -102,8 +103,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2021-11-20",
-   "changed_by": [],
-   "markdown": "Lei n.º 58/2013\n\nde 20 de agosto\n\nAprova os requisitos de acesso e de exercício da atividade de perito qualificado para a certificação energética e de técnico de instalação e manutenção de edifícios e sistemas, conformando-o com a disciplina da Lei n.º 9/2009, de 4 de março, que transpôs a Diretiva n.º <a href=\"eurlex.asp?ano=2005&id=305L0036\" title=\"Link para Directiva da Comunidade Europeia\">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20"
+   ],
+   "markdown": "de 20 de agosto\n\nAprova os requisitos de acesso e de exercício da atividade de perito qualificado para a certificação energética e de técnico de instalação e manutenção de edifícios e sistemas, conformando-o com a disciplina da Lei n.º 9/2009, de 4 de março, que transpôs a Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20"
   },
   "169886481": {
    "fragment_id": "169885986",
@@ -111,7 +114,7 @@
    "heading": "Artigo 1.º — Objeto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objeto\n\n1 - A presente lei estabelece os requisitos de acesso e de exercício da atividade dos seguintes profissionais:\n\na) Perito qualificado para a certificação energética (PQ);\n\nb) Técnico de instalação e manutenção de edifícios e sistemas (TIM).\n\n2 - Os profissionais referidos no número anterior são técnicos do sistema de certificação energética (SCE), aprovado pelo Decreto-Lei n.º 118/2013, de 20 de agosto.\n\n3 - A presente lei visa ainda implementar, no âmbito da atividade dos profissionais referidos nos números anteriores, a disciplina da Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto, que transpõe para a ordem jurídica interna a Diretiva n.º <a href=\"eurlex.asp?ano=2005&id=305L0036\" title=\"Link para Directiva da Comunidade Europeia\">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais."
+   "markdown": "###### Artigo 1.º — Objeto\n\n1 - A presente lei estabelece os requisitos de acesso e de exercício da atividade dos seguintes profissionais:\n\na) Perito qualificado para a certificação energética (PQ);\n\nb) Técnico de instalação e manutenção de edifícios e sistemas (TIM).\n\n2 - Os profissionais referidos no número anterior são técnicos do sistema de certificação energética (SCE), aprovado pelo Decreto-Lei n.º 118/2013, de 20 de agosto.\n\n3 - A presente lei visa ainda implementar, no âmbito da atividade dos profissionais referidos nos números anteriores, a disciplina da Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto, que transpõe para a ordem jurídica interna a Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais."
   },
   "169886482": {
    "fragment_id": "169885987",
@@ -223,7 +226,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 58/2013\n\nde 20 de agosto\n\nAprova os requisitos de acesso e de exercício da atividade de perito qualificado para a certificação energética e de técnico de instalação e manutenção de edifícios e sistemas, conformando-o com a disciplina da Lei n.º 9/2009, de 4 de março, que transpôs a Diretiva n.º <a href=\"eurlex.asp?ano=2005&id=305L0036\" title=\"Link para Directiva da Comunidade Europeia\">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 20 de agosto\n\nAprova os requisitos de acesso e de exercício da atividade de perito qualificado para a certificação energética e de técnico de instalação e manutenção de edifícios e sistemas, conformando-o com a disciplina da Lei n.º 9/2009, de 4 de março, que transpôs a Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "174527173": {
    "fragment_id": "169885988",
@@ -261,7 +264,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20"
    ],
-   "markdown": "###### Artigo 1.º — Objeto\n\n1 - A presente lei estabelece os requisitos de acesso e de exercício da atividade dos seguintes profissionais:\n\na) Perito qualificado para a certificação energética (PQ);\n\nb) Técnico de instalação e manutenção de edifícios e sistemas (TIM).\n\n2 - Os profissionais referidos no número anterior são técnicos do sistema de certificação energética (SCE), aprovado pelo Decreto-Lei n.º 118/2013, de 20 de agosto.\n\n3 - A presente lei visa ainda implementar, no âmbito da atividade dos profissionais referidos nos números anteriores, a disciplina da Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto, que transpõe para a ordem jurídica interna a Diretiva n.º <a href=\"eurlex.asp?ano=2005&id=305L0036\" title=\"Link para Directiva da Comunidade Europeia\">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais.\n\n> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20"
+   "markdown": "###### Artigo 1.º — Objeto\n\n1 - A presente lei estabelece os requisitos de acesso e de exercício da atividade dos seguintes profissionais:\n\na) Perito qualificado para a certificação energética (PQ);\n\nb) Técnico de instalação e manutenção de edifícios e sistemas (TIM).\n\n2 - Os profissionais referidos no número anterior são técnicos do sistema de certificação energética (SCE), aprovado pelo Decreto-Lei n.º 118/2013, de 20 de agosto.\n\n3 - A presente lei visa ainda implementar, no âmbito da atividade dos profissionais referidos nos números anteriores, a disciplina da Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto, que transpõe para a ordem jurídica interna a Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais.\n\n> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20"
   },
   "174689003": {
    "fragment_id": "169885987",

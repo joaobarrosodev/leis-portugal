@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/469/2009/p/cons/20220816/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-74964439
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-74964439
-  retrieved_at: '2026-10-22T12:07:02Z'
+  retrieved_at: '2026-12-18T10:33:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d6c44ee6192bc060e8390dd7166fe0b0b76cbadf76b6d9125311f3aaca7ef1a3
+  source_sha256: f55bdd204f1bd561da775bf2fe04ec82674c12c2860ea63a954f564108758509
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:07:02Z'
+  generated_at: '2026-12-18T10:33:15Z'
   notes: 4 versão(ões); histórico completo em portaria-469-2009.versoes.json.
 reuse:
   status: permitted
@@ -147,6 +147,10 @@ relationships:
   target: celex:32006L0024
   label: null
   source: http://data.europa.eu/eli/dir/2006/24/oj
+- type: transposes
+  target: celex:32006L0024
+  label: null
+  source: null
 article_structure:
   article_count: 10
   section_count: 0
@@ -156,18 +160,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:07:02Z'
+  checked_at: '2026-12-18T10:33:15Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 469/2009
 
-Portaria n.º 469/2009
-
 de 6 de Maio
 
-A Lei n.º 32/2008, de 17 de Julho, procedeu à transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0024" title="Link para Directiva da Comunidade Europeia">2006/24/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa à conservação de dados gerados ou tratados no contexto da oferta de serviços de comunicações electrónicas publicamente disponíveis ou de redes públicas de comunicações.
+A Lei n.º 32/2008, de 17 de Julho, procedeu à transposição para a ordem jurídica interna da Directiva n.º 2006/24/CE, do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa à conservação de dados gerados ou tratados no contexto da oferta de serviços de comunicações electrónicas publicamente disponíveis ou de redes públicas de comunicações.
 
 No quadro da regulamentação imposta por aquela directiva, a Lei n.º 32/2008, de 17 de Julho, veio criar a obrigação de os fornecedores de serviços de comunicações electrónicas publicamente disponíveis ou de uma rede pública de comunicações conservarem certos dados de comunicação especificamente definidos, para que possam ser acedidos pelas autoridades competentes, exclusivamente para fins de investigação, detecção e repressão de crimes graves.
 
@@ -196,6 +198,8 @@ Assim:
 Ao abrigo do disposto no n.º 3 do artigo 7.º da Lei n.º 32/2008, de 17 de Julho, no n.º 3 do artigo 94.º do Código de Processo Penal e no n.º 3 do artigo 176.º do Código de Processo Civil:
 
 Manda o Governo, pelo Ministro da Administração Interna, da Justiça e das Obras Públicas, Transportes e Comunicações, o seguinte:
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 ###### Artigo 1.º — Objecto
 

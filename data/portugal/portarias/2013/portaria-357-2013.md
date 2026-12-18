@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/357/2013/p/cons/20161216/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-71047575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-71047575
-  retrieved_at: '2026-10-22T12:04:15Z'
+  retrieved_at: '2026-12-18T10:34:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a71e70c55b20fe392065eb31a569163b499c2da5169c9e096bf5a3c3d30a3a52
+  source_sha256: 6aa6c0debba104c57c79cafa80b887b68d94c2f69a1ab1a2cdaa2b99fe5fa38e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:04:15Z'
+  generated_at: '2026-12-18T10:34:02Z'
   notes: 4 versão(ões); histórico completo em portaria-357-2013.versoes.json.
 reuse:
   status: permitted
@@ -171,20 +171,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:04:15Z'
+  checked_at: '2026-12-18T10:34:02Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 357/2013
 
-Portaria n.º 357/2013
-
 de 10 de dezembro
 
 O acordo alcançado na reforma da Política Agrícola Comum para o período de 2014-2018, confirmou a continuidade do regime de apoio à competitividade do sector vitivinícola nacional e do respetivo envelope financeiro atribuído a Portugal.
 
-Concluída a negociação que procedeu à revisão do regime de apoio à reestruturação e reconversão das vinhas estabelecido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro, e no Regulamento n.º 555/2008, da Comissão, de 27 de junho, com as alterações entretanto introduzidas os normativos nacionais a este novo quadro comunitário para efeitos da operacionalização desta medida, a qual constitui um dos instrumentos privilegiados de melhoria da competitividade do sector e da qualidade dos seus produtos.
+Concluída a negociação que procedeu à revisão do regime de apoio à reestruturação e reconversão das vinhas estabelecido no Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro, e no Regulamento n.º 555/2008, da Comissão, de 27 de junho, com as alterações entretanto introduzidas os normativos nacionais a este novo quadro comunitário para efeitos da operacionalização desta medida, a qual constitui um dos instrumentos privilegiados de melhoria da competitividade do sector e da qualidade dos seus produtos.
 
 Considerando a recetividade que esta medida tem encontrado junto do sector, considera-se oportuno promover um conjunto de alterações destinadas a precisar determinados conceitos, tornando, com isso, o regime mais claro, bem como, efetuar ajustamentos ao atual quadro legal desta medida, para simplificar os procedimentos administrativos, as formas e níveis de ajuda e todos os aspetos inerentes à sua implementação e execução.
 
@@ -194,9 +192,11 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado da Agricultura, ao abrigo do disposto no artigo 2.º do Decreto-Lei n.º 83/97, de 9 de abril, o seguinte:
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 ###### Artigo 1.º — Objeto
 
-1 - A presente portaria estabelece, para o continente, no âmbito do programa nacional, as normas complementares de execução do regime de apoio à reestruturação e reconversão das vinhas (VITIS), para o período 2014-2018, previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro.
+1 - A presente portaria estabelece, para o continente, no âmbito do programa nacional, as normas complementares de execução do regime de apoio à reestruturação e reconversão das vinhas (VITIS), para o período 2014-2018, previsto no Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro.
 
 2 - O Instituto da Vinha e do Vinho, I. P. (IVV, I.P.) e o Instituto de Financiamento da Agricultura e Pescas, I P. (IFAP, I.P.) estabelecem as normas complementares, de caráter técnico e específico, de aplicação da presente portaria, as quais constituem um manual, publicitado nos sítios da internet do IVV, I.P. e do IFAP, I.P.
 
@@ -478,7 +478,7 @@ ii) Quando a área executada for inferior em mais de 6% e 0,5 ha em relação à
 
 5 - Nos casos referidos nas alíneas a) e b) do número anterior em que se verifique que a execução foi inferior a 80 % da área objeto de candidatura, por causa imputável ao viticultor, este não poderá candidatar-se nas duas campanhas seguintes à campanha de apresentação do pedido de pagamento, ou, no caso de pagamentos antecipados, à comunicação da execução do investimento.
 
-6 - Nos casos de força maior ou em situações excecionais, na aceção do artigo 31.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0073" title="Link para Regulamento da Comunidade Europeia">73/2009</a>, do Conselho, de 19 de janeiro, não se aplica o disposto na alínea b) do n.º 4.
+6 - Nos casos de força maior ou em situações excecionais, na aceção do artigo 31.º do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de janeiro, não se aplica o disposto na alínea b) do n.º 4.
 
 7 - O disposto no n.º 4 é aplicável à compensação financeira por perda de receita, havendo lugar à sua recuperação em função da área que foi efetivamente executada, ou caso a referida compensação ainda não tenha sido paga, ao respetivo recálculo.
 
@@ -516,7 +516,7 @@ ii) Quando a área executada for inferior em mais de 6% e 0,5 ha em relação à
 
 a) Garantia bancária ou seguro-caução prestados por entidade que se encontre inscrita no registo especial do Banco de Portugal ou na lista das instituições habilitadas a prestar serviços no país, publicada por aquele banco, nos termos dos artigos 65.º, 67.º e 68.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, republicado pelo Decreto-Lei n.º 1/2008, de 3 de janeiro, alterado pelo Decreto-Lei n.º 63-A/2013, de 10 de maio;
 
-b) Depósito em dinheiro, efetuado por transferência bancária ou através de cheque visado, de acordo com os artigos 12.º e 13.º do Regulamento de Execução (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0282" title="Link para Regulamento da Comunidade Europeia">282/2012</a>, da Comissão, de 28 de março;
+b) Depósito em dinheiro, efetuado por transferência bancária ou através de cheque visado, de acordo com os artigos 12.º e 13.º do Regulamento de Execução (UE) n.º 282/2012, da Comissão, de 28 de março;
 
 c) Fundos bloqueados num banco, correspondentes a depósitos caução.
 
@@ -574,7 +574,7 @@ i) Acompanhar as missões comunitárias de controlo realizadas ao organismo paga
 
 j) Assegurar a interlocução com as instâncias comunitárias, no Comité de Gestão e Grupo Conselho, no âmbito da Organização Comum dos Mercados Agrícolas;
 
-k) Remeter à Comissão os elementos a que se refere o artigo 35.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho.
+k) Remeter à Comissão os elementos a que se refere o artigo 35.º do Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho.
 
 3 - Compete ao IFAP, I.P.:
 
@@ -596,13 +596,13 @@ h) Colaborar com o IVV, I.P., na elaboração da regulamentação relativa à ap
 
 i) Disponibilizar ao IVV, I.P., a informação necessária ao acompanhamento da execução e à avaliação da medida;
 
-j) Remeter ao IVV, I. P., até 15 de novembro de cada ano, os elementos a que se refere o anexo VIII-A do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho;
+j) Remeter ao IVV, I. P., até 15 de novembro de cada ano, os elementos a que se refere o anexo VIII-A do Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho;
 
-k) Remeter ao IVV, I.P., até 31 de dezembro de cada ano, os elementos a que se referem os anexos VI e VII do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho;
+k) Remeter ao IVV, I.P., até 31 de dezembro de cada ano, os elementos a que se referem os anexos VI e VII do Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho;
 
-l) Exercer as demais funções de organismo pagador das despesas financiadas no âmbito desta medida, na aceção do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1290" title="Link para Regulamento da Comunidade Europeia">1290/2005</a>, do Conselho, de 21 de junho, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0885" title="Link para Regulamento da Comunidade Europeia">885/2006</a>, da Comissão, de 21 de junho;
+l) Exercer as demais funções de organismo pagador das despesas financiadas no âmbito desta medida, na aceção do Regulamento (CE) n.º 1290/2005, do Conselho, de 21 de junho, e do Regulamento (CE) n.º 885/2006, da Comissão, de 21 de junho;
 
-m) As competências previstas nas alíneas a), b), d) e e) podem ser delegadas, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0885" title="Link para Regulamento da Comunidade Europeia">885/2006</a>, da Comissão, de 21 de junho, e do Decreto-Lei n.º 22/2013, de 15 de fevereiro.
+m) As competências previstas nas alíneas a), b), d) e e) podem ser delegadas, nos termos do Regulamento (CE) n.º 885/2006, da Comissão, de 21 de junho, e do Decreto-Lei n.º 22/2013, de 15 de fevereiro.
 
 4 - Compete às DRAP:
 

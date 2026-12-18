@@ -206,7 +206,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/138/2012/p/cons/20260608/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-114321099
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-114321099
-  retrieved_at: '2026-10-22T12:15:58Z'
+  retrieved_at: '2026-12-18T10:23:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -217,7 +217,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:58Z'
+  generated_at: '2026-12-18T10:23:26Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-138-2012.versoes.json.
 reuse:
   status: permitted
@@ -336,6 +336,14 @@ relationships:
   target: celex:32011L0094
   label: null
   source: http://data.europa.eu/eli/dir/2011/94/oj
+- type: transposes
+  target: celex:32006L0126
+  label: null
+  source: null
+- type: transposes
+  target: celex:32011L0094
+  label: null
+  source: null
 article_structure:
   article_count: 80
   section_count: 63
@@ -345,20 +353,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:58Z'
+  checked_at: '2026-12-18T10:23:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 138/2012
 
-Decreto-Lei n.º 138/2012
-
 de 5 de julho
 
-O presente diploma introduz diversas alterações ao Código da Estrada e aprova o novo Regulamento da Habilitação Legal para Conduzir, transpondo parcialmente para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0126" title="Link para Directiva da Comunidade Europeia">2006/126/CE</a>, do Parlamento Europeu e do Conselho, de 20 de dezembro, relativa à carta de condução, na redação dada pela Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0094" title="Link para Directiva da Comunidade Europeia">2011/94/UE</a>, da Comissão, de 28 de novembro.
+O presente diploma introduz diversas alterações ao Código da Estrada e aprova o novo Regulamento da Habilitação Legal para Conduzir, transpondo parcialmente para a ordem jurídica interna a Diretiva n.º 2006/126/CE, do Parlamento Europeu e do Conselho, de 20 de dezembro, relativa à carta de condução, na redação dada pela Diretiva n.º 2011/94/UE, da Comissão, de 28 de novembro.
 
-Apesar dos progressos na harmonização das normas relativas à carta de condução, operados pela Diretiva n.º <a href="eurlex.asp?ano=1991&id=391L0439" title="Link para Directiva da Comunidade Europeia">91/439/CEE</a>, do Conselho, de 29 de julho, alterada pelas Diretivas n.os <a href="eurlex.asp?ano=1996&id=396L0047" title="Link para Directiva da Comunidade Europeia">96/47/CE</a>, do Conselho, de 23 de julho, <a href="eurlex.asp?ano=1997&id=397L0026" title="Link para Directiva da Comunidade Europeia">97/26/CE</a>, do Conselho, de 2 de junho, <a href="eurlex.asp?ano=2000&id=300L0056" title="Link para Directiva da Comunidade Europeia">2000/56/CE</a>, da Comissão, de 14 de setembro, <a href="eurlex.asp?ano=2006&id=306L0103" title="Link para Directiva da Comunidade Europeia">2006/103/CE</a>, do Conselho, de 20 de novembro, <a href="eurlex.asp?ano=2008&id=308L0065" title="Link para Directiva da Comunidade Europeia">2008/65/CE</a>, da Comissão, de 27 de junho, e <a href="eurlex.asp?ano=2009&id=309L0112" title="Link para Directiva da Comunidade Europeia">2009/112/CE</a>, da Comissão, de 25 de agosto, verificou-se que subsistiam ainda divergências significativas entre os vários Estados membros da União Europeia na matéria, designadamente no que se refere à utilização de modelos nacionais de cartas de condução e aos prazos de validade dos títulos. Era, assim, necessário rever e adequar o quadro legal europeu em vigor.
+Apesar dos progressos na harmonização das normas relativas à carta de condução, operados pela Diretiva n.º 91/439/CEE, do Conselho, de 29 de julho, alterada pelas Diretivas n.os 96/47/CE, do Conselho, de 23 de julho, 97/26/CE, do Conselho, de 2 de junho, 2000/56/CE, da Comissão, de 14 de setembro, 2006/103/CE, do Conselho, de 20 de novembro, 2008/65/CE, da Comissão, de 27 de junho, e 2009/112/CE, da Comissão, de 25 de agosto, verificou-se que subsistiam ainda divergências significativas entre os vários Estados membros da União Europeia na matéria, designadamente no que se refere à utilização de modelos nacionais de cartas de condução e aos prazos de validade dos títulos. Era, assim, necessário rever e adequar o quadro legal europeu em vigor.
 
 Por via do presente diploma visa-se harmonizar os prazos de validade, os requisitos de aptidão física e mental e os requisitos para obtenção dos títulos de condução emitidos pelos diversos Estados membros da União Europeia e do espaço económico europeu.
 
@@ -382,7 +388,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma transpõe parcialmente para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0126" title="Link para Directiva da Comunidade Europeia">2006/126/CE</a>, do Parlamento Europeu e do Conselho, de 20 de dezembro, alterada pelas Diretivas n.os <a href="eurlex.asp?ano=2009&id=309L0113" title="Link para Directiva da Comunidade Europeia">2009/113/CE</a>, da Comissão, de 25 de agosto, e <a href="eurlex.asp?ano=2011&id=311L0094" title="Link para Directiva da Comunidade Europeia">2011/94/UE</a>, da Comissão, de 28 de novembro, relativas à carta de condução, procedendo, para tanto, à:
+O presente diploma transpõe parcialmente para a ordem jurídica interna a Diretiva n.º 2006/126/CE, do Parlamento Europeu e do Conselho, de 20 de dezembro, alterada pelas Diretivas n.os 2009/113/CE, da Comissão, de 25 de agosto, e 2011/94/UE, da Comissão, de 28 de novembro, relativas à carta de condução, procedendo, para tanto, à:
 
 a) Alteração ao Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de maio, alterado pelos Decretos-Leis n.os 44/2005, de 23 de fevereiro, 113/2008, de 1 de julho, e 113/2009, de 18 de maio, e pelas Leis n.os 78/2009, de 13 de agosto, e 46/2010, de 7 de setembro;
 
@@ -870,9 +876,9 @@ Referendado em 24 de junho de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## Anexo — [a que refere a alínea b) do artigo 1.º]
+## Anexo — Regulamento da Habilitação Legal para Conduzir
 
-REGULAMENTO DA HABILITAÇÃO LEGAL PARA CONDUZIR
+[a que refere a alínea b) do artigo 1.º]
 
 ## Título I — Títulos de condução
 
@@ -2882,9 +2888,9 @@ Esta página contém as menções específicas numeradas da seguinte forma:
 
 > Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
-## Anexo IV — (a que se referem os artigos 10.º a 12.º do Regulamento da Habilitação Legal para Conduzir)
+## Anexo IV — Disposições relativas às licenças e autorizações especiais de condução
 
-Disposições relativas às licenças e autorizações especiais de condução
+(a que se referem os artigos 10.º a 12.º do Regulamento da Habilitação Legal para Conduzir)
 
 #### Secção A — Licença especial de condução de ciclomotores
 
@@ -3166,9 +3172,9 @@ b) Os condutores do Grupo 2 devem ser submetidos a exames regulares com a period
 
 > Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01
 
-## Anexo VI — (a que se refere o artigo 23.º do Regulamento da Habilitação Legal para Conduzir)
+## Anexo VI — Normas mínimas relativas à aptidão psicológica para a condução de um veículo a motor áreas, aptidões e competências a avaliar
 
-Normas mínimas relativas à aptidão psicológica para a condução de um veículo a motor áreas, aptidões e competências a avaliar
+(a que se refere o artigo 23.º do Regulamento da Habilitação Legal para Conduzir)
 
 #### Secção I — Quadros de avaliação
 
@@ -6160,222 +6166,6 @@ Conjunto composto por um veículo de exame da categoria D e por um reboque massa
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913)
 
-## Anexo VIII — (a que se refere o n.º 5 do artigo 37.º do Regulamento da Habilitação Legal para Conduzir)
+## Anexo VIII — Conteúdo programático da prova teórica do exame especial de condução
 
-Conteúdo programático da prova teórica do exame especial de condução
-
-A - Módulo comum
-
-Condução
-
-1 - Conjunto de tomada de decisões:
-
-a) Decisões incorretas conducentes a situações perigosas;
-
-b) Características do processo da tomada de decisão, durante a condução;
-
-c) Atitudes e os motivos que diferenciam um condutor seguro daquele que conduz de forma perigosa;
-
-d) O papel que pode desempenhar o estado emocional na segurança rodoviária;
-
-e) Influência da perceção e aceitação de risco na condução;
-
-f) Influência sobre o comportamento do condutor das interpretações feitas sobre o comportamento dos outros utentes da via.
-
-2 - Aptidões e capacidades físicas para o exercício de uma condução segura:
-
-a) Complexidade da circulação rodoviária;
-
-b) A importância da manutenção das aptidões e das capacidades físicas em perfeitas condições para o exercício da condução;
-
-c) A importância do desempenho dos sentidos, especialmente da visão, para uma condução segura;
-
-d) Importância dos mecanismos de atenção na condução;
-
-e) Impacto das distrações nos acidentes de trânsito;
-
-f) Importância das capacidades motoras para conduzir com segurança.
-
-3 - Segurança ativa e passiva:
-
-a) Sistemas de segurança ativa e passiva dos veículos a motor;
-
-b) Importância de uma boa utilização dos vários elementos de segurança;
-
-c) Principais regras de manutenção e cuidado do veículo e todos os seus sistemas de segurança;
-
-d) Importância da utilização de sistemas de retenção para crianças.
-
-4 - Condução defensiva:
-
-a) Conceito e os princípios da condução defensiva;
-
-b) Eficácia de uma condução defensiva para reduzir acidentes de trânsito;
-
-c) Regras e comportamentos de condução defensiva;
-
-d) Importância do comportamento do condutor na prevenção dos acidentes;
-
-e) Comportamento adequado para conduzir em condições meteorológicas adversas;
-
-f) Condução.
-
-5 - Ecocondução:
-
-a) Conceito e princípios da ecocondução;
-
-b) Eficácia da adoção da ecocondução;
-
-c) Regras e boas práticas conducentes à ecocondução.
-
-6 - Grupos de risco:
-
-a) Grupos particularmente sensíveis às condições de trânsito;
-
-b) Razões que tornam as crianças as mais vulneráveis aos acidentes;
-
-c) Tipo de jovens que aparece com maior frequência nas estatísticas de acidentes;
-
-d) Peões - o grupo de maior risco nos acidentes;
-
-e) Razões que tornam os idosos vulneráveis aos acidentes;
-
-f) Problemas enfrentados pelos condutores de velocípedes como utentes da via;
-
-g) Estratégias para evitar os acidentes com estes grupos de risco.
-
-7 - Regras de trânsito:
-
-a) Princípios e valores que devem nortear o comportamento do condutor durante a condução em vias públicas;
-
-b) A importância do cumprimento das regras de trânsito na segurança rodoviária;
-
-c) Responsabilidades sociais e legais decorrentes da violação das regras de trânsito;
-
-d) Principais normas de comportamento a cumprir durante a condução.
-
-B - Módulo específico intercalar
-
-Fatores de risco
-
-1 - Velocidade:
-
-a) Velocidade excessiva ou inadequada como importante fator de risco, na condução;
-
-b) Velocidade adotada às características da via, do veículo e do estado do condutor;
-
-c) Influência da velocidade na capacidade do condutor para o exercício de uma condução em segurança;
-
-d) Perigos da velocidade excessiva ou inadequada, no exercício de algumas manobras, como em travagens, contorno de obstáculos ou descrição de curvas.
-
-2 - Álcool:
-
-a) Influência do álcool nos acidentes rodoviários;
-
-b) Efeitos do álcool na capacidade de conduzir;
-
-c) Fatores que potenciam o aumento do TAS;
-
-d) Perigo que representa conduzir sob influência do álcool;
-
-e) Responsabilidade contraordenacional, civil e criminal, resultante da condução sob a influência do álcool.
-
-3 - Substâncias psicotrópicas:
-
-a) Principais drogas de abuso e sua influência sobre a capacidade de conduzir;
-
-b) Riscos reais da condução sob a influência de certas drogas;
-
-c) Características distintivas dos principais grupos de drogas de abuso;
-
-d) Relação entre o consumo de determinadas substâncias lícitas, como o café, o chá e o tabaco, e a condução.
-
-4 - Doenças e medicamentos:
-
-a) Doenças que podem alterar a capacidade para conduzir com segurança;
-
-b) Influência da depressão e das alergias na capacidade para conduzir;
-
-c) Risco para a segurança rodoviário do exercício da condução e consumo de determinados medicamentos;
-
-d) Importância do conhecimento sobre a doença e sobre os medicamentos prescritos para garantir a segurança nas vias públicas;
-
-e) Consciência da necessidade de estar em boas condições físicas e emocionais antes de iniciar a condução.
-
-C - Módulo comum final
-
-Acidentes de viação
-
-1 - Compreensão do problema:
-
-a) Extensão real dos acidentes rodoviários, problemas sociais e económicos deles decorrentes;
-
-b) Identificar os acidentes de trânsito como um problema de saúde pública que afeta a todos;
-
-c) Fatores de risco que influenciam os acidentes, sobre os quais se pode atuar;
-
-d) Repercussões do comportamento do condutor na maior parte dos acidentes;
-
-e) Outras variáveis associadas às taxas elevadas de acidentes.
-
-2 - Dinâmica de um impacto e suas consequências:
-
-a) Conceitos gerais sobre a dinâmica de um acidente para avaliar a real magnitude das forças que nele intervêm;
-
-b) Principais tipos de lesões produzidas pelos acidentes;
-
-c) Lesões consoante o tipo de acidente (colisão frontal, laterais, alcance e retorno);
-
-d) Lesões determinadas em função do tipo de veículo (automóveis ligeiros de passageiros, automóveis pesados, bicicletas e motociclos);
-
-e) Características das lesões geralmente sofridas pelo peão atropelado.
-
-3 - Medidas em caso de acidente:
-
-a) Atuação adequada em caso de acidente;
-
-b) Regra mnemónica P. A. S. (Proteger, Alertar e Socorrer);
-
-c) Ações mínimas para proteção do local do acidente, as pessoas nele envolvidas, os outros condutores que se aproximam do local e as pessoas que prestam auxílio;
-
-d) Comportamento adequado para alertar com eficácia os serviços de emergência;
-
-e) Princípios básicos de socorrismo para prestar assistência às vítimas até à chegada dos serviços de emergência.
-
-4 - Sonolência:
-
-a) Impacto da sonolência nos acidentes de rodoviários;
-
-b) Efeitos produzidos pela sonolência nos condutores;
-
-c) Principais causas de sonolência durante a condução;
-
-d) Prevenir a sonolência ao volante;
-
-e) Relação entre a síndroma da apneia obstrutiva do sono e os acidentes rodoviários.
-
-5 - Fadiga:
-
-a) Impacto da fadiga nos acidentes de viação;
-
-b) Fatores que podem aumentar o aparecimento da fadiga;
-
-c) Alterações que o cansaço pode produzir nos condutores;
-
-d) Riscos de conduzir cansado;
-
-e) Meios de evitar a fadiga ao volante;
-
-f) Importância para a segurança dos condutores profissionais, o respeito pelas normas sobre tempos de condução e de repouso.
-
-6 - Stress:
-
-a) Impacto do stress sobre acidentes rodoviários;
-
-b) Stress: diversas fases;
-
-c) Tipos de situações desgastantes para a maioria dos condutores;
-
-d) Efeitos do stress na condução;
-
-e) Meios para mitigar os efeitos do stress ao volante.
+(a que se refere o n.º 5 do artigo 37.º do Regulamento da Habilitação Legal para Conduzir)

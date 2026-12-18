@@ -109,18 +109,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/236/2005/p/cons/20190416/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-122110910
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-122110910
-  retrieved_at: '2026-10-22T12:25:53Z'
+  retrieved_at: '2026-12-18T10:13:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 9837644ae8e6f6c367aecd5d620dbbb5f394c1c0b0594d4862b8ec8bb49fe71d
+  source_sha256: eb611e2e68e51ee93e42ab627f28736b4c4925477c3ea4bb2dbf442c610feb77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:25:53Z'
+  generated_at: '2026-12-18T10:13:04Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-236-2005.versoes.json.
 reuse:
   status: permitted
@@ -247,6 +247,18 @@ relationships:
   target: eli:http://data.europa.eu/eli/dir/1988
   label: null
   source: http://data.europa.eu/eli/dir/1988
+- type: transposes
+  target: celex:31997L0068
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0063
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0026
+  label: null
+  source: null
 article_structure:
   article_count: 29
   section_count: 16
@@ -256,28 +268,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:25:53Z'
+  checked_at: '2026-12-18T10:13:04Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 236/2005
 
-Decreto-Lei n.º 236/2005
-
-de 30 de Dezembro
-
 O combate aos problemas da poluição atmosférica constitui um aspecto central no desenho das políticas de protecção ambiental atinentes à melhoria da qualidade de vida e ao bem-estar das populações, no quadro de um desenvolvimento económico harmonioso e equilibrado.
 
 O facto de os estudos disponíveis demonstrarem que as emissões provenientes dos motores de combustão interna destinados a equipar as máquinas móveis não rodoviárias são uma parte significativa das emissões totais produzidas de determinados poluentes atmosféricos nocivos levou a considerar a adopção de medidas legislativas aplicáveis a esses motores de forma a contribuir para a melhoria da qualidade do ar.
 
-Essas medidas foram já iniciadas com a implementação da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 432/99, de 25 de Outubro, tendo depois sido complementadas pela Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0063" title="Link para Directiva da Comunidade Europeia">2001/63/CE</a>, da Comissão, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 202/2002, de 26 de Setembro, em que se procede à adaptação ao progresso técnico de algumas disposições da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+Essas medidas foram já iniciadas com a implementação da Directiva n.º 97/68/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 432/99, de 25 de Outubro, tendo depois sido complementadas pela Directiva n.º 2001/63/CE, da Comissão, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 202/2002, de 26 de Setembro, em que se procede à adaptação ao progresso técnico de algumas disposições da Directiva n.º 97/68/CE.
 
-A Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0088" title="Link para Directiva da Comunidade Europeia">2002/88/CE</a>, do Parlamento Europeu e do Conselho, que alterou a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>, veio estabelecer os limites de emissões poluentes gasosas e os processos de homologação de certos motores de combustão interna de ignição comandada, designados por motores de gasolina, destinados a equipar máquinas móveis não rodoviárias.
+A Directiva n.º 2002/88/CE, do Parlamento Europeu e do Conselho, que alterou a Directiva n.º 97/68/CE, veio estabelecer os limites de emissões poluentes gasosas e os processos de homologação de certos motores de combustão interna de ignição comandada, designados por motores de gasolina, destinados a equipar máquinas móveis não rodoviárias.
 
-Considerando a necessidade de introduzir novos valores limites para os motores de ignição por compressão já contemplados pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>, o que se traduz na aplicação das designadas fases III e IV, e a necessidade de alargar o âmbito das máquinas móveis abrangidas, devem passar também a ser incluídos os motores de ignição por compressão, designados motores diesel, que se destinam a equipar embarcações de navegação interior, locomotivas e automotoras ferroviárias. Estas medidas foram introduzidas através da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0026" title="Link para Directiva da Comunidade Europeia">2004/26/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, que altera a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+Considerando a necessidade de introduzir novos valores limites para os motores de ignição por compressão já contemplados pela Directiva n.º 97/68/CE, o que se traduz na aplicação das designadas fases III e IV, e a necessidade de alargar o âmbito das máquinas móveis abrangidas, devem passar também a ser incluídos os motores de ignição por compressão, designados motores diesel, que se destinam a equipar embarcações de navegação interior, locomotivas e automotoras ferroviárias. Estas medidas foram introduzidas através da Directiva n.º 2004/26/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, que altera a Directiva n.º 97/68/CE.
 
-Com a publicação da citada Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0026" title="Link para Directiva da Comunidade Europeia">2004/26/CE</a>, do Parlamento Europeu e do Conselho, de 21 Abril, impõe-se a sua transposição para a ordem jurídica nacional, a que se dá cumprimento através da presente iniciativa legislativa, procedendo-se concomitantemente à revogação do Decreto-Lei n.º 432/99, de 25 de Outubro, sem prejuízo de um período transitório previsto no presente decreto-lei, durante o qual as suas disposições serão ainda aplicáveis.
+Com a publicação da citada Directiva n.º 2004/26/CE, do Parlamento Europeu e do Conselho, de 21 Abril, impõe-se a sua transposição para a ordem jurídica nacional, a que se dá cumprimento através da presente iniciativa legislativa, procedendo-se concomitantemente à revogação do Decreto-Lei n.º 432/99, de 25 de Outubro, sem prejuízo de um período transitório previsto no presente decreto-lei, durante o qual as suas disposições serão ainda aplicáveis.
 
 Assim:
 
@@ -285,11 +293,13 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 > Nota: [Artigo 16.º, Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905) É revogado o Decreto-Lei n.º 236/2005, de 30 de dezembro, sem prejuízo do disposto na alínea d) do n.º 3 do artigo 3.º e dos n.os 1 a 3 do artigo 14.º do Decreto-Lei n.º 50/2019. de 16 de abril.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
+
 ###### Artigo 1.º — Objecto
 
 1 - O presente decreto-lei estabelece os valores limites de emissão de poluentes gasosos e de partículas para determinados motores de ignição por compressão, designados por motores diesel, bem como os respectivos procedimentos de homologação.
 
-2 - Este decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0026" title="Link para Directiva da Comunidade Europeia">2004/26/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias.
+2 - Este decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º 2004/26/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias.
 
 3 - Os anexos I a XIV a este decreto-lei fazem dele parte integrante.
 
@@ -313,11 +323,11 @@ f) Motores secundários, de ignição por compressão, instalados em veículos d
 
 2 - Excluem-se do âmbito de aplicação do presente decreto-lei os motores de ignição por compressão destinados a ser instalados em:
 
-a) Veículos definidos pela Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a>, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 72-B/2003, de 14 de Abril;
+a) Veículos definidos pela Directiva n.º 70/156/CEE, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 72-B/2003, de 14 de Abril;
 
-b) Veículos definidos pela Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0024" title="Link para Directiva da Comunidade Europeia">2002/24/CE</a>, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 238/2003, de 3 de Outubro;
+b) Veículos definidos pela Directiva n.º 2002/24/CE, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 238/2003, de 3 de Outubro;
 
-c) Tractores definidos pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0037" title="Link para Directiva da Comunidade Europeia">2003/37/CE</a>, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 74/2005, de 24 de Março.
+c) Tractores definidos pela Directiva n.º 2003/37/CE, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 74/2005, de 24 de Março.
 
 3 - Excluem-se também do âmbito de aplicação do presente decreto-lei os motores de ignição por compressão destinados a equipar as seguintes máquinas móveis não rodoviárias:
 
@@ -329,7 +339,7 @@ b) Veículos recreativos, designadamente motos de neve, motociclos de competiç�
 
 a) Embarcações destinadas ao transporte de passageiros que não transportem mais de 12 pessoas para além da tripulação;
 
-b) Embarcações de recreio de comprimento inferior a 24 m, definidas no n.º 2 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0025" title="Link para Directiva da Comunidade Europeia">94/25/CE</a>, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 96/97, de 24 de Abril;
+b) Embarcações de recreio de comprimento inferior a 24 m, definidas no n.º 2 do artigo 1.º da Directiva n.º 94/25/CE, transposta para a ordem jurídica nacional pelo Decreto-Lei n.º 96/97, de 24 de Abril;
 
 c) Embarcações de serviço das autoridades de inspecção ou fiscalização;
 
@@ -715,7 +725,7 @@ b) Cumpram os limites de emissão da fase iii-A mas não os da fase iii-B.
 
 4 - As disposições dos n.os 1 e 2 não serão aplicadas enquanto a equivalência entre os requisitos previstos no presente decreto-lei e os previstos no quadro da Convenção de Manheim para a Navegação no Reno não for reconhecida pela CCNR e desse facto for informada a Comissão Europeia.
 
-5 - Não poderá ser conferido o certificado comunitário de navegação interior previsto pela Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0714" title="Link para Directiva da Comunidade Europeia">82/714/CEE</a>, do Conselho, às embarcações de navegação interior cujos motores não cumpram os requisitos do presente decreto-lei.
+5 - Não poderá ser conferido o certificado comunitário de navegação interior previsto pela Directiva n.º 82/714/CEE, do Conselho, às embarcações de navegação interior cujos motores não cumpram os requisitos do presente decreto-lei.
 
 6 - As disposições do n.º 2 do artigo 21.º não são aplicáveis aos motores de propulsão de embarcações de navegação interior.
 
@@ -6185,7 +6195,7 @@ e 11*97/68 AA*00/000XX*0003*00
 
 e 1* 97/68 EA*00/000XX*0004*02
 
-(nota 1) V. Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+(nota 1) V. Directiva n.º 97/68/CE.
 
 > Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
 

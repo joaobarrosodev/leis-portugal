@@ -155,7 +155,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/30/2006/p/cons/20200828/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34575975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34575975
-  retrieved_at: '2026-10-22T11:54:00Z'
+  retrieved_at: '2026-12-18T10:15:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -166,7 +166,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:00Z'
+  generated_at: '2026-12-18T10:15:50Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-30-2006.versoes.json.
 reuse:
   status: permitted
@@ -290,7 +290,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:00Z'
+  checked_at: '2026-12-18T10:15:50Z'
   warnings: []
   errors: []
 ---
@@ -299,13 +299,13 @@ validation:
 
 O enquadramento e a introdução do gás natural em Portugal tiveram lugar na última década do século passado. Numa bem sucedida operação de implantação das infra-estruturas do gasoduto de transporte e das redes de distribuição, realizada com fortes apoios comunitários, tornou-se possível que o primeiro contrato comercial de fornecimento de gás natural ocorresse em Abril de 1997. Nos últimos 10 anos assistiu-se, ao nível nacional, ao desenvolvimento das infra-estruturas de recepção em terminal de gás natural liquefeito (GNL), de armazenamento subterrâneo, de transporte e de distribuição, bem como à utilização do gás natural como uma nova forma de energia. Criaram-se, assim, as condições necessárias ao aprovisionamento, à recepção, ao armazenamento, ao transporte, à distribuição e ao consumo de gás natural.
 
-O quadro legislativo vigente, baseado no Decreto-Lei n.º 374/89, de 25 de Outubro, com as alterações que lhe foram sucessivamente introduzidas, e no Decreto-Lei n.º 14/2001, de 27 de Janeiro, organiza o funcionamento do sector do gás natural numa concessão de importação, aprovisionamento, recepção, armazenamento, transporte e fornecimento através da rede de alta pressão, em concessões de distribuição regional e em licenças de distribuição em redes locais autónomas de serviço público ou privativas. Salvo as licenças privativas, que têm uma expressão prática muito diminuta, cuja atribuição está sujeita a condições específicas, as concessões e as demais licenças são exercidas em regime de serviço público e em exclusivo. Neste quadro, está condicionado o acesso às actividades de comercialização de gás natural e, consequentemente, da escolha do comercializador, condicionamento que foi possível manter porque o mercado português de gás natural, nos termos da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0030" title="Link para Directiva da Comunidade Europeia">98/30/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, foi considerado mercado emergente, beneficiando de derrogação quanto à liberalização do mercado.
+O quadro legislativo vigente, baseado no Decreto-Lei n.º 374/89, de 25 de Outubro, com as alterações que lhe foram sucessivamente introduzidas, e no Decreto-Lei n.º 14/2001, de 27 de Janeiro, organiza o funcionamento do sector do gás natural numa concessão de importação, aprovisionamento, recepção, armazenamento, transporte e fornecimento através da rede de alta pressão, em concessões de distribuição regional e em licenças de distribuição em redes locais autónomas de serviço público ou privativas. Salvo as licenças privativas, que têm uma expressão prática muito diminuta, cuja atribuição está sujeita a condições específicas, as concessões e as demais licenças são exercidas em regime de serviço público e em exclusivo. Neste quadro, está condicionado o acesso às actividades de comercialização de gás natural e, consequentemente, da escolha do comercializador, condicionamento que foi possível manter porque o mercado português de gás natural, nos termos da Directiva n.º 98/30/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, foi considerado mercado emergente, beneficiando de derrogação quanto à liberalização do mercado.
 
-Na linha da Cimeira de Lisboa, a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, estabeleceu as regras comuns para o mercado interno do gás natural, com vista à constituição de um mercado livre e concorrencial.
+Na linha da Cimeira de Lisboa, a Directiva n.º 2003/55/CE, do Parlamento Europeu e do Conselho, de 26 de Junho, estabeleceu as regras comuns para o mercado interno do gás natural, com vista à constituição de um mercado livre e concorrencial.
 
 A Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, que aprovou a estratégia nacional para a energia, estabelece como uma das linhas de orientação a liberalização e a promoção da concorrência nos mercados energéticos, através da alteração dos respectivos enquadramentos estruturais.
 
-O presente decreto-lei, concretizando no plano normativo a linha estratégica da Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, define para o sector do gás natural um quadro legislativo coerente e articulado com a legislação comunitária e os principais objectivos estratégicos aprovados na referida resolução. Neste quadro, são estabelecidos os princípios de organização e funcionamento do Sistema Nacional de Gás Natural, bem como as regras gerais aplicáveis ao exercício das actividades de recepção, armazenamento e regaseificação de GNL, armazenamento subterrâneo, transporte, distribuição e comercialização, transpondo-se, desta forma, os princípios da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, tendo por finalidade o incremento de um mercado livre e concorrencial.
+O presente decreto-lei, concretizando no plano normativo a linha estratégica da Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, define para o sector do gás natural um quadro legislativo coerente e articulado com a legislação comunitária e os principais objectivos estratégicos aprovados na referida resolução. Neste quadro, são estabelecidos os princípios de organização e funcionamento do Sistema Nacional de Gás Natural, bem como as regras gerais aplicáveis ao exercício das actividades de recepção, armazenamento e regaseificação de GNL, armazenamento subterrâneo, transporte, distribuição e comercialização, transpondo-se, desta forma, os princípios da Directiva n.º 2003/55/CE, do Parlamento Europeu e do Conselho, de 26 de Junho, tendo por finalidade o incremento de um mercado livre e concorrencial.
 
 A organização do Sistema Nacional de Gás Natural assenta fundamentalmente na exploração da rede pública de gás natural, constituída pela Rede Nacional de Transporte, Instalações de Armazenamento e Terminais e pela Rede Nacional de Distribuição de Gás Natural. A exploração destas infra-estruturas processa-se através de concessões de serviço público, ou de licenças de serviço público no caso de redes locais autónomas de distribuição. Simultaneamente, nas condições a estabelecer em legislação complementar, permite-se a distribuição privativa de gás natural através de licença para o efeito.
 
@@ -342,6 +342,12 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associ
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022), em vigor a partir de 2011-06-21, produz efeitos a partir de 2011-06-21
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2010 - Diário da República n.º 112/2010, Série I de 2010-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2010-335465), em vigor a partir de 2010-06-12
 
 ### Capítulo I — Disposições gerais
 

@@ -97,18 +97,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/152/2005/p/cons/20171130/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-114291824
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-114291824
-  retrieved_at: '2026-10-22T12:15:47Z'
+  retrieved_at: '2026-12-18T10:12:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 61124f1603c87c53f95ddf40b156d8e29fcb4d3800596747145e4b747c1c106f
+  source_sha256: 0c0d833a348171d399ec0a1038ecd197d206e0c19f334426ad836c5b31312798
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:47Z'
+  generated_at: '2026-12-18T10:12:59Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-152-2005.versoes.json.
 reuse:
   status: permitted
@@ -174,24 +174,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:47Z'
+  checked_at: '2026-12-18T10:12:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 152/2005
 
-Decreto-Lei n.º 152/2005
-
-de 31 de Agosto
-
 O empobrecimento da camada de ozono provocado pela emissão de certas substâncias para a atmosfera tem como resultado o aumento das radiações UV-B, constituindo uma ameaça grave para a saúde e para o ambiente.
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, relativo às substâncias que empobrecem a camada de ozono, cuja implementação na ordem jurídica interna foi assegurada pelo Decreto-Lei n.º 119/2002, de 20 de Abril, impõe a definição dos requisitos em matéria de qualificações mínimas do pessoal envolvido nas operações de recuperação, reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores, bem como em equipamento que contenha solventes, e nas operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias.
+O Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho, relativo às substâncias que empobrecem a camada de ozono, cuja implementação na ordem jurídica interna foi assegurada pelo Decreto-Lei n.º 119/2002, de 20 de Abril, impõe a definição dos requisitos em matéria de qualificações mínimas do pessoal envolvido nas operações de recuperação, reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores, bem como em equipamento que contenha solventes, e nas operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias.
 
 O presente diploma procede à necessária regulamentação nacional dos requisitos de qualificações mínimas do pessoal envolvido nas operações em questão. Uma vez que a matéria em causa deve ser da competência do ministério que tutela as questões ambientais, procede-se à alteração do n.º 1 do artigo 5.º do citado Decreto-Lei n.º 119/2002, de 20 de Abril, em conformidade.
 
-Ainda no contexto da aplicação do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a> e em cumprimento do artigo 4.º do citado Decreto-Lei n.º 119/2002, de 20 de Abril, foi elaborado um plano de acção destinado a promover e optimizar a recuperação para reciclagem, valorização e destruição de substâncias regulamentadas e que agora importa implementar mediante a adopção das medidas neste preconizadas.
+Ainda no contexto da aplicação do Regulamento (CE) n.º 2037/2000 e em cumprimento do artigo 4.º do citado Decreto-Lei n.º 119/2002, de 20 de Abril, foi elaborado um plano de acção destinado a promover e optimizar a recuperação para reciclagem, valorização e destruição de substâncias regulamentadas e que agora importa implementar mediante a adopção das medidas neste preconizadas.
 
 Neste contexto, pretende-se clarificar as obrigações dos proprietários e ou detentores de equipamentos contendo substâncias regulamentadas, bem como as obrigações dos técnicos qualificados para intervenções nestes equipamentos e a responsabilidade pela gestão dos resíduos contendo as substâncias regulamentadas, reforçando as disposições legais aplicáveis à sua gestão adequada, adoptando soluções técnicas específicas de gestão dos resíduos em causa e ainda melhorando o sistema de registo de dados e de troca de informação entre as diferentes autoridades competentes com vista à monitorização do cumprimento das disposições legais deste diploma.
 
@@ -205,7 +201,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma visa regulamentar as operações de recuperação para reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores e equipamentos que contenham solventes, bem como as operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias, nos termos dos artigos 16.º e 17.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho.
+1 - O presente diploma visa regulamentar as operações de recuperação para reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores e equipamentos que contenham solventes, bem como as operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias, nos termos dos artigos 16.º e 17.º do Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho.
 
 2 - O presente decreto-lei define igualmente os requisitos de qualificações mínimas do pessoal envolvido nas operações referidas no número anterior, bem como nas operações de trasfega, reciclagem, valorização e destruição das substâncias regulamentadas.
 
@@ -215,7 +211,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 2.º — Definições
 
-Para efeitos do disposto no presente diploma, são aplicáveis as definições constantes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho.
+Para efeitos do disposto no presente diploma, são aplicáveis as definições constantes do Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho.
 
 ###### Artigo 3.º — Recuperação, reciclagem, valorização e destruição de substâncias regulamentadas
 
@@ -489,7 +485,7 @@ O artigo 5.º do Decreto-Lei n.º 119/2002, de 20 de Abril, passa a ter a seguin
 
 [...]
 
-1 - Compete aos organismos próprios do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional dar cumprimento ao disposto no n.º 5 do artigo 16.º e no n.º 1 do artigo 17.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, no que respeita às qualificações mínimas do pessoal envolvido nas operações de recuperação, reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores, bem como em equipamento que contenha solventes, e nas operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias.
+1 - Compete aos organismos próprios do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional dar cumprimento ao disposto no n.º 5 do artigo 16.º e no n.º 1 do artigo 17.º do Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho, no que respeita às qualificações mínimas do pessoal envolvido nas operações de recuperação, reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores, bem como em equipamento que contenha solventes, e nas operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias.
 
 2 - ...
 
@@ -639,7 +635,7 @@ O Proprietário/Detentor, ...
 
 ## Anexo IV — Soluções técnicas de gestão de resíduos contendo substâncias que empobrecem a camada de ozono (ODS)
 
-1 - Âmbito. - O Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, aplica-se a todas as substâncias que empobreçam a camada do ozono (ODS). No quadro n.º 1 apresenta-se uma súmula das substâncias regulamentadas que podem ser encontradas na constituição de resíduos de equipamentos de refrigeração, solventes, espumas e equipamento de combate a incêndios:
+1 - Âmbito. - O Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho, aplica-se a todas as substâncias que empobreçam a camada do ozono (ODS). No quadro n.º 1 apresenta-se uma súmula das substâncias regulamentadas que podem ser encontradas na constituição de resíduos de equipamentos de refrigeração, solventes, espumas e equipamento de combate a incêndios:
 
 QUADRO N.º 1
 
@@ -647,7 +643,7 @@ Distribuição de substâncias regulamentadas por diferentes produtos/equipament
 
 (ver quadro no documento original)
 
-2 - Operações de gestão. - A designação das operações a que os resíduos são sujeitos é efectuada na óptica das definições constantes no artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho.
+2 - Operações de gestão. - A designação das operações a que os resíduos são sujeitos é efectuada na óptica das definições constantes no artigo 2.º do Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho.
 
 Neste contexto, consideram-se as operações de recolha e armazenamento de resíduos como recuperação, a reciclagem é entendida como o processo a partir do qual é possível a reutilização de parte ou da totalidade dos resíduos, as operações de tratamento são designadas como de valorização e as de eliminação como de destruição.
 
@@ -693,7 +689,7 @@ Prevenção de incêndios - nos locais de armazenamento deverão encontrar-se di
 
 Refrigeração
 
-De acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, a partir de 1 de Janeiro de 2001, os CFC recuperados devem ser destruídos a partir de tecnologias ambientalmente adequadas. Quanto aos HCFC, poder-se-á, até 2015, optar pela sua destruição ou reutilização. A partir de 1 de Janeiro de 2015 serão proibidos todos os hidroclorofluorocarbonos.
+De acordo com o Regulamento (CE) n.º 2037/2000, do Parlamento Europeu e do Conselho, de 29 de Junho, a partir de 1 de Janeiro de 2001, os CFC recuperados devem ser destruídos a partir de tecnologias ambientalmente adequadas. Quanto aos HCFC, poder-se-á, até 2015, optar pela sua destruição ou reutilização. A partir de 1 de Janeiro de 2015 serão proibidos todos os hidroclorofluorocarbonos.
 
 A recuperação de ODS deve ser efectuada com o menor número possível de etapas, devendo, a partir do momento em que seja iniciado, ser minimizados os tempos de armazenamento entre essas etapas.
 

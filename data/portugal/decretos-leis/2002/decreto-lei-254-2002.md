@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/254/2002/p/cons/20200925/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-143853474
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-143853474
-  retrieved_at: '2026-10-22T13:30:20Z'
+  retrieved_at: '2026-12-18T10:10:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-23T00:00:00Z'
 integrity:
-  source_sha256: 360475e99158c18e1261ce44fe0237e5052bdb0a4e09362a3e3e17731fb153ad
+  source_sha256: e939b7752ccb127a8e4db5ee4f9be6aa6ab90ae51eacf666d021d43db2a15a63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:30:20Z'
+  generated_at: '2026-12-18T10:10:40Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-254-2002.versoes.json.
 reuse:
   status: permitted
@@ -116,6 +116,14 @@ relationships:
   target: celex:31999L0103
   label: null
   source: http://data.europa.eu/eli/dir/1999/103/oj
+- type: transposes
+  target: celex:31980L0181
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0103
+  label: null
+  source: null
 article_structure:
   article_count: 3
   section_count: 0
@@ -125,24 +133,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:30:20Z'
+  checked_at: '2026-12-18T10:10:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 254/2002
 
-Decreto-Lei n.º 254/2002
+O Decreto-Lei n.º 238/94, de 19 de Setembro, que define o sistema de unidades de medida legais, transpôs para a ordem jurídica nacional a Directiva n.º 80/181/CEE, do Conselho, de 20 de Dezembro de 1979, alterada pelas Directivas n.os 85/1/CEE, do Conselho, de 18 de Dezembro de 1984, e 89/617/CEE, do Conselho, de 27 de Novembro de 1989.
 
-de 22 de Novembro
-
-O Decreto-Lei n.º 238/94, de 19 de Setembro, que define o sistema de unidades de medida legais, transpôs para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0181" title="Link para Directiva da Comunidade Europeia">80/181/CEE</a>, do Conselho, de 20 de Dezembro de 1979, alterada pelas Directivas n.os <a href="eurlex.asp?ano=1985&id=385L0001" title="Link para Directiva da Comunidade Europeia">85/1/CEE</a>, do Conselho, de 18 de Dezembro de 1984, e <a href="eurlex.asp?ano=1989&id=389L0617" title="Link para Directiva da Comunidade Europeia">89/617/CEE</a>, do Conselho, de 27 de Novembro de 1989.
-
-Acontece que o texto da referida Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0181" title="Link para Directiva da Comunidade Europeia">80/181/CEE</a> sofreu, recentemente, mais uma alteração através da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0103" title="Link para Directiva da Comunidade Europeia">1999/103/CE</a>, do Parlamento Europeu e do Conselho, de 24 de Janeiro de 2000.
+Acontece que o texto da referida Directiva n.º 80/181/CEE sofreu, recentemente, mais uma alteração através da Directiva n.º 1999/103/CE, do Parlamento Europeu e do Conselho, de 24 de Janeiro de 2000.
 
 Tal alteração surgiu da necessidade de a adaptar às resoluções da 19.ª Conferência Geral de Pesos e Medidas, na qual se alargou a lista de prefixos do SI (Sistema Internacional de Medidas) a ser utilizados para múltiplos e submúltiplos das unidades do SI, bem como às regras de utilização prática do SI estabelecidas na norma internacional ISO 1000.
 
-Por outro lado, a Organização Internacional de Normalização (ISO) procedeu à revisão dos princípios e das regras relativos às grandezas e às unidades, em conformidade com a norma internacional ISO 31, pelo que tais matérias foram, de igual modo, contempladas na Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0103" title="Link para Directiva da Comunidade Europeia">1999/103/CE</a>.
+Por outro lado, a Organização Internacional de Normalização (ISO) procedeu à revisão dos princípios e das regras relativos às grandezas e às unidades, em conformidade com a norma internacional ISO 31, pelo que tais matérias foram, de igual modo, contempladas na Directiva n.º 1999/103/CE.
 
 Por fim, e dado que determinados países terceiros não aceitam no seu mercado produtos com marcações exclusivamente nas unidades legais, criando uma desvantagem para as empresas que exportam para tais países, esta nova directiva veio autorizar a utilização das indicações suplementares em unidades não legais durante um período mais largo.
 
@@ -152,9 +156,11 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 18/2002, de 15 de Julho, e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2020 - Diário da República n.º 188/2020, Série I de 2020-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2020-143741481), em vigor a partir de 2020-09-26
+
 ###### Artigo 1.º — Objecto
 
-O presente diploma procede à transposição, para a ordem jurídica nacional, da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0103" title="Link para Directiva da Comunidade Europeia">1999/103/CE</a>, do Parlamento Europeu e do Conselho, de 24 de Janeiro de 2000.
+O presente diploma procede à transposição, para a ordem jurídica nacional, da Directiva n.º 1999/103/CE, do Parlamento Europeu e do Conselho, de 24 de Janeiro de 2000.
 
 > Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2020 - Diário da República n.º 188/2020, Série I de 2020-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2020-143741481), em vigor a partir de 2020-09-26
 

@@ -312,7 +312,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/94-b/1998/p/cons/20150909/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34507775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34507775
-  retrieved_at: '2026-10-22T11:47:15Z'
+  retrieved_at: '2026-12-18T10:07:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -323,7 +323,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:15Z'
+  generated_at: '2026-12-18T10:07:58Z'
   notes: 17 versão(ões); histórico completo em decreto-lei-94-b-98.versoes.json.
 reuse:
   status: permitted
@@ -538,6 +538,14 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31992L0049
+  label: null
+  source: null
+- type: transposes
+  target: celex:31992L0096
+  label: null
+  source: null
+- type: transposes
   target: celex:32002L0087
   label: null
   source: null
@@ -550,14 +558,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:15Z'
+  checked_at: '2026-12-18T10:07:58Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 94-B/98
 
-1 - O Decreto-Lei n.º 102/94, de 20 de Abril, procedeu à reformulação dos aspectos essenciais da legislação portuguesa em matéria de acesso e exercício da actividade seguradora e resseguradora, tendo em vista dois objectivos essenciais: a «codificação» da legislação dispersa relativa ao acesso e exercício da actividade seguradora e resseguradora e a transposição para o ordenamento jurídico português das directivas de terceira geração, relativas à criação do «mercado único» no sector segurador - Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0049" title="Link para Directiva da União Europeia">92/49/CEE</a>, de 18 de Junho, para os seguros «Não Vida», e Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0096" title="Link para Directiva da União Europeia">92/96/CEE</a>, de 10 de Novembro, para o seguro «Vida».
+1 - O Decreto-Lei n.º 102/94, de 20 de Abril, procedeu à reformulação dos aspectos essenciais da legislação portuguesa em matéria de acesso e exercício da actividade seguradora e resseguradora, tendo em vista dois objectivos essenciais: a «codificação» da legislação dispersa relativa ao acesso e exercício da actividade seguradora e resseguradora e a transposição para o ordenamento jurídico português das directivas de terceira geração, relativas à criação do «mercado único» no sector segurador - Directiva n.º 92/49/CEE, de 18 de Junho, para os seguros «Não Vida», e Directiva n.º 92/96/CEE, de 10 de Novembro, para o seguro «Vida».
 
 Tais objectivos foram plenamente atingidos: a actividade de seguro directo no mercado interno passou a ficar sujeita ao regime da «autorização única» válida para todo o território da União Europeia; a competência para a concessão daquela autorização passou a caber ao Estado membro de origem, ficando a empresa de seguros habilitada a exercer a sua actividade no território dos outros Estados membros, ao abrigo do direito de estabelecimento e da livre prestação de serviços; a supervisão e o controlo prudenciais passaram a ser exercidos pelas autoridades do Estado membro de origem, de acordo com as disposições legais vigentes no seu território; as autoridades competentes do Estado membro de acolhimento continuaram a dispor de poderes para garantir a observância, no seu território, das respectivas disposições de interesse geral, nomeadamente as que dizem respeito à comercialização dos produtos e às condições contratuais, e foi eliminada a autorização prévia ou a comunicação sistemática das apólices e tarifas, exigindo-se apenas esta última para os seguros obrigatórios.
 
@@ -565,7 +573,7 @@ Todavia, o Decreto-Lei n.º 102/94, de 20 de Abril, não abrangeu no seu escopo 
 
 Por outro lado, o Decreto-Lei n.º 102/94, de 20 de Abril, também não tocou na matéria sensível do endividamento das empresas de seguros e de resseguros, que constitui uma das principais lacunas no ordenamento jurídico aplicável à actividade seguradora, devido ao desajustamento das regras legais que o disciplinam e que remontam a 1907 e a 1971.
 
-Finalmente, o contexto em que actualmente se desenvolve o exercício da actividade seguradora e resseguradora e actividades conexas ou complementares, nomeadamente a gestão de fundos de pensões e a mediação de seguros, fortemente marcado pela liberalização e internacionalização, o que incentiva a criatividade da oferta e a sofisticação dos produtos e serviços prestados, bem como a ocorrência de determinados acontecimentos no mercado europeu, exige a adopção de medidas complementares, destinadas a precisar o âmbito da supervisão prudencial e a reforçar os poderes concretos das autoridades competentes, nomeadamente no que concerne à troca de informações relativas às empresas supervisionadas. Essas medidas foram consagradas na Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0026" title="Link para Directiva da União Europeia">95/26/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Junho de 1995, cuja transposição para o direito português se pretende concretizar através do presente diploma.
+Finalmente, o contexto em que actualmente se desenvolve o exercício da actividade seguradora e resseguradora e actividades conexas ou complementares, nomeadamente a gestão de fundos de pensões e a mediação de seguros, fortemente marcado pela liberalização e internacionalização, o que incentiva a criatividade da oferta e a sofisticação dos produtos e serviços prestados, bem como a ocorrência de determinados acontecimentos no mercado europeu, exige a adopção de medidas complementares, destinadas a precisar o âmbito da supervisão prudencial e a reforçar os poderes concretos das autoridades competentes, nomeadamente no que concerne à troca de informações relativas às empresas supervisionadas. Essas medidas foram consagradas na Directiva n.º 95/26/CE, do Parlamento Europeu e do Conselho, de 29 de Junho de 1995, cuja transposição para o direito português se pretende concretizar através do presente diploma.
 
 2 - Assim, o Governo, através do presente diploma e no uso da autorização legislativa concedida pela Lei n.º 93/97, de 16 de Agosto, visa, por um lado, rever o Decreto-Lei n.º 102/94, de 20 de Abril, em matéria de acesso e exercício da actividade seguradora e resseguradora e, por outro, integrar no respectivo âmbito o novo regime sancionatório da actividade seguradora e da actividade de gestão de fundos de pensões. Esta dupla tarefa conduziu à opção de substituir na íntegra o Decreto-Lei n.º 102/94, de 20 de Abril, pelo presente diploma, por razões que se prendem com a necessidade de evitar a dispersão legislativa e de facilitar a tarefa dos destinatários da legislação sobre seguros.
 
@@ -692,6 +700,12 @@ Julga-se que a solução a que se chegou é uma solução equilibrada face aos i
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 93/97, de 16 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
+
+> Alterado pelo/a [Declaração de Rectificação n.º 11-D/98 - Diário da República n.º 148/1998, Suplemento n.º 2, Série I-A de 1998-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-1998-291197), em vigor a partir de 1998-04-22
 
 ## Título I — Disposições gerais
 

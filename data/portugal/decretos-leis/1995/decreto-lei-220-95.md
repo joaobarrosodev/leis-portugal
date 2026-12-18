@@ -65,7 +65,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/220/1995/p/cons/19950831/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34533975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34533975
-  retrieved_at: '2026-10-22T11:50:19Z'
+  retrieved_at: '2026-12-18T10:05:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -76,7 +76,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:19Z'
+  generated_at: '2026-12-18T10:05:55Z'
   notes: 1 versão(ões); histórico completo em decreto-lei-220-95.versoes.json.
 reuse:
   status: permitted
@@ -112,7 +112,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:19Z'
+  checked_at: '2026-12-18T10:05:55Z'
   warnings: []
   errors: []
 ---
@@ -121,7 +121,7 @@ validation:
 
 O Decreto-Lei n.º 446/85, de 25 de Outubro, introduziu no ordenamento jurídico português o regime da fiscalização judicial das cláusulas contratuais gerais. Foi um diploma em regra bem aceite, merecendo, inclusive, o destaque da doutrina estrangeira. Também a sua eficácia prática tem crescido, como se comprova pela própria jurisprudência.
 
-Entretanto, surgiram as orientações comunitárias da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0013" title="Link para Directiva da Comunidade Europeia">93/13/CEE</a>, do Conselho, de 5 de Abril, que impôs a adaptação das leis nacionais aos seus princípios. É o objectivo básico deste diploma.
+Entretanto, surgiram as orientações comunitárias da Directiva n.º 93/13/CEE, do Conselho, de 5 de Abril, que impôs a adaptação das leis nacionais aos seus princípios. É o objectivo básico deste diploma.
 
 Não se encontrou motivo para grandes alterações da disciplina entre nós consagrada, que, em muitos aspectos, se mostra mais exigente e rigorosa. Apenas se operaram, a bem dizer, ajustamentos ou explicitações.
 

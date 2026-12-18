@@ -96,18 +96,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/75/2012/p/cons/20220114/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-56353878
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-56353878
-  retrieved_at: '2026-10-22T11:54:56Z'
+  retrieved_at: '2026-12-18T10:23:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 42e0a597aa0743452e30b5049597b5fae60d31ac7032d40788bf6ce98acd8964
+  source_sha256: df9964b660da7ecb3f3616e094d8d031c294e97f8ff5abc1ec8bbb1f9eea9989
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:56Z'
+  generated_at: '2026-12-18T10:23:53Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-75-2012.versoes.json.
 reuse:
   status: permitted
@@ -163,22 +163,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:56Z'
+  checked_at: '2026-12-18T10:23:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 75/2012
 
-Decreto-Lei n.º 75/2012
-
 de 26 de março
 
 O Memorando de Entendimento sobre as Condicionalidades de Política Económica, celebrado entre a República Portuguesa e o Banco Central Europeu, a Comissão Europeia e o Fundo Monetário Internacional, no quadro do programa de auxílio financeiro a Portugal, obriga à extinção das tarifas reguladas de venda de eletricidade e gás natural a clientes finais até 1 de janeiro de 2013.
 
-A prossecução destes objetivos, no âmbito do sector elétrico, decorre também da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0072" title="Link para Directiva da Comunidade Europeia">2009/72/CE</a>, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, a qual, estabelecendo regras comuns para o mercado interno da eletricidade, obriga à sua liberalização.
+A prossecução destes objetivos, no âmbito do sector elétrico, decorre também da Diretiva n.º 2009/72/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, a qual, estabelecendo regras comuns para o mercado interno da eletricidade, obriga à sua liberalização.
 
-Assim, em cumprimento da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0072" title="Link para Directiva da Comunidade Europeia">2009/72/CE</a>, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e do referido Memorando de Entendimento, o Governo aprovou, em 28 de julho, a Resolução do Conselho de Ministros n.º 34/2011, apresentando, desta forma, o calendário para a extinção gradual das tarifas reguladas de venda a clientes finais de eletricidade e de gás natural.
+Assim, em cumprimento da Diretiva n.º 2009/72/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e do referido Memorando de Entendimento, o Governo aprovou, em 28 de julho, a Resolução do Conselho de Ministros n.º 34/2011, apresentando, desta forma, o calendário para a extinção gradual das tarifas reguladas de venda a clientes finais de eletricidade e de gás natural.
 
 No presente decreto-lei, estabelece-se o regime destinado a permitir a extinção, de forma gradual, por escalão de potência contratada, de todas as tarifas reguladas de venda de eletricidade a clientes finais no território continental, estendendo, assim, à baixa tensão normal (BTN), o processo iniciado pelo Decreto-Lei n.º 104/2010, de 29 de setembro, que determinou a extinção das aludidas tarifas para clientes em muito alta tensão (MAT), alta tensão (AT), média tensão (MT) e baixa tensão especial (BTE).
 
@@ -283,6 +281,8 @@ b) Os deveres de informação relativos à extinção das tarifas reguladas e à
 a) 60 % para o Estado;
 
 b) 40 % para a ERSE.
+
+> Nota: [Artigo 306.º, Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016) Mantém em vigor o regime sancionatório previsto no presente artigo, em tudo o que não contrarie o disposto no decreto-lei n.º 15/2022, de 14 de janeiro, até à sua respetiva atualização.
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 15/2015 - Diário da República n.º 21/2015, Série I de 2015-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753), em vigor a partir de 2015-01-31, produz efeitos a partir de 2015-01-01
 

@@ -151,7 +151,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/124/2006/p/cons/20211013/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34482975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34482975
-  retrieved_at: '2026-10-22T11:44:46Z'
+  retrieved_at: '2026-12-18T10:14:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -162,7 +162,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:46Z'
+  generated_at: '2026-12-18T10:14:48Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-124-2006.versoes.json.
 reuse:
   status: permitted
@@ -269,7 +269,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:46Z'
+  checked_at: '2026-12-18T10:14:48Z'
   warnings: []
   errors: []
 ---
@@ -323,6 +323,14 @@ Foram ouvidas a Associação Nacional de Municípios Portugueses, a Associação
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 12/2006, de 4 de Abril, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
+> Alterado pelo/a [Declaração de Rectificação n.º 20/2009 - Diário da República n.º 51/2009, Série I de 2009-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-2009-605319), em vigor a partir de 2009-02-13
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
 
 ### Capítulo I — Disposições gerais
 
@@ -810,9 +818,9 @@ e) Classe V - Muito alta.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15
-
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15
 
 ### Capítulo III — Medidas de organização do território, de silvicultura e de infra-estruturação
 

@@ -112,18 +112,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/138-a/2010/p/cons/20220114/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-58908492
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-58908492
-  retrieved_at: '2026-10-22T11:56:24Z'
+  retrieved_at: '2026-12-18T10:21:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c1a459857d3395f04749f6a85e0d59488ed5ab6d035b619883171ab5a7f9e6bc
+  source_sha256: c42fde4b80ce5c2f32db839a82a735c6d00ee3be985b5fe8b3681222ffe868ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:24Z'
+  generated_at: '2026-12-18T10:21:36Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-138-a-2010.versoes.json.
 reuse:
   status: permitted
@@ -177,14 +177,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:24Z'
+  checked_at: '2026-12-18T10:21:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 138-A/2010
-
-Decreto-Lei n.º 138-A/2010
 
 de 28 de Dezembro
 
@@ -192,7 +190,7 @@ No Programa do XVIII Governo Constitucional e na Estratégia Nacional para a Ene
 
 A garantia de acesso por todos os consumidores ao serviço essencial de fornecimento de energia eléctrica, independentemente de quem o presta, suscita a necessidade de ser assegurado o abastecimento, nomeadamente aos clientes economicamente vulneráveis.
 
-Também a situação de crescente incremento e volatilidade dos custos energéticos que se tem verificado internacionalmente e a intenção de prosseguir o aprofundamento da harmonização no âmbito do mercado eléctrico justificam o estabelecimento de medidas concretas de protecção destes consumidores economicamente mais vulneráveis, em linha com as orientações europeias, presentes na legislação em vigor e reforçadas com a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0072" title="Link para Directiva da Comunidade Europeia">2009/72/CE</a>, do Parlamento Europeu e do Conselho, de 13 de Julho, relativa ao mercado interno da electricidade.
+Também a situação de crescente incremento e volatilidade dos custos energéticos que se tem verificado internacionalmente e a intenção de prosseguir o aprofundamento da harmonização no âmbito do mercado eléctrico justificam o estabelecimento de medidas concretas de protecção destes consumidores economicamente mais vulneráveis, em linha com as orientações europeias, presentes na legislação em vigor e reforçadas com a Directiva n.º 2009/72/CE, do Parlamento Europeu e do Conselho, de 13 de Julho, relativa ao mercado interno da electricidade.
 
 Neste contexto, o presente decreto-lei cria a tarifa social aplicável aos clientes de energia eléctrica que se encontrem numa situação de carência sócio-económica, optando-se, por um critério de elegibilidade que coincide com as prestações atribuídas pelo sistema de segurança social. Nestes termos, podem pedir a aplicação da tarifa social os beneficiários: i) do complemento solidário para idosos; ii) do rendimento social de inserção; iii) do subsídio social de desemprego; iv) do primeiro escalão do abono de família, e v) da pensão social de invalidez.
 

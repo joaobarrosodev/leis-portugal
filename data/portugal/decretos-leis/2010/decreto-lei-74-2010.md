@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/74/2010/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-156691770
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-156691770
-  retrieved_at: '2026-10-22T12:38:57Z'
+  retrieved_at: '2026-12-18T10:21:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 07e2c97b2e998f63253fb852f1acf10b24b19569b03e53f5bb51ae41b6ecbbbd
+  source_sha256: d3e7b03983d57ccf0fbf78f75787dd330c57bc2b5858289ce82dc3262d1d03d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:57Z'
+  generated_at: '2026-12-18T10:21:09Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-74-2010.versoes.json.
 reuse:
   status: permitted
@@ -125,6 +125,10 @@ relationships:
   target: celex:32009L0039
   label: null
   source: http://data.europa.eu/eli/dir/2009/39/oj
+- type: transposes
+  target: celex:32009L0039
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 0
@@ -134,14 +138,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:57Z'
+  checked_at: '2026-12-18T10:21:09Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 74/2010
-
-Decreto-Lei n.º 74/2010
 
 de 21 de Junho
 
@@ -149,7 +151,7 @@ Os géneros alimentícios destinados a uma alimentação especial são aqueles q
 
 O presente decreto-lei estabelece o regime geral aplicável aos géneros alimentícios destinados a uma alimentação especial, adoptando regras relativas à respectiva natureza ou composição e introduzindo exigências específicas, designadamente em matéria de rotulagem, apresentação e publicidade.
 
-Este novo regime resulta da transposição da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0039" title="Link para Directiva da Comunidade Europeia">2009/39/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Maio, que é actualmente a directiva de referência relativa aos géneros alimentícios destinados a uma alimentação especial, procedendo-se, em consequência, à revogação dos Decretos-Leis n.os 227/99, de 22 de Junho, e 285/2000, de 10 de Novembro.
+Este novo regime resulta da transposição da Directiva n.º 2009/39/CE, do Parlamento Europeu e do Conselho, de 6 de Maio, que é actualmente a directiva de referência relativa aos géneros alimentícios destinados a uma alimentação especial, procedendo-se, em consequência, à revogação dos Decretos-Leis n.os 227/99, de 22 de Junho, e 285/2000, de 10 de Novembro.
 
 Com efeito, a criação de condições para a livre circulação de géneros alimentícios seguros e a protecção dos consumidores implicam o estabelecimento de regras, impondo-se com maior acuidade relativamente aos géneros alimentícios cuja composição e elaboração devem ser especialmente estudadas para satisfazer necessidades nutricionais especiais das pessoas a quem se destinam.
 
@@ -163,7 +165,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0039" title="Link para Directiva da Comunidade Europeia">2009/39/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Maio, relativa aos géneros alimentícios destinados a uma alimentação especial, e estabelece o regime geral aplicável a estes produtos.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2009/39/CE, do Parlamento Europeu e do Conselho, de 6 de Maio, relativa aos géneros alimentícios destinados a uma alimentação especial, e estabelece o regime geral aplicável a estes produtos.
 
 ###### Artigo 2.º — Alimentação especial
 
@@ -181,7 +183,7 @@ c) Lactentes ou crianças de pouca idade em bom estado de saúde.
 
 1 - O Gabinete de Planeamento e Políticas é o organismo responsável pelas medidas de política relativas à qualidade e segurança dos produtos abrangidos pelo presente decreto-lei, adiante designado autoridade competente, competindo-lhe, designadamente:
 
-a) Seleccionar e aplicar as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
+a) Seleccionar e aplicar as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
 b) Recolher as informações e documentos necessários para efeitos de comercialização e notificação e exigir, se necessário, esclarecimentos suplementares aos fabricantes ou importadores;
 

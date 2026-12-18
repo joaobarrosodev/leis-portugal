@@ -104,18 +104,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/104/2007/p/cons/20141024/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-115769760
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-115769760
-  retrieved_at: '2026-10-22T12:20:32Z'
+  retrieved_at: '2026-12-18T10:16:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3908f01b03ec21601b4a88bc5327c71197ff109bdbffaf941b0011c4d9bbb1c7
+  source_sha256: f5c01af40f72f14153fbdfcbe996830170116884744f4de01a05eb9f951f2b1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:20:32Z'
+  generated_at: '2026-12-18T10:16:28Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-104-2007.versoes.json.
 reuse:
   status: permitted
@@ -198,6 +198,14 @@ relationships:
   target: celex:32010R1093
   label: null
   source: null
+- type: transposes
+  target: celex:32000L0012
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0048
+  label: null
+  source: null
 article_structure:
   article_count: 40
   section_count: 1
@@ -207,16 +215,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:20:32Z'
+  checked_at: '2026-12-18T10:16:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 104/2007
-
-Decreto-Lei n.º 104/2007
-
-de 3 de Abril
 
 A década de 1990 foi marcada pelo reforço do processo de inovação financeira, motivado, em especial, pelo desenvolvimento e integração dos mercados financeiros, pela evolução tecnológica no domínio dos sistemas de informação e pelos avanços científicos na área da economia financeira. Em consequência, o sector bancário tem vindo a adoptar técnicas progressivamente mais sofisticadas de avaliação dos riscos, em especial nas vertentes do risco de crédito, dos riscos de mercado e do risco operacional.
 
@@ -224,9 +228,9 @@ A década de 1990 foi marcada pelo reforço do processo de inovação financeira
 
 Enquadradas por objectivos de suficiência de capital e de neutralidade competitiva, as iniciativas mais recentes sobre regulamentação prudencial da actividade bancária - com destaque para as empreendidas pelo Comité de Supervisão Bancária de Basileia - têm sido orientadas no sentido de assegurar que os níveis de fundos próprios acompanhem as alterações do perfil de risco das instituições, de alargar o regime de adequação de fundos próprios - confirmando a relevância da actuação das autoridades de supervisão (a nível nacional e em cooperação com outras autoridades competentes) e da disciplina de mercado - e de desenvolver um conjunto de incentivos que premeie a capacidade das instituições em medir, controlar e gerir os riscos a que se encontram expostas.
 
-Aquelas iniciativas foram incorporadas no quadro legislativo comunitário essencialmente através da reformulação da Directiva Bancária Codificada (Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março), não obstante terem sido igualmente introduzidas alterações à directiva relativa à adequação de fundos próprios (Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0006" title="Link para Directiva da Comunidade Europeia">93/6/CEE</a>, do Conselho, de 15 de Março), através, respectivamente, da publicação das Directivas n.os <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, e <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho. Em traços genéricos, visou garantir-se uma convergência mínima dos requisitos prudenciais, sem deixar de atender à especificidade dos sistemas bancários europeus e de ponderar naturais diferenças de dimensão e complexidade entre as instituições e os grupos financeiros.
+Aquelas iniciativas foram incorporadas no quadro legislativo comunitário essencialmente através da reformulação da Directiva Bancária Codificada (Directiva n.º 2000/12/CE, do Parlamento Europeu e do Conselho, de 20 de Março), não obstante terem sido igualmente introduzidas alterações à directiva relativa à adequação de fundos próprios (Directiva n.º 93/6/CEE, do Conselho, de 15 de Março), através, respectivamente, da publicação das Directivas n.os 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, e 2006/49/CE, do Parlamento Europeu e do Conselho, de 14 de Junho. Em traços genéricos, visou garantir-se uma convergência mínima dos requisitos prudenciais, sem deixar de atender à especificidade dos sistemas bancários europeus e de ponderar naturais diferenças de dimensão e complexidade entre as instituições e os grupos financeiros.
 
-Com o presente decreto-lei procede-se à transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho.
+Com o presente decreto-lei procede-se à transposição para a ordem jurídica interna da Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho.
 
 Foram ouvidos, a título facultativo, o Banco de Portugal e a Comissão do Mercado de Valores Mobiliários.
 
@@ -236,9 +240,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, relativa ao acesso à actividade das instituições de crédito e ao seu exercício e que procede à reformulação da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, relativa ao acesso à actividade das instituições de crédito e ao seu exercício e que procede à reformulação da Directiva n.º 2000/12/CE, do Parlamento Europeu e do Conselho, de 20 de Março.
 
 > Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
@@ -342,7 +348,7 @@ d) Detenção pela empresa-mãe da maioria dos direitos de voto ou do direito de
 
 3 - No caso de várias instituições de crédito serem controladas por uma companhia financeira-mãe estabelecida em Portugal, o disposto no número anterior apenas se aplica às instituições de crédito sujeitas a supervisão em base consolidada exercida pelo Banco de Portugal.
 
-4 - As instituições de crédito que sejam filiais devem observar os limites aos grandes riscos e aplicar o disposto nos artigos 7.º e 28.º do presente decreto-lei, bem como no artigo 100.º do RGICSF numa base subconsolidada, caso essas instituições de crédito, ou a respectiva empresa-mãe, quando se tratar de uma companhia financeira, tenham uma instituição de crédito, uma instituição financeira ou uma sociedade de gestão de activos, na acepção do n.º 5 do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, como filial num país terceiro, ou nela detenham uma participação.
+4 - As instituições de crédito que sejam filiais devem observar os limites aos grandes riscos e aplicar o disposto nos artigos 7.º e 28.º do presente decreto-lei, bem como no artigo 100.º do RGICSF numa base subconsolidada, caso essas instituições de crédito, ou a respectiva empresa-mãe, quando se tratar de uma companhia financeira, tenham uma instituição de crédito, uma instituição financeira ou uma sociedade de gestão de activos, na acepção do n.º 5 do artigo 2.º da Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, como filial num país terceiro, ou nela detenham uma participação.
 
 > Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
@@ -948,7 +954,7 @@ Para efeitos deste diploma, entende-se por:
 
 3.º ...
 
-4.º Instituição financeira: empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como actividade principal tomar participações ou exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das actividades equivalentes às referidas no artigo 5.º;
+4.º Instituição financeira: empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como actividade principal tomar participações ou exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das actividades equivalentes às referidas no artigo 5.º;
 
 5.º ...
 
@@ -1028,13 +1034,13 @@ Artigo 39.º
 
 [...]
 
-Observado o disposto nos artigos anteriores, a sucursal pode efectuar no país de acolhimento as operações constantes da lista anexa à Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, que a instituição esteja autorizada a efectuar em Portugal e que estejam mencionadas no programa de actividades referido na alínea b) do n.º 1 do artigo 36.º
+Observado o disposto nos artigos anteriores, a sucursal pode efectuar no país de acolhimento as operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, que a instituição esteja autorizada a efectuar em Portugal e que estejam mencionadas no programa de actividades referido na alínea b) do n.º 1 do artigo 36.º
 
 Artigo 43.º
 
 [...]
 
-1 - A instituição de crédito com sede em Portugal que pretenda iniciar noutro Estado membro da União Europeia prestação de serviços constantes da lista anexa à Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, que esteja autorizada a efectuar em Portugal e que não sejam prestados por meio de estabelecimento permanente que possua no país de residência do destinatário da prestação deve notificar previamente o Banco de Portugal, especificando as actividades que se propõe exercer nesse Estado.
+1 - A instituição de crédito com sede em Portugal que pretenda iniciar noutro Estado membro da União Europeia prestação de serviços constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, que esteja autorizada a efectuar em Portugal e que não sejam prestados por meio de estabelecimento permanente que possua no país de residência do destinatário da prestação deve notificar previamente o Banco de Portugal, especificando as actividades que se propõe exercer nesse Estado.
 
 2 - ...
 
@@ -1044,13 +1050,13 @@ Artigo 52.º
 
 [...]
 
-Observado que seja o disposto nos artigos anteriores, a sucursal pode efectuar em Portugal as operações constantes da lista anexa à Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, que a instituição de crédito esteja autorizada a realizar no seu país de origem e que constem do programa de actividades referido na alínea a) do n.º 1 do artigo 49.º
+Observado que seja o disposto nos artigos anteriores, a sucursal pode efectuar em Portugal as operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, que a instituição de crédito esteja autorizada a realizar no seu país de origem e que constem do programa de actividades referido na alínea a) do n.º 1 do artigo 49.º
 
 Artigo 60.º
 
 [...]
 
-As instituições de crédito referidas no artigo 48.º e autorizadas a prestar no seu país de origem os serviços constantes da lista anexa à Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, podem prestar esses serviços em território português, ainda que não possuam estabelecimento em Portugal.
+As instituições de crédito referidas no artigo 48.º e autorizadas a prestar no seu país de origem os serviços constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, podem prestar esses serviços em território português, ainda que não possuam estabelecimento em Portugal.
 
 Artigo 130.º
 
@@ -1060,7 +1066,7 @@ Artigo 130.º
 
 2 - ...
 
-a) Entidades equiparadas a instituições de crédito: as sociedades financeiras referidas no n.º 1 do artigo 6.º e ainda qualquer pessoa colectiva que, não sendo instituição de crédito ou sociedade financeira, tenha como actividade principal tomar participações ou exercer uma ou mais actividades previstas nos n.os 2 a 12 da lista anexa à Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, e ainda as instituições excluídas a título permanente pelo artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, com excepção dos bancos centrais dos Estados membros da União Europeia;
+a) Entidades equiparadas a instituições de crédito: as sociedades financeiras referidas no n.º 1 do artigo 6.º e ainda qualquer pessoa colectiva que, não sendo instituição de crédito ou sociedade financeira, tenha como actividade principal tomar participações ou exercer uma ou mais actividades previstas nos n.os 2 a 12 da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, e ainda as instituições excluídas a título permanente pelo artigo 2.º da Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, com excepção dos bancos centrais dos Estados membros da União Europeia;
 
 b) ...
 
@@ -1110,9 +1116,9 @@ Artigo 199.º-A
 
 1.º ...
 
-2.º Instrumentos financeiros: qualquer contrato que dê origem, simultaneamente, a um activo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte, incluindo, no mínimo, os instrumentos referidos na secção C do anexo I da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril;
+2.º Instrumentos financeiros: qualquer contrato que dê origem, simultaneamente, a um activo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte, incluindo, no mínimo, os instrumentos referidos na secção C do anexo I da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
 
-3.º Empresas de investimento: empresas em cuja actividade habitual se inclua a prestação de um ou mais serviços de investimento a terceiros e ou o exercício de uma ou mais actividades de investimento e que estejam sujeitas aos requisitos previstos na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, com excepção das instituições de crédito e das entidades abrangidas no âmbito da previsão do n.º 1 do artigo 2.º da mesma directiva;
+3.º Empresas de investimento: empresas em cuja actividade habitual se inclua a prestação de um ou mais serviços de investimento a terceiros e ou o exercício de uma ou mais actividades de investimento e que estejam sujeitas aos requisitos previstos na Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, com excepção das instituições de crédito e das entidades abrangidas no âmbito da previsão do n.º 1 do artigo 2.º da mesma directiva;
 
 4.º ...
 

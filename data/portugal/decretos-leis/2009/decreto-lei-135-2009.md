@@ -86,18 +86,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/135/2009/p/cons/20140807/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-58828646
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-58828646
-  retrieved_at: '2026-10-22T11:56:01Z'
+  retrieved_at: '2026-12-18T10:20:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d633d8ec9902408e3cb61244feae9eef0248aef778e8eb6b319e1f82b6fdaec9
+  source_sha256: 96ae23d6ad0c150005ea5f4554c20110dff84bf56ffb7dda63bb7b2b5b936658
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:01Z'
+  generated_at: '2026-12-18T10:20:36Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-135-2009.versoes.json.
 reuse:
   status: permitted
@@ -149,6 +149,14 @@ relationships:
   target: celex:32006L0007
   label: null
   source: http://data.europa.eu/eli/dir/2006/7/oj
+- type: transposes
+  target: celex:31976L0160
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0007
+  label: null
+  source: null
 article_structure:
   article_count: 25
   section_count: 5
@@ -158,18 +166,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:01Z'
+  checked_at: '2026-12-18T10:20:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 135/2009
 
-Decreto-Lei n.º 135/2009
-
 de 3 de Junho
 
-O presente decreto-lei vem estabelecer o regime de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0007" title="Link para Directiva da Comunidade Europeia">2006/7/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Fevereiro, relativa à gestão da qualidade das águas balneares e que revoga a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0160" title="Link para Directiva da Comunidade Europeia">76/160/CEE</a>, do Conselho, de 8 de Dezembro de 1975.
+O presente decreto-lei vem estabelecer o regime de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, transpondo para a ordem jurídica interna a Directiva n.º 2006/7/CE, do Parlamento Europeu e do Conselho, de 15 de Fevereiro, relativa à gestão da qualidade das águas balneares e que revoga a Directiva n.º 76/160/CEE, do Conselho, de 8 de Dezembro de 1975.
 
 Como é sabido, a água é um recurso natural escasso cuja qualidade deve ser protegida, defendida, gerida e tratada em conformidade com o seu uso. Nesse âmbito, a gestão das águas balneares prossegue objectivos de protecção da saúde humana e de preservação, protecção e melhoria da qualidade do ambiente.
 
@@ -193,7 +199,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime jurídico de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0007" title="Link para Directiva da Comunidade Europeia">2006/7/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Fevereiro, relativa à gestão da qualidade das águas balneares, e complementando a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro.
+O presente decreto-lei estabelece o regime jurídico de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, transpondo para a ordem jurídica interna a Directiva n.º 2006/7/CE, do Parlamento Europeu e do Conselho, de 15 de Fevereiro, relativa à gestão da qualidade das águas balneares, e complementando a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro.
 
 ###### Artigo 2.º — Âmbito
 

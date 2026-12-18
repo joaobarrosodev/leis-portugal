@@ -172,7 +172,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/36/2003/p/cons/20181210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34444175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34444175
-  retrieved_at: '2026-10-22T11:41:55Z'
+  retrieved_at: '2026-12-18T10:11:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -183,7 +183,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:55Z'
+  generated_at: '2026-12-18T10:11:58Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-36-2003.versoes.json.
 reuse:
   status: permitted
@@ -287,7 +287,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:55Z'
+  checked_at: '2026-12-18T10:11:58Z'
   warnings: []
   errors: []
 ---
@@ -306,9 +306,9 @@ Urge, na verdade, aprovar o novo Código da Propriedade Industrial que permita c
 
 O novo Código resulta de um longo processo de maturação que, iniciado com a publicação do Código de 1995, prosseguiu com os trabalhos de uma comissão de especialistas, criada pelo despacho n.º 12519/98, de 7 de Julho, e culminou com um debate público alargado.
 
-Surge, pois, um novo código, actualizado, moderno e ágil, fruto da inadiável transposição para a ordem jurídica interna de instrumentos de direito comunitário, v. g., a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0044" title="Link para Directiva da Comunidade Europeia">98/44/CE</a>, de 6 de Julho, relativa à protecção das invenções biotecnológicas e a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0071" title="Link para Directiva da Comunidade Europeia">98/71/CE</a>, de 13 de Outubro, relativa à protecção legal de desenhos e modelos. Sublinhe-se, ainda, a integração de regras decorrentes do Acordo sobre Aspectos dos Direitos de Propriedade Industrial relacionados com o Comércio (ADPIC), celebrado no âmbito da Organização Mundial do Comércio, da qual Portugal é Estado membro, de pleno direito, desde Janeiro de 1996.
+Surge, pois, um novo código, actualizado, moderno e ágil, fruto da inadiável transposição para a ordem jurídica interna de instrumentos de direito comunitário, v. g., a Directiva n.º 98/44/CE, de 6 de Julho, relativa à protecção das invenções biotecnológicas e a Directiva n.º 98/71/CE, de 13 de Outubro, relativa à protecção legal de desenhos e modelos. Sublinhe-se, ainda, a integração de regras decorrentes do Acordo sobre Aspectos dos Direitos de Propriedade Industrial relacionados com o Comércio (ADPIC), celebrado no âmbito da Organização Mundial do Comércio, da qual Portugal é Estado membro, de pleno direito, desde Janeiro de 1996.
 
-É, também, um Código aperfeiçoado, pois incorpora o Decreto-Lei n.º 106/99, de 31 de Março, que regulamenta e disciplina o Regulamento n.º <a href="eurlex.asp?ano=1992&id=392R1768" title="Link para Regulamento da Comunidade Europeia">1768/92/CE</a>, de 18 de Junho, relativo à criação de um certificado complementar de protecção para os medicamentos e o Regulamento n.º <a href="eurlex.asp?ano=1996&id=396R1610" title="Link para Regulamento da Comunidade Europeia">1610/96/CE</a>, de 23 de Julho, relativo à criação de um certificado complementar de protecção para os produtos fitofarmacêuticos, sem esquecer o alinhamento com as mais recentes propostas da comissão sobre modelos de utilidade.
+É, também, um Código aperfeiçoado, pois incorpora o Decreto-Lei n.º 106/99, de 31 de Março, que regulamenta e disciplina o Regulamento n.º 1768/92/CE, de 18 de Junho, relativo à criação de um certificado complementar de protecção para os medicamentos e o Regulamento n.º 1610/96/CE, de 23 de Julho, relativo à criação de um certificado complementar de protecção para os produtos fitofarmacêuticos, sem esquecer o alinhamento com as mais recentes propostas da comissão sobre modelos de utilidade.
 
 Trata-se, ainda, de um Código que corrige terminologia, erros e imperfeições imputáveis ao Código de 1995. Disso são exemplo a consagração de uma protecção provisória para todos os direitos privativos e a equiparação de certificados de propriedade industrial, conferidos por organizações internacionais, aos títulos conferidos a nível nacional; a inclusão da figura do restabelecimento de direitos; a previsão expressa da possibilidade de transformação de um pedido ou registo de marca comunitária em pedido de registo de marca nacional; a integração do regime jurídico das topografias de produtos semicondutores; a simplificação de pedidos de licenças obrigatórias; o aperfeiçoamento dos procedimentos cautelares; o reforço das garantias dos particulares e empresas; a extinção do regime das marcas de base; o abandono da exigência de redacção dos dizeres das marcas e dos nomes de estabelecimento em língua portuguesa; ou ainda a previsão do recurso a instrumentos extrajudiciais de resolução de conflitos.
 
@@ -319,6 +319,14 @@ Finalmente, refira-se que a nova dinâmica administrativa que este Código veicu
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 17/2002, de 15 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
+> Alterado pelo/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 360/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-2007-629414), em vigor a partir de 2007-11-05
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27
 
 ###### Artigo 1.º — Aprovação
 

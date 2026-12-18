@@ -120,18 +120,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/43/2011/p/cons/20220930/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67485266
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67485266
-  retrieved_at: '2026-10-22T12:00:22Z'
+  retrieved_at: '2026-12-18T10:23:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3ac4bef3bee2883c9a58d28ab62158ddd46d7ea1f0824b05d9d3a5c074edf413
+  source_sha256: 4f27905ee22f2bcaa183c15235ca0e46e10b5266b3b74de352d01d491521f75a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:22Z'
+  generated_at: '2026-12-18T10:23:00Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-43-2011.versoes.json.
 reuse:
   status: permitted
@@ -242,6 +242,14 @@ relationships:
   target: celex:32009L0048
   label: null
   source: http://data.europa.eu/eli/dir/2009/48/oj
+- type: transposes
+  target: celex:31988L0378
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0048
+  label: null
+  source: null
 article_structure:
   article_count: 46
   section_count: 19
@@ -251,20 +259,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:22Z'
+  checked_at: '2026-12-18T10:23:00Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 43/2011
 
-Decreto-Lei n.º 43/2011
-
 de 24 de Março
 
-O presente decreto-lei estabelece as regras de segurança dos brinquedos disponibilizados no mercado, e transpõe a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à segurança dos brinquedos, que visa melhorar e actualizar as regras nesta matéria.
+O presente decreto-lei estabelece as regras de segurança dos brinquedos disponibilizados no mercado, e transpõe a Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à segurança dos brinquedos, que visa melhorar e actualizar as regras nesta matéria.
 
-Com o presente decreto-lei, alarga-se o âmbito de aplicação relativamente ao anterior Decreto-Lei n.º 237/92, de 27 de Outubro, que transpôs para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0378" title="Link para Directiva da Comunidade Europeia">88/378/CEE</a>, do Conselho, de 3 de Maio, e que procurou aproximar as legislações dos Estados membros respeitantes à segurança dos brinquedos, aprovada no contexto da realização do mercado interno, harmonizando os níveis de segurança dos brinquedos e suprimindo os entraves ao comércio de brinquedos entre os Estados membros.
+Com o presente decreto-lei, alarga-se o âmbito de aplicação relativamente ao anterior Decreto-Lei n.º 237/92, de 27 de Outubro, que transpôs para a ordem jurídica nacional a Directiva n.º 88/378/CEE, do Conselho, de 3 de Maio, e que procurou aproximar as legislações dos Estados membros respeitantes à segurança dos brinquedos, aprovada no contexto da realização do mercado interno, harmonizando os níveis de segurança dos brinquedos e suprimindo os entraves ao comércio de brinquedos entre os Estados membros.
 
 Passa a considerar-se que um brinquedo é qualquer produto concebido ou destinado, exclusivamente ou não, a ser utilizado para fins lúdicos por crianças, prevendo, ainda, diversas definições, de forma a facilitar a sua aplicação por parte dos operadores económicos responsáveis e da autoridade de fiscalização do mercado competente.
 
@@ -276,7 +282,7 @@ As crianças são, por natureza, consumidores particularmente vulneráveis, pelo
 
 Regulam-se, igualmente, os brinquedos que são vendidos em contacto com alimentos ou acompanhados por alimentos, prevendo a existência de um aviso que alerte para a necessidade de supervisão por um adulto e impõe-se para estes brinquedos a existência de uma embalagem separada.
 
-A experiência acumulada demonstrou que os princípios fundamentais da Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0378" title="Link para Directiva da Comunidade Europeia">88/378/CEE</a>, do Conselho, de 3 de Maio, se revelaram eficazes no sector dos brinquedos, devendo ser conservados. No entanto, dos progressos tecnológicos no mercado dos brinquedos e da necessidade de clarificar o quadro aplicável à sua comercialização, resultou a necessidade de rever e melhorar determinados aspectos da Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0378" title="Link para Directiva da Comunidade Europeia">88/378/CEE</a>, do Conselho, de 3 de Maio.
+A experiência acumulada demonstrou que os princípios fundamentais da Directiva n.º 88/378/CEE, do Conselho, de 3 de Maio, se revelaram eficazes no sector dos brinquedos, devendo ser conservados. No entanto, dos progressos tecnológicos no mercado dos brinquedos e da necessidade de clarificar o quadro aplicável à sua comercialização, resultou a necessidade de rever e melhorar determinados aspectos da Directiva n.º 88/378/CEE, do Conselho, de 3 de Maio.
 
 Reforça-se, assim, a responsabilidade dos operadores económicos, determinando que os fabricantes devem realizar uma avaliação de segurança dos brinquedos e elaborar e disponibilizar à autoridade de fiscalização do mercado competente documentação técnica sobre os brinquedos. Visa-se assegurar, nomeadamente, a rastreabilidade destes produtos. Os importadores, por seu lado, devem verificar se o fabricante procedeu à respectiva avaliação da conformidade e, se necessário, realizar também ensaios a fim de garantir a segurança dos brinquedos importados. Prevê-se, ainda, que a documentação técnica deva ser guardada por um período não inferior a 10 anos.
 
@@ -284,7 +290,7 @@ Harmoniza-se, igualmente, a legislação aplicável à segurança dos brinquedos
 
 Procede-se, também, à alteração ao Decreto-Lei n.º 291/2001, de 20 de Novembro, relativo à comercialização dos géneros alimentícios com brindes.
 
-Por fim, com o presente decreto-lei introduzem-se ainda as necessárias referências ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e ao Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao mesmo Regulamento.
+Por fim, com o presente decreto-lei introduzem-se ainda as necessárias referências ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e ao Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao mesmo Regulamento.
 
 Foi promovida a audição do Conselho Nacional do Consumo.
 
@@ -296,7 +302,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece as regras de segurança dos brinquedos disponibilizados no mercado, e transpõe a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à segurança dos brinquedos.
+1 - O presente decreto-lei estabelece as regras de segurança dos brinquedos disponibilizados no mercado, e transpõe a Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à segurança dos brinquedos.
 
 2 - Consideram-se brinquedos disponibilizados no mercado toda a oferta de brinquedos para distribuição, consumo ou utilização no mercado comunitário, no âmbito de uma actividade comercial, a título oneroso ou gratuito.
 
@@ -322,7 +328,7 @@ e) Fundas e fisgas.
 
 ###### Artigo 3.º — Operadores económicos
 
-Para os efeitos do disposto no presente decreto-lei são considerados operadores económicos o fabricante, o mandatário, o importador e o distribuidor na acepção que lhes é dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+Para os efeitos do disposto no presente decreto-lei são considerados operadores económicos o fabricante, o mandatário, o importador e o distribuidor na acepção que lhes é dada pelo Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 ###### Artigo 4.º — Dever geral de cooperação dos operadores económicos
 
@@ -350,7 +356,7 @@ b) Efectuar ou mandar efectuar o procedimento de avaliação da conformidade apl
 
 a) As alterações efectuadas no projecto ou nas características do brinquedo;
 
-b) As alterações nas normas aprovadas por um dos organismos europeus de normalização constantes do anexo i da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, adiante designadas por normas harmonizadas, com base em pedido apresentado pela Comissão Europeia, nos termos do artigo 6.º da mesma directiva, que constituíram a referência para a comprovação da conformidade de um brinquedo.
+b) As alterações nas normas aprovadas por um dos organismos europeus de normalização constantes do anexo i da Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, adiante designadas por normas harmonizadas, com base em pedido apresentado pela Comissão Europeia, nos termos do artigo 6.º da mesma directiva, que constituíram a referência para a comprovação da conformidade de um brinquedo.
 
 7 - Sempre que se considere apropriado em função da existência de indícios reveladores da ocorrência de um perigo que o brinquedo representa e que possa provocar danos, tais como lesões corporais ou quaisquer outros efeitos nocivos para a saúde, incluindo efeitos a longo prazo para a saúde, os fabricantes devem:
 
@@ -538,7 +544,7 @@ Presume-se que os brinquedos que estão em conformidade com as normas harmonizad
 
 a) Os elementos especificados no anexo III à portaria a que se refere o artigo 40.º-A;
 
-b) Os módulos aplicáveis fixados no anexo ii da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>, do Parlamento e do Conselho, de 9 de Julho.
+b) Os módulos aplicáveis fixados no anexo ii da Decisão n.º 768/2008/CE, do Parlamento e do Conselho, de 9 de Julho.
 
 3 - A declaração «CE» deve ser permanentemente atualizada, ser redigida ou traduzida para língua portuguesa e respeitar o modelo que consta do anexo III à portaria a que se refere o artigo 40.º-A.
 
@@ -552,9 +558,9 @@ b) Os módulos aplicáveis fixados no anexo ii da Decisão n.º <a href="eurlex.
 
 2 - À marcação «CE» aplicam-se:
 
-a) Os princípios gerais enunciados no artigo 30.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho;
+a) Os princípios gerais enunciados no artigo 30.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho;
 
-b) O grafismo estabelecido no anexo ii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+b) O grafismo estabelecido no anexo ii do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 3 - Presume-se que os brinquedos que tenham aposta a marcação «CE» cumprem o disposto no presente decreto-lei.
 
@@ -582,9 +588,9 @@ Antes da colocação de um brinquedo no mercado, os fabricantes estão obrigados
 
 1 - Antes da colocação de um brinquedo no mercado, os fabricantes aplicam os procedimentos de avaliação da conformidade previstos nos n.os 2 e 3, a fim de demonstrar que os brinquedos satisfazem os requisitos essenciais de segurança previstos no artigo 13.º e no anexo I à portaria a que se refere o artigo 40.º-A.
 
-2 - Caso tenha aplicado normas harmonizadas, cujos números de referência tenham sido publicados no Jornal Oficial da União Europeia, que prevejam todos os requisitos de segurança aplicáveis ao brinquedo, o fabricante deve recorrer ao procedimento de controlo interno da produção, que figura no módulo A do anexo ii da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>, do Parlamento e do Conselho, de 9 de Julho.
+2 - Caso tenha aplicado normas harmonizadas, cujos números de referência tenham sido publicados no Jornal Oficial da União Europeia, que prevejam todos os requisitos de segurança aplicáveis ao brinquedo, o fabricante deve recorrer ao procedimento de controlo interno da produção, que figura no módulo A do anexo ii da Decisão n.º 768/2008/CE, do Parlamento e do Conselho, de 9 de Julho.
 
-3 - O brinquedo deve ser objecto do exame «CE» de tipo a que se refere o artigo 23.º, em conjugação com o procedimento de conformidade com o tipo constante do módulo C do anexo ii da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>, do Parlamento e do Conselho, de 9 de Julho, quando:
+3 - O brinquedo deve ser objecto do exame «CE» de tipo a que se refere o artigo 23.º, em conjugação com o procedimento de conformidade com o tipo constante do módulo C do anexo ii da Decisão n.º 768/2008/CE, do Parlamento e do Conselho, de 9 de Julho, quando:
 
 a) Não existam normas harmonizadas, cujos números de referência tenham sido publicados no Jornal Oficial da União Europeia, que prevejam todos os requisitos de segurança aplicáveis ao brinquedo;
 
@@ -598,7 +604,7 @@ d) O fabricante considerar que a natureza, o projecto, a construção ou a final
 
 ###### Artigo 23.º — Exame «CE» de tipo
 
-1 - O pedido de exame «CE» de tipo, a respectiva realização e emissão do certificado devem obedecer aos procedimentos previstos no módulo B do anexo ii da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>, do Parlamento e do Conselho, de 9 de Julho.
+1 - O pedido de exame «CE» de tipo, a respectiva realização e emissão do certificado devem obedecer aos procedimentos previstos no módulo B do anexo ii da Decisão n.º 768/2008/CE, do Parlamento e do Conselho, de 9 de Julho.
 
 2 - O exame «CE» de tipo deve ser realizado nos moldes previstos no segundo travessão do n.º 2 do módulo B do anexo referido no número anterior, aplicando-se também os requisitos previstos nos n.os 3 a 9 do presente artigo.
 
@@ -608,7 +614,7 @@ d) O fabricante considerar que a natureza, o projecto, a construção ou a final
 
 5 - O certificado de exame «CE» de tipo deve incluir:
 
-a) Uma referência à Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à segurança dos brinquedos;
+a) Uma referência à Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa à segurança dos brinquedos;
 
 b) Uma reprodução a cores do brinquedo;
 
@@ -660,7 +666,7 @@ d) Uma lista dos ensaios realizados, acompanhados de uma referência ao respecti
 
 2 - Presume-se que os organismos de avaliação da conformidade acreditados cumprem os requisitos enumerados no anexo vi ao presente decreto-lei.
 
-3 - Para efeitos de retirada pelo IPQ, I. P., da notificação de um organismo de avaliação da conformidade prevista no n.º 1, o IPAC, I. P., informa aquele organismo das medidas por si adoptadas ao abrigo do n.º 4 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+3 - Para efeitos de retirada pelo IPQ, I. P., da notificação de um organismo de avaliação da conformidade prevista no n.º 1, o IPAC, I. P., informa aquele organismo das medidas por si adoptadas ao abrigo do n.º 4 do artigo 5.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 4 - O IPQ, I. P., mantém a Comissão Europeia e os Estados membros permanentemente informados dos organismos notificados, bem como das tarefas específicas para as quais esses organismos tenham sido designados e ainda dos números de identificação previamente atribuídos pela Comissão Europeia.
 
@@ -684,7 +690,7 @@ b) Qualquer recusa de emissão de um certificado, incluindo os relatórios de en
 
 1 - A ASAE deve proceder a uma avaliação do brinquedo em causa, que abranja os requisitos previstos no presente decreto-lei, sempre que:
 
-a) Tenha agido ao abrigo do artigo 20.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho;
+a) Tenha agido ao abrigo do artigo 20.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho;
 
 b) Existam motivos suficientes para considerar que um brinquedo abrangido pelo presente decreto-lei apresenta um risco para a saúde ou segurança das pessoas.
 
@@ -694,7 +700,7 @@ b) Existam motivos suficientes para considerar que um brinquedo abrangido pelo p
 
 a) Tome as medidas correctivas adequadas para assegurar a conformidade do brinquedo com esses requisitos;
 
-b) O retire ou recolha do mercado num prazo razoável e proporcional à natureza do risco, aplicando-se o artigo 21.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+b) O retire ou recolha do mercado num prazo razoável e proporcional à natureza do risco, aplicando-se o artigo 21.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 4 - A ASAE deve informar o organismo notificado competente da sua actuação no âmbito do número anterior.
 
@@ -746,13 +752,13 @@ b) Injustificada, levando a ASAE a revogá-la.
 
 ###### Artigo 31.º — Medidas restritivas
 
-1 - À adopção de qualquer medida de proibição, de restrição da disponibilização, de retirada ou de recolha do mercado de um brinquedo ao abrigo do presente decreto-lei, aplica-se o procedimento estabelecido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho, quanto à adopção de medidas restritivas.
+1 - À adopção de qualquer medida de proibição, de restrição da disponibilização, de retirada ou de recolha do mercado de um brinquedo ao abrigo do presente decreto-lei, aplica-se o procedimento estabelecido no Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho, quanto à adopção de medidas restritivas.
 
 2 - A competência para a adopção de medidas restritivas ao abrigo do presente decreto-lei rege-se pelo disposto nos artigos 3.º e 4.º do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica interna ao Regulamento referido no número anterior.
 
 ###### Artigo 32.º — Sistema comunitário de troca rápida de informação (RAPEX)
 
-Se a medida a que se refere o n.º 3 do artigo 29.º tiver de ser notificada no quadro do sistema comunitário de troca rápida de informação, ao abrigo do artigo 22.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho, não é necessária outra notificação por força do n.º 3 do artigo 29.º, se estiverem preenchidas as seguintes condições:
+Se a medida a que se refere o n.º 3 do artigo 29.º tiver de ser notificada no quadro do sistema comunitário de troca rápida de informação, ao abrigo do artigo 22.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho, não é necessária outra notificação por força do n.º 3 do artigo 29.º, se estiverem preenchidas as seguintes condições:
 
 a) A notificação do sistema comunitário de troca rápida de informação indica que a notificação da medida é, igualmente, exigida pelo presente decreto-lei;
 
@@ -786,7 +792,7 @@ e) A documentação técnica não está disponível ou está incompleta.
 
 ###### Artigo 35.º — Competência de fiscalização
 
-1 - A fiscalização do mercado e o controlo dos brinquedos que entram no mercado comunitário em cumprimento do disposto no presente decreto-lei rege-se pelo disposto no capítulo iii do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+1 - A fiscalização do mercado e o controlo dos brinquedos que entram no mercado comunitário em cumprimento do disposto no presente decreto-lei rege-se pelo disposto no capítulo iii do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 2 - A fiscalização do disposto no artigo anterior é da competência da Direcção-Geral do Consumidor.
 
@@ -820,7 +826,7 @@ h) A violação do cumprimento dos requisitos da documentação técnica, previs
 
 i) A violação do cumprimento das regras relativas à publicidade, previstas nos n.os 1 e 3 do artigo 34.º
 
-3 - Às infracções previstas nas alíneas a) e b) do n.º 2 do artigo 19.º do presente decreto-lei aplicam-se as disposições do artigo 6.º do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+3 - Às infracções previstas nas alíneas a) e b) do n.º 2 do artigo 19.º do presente decreto-lei aplicam-se as disposições do artigo 6.º do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 4 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
@@ -844,7 +850,7 @@ Sempre que a gravidade da contraordenação e a culpa do agente o justifique, po
 
 1 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-2 - A distribuição do produto das coimas referidas no n.º 3 do artigo 36.º rege-se pelo disposto no artigo 10.º do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, de 9 de Julho.
+2 - A distribuição do produto das coimas referidas no n.º 3 do artigo 36.º rege-se pelo disposto no artigo 10.º do Decreto-Lei n.º n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º 765/2008, de 9 de Julho.
 
 > Alterado pelo/a Artigo 117.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
@@ -1052,9 +1058,9 @@ III - Propriedades químicas
 
 Os brinquedos devem respeitar a legislação comunitária aplicável relativa a determinadas categorias de produtos ou a restrições a determinadas substâncias e misturas.
 
-2 - Os brinquedos que sejam, eles próprios, substâncias ou misturas devem igualmente respeitar o disposto na Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas, na Directiva n.º1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas conforme o caso, relativos à classificação, embalagem e rotulagem de determinadas substâncias e misturas.
+2 - Os brinquedos que sejam, eles próprios, substâncias ou misturas devem igualmente respeitar o disposto na Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas, na Directiva n.º1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas, e no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas conforme o caso, relativos à classificação, embalagem e rotulagem de determinadas substâncias e misturas.
 
-3 - Sem prejuízo da aplicação das restrições previstas no segundo parágrafo do n.º 1, as substâncias classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), categoria 1A, 1B ou 2, nos termos do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, não devem ser utilizadas em brinquedos, na composição de componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta.
+3 - Sem prejuízo da aplicação das restrições previstas no segundo parágrafo do n.º 1, as substâncias classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), categoria 1A, 1B ou 2, nos termos do disposto no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro, não devem ser utilizadas em brinquedos, na composição de componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta.
 
 4 - Em derrogação do número anterior, as substâncias ou misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução, das categorias referidas na secção 3 do apêndice B, podem ser utilizadas em brinquedos, em componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta, sob reserva de uma das seguintes condições:
 
@@ -1062,7 +1068,7 @@ a) A concentração das referidas substâncias e misturas é igual ou inferior �
 
 b) As referidas substâncias estão inacessíveis às crianças sob qualquer forma, incluindo por inalação, se o brinquedo for utilizado de acordo com o disposto no n.º 2 do artigo 13.º do presente decreto-lei;
 
-c) Foi aprovada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
+c) Foi aprovada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
 
 Essa decisão pode ser tomada se estiverem cumpridas as seguintes condições:
 
@@ -1070,9 +1076,9 @@ i) A utilização da substância ou mistura foi avaliada pelo comité científic
 
 ii) Não existem substâncias ou misturas alternativas disponíveis, tal como comprovado na análise de alternativas realizada; e
 
-iii) A utilização da substância ou mistura em artigos para os consumidores não está proibida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1970" title="Link para Regulamento da Comunidade Europeia">1970/2006</a>, da Comissão, de 22 de Dezembro.
+iii) A utilização da substância ou mistura em artigos para os consumidores não está proibida pelo Regulamento (CE) n.º 1970/2006, da Comissão, de 22 de Dezembro.
 
-A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho.
+A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho.
 
 5 - Em derrogação do n.º 3, as substâncias ou misturas classificadas como CMR, das categorias referidas na secção 4 do apêndice B, podem ser utilizadas em brinquedos, em componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta desde que:
 
@@ -1080,25 +1086,25 @@ a) A concentração das referidas substâncias e misturas seja igual ou inferior
 
 b) As referidas substâncias sejam inacessíveis às crianças sob qualquer forma, incluindo por inalação, se o brinquedo for utilizado de acordo com o disposto no n.º 2 do artigo 13.º do presente decreto-lei; ou
 
-c) Tenha sido tomada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
+c) Tenha sido tomada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
 
 Essa decisão pode ser tomada se as seguintes condições forem satisfeitas:
 
 i) A utilização da substância ou mistura foi avaliada pelo comité científico competente, que a considerou aceitável, em particular no que diz respeito à exposição; e
 
-ii) A utilização da substância ou mistura em artigos para os consumidores não está proibida ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1970" title="Link para Regulamento da Comunidade Europeia">1970/2006</a>, da Comissão, de 22 de Dezembro.
+ii) A utilização da substância ou mistura em artigos para os consumidores não está proibida ao abrigo do Regulamento (CE) n.º 1970/2006, da Comissão, de 22 de Dezembro.
 
-A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho.
+A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho.
 
 6 - Os n.os 3, 4 e 5 não se aplicam ao níquel presente no aço inoxidável.
 
-7 - Os n.os 3, 4 e 5 não se aplicam aos materiais conformes com os valores limite específicos estabelecidos no apêndice C, ou, até que esses valores tenham sido estabelecidos, mas não após 20 de Julho de 2017, aos materiais abrangidos pelas disposições relativas a materiais que entram em contacto com os alimentos, e os quais respeitam essas mesmas disposições, tal como definidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1935" title="Link para Regulamento da Comunidade Europeia">1935/2004</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, e as medidas específicas conexas para materiais particulares.
+7 - Os n.os 3, 4 e 5 não se aplicam aos materiais conformes com os valores limite específicos estabelecidos no apêndice C, ou, até que esses valores tenham sido estabelecidos, mas não após 20 de Julho de 2017, aos materiais abrangidos pelas disposições relativas a materiais que entram em contacto com os alimentos, e os quais respeitam essas mesmas disposições, tal como definidas pelo Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de Outubro, e as medidas específicas conexas para materiais particulares.
 
 8 - Sem prejuízo da aplicação dos n.os 3 e 4, é proibida a utilização de nitrosaminas e substâncias nitrosáveis nos brinquedos que se destinam a serem usados por crianças com menos de 36 meses ou noutros brinquedos destinados a serem colocados na boca, se a migração das substâncias for igual ou superior a 0,05 mg/kg no caso das nitrosaminas e 1 mg/kg no caso das substâncias nitrosáveis.
 
 9 - A Comissão avalia sistemática e regularmente a presença de substâncias ou materiais perigosos nos brinquedos. Estas avaliações têm em conta os relatórios dos órgãos de fiscalização do mercado e as preocupações expressas pelos Estados membros e pelos intervenientes envolvidos.
 
-10 - Os brinquedos cosméticos, como os cosméticos para bonecas, devem respeitar os requisitos em matéria de composição e rotulagem previstos na Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0768" title="Link para Directiva da Comunidade Europeia">76/768/CEE</a>, do Conselho, de 27 de Julho, relativa à aproximação das legislações dos Estados membros respeitantes aos produtos cosméticos.
+10 - Os brinquedos cosméticos, como os cosméticos para bonecas, devem respeitar os requisitos em matéria de composição e rotulagem previstos na Directiva n.º 76/768/CEE, do Conselho, de 27 de Julho, relativa à aproximação das legislações dos Estados membros respeitantes aos produtos cosméticos.
 
 11 - Os brinquedos não podem conter as seguintes fragrâncias alergénicas:
 
@@ -1114,7 +1120,7 @@ Os nomes das seguintes fragrâncias alergénicas devem ser elencados no brinqued
 
 i) Essas fragrâncias sejam claramente indicadas no rótulo da embalagem e esta contenha o aviso previsto no n.º 10 da parte B do anexo iii;
 
-ii) Se for esse o caso, os produtos elaborados pela criança de acordo com as instruções respeitem os requisitos da Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0768" title="Link para Directiva da Comunidade Europeia">76/768/CEE</a>, do Conselho, de 27 de Julho; e
+ii) Se for esse o caso, os produtos elaborados pela criança de acordo com as instruções respeitem os requisitos da Directiva n.º 76/768/CEE, do Conselho, de 27 de Julho; e
 
 iii) Se for esse o caso, essas fragrâncias respeitem o disposto na legislação aplicável relativa aos géneros alimentícios.
 
@@ -1178,7 +1184,7 @@ A - Critérios a aplicar entre 20 de Julho de 2011 e 31 de Maio de 2015:
 
 Substâncias:
 
-A substância preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
+A substância preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
 
 a) Classes de perigo 2.1 a 2.4, 2.6 e 2.7, 2.8 dos tipos A e B, 2.9, 2.10, 2.12, 2.13 das categorias 1 e 2, 2.14 das categorias 1 e 2, e 2.15 dos tipos A a F;
 
@@ -1190,11 +1196,11 @@ d) Classe de perigo 5.1.
 
 Misturas:
 
-A mistura é perigosa na acepção da Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho.
+A mistura é perigosa na acepção da Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho.
 
 B - Critérios aplicáveis a partir de 1 de Junho de 2015:
 
-A substância ou mistura preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
+A substância ou mistura preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
 
 a) Classes de perigo 2.1 a 2.4, 2.6 e 2.7, 2.8 dos tipos A e B, 2.9, 2.10, 2.12 e 2.13 das categorias 1 e 2, 2.14 das categorias 1 e 2, e 2.15 dos tipos A a F;
 
@@ -1206,45 +1212,45 @@ d) Classe de perigo 5.1.
 
 2 - Actos comunitários que regem a utilização de determinadas substâncias, para efeitos da alínea a) do n.º 4 e da alínea a) do n.º 5 da parte iii:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas nos termos da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas nos termos da Directiva n.º 1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio.
 
-A partir de 1 de Junho de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 3 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 4 da parte iii:
 
 Substâncias:
 
-O disposto no n.º 4 da parte iii diz respeito a substâncias classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+O disposto no n.º 4 da parte iii diz respeito a substâncias classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 Misturas:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1 e 2, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, conforme aplicável.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1 e 2, de acordo com a Directiva n.º 1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, conforme aplicável.
 
-A partir de 1 de Junho de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 4 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 5 da parte iii:
 
 Substâncias:
 
-O disposto no n.º 5 da parte iii diz respeito a substâncias classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+O disposto no n.º 5 da parte iii diz respeito a substâncias classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 Misturas:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 3, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, consoante o caso.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 3, de acordo com a Directiva n.º 1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, consoante o caso.
 
-A partir de 1 de Junho de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
-5 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho:
+5 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho:
 
 Substâncias:
 
-O disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a substâncias classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+O disposto no n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a substâncias classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 Misturas:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1, 2 e 3, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, conforme aplicável.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1, 2 e 3, de acordo com a Directiva n.º 1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, conforme aplicável.
 
-A partir de 1 de Junho de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 APÊNDICE C
 
@@ -1448,7 +1454,7 @@ A remuneração dos quadros superiores e do pessoal de avaliação dos organismo
 
 10 - O pessoal dos organismos de avaliação da conformidade está sujeito ao sigilo profissional, excepto em relação às autoridades competentes do Estado membro em que exercem as suas actividades, no que se refere a todas as informações que obtiverem no cumprimento das suas tarefas, no âmbito do artigo 23.º do presente decreto-lei ou de qualquer disposição de direito nacional que lhe dê aplicação. Os direitos de propriedade devem ser protegidos.
 
-11 - Os organismos de avaliação da conformidade devem participar nas actividades de normalização relevantes e nas actividades do grupo de coordenação dos organismos notificados, criado ao abrigo do artigo 38.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, ou assegurar que o seu pessoal de avaliação seja informado dessas actividades, e devem aplicar como orientações gerais as decisões e os documentos administrativos que resultem do trabalho desse grupo.
+11 - Os organismos de avaliação da conformidade devem participar nas actividades de normalização relevantes e nas actividades do grupo de coordenação dos organismos notificados, criado ao abrigo do artigo 38.º da Directiva n.º 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, ou assegurar que o seu pessoal de avaliação seja informado dessas actividades, e devem aplicar como orientações gerais as decisões e os documentos administrativos que resultem do trabalho desse grupo.
 
 ## Parte B — Subcontratação de actividades pelos organismos notificados
 

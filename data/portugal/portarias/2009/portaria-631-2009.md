@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/631/2009/p/cons/20220203/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-178583844
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-178583844
-  retrieved_at: '2026-10-22T12:49:15Z'
+  retrieved_at: '2026-12-18T10:33:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a62959cb05216bf64b77e87b8bd0a2b8132dc00a4ae8a4aa0a86301f60f2e774
+  source_sha256: ef1b77183164f73af87011cd23757787af894c7111efe73c94fc4dc7294e3b96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:49:15Z'
+  generated_at: '2026-12-18T10:33:02Z'
   notes: 3 versão(ões); histórico completo em portaria-631-2009.versoes.json.
 reuse:
   status: permitted
@@ -139,14 +139,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:49:15Z'
+  checked_at: '2026-12-18T10:33:02Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 631/2009
-
-Portaria n.º 631/2009
 
 de 9 de Junho
 
@@ -156,7 +154,7 @@ Neste sentido, o Governo decidiu legislar de forma integrada sobre a questão da
 
 Para uma gestão correcta dos efluentes é essencial que as explorações adoptem medidas para o uso eficiente da água, não só para preservar este recurso essencial como para facilitar o processo de gestão dos efluentes pecuários, reduzindo o volume produzido.
 
-De igual forma, através da presente portaria, procura-se clarificar os conceitos de chorume e estrume, bem como as regras definidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, sobre as questões sanitárias associadas ao uso do chorume e de outros subprodutos de origem animal, na sua valorização agrícola ou na sua transformação em matérias fertilizantes para comercialização, adaptando estas regras às condições e práticas nacionais.
+De igual forma, através da presente portaria, procura-se clarificar os conceitos de chorume e estrume, bem como as regras definidas no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, sobre as questões sanitárias associadas ao uso do chorume e de outros subprodutos de origem animal, na sua valorização agrícola ou na sua transformação em matérias fertilizantes para comercialização, adaptando estas regras às condições e práticas nacionais.
 
 Visa-se, nomeadamente, adaptar e compatibilizar as normas relativas à gestão dos efluentes pecuários à legislação em vigor, nomeadamente o Decreto-Lei n.º 122/2006, de 27 de Junho, a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, e respectiva legislação complementar, e, ainda, o regime geral da gestão de resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro.
 
@@ -167,6 +165,8 @@ Assim:
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 214/2008, de 10 de Novembro, o seguinte:
 
 > Nota: [Artigo 28.º, Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023) Os processos em curso no âmbito da aplicação da Portaria n.º 631/2009, de 9 de junho, devem ser adaptados às normas regulamentares estabelecidas pela presente portaria, no prazo de 90 dias.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04
 
 ### Capítulo I — Disposições gerais
 
@@ -184,7 +184,7 @@ Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do
 
 ###### Artigo 2.º — Definições
 
-1 - Para efeitos do disposto na presente portaria, e de acordo com as definições que constam do artigo 3.º do REAP, do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, e do Decreto-Lei n.º 235/97, de 3 de Novembro, entende-se por:
+1 - Para efeitos do disposto na presente portaria, e de acordo com as definições que constam do artigo 3.º do REAP, do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, e do Decreto-Lei n.º 235/97, de 3 de Novembro, entende-se por:
 
 a) «Armazenamento» a deposição temporária de efluentes pecuários em estruturas apropriadas, como pavilhões ou armazéns, fossas, tanques, lagoas ou nitreiras até tratamento ou transporte para destino adequado;
 
@@ -256,7 +256,7 @@ com vista à produção de estrumes e chorumes transformados;
 
 x) «Valorizador» a pessoa singular ou colectiva titular de uma exploração agrícola que realiza valorização agrícola de efluentes pecuários, de forma estreme ou em combinação com outros fertilizantes;
 
-z) «Valorização agrícola de efluentes pecuários» a aplicação ao solo agrícola dos efluentes pecuários, transformados ou não, com o objectivo de manter ou melhorar a sua fertilidade, devidamente enquadrada num plano de fertilização da exploração agrícola, de forma a promover a nutrição adequada das culturas, tendo ainda em consideração que na sua aplicação devem adoptar-se medidas para minimizar os riscos para o homem, os animais e o ambiente, conforme definido na aliena e) do n.º 2 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, e no respeito pelas normas da presente portaria;
+z) «Valorização agrícola de efluentes pecuários» a aplicação ao solo agrícola dos efluentes pecuários, transformados ou não, com o objectivo de manter ou melhorar a sua fertilidade, devidamente enquadrada num plano de fertilização da exploração agrícola, de forma a promover a nutrição adequada das culturas, tendo ainda em consideração que na sua aplicação devem adoptar-se medidas para minimizar os riscos para o homem, os animais e o ambiente, conforme definido na aliena e) do n.º 2 do artigo 5.º do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, e no respeito pelas normas da presente portaria;
 
 aa) «Zonas protegidas» as zonas definidas na alínea jjj) do artigo 4.º da Lei da Água;
 
@@ -310,7 +310,7 @@ a) Utilização própria ou transferência para terceiros para efeitos de valori
 
 b) Tratamento e descarga nas massas de água ou aplicação no solo, nos termos do regime de utilização dos recursos hídricos, aprovado pelo Decreto-Lei n.º 226-A/2007, de 31 de Maio, bem como da demais legislação aplicável;
 
-c) Tratamento em unidade técnica de efluentes pecuários, uma unidade de produção de fertilizantes orgânicos ou uma unidade de transformação de subprodutos (UTS) animais, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro;
+c) Tratamento em unidade técnica de efluentes pecuários, uma unidade de produção de fertilizantes orgânicos ou uma unidade de transformação de subprodutos (UTS) animais, nos termos do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro;
 
 d) Tratamento em unidade de compostagem ou de produção de biogás, nos termos da presente portaria ou no âmbito do regime geral de gestão de resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro;
 
@@ -336,7 +336,7 @@ e) Tratamento em unidade de tratamento térmico ou de produção de energia ou d
 
 ###### Artigo 5.º — Transporte e registo de efluentes pecuários e fertilizantes orgânicos que contenham SPOAT
 
-1 - Os requisitos aplicáveis ao transporte de efluentes pecuários e de fertilizantes orgânicos que contenham SPOAT, bem como os registos a assegurar pelos titulares de actividades pecuárias, pelos transportadores, pelos valorizadores e pelos titulares das unidades técnicas de efluentes pecuários, de biogás, de compostagem, de produção de fertilizantes orgânicos, de tratamento, térmico ou outro, constam do anexo ii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, e do anexo iii da presente portaria, que dela faz parte integrante.
+1 - Os requisitos aplicáveis ao transporte de efluentes pecuários e de fertilizantes orgânicos que contenham SPOAT, bem como os registos a assegurar pelos titulares de actividades pecuárias, pelos transportadores, pelos valorizadores e pelos titulares das unidades técnicas de efluentes pecuários, de biogás, de compostagem, de produção de fertilizantes orgânicos, de tratamento, térmico ou outro, constam do anexo ii do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, e do anexo iii da presente portaria, que dela faz parte integrante.
 
 2 - As normas de transporte de efluentes pecuários previstas no número anterior não se aplicam ao transporte de chorumes ou estrumes entre dois pontos de uma mesma exploração agrícola ou ao transporte de chorumes ou estrumes para outras explorações agrícolas constantes do PGEP da exploração pecuária.
 
@@ -418,9 +418,9 @@ d) O estabelecimento de destino, ou a exploração agrícola e a respectiva unid
 
 ###### Artigo 7.º — Aprovação e funcionamento das unidades técnicas, de compostagem e de biogás de efluentes pecuários
 
-1 - A aprovação e funcionamento das unidades técnicas de efluentes pecuários, nos termos da presente portaria, devem satisfazer os requisitos e as condições previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, bem como as condições estabelecidas na presente portaria.
+1 - A aprovação e funcionamento das unidades técnicas de efluentes pecuários, nos termos da presente portaria, devem satisfazer os requisitos e as condições previstas no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, bem como as condições estabelecidas na presente portaria.
 
-2 - A aprovação e funcionamento das unidades de biogás e de compostagem de efluentes pecuários, nos termos da presente portaria, devem satisfazer os requisitos e as condições previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro.
+2 - A aprovação e funcionamento das unidades de biogás e de compostagem de efluentes pecuários, nos termos da presente portaria, devem satisfazer os requisitos e as condições previstas no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro.
 
 > Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04
 
@@ -498,7 +498,7 @@ g) Em solos agrícolas em que não exista uma cultura instalada ou esteja previs
 
 h) Em dias ventosos ou durante os períodos de elevada temperatura diária, com excepção da aplicação por injecção directa.
 
-4 - A valorização agrícola dos efluentes pecuários e dos produtos resultantes da sua transformação está sujeita a prévia autorização da DGV, sempre que sejam determinadas restrições sanitárias ou restrições derivadas da existência de contaminantes ambientais na exploração de origem dos efluentes pecuários, conforme previsto nos artigos 4.º e 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro.
+4 - A valorização agrícola dos efluentes pecuários e dos produtos resultantes da sua transformação está sujeita a prévia autorização da DGV, sempre que sejam determinadas restrições sanitárias ou restrições derivadas da existência de contaminantes ambientais na exploração de origem dos efluentes pecuários, conforme previsto nos artigos 4.º e 5.º do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro.
 
 5 - Sem prejuízo do disposto no Decreto-Lei n.º 382/99, de 22 de Setembro, nos artigos 36.º e 37.º da Lei da Água, na demais legislação aplicável e nos instrumentos de planeamento das águas em vigor, e sem prejuízo das ARH ou das DRAP territorialmente competentes poderem determinar condições mais restritivas, a valorização agrícola de efluentes pecuários e de outros fertilizantes deve, ainda, respeitar as seguintes condições:
 
@@ -538,7 +538,7 @@ c) Seja assegurada a protecção das águas superficiais e das águas subterrân
 
 ###### Artigo 11.º — Condicionantes à valorização agrícola de produtos derivados de SPOAT
 
-1 - É autorizada a valorização agrícola de produtos derivados de SPOAT numa unidade de transformação de matérias das categorias 2 e 3, em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, desde que observadas as seguintes condições:
+1 - É autorizada a valorização agrícola de produtos derivados de SPOAT numa unidade de transformação de matérias das categorias 2 e 3, em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, desde que observadas as seguintes condições:
 
 a) Não é permitido o espalhamento directo sobre o solo ao qual possam ter acesso animais de criação;
 
@@ -554,7 +554,7 @@ f) A aplicação no solo deve respeitar as normas de valorização agrícola, be
 
 2 - É interdito o armazenamento de SPOAT, referido no n.º 1, bem como de efluentes pecuários ou fertilizantes que contenham estes produtos, em locais a que os animais de criação tenham acesso ou em locais onde estejam armazenados alimentos para estes animais.
 
-3 - É interdito o acesso dos animais de criação aos solos onde tenham sido espalhados SPOAT ou fertilizantes orgânicos que os contenham, bem como o fornecimento de alimentos para animais produzidos nestes solos (pastagens ou forragens), sem que tenham decorrido 21 dias a contar da data da última aplicação, conforme determinado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0181" title="Link para Regulamento da Comunidade Europeia">181/2006</a>, da Comissão, de 1 de Fevereiro.
+3 - É interdito o acesso dos animais de criação aos solos onde tenham sido espalhados SPOAT ou fertilizantes orgânicos que os contenham, bem como o fornecimento de alimentos para animais produzidos nestes solos (pastagens ou forragens), sem que tenham decorrido 21 dias a contar da data da última aplicação, conforme determinado pelo Regulamento (CE) n.º 181/2006, da Comissão, de 1 de Fevereiro.
 
 4 - As DRAP territorialmente competentes devem assegurar o controlo do destino para onde tenham sido encaminhados SPOAT ou fertilizantes orgânicos que os contenham, para verificação do cumprimento do disposto nos números anteriores.
 
@@ -578,7 +578,7 @@ As alterações à presente portaria e aos documentos de suporte referidos na al
 
 ###### Artigo 14.º — Requisitos aplicáveis à comercialização intracomunitária e à importação
 
-A comercialização intracomunitária, bem como a importação de efluentes pecuários, observa os requisitos estabelecidos no capítulo iii do anexo viii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, cabendo à DGV emitir as autorizações necessárias e fiscalizar o cumprimento do disposto no referido capítulo.
+A comercialização intracomunitária, bem como a importação de efluentes pecuários, observa os requisitos estabelecidos no capítulo iii do anexo viii do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, cabendo à DGV emitir as autorizações necessárias e fiscalizar o cumprimento do disposto no referido capítulo.
 
 > Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04
 
@@ -708,7 +708,7 @@ b) No caso de outros fertilizantes que contenham SPOAT, deve ser registada na gu
 
 2 - Veículos e contentores:
 
-a) Os efluentes pecuários e outros fertilizantes orgânicos que contenham SPOAT devem ser recolhidos e transportados em contentores ou veículos estanques e cobertos, de acordo com as características técnicas previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, e em conformidade com o Decreto-Lei n.º 387/98, de 4 de Dezembro;
+a) Os efluentes pecuários e outros fertilizantes orgânicos que contenham SPOAT devem ser recolhidos e transportados em contentores ou veículos estanques e cobertos, de acordo com as características técnicas previstas no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, e em conformidade com o Decreto-Lei n.º 387/98, de 4 de Dezembro;
 
 b) Os veículos, os contentores e todos os equipamentos ou utensílios reutilizáveis que tenham estado em contacto com os efluentes pecuários ou outros fertilizantes orgânicos devem ser mantidos em bom estado de limpeza e serem limpos, lavados e desinfectados após cada utilização;
 
@@ -722,7 +722,7 @@ i) Guia de transferência de efluentes pecuários (GTEP), a ser emitida pelo sis
 
 ii) Certificado sanitário, sempre que sejam determinadas restrições sanitárias em relação à exploração pecuária, à unidade técnica ou de transformação, ou a determinada região, cujo modelo é determinado pela Autoridade Sanitária Nacional;
 
-iii) No trânsito intracomunitário, o transporte é acompanhado de uma GTEP e de um certificado sanitário, em conformidade com o previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro;
+iii) No trânsito intracomunitário, o transporte é acompanhado de uma GTEP e de um certificado sanitário, em conformidade com o previsto no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro;
 
 b) Até ao desenvolvimento e implementação das GTEP, referidas na alínea anterior, no âmbito do REAP, devem ser utilizadas as guias de acompanhamento dos subprodutos animais (modelo n.º 376/DGV), estando o seu uso sujeito aos procedimentos previstos neste anexo;
 
@@ -742,7 +742,7 @@ iv) A identificação e o endereço do transportador, bem como a identificação
 
 v) A identificação da exploração agrícola e do estabelecimento de destino e, se for caso disso, o número de aprovação;
 
-vi) A constituição e os métodos de tratamento utilizados na produção do efluente pecuário, do fertilizante orgânico ou do SPOAT, numa unidade de transformação de matéria das categorias 2 e 3, em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, quando aplicável;
+vi) A constituição e os métodos de tratamento utilizados na produção do efluente pecuário, do fertilizante orgânico ou do SPOAT, numa unidade de transformação de matéria das categorias 2 e 3, em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, quando aplicável;
 
 f) A GTEP é emitida em duas vias, devendo o original acompanhar a remessa até ao seu destino final e ser conservado pelo destinatário, devendo a cópia ser conservada pelo produtor;
 

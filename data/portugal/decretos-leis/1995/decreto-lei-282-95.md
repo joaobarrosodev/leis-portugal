@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/282/1995/p/cons/20141231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-870757916
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-870757916
-  retrieved_at: '2026-10-22T13:10:29Z'
+  retrieved_at: '2026-12-18T10:06:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-07-02T00:00:00Z'
 integrity:
-  source_sha256: bbe7e7b755f12ed456088721ea7bc337028c2474bd477c18114fce2871eed103
+  source_sha256: 7b1cbfce7f75f7ec573f0c04b56f0d9af6d1a1d2ef7887719caf03e926e6e3e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:10:29Z'
+  generated_at: '2026-12-18T10:06:00Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-282-95.versoes.json.
 reuse:
   status: permitted
@@ -125,16 +125,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:10:29Z'
+  checked_at: '2026-12-18T10:06:00Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 282/95
-
-Decreto-Lei n.º 282/95
-
-de 26 de Outubro
 
 A taxa de comercialização de medicamentos criada pelo artigo 63.º da Lei n.º 75/93, de 20 de Dezembro, foi mantida pela Lei n.º 39-B/94, de 27 de Dezembro, que, simultaneamente, autorizou o Governo a rever e regulamentar aquela taxa.
 

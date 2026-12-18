@@ -71,7 +71,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/87-a/2025/07/25/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-926588602
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-926588602
-  retrieved_at: '2026-11-23T15:06:41Z'
+  retrieved_at: '2026-12-18T10:26:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-07-10T00:00:00Z'
@@ -82,7 +82,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:06:41Z'
+  generated_at: '2026-12-18T10:26:17Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-87-a-2025.versoes.json.
 reuse:
   status: permitted
@@ -209,7 +209,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:06:41Z'
+  checked_at: '2026-12-18T10:26:17Z'
   warnings: []
   errors: []
 ---
@@ -1150,7 +1150,7 @@ b) As cedências de utilização cuja compensação financeira anual seja inferi
 
 3 - O património imobiliário referido no n.º 1 não abrange os bens de domínio público.
 
-4 - O disposto nos números anteriores não revoga nem suspende nenhuma norma do regime jurídico do património imobiliário público (RJPIP), aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402"><u>Decreto-Lei n.º 280/2007</u></a>, de 7 de agosto, na sua redação atual, designadamente no que respeita à determinação das entidades competentes para autorizar os atos de administração e de disposição do património imobiliário nos termos do referido decreto-lei.
+4 - O disposto nos números anteriores não revoga nem suspende nenhuma norma do regime jurídico do património imobiliário público (RJPIP), aprovado pelo [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de agosto, na sua redação atual, designadamente no que respeita à determinação das entidades competentes para autorizar os atos de administração e de disposição do património imobiliário nos termos do referido decreto-lei.
 
 5 - O despacho referido no n.º 1, quando exigível, tem natureza de autorização administrativa, a proferir em momento anterior às autorizações previstas no RJPIP, no âmbito do mesmo procedimento.
 

@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/10/2010/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-157575651
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-157575651
-  retrieved_at: '2026-10-22T12:39:41Z'
+  retrieved_at: '2026-12-18T10:21:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2cd940132cf79d45f759f54906c40a852f1bbfd304f05668ac139ef6c927e610
+  source_sha256: 0efc8627f0da7efc1558b5ba0bd83330bbcdff1c689e7d0c8f15a50f3642ce74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:41Z'
+  generated_at: '2026-12-18T10:21:17Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-10-2010.versoes.json.
 reuse:
   status: permitted
@@ -168,6 +168,10 @@ relationships:
   target: celex:32009D0360
   label: null
   source: http://data.europa.eu/eli/dec/2009/360/oj
+- type: transposes
+  target: celex:32006L0021
+  label: null
+  source: null
 article_structure:
   article_count: 55
   section_count: 17
@@ -177,18 +181,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:41Z'
+  checked_at: '2026-12-18T10:21:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 10/2010
 
-Decreto-Lei n.º 10/2010
-
 de 4 de Fevereiro
 
-O presente decreto-lei estabelece o regime jurídico a que está sujeita a gestão de resíduos das explorações de depósitos minerais e de massas minerais - resíduos de extracção, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Março.
+O presente decreto-lei estabelece o regime jurídico a que está sujeita a gestão de resíduos das explorações de depósitos minerais e de massas minerais - resíduos de extracção, transpondo para a ordem jurídica interna a Directiva n.º 2006/21/CE, do Parlamento Europeu e do Conselho, de 15 de Março.
 
 A União Europeia reconheceu a necessidade de criar um enquadramento legal próprio para a gestão de resíduos de extracção, tendo em conta a especificidade da actividade em causa e dos resíduos que dela resultam. A especificidade desta actividade justifica-se pelo facto de a exploração de minas e pedreiras, bem como as actividades de tratamento e transformação dos produtos resultantes dessa exploração, originar, geralmente, volumes apreciáveis de resíduos que, em caso de gestão inadequada, podem conduzir a situações de risco elevado para o ambiente, saúde pública e segurança das populações. Tal circunstância aconselha a adopção de medidas de gestão de resíduos orientadas para a prevenção, para a valorização e, subsidiariamente, para uma deposição final em condições adequadas de estabilidade, segurança, de integração no meio envolvente e de protecção do ambiente e da saúde pública.
 
@@ -212,7 +214,7 @@ Em quarto lugar, adapta o regime de prevenção de acidentes graves que envolvam
 
 Por último, promove a informação e participação do público no processo de licenciamento e a articulação entre Estados membros da União Europeia quando estejam em causa impactos transfronteiriços associados às instalações de resíduos de extracção. Para esse efeito, são introduzidos mecanismos de partilha de informação entre entidades competentes quer na fase de licenciamento quer em situações de acidente.
 
-O presente decreto-lei atende ao teor das decisões da Comissão que visam densificar o regime previsto na Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Março, nomeadamente a Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0335" title="Link para Decisão da Comunidade Europeia">2009/335/CE</a>, de 20 de Abril de 2009, a Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0337" title="Link para Decisão da Comunidade Europeia">2009/337/CE</a>, de 20 de Abril de 2009, a Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0358" title="Link para Decisão da Comunidade Europeia">2009/358/CE</a>, de 29 de Abril de 2009, a Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0359" title="Link para Decisão da Comunidade Europeia">2009/359/CE</a>, de 30 de Abril de 2009, e a Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0360" title="Link para Decisão da Comunidade Europeia">2009/360/CE</a>, de 30 de Abril de 2009.
+O presente decreto-lei atende ao teor das decisões da Comissão que visam densificar o regime previsto na Directiva n.º 2006/21/CE, do Parlamento Europeu e do Conselho, de 15 de Março, nomeadamente a Decisão n.º 2009/335/CE, de 20 de Abril de 2009, a Decisão n.º 2009/337/CE, de 20 de Abril de 2009, a Decisão n.º 2009/358/CE, de 29 de Abril de 2009, a Decisão n.º 2009/359/CE, de 30 de Abril de 2009, e a Decisão n.º 2009/360/CE, de 30 de Abril de 2009.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.
 
@@ -224,7 +226,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime jurídico a que está sujeita a gestão de resíduos das explorações de depósitos minerais e de massas minerais, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Março, relativa à gestão dos resíduos das indústrias extractivas.
+O presente decreto-lei estabelece o regime jurídico a que está sujeita a gestão de resíduos das explorações de depósitos minerais e de massas minerais, transpondo para a ordem jurídica interna a Directiva n.º 2006/21/CE, do Parlamento Europeu e do Conselho, de 15 de Março, relativa à gestão dos resíduos das indústrias extractivas.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -1072,7 +1074,7 @@ e) Do presidente da administração da região hidrográfica territorialmente co
 
 ###### Artigo 47.º — Comunicação de informação
 
-1 - A Direcção-Geral de Energia e Geologia deve, de três em três anos, elaborar um relatório sobre a aplicação do presente decreto-lei, nos termos do disposto na Decisão da Comissão n.º <a href="eurlex.asp?ano=2009&id=309D0358" title="Link para Decisão da Comunidade Europeia">2009/358/CE</a>, e remetê-lo à Comissão Europeia no prazo de nove meses contado do termo final do período de três anos a que se reporta.
+1 - A Direcção-Geral de Energia e Geologia deve, de três em três anos, elaborar um relatório sobre a aplicação do presente decreto-lei, nos termos do disposto na Decisão da Comissão n.º 2009/358/CE, e remetê-lo à Comissão Europeia no prazo de nove meses contado do termo final do período de três anos a que se reporta.
 
 2 - A Direcção-Geral de Energia e Geologia deve transmitir anualmente à Comissão Europeia as ocorrências e os acidentes graves comunicados pelos operadores no prazo de três meses contado do termo final do período de um ano a que se reporta.
 
@@ -1090,7 +1092,7 @@ e) Do presidente da administração da região hidrográfica territorialmente co
 
 3 - O inventário a que se refere o n.º 1 deve ser acessível ao público.
 
-4 - À reabilitação das instalações de resíduos identificadas no n.º 1, tendo em vista o cumprimento dos requisitos previstos nos artigos 5.º e 6.º, são aplicáveis as metodologias a desenvolver pela Comissão Europeia, nos termos previstos na Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, de 15 de Março.
+4 - À reabilitação das instalações de resíduos identificadas no n.º 1, tendo em vista o cumprimento dos requisitos previstos nos artigos 5.º e 6.º, são aplicáveis as metodologias a desenvolver pela Comissão Europeia, nos termos previstos na Directiva n.º 2006/21/CE, de 15 de Março.
 
 ###### Artigo 49.º — Taxas de licenciamento
 

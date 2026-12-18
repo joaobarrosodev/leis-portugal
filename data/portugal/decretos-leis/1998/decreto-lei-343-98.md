@@ -43,16 +43,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1998-11-06'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-343-98.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '1998-11-06'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/343/1998/p/cons/19990130/pt/html
@@ -67,19 +72,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/343/1998/p/cons/19990130/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34445375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34445375
-  retrieved_at: '2026-10-22T11:41:50Z'
+  retrieved_at: '2026-12-18T10:07:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8383afe971abd1ede31ebd5e5d02c87c6a8cb5a23896656e6091499c911b3fc3
+  source_sha256: c02ed18b0011c5dd1fcebb3738fb37d3f5963099e0df2151a6aae73f7a1b56fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:50Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-343-98.versoes.json.
+  generated_at: '2026-12-18T10:07:37Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-343-98.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -131,7 +136,7 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/142-a/1991/04/10/p/dre
 article_structure:
-  article_count: 27
+  article_count: 33
   section_count: 6
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
@@ -139,7 +144,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:50Z'
+  checked_at: '2026-12-18T10:07:37Z'
   warnings: []
   errors: []
 ---
@@ -154,7 +159,7 @@ Nas alterações ao Código Civil tem-se o cuidado de deixar intocada a linguage
 
 No contexto da adaptação dos instrumentos regulamentares do ordenamento jurídico português à introdução do euro, procede-se à alteração do artigo 406.º do Código do Mercado de Valores Mobiliários, que visa acomodar a decisão das bolsas de cotar os valores e liquidar transacções em euros logo a partir de 4 de Janeiro de 1999. Contudo, a liquidação em euros não impede que os créditos e débitos em conta, tanto de intermediários financeiros como de investidores, sejam feitos em escudos, irrelevando para tal a moeda em que os valores mobiliários se encontrem denominados.
 
-Igualmente se regula no presente diploma a redenominação de valores mobiliários, isto é, a alteração para euros da unidade monetária em que se expressa o respectivo valor nominal, a ocorrer voluntariamente de 1 de Janeiro de 1999 a 31 de Dezembro de 2001 ou obrigatoriamente em 1 de Janeiro de 2002. Visa-se, assim, complementar o quadro comunitário corporizado nos Regulamentos (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0974" title="Link para Regulamento da Comunidade Europeia">974/98</a>, do Conselho, de 3 de Maio, e <a href="eurlex.asp?ano=1997&id=397R1103" title="Link para Regulamento da Comunidade Europeia">1103/97</a>, do Conselho, de 17 de Junho, explicitando-se princípios gerais que devem nortear o processo de redenominação durante aquele período transitório e estipulando-se regras especiais quanto a determinados tipos de valores mobiliários.
+Igualmente se regula no presente diploma a redenominação de valores mobiliários, isto é, a alteração para euros da unidade monetária em que se expressa o respectivo valor nominal, a ocorrer voluntariamente de 1 de Janeiro de 1999 a 31 de Dezembro de 2001 ou obrigatoriamente em 1 de Janeiro de 2002. Visa-se, assim, complementar o quadro comunitário corporizado nos Regulamentos (CE) n.º 974/98, do Conselho, de 3 de Maio, e 1103/97, do Conselho, de 17 de Junho, explicitando-se princípios gerais que devem nortear o processo de redenominação durante aquele período transitório e estipulando-se regras especiais quanto a determinados tipos de valores mobiliários.
 
 Na realidade, o enquadramento jurídico do processo de redenominação de qualquer valor mobiliário deve ser enformado por determinados princípios gerais: o princípio da liberdade, de iniciativa do emitente quanto ao momento e ao método de redenominação a adoptar; o princípio da unidade de redenominação, pelo qual se veda a hipótese de utilização de diversos métodos na redenominação de acções de uma mesma sociedade ou na redenominação de valores mobiliários representativos de dívida pertencentes a uma mesma emissão ou categoria; o princípio da informação, consubstanciado na necessidade de cada entidade emitente comunicar a sua decisão de redenominar à Comissão do Mercado de Valores Mobiliários, bem como a de publicar essa decisão em jornal de grande circulação e nos boletins de cotações das bolsas em que os valores mobiliários a redenominar são negociados; o princípio da simplificação do processo de redenominação, que atende à preocupação de não se sobrecarregar as entidades emitentes com custos acrescidos e processos formais morosos, dispensando-se, por conseguinte, no quadro do processo de redenominação, o cumprimento de diversos requisitos de ordem formal e o pagamento de determinados emolumentos; finalmente, o princípio da neutralidade, pelo qual se pretende assegurar que o processo de redenominação, concretamente o método de redenominação escolhido pela entidade em causa, não implique alterações significativas na situação jurídico-económica da entidade que optou por redenominar valores mobiliários.
 
@@ -426,6 +431,120 @@ O artigo 3.º do Decreto-Lei n.º 248/86, de 25 de Agosto, passa a ter a seguint
 
 6 - ...
 
+###### Artigo 5.º — Código Cooperativo
+
+Os artigos 18.º, 21.º e 91.º do Código Cooperativo, aprovado pela Lei n.º 51/96, de 7 de Setembro, passam a ter a seguinte redacção:
+
+«Artigo 18.º
+
+[...]
+
+1 - ...
+
+2 - Salvo se for outro o mínimo fixado pela legislação complementar aplicável a cada um dos ramos do sector cooperativo, esse montante não pode ser inferior a 2500 euros.
+
+Artigo 21.º
+
+[...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - ...
+
+5 - ...
+
+6 - Quando a avaliação prevista no número anterior for fixada pela assembleia de fundadores ou pela assembleia geral em, pelo menos, 7000 euros por cada membro, ou 35000 euros pela totalidade das entradas, deve ser confirmada por um revisor oficial de contas ou por uma sociedade de revisores oficiais de contas.
+
+Artigo 91.º
+
+[...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - Enquanto, nos termos do n.º 2 do artigo 18.º, não for fixado outro valor mínimo pela legislação complementar aplicável aos ramos de produção operária, artesanato, cultura e serviços, mantém-se para as cooperativas desses ramos o valor mínimo de 250 euros.
+
+5 - ...»
+
+###### Artigo 6.º — Código do Mercado de Valores Mobiliários
+
+O artigo 406.º do Código do Mercado de Valores Mobiliários, aprovado pelo Decreto-Lei n.º 142-A/91, de 10 de Abril, passa a ter a seguinte redacção:
+
+«Artigo 406.º
+
+Operações sobre valores expressos em moeda com e sem curso legal
+
+1 - Os valores mobiliários expressos em moeda com curso legal em Portugal são cotados, negociados e liquidados nessa moeda.
+
+2 - Os valores mobiliários expressos em qualquer moeda que não tenha curso legal em Portugal, emitidos em território nacional ou no estrangeiro e admitidos à cotação em bolsas portuguesas, são cotados e negociados em moeda com curso legal em Portugal, salvo se as autoridades competentes, a requerimento das entidades emitentes ou de sua iniciativa, com prévia audiência daquelas, determinarem que a cotação e negociação desses valores se realizam na moeda em que se encontram expressos.
+
+3 - Os valores mobiliários a que se refere o número anterior são liquidados em moeda com curso legal em Portugal, salvo se as autoridades competentes, ouvido o Banco de Portugal, a requerimento das entidades emitentes ou por sua iniciativa, com prévia audiência daquelas, determinarem que a liquidação desses valores se realiza noutra moeda.
+
+4 - (O actual n.º 3.)»
+
+###### Artigo 7.º — Decreto-Lei n.º 125/90, de 16 de Abril
+
+Sem prejuízo da validade das emissões anteriores a 1 de Janeiro de 1999, o artigo 9.º do Decreto-Lei n.º 125/90, de 16 de Abril, passa a ter a seguinte redacção:
+
+«Artigo 9.º
+
+[...]
+
+1 - ...
+
+2 - Cada emissão não pode ser inferior a 1000000 de euros.»
+
+###### Artigo 8.º — Decreto-Lei n.º 408/91, de 17 de Outubro
+
+O artigo 6.º do Decreto-Lei n.º 408/91, de 17 de Outubro, passa a ter a seguinte redacção:
+
+«Artigo 6.º
+
+Representação
+
+1 - As obrigações de caixa poderão ser representadas por títulos nominativos ou ao portador.
+
+2 - ...
+
+3 - ...
+
+###### Artigo 9.º — Decreto-Lei n.º 181/92, de 22 de Agosto
+
+O artigo 2.º do Decreto-Lei n.º 181/92, de 22 de Agosto, alterado pelo artigo 1.º do Decreto-Lei n.º 232/94, de 14 de Setembro, passa a ter a seguinte redacção:
+
+«Artigo 2.º
+
+[...]
+
+1 - ...
+
+2 - ...
+
+3 - (O actual n.º 4.)
+
+4 - (O actual n.º 5.)»
+
+###### Artigo 10.º — Decreto-Lei n.º 138/98, de 16 de Maio
+
+O n.º 2 do artigo 2.º do Decreto-Lei n.º 138/98, de 16 de Maio, passa a ter a seguinte redacção:
+
+«Artigo 2.º
+
+[...]
+
+1 - ...
+
+2 - A troca das referidas moedas efectua-se, a partir da data da entrada em vigor do presente diploma e até 31 de Dezembro de 1998, na sede, filial, delegações regionais ou agências do Banco de Portugal, bem como nas tesourarias da Fazenda Pública.
+
+3 - ...»
+
 #### Secção II — Redenominação de valores mobiliários
 
 ###### Artigo 11.º — Âmbito
@@ -512,7 +631,7 @@ As emissões de obrigações anteriores a 1 de Janeiro de 1999 ficam dispensadas
 
 ###### Artigo 20.º — Isenções e formalidades
 
-1 - A redenominação de valores mobiliários ou as modificações estatutárias que visem a alteração da denominação do capital social para euros ficam dispensadas:
+1 - A redonominação de valores mobiliários, quotas, ou as modificações estatutárias que visem a alteração da denominação do capital social para euros ficam dispensadas:
 
 a) Da escritura pública prevista no artigo 85.º, n.º 3, do Código das Sociedades Comerciais;
 
@@ -529,6 +648,8 @@ c) Dos emolumentos referidos nas Portarias n.os 366/89, de 22 de Maio, e 883/89,
 5 - No caso de os valores mobiliários estarem integrados nos sistemas de registo, depósito e controlo, constitui documento bastante, para efeitos notariais e de registo comercial, quanto ao montante total da emissão, a quantidade de valores e o valor nominal redenominado, declaração da Central de Valores Mobiliários com estas menções.
 
 6 - Em relação aos valores mobiliários mencionados no número anterior, não sendo obrigatória a escritura pública, considera-se titulada a situação, para efeitos do n.º 1 do artigo 15.º do Código do Registo Comercial, no momento do envio da declaração da Central de Valores Mobiliários à entidade emitente.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 3-D/99 - Diário da República n.º 25/1999, 2º Suplemento, Série I-A de 1999-01-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-d-1999-517451), produz efeitos a partir de 1999-01-01
 
 ###### Artigo 21.º — Comissão do Mercado de Valores Mobiliários
 
@@ -615,3 +736,15 @@ O disposto no artigo 21.º entra em vigor no dia imediato ao da publicação do 
 ###### Artigo 33.º — Norma revogatória
 
 É revogada a Portaria n.º 815-A/94, de 14 de Setembro.
+
+Visto e aprovado em Conselho de Ministros de 3 de Setembro de 1998. - António Manuel de Oliveira Guterres - Luís Filipe Marques Amado - António Luciano Pacheco de Sousa Franco - João Cardona Gomes Cravinho - José Eduardo Vera Cruz Jardim - Joaquim Augusto Nunes de Pina Moura - Eduardo Luís Barreto Ferro Rodrigues.
+
+Promulgado em 23 de Outubro de 1998.
+
+Publique-se.
+
+O Presidente da República, JORGE SAMPAIO.
+
+Referendado em 28 de Outubro de 1998.
+
+O Primeiro-Ministro, António Manuel de Oliveira Guterres.

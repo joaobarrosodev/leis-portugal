@@ -129,7 +129,8 @@
     "159296778",
     "159296779",
     "159296780"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -139,7 +140,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto Legislativo Regional n.º 11/94/M\n\nOrçamento da Região Autónoma da Madeira para 1994\n\nA Assembleia Legislativa Regional da Madeira decreta, ao abrigo do disposto na alínea o) do n.º 1 do artigo 229.º da Constituição e na alínea o) do n.º 1 do artigo 29.º da Lei n.º 13/91, de 5 de Junho, o seguinte:"
+   "markdown": "Orçamento da Região Autónoma da Madeira para 1994\n\nA Assembleia Legislativa Regional da Madeira decreta, ao abrigo do disposto na alínea o) do n.º 1 do artigo 229.º da Constituição e na alínea o) do n.º 1 do artigo 29.º da Lei n.º 13/91, de 5 de Junho, o seguinte:"
   },
   "159296131": {
    "fragment_id": "159296034",
@@ -323,7 +324,7 @@
    "heading": "Artigo 18.º — Tramitação dos processos de concurso",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 18.º — Tramitação dos processos de concurso\n\n1 - O processo dos concursos público e limitado e os critérios de adjudicação relativos a contratos de empreitada e fornecimento de obras públicas regem-se pelo disposto nos Decretos-Leis n.os 235/86, de 18 de Agosto, e 405/93, de 10 de Dezembro.\n\n2 - O processo dos concursos público e limitado e os critérios de adjudicação relativos a contratos de fornecimento ou aquisição de bens e serviços regem-se, no caso de não haver regulamentação própria especialmente aplicável, pelo disposto nos Decretos-Leis n.os 235/86, de 18 de Agosto, e 405/93, de 10 de Dezembro.\n\n3 - Aos processos de concurso público e limitado referidos nos números anteriores e, bem assim, ao processo de ajuste directo aplica-se, subsidiariamente, o disposto no Decreto-Lei n.º 442/91, de 15 de Novembro.\n\n4 - O disposto no presente diploma não prejudica a aplicação da Directiva n.º <a href=\"eurlex.asp?ano=1971&id=371L0305\" title=\"Link para Directiva da Comunidade Europeia\">71/305/CEE</a>, de 26 de Julho, transposta pelo Decreto-Lei n.º 235/86, de 18 de Agosto, e dos Decretos-Leis n.os 396/90, de 11 de Dezembro, e 405/93, de 10 de Dezembro, relativamente aos contratos de empreitadas de obras públicas, nem a aplicação da Directiva n.º <a href=\"eurlex.asp?ano=1977&id=377L0062\" title=\"Link para Directiva da Comunidade Europeia\">77/62/CEE</a>,  de 21 de Dezembro, e doDecreto-Lei n.º 24/92, de 25 de Fevereiro, com as alterações introduzidas pelo Decreto-Lei n.º 196/92, de 12 de Setembro, relativamente aos contratos de fornecimento de direito público, os quais prevalecem, em caso de colisão, sobre todas e quaisquer normas do presente diploma.\n\n5 - Nos concursos públicos a que se refere o presente artigo, a exigência de publicação do anúncio, designadamente para efeitos do prazo do concurso, considera-se reportada à 2.ª série do Jornal Oficial da Região Autónoma da Madeira, sem prejuízo da sua publicação no Diário da República e demais publicações exigidas por lei.\n\n6 - O disposto no número anterior não se aplica, porém, aos concursos públicos que devam ser celebrados no âmbito da Comunidade Europeia, em que a contagem dos prazos deve ser efectuada nos termos das directivas comunitárias aplicáveis."
+   "markdown": "###### Artigo 18.º — Tramitação dos processos de concurso\n\n1 - O processo dos concursos público e limitado e os critérios de adjudicação relativos a contratos de empreitada e fornecimento de obras públicas regem-se pelo disposto nos Decretos-Leis n.os 235/86, de 18 de Agosto, e 405/93, de 10 de Dezembro.\n\n2 - O processo dos concursos público e limitado e os critérios de adjudicação relativos a contratos de fornecimento ou aquisição de bens e serviços regem-se, no caso de não haver regulamentação própria especialmente aplicável, pelo disposto nos Decretos-Leis n.os 235/86, de 18 de Agosto, e 405/93, de 10 de Dezembro.\n\n3 - Aos processos de concurso público e limitado referidos nos números anteriores e, bem assim, ao processo de ajuste directo aplica-se, subsidiariamente, o disposto no Decreto-Lei n.º 442/91, de 15 de Novembro.\n\n4 - O disposto no presente diploma não prejudica a aplicação da Directiva n.º 71/305/CEE, de 26 de Julho, transposta pelo Decreto-Lei n.º 235/86, de 18 de Agosto, e dos Decretos-Leis n.os 396/90, de 11 de Dezembro, e 405/93, de 10 de Dezembro, relativamente aos contratos de empreitadas de obras públicas, nem a aplicação da Directiva n.º 77/62/CEE,  de 21 de Dezembro, e doDecreto-Lei n.º 24/92, de 25 de Fevereiro, com as alterações introduzidas pelo Decreto-Lei n.º 196/92, de 12 de Setembro, relativamente aos contratos de fornecimento de direito público, os quais prevalecem, em caso de colisão, sobre todas e quaisquer normas do presente diploma.\n\n5 - Nos concursos públicos a que se refere o presente artigo, a exigência de publicação do anúncio, designadamente para efeitos do prazo do concurso, considera-se reportada à 2.ª série do Jornal Oficial da Região Autónoma da Madeira, sem prejuízo da sua publicação no Diário da República e demais publicações exigidas por lei.\n\n6 - O disposto no número anterior não se aplica, porém, aos concursos públicos que devam ser celebrados no âmbito da Comunidade Europeia, em que a contagem dos prazos deve ser efectuada nos termos das directivas comunitárias aplicáveis."
   },
   "159296154": {
    "fragment_id": "159296057",

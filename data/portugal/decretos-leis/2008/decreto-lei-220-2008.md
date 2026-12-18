@@ -136,18 +136,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/220/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-72828985
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-72828985
-  retrieved_at: '2026-10-22T12:04:38Z'
+  retrieved_at: '2026-12-18T10:19:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8c8b11821e04976f846213b2a8c4709d2a1250eff53b1f7b9903375e76e92fae
+  source_sha256: 8efbeff8a4aed9eea6f968b1b40eb650f48c3da618c30c2c9437675022803ca8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:04:38Z'
+  generated_at: '2026-12-18T10:19:36Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-220-2008.versoes.json.
 reuse:
   status: permitted
@@ -246,14 +246,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:04:38Z'
+  checked_at: '2026-12-18T10:19:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 220/2008
-
-Decreto-Lei n.º 220/2008
 
 de 12 de Novembro
 
@@ -271,7 +269,7 @@ A criação do Serviço Nacional de Bombeiros e Protecção Civil e a posterior 
 
 Este decreto-lei, que agora é publicado, engloba as disposições regulamentares de segurança contra incêndio aplicáveis a todos os edifícios e recintos, distribuídos por 12 utilizações-tipo, sendo cada uma delas, por seu turno, estratificada por quatro categorias de risco de incêndio. São considerados não apenas os edifícios de utilização exclusiva, mas também os edifícios de ocupação mista.
 
-Aproveita-se igualmente este amplo movimento reformador, traduzido no novo regime jurídico, para adoptar o conteúdo das Decisões da Comissão das Comunidades Europeias n.os <a href="eurlex.asp?ano=2000&id=300D0147" title="Link para Decisão da Comunidade Europeia">2000/147/CE</a> e <a href="eurlex.asp?ano=2003&id=303D0632" title="Link para Decisão da Comunidade Europeia">2003/632/CE</a>, relativas à classificação da reacção ao fogo de produtos de construção, e n.os <a href="eurlex.asp?ano=2000&id=300D0367" title="Link para Decisão da Comunidade Europeia">2000/367/CE</a> e <a href="eurlex.asp?ano=2003&id=303D0629" title="Link para Decisão da Comunidade Europeia">2003/629/CE</a>, respeitantes ao sistema de classificação da resistência ao fogo.
+Aproveita-se igualmente este amplo movimento reformador, traduzido no novo regime jurídico, para adoptar o conteúdo das Decisões da Comissão das Comunidades Europeias n.os 2000/147/CE e 2003/632/CE, relativas à classificação da reacção ao fogo de produtos de construção, e n.os 2000/367/CE e 2003/629/CE, respeitantes ao sistema de classificação da resistência ao fogo.
 
 A introdução deste novo regime jurídico recomenda que se proceda à avaliação, em tempo oportuno, do seu impacte na efectiva redução do número de ocorrências, das vítimas mortais, dos feridos, dos prejuízos materiais, dos danos patrimoniais, ambientais e de natureza social, decorrentes dos incêndios urbanos e industriais que se venham a verificar. Tal avaliação é particularmente pertinente face a novos factores de risco, decorrentes do progressivo envelhecimento da população e da constante migração populacional para as cidades, apesar da tendência positiva resultante da entrada em vigor dos primeiros regulamentos de segurança contra incêndios em edifícios.
 

@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/314/2003/p/cons/20190808/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-118813641
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-118813641
-  retrieved_at: '2026-10-22T12:23:58Z'
+  retrieved_at: '2026-12-18T10:11:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 9ea208f4e8a10b3594e6d03dd0d1e8f057a75de2b4f788661175c81d2e6be67b
+  source_sha256: 70a29a2f6b9f1226cfe2a85710d103e48699ec166fbca24dc72bfb3859954fc3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:23:58Z'
+  generated_at: '2026-12-18T10:11:16Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-314-2003.versoes.json.
 reuse:
   status: permitted
@@ -151,16 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:23:58Z'
+  checked_at: '2026-12-18T10:11:16Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 314/2003
-
-Decreto-Lei n.º 314/2003
-
-de 17 de Dezembro
 
 A raiva, a equinococose/hidatidose, a leishmaniose e a leptospirose são zoonoses de risco que podem ser transmitidas ao ser humano pelos carnívoros domésticos.
 
@@ -172,7 +168,7 @@ Para se atingirem os resultados desejados, para além do aumento do valor das co
 
 Para a prossecução daquele objectivo e do controlo de outras zoonoses, torna-se ainda necessária a regulamentação das diversas actividades lúdicas e comerciais relacionadas com aquelas espécies, de forma a permitir o controlo da sua saúde estabelecendo-se as regras que devem reger o comércio de animais de companhia e as exposições, bem como a entrada de cães, gatos e outros animais de companhia susceptíveis à raiva em território nacional.
 
-Também, em relação a outros animais que não cães e gatos, nomeadamente os furões, que o Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0998" title="Link para Regulamento da Comunidade Europeia">998/2003</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, admite poderem circular de acordo com determinados requisitos, há que levar em conta não só a possibilidade dos animais daquela espécie serem susceptíveis à raiva como também a sua detenção ser, em geral, proibida ou limitada consoante os especímenes da espécie, pelo que se prevê neste diploma uma colaboração estreita entre a Direcção-Geral de Veterinária e o Instituto da Conservação da Natureza.
+Também, em relação a outros animais que não cães e gatos, nomeadamente os furões, que o Regulamento (CE) n.º 998/2003, do Parlamento Europeu e do Conselho, de 26 de Maio, admite poderem circular de acordo com determinados requisitos, há que levar em conta não só a possibilidade dos animais daquela espécie serem susceptíveis à raiva como também a sua detenção ser, em geral, proibida ou limitada consoante os especímenes da espécie, pelo que se prevê neste diploma uma colaboração estreita entre a Direcção-Geral de Veterinária e o Instituto da Conservação da Natureza.
 
 Importa, ainda, por motivos de economia processual, atribuir às juntas de freguesia a competência para instruir os processos de contra-ordenação cuja decisão já lhe estava legalmente cometida.
 
@@ -290,15 +286,15 @@ e) Proceder às observações que entenderem necessárias para a defesa sanitár
 
 ###### Artigo 6.º — Entrada de animais de companhia susceptíveis à raiva em território nacional
 
-1 - A entrada em território nacional de animais de companhia susceptíveis à raiva destinados ao comércio, provenientes quer de países comunitários, quer de países terceiros, não abrangidos pelo disposto no Decreto-Lei n.º 216/95, de 26 de Agosto, na Portaria n.º 1077/95, de 1 de Setembro, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1282" title="Link para Regulamento da Comunidade Europeia">1282/2002</a>, da Comissão, de 15 de Julho, carece de autorização prévia da DGV e do Instituto de Conservação da Natureza (ICN) no que se refere aos furões.
+1 - A entrada em território nacional de animais de companhia susceptíveis à raiva destinados ao comércio, provenientes quer de países comunitários, quer de países terceiros, não abrangidos pelo disposto no Decreto-Lei n.º 216/95, de 26 de Agosto, na Portaria n.º 1077/95, de 1 de Setembro, e no Regulamento (CE) n.º 1282/2002, da Comissão, de 15 de Julho, carece de autorização prévia da DGV e do Instituto de Conservação da Natureza (ICN) no que se refere aos furões.
 
-2 - A entrada em território nacional de cães, gatos e furões provenientes quer de países comunitários, quer dos países constantes da secção II da parte B do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0998" title="Link para Regulamento da Comunidade Europeia">998/2003</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, que circulem sem carácter comercial, está sujeita às condições ali previstas, bem como a autorização prévia do ICN no que se refere aos furões.
+2 - A entrada em território nacional de cães, gatos e furões provenientes quer de países comunitários, quer dos países constantes da secção II da parte B do anexo II do Regulamento (CE) n.º 998/2003, do Parlamento Europeu e do Conselho, de 26 de Maio, que circulem sem carácter comercial, está sujeita às condições ali previstas, bem como a autorização prévia do ICN no que se refere aos furões.
 
-3 - Sem prejuízo do disposto no número anterior, até 2 de Julho de 2004, os animais incluídos naquele número que não cumpram os requisitos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0998" title="Link para Regulamento da Comunidade Europeia">998/2003</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, ficam sujeitos a quarentena domiciliária por um período de seis meses, sob responsabilidade de um médico veterinário, durante a qual devem ser vacinados contra a raiva após terem atingido a idade necessária para o efeito, quando aplicável.
+3 - Sem prejuízo do disposto no número anterior, até 2 de Julho de 2004, os animais incluídos naquele número que não cumpram os requisitos previstos no Regulamento (CE) n.º 998/2003, do Parlamento Europeu e do Conselho, de 26 de Maio, ficam sujeitos a quarentena domiciliária por um período de seis meses, sob responsabilidade de um médico veterinário, durante a qual devem ser vacinados contra a raiva após terem atingido a idade necessária para o efeito, quando aplicável.
 
 4 - A DGV estabelece as normas a que fica sujeita a entrada em território nacional de cães, gatos e furões provenientes de países terceiros não abrangidos pelo disposto no n.º 2, de acordo com o estatuto sanitário dos países de origem.
 
-5 - Após 2 de Julho de 2004, os animais que não cumpram os requisitos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0998" title="Link para Regulamento da Comunidade Europeia">998/2003</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, ficam obrigados a quarentena em alojamento autorizado para o efeito nos termos do disposto no artigo 14.º da Portaria n.º 81/2002, de 24 de Janeiro.
+5 - Após 2 de Julho de 2004, os animais que não cumpram os requisitos previstos no Regulamento (CE) n.º 998/2003, do Parlamento Europeu e do Conselho, de 26 de Maio, ficam obrigados a quarentena em alojamento autorizado para o efeito nos termos do disposto no artigo 14.º da Portaria n.º 81/2002, de 24 de Janeiro.
 
 6 - A entrada em território nacional de animais de companhia susceptíveis à raiva que não cães, gatos ou furões, provenientes quer de países comunitários, quer de países terceiros, que circulem sem carácter comercial carece de autorização prévia da DGV.
 
@@ -356,7 +352,7 @@ e) Proceder às observações que entenderem necessárias para a defesa sanitár
 
 ###### Artigo 12.º — Destruição de cadáveres
 
-Compete às câmaras municipais assegurar que a destruição dos cadáveres de cães e gatos seja realizada de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro.
+Compete às câmaras municipais assegurar que a destruição dos cadáveres de cães e gatos seja realizada de acordo com o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 23 de Outubro.
 
 ###### Artigo 13.º — Competências
 

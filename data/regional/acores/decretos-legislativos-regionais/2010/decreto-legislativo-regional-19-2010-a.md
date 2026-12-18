@@ -87,18 +87,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/19/2010/a/cons/20190530/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-122454595
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-122454595
-  retrieved_at: '2026-10-22T12:26:25Z'
+  retrieved_at: '2026-12-18T10:02:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4cc9a791d34e38cfd71f397d0fdded4c809c0a39f3d54ba6518759174781ba09
+  source_sha256: 57df80f5b1bc53d370795b460a4454c9ed96bd4bfb4b1c58a0dd89af319d68af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:26:25Z'
+  generated_at: '2026-12-18T10:02:19Z'
   notes: 2 versão(ões); histórico completo em decreto-legislativo-regional-19-2010-a.versoes.json.
 reuse:
   status: permitted
@@ -157,20 +157,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:26:25Z'
+  checked_at: '2026-12-18T10:02:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 19/2010/A
 
-Decreto Legislativo Regional n.º 19/2010/A
-
-Regulamenta a elaboração e disponibilização de relatórios e informação pública sobre o estado do ambiente, regula o apoio às organizações não governamentais de ambiente e altera a composição e normas de funcionamento do Conselho Regional do Ambiente e do Desenvolvimento Sustentável (CRADS).
-
 A Convenção sobre Acesso à Informação, Participação do Público no Processo de Tomada de Decisão e Acesso à Justiça em Matéria de Ambiente, assinada em Aarhus, na Dinamarca, em 25 de Junho de 1998, conhecida por Convenção de Aarhus, foi adoptada pela Comunidade Europeia e pelos seus Estados membros em Junho de 1998. Em Portugal, a Convenção de Aahrus foi aprovada para ratificação pela Resolução da Assembleia da República n.º 11/2003, de 25 de Fevereiro, e ratificada pelo Decreto do Presidente da República n.º 9/2003, da mesma data.
 
-A Convenção de Aarhus baseia-se na ideia de que a melhoria do acesso do público à informação e à justiça, assim como uma maior participação deste na tomada de decisões em matéria de ambiente, têm como consequência uma melhor aplicação do direito ambiental e comporta três pilares: (1) o acesso do público à informação no domínio do ambiente; (2) o direito de participação do público nos procedimentos ambientais, matéria que foi objecto da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0035" title="Link para Directiva da Comunidade Europeia">2003/35/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Maio; e, finalmente, (3) o acesso do público à justiça em matéria ambiental.
+A Convenção de Aarhus baseia-se na ideia de que a melhoria do acesso do público à informação e à justiça, assim como uma maior participação deste na tomada de decisões em matéria de ambiente, têm como consequência uma melhor aplicação do direito ambiental e comporta três pilares: (1) o acesso do público à informação no domínio do ambiente; (2) o direito de participação do público nos procedimentos ambientais, matéria que foi objecto da Directiva n.º 2003/35/CE, do Parlamento Europeu e do Conselho, de 26 de Maio; e, finalmente, (3) o acesso do público à justiça em matéria ambiental.
 
 Com aquele instrumento jurídico pretendeu-se garantir ao público, seja ele uma ou mais pessoas singulares ou colectivas ou associações, agrupamentos ou organizações formadas por essas pessoas, nomeadamente as organizações não governamentais de ambiente, o direito de acesso às informações sobre o ambiente que estejam na posse das instituições e organismos públicos. Tal implica colocar a informação sobre o ambiente à disposição do público, o que no actual estádio de desenvolvimento tecnológico pode ser melhor conseguido através da sua disponibilização em bases de dados electrónicas e facilmente acessíveis.
 

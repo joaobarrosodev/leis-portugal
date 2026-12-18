@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/211/1999/p/cons/20170831/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-66778480
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-66778480
-  retrieved_at: '2026-10-22T11:58:17Z'
+  retrieved_at: '2026-12-18T10:08:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e15798266efa6783b86f5a1202fd32746d943f47507e7ea86933d704eba12381
+  source_sha256: 74670e50a67cecbf5fccb2005710483721aff5ddc31df31a8c8ea85e2922d390
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:17Z'
+  generated_at: '2026-12-18T10:08:54Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-211-99.versoes.json.
 reuse:
   status: permitted
@@ -120,6 +120,14 @@ relationships:
   target: celex:32008R1272
   label: null
   source: null
+- type: transposes
+  target: celex:31976L0767
+  label: null
+  source: null
+- type: transposes
+  target: celex:31997L0023
+  label: null
+  source: null
 article_structure:
   article_count: 21
   section_count: 6
@@ -129,22 +137,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:17Z'
+  checked_at: '2026-12-18T10:08:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 211/99
 
-Decreto-Lei n.º 211/99
-
-de 14 de Junho
-
-O Decreto-Lei n.º 131/92, de 6 de Julho, transpôs para a ordem jurídica nacional a Directiva quadro n.º <a href="eurlex.asp?ano=1976&id=376L0767" title="Link para Directiva da Comunidade Europeia">76/767/CEE</a>, do Conselho, de 27 de Julho, relativa aos recipientes sob pressão e métodos de controlo desses recipientes.
+O Decreto-Lei n.º 131/92, de 6 de Julho, transpôs para a ordem jurídica nacional a Directiva quadro n.º 76/767/CEE, do Conselho, de 27 de Julho, relativa aos recipientes sob pressão e métodos de controlo desses recipientes.
 
 Esta directiva, de carácter facultativo, prevê um procedimento de reconhecimento bilateral dos ensaios e certificações de equipamentos sob pressão, cujo funcionamento se revelou insatisfatório e que deve, portanto, ser substituído por medidas eficazes.
 
-Entretanto, considerando a necessidade de proteger as pessoas, os animais domésticos e os bens contra os riscos devidos à pressão que podem resultar dos equipamentos sob pressão, o Parlamento Europeu e o Conselho da União Europeia adoptaram a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0023" title="Link para Directiva da Comunidade Europeia">97/23/CE</a>, de 29 de Maio, que importa transpor para a ordem jurídica interna.
+Entretanto, considerando a necessidade de proteger as pessoas, os animais domésticos e os bens contra os riscos devidos à pressão que podem resultar dos equipamentos sob pressão, o Parlamento Europeu e o Conselho da União Europeia adoptaram a Directiva n.º 97/23/CE, de 29 de Maio, que importa transpor para a ordem jurídica interna.
 
 Em consequência, são definidos no presente diploma os requisitos essenciais de segurança a que os recipientes sob pressão devem obedecer, bem como os procedimentos de avaliação da conformidade dos mesmos recipientes com aqueles requisitos.
 
@@ -154,9 +158,11 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 > Nota: [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623) Podem ser colocados em serviço os equipamentos sob pressão e conjuntos conformes com a regulamentação em vigor à data de aplicação do Decreto-Lei n.º 211/99, de 14 de junho, que tenham sido colocados no mercado até 29 de maio de 2002 Podem ser disponibilizados no mercado e/ou colocados em serviço, os equipamentos sob pressão ou conjuntos conformes com a regulamentação em vigor à data de aplicação do Decreto-Lei n.º 211/99, de 14 de junho e que tenham sido colocados no mercado antes de 1 de junho de 2015. Os certificados e as decisões emitidos por organismos de avaliação da conformidade ao abrigo do Decreto-Lei n.º 211/99, de 14 de junho, são válidos ao abrigo do presente decreto-lei.
 
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01
+
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para o ordenamento jurídico português a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0023" title="Link para Directiva da Comunidade Europeia">97/23/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Maio, e estabelece as regras a que devem obedecer o projecto, o fabrico e a avaliação da conformidade, a comercialização e a colocação em serviço dos equipamentos sob pressão.
+O presente diploma transpõe para o ordenamento jurídico português a Directiva n.º 97/23/CE, do Parlamento Europeu e do Conselho, de 29 de Maio, e estabelece as regras a que devem obedecer o projecto, o fabrico e a avaliação da conformidade, a comercialização e a colocação em serviço dos equipamentos sob pressão.
 
 > Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01
 

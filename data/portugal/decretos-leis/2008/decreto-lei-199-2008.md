@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/199/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-156465087
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-156465087
-  retrieved_at: '2026-10-22T12:38:41Z'
+  retrieved_at: '2026-12-18T10:18:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bf02ea4993b4855a1a270d2316911321b2177976d95beee0278076e195d6e0e1
+  source_sha256: 5cb916c566ce6a2c3817ce1d2e4c9646402834aed5ddc72f4b3e5e75c5c9f979
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:41Z'
+  generated_at: '2026-12-18T10:18:42Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-199-2008.versoes.json.
 reuse:
   status: permitted
@@ -163,6 +163,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2007/45/oj
 - type: cites
+  target: celex:32007R0382
+  label: null
+  source: null
+- type: cites
   target: celex:32007R1234
   label: null
   source: http://data.europa.eu/eli/reg/2007/1234/oj
@@ -171,6 +175,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/reg/2008/110/oj
 - type: cites
+  target: celex:32008R0361
+  label: null
+  source: null
+- type: cites
   target: celex:32008R0479
   label: null
   source: http://data.europa.eu/eli/reg/2008/479/oj
@@ -178,6 +186,10 @@ relationships:
   target: eli:http://data.europa.eu/eli
   label: null
   source: http://data.europa.eu/eli
+- type: transposes
+  target: celex:32007L0045
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 2
@@ -187,30 +199,28 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:41Z'
+  checked_at: '2026-12-18T10:18:42Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 199/2008
 
-Decreto-Lei n.º 199/2008
-
 de 8 de Outubro
 
-Em 19 de Dezembro de 1974 foi adoptada a Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0106" title="Link para Directiva da Comunidade Europeia">75/106/CEE</a>, do Conselho, relativa à aproximação das legislações dos Estados membros respeitantes ao pré-acondicionamento em volume de certos líquidos em pré-embalagens.
+Em 19 de Dezembro de 1974 foi adoptada a Directiva n.º 75/106/CEE, do Conselho, relativa à aproximação das legislações dos Estados membros respeitantes ao pré-acondicionamento em volume de certos líquidos em pré-embalagens.
 
-Posteriormente, a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0211" title="Link para Directiva da Comunidade Europeia">76/211/CEE</a> do Conselho, de 20 de Janeiro, veio estabelecer os requisitos metrológicos para os produtos não abrangidos pela Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0106" title="Link para Directiva da Comunidade Europeia">75/106/CEE</a>.
+Posteriormente, a Directiva n.º 76/211/CEE do Conselho, de 20 de Janeiro, veio estabelecer os requisitos metrológicos para os produtos não abrangidos pela Directiva n.º 75/106/CEE.
 
-Em 15 de Janeiro de 1980 foi adoptada a Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0232" title="Link para Directiva da Comunidade Europeia">80/232/CEE</a> relativa à aproximação das legislações dos Estados membros respeitantes às gamas de quantidades nominais e de capacidades nominais admitidas para os produtos abrangidos pela Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0211" title="Link para Directiva da Comunidade Europeia">76/211/CEE</a>.
+Em 15 de Janeiro de 1980 foi adoptada a Directiva n.º 80/232/CEE relativa à aproximação das legislações dos Estados membros respeitantes às gamas de quantidades nominais e de capacidades nominais admitidas para os produtos abrangidos pela Directiva n.º 76/211/CEE.
 
-As Directivas n.os <a href="eurlex.asp?ano=1975&id=375L0106" title="Link para Directiva da Comunidade Europeia">75/106/CEE</a>, <a href="eurlex.asp?ano=1976&id=376L0211" title="Link para Directiva da Comunidade Europeia">76/211/CEE</a> e <a href="eurlex.asp?ano=1980&id=380L0232" title="Link para Directiva da Comunidade Europeia">80/232/CEE</a> já se encontram transpostas para o direito interno pelo Decreto-Lei n.º 310/91, de 17 de Agosto, regulamentado pelas Portarias n.os 1198/91, de 18 de Dezembro, e 359/94, de 7 de Junho.
+As Directivas n.os 75/106/CEE, 76/211/CEE e 80/232/CEE já se encontram transpostas para o direito interno pelo Decreto-Lei n.º 310/91, de 17 de Agosto, regulamentado pelas Portarias n.os 1198/91, de 18 de Dezembro, e 359/94, de 7 de Junho.
 
 Entretanto, as alterações das preferências dos consumidores e a inovação no domínio da pré-embalagem e da venda a retalho concorreram para uma revisão da adequabilidade dessa legislação.
 
 Uma avaliação de impacte a nível comunitário permitiu concluir que as quantidades nominais não deverão, em regra, ser objecto de regulamentação exceptuando, contudo, alguns sectores como o do vinho e das bebidas espirituosas que apresenta características específicas e onde, no interesse dos consumidores, é mais adequado manter, por agora, quantidades nominais obrigatórias.
 
-Neste sentido, em 5 de Setembro de 2007, foi adoptada a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0045" title="Link para Directiva da Comunidade Europeia">2007/45/CE</a>, do Parlamento Europeu e do Conselho, que revoga as Directivas n.os <a href="eurlex.asp?ano=1975&id=375L0106" title="Link para Directiva da Comunidade Europeia">75/106/CEE</a> e <a href="eurlex.asp?ano=1980&id=380L0232" title="Link para Directiva da Comunidade Europeia">80/232/CEE</a>, do Conselho, e altera a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0211" title="Link para Directiva da Comunidade Europeia">76/211/CEE</a>, pelo que se torna necessário proceder à sua transposição para o direito interno.
+Neste sentido, em 5 de Setembro de 2007, foi adoptada a Directiva n.º 2007/45/CE, do Parlamento Europeu e do Conselho, que revoga as Directivas n.os 75/106/CEE e 80/232/CEE, do Conselho, e altera a Directiva n.º 76/211/CEE, pelo que se torna necessário proceder à sua transposição para o direito interno.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -220,7 +230,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente decreto-lei define as condições gerais de comercialização dos produtos pré-embalados e estabelece as regras relativas às quantidades nominais aplicáveis aos produtos pré-embalados transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0045" title="Link para Directiva da Comunidade Europeia">2007/45/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Setembro.
+1 - O presente decreto-lei define as condições gerais de comercialização dos produtos pré-embalados e estabelece as regras relativas às quantidades nominais aplicáveis aos produtos pré-embalados transpondo para a ordem jurídica interna a Directiva n.º 2007/45/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro.
 
 2 - O presente decreto-lei aplica-se a todos os produtos pré-embalados, destinados à comercialização em quantidades ou capacidades nominais unitárias iguais ou superiores a 5 g ou 5 ml e iguais ou inferiores a 10 kg ou 10 l.
 
@@ -316,7 +326,7 @@ Embalagens múltiplas e pré-embalados constituídos por embalagens individuais 
 
 ###### Artigo 9.º — Importação
 
-1 - No âmbito das suas atribuições, compete às autoridades aduaneiras verificar, nos termos do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R0339" title="Link para Regulamento da Comunidade Europeia">339/93</a>, do Conselho, de 8 de Fevereiro, que os produtos enumerados no artigo 4.º declarados para introdução em livre prática e no consumo se encontram em conformidade com as disposições do presente decreto-lei.
+1 - No âmbito das suas atribuições, compete às autoridades aduaneiras verificar, nos termos do disposto no Regulamento (CE) n.º 339/93, do Conselho, de 8 de Fevereiro, que os produtos enumerados no artigo 4.º declarados para introdução em livre prática e no consumo se encontram em conformidade com as disposições do presente decreto-lei.
 
 2 - Verificada a não conformidade, a Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC) suspenderá o desalfandegamento do produto em causa, de acordo com os procedimentos previstos no Regulamento referido no número anterior.
 
@@ -384,23 +394,23 @@ Bebidas espirituosas - no intervalo de 100 ml a 2000 ml, apenas as seguintes nov
 
 2 - Definições dos produtos:
 
-Vinho tranquilo - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, que estabelece COM única (1) e do n.º 1 do anexo iv do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, do Conselho, de 29 de Abril de 2007, que estabelece a organização comum do mercado vitivinícola (2) (código NC ex 2204);
+Vinho tranquilo - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro, que estabelece COM única (1) e do n.º 1 do anexo iv do Regulamento (CE) n.º 479/2008, do Conselho, de 29 de Abril de 2007, que estabelece a organização comum do mercado vitivinícola (2) (código NC ex 2204);
 
-«Vin jaune» - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a> (código NC ex 2204) e do n.º 1 do anexo iv do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, com a denominação de origem: «Côtes du Jura», «Arbois», «L'Etoile» e «Château-Chalon», apresentado em garrafas na acepção do n.º 3 do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0753" title="Link para Regulamento da Comunidade Europeia">753/2002</a>, da Comissão, de 29 de Abril, que fixa certas normas de execução do Regulamento (CE) n.º <a href="eurlex.asp?ano=1999&id=399R1493" title="Link para Regulamento da Comunidade Europeia">1493/99</a>, do Conselho, no que diz respeito à designação, denominação, apresentação e protecção de determinados produtos vitivinícolas (3);
+«Vin jaune» - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º 1234/2007 (código NC ex 2204) e do n.º 1 do anexo iv do Regulamento (CE) n.º 479/2008, com a denominação de origem: «Côtes du Jura», «Arbois», «L'Etoile» e «Château-Chalon», apresentado em garrafas na acepção do n.º 3 do anexo i do Regulamento (CE) n.º 753/2002, da Comissão, de 29 de Abril, que fixa certas normas de execução do Regulamento (CE) n.º 1493/99, do Conselho, no que diz respeito à designação, denominação, apresentação e protecção de determinados produtos vitivinícolas (3);
 
-Vinho espumante - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, e do n.os 4, 5, 6, 7, 8 e 9 do anexo iv do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a> (código NC 2204 10);
+Vinho espumante - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º 1234/2007, e do n.os 4, 5, 6, 7, 8 e 9 do anexo iv do Regulamento (CE) n.º 479/2008 (código NC 2204 10);
 
-Vinho licoroso - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, e do n.º 3 do anexo iv do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a> (código NC 2204 21 a 2204 29);
+Vinho licoroso - vinho na acepção da alínea b) da parte xii do anexo i do Regulamento (CE) n.º 1234/2007, e do n.º 3 do anexo iv do Regulamento (CE) n.º 479/2008 (código NC 2204 21 a 2204 29);
 
-Vinho aromatizado - vinho aromatizado na acepção da alínea a) do n.º 1 do artigo 2.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1991&id=391R1601" title="Link para Regulamento da Comunidade Europeia">1601/91</a>, do Conselho, de 10 de Junho, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (4) (código NC 2205);
+Vinho aromatizado - vinho aromatizado na acepção da alínea a) do n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1601/91, do Conselho, de 10 de Junho, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (4) (código NC 2205);
 
-Bebidas espirituosas - bebidas espirituosas na acepção do n.º 1 do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0110" title="Link para Regulamento da Comunidade Europeia">110/2008</a>, do Parlamento Europeu e do Conselho, de 15 de Janeiro, relativo à definição, designação, apresentação, rotulagem e protecção das indicações geográficas das bebidas espirituosas (5) (código NC 2208).
+Bebidas espirituosas - bebidas espirituosas na acepção do n.º 1 do artigo 2.º do Regulamento (CE) n.º 110/2008, do Parlamento Europeu e do Conselho, de 15 de Janeiro, relativo à definição, designação, apresentação, rotulagem e protecção das indicações geográficas das bebidas espirituosas (5) (código NC 2208).
 
-(1) JOUE, n.º L 229, de 16 de Novembro de 2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0361" title="Link para Regulamento da Comunidade Europeia">361/2008</a> (JOUE, n.º L 121, de 7 de Maio de 2008, p. 1).
+(1) JOUE, n.º L 229, de 16 de Novembro de 2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 361/2008 (JOUE, n.º L 121, de 7 de Maio de 2008, p. 1).
 
 (2) JOUE, n.º L 148, de 6 de Junho de 2008, p. 1.
 
-(3) JO, n.º L 118, de 4 de Maio de 2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R0382" title="Link para Regulamento da Comunidade Europeia">382/2007</a> (JO, n.º L 95, de 5 de Abril de 2007, p. 12).
+(3) JO, n.º L 118, de 4 de Maio de 2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 382/2007 (JO, n.º L 95, de 5 de Abril de 2007, p. 12).
 
 (4) JO, n.º L 149, de 14 de Junho de 1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2005.
 

@@ -56,7 +56,8 @@
     "859197686",
     "859197687",
     "859197688"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -65,8 +66,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2021-01-02",
-   "changed_by": [],
-   "markdown": "Portaria n.º 405/98\n\nde 11 de Julho\n\nO Decreto-Lei n.º 84/97, de 16 de Abril, que estabelece prescrições mínimas de protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes biológicos durante o trabalho, prevê que a lista dos agentes biológicos classificados nos grupos 2, 3 e 4 será aprovada por portaria dos Ministros da Saúde e do Trabalho e da Solidariedade.\n\nNo âmbito da preparação da referida portaria, o respectivo projecto foi publicado, para apreciação pública, na separata do Boletim do Trabalho e Emprego, n.º 5, de 29 de Junho de 1995, não tendo as organizações representativas de trabalhadores e de empregadores formulado comentários ao referido projecto.\n\nA presente portaria tem em conta as alterações de natureza técnica introduzidas pela Directiva n.º <a href=\"eurlex.asp?ano=1997&id=397L0065\" title=\"Link para Directiva da Comunidade Europeia\">97/65/CE</a>, da Comissão, de 26 de Novembro, referentes à introdução do agente responsável pela encefalopatia espongiforme bovina (BSE) na classificação comunitária dos agentes biológicos e ao reforço das medidas de protecção dos trabalhadores a eles expostos.\n\nAssim:\n\nAo abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 84/97, de 16 de Abril:\n\nManda o Governo, pelos Ministros da Saúde e do Trabalho e da Solidariedade, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-02"
+   ],
+   "markdown": "O Decreto-Lei n.º 84/97, de 16 de Abril, que estabelece prescrições mínimas de protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes biológicos durante o trabalho, prevê que a lista dos agentes biológicos classificados nos grupos 2, 3 e 4 será aprovada por portaria dos Ministros da Saúde e do Trabalho e da Solidariedade.\n\nNo âmbito da preparação da referida portaria, o respectivo projecto foi publicado, para apreciação pública, na separata do Boletim do Trabalho e Emprego, n.º 5, de 29 de Junho de 1995, não tendo as organizações representativas de trabalhadores e de empregadores formulado comentários ao referido projecto.\n\nA presente portaria tem em conta as alterações de natureza técnica introduzidas pela Directiva n.º 97/65/CE, da Comissão, de 26 de Novembro, referentes à introdução do agente responsável pela encefalopatia espongiforme bovina (BSE) na classificação comunitária dos agentes biológicos e ao reforço das medidas de protecção dos trabalhadores a eles expostos.\n\nAssim:\n\nAo abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 84/97, de 16 de Abril:\n\nManda o Governo, pelos Ministros da Saúde e do Trabalho e da Solidariedade, o seguinte:\n\n> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-02"
   },
   "150770106": {
    "fragment_id": "150731561",
@@ -74,7 +77,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 405/98\n\nde 11 de Julho\n\nO Decreto-Lei n.º 84/97, de 16 de Abril, que estabelece prescrições mínimas de protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes biológicos durante o trabalho, prevê que a lista dos agentes biológicos classificados nos grupos 2, 3 e 4 será aprovada por portaria dos Ministros da Saúde e do Trabalho e da Solidariedade.\n\nNo âmbito da preparação da referida portaria, o respectivo projecto foi publicado, para apreciação pública, na separata do Boletim do Trabalho e Emprego, n.º 5, de 29 de Junho de 1995, não tendo as organizações representativas de trabalhadores e de empregadores formulado comentários ao referido projecto.\n\nA presente portaria tem em conta as alterações de natureza técnica introduzidas pela Directiva n.º <a href=\"eurlex.asp?ano=1997&id=397L0065\" title=\"Link para Directiva da Comunidade Europeia\">97/65/CE</a>, da Comissão, de 26 de Novembro, referentes à introdução do agente responsável pela encefalopatia espongiforme bovina (BSE) na classificação comunitária dos agentes biológicos e ao reforço das medidas de protecção dos trabalhadores a eles expostos.\n\nAssim:\n\nAo abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 84/97, de 16 de Abril:\n\nManda o Governo, pelos Ministros da Saúde e do Trabalho e da Solidariedade, o seguinte:"
+   "markdown": "O Decreto-Lei n.º 84/97, de 16 de Abril, que estabelece prescrições mínimas de protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes biológicos durante o trabalho, prevê que a lista dos agentes biológicos classificados nos grupos 2, 3 e 4 será aprovada por portaria dos Ministros da Saúde e do Trabalho e da Solidariedade.\n\nNo âmbito da preparação da referida portaria, o respectivo projecto foi publicado, para apreciação pública, na separata do Boletim do Trabalho e Emprego, n.º 5, de 29 de Junho de 1995, não tendo as organizações representativas de trabalhadores e de empregadores formulado comentários ao referido projecto.\n\nA presente portaria tem em conta as alterações de natureza técnica introduzidas pela Directiva n.º 97/65/CE, da Comissão, de 26 de Novembro, referentes à introdução do agente responsável pela encefalopatia espongiforme bovina (BSE) na classificação comunitária dos agentes biológicos e ao reforço das medidas de protecção dos trabalhadores a eles expostos.\n\nAssim:\n\nAo abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 84/97, de 16 de Abril:\n\nManda o Governo, pelos Ministros da Saúde e do Trabalho e da Solidariedade, o seguinte:"
   },
   "858641570": {
    "fragment_id": "859191182",

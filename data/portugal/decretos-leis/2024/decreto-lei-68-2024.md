@@ -103,7 +103,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/68/2024/p/cons/20260728/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2024-890366092
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2024-890366092
-  retrieved_at: '2026-11-20T13:49:41Z'
+  retrieved_at: '2026-12-18T10:26:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-02T00:00:00Z'
@@ -114,7 +114,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:49:41Z'
+  generated_at: '2026-12-18T10:26:17Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-68-2024.versoes.json.
 reuse:
   status: permitted
@@ -207,16 +207,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:49:41Z'
+  checked_at: '2026-12-18T10:26:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 68/2024
-
-Decreto-Lei n.º 68/2024
-
-de 8 de outubro
 
 A criação do Centro de Competências Jurídicas do Estado, através do Decreto-Lei n.º 149/2017, de 6 de dezembro, teve como objetivo responder à escassez e dispersão de recursos humanos em áreas jurídicas consideradas fundamentais. Este centro de competência de excelência foi, assim, concebido como núcleo de prestação interna de serviços jurídicos à própria Administração Pública, mediante um quadro de especialistas qualificado e especializado.
 
@@ -237,6 +233,8 @@ Saliente-se, por fim, um aspeto relevante na presente reforma transversal à cap
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596) A alteração efetuada pelo Decreto-Lei n.º 150/2026, de 28 de julho ao presente diploma, é aplicável às comissões de serviço em curso desde a sua constituição.
 
 ### Capítulo I — DISPOSIÇÕES GERAIS
 
@@ -568,7 +566,7 @@ Podem ser atribuídos prémios individuais aos dirigentes e trabalhadores do CEJ
 
 2 - Os membros do Conselho de Consultores não têm direito a remuneração adicional, incluindo ajudas de custo ou senhas de presença pelo exercício das suas funções neste órgão.
 
-3 - Os membros do Conselho de Consultores estão sujeitos ao regime das garantias de imparcialidade previsto nos artigos 69.º a 76.º do Código do Procedimento Administrativo, aprovado em anexo ao <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468"><u>Decreto-Lei n.º 4/2015</u></a>, de 7 de janeiro.
+3 - Os membros do Conselho de Consultores estão sujeitos ao regime das garantias de imparcialidade previsto nos artigos 69.º a 76.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 4 - Quando estejam em causa atribuições da DGDEI, o Conselho de Consultores integra também o respetivo diretor-geral, que assume a vice-presidência, o subdiretor-geral da DGDEI e dois consultores por aquele indicados.
 

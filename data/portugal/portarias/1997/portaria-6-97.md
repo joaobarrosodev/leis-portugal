@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/6/1997/p/cons/20211020/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1997-173163461
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1997-173163461
-  retrieved_at: '2026-10-22T12:46:14Z'
+  retrieved_at: '2026-12-18T10:31:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0d6750e1e0f405a0f1dd7cb4a614edd7b109c144e3ce44d2102d3d2eeb3afeeb
+  source_sha256: e952dea6b87c2a2fb68e1ca448119ed218ca3101da750d7bfa9b8bf958de3ab8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:46:14Z'
+  generated_at: '2026-12-18T10:31:31Z'
   notes: 2 versão(ões); histórico completo em portaria-6-97.versoes.json.
 reuse:
   status: permitted
@@ -109,6 +109,10 @@ relationships:
   target: celex:31992L0029
   label: null
   source: http://data.europa.eu/eli/dir/1992/29/oj
+- type: transposes
+  target: celex:31992L0029
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0
@@ -118,20 +122,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:46:14Z'
+  checked_at: '2026-12-18T10:31:31Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 6/97
 
-Portaria n.º 6/97
-
-de 2 de Janeiro
-
 O Decreto-Lei n.º 274/95, de 23 de Outubro, relativo às prescrições mínimas de segurança e de saúde no trabalho que garantam a todos uma assistência adequada a bordo dos navios, prevê, no n.º 3 do artigo 4.º, que a lista da dotação médica que deve integrar as farmácias de bordo e os modelos de registo da referida dotação sejam estabelecidos por portaria conjunta.
 
-Cumpre, assim, dar execução àquele preceito legal e completar a transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0029" title="Link para Directiva da Comunidade Europeia">92/29/CEE</a>, do Conselho, de 31 de Março de 1992, sobre as prescrições mínimas de segurança e de saúde com vista a promover uma melhor assistência médica a bordo dos navios.
+Cumpre, assim, dar execução àquele preceito legal e completar a transposição para o direito interno da Directiva n.º 92/29/CEE, do Conselho, de 31 de Março de 1992, sobre as prescrições mínimas de segurança e de saúde com vista a promover uma melhor assistência médica a bordo dos navios.
 
 Assim:
 

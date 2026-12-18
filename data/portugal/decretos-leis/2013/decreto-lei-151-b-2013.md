@@ -177,18 +177,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/151-b/2013/p/cons/20241203/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70122774
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70122774
-  retrieved_at: '2026-10-22T12:02:14Z'
+  retrieved_at: '2026-12-18T10:25:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ed67ef146acf9d1c5ac6c29efbee3d0b039ce48d673ec71403e3ad06dcdd9992
+  source_sha256: a79f918cf4184b9889e263a1f59325fe4a5fb1c3c9183a6f2b1cefef9d694825
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:02:14Z'
+  generated_at: '2026-12-18T10:25:13Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-151-b-2013.versoes.json.
 reuse:
   status: permitted
@@ -303,20 +303,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:02:14Z'
+  checked_at: '2026-12-18T10:25:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 151-B/2013
 
-Decreto-Lei n.º 151-B/2013
-
 de 31 de outubro
 
 O Decreto-Lei n.º 69/2000, de 3 de maio, aprova o regime jurídico da Avaliação de Impacte Ambiental (AIA) dos projetos públicos e privados suscetíveis de produzirem efeitos significativos no ambiente, constituindo um instrumento preventivo fundamental da política de desenvolvimento sustentável.
 
-Face à codificação efetuada na matéria pela Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0092" title="Link para Directiva da Comunidade Europeia">2011/92/UE</a>, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, que revogou a Diretiva n.º <a href="eurlex.asp?ano=1985&id=385L0337" title="Link para Directiva da Comunidade Europeia">85/337/CEE</a> do Conselho, de 27 de junho de 1985, e volvidos mais de sete anos sobre a última alteração significativa ao regime, pelo Decreto-Lei n.º 197/2005, de 8 de novembro, considerou o Governo, tendo presente a experiência adquirida na sua aplicação, ser importante introduzir-lhe diversas alterações, donde avultam modificações introduzidas a nível procedimental.
+Face à codificação efetuada na matéria pela Diretiva n.º 2011/92/UE, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, que revogou a Diretiva n.º 85/337/CEE do Conselho, de 27 de junho de 1985, e volvidos mais de sete anos sobre a última alteração significativa ao regime, pelo Decreto-Lei n.º 197/2005, de 8 de novembro, considerou o Governo, tendo presente a experiência adquirida na sua aplicação, ser importante introduzir-lhe diversas alterações, donde avultam modificações introduzidas a nível procedimental.
 
 Assim, a este nível são clarificadas as competências das diferentes entidades intervenientes no âmbito do regime jurídico de AIA, reforçando-se também a articulação entre estas, bem como, o papel da autoridade de AIA e da autoridade nacional de AIA.
 
@@ -418,7 +416,7 @@ a) «Áreas sensíveis»,
 
 i) Áreas protegidas, classificadas ao abrigo do Decreto-Lei n.º 142/2008, de 24 de julho;
 
-ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de proteção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de abril, no âmbito das Diretivas n.os <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de abril de 1979, relativa à conservação das aves selvagens, e <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
+ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de proteção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de abril, no âmbito das Diretivas n.os 79/409/CEE, do Conselho, de 2 de abril de 1979, relativa à conservação das aves selvagens, e 92/43/CEE, do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
 
 iii) Zonas de proteção dos bens imóveis classificados ou em vias de classificação definidas nos termos da Lei n.º 107/2001, de 8 de setembro;
 
@@ -1533,6 +1531,10 @@ Os prazos previstos no presente decreto-lei contam-se nos termos previstos no CP
 3 - Os valores das taxas e adicionais a liquidação, cobrança, pagamento e afetação da respetiva receita são regulados por portaria do membro do Governo responsável pela área do ambiente e publicitados no balcão único eletrónico.
 
 4 - O pagamento das taxas é efetuado por via eletrónica, logo que estejam reunidas as condições necessárias para o efeito.
+
+> Nota: [Artigo 241.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) São atualizadas automaticamente, para 2022, por aplicação do índice de preços no consumidor no continente relativo ao ano anterior, excluindo a habitação, publicado pelo INE, I. P., as taxas previstas no presente artigo.
+
+> Nota: [Artigo 319.º, Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825) São atualizadas automaticamente, por aplicação do índice de preços no consumidor no continente relativo ao ano anterior, excluindo a habitação, publicado pelo INE, I. P., as taxas previstas no presente artigo.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 179/2015 - Diário da República n.º 167/2015, Série I de 2015-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2015-70128402), em vigor a partir de 2015-09-01
 

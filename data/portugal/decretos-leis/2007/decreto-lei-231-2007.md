@@ -81,7 +81,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/231/2007/06/14/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-58744284
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-58744284
-  retrieved_at: '2026-11-20T13:52:14Z'
+  retrieved_at: '2026-12-18T10:18:11Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-12T00:00:00Z'
@@ -92,7 +92,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:52:14Z'
+  generated_at: '2026-12-18T10:18:11Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-231-2007.versoes.json.
 reuse:
   status: permitted
@@ -210,6 +210,14 @@ relationships:
     da República n.º 196/2015, Série I de 2015-10-07
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/217-2015-70476205
   date: '2015-10-07'
+- type: transposes
+  target: celex:32004L0049
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0051
+  label: null
+  source: null
 article_structure:
   article_count: 121
   section_count: 47
@@ -219,14 +227,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:52:14Z'
+  checked_at: '2026-12-18T10:18:11Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 231/2007
 
-A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade Europeia, e a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0051" title="Link para Directiva da Comunidade Europeia">2004/51/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que altera a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0440" title="Link para Directiva da Comunidade Europeia">91/440/CEE</a>, do Conselho, de 29 de Julho, relativa ao desenvolvimento dos caminhos de ferro comunitários, ambas do Parlamento Europeu e do Conselho, de 29 de Abril, que o presente decreto-lei vem transpor, integram um conjunto de medidas designadas «pacote ferroviário II» que visa aprofundar os mecanismos de mercado introduzidos no sector do transporte ferroviário pelas Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>, <a href="eurlex.asp?ano=2001&id=301L0013" title="Link para Directiva da Comunidade Europeia">2001/13/CE</a> e <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a>, todas do Parlamento Europeu e do Conselho, de 26 de Fevereiro, comummente designadas «pacote ferroviário I», transpostas para a ordem jurídica portuguesa pelo Decreto-Lei n.º 270/2003, de 28 de Outubro.
+A Directiva n.º 2004/49/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade Europeia, e a Directiva n.º 2004/51/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, que altera a Directiva n.º 91/440/CEE, do Conselho, de 29 de Julho, relativa ao desenvolvimento dos caminhos de ferro comunitários, ambas do Parlamento Europeu e do Conselho, de 29 de Abril, que o presente decreto-lei vem transpor, integram um conjunto de medidas designadas «pacote ferroviário II» que visa aprofundar os mecanismos de mercado introduzidos no sector do transporte ferroviário pelas Directivas n.os 2001/12/CE, 2001/13/CE e 2001/14/CE, todas do Parlamento Europeu e do Conselho, de 26 de Fevereiro, comummente designadas «pacote ferroviário I», transpostas para a ordem jurídica portuguesa pelo Decreto-Lei n.º 270/2003, de 28 de Outubro.
 
 O Decreto-Lei n.º 270/2003, de 28 de Outubro, tem constituído o elemento fulcral do actual quadro disciplinador do sector, tendo, por um lado, instituído um inovador enquadramento jurídico-económico de promoção do desenvolvimento do caminho de ferro, através da abertura a novos operadores, nomeadamente no transporte de mercadorias, e exigindo a sujeição de todos os actores às regras de concorrência nacionais e comunitárias e, por outro, aprofundando a reforma do sector ferroviário, iniciada em 1997 sem, contudo, acarretar alterações substanciais no desenho institucional do sector.
 
@@ -234,7 +242,7 @@ O Decreto-Lei n.º 270/2003, de 28 de Outubro, tem constituído o elemento fulcr
 
 As alterações a introduzir, neste momento, por força da transposição do «pacote ferroviário II» inscrevem-se no sentido de aprofundar as soluções já existentes e consagradas no citado Decreto-Lei n.º 270/2003, de 28 de Outubro, o que justificou a opção pela sua alteração e republicação. Esta metodologia permite a manutenção do corpus único de texto legislativo, que muito facilita a cognoscibilidade por parte dos operadores do sector (em sentido lato), do conjunto das obrigações a que estão sujeitos e dos direitos que lhes são atribuídos.
 
-O presente decreto-lei procede à transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0051" title="Link para Directiva da Comunidade Europeia">2004/51/CE</a> e, parcialmente, da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, ambas do Parlamento Europeu e do Conselho, de 29 de Abril, que reclamam a intervenção normativa com força de lei, prevendo-se, expressamente, a produção regulamentar que caberá à entidade reguladora do sector ferroviário nacional.
+O presente decreto-lei procede à transposição para a ordem jurídica interna da Directiva n.º 2004/51/CE e, parcialmente, da Directiva n.º 2004/49/CE, ambas do Parlamento Europeu e do Conselho, de 29 de Abril, que reclamam a intervenção normativa com força de lei, prevendo-se, expressamente, a produção regulamentar que caberá à entidade reguladora do sector ferroviário nacional.
 
 A este propósito, cumpre recordar que os normativos comunitários integrando os denominados «pacotes ferroviários» abrangem matérias atinentes à alocação de responsabilidades, a nível interno, às quais não pode ser indiferente o concreto desenho institucional que enquadra os diversos intervenientes no sector ferroviário. Assim, encontra-se em curso uma reforma institucional, iniciada com a Resolução do Conselho de Ministros n.º 124/2005, de 4 de Agosto, que aprova o Programa de Reestruturação da Administração Central do Estado (PRACE), tendo, designadamente, como objectivo a requalificação dos serviços públicos com ganhos de eficiência pela simplificação, racionalização e automatização. Na sequência da aprovação do PRACE, a Resolução do Conselho de Ministros n.º 39/2006, de 30 de Março, veio definir as orientações, gerais e especiais, para a reestruturação dos ministérios. Resulta, assim, que a reestruturação do Ministério das Obras Públicas, Transportes e Comunicações (MOPTC), cuja lei orgânica foi aprovada pelo Decreto-Lei n.º 210/2006, de 27 de Outubro, passa pela criação do Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT, I. P.), que, como serviço operacional com atribuições normativas e reguladoras no domínio dos transportes terrestres, passará a integrar, entre outras, atribuições da Direcção-Geral dos Transportes Terrestres e Fluviais (DGTTF) e do Instituto Nacional do Transporte Ferroviário, I. P. (INTF), que são extintos. Importa assinalar que, no que respeita a matérias do subsector ferroviário, se encontra prevista a instituição no IMTT de uma estrutura com funções de regulação técnica e económica das actividades ferroviárias, incidindo designadamente na relação entre os gestores da infra-estrutura ferroviária e os operadores de transporte, dotada de autonomia técnica e independência funcional.
 
@@ -266,7 +274,7 @@ Introduzem-se, de igual modo, indicadores comuns de segurança (ICS) a fim de pe
 
 Ora, o desenvolvimento de OCS, MCS e ICS e, bem assim, a necessidade de promover uma abordagem comum da segurança ferroviária exigem uma colaboração, ao nível da Comunidade, das entidades com competências em matéria de segurança ferroviária.
 
-Neste âmbito, é estabelecida a necessária articulação entre o regulador do sector ferroviário e a Agência Ferroviária Europeia, instituída pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0881" title="Link para Regulamento da Comunidade Europeia">881/2004</a>, do Parlamento Europeu e do Conselho, a qual constitui um instrumento essencial de diálogo, de concertação e de intercâmbio entre todos os intervenientes no sector, no respeito pelas competências de cada um, a fim de promover uma cultura ferroviária europeia genuína e a constituição de um espaço ferroviário europeu sem fronteiras.
+Neste âmbito, é estabelecida a necessária articulação entre o regulador do sector ferroviário e a Agência Ferroviária Europeia, instituída pelo Regulamento (CE) n.º 881/2004, do Parlamento Europeu e do Conselho, a qual constitui um instrumento essencial de diálogo, de concertação e de intercâmbio entre todos os intervenientes no sector, no respeito pelas competências de cada um, a fim de promover uma cultura ferroviária europeia genuína e a constituição de um espaço ferroviário europeu sem fronteiras.
 
 Por fim, estatui-se, a título transitório, a aplicabilidade das normas previstas nos capítulos III, VI, VII e VIII aos sistemas de metropolitano na sequência da assunção pelo regulador ferroviário das suas atribuições de regulação e supervisão, fiscalização e promoção da segurança quanto a este modo de transporte ferroviário por força do despacho n.º 5090/2005, de 18 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2005.
 
@@ -282,9 +290,9 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 O presente decreto-lei procede à transposição para a ordem jurídica interna das seguintes directivas:
 
-a) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0051" title="Link para Directiva da Comunidade Europeia">2004/51/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que altera a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0440" title="Link para Directiva da Comunidade Europeia">91/440/CEE</a>, do Conselho, de 29 de Julho, relativa ao desenvolvimento dos caminhos de ferro comunitários;
+a) Directiva n.º 2004/51/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, que altera a Directiva n.º 91/440/CEE, do Conselho, de 29 de Julho, relativa ao desenvolvimento dos caminhos de ferro comunitários;
 
-b) Parcialmente, a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Directiva n.º 95/18/CE, do Conselho, relativa às licenças das empresas de transporte ferroviário, e a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a>, relativa à repartição de capacidade da infra-estrutura ferroviária, à aplicação de taxas de utilização da infra-estrutura ferroviária e à certificação da segurança.
+b) Parcialmente, a Directiva n.º 2004/49/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Directiva n.º 95/18/CE, do Conselho, relativa às licenças das empresas de transporte ferroviário, e a Directiva n.º 2001/14/CE, relativa à repartição de capacidade da infra-estrutura ferroviária, à aplicação de taxas de utilização da infra-estrutura ferroviária e à certificação da segurança.
 
 ###### Artigo 2.º — Alteração ao Decreto-Lei n.º 270/2003, de 28 de Outubro
 
@@ -884,7 +892,7 @@ ANEXO V
 
 Indicadores comuns de segurança
 
-I - Indicadores relativos a acidentes, que devem ter em conta as disposições do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0091" title="Link para Regulamento da Comunidade Europeia">91/2003</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativo às estatísticas dos transportes ferroviários, na medida em que essas informações se encontrem disponíveis:
+I - Indicadores relativos a acidentes, que devem ter em conta as disposições do Regulamento (CE) n.º 91/2003, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativo às estatísticas dos transportes ferroviários, na medida em que essas informações se encontrem disponíveis:
 
 1) Número total e relativo (por comboio/quilómetro) de acidentes e repartição pelos tipos de acidentes seguintes:
 
@@ -1104,7 +1112,7 @@ i) «Especificações técnicas de interoperabilidade (ETI)» as especificaçõe
 
 j) «Gestor da infra-estrutura» a entidade responsável por assegurar a disponibilização da infra-estrutura e gerir a respectiva capacidade, assegurando a gestão dos sistemas de comando, controlo de circulação e segurança e assegurando ainda a renovação e manutenção da infra-estrutura e também a construção, instalação e readaptação desta;
 
-l) «Infra-estrutura ferroviária» o conjunto de todas as instalações fixas respeitantes às vias principais e de serviço e às estações necessárias à realização da circulação ferroviária, incluindo edifícios afectos ao serviço das infra-estruturas, bem como o conjunto dos elementos referidos na parte A do anexo I do Regulamento n.º <a href="eurlex.asp?ano=1970&id=370R1108" title="Link para Regulamento da Comunidade Europeia">1108/70/CEE</a>, do Conselho, de 4 de Junho;
+l) «Infra-estrutura ferroviária» o conjunto de todas as instalações fixas respeitantes às vias principais e de serviço e às estações necessárias à realização da circulação ferroviária, incluindo edifícios afectos ao serviço das infra-estruturas, bem como o conjunto dos elementos referidos na parte A do anexo I do Regulamento n.º 1108/70/CEE, do Conselho, de 4 de Junho;
 
 m) «Licença» a autorização concedida a uma empresa, mediante a qual esta fica habilitada para o exercício da actividade de prestação de serviços de transporte ferroviário;
 
@@ -1458,7 +1466,7 @@ b) Quando ocorra alteração relevante da situação jurídica de uma empresa ti
 
 1 - O gestor da infra-estrutura deve cooperar com outros gestores de infra-estrutura envolvidos no sentido de viabilizar o funcionamento eficiente dos serviços ferroviários que utilizem mais de uma rede de infra-estrutura.
 
-2 - O gestor da infra-estrutura deve, em especial, procurar garantir a maior competitividade possível do transporte ferroviário internacional de mercadorias e assegurar uma utilização eficaz da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0440" title="Link para Directiva da Comunidade Europeia">91/440/CE</a>, com a redacção da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>.
+2 - O gestor da infra-estrutura deve, em especial, procurar garantir a maior competitividade possível do transporte ferroviário internacional de mercadorias e assegurar uma utilização eficaz da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º 91/440/CE, com a redacção da Directiva n.º 2001/12/CE.
 
 3 - Para esse efeito, o gestor da infra-estrutura pode participar em organizações conjuntas com outros gestores de infra-estruturas ferroviárias ou estabelecer outros meios adequados de cooperação e coordenação.
 
@@ -1682,7 +1690,7 @@ b) «Canal horário» a capacidade da infra-estrutura necessária para a circula
 
 c) «Canais horários incompatíveis» a situação verificada quando a circulação simultânea de dois comboios se torne impossível, segundo o sistema de comando e controlo da circulação existente, podendo a incompatibilidade dever-se ao espaçamento insuficiente entre comboios no mesmo sentido, a comboios que circulem em sentidos opostos ou à necessidade de atravessamentos de vias que estejam sendo utilizadas por outras circulações;
 
-d) «Candidato» uma empresa de transporte ferroviário detentora de licença ou um agrupamento internacional de empresas de transporte ferroviário e outras pessoas singulares ou colectivas com um interesse de serviço público ou comercial na aquisição de capacidade de infra-estrutura, tais como autoridades públicas ao abrigo do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1969&id=369R1191" title="Link para Regulamento da Comunidade Europeia">1191/69</a>, do Conselho, bem como carregadores marítimos, transitários e operadores de transportes combinados, para exploração de um serviço ferroviário nos respectivos territórios;
+d) «Candidato» uma empresa de transporte ferroviário detentora de licença ou um agrupamento internacional de empresas de transporte ferroviário e outras pessoas singulares ou colectivas com um interesse de serviço público ou comercial na aquisição de capacidade de infra-estrutura, tais como autoridades públicas ao abrigo do Regulamento (CEE) n.º 1191/69, do Conselho, bem como carregadores marítimos, transitários e operadores de transportes combinados, para exploração de um serviço ferroviário nos respectivos territórios;
 
 e) «Capacidade da infra-estrutura» a possibilidade de programação de canais horários num determinado elemento da infra-estrutura, por unidade de tempo;
 
@@ -1768,7 +1776,7 @@ c) As margens.
 
 ###### Artigo 39.º — Canais horários internacionais
 
-1 - Antes de iniciar o processo de audição sobre o projecto de horário de serviço, previsto no artigo 42.º, e o mais tardar 11 meses antes da entrada em vigor do horário técnico, o gestor da infra-estrutura assegurará o estabelecimento de canais horários internacionais a incluir no horário técnico, em cooperação com outros organismos de repartição competentes, nomeadamente no quadro da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0440" title="Link para Directiva da Comunidade Europeia">91/440/CE</a>, com a redacção da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>.
+1 - Antes de iniciar o processo de audição sobre o projecto de horário de serviço, previsto no artigo 42.º, e o mais tardar 11 meses antes da entrada em vigor do horário técnico, o gestor da infra-estrutura assegurará o estabelecimento de canais horários internacionais a incluir no horário técnico, em cooperação com outros organismos de repartição competentes, nomeadamente no quadro da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º 91/440/CE, com a redacção da Directiva n.º 2001/12/CE.
 
 2 - O gestor da infra-estrutura criará, em colaboração com outros organismos de repartição competentes, os mecanismos necessários para efeitos do previsto no número anterior.
 
@@ -2032,7 +2040,7 @@ c) Serão calculadas por forma a não absorverem os aumentos de produtividade da
 
 ###### Artigo 58.º — Tarifa para recuperação de investimento
 
-1 - Nos casos em que o gestor da infra-estrutura venha a suportar os custos a longo prazo decorrentes de projectos específicos de investimento por si decididos ou suportados, executados até 15 anos antes da data de entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a>, ou que venham a ser objecto de planos de investimento específico, as tarifas aplicáveis a esses troços podem reflectiros custos dos investimentos, não se considerando como tal os custos financeiros, desde que se verifique, cumulativamente:
+1 - Nos casos em que o gestor da infra-estrutura venha a suportar os custos a longo prazo decorrentes de projectos específicos de investimento por si decididos ou suportados, executados até 15 anos antes da data de entrada em vigor da Directiva n.º 2001/14/CE, ou que venham a ser objecto de planos de investimento específico, as tarifas aplicáveis a esses troços podem reflectiros custos dos investimentos, não se considerando como tal os custos financeiros, desde que se verifique, cumulativamente:
 
 a) Que os referidos projectos aumentam a eficácia ou a relação custo-eficácia da exploração ferroviária;
 

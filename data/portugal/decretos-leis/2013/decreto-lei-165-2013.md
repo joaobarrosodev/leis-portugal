@@ -95,18 +95,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/165/2013/p/cons/20190809/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-116243814
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-116243814
-  retrieved_at: '2026-10-22T13:11:07Z'
+  retrieved_at: '2026-12-18T10:24:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-07-17T00:00:00Z'
 integrity:
-  source_sha256: a423fb39cec773572aedb6ae6ad6d5dcd8d5aad59dc5615ef299da1a24066699
+  source_sha256: 5ff8fd2faed39eeb06ab0d34d72be6e2eb19b2d2aecffd5d9005d89da0d94436
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:11:07Z'
+  generated_at: '2026-12-18T10:24:19Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-165-2013.versoes.json.
 reuse:
   status: permitted
@@ -171,6 +171,18 @@ relationships:
   target: pt:dre:421437:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/339-d/2001/12/28/p/dre
+- type: transposes
+  target: celex:31968L0414
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0093
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0119
+  label: null
+  source: null
 article_structure:
   article_count: 82
   section_count: 21
@@ -180,30 +192,28 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:11:07Z'
+  checked_at: '2026-12-18T10:24:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 165/2013
 
-Decreto-Lei n.º 165/2013
-
 de 16 de dezembro
 
-O Decreto-Lei n.º 10/2001, de 23 de janeiro, estabeleceu o regime relativo à constituição e manutenção de reservas de segurança de produtos de petróleo, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=1998&id=398L0093" title="Link para Directiva da Comunidade Europeia">98/93/CE</a>, do Conselho, de 14 de dezembro de 1998, que alterou a Diretiva n.º <a href="eurlex.asp?ano=1968&id=368L0414" title="Link para Directiva da Comunidade Europeia">68/414/CEE</a>, do Conselho, de 20 de dezembro de 1968. O referido diploma foi alterado pelo Decreto-Lei n.º 339-D/2001, de 28 de dezembro, que veio também criar a Entidade Gestora de Reservas Estratégicas de Produtos Petrolíferos, E.P.E. (EGREP, E.PE.), introduzindo uma solução mista para a manutenção das reservas de segurança, através da qual se admite que uma parte da obrigação cometida aos operadores que introduzem produtos petrolíferos no mercado nacional seja realizada, em sua substituição, e mediante pagamento, pela EGREP, E.P.E.
+O Decreto-Lei n.º 10/2001, de 23 de janeiro, estabeleceu o regime relativo à constituição e manutenção de reservas de segurança de produtos de petróleo, transpondo para a ordem jurídica interna a Diretiva n.º 98/93/CE, do Conselho, de 14 de dezembro de 1998, que alterou a Diretiva n.º 68/414/CEE, do Conselho, de 20 de dezembro de 1968. O referido diploma foi alterado pelo Decreto-Lei n.º 339-D/2001, de 28 de dezembro, que veio também criar a Entidade Gestora de Reservas Estratégicas de Produtos Petrolíferos, E.P.E. (EGREP, E.PE.), introduzindo uma solução mista para a manutenção das reservas de segurança, através da qual se admite que uma parte da obrigação cometida aos operadores que introduzem produtos petrolíferos no mercado nacional seja realizada, em sua substituição, e mediante pagamento, pela EGREP, E.P.E.
 
 Posteriormente, o Decreto-Lei n.º 71/2004, de 25 de março, introduziu nova alteração ao Decreto-Lei n.º 10/2001, de 23 de janeiro, permitindo a constituição de reservas de segurança em outros países da União Europeia, a título meramente complementar e com respeito necessário pelas condições que salvaguardem os objetivos de segurança, tendo em vista possibilitar uma mais ampla capacidade de armazenagem.
 
 Por sua vez, o Decreto-Lei n.º 31/2006, de 15 de fevereiro, que estabeleceu as bases do sistema petrolífero nacional, veio enquadrar o regime da segurança do abastecimento, remetendo para legislação complementar a identificação das entidades obrigadas à constituição e manutenção de reservas de segurança, o respetivo regime de constituição, incluindo a parte das reservas mantidas como reservas estratégicas, e as condições de utilização das reservas.
 
-A Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0119" title="Link para Directiva da Comunidade Europeia">2009/119/CE</a>, do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e/ou de produtos petrolíferos, veio, entretanto, alterar a disciplina jurídica das reservas de segurança no âmbito da União Europeia, numa ótica de aproximação aos métodos de cálculo das obrigações de armazenamento e das reservas de segurança estabelecidos pela Agência Internacional de Energia (AIE), com o objetivo de (i) assegurar um nível elevado de segurança do aprovisionamento em petróleo na Comunidade, através de mecanismos fiáveis e transparentes assentes na solidariedade entre os Estados-Membros, (ii) manter um nível mínimo de reservas de petróleo bruto e de produtos de petrolíferos, bem como (iii) criar os meios processuais necessários para obviar a uma eventual escassez grave.
+A Diretiva n.º 2009/119/CE, do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e/ou de produtos petrolíferos, veio, entretanto, alterar a disciplina jurídica das reservas de segurança no âmbito da União Europeia, numa ótica de aproximação aos métodos de cálculo das obrigações de armazenamento e das reservas de segurança estabelecidos pela Agência Internacional de Energia (AIE), com o objetivo de (i) assegurar um nível elevado de segurança do aprovisionamento em petróleo na Comunidade, através de mecanismos fiáveis e transparentes assentes na solidariedade entre os Estados-Membros, (ii) manter um nível mínimo de reservas de petróleo bruto e de produtos de petrolíferos, bem como (iii) criar os meios processuais necessários para obviar a uma eventual escassez grave.
 
 Para tal, a Diretiva exige que os Estados-Membros garantam a disponibilidade e a acessibilidade física permanentes das reservas de segurança e estabeleçam dispositivos de identificação, contabilidade e controlo destas reservas de forma a permitir a sua verificação em qualquer momento. A Diretiva reforça ainda o papel das entidades centrais de armazenagem, qualificando-as como entidades sem fins lucrativos, que funcionam no interesse geral, limitando-se a recuperar os custos em que incorrem com a constituição e manutenção das reservas de produtos petrolíferos a seu cargo.
 
-Assim, o presente decreto-lei introduz as normas necessárias à plena transposição da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0119" title="Link para Directiva da Comunidade Europeia">2009/119/CE</a>, do Conselho, de 14 de setembro de 2009, em particular no que respeita ao acesso à informação no âmbito de inspeções e avaliações a realizar pela Comissão Europeia, à elaboração de um plano de intervenção contemplando as medidas a adotar para eliminar ou atenuar o impacto de uma perturbação grave do abastecimento, à manutenção de um registo permanentemente atualizado contendo a informação necessária ao controlo das reservas, bem como à clarificação do fim não lucrativo da entidade central de armazenagem nacional (atualmente, a EGREP, E.P.E.), à criação de condições para uma maior eficácia operacional desta entidade e ao reforço da cooperação internacional.
+Assim, o presente decreto-lei introduz as normas necessárias à plena transposição da Diretiva n.º 2009/119/CE, do Conselho, de 14 de setembro de 2009, em particular no que respeita ao acesso à informação no âmbito de inspeções e avaliações a realizar pela Comissão Europeia, à elaboração de um plano de intervenção contemplando as medidas a adotar para eliminar ou atenuar o impacto de uma perturbação grave do abastecimento, à manutenção de um registo permanentemente atualizado contendo a informação necessária ao controlo das reservas, bem como à clarificação do fim não lucrativo da entidade central de armazenagem nacional (atualmente, a EGREP, E.P.E.), à criação de condições para uma maior eficácia operacional desta entidade e ao reforço da cooperação internacional.
 
-Em estreita ligação com a transposição da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0119" title="Link para Directiva da Comunidade Europeia">2009/119/CE</a>, do Conselho, de 14 de setembro de 2009, e considerando que, num contexto de progressiva descarbonização, o setor petrolífero e o setor dos biocombustíveis vêm conhecendo uma evolução a nível europeu que torna premente o tratamento integrado das competências e dos recursos públicos afetos a estes setores, são alargadas as atribuições da atual EGREP, E.P.E., no quadro do Compromisso Eficiência, com o objetivo de promover (i) a racionalização na utilização dos recursos públicos afetos ao setor petrolífero e ao setor dos biocombustíveis, (ii) a harmonização e simplificação de procedimentos, e (iii) um exercício mais eficiente e eficaz de um conjunto de competências atualmente dispersas por várias entidades públicas (EGREP, E.P.E, Direção-Geral de Energia e Geologia e Laboratório Nacional de Energia e Geologia, I.P.).
+Em estreita ligação com a transposição da Diretiva n.º 2009/119/CE, do Conselho, de 14 de setembro de 2009, e considerando que, num contexto de progressiva descarbonização, o setor petrolífero e o setor dos biocombustíveis vêm conhecendo uma evolução a nível europeu que torna premente o tratamento integrado das competências e dos recursos públicos afetos a estes setores, são alargadas as atribuições da atual EGREP, E.P.E., no quadro do Compromisso Eficiência, com o objetivo de promover (i) a racionalização na utilização dos recursos públicos afetos ao setor petrolífero e ao setor dos biocombustíveis, (ii) a harmonização e simplificação de procedimentos, e (iii) um exercício mais eficiente e eficaz de um conjunto de competências atualmente dispersas por várias entidades públicas (EGREP, E.P.E, Direção-Geral de Energia e Geologia e Laboratório Nacional de Energia e Geologia, I.P.).
 
 Com esta finalidade, são alterados os estatutos da EGREP, E.P.E., que passa a denominar-se ENMC - Entidade Nacional para o Mercado de Combustíveis, E.P.E. (ENMC, E.P.E.), mantendo a natureza jurídica de entidade pública empresarial, sendo cometidas a uma unidade de reservas petrolíferas, a autonomizar no seio da ENMC, E.P.E., as atuais competências de constituição, gestão e manutenção das reservas estratégicas de petróleo bruto e de produtos de petróleo. É ainda prevista a criação de um Conselho Nacional para os Combustíveis, com o objetivo de proporcionar referências aos consumidores e de monitorizar o funcionamento do mercado dos combustíveis.
 
@@ -221,7 +231,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0119" title="Link para Directiva da Comunidade Europeia">2009/119/CE</a>, do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e ou de produtos petrolíferos.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º 2009/119/CE, do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e ou de produtos petrolíferos.
 
 2 - O presente decreto-lei procede ainda à reestruturação e redenominação da Entidade Gestora de Reservas Estratégicas de Produtos Petrolíferos, E.P.E., que passa a designar-se ENMC - Entidade Nacional para o Mercado de Combustíveis, E.P.E., e procede à segunda alteração aos estatutos desta entidade, aprovados no anexo II ao Decreto-Lei n.º 339-D/2001, de 28 de dezembro, alterado pelo Decreto-Lei n.º 242/2008, de 18 de dezembro.
 
@@ -231,7 +241,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 Para os efeitos do presente decreto-lei, entende-se por:
 
-a) «Bancas marítimas internacionais», as quantidades de combustíveis fornecidas a navios de todos os pavilhões envolvidos na navegação internacional, a qual pode ter lugar no mar, em lagos e vias navegáveis interiores e em águas costeiras, sendo excluído (i) o consumo de navios dedicados à navegação nacional, determinada com base no porto de partida e no porto de chegada, (ii) o consumo de embarcações de pesca e (iii) o consumo de forças militares, tal como previsto no ponto 2.1 do anexo A do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1099" title="Link para Regulamento da Comunidade Europeia">1099/2008</a>, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008;
+a) «Bancas marítimas internacionais», as quantidades de combustíveis fornecidas a navios de todos os pavilhões envolvidos na navegação internacional, a qual pode ter lugar no mar, em lagos e vias navegáveis interiores e em águas costeiras, sendo excluído (i) o consumo de navios dedicados à navegação nacional, determinada com base no porto de partida e no porto de chegada, (ii) o consumo de embarcações de pesca e (iii) o consumo de forças militares, tal como previsto no ponto 2.1 do anexo A do Regulamento (CE) n.º 1099/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008;
 
 b) «Biocombustível», o combustível líquido ou gasoso utilizado para o transporte e produzido a partir da biomassa, sendo esta a fração biodegradável dos produtos, resíduos e produtos residuais provenientes da agricultura, incluindo as substâncias vegetais e animais, da silvicultura e das suas indústrias afins, bem como a fração biodegradável dos resíduos industriais e urbanos;
 
@@ -971,7 +981,7 @@ d) É aditado o capítulo VII, com a epígrafe «Extinção», que integra o art
 
 1 - A obrigação nacional de constituição e manutenção de reservas de segurança corresponde, no mínimo, ao equivalente a 90 dias de importações líquidas médias diárias de petróleo bruto e de produtos de petróleo do país no ano civil anterior.
 
-2 - Para efeitos de cumprimento da obrigação nacional prevista no número anterior, são contabilizados os biocombustíveis armazenados em território nacional que se destinam a ser misturados com combustíveis fósseis para consumo final no setor dos transportes terrestres, em cumprimento da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0028" title="Link para Directiva da Comunidade Europeia">2009/28/CE</a>, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à promoção da utilização de energia proveniente de fontes renováveis.
+2 - Para efeitos de cumprimento da obrigação nacional prevista no número anterior, são contabilizados os biocombustíveis armazenados em território nacional que se destinam a ser misturados com combustíveis fósseis para consumo final no setor dos transportes terrestres, em cumprimento da Diretiva n.º 2009/28/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à promoção da utilização de energia proveniente de fontes renováveis.
 
 3 - A importação líquida média diária é expressa em termos de equivalente de petróleo bruto e calculada de acordo com o anexo II ao presente decreto-lei.
 
@@ -1087,7 +1097,7 @@ A ENMC, E.P.E., assegura obrigatoriamente uma substituição parcial no cumprime
 
 ###### Artigo 14.º — Gestão e delegação das reservas de segurança
 
-1 - A gestão das reservas de segurança é efetuada diretamente pela ENMC, E.P.E., podendo, se autorizada pelo membro do Governo responsável pela área da energia, tal gestão ser objeto de contrato, sem possibilidade de subcontratação, a celebrar com operadores económicos, nos termos da legislação aplicável, com exceção da venda e aquisição das reservas específicas a que se refere o artigo 9.º da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0119" title="Link para Directiva da Comunidade Europeia">2009/119/CE</a>, do Conselho, de 14 de setembro de 2009.
+1 - A gestão das reservas de segurança é efetuada diretamente pela ENMC, E.P.E., podendo, se autorizada pelo membro do Governo responsável pela área da energia, tal gestão ser objeto de contrato, sem possibilidade de subcontratação, a celebrar com operadores económicos, nos termos da legislação aplicável, com exceção da venda e aquisição das reservas específicas a que se refere o artigo 9.º da Diretiva n.º 2009/119/CE, do Conselho, de 14 de setembro de 2009.
 
 2 - Para cumprimento da sua obrigação de reservas, a ENMC, E.P.E., pode celebrar contratos para a manutenção, à sua ordem, de produtos de petróleo ou de petróleo bruto que sejam propriedade de terceiros, com respeito pelo limite em vigor de reservas próprias.
 
@@ -1483,7 +1493,7 @@ c) As reservas de nafta, bem como as reservas de produtos petrolíferos para as 
 
 d) Os outros produtos petrolíferos podem ser contabilizados nas reservas de acordo com o seguinte método:
 
-i) Incluir todas as outras reservas de produtos petrolíferos identificados no primeiro parágrafo da secção 3.1 do anexo C do Regulamento CE n.º <a href="eurlex.asp?ano=2008&id=308R1099" title="Link para Regulamento da Comunidade Europeia">1099/2008</a>, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, e;
+i) Incluir todas as outras reservas de produtos petrolíferos identificados no primeiro parágrafo da secção 3.1 do anexo C do Regulamento CE n.º 1099/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, e;
 
 ii) Calcular o equivalente de petróleo bruto multiplicando as quantidades pelo fator de 1,065.
 

@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/262/2012/p/cons/20171020/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-114074487
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-114074487
-  retrieved_at: '2026-10-22T12:15:10Z'
+  retrieved_at: '2026-12-18T10:23:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b60d0dd5fc994ab1f78ec28ccb0f7c2b822bae166642d6ef907b8bff134be636
+  source_sha256: cc6c1ef8af08052ce6af38a970e499a7f9be2240beefddace86719ad6536a010
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:10Z'
+  generated_at: '2026-12-18T10:23:14Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-262-2012.versoes.json.
 reuse:
   status: permitted
@@ -135,18 +135,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:10Z'
+  checked_at: '2026-12-18T10:23:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 262/2012
 
-Decreto-Lei n.º 262/2012
-
 de 17 de dezembro
 
-A Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0071" title="Link para Directiva da Comunidade Europeia">2009/71/EURATOM</a>, do Conselho, de 25 de junho de 2009, estabelece um quadro comunitário para a segurança nuclear das instalações nucleares, tendo em vista a garantia de um nível elevado de segurança para a proteção dos trabalhadores e do público em geral dos perigos decorrentes das radiações ionizantes produzidas pelas referidas instalações.
+A Diretiva n.º 2009/71/EURATOM, do Conselho, de 25 de junho de 2009, estabelece um quadro comunitário para a segurança nuclear das instalações nucleares, tendo em vista a garantia de um nível elevado de segurança para a proteção dos trabalhadores e do público em geral dos perigos decorrentes das radiações ionizantes produzidas pelas referidas instalações.
 
 Um dos princípios basilares enunciados é o da responsabilidade principal dos detentores das licenças pela segurança das instalações ao seu cuidado, segundo uma lógica de avaliação e melhoria contínua da segurança e de colaboração com a autoridade reguladora, a instituir por todos os Estados-Membros. É dado particular realce às vertentes da formação dos trabalhadores envolvidos e da informação ao público dos riscos associados às instalações nucleares.
 

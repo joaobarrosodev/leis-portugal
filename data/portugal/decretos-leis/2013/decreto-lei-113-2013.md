@@ -95,7 +95,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/113/2013/p/cons/20260504/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-117663344
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-117663344
-  retrieved_at: '2026-10-22T12:23:41Z'
+  retrieved_at: '2026-12-18T10:24:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -106,7 +106,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:23:41Z'
+  generated_at: '2026-12-18T10:24:23Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-113-2013.versoes.json.
 reuse:
   status: permitted
@@ -193,6 +193,10 @@ relationships:
   target: celex:32010L0063
   label: null
   source: http://data.europa.eu/eli/dir/2010/63/oj
+- type: transposes
+  target: celex:32010L0063
+  label: null
+  source: null
 article_structure:
   article_count: 67
   section_count: 20
@@ -202,7 +206,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:23:41Z'
+  checked_at: '2026-12-18T10:24:23Z'
   warnings: []
   errors: []
 ---
@@ -213,17 +217,17 @@ Decreto-Lei n.º 113/2013
 
 de 7 de agosto
 
-Em 24 de novembro de 1986, foi adotada a Diretiva n.º <a href="eurlex.asp?ano=1986&id=386L0609" title="Link para Directiva da Comunidade Europeia">86/609/CEE</a>, do Conselho, de 24 de novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à proteção dos animais utilizados para fins experimentais e outros fins científicos.
+Em 24 de novembro de 1986, foi adotada a Diretiva n.º 86/609/CEE, do Conselho, de 24 de novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à proteção dos animais utilizados para fins experimentais e outros fins científicos.
 
-A Diretiva n.º <a href="eurlex.asp?ano=1986&id=386L0609" title="Link para Directiva da Comunidade Europeia">86/609/CEE</a>, do Conselho, de 24 de novembro de 1986, teve como objetivo eliminar as disparidades então existentes entre as legislações nacionais relativas à proteção dos animais utilizados para determinados fins experimentais e outros fins científicos, com vista, por um lado, a não prejudicar o estabelecimento ou o funcionamento do mercado comum, nomeadamente através de distorções da concorrência ou de entraves de ordem comercial, e, por outro, a garantir que o número de animais utilizados para fins experimentais ou outros fins científicos seja reduzido ao mínimo, que esses animais sejam adequadamente tratados e que não lhes sejam infligidos dor, sofrimento, aflição ou dano duradouro desnecessários.
+A Diretiva n.º 86/609/CEE, do Conselho, de 24 de novembro de 1986, teve como objetivo eliminar as disparidades então existentes entre as legislações nacionais relativas à proteção dos animais utilizados para determinados fins experimentais e outros fins científicos, com vista, por um lado, a não prejudicar o estabelecimento ou o funcionamento do mercado comum, nomeadamente através de distorções da concorrência ou de entraves de ordem comercial, e, por outro, a garantir que o número de animais utilizados para fins experimentais ou outros fins científicos seja reduzido ao mínimo, que esses animais sejam adequadamente tratados e que não lhes sejam infligidos dor, sofrimento, aflição ou dano duradouro desnecessários.
 
-A Diretiva n.º <a href="eurlex.asp?ano=1986&id=386L0609" title="Link para Directiva da Comunidade Europeia">86/609/CEE</a>, do Conselho, de 24 de novembro de 1986, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 129/92, de 6 de julho, alterado pelo Decreto-Lei n.º 197/96, de 16 de outubro, que foi complementado pela Portaria n.º 1005/92, de 23 de outubro, alterada pelas Portarias n.os 466/95, de 17 de maio, e 1131/97, de 7 de novembro, que aprovou as normas técnicas de proteção dos animais utilizados para fins experimentais e outros fins científicos.
+A Diretiva n.º 86/609/CEE, do Conselho, de 24 de novembro de 1986, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 129/92, de 6 de julho, alterado pelo Decreto-Lei n.º 197/96, de 16 de outubro, que foi complementado pela Portaria n.º 1005/92, de 23 de outubro, alterada pelas Portarias n.os 466/95, de 17 de maio, e 1131/97, de 7 de novembro, que aprovou as normas técnicas de proteção dos animais utilizados para fins experimentais e outros fins científicos.
 
-Desde a adoção da Diretiva n.º <a href="eurlex.asp?ano=1986&id=386L0609" title="Link para Directiva da Comunidade Europeia">86/609/CEE</a>, do Conselho, de 24 de novembro de 1986, entretanto alterada pela Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0065" title="Link para Directiva da Comunidade Europeia">2003/65/CE</a>, do Parlamento Europeu e do Conselho, de 22 de julho de 2003, surgiram novas disparidades entre as regras vigentes nos diferentes Estados membros, que são suscetíveis de constituir entraves ao comércio de produtos e substâncias cuja elaboração envolva experiências com animais, pelo que foi adotada a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0063" title="Link para Directiva da Comunidade Europeia">2010/63/UE</a>, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos e que revogou a Diretiva n.º <a href="eurlex.asp?ano=1986&id=386L0609" title="Link para Directiva da Comunidade Europeia">86/609/CEE</a>, do Conselho, de 24 de novembro de 1986.
+Desde a adoção da Diretiva n.º 86/609/CEE, do Conselho, de 24 de novembro de 1986, entretanto alterada pela Diretiva n.º 2003/65/CE, do Parlamento Europeu e do Conselho, de 22 de julho de 2003, surgiram novas disparidades entre as regras vigentes nos diferentes Estados membros, que são suscetíveis de constituir entraves ao comércio de produtos e substâncias cuja elaboração envolva experiências com animais, pelo que foi adotada a Diretiva n.º 2010/63/UE, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos e que revogou a Diretiva n.º 86/609/CEE, do Conselho, de 24 de novembro de 1986.
 
-A Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0063" title="Link para Directiva da Comunidade Europeia">2010/63/UE</a>, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, vem estabelecer regras mais pormenorizadas, com vista, por um lado, a aproximar as regras aplicáveis nos Estados membros e a garantir o bom funcionamento do mercado interno e, por outro, a melhorar o bem-estar dos animais utilizados em procedimentos científicos, reforçando as normas mínimas relativas à sua proteção de acordo com a evolução mais recente dos conhecimentos científicos. Efetivamente, e no que a este último aspeto concerne, constituindo o bem-estar dos animais um valor da União Europeia, consagrado no artigo 13.º do Tratado sobre o Funcionamento da União Europeia, importa ter em consideração os novos conhecimentos científicos existentes a respeito dos fatores que influenciam o bem-estar dos animais, bem como a capacidade dos mesmos para sentir e manifestar dor, sofrimento, angústia e dano duradouro.
+A Diretiva n.º 2010/63/UE, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, vem estabelecer regras mais pormenorizadas, com vista, por um lado, a aproximar as regras aplicáveis nos Estados membros e a garantir o bom funcionamento do mercado interno e, por outro, a melhorar o bem-estar dos animais utilizados em procedimentos científicos, reforçando as normas mínimas relativas à sua proteção de acordo com a evolução mais recente dos conhecimentos científicos. Efetivamente, e no que a este último aspeto concerne, constituindo o bem-estar dos animais um valor da União Europeia, consagrado no artigo 13.º do Tratado sobre o Funcionamento da União Europeia, importa ter em consideração os novos conhecimentos científicos existentes a respeito dos fatores que influenciam o bem-estar dos animais, bem como a capacidade dos mesmos para sentir e manifestar dor, sofrimento, angústia e dano duradouro.
 
-Neste contexto, o presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0063" title="Link para Directiva da Comunidade Europeia">2010/63/UE</a>, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, representando um importante passo para alcançar o desiderato de substituir totalmente os procedimentos com animais vivos para fins científicos e educativos. Para o efeito, o presente decreto-lei estabelece regras cujo escopo consiste em facilitar e promover o desenvolvimento de abordagens alternativas e garantir um elevado nível de proteção dos animais que ainda seja necessário utilizar em procedimentos.
+Neste contexto, o presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º 2010/63/UE, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, representando um importante passo para alcançar o desiderato de substituir totalmente os procedimentos com animais vivos para fins científicos e educativos. Para o efeito, o presente decreto-lei estabelece regras cujo escopo consiste em facilitar e promover o desenvolvimento de abordagens alternativas e garantir um elevado nível de proteção dos animais que ainda seja necessário utilizar em procedimentos.
 
 Os cuidados a prestar aos animais e a sua utilização para fins científicos regem-se pelos princípios da substituição, da redução e do refinamento, genericamente designados «3Rs», pelo que o presente decreto-lei dá execução a estes princípios, nomeadamente no tocante à escolha dos métodos que deverão ser aplicados, conferindo preferência à utilização de métodos alternativos.
 
@@ -245,7 +249,7 @@ Por outro lado, o presente decreto-lei prevê a instituição, pelo criador, pel
 
 Finalmente, o presente decreto-lei estabelece o regime sancionatório aplicável à violação das suas regras.
 
-Nestes termos, o presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0063" title="Link para Directiva da Comunidade Europeia">2010/63/UE</a>, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, revogando o Decreto-Lei n.º 129/92, de 6 de julho, alterado pelo Decreto-Lei n.º 197/96, de 16 de outubro, bem como a Portaria n.º 1005/92, de 23 de outubro, alterada pelas Portarias n.os 466/95, de 17 de maio, e 1131/97, de 7 de novembro.
+Nestes termos, o presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º 2010/63/UE, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, revogando o Decreto-Lei n.º 129/92, de 6 de julho, alterado pelo Decreto-Lei n.º 197/96, de 16 de outubro, bem como a Portaria n.º 1005/92, de 23 de outubro, alterada pelas Portarias n.os 466/95, de 17 de maio, e 1131/97, de 7 de novembro.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -257,7 +261,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0063" title="Link para Directiva da Comunidade Europeia">2010/63/UE</a>, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos.
+O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º 2010/63/UE, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -391,13 +395,13 @@ b) Com base numa justificação científica, o objetivo do procedimento não pud
 
 ###### Artigo 7.º — Espécies ameaçadas de extinção
 
-1 - Não podem ser utilizados em procedimentos os espécimes das espécies ameaçadas de extinção enumeradas no anexo A ao Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0338" title="Link para Regulamento da Comunidade Europeia">338/97</a>, do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio, não abrangidos pelo âmbito de aplicação do n.º 1 do artigo 7.º do referido Regulamento, cujas medidas necessárias ao cumprimento e aplicação em território nacional foram estabelecidas pelo Decreto-Lei n.º 211/2009, de 3 de setembro.
+1 - Não podem ser utilizados em procedimentos os espécimes das espécies ameaçadas de extinção enumeradas no anexo A ao Regulamento (CE) n.º 338/97, do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio, não abrangidos pelo âmbito de aplicação do n.º 1 do artigo 7.º do referido Regulamento, cujas medidas necessárias ao cumprimento e aplicação em território nacional foram estabelecidas pelo Decreto-Lei n.º 211/2009, de 3 de setembro.
 
 2 - Excecionam-se do disposto no número anterior os procedimentos que satisfaçam cumulativamente as seguintes condições:
 
 a) O procedimento visa um dos objetivos referidos na subalínea i) da alínea b), ou nas alíneas c) ou e) do artigo 5.º; e
 
-b) Exista uma justificação científica segundo a qual o objetivo do procedimento não pode ser alcançado mediante a utilização de espécies diferentes das enumeradas no anexo A ao Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0338" title="Link para Regulamento da Comunidade Europeia">338/97</a>, do Conselho, de 9 de dezembro de 1996.
+b) Exista uma justificação científica segundo a qual o objetivo do procedimento não pode ser alcançado mediante a utilização de espécies diferentes das enumeradas no anexo A ao Regulamento (CE) n.º 338/97, do Conselho, de 9 de dezembro de 1996.
 
 3 - O disposto nos números anteriores não se aplica às espécies de primatas não humanos.
 
@@ -413,7 +417,7 @@ ii) Nas alíneas a) ou e) do artigo 5.º; e
 
 b) Exista uma justificação científica segundo a qual o objetivo do procedimento não pode ser alcançado mediante a utilização de espécies diferentes dos primatas não humanos.
 
-2 - Os espécimes de primatas não humanos enumerados no anexo A ao Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0338" title="Link para Regulamento da Comunidade Europeia">338/97</a>, do Conselho, de 9 de dezembro de 1996, não abrangidos pelo âmbito de aplicação do n.º 1 do artigo 7.º do referido Regulamento, não podem ser utilizados em procedimentos, com exceção daqueles que, cumulativamente, satisfaçam as seguintes condições:
+2 - Os espécimes de primatas não humanos enumerados no anexo A ao Regulamento (CE) n.º 338/97, do Conselho, de 9 de dezembro de 1996, não abrangidos pelo âmbito de aplicação do n.º 1 do artigo 7.º do referido Regulamento, não podem ser utilizados em procedimentos, com exceção daqueles que, cumulativamente, satisfaçam as seguintes condições:
 
 a) O procedimento tem um dos objetivos referidos:
 

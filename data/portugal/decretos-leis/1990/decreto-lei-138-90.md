@@ -102,18 +102,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/138/1990/p/cons/20211210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-137618153
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-137618153
-  retrieved_at: '2026-10-22T12:33:16Z'
+  retrieved_at: '2026-12-18T10:03:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 006f7423d8ce27de4b30b86d9b67a1c53ff9df4f887738720d036d50ad02207a
+  source_sha256: b308642cb46c63372217ddf4eee0b2f3d80ceb20274880dbbfc72e8513b1f950
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:16Z'
+  generated_at: '2026-12-18T10:03:27Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-138-90.versoes.json.
 reuse:
   status: permitted
@@ -159,6 +159,10 @@ relationships:
   source: https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552
   date: '2023-03-03'
 - type: cites
+  target: celex:31979L0581
+  label: null
+  source: null
+- type: cites
   target: celex:32004R2006
   label: null
   source: null
@@ -175,22 +179,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:16Z'
+  checked_at: '2026-12-18T10:03:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 138/90
 
-Decreto-Lei n.º 138/90
-
-de 26 de Abril
-
 O Decreto-Lei n.º 533/75, de 26 de Setembro, regulou a indicação dos preços de venda a retalho de géneros alimentares e não alimentares e de serviços, tão necessária à protecção dos consumidores e a uma sã e leal concorrência empresarial.
 
 A evolução que o mercado sofreu, desde essa data, com reflexo numa cada vez maior exigência de transparência informativa, bem como as obrigações que para o Estado Português decorrem da adesão às Comunidades Europeias, justificam, no entanto, que se proceda à reformulação desse ordenamento jurídico, escopo que o presente diploma procura atingir.
 
-O novo ordenamento pretende ir ao encontro das orientações que, nesta matéria, vêm sendo tomadas pelas Comunidades Europeias, designadamente na Directiva do Conselho n.º <a href="eurlex.asp?ano=1988&id=388L0315" title="Link para Directiva da Comunidade Europeia">88/315/CEE</a>, de 7 de Junho, que, entretanto, alterou o quadro jurídico estabelecido na Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0581" title="Link para Directiva da Comunidade Europeia">79/581/CEE</a>, de 19 de Junho, cujo prazo de concretização na ordem legislativa portuguesa, relativamente a esta matéria, foi dilatado.
+O novo ordenamento pretende ir ao encontro das orientações que, nesta matéria, vêm sendo tomadas pelas Comunidades Europeias, designadamente na Directiva do Conselho n.º 88/315/CEE, de 7 de Junho, que, entretanto, alterou o quadro jurídico estabelecido na Directiva n.º 79/581/CEE, de 19 de Junho, cujo prazo de concretização na ordem legislativa portuguesa, relativamente a esta matéria, foi dilatado.
 
 Sem embargo, mantém-se o tratamento específico que o citado Decreto-Lei n.º 533/75 reservava a alguns aspectos, como, por exemplo, os preços das prestações de serviços.
 

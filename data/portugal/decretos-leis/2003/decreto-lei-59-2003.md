@@ -98,18 +98,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/59/2003/p/cons/20120516/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-216185636
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-216185636
-  retrieved_at: '2026-10-22T12:58:24Z'
+  retrieved_at: '2026-12-18T10:11:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 63a0bb2496f40850850824ef45b61178bc6a76c40b4bfa86b5da211263090c8a
+  source_sha256: d374419743936cd0592838f0f2fc7bd4e745c1f068cf6a713dd21fea7e99ee06
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:58:24Z'
+  generated_at: '2026-12-18T10:11:45Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-59-2003.versoes.json.
 reuse:
   status: permitted
@@ -167,6 +167,14 @@ relationships:
   target: celex:31999L0022
   label: null
   source: http://data.europa.eu/eli/dir/1999/22/oj
+- type: transposes
+  target: celex:31992L0043
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0022
+  label: null
+  source: null
 article_structure:
   article_count: 60
   section_count: 17
@@ -176,20 +184,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:58:24Z'
+  checked_at: '2026-12-18T10:11:45Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 59/2003
 
-Decreto-Lei n.º 59/2003
+O Regulamento (CE) n.º 338/97, do Conselho, de 9 de Dezembro de 1996, relativo à protecção das espécies da fauna e da flora selvagens através do controlo do seu comércio, exige, para a autorização da sua importação na Comunidade, a prova da existência de instalações adequadas para a acomodação e tratamento de espécimes vivos de um grande número de espécies. O referido regulamento proíbe, ainda, a exibição ao público, para fins comerciais, de espécimes de espécies incluídas no seu anexo A, salvo se for concedida uma isenção específica para determinados fins.
 
-de 1 de Abril
-
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0338" title="Link para Regulamento da Comunidade Europeia">338/97</a>, do Conselho, de 9 de Dezembro de 1996, relativo à protecção das espécies da fauna e da flora selvagens através do controlo do seu comércio, exige, para a autorização da sua importação na Comunidade, a prova da existência de instalações adequadas para a acomodação e tratamento de espécimes vivos de um grande número de espécies. O referido regulamento proíbe, ainda, a exibição ao público, para fins comerciais, de espécimes de espécies incluídas no seu anexo A, salvo se for concedida uma isenção específica para determinados fins.
-
-A Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de Abril, relativa à conservação das aves selvagens, transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 75/91, de 14 de Fevereiro, e a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio, relativa à preservação dos habitats naturais e da fauna e da flora selvagens, transposta pelo Decreto-Lei n.º 140/99, de 24 de Abril, proíbem a captura e manutenção, bem como o comércio, de grande número de espécies, prevendo simultaneamente isenções por motivos específicos.
+A Directiva n.º 79/409/CEE, do Conselho, de 2 de Abril, relativa à conservação das aves selvagens, transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 75/91, de 14 de Fevereiro, e a Directiva n.º 92/43/CEE, do Conselho, de 21 de Maio, relativa à preservação dos habitats naturais e da fauna e da flora selvagens, transposta pelo Decreto-Lei n.º 140/99, de 24 de Abril, proíbem a captura e manutenção, bem como o comércio, de grande número de espécies, prevendo simultaneamente isenções por motivos específicos.
 
 A Convenção sobre a Diversidade Biológica, no seu artigo 9.º, estabelece a obrigação comunitária de adoptar medidas de preservação fora do ambiente natural, pelo que os parques zoológicos devem criar normas mínimas para desenvolver acções nesse sentido.
 
@@ -197,7 +201,7 @@ A Associação Europeia de Zoos e Aquários (EAZA) formulou directrizes para a i
 
 Por todas estas razões, torna-se necessário regulamentar o licenciamento e inspecção dos parques zoológicos, a manutenção de animais nestes parques zoológicos, a formação do pessoal e a educação dos visitantes, visando a aplicação adequada da actual legislação comunitária relativa à conservação da fauna selvagem, bem como assegurando a necessidade de garantir que os parques zoológicos cumpram o seu papel em matéria de conservação das espécies, de educação do público e ou de investigação científica.
 
-Esta regulamentação deve ainda incluir as normas necessárias à transposição para a ordem jurídica nacional da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0022" title="Link para Directiva da Comunidade Europeia">1999/22/CE</a>, do Conselho, de 29 de Março, relativa à detenção de animais da fauna selvagem em jardins zoológicos.
+Esta regulamentação deve ainda incluir as normas necessárias à transposição para a ordem jurídica nacional da Directiva n.º 1999/22/CE, do Conselho, de 29 de Março, relativa à detenção de animais da fauna selvagem em jardins zoológicos.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional dos Municípios Portugueses.
 
@@ -213,7 +217,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0022" title="Link para Directiva da Comunidade Europeia">1999/22/CE</a>, do Conselho, de 29 de Março, relativa à detenção de fauna selvagem em parques zoológicos, aprovando em anexo as regras técnicas da sua aplicação.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 1999/22/CE, do Conselho, de 29 de Março, relativa à detenção de fauna selvagem em parques zoológicos, aprovando em anexo as regras técnicas da sua aplicação.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

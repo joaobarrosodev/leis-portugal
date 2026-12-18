@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/resolconsmin/73-a/2014/p/cons/20230609/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2014-117434904
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2014-117434904
-  retrieved_at: '2026-10-22T12:22:59Z'
+  retrieved_at: '2026-12-18T10:34:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b0f48fa21c0761be28d6b8577b75f8b6a3827481ec584c4fdf9e83ba3ffad93d
+  source_sha256: 150affe1c53c80f30bb588a4bfb24cf924bd5cea74d0312a8e1c35bc8938bf7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:22:59Z'
+  generated_at: '2026-12-18T10:34:40Z'
   notes: 3 versão(ões); histórico completo em resolucao-conselho-ministros-73-a-2014.versoes.json.
 reuse:
   status: permitted
@@ -158,14 +158,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:22:59Z'
+  checked_at: '2026-12-18T10:34:40Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 73-A/2014
-
-Resolução do Conselho de Ministros n.º 73-A/2014
 
 Na sequência da Resolução do Conselho de Ministros n.º 33/2013, de 20 de maio, o Acordo de Parceria Portugal 2020, estabelecido a 25 de julho de 2014, entre o Estado Português e a Comissão Europeia, identifica a inovação e empreendedorismo social como uma área de aposta fundamental para os fundos europeus estruturais e de investimento (FEEI), em particular para o Fundo Social Europeu.
 
@@ -309,7 +307,11 @@ c) Aprovar o seu regulamento interno.
 
 24 - Determinar que a presente resolução produz efeitos a partir da data da sua publicação.
 
-> Nota: [Resolução do Conselho de Ministros n.º 54/2023 - Diário da República n.º 111/2023, Série I de 2023-06-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/54-2023-214175753) extingue a Estrutura de Missão Portugal Inovação Social criada pela presente resolução, sendo as respetivas atribuições e competências assumidas pela Estrutura de Missão Portugal Inovação Social 2030, criada pela Resolução do Conselho de Ministros n.º 54/2023 </`�, de 9 de junho.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 177/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/177-2018-117428719), em vigor a partir de 2018-12-19
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 157/2017 - Diário da República n.º 202/2017, Série I de 2017-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2017-108323924), em vigor a partir de 2017-10-16
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 74/2016 - Diário da República n.º 227/2016, Série I de 2016-11-25](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/74-2016-75796639), em vigor a partir de 2016-11-03
 
 Presidência do Conselho de Ministros, 11 de dezembro de 2014. - O Primeiro-Ministro, Pedro Passos Coelho.
 

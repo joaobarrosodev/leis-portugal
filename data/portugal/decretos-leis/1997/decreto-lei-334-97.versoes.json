@@ -20,8 +20,8 @@
    ]
   },
   {
-   "date": "2032-07-04",
-   "future": true,
+   "date": "2023-07-04",
+   "future": false,
    "acts": [
     {
      "id": "pt:dre:214524782:por",
@@ -41,7 +41,8 @@
     "46569575",
     "46569675",
     "46569775"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -51,7 +52,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "O presente decreto-lei visa transpor para a ordem jurídica portuguesa a Directiva comunitária n.º <a href=\"eurlex.asp?ano=1993&id=393L0098\" title=\"Link para Directiva da Comunidade Europeia\">93/98/CEE</a>, do Conselho, de 29 de Outubro, que implica alterações ao Código do Direito de Autor e dos Direitos Conexos, em matéria respeitante à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos.\n\nAssim:\n\nNo uso da autorização legislativa concedida pela alínea c) do artigo 2.º da Lei n.º 99/97, de 3 de Setembro, e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "O presente decreto-lei visa transpor para a ordem jurídica portuguesa a Directiva comunitária n.º 93/98/CEE, do Conselho, de 29 de Outubro, que implica alterações ao Código do Direito de Autor e dos Direitos Conexos, em matéria respeitante à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos.\n\nAssim:\n\nNo uso da autorização legislativa concedida pela alínea c) do artigo 2.º da Lei n.º 99/97, de 3 de Setembro, e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "46569275": {
    "fragment_id": "35497975",
@@ -59,7 +60,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\nO presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º <a href=\"eurlex.asp?ano=1993&id=393L0098\" title=\"Link para Directiva da Comunidade Europeia\">93/98/CEE</a>, do Conselho, de 29 de Outubro, relativa à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos."
+   "markdown": "###### Artigo 1.º — Objecto\n\nO presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º 93/98/CEE, do Conselho, de 29 de Outubro, relativa à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos."
   },
   "46569375": {
    "fragment_id": "35498075",
@@ -97,11 +98,11 @@
    "fragment_id": "35498175",
    "type": 11,
    "heading": "Artigo 3.º — Contagem do prazo de caducidade",
-   "in_force_from": "2032-07-04",
+   "in_force_from": "2023-07-04",
    "changed_by": [
-    "Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2032-07-04"
+    "Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04."
    ],
-   "markdown": "###### Artigo 3.º — Contagem do prazo de caducidade\n\nA caducidade só opera após o dia 1 de Janeiro do ano seguinte àquele em que o prazo se completar.\n\n> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2032-07-04"
+   "markdown": "###### Artigo 3.º — Contagem do prazo de caducidade\n\nA caducidade só opera após o dia 1 de Janeiro do ano seguinte àquele em que o prazo se completar.\n\n> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04."
   },
   "46569775": {
    "fragment_id": "35498475",

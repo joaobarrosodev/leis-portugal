@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/193/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-158213893
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-158213893
-  retrieved_at: '2026-10-22T12:39:51Z'
+  retrieved_at: '2026-12-18T10:17:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 30c72126c1e362ea74e4369891139c4271fbedaa811f64a013fd9fffa1d6312f
+  source_sha256: 71096a32e0805185153bd6d5c6056470c690d30c0ca6da9fff00f5080e43f07b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:51Z'
+  generated_at: '2026-12-18T10:17:05Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-193-2007.versoes.json.
 reuse:
   status: permitted
@@ -187,6 +187,10 @@ relationships:
   target: celex:32006L0077
   label: null
   source: http://data.europa.eu/eli/dir/2006/77/oj
+- type: transposes
+  target: celex:32002L0032
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 2
@@ -196,16 +200,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:51Z'
+  checked_at: '2026-12-18T10:17:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 193/2007
-
-Decreto-Lei n.º 193/2007
-
-de 14 de Maio
 
 A produção e a alimentação animal ocupam um lugar de destaque na agricultura da Comunidade Europeia, tendo implicações directas na saúde animal bem como na saúde humana e promovendo a deslocação de elevados montantes económicos.
 
@@ -231,13 +231,13 @@ Sempre que esse limiar seja ultrapassado, devem ser efectuados inquéritos para 
 
 No caso dos alimentos complementares, a presença de determinadas substâncias indesejáveis deve ser limitada através da fixação de limites máximos adequados.
 
-As matérias supra-referidas encontram-se reguladas no Decreto-Lei n.º 235/2003, de 30 de Setembro, que transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0032" title="Link para Directiva da Comunidade Europeia">2002/32/CE</a>, do Parlamento Europeu e do Conselho, de 7 de Maio, relativa às substâncias indesejáveis nos alimentos para animais.
+As matérias supra-referidas encontram-se reguladas no Decreto-Lei n.º 235/2003, de 30 de Setembro, que transpôs para a ordem jurídica interna a Directiva n.º 2002/32/CE, do Parlamento Europeu e do Conselho, de 7 de Maio, relativa às substâncias indesejáveis nos alimentos para animais.
 
-Posteriormente, aquele diploma foi alterado pelo Decreto-Lei n.º 100/2004, de 4 de Maio, que transpôs as Directivas n.os <a href="eurlex.asp?ano=2003&id=303L0057" title="Link para Directiva da Comunidade Europeia">2003/57/CE</a> e <a href="eurlex.asp?ano=2003&id=303L0100" title="Link para Directiva da Comunidade Europeia">2003/100/CE</a>, ambas da Comissão, de 17 de Junho e de 31 de Outubro, respectivamente, as quais introduziram alterações à Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0032" title="Link para Directiva da Comunidade Europeia">2002/32/CE</a>.
+Posteriormente, aquele diploma foi alterado pelo Decreto-Lei n.º 100/2004, de 4 de Maio, que transpôs as Directivas n.os 2003/57/CE e 2003/100/CE, ambas da Comissão, de 17 de Junho e de 31 de Outubro, respectivamente, as quais introduziram alterações à Directiva n.º 2002/32/CE.
 
-Mais recentemente, a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0032" title="Link para Directiva da Comunidade Europeia">2002/32/CE</a> foi alterada pelas Directivas n.os <a href="eurlex.asp?ano=2005&id=305L0008" title="Link para Directiva da Comunidade Europeia">2005/8/CE</a>, da Comissão, de 27 de Janeiro, <a href="eurlex.asp?ano=2005&id=305L0086" title="Link para Directiva da Comunidade Europeia">2005/86/CE</a>, da Comissão, de 5 de Dezembro, <a href="eurlex.asp?ano=2005&id=305L0087" title="Link para Directiva da Comunidade Europeia">2005/87/CE</a>, da Comissão, de 5 de Dezembro, <a href="eurlex.asp?ano=2006&id=306L0013" title="Link para Directiva da Comunidade Europeia">2006/13/CE</a>, da Comissão, de 3 de Fevereiro, e <a href="eurlex.asp?ano=2006&id=306L0077" title="Link para Directiva da Comunidade Europeia">2006/77/CE</a>, da Comissão, de 29 de Setembro, as quais importa agora transpor para a ordem jurídica nacional.
+Mais recentemente, a Directiva n.º 2002/32/CE foi alterada pelas Directivas n.os 2005/8/CE, da Comissão, de 27 de Janeiro, 2005/86/CE, da Comissão, de 5 de Dezembro, 2005/87/CE, da Comissão, de 5 de Dezembro, 2006/13/CE, da Comissão, de 3 de Fevereiro, e 2006/77/CE, da Comissão, de 29 de Setembro, as quais importa agora transpor para a ordem jurídica nacional.
 
-O presente decreto-lei procede, assim, à transposição das Directivas n.os <a href="eurlex.asp?ano=2005&id=305L0008" title="Link para Directiva da Comunidade Europeia">2005/8/CE</a>, <a href="eurlex.asp?ano=2005&id=305L0086" title="Link para Directiva da Comunidade Europeia">2005/86/CE</a>, <a href="eurlex.asp?ano=2005&id=305L0087" title="Link para Directiva da Comunidade Europeia">2005/87/CE</a>, <a href="eurlex.asp?ano=2006&id=306L0013" title="Link para Directiva da Comunidade Europeia">2006/13/CE</a> e <a href="eurlex.asp?ano=2006&id=306L0077" title="Link para Directiva da Comunidade Europeia">2006/77/CE</a> e àrevogação do Decreto-Lei n.º 235/2003, de 30 de Setembro, bem como do Decreto-Lei n.º 100/2004, de 4 de Maio, que o alterou.
+O presente decreto-lei procede, assim, à transposição das Directivas n.os 2005/8/CE, 2005/86/CE, 2005/87/CE, 2006/13/CE e 2006/77/CE e àrevogação do Decreto-Lei n.º 235/2003, de 30 de Setembro, bem como do Decreto-Lei n.º 100/2004, de 4 de Maio, que o alterou.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -247,7 +247,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna as Directivas n.os <a href="eurlex.asp?ano=2005&id=305L0008" title="Link para Directiva da Comunidade Europeia">2005/8/CE</a>, da Comissão, de 27 de Janeiro, <a href="eurlex.asp?ano=2005&id=305L0086" title="Link para Directiva da Comunidade Europeia">2005/86/CE</a>, da Comissão, de 5 de Dezembro, <a href="eurlex.asp?ano=2005&id=305L0087" title="Link para Directiva da Comunidade Europeia">2005/87/CE</a>, da Comissão, de 5 de Dezembro, <a href="eurlex.asp?ano=2006&id=306L0013" title="Link para Directiva da Comunidade Europeia">2006/13/CE</a>, da Comissão, de 3 de Fevereiro, e <a href="eurlex.asp?ano=2006&id=306L0077" title="Link para Directiva da Comunidade Europeia">2006/77/CE</a>, da Comissão, de 29 de Setembro, que alteram a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0032" title="Link para Directiva da Comunidade Europeia">2002/32/CE</a>, do Parlamento Europeu e do Conselho, de 7 de Maio, relativa às substâncias indesejáveis nos alimentos para animais.
+O presente decreto-lei transpõe para a ordem jurídica interna as Directivas n.os 2005/8/CE, da Comissão, de 27 de Janeiro, 2005/86/CE, da Comissão, de 5 de Dezembro, 2005/87/CE, da Comissão, de 5 de Dezembro, 2006/13/CE, da Comissão, de 3 de Fevereiro, e 2006/77/CE, da Comissão, de 29 de Setembro, que alteram a Directiva n.º 2002/32/CE, do Parlamento Europeu e do Conselho, de 7 de Maio, relativa às substâncias indesejáveis nos alimentos para animais.
 
 ###### Artigo 2.º — Definições
 
@@ -313,7 +313,7 @@ Os produtos destinados à alimentação animal com um teor de uma substância in
 
 1 - As disposições previstas no presente decreto-lei são igualmente aplicáveis aos produtos destinados à alimentação animal produzidos na Comunidade Europeia para serem exportados para países terceiros.
 
-2 - O disposto no número anterior não prejudica o direito de os Estados membros da Comunidade Europeia autorizarem a exportação nas condições definidas no artigo 12.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento e do Conselho, de 28 de Janeiro, aplicando-se com as necessárias adaptações o disposto no artigo 20.º do mesmo regulamento.
+2 - O disposto no número anterior não prejudica o direito de os Estados membros da Comunidade Europeia autorizarem a exportação nas condições definidas no artigo 12.º do Regulamento (CE) n.º 178/2002, do Parlamento e do Conselho, de 28 de Janeiro, aplicando-se com as necessárias adaptações o disposto no artigo 20.º do mesmo regulamento.
 
 ###### Artigo 7.º — Alimentos complementares
 
@@ -321,7 +321,7 @@ Os alimentos complementares, sempre que não sejam objecto de disposições lega
 
 ###### Artigo 8.º — Outras restrições à circulação
 
-Os produtos destinados à alimentação animal não são sujeitos a outras restrições de circulação em virtude da presença de substâncias indesejáveis além das previstas no presente decreto-lei e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+Os produtos destinados à alimentação animal não são sujeitos a outras restrições de circulação em virtude da presença de substâncias indesejáveis além das previstas no presente decreto-lei e no Regulamento (CE) n.º 882/2004/CE, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 ###### Artigo 9.º — Contra-ordenações
 

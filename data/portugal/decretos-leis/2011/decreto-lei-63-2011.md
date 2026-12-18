@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/63/2011/p/cons/20210420/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157236988
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157236988
-  retrieved_at: '2026-10-22T12:39:36Z'
+  retrieved_at: '2026-12-18T10:22:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: be24c9deb0b6661daa235121f89ed516557986f638f22a7745778570f913db7f
+  source_sha256: 709513f3754fb1497c90c703efac8f05a6d5f30f14ac1c71621404eb65753ea2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:36Z'
+  generated_at: '2026-12-18T10:22:19Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-63-2011.versoes.json.
 reuse:
   status: permitted
@@ -151,6 +151,14 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1995/12/oj
 - type: cites
+  target: celex:31995L0013
+  label: null
+  source: null
+- type: cites
+  target: celex:31996L0060
+  label: null
+  source: null
+- type: cites
   target: celex:31997L0017
   label: null
   source: http://data.europa.eu/eli/dir/1997/17/oj
@@ -183,9 +191,17 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/reg/2010/1060/oj
 - type: cites
+  target: celex:32010R1061
+  label: null
+  source: null
+- type: cites
   target: eli:http://data.europa.eu/eli/reg/2010/
   label: null
   source: http://data.europa.eu/eli/reg/2010/
+- type: transposes
+  target: celex:32010L0030
+  label: null
+  source: null
 article_structure:
   article_count: 25
   section_count: 0
@@ -195,28 +211,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:36Z'
+  checked_at: '2026-12-18T10:22:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 63/2011
 
-Decreto-Lei n.º 63/2011
-
 de 9 de Maio
 
-O presente decreto-lei estabelece as medidas de informação a prestar ao utilizador final de produtos com impacto no consumo energético, transpondo a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, relativa à indicação do consumo de energia e de outros recursos por parte dos produtos relacionados com a energia, por meio de etiquetagem e outras indicações uniformes relativas aos produtos.
+O presente decreto-lei estabelece as medidas de informação a prestar ao utilizador final de produtos com impacto no consumo energético, transpondo a Directiva n.º 2010/30/UE, do Parlamento Europeu e do Conselho, de 19 de Maio, relativa à indicação do consumo de energia e de outros recursos por parte dos produtos relacionados com a energia, por meio de etiquetagem e outras indicações uniformes relativas aos produtos.
 
 O regime consagrado vem estabelecer a obrigatoriedade de colocação de etiquetas e elaboração de fichas de informação sobre o consumo de energia e de outros recursos essenciais de produtos que tenham impacto no consumo de energia, inserindo-se nos objectivos de política energética definidos na Estratégia Nacional para a Energia com o horizonte de 2020 (ENE 2020).
 
 A obrigatoriedade de aposição de etiquetas e elaboração de fichas informativas sobre o consumo de energia e de recursos essenciais utilizados, bem como outras informações sobre o rendimento e as características do produto, visa permitir aos utilizadores finais escolher os produtos mais eficientes energeticamente.
 
-Os produtos concretamente abrangidos, tal como a definição do conteúdo e dos aspectos relativos às etiquetas e às fichas de cada tipo de produto, nomeadamente os métodos de medição, as especificações relativas à documentação técnica, o formato e o conteúdo da etiqueta e o conteúdo específico da etiqueta para fins de publicidade, incluindo a classe energética, é feito pela Comissão Europeia através de actos delegados, nos termos do disposto na Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio.
+Os produtos concretamente abrangidos, tal como a definição do conteúdo e dos aspectos relativos às etiquetas e às fichas de cada tipo de produto, nomeadamente os métodos de medição, as especificações relativas à documentação técnica, o formato e o conteúdo da etiqueta e o conteúdo específico da etiqueta para fins de publicidade, incluindo a classe energética, é feito pela Comissão Europeia através de actos delegados, nos termos do disposto na Directiva n.º 2010/30/UE, do Parlamento Europeu e do Conselho, de 19 de Maio.
 
 O presente decreto-lei vem ainda revogar a legislação aplicável à etiquetagem, permitindo a etiquetagem de todos os produtos relacionados com o consumo de energia nos termos a definir pelos actos delegados da Comissão Europeia.
 
-A transposição da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, a que se procede vem, assim, permitir incluir nos produtos sujeitos a etiquetagem os produtos dos sectores doméstico, comercial e industrial e alguns produtos que, embora não consumidores de energia, têm um considerável potencial de poupança de energia quando utilizados ou instalados, nos termos a definir por actos delegados da Comissão Europeia.
+A transposição da Directiva n.º 2010/30/UE, do Parlamento Europeu e do Conselho, de 19 de Maio, a que se procede vem, assim, permitir incluir nos produtos sujeitos a etiquetagem os produtos dos sectores doméstico, comercial e industrial e alguns produtos que, embora não consumidores de energia, têm um considerável potencial de poupança de energia quando utilizados ou instalados, nos termos a definir por actos delegados da Comissão Europeia.
 
 Além disso, as medidas definidas no presente diploma, ao promoverem a eficiência energética, dão um contributo significativo para os objectivos da política de combate às alterações climáticas.
 
@@ -228,9 +242,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21
+
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece as medidas de informação a prestar ao utilizador final através de etiquetagem e outras indicações uniformes sobre o consumo de energia e, quando necessário, de outros recursos essenciais necessários à utilização dos produtos relacionados com a energia, transpondo a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio.
+O presente decreto-lei estabelece as medidas de informação a prestar ao utilizador final através de etiquetagem e outras indicações uniformes sobre o consumo de energia e, quando necessário, de outros recursos essenciais necessários à utilização dos produtos relacionados com a energia, transpondo a Directiva n.º 2010/30/UE, do Parlamento Europeu e do Conselho, de 19 de Maio.
 
 > Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21
 
@@ -268,7 +284,7 @@ b) Em locação;
 
 c) Em locação com opção de compra ou em exposição.
 
-2 - A informação referida no número anterior é disponibilizada através de uma ficha e de uma etiqueta, nos termos dos actos delegados da Comissão Europeia, de acordo com a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, adiante designados por actos delegados.
+2 - A informação referida no número anterior é disponibilizada através de uma ficha e de uma etiqueta, nos termos dos actos delegados da Comissão Europeia, de acordo com a Directiva n.º 2010/30/UE, do Parlamento Europeu e do Conselho, de 19 de Maio, adiante designados por actos delegados.
 
 3 - Para efeitos do presente decreto-lei, uma ficha corresponde a um quadro normalizado de informação relativa ao produto.
 
@@ -496,7 +512,7 @@ O produto das coimas aplicadas pela prática das contraordenações económicas 
 
 ###### Artigo 22.º — Disposições gerais
 
-Todas as remissões feitas para o Decreto-Lei n.º 41/94, de 11 de Fevereiro, e para a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0075" title="Link para Directiva da Comunidade Europeia">92/75/CEE</a>, do Conselho, de 22 de Setembro, consideram-se feitas, respectivamente, para o presente decreto-lei e para a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e da Comissão, de 19 de Maio.
+Todas as remissões feitas para o Decreto-Lei n.º 41/94, de 11 de Fevereiro, e para a Directiva n.º 92/75/CEE, do Conselho, de 22 de Setembro, consideram-se feitas, respectivamente, para o presente decreto-lei e para a Directiva n.º 2010/30/UE, do Parlamento Europeu e da Comissão, de 19 de Maio.
 
 > Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21
 
@@ -526,21 +542,21 @@ i) Portaria n.º 1095/97, de 3 de Novembro.
 
 ###### Artigo 24.º — Aplicação no tempo
 
-1 - O disposto na alínea b) do artigo anterior produz efeitos a 20 de Dezembro de 2011, data da revogação da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0017" title="Link para Directiva da Comunidade Europeia">97/17/CEE</a>, da Comissão, de 16 de Abril, pelo Regulamento Delegado (UE) n.º <a href="eurlex.asp?ano=2009&id=309R1059" title="Link para Regulamento da Comunidade Europeia">1059/2009</a>, da Comissão, de 28 de Setembro de 2010.
+1 - O disposto na alínea b) do artigo anterior produz efeitos a 20 de Dezembro de 2011, data da revogação da Directiva n.º 97/17/CEE, da Comissão, de 16 de Abril, pelo Regulamento Delegado (UE) n.º 1059/2009, da Comissão, de 28 de Setembro de 2010.
 
-2 - O disposto na alínea c) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0011" title="Link para Directiva da Comunidade Europeia">98/11/CE</a>, da Comissão, de 17 de Janeiro, relativa à etiquetagem energética das lâmpadas eléctricas para uso doméstico.
+2 - O disposto na alínea c) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º 2010/30/UE, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º 98/11/CE, da Comissão, de 17 de Janeiro, relativa à etiquetagem energética das lâmpadas eléctricas para uso doméstico.
 
-3 - O disposto na alínea d) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0040" title="Link para Directiva da Comunidade Europeia">2002/40/CE</a>, da Comissão, de 8 de Maio, relativa à etiquetagem energética dos fornos eléctricos para uso doméstico.
+3 - O disposto na alínea d) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º 2010/30/UE, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º 2002/40/CE, da Comissão, de 8 de Maio, relativa à etiquetagem energética dos fornos eléctricos para uso doméstico.
 
-4 - O estabelecido na alínea e) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0031" title="Link para Directiva da Comunidade Europeia">2002/31/CE</a>, da Comissão, de 22 de Março, relativa à etiquetagem energética dos aparelhos domésticos de ar condicionado.
+4 - O estabelecido na alínea e) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º 2010/30/UE, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º 2002/31/CE, da Comissão, de 22 de Março, relativa à etiquetagem energética dos aparelhos domésticos de ar condicionado.
 
-5 - O estabelecido na alínea f) do artigo anterior produz efeitos a 30 de Novembro de 2011, data da revogação da Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0002" title="Link para Directiva da Comunidade Europeia">94/2/CE</a>, da Comissão, de 21 de Janeiro, pelo Regulamento Delegado (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1060" title="Link para Regulamento da Comunidade Europeia">1060/2010</a>, da Comissão, de 28 de Setembro.
+5 - O estabelecido na alínea f) do artigo anterior produz efeitos a 30 de Novembro de 2011, data da revogação da Directiva n.º 94/2/CE, da Comissão, de 21 de Janeiro, pelo Regulamento Delegado (UE) n.º 1060/2010, da Comissão, de 28 de Setembro.
 
-6 - O estabelecido na alínea g) do artigo anterior produz efeitos a 20 de Dezembro de 2011, data da revogação da Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0012" title="Link para Directiva da Comunidade Europeia">95/12/CE</a>, da Comissão, de 23 de Maio, pelo Regulamento Delegado (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1061" title="Link para Regulamento da Comunidade Europeia">1061/2010</a>, da Comissão, de 28 de Setembro.
+6 - O estabelecido na alínea g) do artigo anterior produz efeitos a 20 de Dezembro de 2011, data da revogação da Directiva n.º 95/12/CE, da Comissão, de 23 de Maio, pelo Regulamento Delegado (UE) n.º 1061/2010, da Comissão, de 28 de Setembro.
 
-7 - O estabelecido na alínea h) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0013" title="Link para Directiva da Comunidade Europeia">95/13/CE</a>, da Comissão, de 23 de Maio, relativa à indicação do consumo de energia eléctrica, por meio de etiquetagem, de secadores de roupa para uso doméstico.
+7 - O estabelecido na alínea h) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º 2010/30/UE, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º 95/13/CE, da Comissão, de 23 de Maio, relativa à indicação do consumo de energia eléctrica, por meio de etiquetagem, de secadores de roupa para uso doméstico.
 
-8 - O estabelecido na alínea i) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0030" title="Link para Directiva da Comunidade Europeia">2010/30/UE</a>, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0060" title="Link para Directiva da Comunidade Europeia">96/60/CE</a>, da Comissão, de 19 de Setembro, relativa à indicação do consumo de energia eléctrica, por meio de etiquetagem, das máquinas combinadas de lavar e secar roupa para uso doméstico.
+8 - O estabelecido na alínea i) do artigo anterior produz efeitos na data em que, por acto delegado da Comissão Europeia, ao abrigo da Directiva n.º 2010/30/UE, do Parlamento Europeu e da Comissão, de 19 de Maio, produza efeitos a revogação da Directiva n.º 96/60/CE, da Comissão, de 19 de Setembro, relativa à indicação do consumo de energia eléctrica, por meio de etiquetagem, das máquinas combinadas de lavar e secar roupa para uso doméstico.
 
 > Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21
 

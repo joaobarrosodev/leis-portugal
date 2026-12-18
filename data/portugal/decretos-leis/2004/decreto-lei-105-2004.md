@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/105/2004/p/cons/20250106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-58913059
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-58913059
-  retrieved_at: '2026-10-22T11:56:29Z'
+  retrieved_at: '2026-12-18T10:12:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 43e4f3a6b028ba9ca3d00b66349df15f72de527bb11caf06ae5158e35437ac79
+  source_sha256: 6df8dfc88f9436dce3b0bdc1b6f86e3e7caa92784660aef98ed64e637dde47c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:29Z'
+  generated_at: '2026-12-18T10:12:45Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-105-2004.versoes.json.
 reuse:
   status: permitted
@@ -150,18 +150,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:29Z'
+  checked_at: '2026-12-18T10:12:45Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 105/2004
 
-Decreto-Lei n.º 105/2004
-
-de 8 de Maio
-
-O presente decreto-lei transpõe para a ordem jurídica portuguesa a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0047" title="Link para Directiva da Comunidade Europeia">2002/47/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Junho, relativa aos acordos de garantia financeira. Este diploma surge na continuidade da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, relativa ao carácter definitivo da liquidação nos sistemas de pagamento e de liquidação de valores mobiliários e insere-se no âmbito de objectivos genéricos de limitação dos riscos sistémicos inerentes ao funcionamento dos referidos sistemas, assim como de criação de condições para o aumento da liquidez nos mercados financeiros.
+O presente decreto-lei transpõe para a ordem jurídica portuguesa a Directiva n.º 2002/47/CE, do Parlamento Europeu e do Conselho, de 6 de Junho, relativa aos acordos de garantia financeira. Este diploma surge na continuidade da Directiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, relativa ao carácter definitivo da liquidação nos sistemas de pagamento e de liquidação de valores mobiliários e insere-se no âmbito de objectivos genéricos de limitação dos riscos sistémicos inerentes ao funcionamento dos referidos sistemas, assim como de criação de condições para o aumento da liquidez nos mercados financeiros.
 
 Ao realizar a transposição, o presente diploma consagra, entre nós, o contrato de garantia financeira, que se define e caracteriza a partir dos elementos previstos nos artigos 3.º a 7.º do presente diploma (sujeitos do contrato, objecto das garantias, necessidade de desapossamento e requisitos probatórios), sendo desses elementos contratuais que se depreende a sua natureza financeira. Com efeito, o leque de entidades que pode assumir-se como prestador ou beneficiário da garantia financeira (grosso modo, instituições financeiras), a natureza do objecto susceptível de ser prestado em garantia financeira (instrumentos financeiros ou numerário), assim como as obrigações passíveis de serem garantidas por este tipo de contrato (obrigações cuja prestação consista numa liquidação em numerário ou na entrega de instrumentos financeiros), explicam o seu carácter financeiro, resultante das disposições consagradas no título I deste diploma.
 
@@ -183,7 +179,7 @@ São ainda de assinalar como objectivos deste regime a simplificação do proces
 
 Estas preocupações são legítimas, mesmo em situações que envolvam a possibilidade de insolvência de uma das partes no contrato, caso em que o diploma consagra um conjunto de disposições de carácter excepcional face ao regime comum estabelecido no Código da Insolvência e Recuperação de Empresas que, nos aspectos que poderiam constituir um entrave à execução da garantia, não são aplicáveis. Consagra-se assim a validade dos contratos de garantia celebrados e das prestações em garantia efectuadas no dia da abertura de processos de insolvência, no dia da adopção de medidas de saneamento e mesmo num período de tempo anterior a estas situações, não valendo neste âmbito a presunção de invalidade dos contratos celebrados nos chamados «períodos suspeitos».
 
-Ao transpor a Directiva comunitária n.º <a href="eurlex.asp?ano=2002&id=302L0047" title="Link para Directiva da Comunidade Europeia">2002/47/CE</a>, o presente diploma não pretende consagrar exaustivamente o regime jurídico dos contratos de garantia financeira, limitando-se, portanto, a introduzir as disposições que assumem especialidades ou representam excepções face ao regime comum que vigora, nomeadamente, para o penhor e para outros contratos de garantia. Do mesmo modo, o presente diploma não reproduz normas da directiva que traduzem meras faculdades das partes contratantes já decorrentes do direito vigente, como seja a possibilidade de tais contratos serem celebrados mediante subscrição ou aceitação de cláusulas contratuais gerais ou de serem acessórios de um outro contrato principal. Ainda neste sentido, o presente diploma transpõe apenas as definições da directiva que, pelo seu carácter inovador, se revelam indispensáveis à compreensão da globalidade do regime ora introduzido.
+Ao transpor a Directiva comunitária n.º 2002/47/CE, o presente diploma não pretende consagrar exaustivamente o regime jurídico dos contratos de garantia financeira, limitando-se, portanto, a introduzir as disposições que assumem especialidades ou representam excepções face ao regime comum que vigora, nomeadamente, para o penhor e para outros contratos de garantia. Do mesmo modo, o presente diploma não reproduz normas da directiva que traduzem meras faculdades das partes contratantes já decorrentes do direito vigente, como seja a possibilidade de tais contratos serem celebrados mediante subscrição ou aceitação de cláusulas contratuais gerais ou de serem acessórios de um outro contrato principal. Ainda neste sentido, o presente diploma transpõe apenas as definições da directiva que, pelo seu carácter inovador, se revelam indispensáveis à compreensão da globalidade do regime ora introduzido.
 
 Por fim, os contratos de garantia financeira abrangidos pelo presente diploma terão naturalmente vocação para dar resposta a relações contratuais plurilocalizadas, assim se justificando a existência, neste diploma, de uma norma de conflitos específica que elege como elemento de conexão o sítio da localização da conta de referência.
 

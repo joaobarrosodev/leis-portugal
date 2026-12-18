@@ -78,7 +78,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/2/2005/p/cons/20060329/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34504775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34504775
-  retrieved_at: '2026-10-22T11:46:43Z'
+  retrieved_at: '2026-12-18T10:13:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -89,7 +89,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:46:43Z'
+  generated_at: '2026-12-18T10:13:44Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-2-2005.versoes.json.
 reuse:
   status: permitted
@@ -145,20 +145,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:46:43Z'
+  checked_at: '2026-12-18T10:13:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 2/2005
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, em vigor desde 8 de Outubro de 2004, cria um novo tipo de pessoa colectiva, de natureza societária, designada pelos nomes «societas europaea» ou sociedade anónima europeia.
+O Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, em vigor desde 8 de Outubro de 2004, cria um novo tipo de pessoa colectiva, de natureza societária, designada pelos nomes «societas europaea» ou sociedade anónima europeia.
 
 A sociedade anónima europeia tem como características essenciais a sua natureza de sociedade, a divisão do seu capital em acções, a limitação da responsabilidade de cada accionista à realização do capital por ele subscrito, o dever de adopção de uma firma que integre, ao início ou no final, a sigla «S. E.», a obrigação de os seus fundadores estarem, imediata ou mediatamente, ligados a mais de um Estado membro da União Europeia, a localização da sua sede estatutária num dos Estados membros, bem como a sua sujeição a registo no Estado membro da localização da sede estatutária.
 
-Outra das características essenciais da sociedade anónima europeia diz respeito ao envolvimento dos trabalhadores nas actividades da sociedade, a definir em legislação especial segundo os termos da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0086" title="Link para Directiva da Comunidade Europeia">2001/86/CE</a>, do Conselho, de 8 de Outubro.
+Outra das características essenciais da sociedade anónima europeia diz respeito ao envolvimento dos trabalhadores nas actividades da sociedade, a definir em legislação especial segundo os termos da Directiva n.º 2001/86/CE, do Conselho, de 8 de Outubro.
 
-Ainda que se trate de uma norma comunitária directamente aplicável na ordem interna dos Estados membros da União Europeia, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a> não é nem pretende ser auto-suficiente. Pelo contrário, prevê expressamente que as sociedades anónimas europeias sejam reguladas não apenas pelas suas disposições mas também pelos direitos dos Estados membros e pelos respectivos estatutos.
+Ainda que se trate de uma norma comunitária directamente aplicável na ordem interna dos Estados membros da União Europeia, o Regulamento (CE) n.º 2157/2001 não é nem pretende ser auto-suficiente. Pelo contrário, prevê expressamente que as sociedades anónimas europeias sejam reguladas não apenas pelas suas disposições mas também pelos direitos dos Estados membros e pelos respectivos estatutos.
 
 No que respeita aos direitos dos Estados membros, o regulamento prevê a aplicação às sociedades anónimas europeias quer de normas adoptadas especificamente para este tipo societário quer das normas aplicáveis às sociedades anónimas em geral.
 
@@ -176,9 +176,9 @@ Para além destas matérias existem múltiplos outros casos em que o regulamento
 
 Assim, o presente diploma começa por esclarecer que são subsidiariamente aplicáveis às sociedades anónimas europeias com sede em Portugal as normas nacionais que regulam as sociedades anónimas comuns, nomeadamente no que respeita à estrutura, à orgânica, ao funcionamento e à extinção da sociedade, à designação, competência, responsabilidade e cessação de funções dos titulares dos órgãos sociais, e às alterações do contrato de sociedade.
 
-Em determinados casos procede-se, porém, à adaptação do regime relativo às sociedades anónimas a algumas das especificidades previstas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>.
+Em determinados casos procede-se, porém, à adaptação do regime relativo às sociedades anónimas a algumas das especificidades previstas pelo Regulamento (CE) n.º 2157/2001.
 
-Uma dessas especificidades respeita à publicidade dos projectos de constituição da sociedade anónima europeia nas suas diversas modalidades. Contrariamente ao que sucede no direito português aplicável às sociedades anónimas comuns, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a> exige o registo e a publicação não apenas do projecto de fusão mas também dos projectos de constituição de uma sociedade anónima europeia gestora de participações sociais e ainda de transformação de que resulte uma sociedade anónima europeia. O mesmo sucede com o projecto de transferência de sede para outro Estado membro, cuja obrigatoriedade de publicitação não constava da legislação portuguesa aplicável às sociedades anónimas.
+Uma dessas especificidades respeita à publicidade dos projectos de constituição da sociedade anónima europeia nas suas diversas modalidades. Contrariamente ao que sucede no direito português aplicável às sociedades anónimas comuns, o Regulamento (CE) n.º 2157/2001 exige o registo e a publicação não apenas do projecto de fusão mas também dos projectos de constituição de uma sociedade anónima europeia gestora de participações sociais e ainda de transformação de que resulte uma sociedade anónima europeia. O mesmo sucede com o projecto de transferência de sede para outro Estado membro, cuja obrigatoriedade de publicitação não constava da legislação portuguesa aplicável às sociedades anónimas.
 
 Para além da consagração das regras de publicitação dos projectos de constituição e de transferência da sede da sociedade anónima europeia para outro Estado membro verifica-se ainda a necessidade de alteração de diversos preceitos da legislação do registo comercial, no sentido de prever a publicitação de outros factos específicos respeitantes àquela sociedade e de adequar as regras e procedimentos gerais de registo e publicação às regras previstas a esse respeito no referido instrumento comunitário.
 
@@ -193,6 +193,10 @@ Foram ouvidos o Banco de Portugal, a Comissão do Mercado de Valores Mobiliário
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+> Alterado pelo/a [Declaração de Rectificação n.º 6/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-2005-605327), em vigor a partir de 2005-01-05
 
 ###### Artigo 1.º — Aprovação do regime aplicável às sociedades anónimas europeias
 
@@ -710,13 +714,13 @@ Ao Código do Notariado, aprovado e alterado nos termos do artigo anterior, são
 
 Certificados relativos a sociedades anónimas europeias
 
-Os certificados a que se referem o n.º 8 do artigo 8.º e o n.º 2 do artigo 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, devem, em especial, fazer referência à verificação do cumprimento de cada um dos actos e formalidades prévios, respectivamente, à transferência da sede de sociedade anónima europeia para outro Estado membro da União Europeia ou à constituição de sociedade anónima europeia por fusão, exigidos por aquele regulamento, pela legislação nacional adoptada em sua execução ou ainda pela legislação nacional aplicável às sociedades anónimas de direito interno, identificando os documentos que comprovem tal verificação.
+Os certificados a que se referem o n.º 8 do artigo 8.º e o n.º 2 do artigo 25.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, devem, em especial, fazer referência à verificação do cumprimento de cada um dos actos e formalidades prévios, respectivamente, à transferência da sede de sociedade anónima europeia para outro Estado membro da União Europeia ou à constituição de sociedade anónima europeia por fusão, exigidos por aquele regulamento, pela legislação nacional adoptada em sua execução ou ainda pela legislação nacional aplicável às sociedades anónimas de direito interno, identificando os documentos que comprovem tal verificação.
 
 Artigo 162.º-B
 
 Regras especiais relativas ao certificado para transferência de sede de sociedade anónima europeia
 
-1 - Nos casos em que, para efeitos de emissão do certificado previsto no n.º 8 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, a sociedade solicite ao notário a notificação do sócio exonerando para a celebração de escritura pública de aquisição da sua participação social, aplicam-se ao procedimento de notificação as disposições constantes dos números seguintes.
+1 - Nos casos em que, para efeitos de emissão do certificado previsto no n.º 8 do artigo 8.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, a sociedade solicite ao notário a notificação do sócio exonerando para a celebração de escritura pública de aquisição da sua participação social, aplicam-se ao procedimento de notificação as disposições constantes dos números seguintes.
 
 2 - A solicitação referida no número anterior pode ser formulada através de requerimento escrito ou verbal da sociedade, sendo neste último caso reduzido a auto, do qual deve, em especial, constar:
 
@@ -758,13 +762,13 @@ O Primeiro-Ministro, Pedro Miguel de Santana Lopes.
 
 1 - O presente Regime Jurídico é aplicável às sociedades anónimas europeias com sede em Portugal e à constituição de sociedades anónimas europeias em que estejam envolvidas sociedades reguladas pelo direito interno português, sem prejuízo do disposto no número seguinte.
 
-2 - As sociedades anónimas europeias com sede em Portugal regem-se pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, pelas estipulações dos respectivos estatutos em tudo o que por aquele for expressamente autorizado, pelo presente diploma e, subsidiariamente, pela legislação nacional que regula as sociedades anónimas, a qual, designadamente, é aplicável no que respeita à estrutura, à orgânica, ao funcionamento e à extinção da sociedade, à designação, competência, responsabilidade e cessação de funções dos titulares dos órgãos sociais, e às alterações do contrato de sociedade.
+2 - As sociedades anónimas europeias com sede em Portugal regem-se pelo Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, pelas estipulações dos respectivos estatutos em tudo o que por aquele for expressamente autorizado, pelo presente diploma e, subsidiariamente, pela legislação nacional que regula as sociedades anónimas, a qual, designadamente, é aplicável no que respeita à estrutura, à orgânica, ao funcionamento e à extinção da sociedade, à designação, competência, responsabilidade e cessação de funções dos titulares dos órgãos sociais, e às alterações do contrato de sociedade.
 
 ###### Artigo 2.º — Autoridades competentes
 
 1 - As autoridades competentes para a prática dos actos referidos no n.º 8 do artigo 8.º, no n.º 2 do artigo 25.º e no artigo 26.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, são as conservatórias do registo comercial ou os notários.
 
-2 - As autoridades a que se referem o n.º 2 do artigo 54.º e o n.º 3 do artigo 55.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, são os tribunais competentes para preparar e julgar as acções relativas ao exercício de direitos sociais.
+2 - As autoridades a que se referem o n.º 2 do artigo 54.º e o n.º 3 do artigo 55.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, são os tribunais competentes para preparar e julgar as acções relativas ao exercício de direitos sociais.
 
 3 - A autoridade competente para a informação prevista no n.º 4 do artigo 64.º do regulamento previsto no número anterior é o Ministério da Justiça.
 
@@ -774,7 +778,7 @@ O Primeiro-Ministro, Pedro Miguel de Santana Lopes.
 
 ###### Artigo 3.º — Designação de peritos
 
-Em todos os casos em que o Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, prevê a designação de peritos independentes por uma determinada autoridade, deve entender-se que essa designação fica a cargo da Ordem dos Revisores Oficiais de Contas, que procede à nomeação:
+Em todos os casos em que o Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, prevê a designação de peritos independentes por uma determinada autoridade, deve entender-se que essa designação fica a cargo da Ordem dos Revisores Oficiais de Contas, que procede à nomeação:
 
 a) A pedido de qualquer das sociedades interessadas ou a pedido conjunto das sociedades interessadas, nos casos de constituição de sociedades anónimas europeias;
 
@@ -786,9 +790,9 @@ b) A pedido da sociedade anónima europeia com sede em Portugal no âmbito do pr
 
 2 - Estão igualmente sujeitos a registo e publicação:
 
-a) Os projectos de constituição de sociedades anónimas europeias, em qualquer das modalidades admissíveis, que devem ser sempre elaborados em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro;
+a) Os projectos de constituição de sociedades anónimas europeias, em qualquer das modalidades admissíveis, que devem ser sempre elaborados em conformidade com o Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro;
 
-b) A verificação das condições para a constituição de uma sociedade anónima europeia nos termos do n.º 3 do artigo 33.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro;
+b) A verificação das condições para a constituição de uma sociedade anónima europeia nos termos do n.º 3 do artigo 33.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro;
 
 c) O projecto de transferência de sede de sociedade anónima europeia registada em Portugal para outro Estado membro.
 
@@ -882,7 +886,7 @@ Quando a sociedade anónima europeia gestora de participações sociais tenha ad
 
 2 - Salvo o disposto nos números seguintes, é aplicável à exoneração de sócio por motivo de transferência de sede para outro Estado membro, com as necessárias adaptações, o estatuído no artigo 7.º
 
-3 - Tendo sido exercido o direito à exoneração, e previamente à emissão do certificado a que se refere o n.º 8 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, a sociedade deve provar que a participação social do exonerando foi adquirida ou que, se for o caso, tal não ocorreu por motivo que lhe não possa ser imputável.
+3 - Tendo sido exercido o direito à exoneração, e previamente à emissão do certificado a que se refere o n.º 8 do artigo 8.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, a sociedade deve provar que a participação social do exonerando foi adquirida ou que, se for o caso, tal não ocorreu por motivo que lhe não possa ser imputável.
 
 4 - Nos casos em que a participação social do exonerando não tenha sido adquirida por motivo não imputável à sociedade e não existindo confirmação expressa do facto pelo exonerando, a sociedade pode solicitar à conservatória do registo comercial ou ao notário que notifique o exonerando com vista à celebração de contrato de aquisição da sua participação social nos termos previstos, respectivamente, na lei registral e na lei notarial.
 
@@ -916,21 +920,21 @@ Quando a sociedade anónima europeia gestora de participações sociais tenha ad
 
 ###### Artigo 16.º — Regularização da situação relativa à sede da sociedade anónima europeia
 
-1 - Nos casos em que se verifique uma violação do disposto no artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, por uma sociedade anónima europeia com sede em Portugal, a administração da sociedade deve, por iniciativa própria ou a pedido de qualquer accionista, promover as medidas necessárias para proceder à regularização da situação por uma das seguintes vias:
+1 - Nos casos em que se verifique uma violação do disposto no artigo 7.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, por uma sociedade anónima europeia com sede em Portugal, a administração da sociedade deve, por iniciativa própria ou a pedido de qualquer accionista, promover as medidas necessárias para proceder à regularização da situação por uma das seguintes vias:
 
 a) O restabelecimento da sede efectiva da sociedade em Portugal; ou
 
-b) A transferência da sede pelo processo previsto no artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro.
+b) A transferência da sede pelo processo previsto no artigo 8.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro.
 
 2 - Sem prejuízo do disposto nos n.os 4 e 5, decorrido um ano sem que a situação esteja regularizada, a sociedade considera-se imediatamente dissolvida, assumindo os administradores as funções e competências próprias dos liquidatários, sem necessidade de qualquer acto ou formalidade prévios.
 
 3 - No caso previsto no número anterior, é aplicável o disposto no n.º 2 do artigo 141.º do Código das Sociedades Comerciais.
 
-4 - Enquanto a situação não estiver regularizada, qualquer sócio, credor social ou o Ministério Público podem requerer a dissolução judicial da sociedade, com fundamento na violação do artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro.
+4 - Enquanto a situação não estiver regularizada, qualquer sócio, credor social ou o Ministério Público podem requerer a dissolução judicial da sociedade, com fundamento na violação do artigo 7.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro.
 
 5 - A propositura da acção prevista no número anterior tem efeito suspensivo sobre os procedimentos previstos nos n.os 1 a 3.
 
-6 - Os administradores da sociedade anónima europeia são responsáveis nos termos gerais pela violação do artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro.
+6 - Os administradores da sociedade anónima europeia são responsáveis nos termos gerais pela violação do artigo 7.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro.
 
 ### Capítulo IV — Órgãos sociais
 
@@ -944,15 +948,15 @@ b) A transferência da sede pelo processo previsto no artigo 8.º do Regulamento
 
 ###### Artigo 18.º — Composição da direcção
 
-A direcção, a que se refere o artigo 39.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, é composta por um número ímpar de directores, sem limite máximo.
+A direcção, a que se refere o artigo 39.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, é composta por um número ímpar de directores, sem limite máximo.
 
 ###### Artigo 19.º — Composição do conselho geral
 
-O conselho geral, a que se refere o artigo 40.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, é composto por um número ímpar de membros, a fixar no contrato de sociedade, sem limite máximo mas sempre superior ao número de membros do órgão de direcção.
+O conselho geral, a que se refere o artigo 40.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, é composto por um número ímpar de membros, a fixar no contrato de sociedade, sem limite máximo mas sempre superior ao número de membros do órgão de direcção.
 
 ###### Artigo 20.º — Composição do conselho de administração
 
-O conselho de administração, a que se refere o artigo 43.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, é composto por um número ímpar de membros, sem limite máximo.
+O conselho de administração, a que se refere o artigo 43.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, é composto por um número ímpar de membros, sem limite máximo.
 
 ###### Artigo 21.º — Mesa da assembleia geral
 

@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/44/2005/p/cons/20201209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-150903352
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-150903352
-  retrieved_at: '2026-10-22T12:36:09Z'
+  retrieved_at: '2026-12-18T10:13:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 90ec8cbc0f92bef0b777e2584f9f662dbf631f2eb8ba961df839ea1513eee0d0
+  source_sha256: b011f2317a6960aa9b937245fe0d155090cc7168a24c93a51e398108ce9cd95d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:09Z'
+  generated_at: '2026-12-18T10:13:12Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-44-2005.versoes.json.
 reuse:
   status: permitted
@@ -161,6 +161,10 @@ relationships:
   target: pt:dre:566650:por
   label: null
   source: http://data.dre.pt/eli/lei/53/2004/11/04/p/dre
+- type: transposes
+  target: celex:32003L0020
+  label: null
+  source: null
 article_structure:
   article_count: 189
   section_count: 65
@@ -170,16 +174,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:09Z'
+  checked_at: '2026-12-18T10:13:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 44/2005
-
-Decreto-Lei n.º 44/2005
-
-de 23 de Fevereiro
 
 A segurança rodoviária é hoje uma preocupação não só em Portugal, como em toda a Europa e no mundo. Um relatório recentemente publicado pela Organização Mundial de Saúde anunciava que em todo o mundo, por ano, cerca de um milhão e duzentas mil pessoas morrem em resultado de acidentes de viação, deixando sequelas em muitos outros milhões.
 
@@ -217,7 +217,7 @@ Assim, ao nível da velocidade, apesar de não se justificar uma revisão dos li
 
 Neste contexto, penalizam-se também outros comportamentos de risco praticados de forma mais frequente, como seja a condução sob o efeito de elevadas taxas de álcool, onde se procedeu a um aumento significativo do valor das coimas.
 
-Ao nível de uma mais e melhor utilização dos equipamentos de segurança, destaque para as novas condições de utilização de sistemas de retenção para crianças até aos 12 anos e com altura inferior a 1,5 m, na medida em que a sinistralidade rodoviária constitui uma das principais causas de mortalidade infantil no nosso país. Com a introdução destas novas normas, procede-se ainda à transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0020" title="Link para Directiva da Comunidade Europeia">2003/20/CE</a>, do Parlamento Europeu, de 8 de Abril.
+Ao nível de uma mais e melhor utilização dos equipamentos de segurança, destaque para as novas condições de utilização de sistemas de retenção para crianças até aos 12 anos e com altura inferior a 1,5 m, na medida em que a sinistralidade rodoviária constitui uma das principais causas de mortalidade infantil no nosso país. Com a introdução destas novas normas, procede-se ainda à transposição para o direito interno da Directiva n.º 2003/20/CE, do Parlamento Europeu, de 8 de Abril.
 
 Por outro lado, verificando-se um significativo número de condutores envolvidos em acidentes graves com menos de três anos de carta, aumentou-se de dois para três anos o regime probatório das cartas de condução, caducando a mesma se o seu titular praticar crime rodoviário, contra-ordenação muito grave ou duas contra-ordenações graves.
 

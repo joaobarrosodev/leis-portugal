@@ -131,18 +131,18 @@ source:
   metadata_url: https://data.dre.pt/eli/decregulreg/11/2013/a/cons/20210708/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2013-140538523
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2013-140538523
-  retrieved_at: '2026-10-22T13:19:26Z'
+  retrieved_at: '2026-12-18T10:26:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-11-13T00:00:00Z'
 integrity:
-  source_sha256: 6baaee995e236f29d6478564b9dde604cca059074f24b5a34b915d935a6a3268
+  source_sha256: eb20a5bd72371ba1767893cfb6b7213b8f67683eed8e9cb457522f470999a926
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:19:26Z'
+  generated_at: '2026-12-18T10:26:27Z'
   notes: 5 versão(ões); histórico completo em decreto-regulamentar-regional-11-2013-a.versoes.json.
 reuse:
   status: permitted
@@ -222,14 +222,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:19:26Z'
+  checked_at: '2026-12-18T10:26:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar Regional n.º 11/2013/A
-
-Decreto Regulamentar Regional n.º 11/2013/A
 
 Aprova a orgânica e quadro do pessoal dirigente, de direção específica e de chefia da Secretaria Regional dos Recursos Naturais
 
@@ -1901,7 +1899,7 @@ a) Orientar e coordenar as atividades dos serviços nela integrados;
 
 b) Propor o reconhecimento das associações de produtores, das organizações de produtores e das organizações interprofissionais, proceder ao respetivo registo, acompanhar e controlar a sua ação e, quando caso disso, propor a retirada do reconhecimento;
 
-c) Exercer as tarefas inerentes ao Programa Nacional de Recolha de Dados da Pesca, no âmbito do programa mínimo a que se refere o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1543" title="Link para Regulamento da Comunidade Europeia">1543/2000</a>, do Conselho, de 29 de junho, que institui um quadro comunitário para a recolha e a gestão dos dados essenciais à condução da política comum da pesca, e seus atos modificativos;
+c) Exercer as tarefas inerentes ao Programa Nacional de Recolha de Dados da Pesca, no âmbito do programa mínimo a que se refere o Regulamento (CE) n.º 1543/2000, do Conselho, de 29 de junho, que institui um quadro comunitário para a recolha e a gestão dos dados essenciais à condução da política comum da pesca, e seus atos modificativos;
 
 d) Desempenhar funções técnicas no âmbito da gestão sustentável dos recursos marinhos e da gestão da frota de pesca regional, nomeadamente:
 

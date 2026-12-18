@@ -89,7 +89,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/147/2006/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529975
-  retrieved_at: '2026-10-22T11:49:53Z'
+  retrieved_at: '2026-12-18T10:15:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -100,7 +100,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:53Z'
+  generated_at: '2026-12-18T10:15:03Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-147-2006.versoes.json.
 reuse:
   status: permitted
@@ -187,7 +187,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:53Z'
+  checked_at: '2026-12-18T10:15:03Z'
   warnings: []
   errors: []
 ---
@@ -198,15 +198,15 @@ O Decreto-Lei n.º 158/97, de 24 de Junho, aprovou as condições higiénicas e 
 
 Tendo em consideração o tempo que decorreu desde a sua publicação e as alterações ocorridas no âmbito da regulamentação do sector, suscita-se a necessidade de actualizar o regime aí previsto.
 
-Com efeito, foram publicados inúmeros regulamentos comunitários sobre esta matéria, designadamente os Regulamentos (CE) n.os <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios, <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos animais não destinados a consumo humano, <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo à higiene dos géneros alimentícios, <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais, e <a href="eurlex.asp?ano=2005&id=305R2073" title="Link para Regulamento da Comunidade Europeia">2073/2005</a>, da Comissão, de 15 de Novembro, relativo aos critérios microbiológicos aplicáveis aos géneros alimentícios.
+Com efeito, foram publicados inúmeros regulamentos comunitários sobre esta matéria, designadamente os Regulamentos (CE) n.os 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios, 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos animais não destinados a consumo humano, 852/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo à higiene dos géneros alimentícios, 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, 882/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais, e 2073/2005, da Comissão, de 15 de Novembro, relativo aos critérios microbiológicos aplicáveis aos géneros alimentícios.
 
 Nestes termos, entende-se necessário alargar o âmbito de aplicação do Decreto-Lei n.º 158/97, de 24 de Junho, no que se refere aos géneros alimentícios e aos alimentos para animais, pré-embalados, susceptíveis de serem vendidos nos locais de venda de carnes e seus produtos.
 
-Adicionalmente, considerando que, para além de prever regras gerais de higiene aplicáveis aos géneros alimentícios, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, estabelece a obrigatoriedade de formação em matéria de higiene adequada à actividade profissional por parte de todos aqueles que manuseiam alimentos, é necessário reforçar a exigência da formação em matéria de higiene e segurança alimentar para todos os que intervêm na distribuição e venda de carnes e seus produtos.
+Adicionalmente, considerando que, para além de prever regras gerais de higiene aplicáveis aos géneros alimentícios, o Regulamento (CE) n.º 852/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, estabelece a obrigatoriedade de formação em matéria de higiene adequada à actividade profissional por parte de todos aqueles que manuseiam alimentos, é necessário reforçar a exigência da formação em matéria de higiene e segurança alimentar para todos os que intervêm na distribuição e venda de carnes e seus produtos.
 
-Encontram-se igualmente fixadas, no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, as regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, as quais podem aplicar-se aos locais de venda.
+Encontram-se igualmente fixadas, no Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, as regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, as quais podem aplicar-se aos locais de venda.
 
-Para além disso, os operadores das empresas do sector alimentar devem assegurar que os géneros alimentícios cumprem os critérios microbiológicos pertinentes estabelecidos no anexo I do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R2073" title="Link para Regulamento da Comunidade Europeia">2073/2005</a>, para que o fornecimento, o manuseamento e a transformação de matérias-primas e géneros alimentícios, sob seu controlo, sejam realizados de forma a respeitar os critérios de segurança dos géneros alimentícios aplicáveis durante todo o período de vida útil dos produtos.
+Para além disso, os operadores das empresas do sector alimentar devem assegurar que os géneros alimentícios cumprem os critérios microbiológicos pertinentes estabelecidos no anexo I do Regulamento (CE) n.º 2073/2005, para que o fornecimento, o manuseamento e a transformação de matérias-primas e géneros alimentícios, sob seu controlo, sejam realizados de forma a respeitar os critérios de segurança dos géneros alimentícios aplicáveis durante todo o período de vida útil dos produtos.
 
 Por sua vez, é alterado o regime sancionatório, tendo sido introduzida, designadamente, a distinção entre a punição estabelecida para as pessoas singulares e para as pessoas colectivas.
 
@@ -330,11 +330,7 @@ a) «Acondicionamento» a colocação de um produto num invólucro inicial ou re
 
 b) «Carcaça» o corpo de qualquer animal abatido, depois de sangrado e preparado, devendo as carcaças e outras partes do corpo ser completamente esfoladas, excepto no caso dos suínos, das cabeças dos ovinos, caprinos e vitelos e dos pés dos bovinos, ovinos e caprinos, e as cabeças e os pés ser manuseados de forma a evitar a contaminação;
 
-c) «Carnes» todas as partes comestíveis de animais das espécies bovina, incluindo búfalos e bisontes, suína, ovina e caprina, bem como os solípedes domésticos, de aves de criação, de coelhos e lebres e de caça de criação e de caça selvagem, próprias para consumo humano, na acepção do Regulamento (CE) n.º
-
-853/2004
-
-, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece as regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal;
+c) «Carnes» todas as partes comestíveis de animais das espécies bovina, incluindo búfalos e bisontes, suína, ovina e caprina, bem como os solípedes domésticos, de aves de criação, de coelhos e lebres e de caça de criação e de caça selvagem, próprias para consumo humano, na acepção do Regulamento (CE) n.º [853/2004](https://diariodarepublica.pt/eurlex.asp?ano=2004&id=304R0853), do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece as regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal;
 
 d) «Carnes e seus produtos» as carnes frescas, os preparados de carne e os produtos à base de carne;
 
@@ -578,7 +574,7 @@ f) As superfícies internas dos meios frigoríficos devem ser descongeladas, lav
 
 1 - Os subprodutos de origem animal, nomeadamente as aparas de carnes, as gorduras e os ossos, devem ser recolhidos em sacos não reutilizáveis apropriados para o efeito, colocados em suporte adequado com tampa de comando não manual, devendo este ser despejado, lavado e desinfectado pelo menos uma vez por dia.
 
-2 - Os estabelecimentos de venda de carnes e seus produtos que gerem subprodutos de origem animal não destinados a consumo humano devem efectuar as operações de separação, identificação, pesagem, registo e encaminhamento para eliminação ou aproveitamento daqueles, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro.
+2 - Os estabelecimentos de venda de carnes e seus produtos que gerem subprodutos de origem animal não destinados a consumo humano devem efectuar as operações de separação, identificação, pesagem, registo e encaminhamento para eliminação ou aproveitamento daqueles, nos termos previstos no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro.
 
 ###### Artigo 12.º — Máquinas de corte
 
@@ -818,10 +814,12 @@ As autoridades administrativas e policiais prestam todo o auxílio solicitado pe
 
 Qualquer pessoa que tenha contraído ou suspeite ter contraído uma doença potencialmente transmissível ou que apresente, por exemplo, feridas infectadas, infecções cutâneas, inflamações ou diarreia não pode trabalhar em locais de venda de carnes e seus produtos, devendo dar conhecimento do facto aos responsáveis da empresa para que sejam tomadas as medidas adequadas e imediatas no sentido de evitar que o pessoal se mantenha ao serviço.
 
-## Anexo — Temperaturas de distribuição, conservação e exposição das carnes e seus produtos (n.º 1 do artigo 2.º do Regulamento)
+## Anexo — Temperaturas de distribuição, conservação e exposição das carnes e seus produtos
+
+(n.º 1 do artigo 2.º do Regulamento)
 
 Carnes e seus produtos
 
 (ver documento original)
 
-Nota. - No que se refere às temperaturas de distribuição, conservação e venda de géneros alimentícios pré-embalados nos locais de venda de carnes, devem ter-se em conta as disposições dos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a> e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>.
+Nota. - No que se refere às temperaturas de distribuição, conservação e venda de géneros alimentícios pré-embalados nos locais de venda de carnes, devem ter-se em conta as disposições dos Regulamentos (CE) n.os 852/2004 e 853/2004.

@@ -200,7 +200,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/154/2005/p/cons/20200915/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34431175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34431175
-  retrieved_at: '2026-10-22T11:41:07Z'
+  retrieved_at: '2026-12-18T10:13:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -211,7 +211,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:07Z'
+  generated_at: '2026-12-18T10:13:38Z'
   notes: 13 versão(ões); histórico completo em decreto-lei-154-2005.versoes.json.
 reuse:
   status: permitted
@@ -321,9 +321,41 @@ relationships:
   label: null
   source: null
 - type: cites
+  target: celex:31992L0070
+  label: null
+  source: null
+- type: cites
+  target: celex:31992L0071
+  label: null
+  source: null
+- type: cites
+  target: celex:31992L0090
+  label: null
+  source: null
+- type: cites
   target: celex:31992L0105
   label: null
   source: http://data.europa.eu/eli/dir/1992/105/oj
+- type: cites
+  target: celex:31992R2913
+  label: null
+  source: null
+- type: cites
+  target: celex:31993L0050
+  label: null
+  source: null
+- type: cites
+  target: celex:31993L0051
+  label: null
+  source: null
+- type: cites
+  target: celex:31993R2454
+  label: null
+  source: null
+- type: cites
+  target: celex:31998L0022
+  label: null
+  source: null
 - type: cites
   target: celex:32000L0029
   label: null
@@ -353,6 +385,10 @@ relationships:
   label: null
   source: null
 - type: cites
+  target: celex:32004R1756
+  label: null
+  source: null
+- type: cites
   target: celex:32005L0015
   label: null
   source: http://data.europa.eu/eli/dir/2005/15/oj
@@ -376,6 +412,10 @@ relationships:
   target: eli:http://data.europa.eu/eli/dir/1992
   label: null
   source: http://data.europa.eu/eli/dir/1992
+- type: transposes
+  target: celex:32005L0017
+  label: null
+  source: null
 article_structure:
   article_count: 37
   section_count: 42
@@ -385,14 +425,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:07Z'
+  checked_at: '2026-12-18T10:13:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 154/2005
 
-1 - A Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, relativa às medidas de protecção fitossanitária destinadas a evitar a introdução e dispersão de organismos prejudiciais aos vegetais e produtos vegetais na Comunidade, conjuntamente com outras directivas, constitui parte substancial do regime fitossanitário comunitário, encontrando-se este acervo comunitário disperso por várias directivas base.
+1 - A Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, relativa às medidas de protecção fitossanitária destinadas a evitar a introdução e dispersão de organismos prejudiciais aos vegetais e produtos vegetais na Comunidade, conjuntamente com outras directivas, constitui parte substancial do regime fitossanitário comunitário, encontrando-se este acervo comunitário disperso por várias directivas base.
 
 As sucessivas alterações às directivas comunitárias vêm conduzindo à publicação de inúmeros diplomas legislativos, como sejam os Decretos-Leis n.os 14/99, de 12 de Janeiro, 517/99, de 4 de Dezembro, 63/2000, de 19 de Abril, 160/2000, de 27 de Julho, 269/2001, de 6 de Outubro, 172/2002, de 25 de Julho, 142/2003, de 2 de Julho, 231/2003, de 27 de Setembro, 83/2004, de 14 de Abril, e 183/2004, de 29 de Julho.
 
@@ -400,41 +440,41 @@ Face à permanente produção legislativa comunitária, torna-se necessário act
 
 2 - Neste contexto, o presente diploma visa transpor oito directivas comunitárias:
 
-i) Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0089" title="Link para Directiva da Comunidade Europeia">2002/89/CE</a>, do Conselho, de 28 de Novembro, que altera a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, nomeadamente no que respeita aos controlos a efectuar sobre os vegetais e produtos vegetais no momento da sua introdução na Comunidade;
+i) Directiva n.º 2002/89/CE, do Conselho, de 28 de Novembro, que altera a Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, nomeadamente no que respeita aos controlos a efectuar sobre os vegetais e produtos vegetais no momento da sua introdução na Comunidade;
 
-ii) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0102" title="Link para Directiva da Comunidade Europeia">2004/102/CE</a>, da Comissão, de 5 de Outubro, que altera os anexos II, III, IV e V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+ii) Directiva n.º 2004/102/CE, da Comissão, de 5 de Outubro, que altera os anexos II, III, IV e V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-iii) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0103" title="Link para Directiva da Comunidade Europeia">2004/103/CE</a>, da Comissão, de 7 de Outubro, relativa aos controlos de identidade e fitossanitários dos vegetais, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, que podem ser efectuados num local diferente do ponto de entrada na Comunidade ou num local próximo;
+iii) Directiva n.º 2004/103/CE, da Comissão, de 7 de Outubro, relativa aos controlos de identidade e fitossanitários dos vegetais, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, que podem ser efectuados num local diferente do ponto de entrada na Comunidade ou num local próximo;
 
-iv) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0105" title="Link para Directiva da Comunidade Europeia">2004/105/CE</a>, da Comissão, de 15 de Outubro, que determina os modelos de certificados fitossanitários oficiais que acompanham os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros e enumerados na Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+iv) Directiva n.º 2004/105/CE, da Comissão, de 15 de Outubro, que determina os modelos de certificados fitossanitários oficiais que acompanham os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros e enumerados na Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-v) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0015" title="Link para Directiva da Comunidade Europeia">2005/15/CE</a>, do Conselho, de 28 de Fevereiro, que altera o anexo IV da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+v) Directiva n.º 2005/15/CE, do Conselho, de 28 de Fevereiro, que altera o anexo IV da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-vi) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0016" title="Link para Directiva da Comunidade Europeia">2005/16/CE</a>, da Comissão, de 2 de Março, que altera os anexos I a V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+vi) Directiva n.º 2005/16/CE, da Comissão, de 2 de Março, que altera os anexos I a V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-vii) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0017" title="Link para Directiva da Comunidade Europeia">2005/17/CE</a>, da Comissão, de 2 de Março, que altera certas disposições da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0105" title="Link para Directiva da Comunidade Europeia">92/105/CEE</a>, da Comissão, de 3 de Dezembro, no que diz respeito aos passaportes fitossanitários;
+vii) Directiva n.º 2005/17/CE, da Comissão, de 2 de Março, que altera certas disposições da Directiva n.º 92/105/CEE, da Comissão, de 3 de Dezembro, no que diz respeito aos passaportes fitossanitários;
 
-viii) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0018" title="Link para Directiva da Comunidade Europeia">2005/18/CE</a>, da Comissão, de 2 de Março, que altera a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0032" title="Link para Directiva da Comunidade Europeia">2001/32/CE</a>, da Comissão, de 8 de Maio, no que diz respeito a determinadas zonas protegidas na Comunidade expostas a riscos fitossanitários.
+viii) Directiva n.º 2005/18/CE, da Comissão, de 2 de Março, que altera a Directiva n.º 2001/32/CE, da Comissão, de 8 de Maio, no que diz respeito a determinadas zonas protegidas na Comunidade expostas a riscos fitossanitários.
 
 3 - São introduzidas inúmeras alterações ao regime actualmente em vigor, que importa descrever em termos gerais.
 
-Conforme dispõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0089" title="Link para Directiva da Comunidade Europeia">2002/89/CE</a>, do Conselho, de 28 de Novembro, são modificados os procedimentos e formalidades fitossanitários que devem ser cumpridos antes do desalfandegamento dos vegetais e produtos vegetais importados na Comunidade.
+Conforme dispõe a Directiva n.º 2002/89/CE, do Conselho, de 28 de Novembro, são modificados os procedimentos e formalidades fitossanitários que devem ser cumpridos antes do desalfandegamento dos vegetais e produtos vegetais importados na Comunidade.
 
 Concomitantemente, a referida directiva vem permitir que os Estados membros apliquem uma taxa uniforme especificada incidente sobre controlos documentais, de identidade e fitossanitários aquando da entrada de vegetais, produtos vegetais e outros materiais na Comunidade originários de países terceiros a pagar pelos importadores ou os seus despachantes, pelo que se consagra esse regime de taxa no presente diploma por se considerar que é aquele que melhor se ajusta à realidade nacional.
 
 Em consequência, sujeitam-se os restantes actos de inspecção fitossanitária a idêntico regime de taxas, em substituição do regime de preços que até aqui vigorava, procedendo-se, neste sentido, a alterações à Portaria n.º 1434/2001, de 19 de Dezembro, que integrava os referidos preços.
 
-A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0102" title="Link para Directiva da Comunidade Europeia">2004/102/CE</a>, da Comissão, de 5 de Outubro, vem actualizar a lista de organismos de quarentena e as exigências fitossanitárias para a produção e importação de material de natureza florestal, nomeadamente madeiras e vegetais destinados à plantação, o que implica que se introduzam as correspondentes alterações aos anexos II, III, IV e V publicados em anexo ao presente diploma.
+A Directiva n.º 2004/102/CE, da Comissão, de 5 de Outubro, vem actualizar a lista de organismos de quarentena e as exigências fitossanitárias para a produção e importação de material de natureza florestal, nomeadamente madeiras e vegetais destinados à plantação, o que implica que se introduzam as correspondentes alterações aos anexos II, III, IV e V publicados em anexo ao presente diploma.
 
-Por referência à Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0103" title="Link para Directiva da Comunidade Europeia">2004/103/CE</a>, da Comissão, de 7 de Outubro, são estabelecidas as condições para a realização, nos locais de destino, dos controlos de identidade e fitossanitários aos vegetais e produtos vegetais importados, bem como se publica o novo modelo de documento de transporte fitossanitário que deve acompanhar a remessa daqueles vegetais e produtos vegetais.
+Por referência à Directiva n.º 2004/103/CE, da Comissão, de 7 de Outubro, são estabelecidas as condições para a realização, nos locais de destino, dos controlos de identidade e fitossanitários aos vegetais e produtos vegetais importados, bem como se publica o novo modelo de documento de transporte fitossanitário que deve acompanhar a remessa daqueles vegetais e produtos vegetais.
 
-Destaca-se, também, face ao disposto na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0105" title="Link para Directiva da Comunidade Europeia">2004/105/CE</a>, da Comissão, de 15 de Outubro, a publicação dos novos modelos de certificados fitossanitários oficiais que devem acompanhar os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros.
+Destaca-se, também, face ao disposto na Directiva n.º 2004/105/CE, da Comissão, de 15 de Outubro, a publicação dos novos modelos de certificados fitossanitários oficiais que devem acompanhar os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros.
 
-No que concerne à transposição das Directivas n.os <a href="eurlex.asp?ano=2005&id=305L0015" title="Link para Directiva da Comunidade Europeia">2005/15/CE</a>, do Conselho, de 28 de Fevereiro, e <a href="eurlex.asp?ano=2005&id=305L0016" title="Link para Directiva da Comunidade Europeia">2005/16/CE</a>, da Comissão, de 2 de Março, salienta-se, respectivamente, o adiamento, até 1 de Março de 2006, da exigência do descasque da madeira utilizada no material de embalagem destinado à Comunidade e a introdução da obrigatoriedade do passaporte fitossanitário para a circulação e comercialização na Comunidade de algumas sementes, designadamente de tomate, girassol, feijão e luzerna.
+No que concerne à transposição das Directivas n.os 2005/15/CE, do Conselho, de 28 de Fevereiro, e 2005/16/CE, da Comissão, de 2 de Março, salienta-se, respectivamente, o adiamento, até 1 de Março de 2006, da exigência do descasque da madeira utilizada no material de embalagem destinado à Comunidade e a introdução da obrigatoriedade do passaporte fitossanitário para a circulação e comercialização na Comunidade de algumas sementes, designadamente de tomate, girassol, feijão e luzerna.
 
-Por sua vez, a transposição da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0017" title="Link para Directiva da Comunidade Europeia">2005/17/CE</a>, da Comissão, de 2 de Março, no que diz respeito aos passaportes fitossanitários, implica que se especifiquem as situações e o modo como os passaportes fitossanitários podem ser substituídos por etiquetas de certificação.
+Por sua vez, a transposição da Directiva n.º 2005/17/CE, da Comissão, de 2 de Março, no que diz respeito aos passaportes fitossanitários, implica que se especifiquem as situações e o modo como os passaportes fitossanitários podem ser substituídos por etiquetas de certificação.
 
-No que respeita à Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0018" title="Link para Directiva da Comunidade Europeia">2005/18/CE</a>, da Comissão, de 2 de Março, a sua transposição implica que se actualizem as zonas protegidas, introduzindo-se as alterações preconizadas no anexo VI publicado em anexo ao presente diploma, relativo a determinadas zonas protegidas na Comunidade expostas a riscos fitossanitários específicos.
+No que respeita à Directiva n.º 2005/18/CE, da Comissão, de 2 de Março, a sua transposição implica que se actualizem as zonas protegidas, introduzindo-se as alterações preconizadas no anexo VI publicado em anexo ao presente diploma, relativo a determinadas zonas protegidas na Comunidade expostas a riscos fitossanitários específicos.
 
 4 - Na prossecução e consolidação de uma política de simplificação legislativa, opta-se por reunir num único diploma toda a matéria em apreço, tornando mais fácil a consulta legislativa, revogando-se o Decreto-Lei n.º 14/99, de 12 de Janeiro, e suas alterações consubstanciadas em 10 diplomas legais.
 
@@ -447,6 +487,8 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 > Nota: [Artigo 5.º, Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094) As referências constantes do Decreto-Lei n.º 154/2005, de 6 de setembro, à «Direção-Geral de Agricultura e Desenvolvimento Rural», à «DGADR», ao «diretor-geral de agricultura e desenvolvimento rural», à «AFN», ao «presidente da Autoridade Florestal Nacional» e ao «Ministro da Agricultura, do Desenvolvimento Rural e das Pescas», consideram-se efetuadas, respetivamente, à «Direção-Geral de Alimentação e Veterinária», à «DGAV», ao «diretor-geral de alimentação e veterinária», ao «ICNF, I. P.», ao «presidente do Instituto da Conservação da Natureza e das Florestas, I. P.», e ao «membro do Governo responsável pela área da agricultura»
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259) As referências feitas à Direcção-Geral dos Recursos Florestais (DGRF) no presente Decreto-Lei consideram-se feitas à Autoridade Florestal Nacional (AFN), e as referências à circunscrição florestal passam a considerar-se como feitas à direcção regional das florestas.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
 
 ### Capítulo I — Disposições gerais
 
@@ -462,45 +504,45 @@ O presente diploma actualiza o regime fitossanitário que cria e define as medid
 
 1 - O presente diploma transpõe para a ordem jurídica interna as seguintes directivas comunitárias:
 
-a) Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0089" title="Link para Directiva da Comunidade Europeia">2002/89/CE</a>, do Conselho, de 28 de Novembro, que altera a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, nomeadamente no que respeita aos controlos a efectuar sobre os vegetais e produtos vegetais no momento da sua introdução na Comunidade;
+a) Directiva n.º 2002/89/CE, do Conselho, de 28 de Novembro, que altera a Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, nomeadamente no que respeita aos controlos a efectuar sobre os vegetais e produtos vegetais no momento da sua introdução na Comunidade;
 
-b) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0102" title="Link para Directiva da Comunidade Europeia">2004/102/CE</a>, da Comissão, de 5 de Outubro, que altera os anexos II, III, IV e V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+b) Directiva n.º 2004/102/CE, da Comissão, de 5 de Outubro, que altera os anexos II, III, IV e V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-c) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0103" title="Link para Directiva da Comunidade Europeia">2004/103/CE</a>, da Comissão, de 7 de Outubro, relativa aos controlos de identidade e fitossanitários dos vegetais, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, que podem ser efectuados num local diferente do ponto de entrada na Comunidade ou num local próximo;
+c) Directiva n.º 2004/103/CE, da Comissão, de 7 de Outubro, relativa aos controlos de identidade e fitossanitários dos vegetais, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, que podem ser efectuados num local diferente do ponto de entrada na Comunidade ou num local próximo;
 
-d) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0105" title="Link para Directiva da Comunidade Europeia">2004/105/CE</a>, da Comissão, de 15 de Outubro, que determina os modelos de certificados fitossanitários oficiais que acompanham os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros e enumerados na Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+d) Directiva n.º 2004/105/CE, da Comissão, de 15 de Outubro, que determina os modelos de certificados fitossanitários oficiais que acompanham os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros e enumerados na Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-e) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0015" title="Link para Directiva da Comunidade Europeia">2005/15/CE</a>, do Conselho, de 28 de Fevereiro, que altera o anexo IV da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+e) Directiva n.º 2005/15/CE, do Conselho, de 28 de Fevereiro, que altera o anexo IV da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-f) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0016" title="Link para Directiva da Comunidade Europeia">2005/16/CE</a>, da Comissão, de 2 de Março, que altera os anexos I a V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio;
+f) Directiva n.º 2005/16/CE, da Comissão, de 2 de Março, que altera os anexos I a V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio;
 
-g) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0017" title="Link para Directiva da Comunidade Europeia">2005/17/CE</a>, da Comissão, de 2 de Março, que altera certas disposições da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0105" title="Link para Directiva da Comunidade Europeia">92/105/CEE</a>, da Comissão, de 3 de Dezembro, no que diz respeito aos passaportes fitossanitários;
+g) Directiva n.º 2005/17/CE, da Comissão, de 2 de Março, que altera certas disposições da Directiva n.º 92/105/CEE, da Comissão, de 3 de Dezembro, no que diz respeito aos passaportes fitossanitários;
 
-h) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0018" title="Link para Directiva da Comunidade Europeia">2005/18/CE</a>, da Comissão, de 2 de Março, que altera a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0032" title="Link para Directiva da Comunidade Europeia">2001/32/CE</a>, da Comissão, de 8 de Maio, no que diz respeito a determinadas zonas protegidas na Comunidade expostas a riscos fitossanitários.
+h) Directiva n.º 2005/18/CE, da Comissão, de 2 de Março, que altera a Directiva n.º 2001/32/CE, da Comissão, de 8 de Maio, no que diz respeito a determinadas zonas protegidas na Comunidade expostas a riscos fitossanitários.
 
 2 - Simultaneamente, procede-se à consolidação no direito nacional da transposição das seguintes directivas comunitárias:
 
-a) Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0070" title="Link para Directiva da Comunidade Europeia">92/70/CEE</a>, da Comissão, de 30 de Julho, que estabelece os elementos das investigações a efectuar no âmbito do reconhecimento de zonas protegidas na Comunidade;
+a) Directiva n.º 92/70/CEE, da Comissão, de 30 de Julho, que estabelece os elementos das investigações a efectuar no âmbito do reconhecimento de zonas protegidas na Comunidade;
 
-b) Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0071" title="Link para Directiva da Comunidade Europeia">92/71/CEE</a>, da Comissão, de 2 de Setembro, que determina a percentagem de remessas que pode ser sujeita a controlos fitossanitários, documentais e de identidade quando introduzidas num Estado membro a partir de outro Estado membro;
+b) Directiva n.º 92/71/CEE, da Comissão, de 2 de Setembro, que determina a percentagem de remessas que pode ser sujeita a controlos fitossanitários, documentais e de identidade quando introduzidas num Estado membro a partir de outro Estado membro;
 
-c) Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0090" title="Link para Directiva da Comunidade Europeia">92/90/CEE</a>, da Comissão, de 3 de Novembro, que estabelece as obrigações a cumprir pelos produtores e importadores de plantas, produtos vegetais ou outros materiais, bem como as normas a seguir no respectivo registo;
+c) Directiva n.º 92/90/CEE, da Comissão, de 3 de Novembro, que estabelece as obrigações a cumprir pelos produtores e importadores de plantas, produtos vegetais ou outros materiais, bem como as normas a seguir no respectivo registo;
 
-d) Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0105" title="Link para Directiva da Comunidade Europeia">92/105/CEE</a>, da Comissão, de 3 de Dezembro, que estabelece uma determinada normalização para os passaportes fitossanitários a utilizar para a circulação de certas plantas, produtos vegetais ou outros materiais na Comunidade, com a última alteração dada pela Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0017" title="Link para Directiva da Comunidade Europeia">2005/17/CE</a>, da Comissão, de 2 de Março;
+d) Directiva n.º 92/105/CEE, da Comissão, de 3 de Dezembro, que estabelece uma determinada normalização para os passaportes fitossanitários a utilizar para a circulação de certas plantas, produtos vegetais ou outros materiais na Comunidade, com a última alteração dada pela Directiva n.º 2005/17/CE, da Comissão, de 2 de Março;
 
-e) Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0050" title="Link para Directiva da Comunidade Europeia">93/50/CE</a>, da Comissão, de 24 de Junho, que determina a inscrição dos produtores de certos produtos vegetais ou dos armazéns e centros de expedição estabelecidos nas zonas de produção de tais produtos num registo oficial;
+e) Directiva n.º 93/50/CE, da Comissão, de 24 de Junho, que determina a inscrição dos produtores de certos produtos vegetais ou dos armazéns e centros de expedição estabelecidos nas zonas de produção de tais produtos num registo oficial;
 
-f) Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0051" title="Link para Directiva da Comunidade Europeia">93/51/CE</a>, da Comissão, de 24 de Junho, que estabelece normas relativas à circulação, através de zonas protegidas, de determinadas plantas, produtos vegetais ou outros materiais, ou quando originários dessas zonas protegidas, no interior das mesmas;
+f) Directiva n.º 93/51/CE, da Comissão, de 24 de Junho, que estabelece normas relativas à circulação, através de zonas protegidas, de determinadas plantas, produtos vegetais ou outros materiais, ou quando originários dessas zonas protegidas, no interior das mesmas;
 
-g) Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0022" title="Link para Directiva da Comunidade Europeia">98/22/CE</a>, da Comissão, de 15 de Abril, que estabelece as condições mínimas para a realização na Comunidade de controlos fitossanitários de plantas, produtos vegetais e outros materiais provenientes de países terceiros em postos de inspecção que não os do local de destino;
+g) Directiva n.º 98/22/CE, da Comissão, de 15 de Abril, que estabelece as condições mínimas para a realização na Comunidade de controlos fitossanitários de plantas, produtos vegetais e outros materiais provenientes de países terceiros em postos de inspecção que não os do local de destino;
 
-h) Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, relativa às medidas de protecção fitossanitária destinadas a evitar a introdução e dispersão de organismos prejudiciais aos vegetais e produtos vegetais na Comunidade, com última alteração dada pela Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0016" title="Link para Directiva da Comunidade Europeia">2005/16/CE</a>, da Comissão, de 2 de Março;
+h) Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, relativa às medidas de protecção fitossanitária destinadas a evitar a introdução e dispersão de organismos prejudiciais aos vegetais e produtos vegetais na Comunidade, com última alteração dada pela Directiva n.º 2005/16/CE, da Comissão, de 2 de Março;
 
-i) Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0032" title="Link para Directiva da Comunidade Europeia">2001/32/CE</a>, da Comissão, de 8 de Maio, que reconhece zonas protegidas na Comunidade expostas a riscos fitossanitários específicos, com a última alteração dada pela Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0018" title="Link para Directiva da Comunidade Europeia">2005/18/CE</a>, da Comissão, de 2 de Março;
+i) Directiva n.º 2001/32/CE, da Comissão, de 8 de Maio, que reconhece zonas protegidas na Comunidade expostas a riscos fitossanitários específicos, com a última alteração dada pela Directiva n.º 2005/18/CE, da Comissão, de 2 de Março;
 
-j) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0103" title="Link para Directiva da Comunidade Europeia">2004/103/CE</a>, da Comissão, de 7 de Outubro, relativa aos controlos de identidade e fitossanitários dos vegetais, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio, que podem ser efectuados num local diferente do ponto de entrada na Comunidade ou num local próximo;
+j) Directiva n.º 2004/103/CE, da Comissão, de 7 de Outubro, relativa aos controlos de identidade e fitossanitários dos vegetais, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio, que podem ser efectuados num local diferente do ponto de entrada na Comunidade ou num local próximo;
 
-l) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0105" title="Link para Directiva da Comunidade Europeia">2004/105/CE</a>, da Comissão, de 15 de Outubro, que determina os modelos de certificados fitossanitários oficiais que acompanham os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros e enumerados na Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0029" title="Link para Directiva da Comunidade Europeia">2000/29/CE</a>, do Conselho, de 8 de Maio.
+l) Directiva n.º 2004/105/CE, da Comissão, de 15 de Outubro, que determina os modelos de certificados fitossanitários oficiais que acompanham os vegetais, produtos vegetais ou outros materiais provenientes de países terceiros e enumerados na Directiva n.º 2000/29/CE, do Conselho, de 8 de Maio.
 
 > Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
 
@@ -570,7 +612,7 @@ p) «Serviço de inspecção do local de destino» o serviço oficial de um Esta
 
 q) «Estância aduaneira do ponto de entrada» o serviço aduaneiro em cuja área de jurisdição se situa o ponto de entrada;
 
-r) «Estância aduaneira de destino» a estância de destino na acepção do n.º 3 do artigo 340.º-B do Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R2454" title="Link para Regulamento da Comunidade Europeia">2454/93</a>, da Comissão, de 2 de Julho, que fixa determinadas disposições de aplicação do Código Aduaneiro Comunitário;
+r) «Estância aduaneira de destino» a estância de destino na acepção do n.º 3 do artigo 340.º-B do Regulamento (CE) n.º 2454/93, da Comissão, de 2 de Julho, que fixa determinadas disposições de aplicação do Código Aduaneiro Comunitário;
 
 s) «Lote» um conjunto de unidades de um único produto, identificável pela sua homogeneidade de composição e origem, que constitui parte de uma remessa;
 
@@ -948,7 +990,7 @@ c) Os certificados fitossanitários de reexportação anteriores ao certificado 
 
 ###### Artigo 17.º — Inspecção fitossanitária de materiais provenientes de países terceiros nos pontos de entrada
 
-1 - Sem prejuízo das condições e requisitos específicos estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1756" title="Link para Regulamento da Comunidade Europeia">1756/2004</a>, da Comissão, de 11 de Outubro, nas derrogações e nas medidas equivalentes adoptadas com base em legislação comunitária, bem como dos acordos específicos celebrados entre a Comunidade e um ou mais países terceiros, os vegetais, produtos vegetais e outros objectos constantes da parte B do anexo V provenientes de países terceiros, bem como as suas embalagens e os veículos que asseguram o seu transporte, são sujeitos, antes do seu desembaraço aduaneiro, e no ponto de entrada, à fiscalização aduaneira prevista no n.º 1 do artigo 37.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</a>, do Conselho, de 12 de Outubro, bem como a inspecção fitossanitária destinada a verificar o cumprimento das exigências constantes do presente diploma.
+1 - Sem prejuízo das condições e requisitos específicos estabelecidos no Regulamento (CE) n.º 1756/2004, da Comissão, de 11 de Outubro, nas derrogações e nas medidas equivalentes adoptadas com base em legislação comunitária, bem como dos acordos específicos celebrados entre a Comunidade e um ou mais países terceiros, os vegetais, produtos vegetais e outros objectos constantes da parte B do anexo V provenientes de países terceiros, bem como as suas embalagens e os veículos que asseguram o seu transporte, são sujeitos, antes do seu desembaraço aduaneiro, e no ponto de entrada, à fiscalização aduaneira prevista no n.º 1 do artigo 37.º do Regulamento (CEE) n.º 2913/92, do Conselho, de 12 de Outubro, bem como a inspecção fitossanitária destinada a verificar o cumprimento das exigências constantes do presente diploma.
 
 2 - Os vegetais, produtos vegetais e outros objectos não considerados no número anterior são sujeitos a inspecção fitossanitária sempre que existam razões que levem a supor estarem contaminados por organismos prejudiciais, devendo neste caso, e a pedido dos serviços de inspecção, ficar sob fiscalização aduaneira até à obtenção do resultado da inspecção.
 
@@ -1018,7 +1060,7 @@ d) Esteja garantida a cooperação, sempre que aplicável, entre os serviços de
 
 a) Informações relativas aos vegetais, produtos vegetais e outros objectos destinados à importação e aos locais em que os mesmos são armazenados ou guardados, enquanto aguardam os resultados finais dos controlos, e, em particular, como é assegurada a separação a que se refere a alínea f) do n.º 6;
 
-b) E, se adequado, quando os produtos em causa se destinarem a uma pessoa a quem foi concedido o estatuto de «destinatário autorizado» e satisfizerem as condições fixadas no artigo 406.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R2454" title="Link para Regulamento da Comunidade Europeia">2454/93</a>, da Comissão, de 2 de Julho, ou quando os locais em questão estiverem sujeitos a uma autorização, conforme mencionado no artigo 497.º do mesmo regulamento, os documentos justificativos correspondentes.
+b) E, se adequado, quando os produtos em causa se destinarem a uma pessoa a quem foi concedido o estatuto de «destinatário autorizado» e satisfizerem as condições fixadas no artigo 406.º do Regulamento (CE) n.º 2454/93, da Comissão, de 2 de Julho, ou quando os locais em questão estiverem sujeitos a uma autorização, conforme mencionado no artigo 497.º do mesmo regulamento, os documentos justificativos correspondentes.
 
 5 - O pedido é registado, ficando o serviço de inspecção obrigado a:
 

@@ -43,16 +43,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2012-11-07'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-242-2012.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-09-25'
   versions:
   - date: '2012-11-07'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/242/2012/p/cons/20130104/pt/html
@@ -67,19 +72,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/242/2012/p/cons/20130104/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-34583675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-34583675
-  retrieved_at: '2026-10-22T13:16:09Z'
+  retrieved_at: '2026-12-18T10:23:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-25T00:00:00Z'
 integrity:
-  source_sha256: f58317cc4a9132b7178bae1b43f22e1dd236e69097aa0a334e0f645819dc0111
+  source_sha256: f8f79ba7292b5e666142271f6b1b3e61cf62f328551bcb82c0397b61217915ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:16:09Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-242-2012.versoes.json.
+  generated_at: '2026-12-18T10:23:46Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-242-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -104,6 +109,10 @@ subjects:
 - Instituição Financeira
 relationships:
 - type: cites
+  target: celex:31995L0046
+  label: null
+  source: null
+- type: cites
   target: celex:32000L0046
   label: null
   source: http://data.europa.eu/eli/dir/2000/46/oj
@@ -115,6 +124,10 @@ relationships:
   target: celex:32005L0060
   label: null
   source: http://data.europa.eu/eli/dir/2005/60/oj
+- type: cites
+  target: celex:32006L0043
+  label: null
+  source: null
 - type: cites
   target: celex:32006L0048
   label: null
@@ -155,6 +168,22 @@ relationships:
   target: pt:dre:175328:por
   label: null
   source: http://data.dre.pt/eli/lei/34/2012/08/23/p/dre
+- type: transposes
+  target: celex:32000L0046
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0065
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0048
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0110
+  label: null
+  source: null
 article_structure:
   article_count: 136
   section_count: 31
@@ -164,22 +193,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:16:09Z'
+  checked_at: '2026-12-18T10:23:46Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 242/2012
 
-Decreto-Lei n.º 242/2012
-
 de 7 de novembro
 
-O presente diploma visa, no seguimento da autorização legislativa concedida pela Lei n.º 34/2012, de 23 de agosto, regular o acesso à atividade das instituições de moeda eletrónica, a prestação de serviços de emissão de moeda eletrónica e a respetiva supervisão prudencial no âmbito da transposição para a ordem jurídica interna da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0110" title="Link para Directiva da Comunidade Europeia">2009/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de setembro, que altera as Diretivas n.os <a href="eurlex.asp?ano=2005&id=305L0060" title="Link para Directiva da Comunidade Europeia">2005/60/CE</a> e <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a> e revoga a Diretiva n.º <a href="eurlex.asp?ano=2000&id=300L0046" title="Link para Directiva da Comunidade Europeia">2000/46/CE</a>, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial.
+O presente diploma visa, no seguimento da autorização legislativa concedida pela Lei n.º 34/2012, de 23 de agosto, regular o acesso à atividade das instituições de moeda eletrónica, a prestação de serviços de emissão de moeda eletrónica e a respetiva supervisão prudencial no âmbito da transposição para a ordem jurídica interna da Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, que altera as Diretivas n.os 2005/60/CE e 2006/48/CE e revoga a Diretiva n.º 2000/46/CE, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial.
 
 As alterações ora consagradas centram-se essencialmente na introdução das adequadas adaptações no regime jurídico que regula o acesso à atividade das instituições de pagamento e a prestação de serviços de pagamento, aprovado em anexo ao Decreto-Lei n.º 317/2009, de 30 de outubro (RJIPSP), e bem assim nos regimes jurídicos conexos aplicáveis, o qual passa a ser designado como Regime Jurídico dos Pagamentos e da Moeda Eletrónica.
 
-Com a opção de reunir num único normativo o regime sobre prestação de serviços de pagamento e o regime sobre a emissão da moeda eletrónica, pretende-se facilitar a sua aplicação, sendo diversas as razões que apontam para a integração dos mesmos. Em primeiro lugar, é de extrema relevância o fato de a moeda eletrónica ter como complemento a realização de operações de pagamento. Em segundo, a tipologia dos emitentes de moeda eletrónica é praticamente idêntica à tipologia dos prestadores de serviços de pagamento, sendo que as instituições de moeda eletrónica, de que se ocupa especialmente o presente diploma, se encontram habilitadas a prestar qualquer dos serviços de pagamento previstos na Diretiva n.º <a href="eurlex.asp?ano=2007&id=307L0064" title="Link para Directiva da Comunidade Europeia">2007/64/CE</a>, do Parlamento Europeu e do Conselho, de 13 de novembro, relativa aos serviços de pagamento no mercado interno, o que coloca a respetiva atividade sob o âmbito de aplicação de ambas as Diretivas. Por último, sem prejuízo de um conjunto de especificidades, o regime de autorização e de supervisão das instituições de moeda eletrónica é amplamente inspirado no regime instituído para as instituições de pagamento.
+Com a opção de reunir num único normativo o regime sobre prestação de serviços de pagamento e o regime sobre a emissão da moeda eletrónica, pretende-se facilitar a sua aplicação, sendo diversas as razões que apontam para a integração dos mesmos. Em primeiro lugar, é de extrema relevância o fato de a moeda eletrónica ter como complemento a realização de operações de pagamento. Em segundo, a tipologia dos emitentes de moeda eletrónica é praticamente idêntica à tipologia dos prestadores de serviços de pagamento, sendo que as instituições de moeda eletrónica, de que se ocupa especialmente o presente diploma, se encontram habilitadas a prestar qualquer dos serviços de pagamento previstos na Diretiva n.º 2007/64/CE, do Parlamento Europeu e do Conselho, de 13 de novembro, relativa aos serviços de pagamento no mercado interno, o que coloca a respetiva atividade sob o âmbito de aplicação de ambas as Diretivas. Por último, sem prejuízo de um conjunto de especificidades, o regime de autorização e de supervisão das instituições de moeda eletrónica é amplamente inspirado no regime instituído para as instituições de pagamento.
 
 Não obstante os significativos pontos de contacto que justificam a integração formal dos referidos regimes, importa sublinhar que a disciplina aplicável às instituições de moeda eletrónica se afasta, em diversos aspetos, do regime jurídico aprovado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, até agora aplicável apenas às instituições de pagamento.
 
@@ -187,7 +214,7 @@ As principais inovações do presente diploma incidem, essencialmente, sobre os 
 
 O presente diploma estabelece ainda o regime sobre a intervenção corretiva, administração provisória, dissolução e liquidação das instituições e regula as consequências jurídicas da prática de ilícitos de mera ordenação social relativos a infrações respeitantes à atividade de emissão de moeda eletrónica, incluindo o nível das coimas, sanções acessórias e as correspondentes regras processuais, assim como a tipificação como crime de violação do dever de segredo das condutas criminosas praticadas no âmbito desta atividade.
 
-Por último, apesar do presente diploma ter como finalidade principal transpor para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0110" title="Link para Directiva da Comunidade Europeia">2009/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de setembro, aproveitou-se o ensejo para introduzir alguns aperfeiçoamentos ao regime anexo ao Decreto-Lei n.º 317/2009, de 30 de outubro, que não são estritamente ditados pela transposição da referida diretiva comunitária, mas que resultam da necessidade de melhorar e corrigir o diploma, considerando a experiência adquirida ao longo da respetiva aplicação.
+Por último, apesar do presente diploma ter como finalidade principal transpor para a ordem jurídica nacional a Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, aproveitou-se o ensejo para introduzir alguns aperfeiçoamentos ao regime anexo ao Decreto-Lei n.º 317/2009, de 30 de outubro, que não são estritamente ditados pela transposição da referida diretiva comunitária, mas que resultam da necessidade de melhorar e corrigir o diploma, considerando a experiência adquirida ao longo da respetiva aplicação.
 
 Foram ouvidos o Banco de Portugal e a Comissão Nacional de Proteção de Dados.
 
@@ -199,17 +226,17 @@ No uso da autorização legislativa conferida pela Lei n.º 34/2012, de 23 de ag
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente diploma regula o acesso à atividade das instituições de moeda eletrónica e a prestação de serviços de emissão de moeda eletrónica, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0110" title="Link para Directiva da Comunidade Europeia">2009/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de setembro, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial, que altera as Diretivas n.os <a href="eurlex.asp?ano=2005&id=305L0060" title="Link para Directiva da Comunidade Europeia">2005/60/CE</a> e <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a> e revoga a Diretiva n.º <a href="eurlex.asp?ano=2000&id=300L0046" title="Link para Directiva da Comunidade Europeia">2000/46/CE</a>, mediante a introdução de alterações ao regime jurídico que regula o acesso à atividade das instituições de pagamento e a prestação de serviços de pagamento, aprovado em anexo ao Decreto-Lei n.º 317/2009, de 31 de outubro.
+1 - O presente diploma regula o acesso à atividade das instituições de moeda eletrónica e a prestação de serviços de emissão de moeda eletrónica, transpondo para a ordem jurídica interna a Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial, que altera as Diretivas n.os 2005/60/CE e 2006/48/CE e revoga a Diretiva n.º 2000/46/CE, mediante a introdução de alterações ao regime jurídico que regula o acesso à atividade das instituições de pagamento e a prestação de serviços de pagamento, aprovado em anexo ao Decreto-Lei n.º 317/2009, de 31 de outubro.
 
 2 - O presente diploma procede, igualmente, à alteração de diversos regimes jurídicos conexos, nomeadamente os constantes dos seguintes diplomas:
 
 a) Decreto-Lei n.º 298/92, de 31 de dezembro, que aprova o Regime Geral das Instituições de Crédito e Sociedades Financeiras;
 
-b) Lei n.º 25/2008, de 5 de junho, que estabelece medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita e ao financiamento do terrorismo, transpondo para a ordem jurídica interna as Diretivas n.os <a href="eurlex.asp?ano=2005&id=305L0060" title="Link para Directiva da Comunidade Europeia">2005/60/CE</a>, do Parlamento Europeu e do Conselho, de 26 de outubro, e <a href="eurlex.asp?ano=2006&id=306L0070" title="Link para Directiva da Comunidade Europeia">2006/70/CE</a>, da Comissão, de 1 de agosto, relativas à prevenção da utilização do sistema financeiro e das atividades e profissões especialmente designadas para efeitos de branqueamento de capitais e de financiamento do terrorismo, procede à segunda alteração à Lei n.º 52/2003, de 22 de agosto, e revoga a Lei n.º 11/2004, de 27 de março;
+b) Lei n.º 25/2008, de 5 de junho, que estabelece medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita e ao financiamento do terrorismo, transpondo para a ordem jurídica interna as Diretivas n.os 2005/60/CE, do Parlamento Europeu e do Conselho, de 26 de outubro, e 2006/70/CE, da Comissão, de 1 de agosto, relativas à prevenção da utilização do sistema financeiro e das atividades e profissões especialmente designadas para efeitos de branqueamento de capitais e de financiamento do terrorismo, procede à segunda alteração à Lei n.º 52/2003, de 22 de agosto, e revoga a Lei n.º 11/2004, de 27 de março;
 
 c) Decreto-Lei n.º 156/2005, de 15 de setembro, que estabelece a obrigatoriedade de disponibilização do livro de reclamações a todos os fornecedores de bens ou prestadores de serviços que tenham contacto com o público em geral;
 
-d) Decreto-Lei n.º 95/2006, de 29 de maio, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores;
+d) Decreto-Lei n.º 95/2006, de 29 de maio, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores;
 
 e) Lei n.º 5/2002, de 11 de janeiro, que estabelece medidas de combate à criminalidade organizada e económico-financeira e procede à segunda alteração à Lei n.º 36/94, de 29 de setembro, alterada pela Lei n.º 90/99, de 10 de julho, e quarta alteração ao Decreto-Lei n.º 325/95, de 2 de dezembro, alterado pela Lei n.º 65/98, de 2 de setembro, pelo Decreto-Lei n.º 275-A/2000, de 9 de novembro, e pela Lei n.º 104/2001, de 25 de agosto;
 
@@ -309,7 +336,7 @@ Artigo 8.º
 
 1 - Só as instituições de crédito podem exercer a atividade de receção, do público, de depósitos ou outros fundos reembolsáveis, para utilização por conta própria.
 
-2 - Só as instituições de crédito e as sociedades financeiras podem exercer, a título profissional, as atividades referidas nas alíneas b) a i), r) e s) do n.º 1 do artigo 4.º, com exceção da consultoria referida na alínea i).
+2 - Só as instituições de crédito e as sociedades financeiras podem exercer, a título profissional, as atividades referidas nas alíneas b) a i) e q) a s) do n.º 1 do artigo 4.º, com exceção da consultoria referida na alínea i).
 
 3 - ...
 
@@ -337,7 +364,7 @@ Artigo 13.º
 
 3.º ...
 
-4.º 'Instituição financeira' a empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como atividade principal tomar participações ou exercer uma ou mais das atividades referidas nos n.os 2 a 12 e no n.º 15 da lista anexa à Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das atividades equivalentes às referidas no artigo 5.º
+4.º 'Instituição financeira' a empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como atividade principal tomar participações ou exercer uma ou mais das atividades referidas nos n.os 2 a 12 e no n.º 15 da lista anexa à Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das atividades equivalentes às referidas no artigo 5.º
 
 5.º ...
 
@@ -478,6 +505,8 @@ c) Quando o arguido seja pessoa singular, inibição do exercício de cargos soc
 d) ...
 
 2 - ...»
+
+> Retificado pelo/a [Declaração de Retificação n.º 1-A/2013 - Diário da República n.º 3/2013, 1º Suplemento, Série I de 2013-01-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-a-2013-249070), produz efeitos a partir de 2012-11-08
 
 ###### Artigo 3.º — Alteração à Lei n.º 25/2008, de 5 de junho
 
@@ -1175,7 +1204,7 @@ Artigo 26.º
 
 Atividade em Portugal de instituições com sede noutros Estados membros
 
-1 - As instituições de pagamento e as instituições de moeda eletrónica autorizadas noutro Estado membro da União Europeia que não beneficiem, respetivamente, da derrogação estabelecida no artigo 26.º da Diretiva n.º <a href="eurlex.asp?ano=2007&id=307L0064" title="Link para Directiva da Comunidade Europeia">2007/64/CE</a>, do Parlamento Europeu e do Conselho, de 13 de novembro, e da derrogação estabelecida no artigo 9.º da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0110" title="Link para Directiva da Comunidade Europeia">2009/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de setembro, podem prestar serviços em Portugal, quer através da abertura de sucursais ou da contratação de agentes, quer em regime de livre prestação de serviços, desde que tais serviços estejam abrangidos pela autorização.
+1 - As instituições de pagamento e as instituições de moeda eletrónica autorizadas noutro Estado membro da União Europeia que não beneficiem, respetivamente, da derrogação estabelecida no artigo 26.º da Diretiva n.º 2007/64/CE, do Parlamento Europeu e do Conselho, de 13 de novembro, e da derrogação estabelecida no artigo 9.º da Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, podem prestar serviços em Portugal, quer através da abertura de sucursais ou da contratação de agentes, quer em regime de livre prestação de serviços, desde que tais serviços estejam abrangidos pela autorização.
 
 2 - ...
 
@@ -1263,7 +1292,7 @@ Artigo 41.º
 
 1 - ...
 
-2 - Nas situações abrangidas pelo Decreto-Lei n.º 95/2006, de 29 de maio, alterado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, e pelas Leis n.os 40/2011, de 24 de outubro, e 14/2012, de 26 de março, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores, os artigos 42.º, 47.º, 48.º, 52.º e 53.º do presente regime jurídico prevalecem sobre o disposto no artigo 9.º, no n.º 1 do artigo 11.º, no artigo 13.º, no artigo 14.º, com exceção das alíneas c) a h), no artigo 15.º, com exceção das alíneas a), b) e c) do n.º 1 e do n.º 2, e ainda no artigo 16.º, com exceção da alínea a) do referido decreto-lei.
+2 - Nas situações abrangidas pelo Decreto-Lei n.º 95/2006, de 29 de maio, alterado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, e pelas Leis n.os 40/2011, de 24 de outubro, e 14/2012, de 26 de março, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores, os artigos 42.º, 47.º, 48.º, 52.º e 53.º do presente regime jurídico prevalecem sobre o disposto no artigo 9.º, no n.º 1 do artigo 11.º, no artigo 13.º, no artigo 14.º, com exceção das alíneas c) a h), no artigo 15.º, com exceção das alíneas a), b) e c) do n.º 1 e do n.º 2, e ainda no artigo 16.º, com exceção da alínea a) do referido decreto-lei.
 
 Artigo 45.º
 
@@ -1403,7 +1432,7 @@ Artigo 62.º
 
 2 - Quando o utilizador do serviço de pagamento não seja um consumidor, as partes podem afastar a aplicação, no todo ou em parte, do disposto no n.º 3 do artigo 63.º, no n.º 3 do artigo 65.º e nos artigos 70.º, 72.º, 73.º, 74.º, 77.º, 86.º e 87.º e, bem assim, acordar num prazo diferente do fixado no artigo 69.º
 
-3 - O presente capítulo aplica-se sem prejuízo do disposto no Decreto-Lei n.º 133/2009, de 2 de junho, alterado pelo Decreto-Lei n.º 72-A/2010, de 18 de junho, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2008&id=308L0048" title="Link para Directiva da Comunidade Europeia">2008/48/CE</a>, do Parlamento e do Conselho, de 23 de abril, relativa a contratos de crédito aos consumidores.
+3 - O presente capítulo aplica-se sem prejuízo do disposto no Decreto-Lei n.º 133/2009, de 2 de junho, alterado pelo Decreto-Lei n.º 72-A/2010, de 18 de junho, que transpõe para a ordem jurídica interna a Diretiva n.º 2008/48/CE, do Parlamento e do Conselho, de 23 de abril, relativa a contratos de crédito aos consumidores.
 
 4 - ...
 
@@ -1555,11 +1584,11 @@ Artigo 92.º
 
 1 - Sem prejuízo do acesso, pelos utilizadores de serviços de pagamento e pelos portadores de moeda eletrónica, aos meios judiciais competentes, os prestadores de serviços de pagamento e os emitentes de moeda eletrónica devem oferecer aos respetivos utilizadores de serviços de pagamentos e portadores de moeda eletrónica o acesso a meios extrajudiciais eficazes e adequados de reclamação e de reparação de litígios de valor igual ou inferior à alçada dos tribunais de 1.ª instância, respeitantes aos direitos e obrigações estabelecidos nos títulos iii e iv do presente regime jurídico.
 
-2 - A oferta referida no número anterior efetiva-se através da adesão dos prestadores de serviços de pagamento e dos emitentes de moeda eletrónica a pelo menos duas entidades autorizadas a realizar arbitragens ao abrigo da Lei n.º 63/2011, de 14 de dezembro, ou a duas entidades registadas no sistema de registo voluntário de procedimentos de resolução extrajudicial de conflitos de consumo, instituído pelo Decreto-Lei n.º 146/99, de 4 de maio.
+2 -  A oferta referida no número anterior efetiva-se através da adesão dos prestadores de serviços de pagamento e dos emitentes de moeda eletrónica a pelo menos duas entidades autorizadas a realizar arbitragens ao abrigo da Lei n.º 63/2011, de 14 de dezembro, e do Decreto-Lei n.º 425/86, de 27 de dezembro, ou a duas entidades registadas no sistema de registo voluntário de procedimentos de resolução extrajudicial de conflitos de consumo, instituído pelo Decreto-Lei n.º 146/99, de 4 de maio
 
-3 - As entidades escolhidas pelos prestadores de serviços de pagamento e pelos emitentes de moeda eletrónica devem observar os princípios aplicáveis aos organismos responsáveis pela resolução extrajudicial de conflitos de consumo estabelecidos na Recomendação da Comissão n.º <a href="eurlex.asp?ano=1998&id=398H0257" title="Link para Recomendação da Comunidade Europeia">98/257/CE</a>, de 30 de março.
+3 - As entidades escolhidas pelos prestadores de serviços de pagamento e pelos emitentes de moeda eletrónica devem observar os princípios aplicáveis aos organismos responsáveis pela resolução extrajudicial de conflitos de consumo estabelecidos na Recomendação da Comissão n.º 98/257/CE, de 30 de março.
 
-4 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica podem, em complemento à oferta dos meios anteriormente referidos, submeter os litígios mencionados no n.º 1 à intervenção de um provedor do cliente ou de entidade análoga, designado de acordo com os princípios formulados na Recomendação da Comissão n.º <a href="eurlex.asp?ano=1998&id=398H0257" title="Link para Recomendação da Comunidade Europeia">98/257/CE</a>, de 30 de março.
+4 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica podem, em complemento à oferta dos meios anteriormente referidos, submeter os litígios mencionados no n.º 1 à intervenção de um provedor do cliente ou de entidade análoga, designado de acordo com os princípios formulados na Recomendação da Comissão n.º 98/257/CE, de 30 de março.
 
 5 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica devem ainda assegurar que a resolução de litígios transfronteiras seja encaminhada para entidade signatária do protocolo de adesão à rede FIN-NET de cooperação na resolução extrajudicial de litígios transfronteiras no sector financeiro, podendo a escolha recair sobre uma das entidades mencionadas nos números anteriores.
 
@@ -1683,6 +1712,8 @@ e) Interdição, no todo ou em parte, por um período até três anos, do exerc�
 
 2 - ...»
 
+> Retificado pelo/a [Declaração de Retificação n.º 1-A/2013 - Diário da República n.º 3/2013, 1º Suplemento, Série I de 2013-01-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-a-2013-249070), produz efeitos a partir de 2012-11-08
+
 ###### Artigo 9.º — Aditamento ao anexo i ao Decreto-Lei n.º 317/2009, de 30 de outubro
 
 São aditados ao anexo i ao Decreto-Lei n.º 317/2009, de 30 de outubro, os artigos 7.º-A, 8.º-A, 9.º-A, 18.º-A, 23.º-A, 27.º-A, 33.º-A, 33.º-B, 33.º-C, 33.º-D, 33.º-E, 33.º-F, 33.º-G, 33.º-H, 33.º-I, 91.º-A, 91.º-B, 91.º-C e 91.º-D, com a seguinte redação:
@@ -1787,7 +1818,7 @@ Capital mínimo
 
 1 - As instituições de moeda eletrónica com sede em Portugal devem, a todo o tempo, possuir capital não inferior a (euro) 350 000.
 
-2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de junho.
+2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho.
 
 3 - As instituições de moeda eletrónica devem constituir reservas especiais destinadas a reforçar a situação líquida ou a cobrir prejuízos que a conta de lucros e perdas não possa suportar.
 
@@ -1831,7 +1862,7 @@ Requisitos de proteção dos fundos
 
 3 - Os fundos recebidos sob a forma de pagamento por um instrumento de pagamento não têm de ser protegidos até serem creditados na conta de pagamentos da instituição de moeda eletrónica ou por outro meio postos à disposição da mesma instituição, de acordo com as disposições relativas ao prazo de execução estabelecidas no presente regime jurídico, devendo, em todo o caso, as instituições assegurar a proteção desses fundos no prazo de cinco dias úteis a contar da data de emissão da moeda eletrónica.
 
-4 - Para efeitos da aplicação dos procedimentos previstos na subalínea ii) da alínea a) do n.º 1 do artigo 32.º no que diz respeito aos fundos que tenham sido recebidos em troca de moeda eletrónica, consideram-se como ativos seguros e de baixo risco os ativos que pertençam a uma das categorias enumeradas no quadro 1 do ponto 14 do anexo i da Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, do Parlamento Europeu e do Conselho, de 14 de junho, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito, em relação às quais o requisito de fundos próprios para risco específico não ultrapasse 1,6 %, mas com exclusão de outros elementos elegíveis referidos no ponto 15 do mesmo anexo.
+4 - Para efeitos da aplicação dos procedimentos previstos na subalínea ii) da alínea a) do n.º 1 do artigo 32.º no que diz respeito aos fundos que tenham sido recebidos em troca de moeda eletrónica, consideram-se como ativos seguros e de baixo risco os ativos que pertençam a uma das categorias enumeradas no quadro 1 do ponto 14 do anexo i da Diretiva n.º 2006/49/CE, do Parlamento Europeu e do Conselho, de 14 de junho, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito, em relação às quais o requisito de fundos próprios para risco específico não ultrapasse 1,6 %, mas com exclusão de outros elementos elegíveis referidos no ponto 15 do mesmo anexo.
 
 5 - Consideram-se, ainda, ativos seguros e de baixo risco as unidades de participação no capital de organismos de investimento coletivo em valores mobiliários (OICVM) que apenas invistam nos ativos referidos no número anterior.
 
@@ -2077,6 +2108,18 @@ c) É aditado o título iv, com a epígrafe «Emissão e carácter reembolsável
 
 O presente diploma entra em vigor no dia seguinte ao da sua publicação.
 
+Visto e aprovado em Conselho de Ministros de 27 de setembro de 2012. - Pedro Passos Coelho - Vítor Louçã Rabaça Gaspar - Paulo Sacadura Cabral Portas - Álvaro Santos Pereira.
+
+Promulgado em 26 de outubro de 2012.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 29 de outubro de 2012.
+
+O Primeiro-Ministro, Pedro Passos Coelho.
+
 ## Anexo — REGIME JURÍDICO DOS SERVIÇOS DE PAGAMENTO E DA MOEDA ELETRÓNICA
 
 (a que se refere o artigo 13.º)
@@ -2151,7 +2194,7 @@ aa) «Meio de comunicação à distância» qualquer meio que possa ser utilizad
 
 ab) «Suporte duradouro» qualquer instrumento que permita ao utilizador de serviços de pagamento armazenar informações que lhe sejam pessoalmente dirigidas, por forma a que estas informações possam ser consultadas posteriormente, durante um período de tempo adequado para os fins das referidas informações e que permita a reprodução exata das informações armazenadas;
 
-ac) «Microempresa» uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa de acordo com a definição constante do artigo 1.º e dos n.os 1 e 3 do artigo 2.º do anexo à Recomendação n.º <a href="eurlex.asp?ano=2003&id=303H0361" title="Link para Recomendação da Comunidade Europeia">2003/361/CE</a>, da Comissão, de 6 de maio;
+ac) «Microempresa» uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa de acordo com a definição constante do artigo 1.º e dos n.os 1 e 3 do artigo 2.º do anexo à Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio;
 
 ad) «Dia útil» dia em que o prestador do serviço de pagamento do ordenante ou o prestador do serviço de pagamento do beneficiário envolvido na execução de uma operação de pagamento se encontra aberto para a execução de uma operação de pagamento;
 
@@ -2475,7 +2518,7 @@ h) Descrição da forma como estão organizadas as estruturas da instituição r
 
 i) Elementos comprovativos da identidade dos diretores e das pessoas responsáveis pela gestão da instituição de pagamento ou da instituição de moeda eletrónica e, se for caso disso, das pessoas responsáveis pela gestão das atividades de serviços de pagamento e de emissão de moeda eletrónica da instituição requerente, bem como prova de que são pessoas idóneas e possuem os conhecimentos e a experiência adequados para executar serviços de pagamento ou emitir moeda eletrónica nos termos do artigo seguinte;
 
-j) Se for caso disso, a identidade dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, na aceção da Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0043" title="Link para Directiva da Comunidade Europeia">2006/43/CE</a>, do Parlamento Europeu e do Conselho, de 17 de maio;
+j) Se for caso disso, a identidade dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, na aceção da Diretiva n.º 2006/43/CE, do Parlamento Europeu e do Conselho, de 17 de maio;
 
 k) Endereço da administração central da instituição;
 
@@ -2643,13 +2686,13 @@ Se não houver fundamento à recusa de registo da sucursal ou do agente no regis
 
 ###### Artigo 25.º — Recusa ou cancelamento de registo
 
-No caso de as autoridades competentes do Estado membro de acolhimento comunicarem ao Banco de Portugal que têm motivos suficientes para suspeitar de que foi, ou de que está a ser, efetuada uma operação ou uma tentativa de branqueamento de capitais ou de financiamento do terrorismo, na aceção da Diretiva n.º <a href="eurlex.asp?ano=2005&id=305L0060" title="Link para Directiva da Comunidade Europeia">2005/60/CE</a>, do Parlamento Europeu e do Conselho, de 26 de outubro, relacionada com o projeto de contratação de um agente ou de abertura de uma sucursal, ou de que essa contratação ou abertura pode aumentar o risco de operações de branqueamento de capitais ou de financiamento do terrorismo, o Banco pode recusar o registo da sucursal ou do agente, ou anulá-lo se ele já tiver sido efetuado.
+No caso de as autoridades competentes do Estado membro de acolhimento comunicarem ao Banco de Portugal que têm motivos suficientes para suspeitar de que foi, ou de que está a ser, efetuada uma operação ou uma tentativa de branqueamento de capitais ou de financiamento do terrorismo, na aceção da Diretiva n.º 2005/60/CE, do Parlamento Europeu e do Conselho, de 26 de outubro, relacionada com o projeto de contratação de um agente ou de abertura de uma sucursal, ou de que essa contratação ou abertura pode aumentar o risco de operações de branqueamento de capitais ou de financiamento do terrorismo, o Banco pode recusar o registo da sucursal ou do agente, ou anulá-lo se ele já tiver sido efetuado.
 
 ###### Artigo 26.º — Atividade em Portugal de instituições com sede noutros Estados membros
 
-1 - As instituições de pagamento e as instituições de moeda eletrónica autorizadas noutro Estado membro da União Europeia, que não beneficiem, respetivamente, da derrogação estabelecida no artigo 26.º da Diretiva n.º <a href="eurlex.asp?ano=2007&id=307L0064" title="Link para Directiva da Comunidade Europeia">2007/64/CE</a>, do Parlamento Europeu e do Conselho, de 13 de novembro, e da derrogação estabelecida no artigo 9.º da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0110" title="Link para Directiva da Comunidade Europeia">2009/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de setembro, podem prestar serviços em Portugal, quer através da abertura de sucursais ou da contratação de agentes, quer em regime de livre prestação de serviços, desde que tais serviços estejam abrangidos pela autorização.
+1 - As instituições de pagamento e as instituições de moeda eletrónica autorizadas noutro Estado membro da União Europeia, que não beneficiem, respetivamente, da derrogação estabelecida no artigo 26.º da Diretiva n.º 2007/64/CE, do Parlamento Europeu e do Conselho, de 13 de novembro, e da derrogação estabelecida no artigo 9.º da Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, podem prestar serviços em Portugal, quer através da abertura de sucursais ou da contratação de agentes, quer em regime de livre prestação de serviços, desde que tais serviços estejam abrangidos pela autorização.
 
-2 - Caso o Banco de Portugal tenha motivos suficientes para suspeitar de que foi, ou de que está a ser, efetuada uma operação ou uma tentativa de branqueamento de capitais ou de financiamento do terrorismo, na aceção da Diretiva n.º <a href="eurlex.asp?ano=2005&id=305L0060" title="Link para Directiva da Comunidade Europeia">2005/60/CE</a>, do Parlamento Europeu e do Conselho, de 26 de outubro, relacionada com o projeto de contratação de um agente ou de abertura de uma sucursal em território português, ou de que essa contratação ou abertura pode aumentar o risco de operações de branqueamento de capitais ou de financiamento do terrorismo, o Banco informa as autoridades competentes do Estado membro de origem.
+2 - Caso o Banco de Portugal tenha motivos suficientes para suspeitar de que foi, ou de que está a ser, efetuada uma operação ou uma tentativa de branqueamento de capitais ou de financiamento do terrorismo, na aceção da Diretiva n.º 2005/60/CE, do Parlamento Europeu e do Conselho, de 26 de outubro, relacionada com o projeto de contratação de um agente ou de abertura de uma sucursal em território português, ou de que essa contratação ou abertura pode aumentar o risco de operações de branqueamento de capitais ou de financiamento do terrorismo, o Banco informa as autoridades competentes do Estado membro de origem.
 
 3 - As instituições autorizadas noutro Estado membro podem iniciar a sua atividade em Portugal logo que o Banco de Portugal receba da autoridade competente do Estado membro de origem as comunicações previstas no n.º 2 do artigo 23.º e no artigo 24.º, com a especificação dos elementos que no caso couberem.
 
@@ -2687,7 +2730,7 @@ b) (euro) 50 000, para as instituições que prestem o serviço de pagamento ind
 
 c) (euro) 125 000, para as instituições que prestem qualquer dos serviços de pagamento indicados nas alíneas a) a e) do artigo 4.º
 
-2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de junho.
+2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho.
 
 3 - As instituições de pagamento devem constituir reservas especiais destinadas a reforçar a situação líquida ou a cobrir prejuízos que a conta de lucros e perdas não possa suportar.
 
@@ -2761,7 +2804,7 @@ As instituições de moeda eletrónica devem aplicar os fundos de que dispõem d
 
 1 - As instituições de moeda eletrónica com sede em Portugal devem, a todo o tempo, possuir capital não inferior a (euro) 350 000.
 
-2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de junho.
+2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho.
 
 3 - As instituições de moeda eletrónica devem constituir reservas especiais destinadas a reforçar a situação líquida ou a cobrir prejuízos que a conta de lucros e perdas não possa suportar.
 
@@ -2799,7 +2842,7 @@ As instituições de moeda eletrónica devem aplicar os fundos de que dispõem d
 
 3 - Os fundos recebidos sob a forma de pagamento por um instrumento de pagamento não têm de ser protegidos até serem creditados na conta de pagamentos da instituição de moeda eletrónica ou por outro meio postos à disposição da mesma instituição, de acordo com as disposições relativas ao prazo de execução estabelecidas no presente regime jurídico, devendo, em todo o caso, as instituições assegurar a proteção desses fundos no prazo de cinco dias úteis, a contar da data de emissão da moeda eletrónica.
 
-4 - Para efeitos da aplicação dos procedimentos previstos na subalínea ii) da alínea a) do n.º 1 do artigo 32.º no que diz respeito aos fundos que tenham sido recebidos em troca de moeda eletrónica, consideram-se como ativos seguros e de baixo risco os ativos que pertençam a uma das categorias enumeradas no quadro 1 do ponto 14 do anexo i da Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, do Parlamento Europeu e do Conselho, de 14 de junho, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito, em relação às quais o requisito de fundos próprios para risco específico não ultrapasse 1,6 %, mas com exclusão de outros elementos elegíveis referidos no ponto 15 do mesmo anexo.
+4 - Para efeitos da aplicação dos procedimentos previstos na subalínea ii) da alínea a) do n.º 1 do artigo 32.º no que diz respeito aos fundos que tenham sido recebidos em troca de moeda eletrónica, consideram-se como ativos seguros e de baixo risco os ativos que pertençam a uma das categorias enumeradas no quadro 1 do ponto 14 do anexo i da Diretiva n.º 2006/49/CE, do Parlamento Europeu e do Conselho, de 14 de junho, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito, em relação às quais o requisito de fundos próprios para risco específico não ultrapasse 1,6 %, mas com exclusão de outros elementos elegíveis referidos no ponto 15 do mesmo anexo.
 
 5 - Consideram-se, ainda, ativos seguros e de baixo risco as unidades de participação no capital de organismos de investimento coletivo em valores mobiliários (OICVM) que apenas invistam nos ativos referidos no número anterior.
 
@@ -2905,7 +2948,7 @@ b) Pode divulgar ao público as razões que fundamentam a oposição, por sua in
 
 a) Autoridades públicas responsáveis pela supervisão dos sistemas de pagamento e de liquidação;
 
-b) Outras autoridades relevantes designadas nos termos da Diretiva n.º <a href="eurlex.asp?ano=1995&id=395L0046" title="Link para Directiva da Comunidade Europeia">95/46/CE</a>, do Parlamento Europeu e do Conselho, de 24 de outubro, da Diretiva n.º <a href="eurlex.asp?ano=2005&id=305L0060" title="Link para Directiva da Comunidade Europeia">2005/60/CE</a>, do Parlamento Europeu e do Conselho, de 26 de outubro, e de outros diplomas nacionais ou comunitários aplicáveis aos prestadores de serviços de pagamento, tais como os aplicáveis à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais, bem como ao branqueamento de capitais e ao financiamento do terrorismo.
+b) Outras autoridades relevantes designadas nos termos da Diretiva n.º 95/46/CE, do Parlamento Europeu e do Conselho, de 24 de outubro, da Diretiva n.º 2005/60/CE, do Parlamento Europeu e do Conselho, de 26 de outubro, e de outros diplomas nacionais ou comunitários aplicáveis aos prestadores de serviços de pagamento, tais como os aplicáveis à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais, bem como ao branqueamento de capitais e ao financiamento do terrorismo.
 
 ###### Artigo 38.º — Violação do dever de segredo
 
@@ -2961,7 +3004,7 @@ ii) Licencie outros prestadores de serviços de pagamento a participar no sistem
 
 1 - O disposto no presente título não prejudica quaisquer disposições que contenham requisitos suplementares em matéria de informação pré-contratual.
 
-2 - Nas situações abrangidas pelo Decreto-Lei n.º 95/2006, de 29 de maio, alterado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, e pelas Leis n.os 40/2011, de 24 de outubro, e 14/2012, de 26 de março, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores, os artigos 42.º, 47.º, 48.º, 52.º e 53.º do presente regime jurídico prevalecem sobre o disposto no artigo 9.º, no n.º 1 do artigo 11.º, no artigo 13.º, no artigo 14.º, com exceção das alíneas c) a h), no artigo 15.º, com exceção das alíneas a), b) e c) do n.º 1 e do n.º 2, e ainda no artigo 16.º, com exceção da alínea a) do referido decreto-lei.
+2 - Nas situações abrangidas pelo Decreto-Lei n.º 95/2006, de 29 de maio, alterado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, e pelas Leis n.os 40/2011, de 24 de outubro, e 14/2012, de 26 de março, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores, os artigos 42.º, 47.º, 48.º, 52.º e 53.º do presente regime jurídico prevalecem sobre o disposto no artigo 9.º, no n.º 1 do artigo 11.º, no artigo 13.º, no artigo 14.º, com exceção das alíneas c) a h), no artigo 15.º, com exceção das alíneas a), b) e c) do n.º 1 e do n.º 2, e ainda no artigo 16.º, com exceção da alínea a) do referido decreto-lei.
 
 ###### Artigo 42.º — Idioma e transparência da informação
 
@@ -3251,7 +3294,7 @@ b) Taxa de câmbio a aplicar para efeitos da conversão na operação de pagamen
 
 2 - Quando o utilizador do serviço de pagamento não seja um consumidor, as partes podem afastar a aplicação, no todo ou em parte, do disposto no n.º 3 do artigo 63.º, no n.º 3 do artigo 65.º e nos artigos 70.º, 72.º, 73.º, 74.º, 77.º, 86.º e 87.º e, bem assim, acordar num prazo diferente do fixado no artigo 69.º
 
-3 - O presente capítulo aplica-se sem prejuízo do disposto no Decreto-Lei n.º 133/2009, de 2 de junho, alterado pelo Decreto-Lei n.º 72-A/2010, de 18 de junho, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2008&id=308L0048" title="Link para Directiva da Comunidade Europeia">2008/48/CE</a>, do Parlamento e do Conselho, de 23 de abril, relativa a contratos de crédito aos consumidores.
+3 - O presente capítulo aplica-se sem prejuízo do disposto no Decreto-Lei n.º 133/2009, de 2 de junho, alterado pelo Decreto-Lei n.º 72-A/2010, de 18 de junho, que transpõe para a ordem jurídica interna a Diretiva n.º 2008/48/CE, do Parlamento e do Conselho, de 23 de abril, relativa a contratos de crédito aos consumidores.
 
 4 - A demais legislação respeitante às condições de concessão de crédito ao consumo é aplicável na medida em que contenha disposições não previstas neste capítulo.
 
@@ -3631,17 +3674,19 @@ O disposto nos artigos 55.º e 56.º é aplicável, com as necessárias adaptaç
 
 1 - Sem prejuízo do acesso, pelos utilizadores de serviços de pagamento e pelos portadores de moeda eletrónica, aos meios judiciais competentes, os prestadores de serviços de pagamento e os emitentes de moeda eletrónica devem oferecer aos respetivos utilizadores de serviços de pagamentos e portadores de moeda eletrónica o acesso a meios extrajudiciais eficazes e adequados de reclamação e de reparação de litígios de valor igual ou inferior à alçada dos tribunais de 1.ª instância, respeitantes aos direitos e obrigações estabelecidos nos títulos iii e iv do presente regime jurídico.
 
-2 - A oferta referida no número anterior efetiva-se através da adesão dos prestadores de serviços de pagamento e dos emitentes de moeda eletrónica a pelo menos duas entidades autorizadas a realizar arbitragens ao abrigo da Lei n.º 63/2011, de 14 de dezembro, ou a duas entidades registadas no sistema de registo voluntário de procedimentos de resolução extrajudicial de conflitos de consumo, instituído pelo Decreto-Lei n.º 146/99, de 4 de maio.
+2 -  A oferta referida no número anterior efetiva-se através da adesão dos prestadores de serviços de pagamento e dos emitentes de moeda eletrónica a pelo menos duas entidades autorizadas a realizar arbitragens ao abrigo da Lei n.º 63/2011, de 14 de dezembro, e do Decreto-Lei n.º 425/86, de 27 de dezembro, ou a duas entidades registadas no sistema de registo voluntário de procedimentos de resolução extrajudicial de conflitos de consumo, instituído pelo Decreto-Lei n.º 146/99, de 4 de maio.
 
-3 - As entidades escolhidas pelos prestadores de serviços de pagamento e pelos emitentes de moeda eletrónica devem observar os princípios aplicáveis aos organismos responsáveis pela resolução extrajudicial de conflitos de consumo estabelecidos na Recomendação da Comissão, n.º <a href="eurlex.asp?ano=1998&id=398H0257" title="Link para Recomendação da Comunidade Europeia">98/257/CE</a>, de 30 de março.
+3 - As entidades escolhidas pelos prestadores de serviços de pagamento e pelos emitentes de moeda eletrónica devem observar os princípios aplicáveis aos organismos responsáveis pela resolução extrajudicial de conflitos de consumo estabelecidos na Recomendação da Comissão, n.º 98/257/CE, de 30 de março.
 
-4 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica podem, em complemento à oferta dos meios anteriormente referidos, submeter os litígios mencionados no n.º 1 à intervenção de um provedor do cliente ou de entidade análoga, designado de acordo com os princípios formulados na Recomendação da Comissão, n.º <a href="eurlex.asp?ano=1998&id=398H0257" title="Link para Recomendação da Comunidade Europeia">98/257/CE</a>, de 30 de março.
+4 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica podem, em complemento à oferta dos meios anteriormente referidos, submeter os litígios mencionados no n.º 1 à intervenção de um provedor do cliente ou de entidade análoga, designado de acordo com os princípios formulados na Recomendação da Comissão, n.º 98/257/CE, de 30 de março.
 
 5 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica devem ainda assegurar que a resolução de litígios transfronteiras seja encaminhada para entidade signatária do protocolo de adesão à rede FIN-NET de cooperação na resolução extrajudicial de litígios transfronteiras no sector financeiro, podendo a escolha recair sobre uma das entidades mencionadas nos números anteriores.
 
 6 - Os prestadores de serviços de pagamento e os emitentes de moeda eletrónica comunicam ao Banco de Portugal as entidades a que hajam aderido nos termos do n.º 2, no prazo de 15 dias após a adesão.
 
 7 - O disposto no presente artigo não é aplicável aos prestadores serviços de pagamento e aos emitentes de moeda eletrónica indicados, respetivamente, nas alíneas h) e i) do n.º 1 do artigo 7.º e nas alíneas f) e g) do n.º 1 do artigo 7.º-A.
+
+> Retificado pelo/a [Declaração de Retificação n.º 1-A/2013 - Diário da República n.º 3/2013, 1º Suplemento, Série I de 2013-01-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-a-2013-249070), produz efeitos a partir de 2012-11-08
 
 ###### Artigo 93.º — Reclamação para o Banco de Portugal
 

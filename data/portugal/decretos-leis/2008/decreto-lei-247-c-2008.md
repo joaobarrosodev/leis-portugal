@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2008-12-30'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-247-c-2008.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2025-10-29'
   versions:
   - date: '2008-12-30'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/247-c/2008/p/cons/20090227/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/247-c/2008/p/cons/20090227/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-168384077
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-168384077
-  retrieved_at: '2026-10-22T13:35:40Z'
+  retrieved_at: '2026-12-18T10:18:56Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-10-29T00:00:00Z'
 integrity:
-  source_sha256: 6340af1439444ca427ebc2f4a7e28eb8a739855895e8e3453190b879c4b82ec1
+  source_sha256: 7f1e1eb9799cb765f07007bbe6a86d8124849b953c82dc27542ffbe65143cbb1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:35:40Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-247-c-2008.versoes.json.
+  generated_at: '2026-12-18T10:18:56Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-247-c-2008.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -120,7 +125,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:35:40Z'
+  checked_at: '2026-12-18T10:18:56Z'
   warnings: []
   errors: []
 ---
@@ -389,7 +394,7 @@ Base XVII
 
 1 - Compete à concessionária organizar o serviço de cobrança das portagens por forma que a mesma seja feita com a maior eficiência e segurança e o mínimo de incomodidade e perda de tempo para os utentes das auto-estradas.
 
-2 - O sistema de cobrança electrónica de portagem tem de permitir a interoperabilidade com outros sistemas actualmente em utilização nas concessões nacionais, bem como a compatibilidade com o disposto na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0052" title="Link para Directiva da Comunidade Europeia">2004/52/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à interoperabilidade dos sistemas electrónicos de portagem rodoviária na Comunidade.
+2 - O sistema de cobrança electrónica de portagem tem de permitir a interoperabilidade com outros sistemas actualmente em utilização nas concessões nacionais, bem como a compatibilidade com o disposto na Directiva n.º 2004/52/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à interoperabilidade dos sistemas electrónicos de portagem rodoviária na Comunidade.
 
 3 - As formas de pagamento das portagens incluem, obrigatoriamente, linhas de pagamento manual e automático, devendo ser compatíveis com os sistemas de pagamento em vigor na rede nacional concessionada, ou outras que o concedente autorize.
 
@@ -511,7 +516,7 @@ h) Áreas de serviço, de repouso e centro de assistência e manutenção;
 
 i) Auditoria de segurança rodoviária ao projecto.
 
-2 - Os estudos de impacte ambiental dão cumprimento à legislação nacional e comunitária neste domínio, designadamente à Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0011" title="Link para Directiva da Comunidade Europeia">97/11/CE</a>, do Conselho, de 3 de Março, e ao Decreto-Lei n.º 69/2000, de 3 de Maio, prevendo, identificando e avaliando os potenciais impactes resultantes das fases de construção e exploração, apresentando as correspondentes medidas mitigadoras e compensatórias e os sistemas de monitorização para controlo efectivo dessas medidas, bem como os planos de monitorização que se revelem necessários.
+2 - Os estudos de impacte ambiental dão cumprimento à legislação nacional e comunitária neste domínio, designadamente à Directiva n.º 97/11/CE, do Conselho, de 3 de Março, e ao Decreto-Lei n.º 69/2000, de 3 de Maio, prevendo, identificando e avaliando os potenciais impactes resultantes das fases de construção e exploração, apresentando as correspondentes medidas mitigadoras e compensatórias e os sistemas de monitorização para controlo efectivo dessas medidas, bem como os planos de monitorização que se revelem necessários.
 
 3 - Os estudos de impacte ambiental são apresentados conjuntamente com os estudos prévios e projectos, para que o InIR, enquanto entidade licenciadora, os possa endereçar ao Ministério com a tutela do Ambiente para avaliação ambiental, de acordo com a legislação em vigor, sem prejuízo da posição de proponente atribuída à concessionária, tal como definido na lei.
 
@@ -1053,6 +1058,18 @@ São republicadas, em anexo, que faz parte integrante do presente decreto-lei, a
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
 
+Visto e aprovado em Conselho de Ministros de 23 de Dezembro de 2008. - José Sócrates Carvalho Pinto de Sousa - Emanuel Augusto dos Santos - Mário Lino Soares Correia.
+
+Promulgado em 30 de Dezembro de 2008.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 30 de Dezembro de 2008.
+
+Pelo Primeiro-Ministro, Fernando Teixeira dos Santos, Ministro de Estado e das Finanças.
+
 ## Anexo — Republicação
 
 Republicação das bases da concessão de construção, conservação e exploração de auto-estradas atribuída à BRISA - Auto-Estradas de Portugal, S. A.
@@ -1097,13 +1114,13 @@ b) Construídas pelo Estado e sem ficarem sujeitas a portagens:
 
 Auto-Estrada do Norte - lanço Carvalhos-Santo Ovídio, com a extensão de 4,4 km, e lanço Lisboa-Alverca, com a extensão de 13 km;
 
-Auto-Estrada do Sul - lanço entre o extremo sul do nó da via rápida para a Costa da Caparica e o nó do Fogueteiro, com 9 km de extensão;
+Auto-Estrada do Sul - lanço entre o nó da via rápida para a Costa da Caparica e o nó do Fogueteiro, com 9,6 km de extensão;
 
 Auto-Estrada da Costa do Estoril - lanço Lisboa-Estádio Nacional, excluindo o Viaduto de Duarte Pacheco, com 8,1 km de extensão;
 
-Auto-estrada Figueira da Foz-Coimbra (Norte) - lanço Figueira da Foz-Santa Eulália, com 12 km de extensão;
+Auto-Estrada Figueira da Foz-Coimbra (Norte) - lanço Figueira da Foz-Santa Eulália, com 12 km de extensão;
 
-Auto-estrada Marateca-Caia - lanço Elvas-Caia, com a extensão de 19,1 km;
+Auto-Estrada Marateca-Caia - lanço Elvas-Caia, com a extensão de 19,1 km.
 
 c) Construídas pela concessionária e ficando sujeitas ao regime de portagem, a cobrar pela concessionária, ainda que constituindo receita da EP - Estradas de Portugal, S. A., apenas a partir da data de entrada em serviço dos respectivos aumentos de vias e de determinação expressa do concedente:
 
@@ -1123,7 +1140,11 @@ Circular Sul de Braga e sua ligação à A 3 - compreendendo uma extensão total
 
 e) Construídas pela concessionária e ficando sujeitas ao regime de portagem, que constitui igualmente receita da concessionária:
 
-Auto-estrada Porto-Valença:
+Auto-Estrada do Norte:
+
+Ligação à plataforma logística de Lisboa Norte, com a extensão de 1,3 km;
+
+Auto-Estrada Porto-Valença:
 
 Braga Sul-Celeirós, com a extensão de 2,2 km;
 
@@ -1133,9 +1154,7 @@ Auto-estrada Setúbal-Montijo:
 
 Ligação do Alto da Guerra, na N 10, à A 12, com a extensão de 4,3 km;
 
-Ligação à plataforma logística Lisboa Norte;
-
-Ligação à plataforma logística do Poceirão.
+Ligação à plataforma logística do Poceirão, com a extensão de 1,7 km.
 
 3 - As auto-estradas indicadas nos precedentes n.os 1 e 2 consideram-se divididas nos lanços e sublanços referidos no quadro constante do n.º 1 da base vii.
 
@@ -1156,6 +1175,8 @@ b) Enquanto não estiver prevista a construção do lanço ou sublanço que lhe 
 7 - Os traçados de cada um dos lanços ou sublanços, bem como os respectivos nós e ramais de ligação, serão os que figurarem nos projectos aprovados.
 
 8 - (Revogado.)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-B/2009 - Diário da República n.º 41/2009, 1º Suplemento, Série I de 2009-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-b-2009-260665), produz efeitos a partir de 2008-12-31
 
 ###### Base II — Princípios a que deve obedecer a concessão
 
@@ -1211,13 +1232,15 @@ b) As pontes e viadutos nela incorporados e os terrenos para implantação das p
 
 ###### Base VII — Programa de execução das auto-estradas
 
-1 - Os lanços e sublanços referidos na base i abriram ou serão abertos ao tráfego o mais tardar nos semestres constantes do quadro seguinte:
+1 - Os lanços e sublanços referidos na base I abriram ou serão abertos ao tráfego o mais tardar nos semestres constantes do quadro seguinte:
 
 (ver documento original)
 
 2 - A divisão em lanços ou sublanços ou as datas de abertura ao tráfego que constam do quadro do número anterior poderão ser alteradas por resolução do Conselho de Ministros, mediante pedido devidamente fundamentado da concessionária.
 
 3 - (Revogado.)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-B/2009 - Diário da República n.º 41/2009, 1º Suplemento, Série I de 2009-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-b-2009-260665), produz efeitos a partir de 2008-12-31
 
 ###### Base VIII — Integração na concessão de auto-estradas construídas pelo Estado
 
@@ -1355,7 +1378,7 @@ IPC(p-n) - valor do índice de preços no consumidor, sem habitação, para o co
 
 1 - Compete à concessionária organizar o serviço de cobrança das portagens por forma que a mesma seja feita com a maior eficiência e segurança e o mínimo de incomodidade e perda de tempo para os utentes das auto-estradas.
 
-2 - O sistema de cobrança electrónica de portagem tem de permitir a interoperabilidade com outros sistemas actualmente em utilização nas concessões nacionais, bem como a compatibilidade com o disposto na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0052" title="Link para Directiva da Comunidade Europeia">2004/52/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa à interoperabilidade dos sistemas electrónicos de portagem rodoviária na Comunidade.
+2 - O sistema de cobrança electrónica de portagem tem de permitir a interoperabilidade com outros sistemas actualmente em utilização nas concessões nacionais, bem como a compatibilidade com o disposto na Directiva n.º 2004/52/CE, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa à interoperabilidade dos sistemas electrónicos de portagem rodoviária na Comunidade.
 
 3 - As formas de pagamento das portagens incluem, obrigatoriamente, linhas de pagamento manual e automático, devendo ser compatíveis com os sistemas de pagamento em vigor na rede nacional concessionada, ou outras que o concedente autorize.
 
@@ -1483,7 +1506,7 @@ h) Áreas de serviço, de repouso e centro de assistência e manutenção;
 
 i) Auditoria de segurança rodoviária ao projecto.
 
-2 - Os estudos de impacte ambiental dão cumprimento à legislação nacional e comunitária neste domínio, designadamente à Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0011" title="Link para Directiva da Comunidade Europeia">97/11/CE</a>, do Conselho, de 3 de Março de 1997, e ao Decreto-Lei n.º 69/2000, de 3 de Maio, prevendo, identificando e avaliando os potenciais impactes resultantes das fases de construção e exploração, apresentando as correspondentes medidas mitigadoras e compensatórias e os sistemas de monitorização para controle efectivo dessas medidas, bem como os planos de monitorização que se revelem necessários.
+2 - Os estudos de impacte ambiental dão cumprimento à legislação nacional e comunitária neste domínio, designadamente à Directiva n.º 97/11/CE, do Conselho, de 3 de Março de 1997, e ao Decreto-Lei n.º 69/2000, de 3 de Maio, prevendo, identificando e avaliando os potenciais impactes resultantes das fases de construção e exploração, apresentando as correspondentes medidas mitigadoras e compensatórias e os sistemas de monitorização para controle efectivo dessas medidas, bem como os planos de monitorização que se revelem necessários.
 
 3 - Os estudos de impacte ambiental são apresentados conjuntamente com os estudos prévios e projectos, para que o InIR, enquanto entidade licenciadora, os possa endereçar ao ministério com a tutela do ambiente para avaliação ambiental, de acordo com a legislação em vigor, sem prejuízo da posição de proponente atribuída à concessionária, tal como definido na lei.
 

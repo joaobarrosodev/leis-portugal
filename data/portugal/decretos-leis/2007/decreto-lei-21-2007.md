@@ -97,7 +97,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/21/2007/p/cons/20131231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34522875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34522875
-  retrieved_at: '2026-10-22T11:48:39Z'
+  retrieved_at: '2026-12-18T10:17:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -108,7 +108,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:39Z'
+  generated_at: '2026-12-18T10:17:47Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-21-2007.versoes.json.
 reuse:
   status: permitted
@@ -176,7 +176,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:39Z'
+  checked_at: '2026-12-18T10:17:47Z'
   warnings: []
   errors: []
 ---
@@ -191,13 +191,17 @@ Neste contexto, aproveita-se o ensejo para reformular igualmente o procedimento 
 
 Para garantir uma clara definição e percepção do quadro legal aplicável às situações de renúncia à isenção do IVA nas operações imobiliárias, as regras que definem as formalidades e as condições para o exercício da renúncia, bem como os procedimentos a adoptar na sequência da mesma, continuam a constar de um regime jurídico autónomo.
 
-Para além de uma definição mais rigorosa das situações susceptíveis de renúncia à isenção, o regime prevê, nos casos de transmissão de imóveis com opção pela tributação, que o IVA seja devido ao Estado pelos respectivos adquirentes. Por sua vez, no sentido de prevenir eventuais práticas que resultem numa fixação artificial do valor da transacção ou da locação com renúncia à isenção, passa a estabelecer-se que o respectivo valor tributável corresponde ao valor normal de mercado dessas operações, sempre que existam relações especiais entre os intervenientes e qualquer deles apresente limitações do direito à dedução. Estas duas medidas inserem-se, aliás, no quadro das possibilidades dadas aos Estados membros na Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0388" title="Link para Directiva da Comunidade Europeia">77/388/CEE</a>, do Conselho, de 17 de Maio (Sexta Directiva do IVA), na sequência das alterações promovidas pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0069" title="Link para Directiva da Comunidade Europeia">2006/69/CE</a>, do Conselho, de 24 de Julho, que veio consagrar algumas medidas destinadas a simplificar a cobrança do imposto e a combater a fraude e a evasão fiscais.
+Para além de uma definição mais rigorosa das situações susceptíveis de renúncia à isenção, o regime prevê, nos casos de transmissão de imóveis com opção pela tributação, que o IVA seja devido ao Estado pelos respectivos adquirentes. Por sua vez, no sentido de prevenir eventuais práticas que resultem numa fixação artificial do valor da transacção ou da locação com renúncia à isenção, passa a estabelecer-se que o respectivo valor tributável corresponde ao valor normal de mercado dessas operações, sempre que existam relações especiais entre os intervenientes e qualquer deles apresente limitações do direito à dedução. Estas duas medidas inserem-se, aliás, no quadro das possibilidades dadas aos Estados membros na Directiva n.º 77/388/CEE, do Conselho, de 17 de Maio (Sexta Directiva do IVA), na sequência das alterações promovidas pela Directiva n.º 2006/69/CE, do Conselho, de 24 de Julho, que veio consagrar algumas medidas destinadas a simplificar a cobrança do imposto e a combater a fraude e a evasão fiscais.
 
-Fora do âmbito das operações previstas nos n.os 30 e 31 do artigo 9.º do Código do IVA, mas ainda no domínio de algumas prestações de serviços relativas a bens imóveis, nomeadamente nos trabalhos de construção civil realizados por empreiteiros e subempreiteiros, o presente decreto-lei vem adoptar, de igual modo, uma outra faculdade conferida pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0069" title="Link para Directiva da Comunidade Europeia">2006/69/CE</a>, do Conselho, de 24 de Julho. Assim, por via da inversão do sujeito passivo, passa a caber aos adquirentes ou destinatários daqueles serviços, quando se configurem como sujeitos passivos com direito à dedução total ou parcial do imposto, proceder à liquidação do IVA devido, o qual poderá ser também objecto de dedução nos termos gerais. Com esta medida, visam acautelar-se algumas situações que redundam em prejuízo do erário público, actualmente decorrentes do nascimento do direito à dedução do IVA suportado, sem que esse imposto chegue a ser entregue nos cofres do Estado.
+Fora do âmbito das operações previstas nos n.os 30 e 31 do artigo 9.º do Código do IVA, mas ainda no domínio de algumas prestações de serviços relativas a bens imóveis, nomeadamente nos trabalhos de construção civil realizados por empreiteiros e subempreiteiros, o presente decreto-lei vem adoptar, de igual modo, uma outra faculdade conferida pela Directiva n.º 2006/69/CE, do Conselho, de 24 de Julho. Assim, por via da inversão do sujeito passivo, passa a caber aos adquirentes ou destinatários daqueles serviços, quando se configurem como sujeitos passivos com direito à dedução total ou parcial do imposto, proceder à liquidação do IVA devido, o qual poderá ser também objecto de dedução nos termos gerais. Com esta medida, visam acautelar-se algumas situações que redundam em prejuízo do erário público, actualmente decorrentes do nascimento do direito à dedução do IVA suportado, sem que esse imposto chegue a ser entregue nos cofres do Estado.
 
 Assim:
 
 No uso da autorização legislativa concedida pelo n.º 3 do artigo 45.º da Lei n.º 60-A/2005, de 30 de Dezembro, e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 174.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
+> Alterado pelo/a Artigo 142.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 ###### Artigo 1.º — Alteração ao Código do Imposto sobre o Valor Acrescentado
 

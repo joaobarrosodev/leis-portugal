@@ -259,7 +259,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/74/2006/p/cons/20260720/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-75326440
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-75326440
-  retrieved_at: '2026-11-20T13:50:15Z'
+  retrieved_at: '2026-12-18T10:16:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-09T00:00:00Z'
@@ -270,7 +270,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:50:15Z'
+  generated_at: '2026-12-18T10:16:09Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-74-2006.versoes.json.
 reuse:
   status: permitted
@@ -383,16 +383,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:50:15Z'
+  checked_at: '2026-12-18T10:16:09Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 74/2006
-
-Decreto-Lei n.º 74/2006
-
-de 24 de Março
 
 O Programa do XVII Governo estabeleceu como um dos objectivos essenciais da política para o ensino superior, no período de 2005-2009, garantir a qualificação dos portugueses no espaço europeu, concretizando o Processo de Bolonha oportunidade única para incentivar a frequência do ensino superior, melhorar a qualidade e a relevância das formações oferecidas, fomentar a mobilidade dos nossos estudantes e diplomados e a internacionalização das nossas formações.
 
@@ -436,7 +432,7 @@ A análise da experiência europeia mostra que ao 1.º ciclo correspondem, por n
 
 Para algumas profissões - poucas - são internacionalmente exigidas formações mais longas, correspondentes a quatro, cinco ou seis anos curriculares de trabalho.
 
-Contam-se neste grupo, desde logo, aquelas que são objecto de normas comunitárias de coordenação das condições mínimas de formação, como as constantes da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0036" title="Link para Directiva da Comunidade Europeia">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de Setembro (Jornal Oficial, n.º L 255, de 30 de Setembro de 2005), onde se incluem os médicos, os enfermeiros responsáveis por cuidados gerais, os médicos dentistas, os médicos veterinários, os enfermeiros especializados em saúde materna e obstetrícia, os farmacêuticos e os arquitectos.
+Contam-se neste grupo, desde logo, aquelas que são objecto de normas comunitárias de coordenação das condições mínimas de formação, como as constantes da Directiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de Setembro (Jornal Oficial, n.º L 255, de 30 de Setembro de 2005), onde se incluem os médicos, os enfermeiros responsáveis por cuidados gerais, os médicos dentistas, os médicos veterinários, os enfermeiros especializados em saúde materna e obstetrícia, os farmacêuticos e os arquitectos.
 
 Por outro lado, aquelas cuja duração mais longa resulta de uma prática estável e consolidada na União Europeia, como é o caso de algumas áreas de engenharia de concepção.
 
@@ -2324,6 +2320,8 @@ c) Prevejam que o pessoal docente que assegura a ministração do ciclo de estud
 
 2 - O financiamento público de um ciclo de estudos de um estabelecimento de ensino superior é decidido no quadro legalmente em vigor tendo em consideração o ordenamento da rede de formação superior.
 
+> Nota: [Artigo 76.º, Decreto-Lei n.º 214/2026 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2026-1192107480) A revogação deste artigo só produz efeitos após a entrada em vigor dos atos legislativos que regulam as respetivas matérias.
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 ###### Artigo 57.º — Requisitos para a acreditação
@@ -2355,6 +2353,8 @@ a) Admitir a aplicação de valores inferiores aos fixados nos artigos 6.º, 16.
 b) Fixar um prazo para efeitos de demonstração do cumprimento integral dos requisitos gerais e especiais de acreditação, admitindo que tal cumprimento seja feito de modo progressivo ao longo dos anos iniciais de funcionamento do ciclo de estudos;
 
 c) Considerar como especialista de reconhecida experiência e competência profissional, para efeitos de acreditação de ciclos de estudos no ensino politécnico, aquele que seja detentor de um grau académico e exerça ou tenha exercido profissão na área em que leciona ou se propõe lecionar, possuindo, no mínimo, 10 anos de experiência profissional nessa área, com exercício efetivo durante, pelo menos, cinco anos nos últimos 10 anos, e um currículo profissional de qualidade e relevância comprovadas, devidamente confirmado e aceite pelo órgão técnico-científico da instituição de ensino superior.
+
+> Nota: [Artigo 25.º, Decreto-Lei n.º 13/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2022-177528434) O disposto no n.º 5 do presente artigo, na sua redação atual, é aplicável ao Ensino Superior Público Policial (ESPOL), até ao termo do ano letivo de 2024-2025.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), em vigor a partir de 2018-08-17
 

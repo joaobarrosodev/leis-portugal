@@ -85,7 +85,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/173/2008/p/cons/20130830/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34502075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34502075
-  retrieved_at: '2026-10-22T13:12:11Z'
+  retrieved_at: '2026-12-18T10:19:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-08-19T00:00:00Z'
@@ -96,7 +96,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:12:11Z'
+  generated_at: '2026-12-18T10:19:12Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-173-2008.versoes.json.
 reuse:
   status: permitted
@@ -154,6 +154,18 @@ relationships:
   target: celex:32008L0001
   label: null
   source: http://data.europa.eu/eli/dir/2008/1/oj
+- type: transposes
+  target: celex:31996L0061
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0035
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0001
+  label: null
+  source: null
 article_structure:
   article_count: 38
   section_count: 9
@@ -163,14 +175,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:12:11Z'
+  checked_at: '2026-12-18T10:19:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 173/2008
 
-O Decreto-Lei n.º 194/2000, de 21 de Agosto, aprovou o regime jurídico relativo à prevenção e controlo integrados da poluição, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>, do Conselho, de 24 de Setembro, relativa à prevenção e controlo integrados da poluição a qual foi, entretanto, alterada pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0035" title="Link para Directiva da Comunidade Europeia">2003/35/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, relativa à participação do público na elaboração de certos planos e programas relativos ao ambiente, e posteriormente codificada pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0001" title="Link para Directiva da Comunidade Europeia">2008/1/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Janeiro.
+O Decreto-Lei n.º 194/2000, de 21 de Agosto, aprovou o regime jurídico relativo à prevenção e controlo integrados da poluição, transpondo para a ordem jurídica interna a Directiva n.º 96/61/CE, do Conselho, de 24 de Setembro, relativa à prevenção e controlo integrados da poluição a qual foi, entretanto, alterada pela Directiva n.º 2003/35/CE, do Parlamento Europeu e do Conselho, de 26 de Maio, relativa à participação do público na elaboração de certos planos e programas relativos ao ambiente, e posteriormente codificada pela Directiva n.º 2008/1/CE, do Parlamento Europeu e do Conselho, de 15 de Janeiro.
 
 Da experiência colhida nos oito anos de vigência do regime jurídico em apreço, resulta a necessidade de proceder à sua actualização por forma a adequar e tornar mais célere o procedimento de licença ambiental nele previsto, harmonizando-o com outros regimes jurídicos que prevêem, igualmente, procedimentos de licenciamento ou autorização de instalações, designadamente o regime de exercício da actividade industrial (REAI) e o regime de exercício da actividade pecuária (REAP), num esforço de simplificação legislativa e administrativa com vista à obtenção de ganhos de eficiência.
 
@@ -200,7 +212,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime de prevenção e controlo integrados da poluição proveniente de certas actividades e o estabelecimento de medidas destinadas a evitar ou, quando tal não for possível, a reduzir as emissões dessas actividades para o ar, a água ou o solo, a prevenção e controlo do ruído e a produção de resíduos, tendo em vista alcançar um nível elevado de protecção do ambiente no seu todo, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>, do Conselho, de 24 de Setembro, relativa à prevenção e controlo integrados da poluição, com as alterações que lhe foram introduzidas pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0035" title="Link para Directiva da Comunidade Europeia">2003/35/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, relativa à participação do público na elaboração de certos planos e programas relativos ao ambiente, codificada pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0001" title="Link para Directiva da Comunidade Europeia">2008/1/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Janeiro, relativa à prevenção e controlo integrados da poluição.
+O presente decreto-lei estabelece o regime de prevenção e controlo integrados da poluição proveniente de certas actividades e o estabelecimento de medidas destinadas a evitar ou, quando tal não for possível, a reduzir as emissões dessas actividades para o ar, a água ou o solo, a prevenção e controlo do ruído e a produção de resíduos, tendo em vista alcançar um nível elevado de protecção do ambiente no seu todo, transpondo para a ordem jurídica interna a Directiva n.º 96/61/CE, do Conselho, de 24 de Setembro, relativa à prevenção e controlo integrados da poluição, com as alterações que lhe foram introduzidas pela Directiva n.º 2003/35/CE, do Parlamento Europeu e do Conselho, de 26 de Maio, relativa à participação do público na elaboração de certos planos e programas relativos ao ambiente, codificada pela Directiva n.º 2008/1/CE, do Parlamento Europeu e do Conselho, de 15 de Janeiro, relativa à prevenção e controlo integrados da poluição.
 
 > Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
@@ -1015,6 +1027,8 @@ c) 750 porcas reprodutoras;
 6.8 - Instalações para a produção de carbono (carvões minerais) ou electrografite por combustão ou grafitação;
 
 6.9 - Captura de fluxos de CO (índice 2) provenientes de instalações abrangidas pelo presente decreto-lei, para efeitos de armazenamento geológico nos termos do regime jurídico relativo ao armazenamento geológico de dióxido de carbono.
+
+> Nota: [Anexo I, Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546) O presente decreto-lei encontra-se revogado pelo Decreto-Lei n.º 127/2013, de 30 de agosto, com exceção do presente anexo, nos termos do n.º 3 do artigo 117.º, deste.
 
 > Alterado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 60/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2012-553447), em vigor a partir de 2012-03-15
 

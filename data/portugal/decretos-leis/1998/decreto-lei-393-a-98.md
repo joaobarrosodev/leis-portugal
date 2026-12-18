@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/393-a/1998/p/cons/20150427/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-168453645
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-168453645
-  retrieved_at: '2026-10-22T12:44:25Z'
+  retrieved_at: '2026-12-18T10:07:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 28cd60e45fd643ec0833d9c585c6316a473a889a74b73c9584f0e7ba71808ec7
+  source_sha256: 9261345ecac887109b6f1beb47be0e41b8156828d9ca6ffba7f8d472b6568b8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:44:25Z'
+  generated_at: '2026-12-18T10:07:17Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-393-a-98.versoes.json.
 reuse:
   status: permitted
@@ -148,16 +148,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:44:25Z'
+  checked_at: '2026-12-18T10:07:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 393-A/98
-
-Decreto-Lei n.º 393-A/98
-
-de 4 de Dezembro
 
 O Governo decidiu acelerar o programa de execução do Plano Rodoviário Nacional, de modo a concluir, até ao ano 2000, a construção da rede fundamental e de grande parte da rede complementar, como forma de atingir aquele propósito.
 
@@ -279,7 +275,7 @@ i') Sublanço - troço viário de Auto-Estrada entre dois nós de ligação cons
 
 j') Taxa Interna de Rentabilidade (TIR) para os accionistas - TIR anual nominal dos fundos disponibilizados pelos accionistas e do cash-flow distribuído aos accionistas (designadamente sob a forma de juros de suprimentos, reembolso de suprimentos, dividendos pagos ou reservas distribuídas), a preços correntes, durante todo o período da Concessão, nos termos constantes do Caso Base;
 
-l') Terceiras Entidades - entidades que não sejam membros do Agrupamento nem empresas associadas daquele, tal como definidas no n.º 4 do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0037" title="Link para Directiva da Comunidade Europeia">93/37/CEE</a>, do Conselho, de 14 de Julho de 1993;
+l') Terceiras Entidades - entidades que não sejam membros do Agrupamento nem empresas associadas daquele, tal como definidas no n.º 4 do artigo 3.º da Directiva n.º 93/37/CEE, do Conselho, de 14 de Julho de 1993;
 
 m') Termo da Concessão - extinção do Contrato de Concessão, independentemente do motivo pelo qual a mesma ocorra.
 
@@ -583,7 +579,7 @@ a) Vedação - as Auto-Estradas serão vedadas em toda a sua extensão, utilizan
 
 b) Sinalização - será estabelecida a sinalização, horizontal, vertical e variável, indispensável para a conveniente orientação e segurança da circulação, segundo as normas em uso na JAE;
 
-c) Equipamentos de segurança - serão instaladas guardas e outros equipamentos de segurança, nomeadamente no limite da plataforma da Auto-Estrada junto dos aterros com altura superior a 3 m, no separador quando tenha largura inferior a 9 m, bem como na protecção a obstáculos próximos da plataforma ou nos casos previstos na Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0189" title="Link para Directiva da Comunidade Europeia">83/189/CEE</a>;
+c) Equipamentos de segurança - serão instaladas guardas e outros equipamentos de segurança, nomeadamente no limite da plataforma da Auto-Estrada junto dos aterros com altura superior a 3 m, no separador quando tenha largura inferior a 9 m, bem como na protecção a obstáculos próximos da plataforma ou nos casos previstos na Directiva n.º 83/189/CEE;
 
 d) Integração e enquadramento paisagístico - a integração das Auto-Estradas na paisagem e o seu enquadramento adaptado à região que atravessam serão objecto de projectos especializados que contemplem a implantação do traçado, a modulação dos taludes e o revestimento quer destes quer das margens, separador e Áreas de Serviço;
 

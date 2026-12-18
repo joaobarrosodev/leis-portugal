@@ -110,7 +110,8 @@
     "127001309",
     "127001310",
     "127001311"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -119,8 +120,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2016-10-01",
-   "changed_by": [],
-   "markdown": "Lei n.º 19/2006\n\nde 12 de Junho\n\nRegula o acesso à informação sobre ambiente, transpondo para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0004\" title=\"Link para Directiva da Comunidade Europeia\">2003/4/CE</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
+   ],
+   "markdown": "Regula o acesso à informação sobre ambiente, transpondo para a ordem jurídica interna a Directiva n.º 2003/4/CE, do Parlamento Europeu e do Conselho, de 28 de Janeiro.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
   },
   "70456956": {
    "fragment_id": "70462211",
@@ -128,7 +131,7 @@
    "heading": "Artigo 1.º — Âmbito e objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Âmbito e objecto\n\nA presente lei regula o acesso à informação sobre ambiente, na posse de autoridades públicas ou detida em seu nome, e estabelece as condições para o seu exercício, transpondo para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0004\" title=\"Link para Directiva da Comunidade Europeia\">2003/4/CE</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro, relativa ao acesso do público às informações sobre ambiente e que revoga a Directiva n.º <a href=\"eurlex.asp?ano=1990&id=390L0313\" title=\"Link para Directiva da Comunidade Europeia\">90/313/CEE</a>, do Conselho."
+   "markdown": "###### Artigo 1.º — Âmbito e objecto\n\nA presente lei regula o acesso à informação sobre ambiente, na posse de autoridades públicas ou detida em seu nome, e estabelece as condições para o seu exercício, transpondo para a ordem jurídica interna a Directiva n.º 2003/4/CE, do Parlamento Europeu e do Conselho, de 28 de Janeiro, relativa ao acesso do público às informações sobre ambiente e que revoga a Directiva n.º 90/313/CEE, do Conselho."
   },
   "70456957": {
    "fragment_id": "70462212",
@@ -288,7 +291,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 19/2006\n\nde 12 de Junho\n\nRegula o acesso à informação sobre ambiente, transpondo para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0004\" title=\"Link para Directiva da Comunidade Europeia\">2003/4/CE</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "Regula o acesso à informação sobre ambiente, transpondo para a ordem jurídica interna a Directiva n.º 2003/4/CE, do Parlamento Europeu e do Conselho, de 28 de Janeiro.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "70467877": {
    "fragment_id": "70462224",
@@ -316,7 +319,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
    ],
-   "markdown": "###### Artigo 1.º — Âmbito e objecto\n\nA presente lei regula o acesso à informação sobre ambiente, na posse de autoridades públicas ou detida em seu nome, e estabelece as condições para o seu exercício, transpondo para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0004\" title=\"Link para Directiva da Comunidade Europeia\">2003/4/CE</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro, relativa ao acesso do público às informações sobre ambiente e que revoga a Directiva n.º <a href=\"eurlex.asp?ano=1990&id=390L0313\" title=\"Link para Directiva da Comunidade Europeia\">90/313/CEE</a>, do Conselho.\n\n> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
+   "markdown": "###### Artigo 1.º — Âmbito e objecto\n\nA presente lei regula o acesso à informação sobre ambiente, na posse de autoridades públicas ou detida em seu nome, e estabelece as condições para o seu exercício, transpondo para a ordem jurídica interna a Directiva n.º 2003/4/CE, do Parlamento Europeu e do Conselho, de 28 de Janeiro, relativa ao acesso do público às informações sobre ambiente e que revoga a Directiva n.º 90/313/CEE, do Conselho.\n\n> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
   },
   "127001292": {
    "fragment_id": "70462212",

@@ -141,18 +141,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/1998/p/cons/20240119/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-215604026
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-215604026
-  retrieved_at: '2026-10-22T13:20:20Z'
+  retrieved_at: '2026-12-18T10:07:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-12-13T00:00:00Z'
 integrity:
-  source_sha256: 841a1178a8f8c5455c469820b0709eba18889f27d50fd6fa9e1792ad1fc1429b
+  source_sha256: f8ea5607417a620876f06b5af1c043032953d9c9ca669f2cd5aa416f434a0dc5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:20:20Z'
+  generated_at: '2026-12-18T10:07:28Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-176-98.versoes.json.
 reuse:
   status: permitted
@@ -192,6 +192,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31985L0384
+  label: null
+  source: null
+- type: transposes
   target: celex:32000L0031
   label: null
   source: null
@@ -208,16 +212,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:20:20Z'
+  checked_at: '2026-12-18T10:07:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 176/98
-
-Decreto-Lei n.º 176/98
-
-de 3 de Julho
 
 O aumento significativo do número de licenciados em cursos de arquitectura e áreas afins, e as exigências de elevação dos níveis de formação, impondo uma clara separação entre os conceitos de título académico e título profissional, tornaram necessária uma revisão do Estatuto da Associação dos Arquitectos Portugueses, a qual se designará, doravante, por Ordem dos Arquitectos, tendente a melhor assegurar a representação da profissão, quer na relação com o Estado, quer nas relações com os profissionais da arquitectura.
 
@@ -225,7 +225,7 @@ Partindo do constante alargamento da esfera de intervenção do arquitecto na so
 
 Sem nunca perder de vista a natureza mista das associações públicas profissionais - pública, enquanto prossegue atribuições públicas relativas ao exercício de profissões onde o interesse público está especialmente patente, privada, porque associação representativa dos profissionais inscritos -, a presente revisão do Estatuto da Associação dos Arquitectos Portugueses procurou conciliar as propostas apresentadas pela classe profissional dos arquitectos com os imperativos decorrentes do actual quadro constitucional português.
 
-Entre as alterações mais significativas introduzidas, cumpre assinalar o reforço da descentralização organizativa e, bem assim, da separação entre órgãos executivos e disciplinares, a abertura à criação de áreas de especialização, a redefinição, em conformidade com os princípios estabelecidos no Código de Ética do Conselho dos Arquitectos da Europa, das regras de deontologia profissional, a clarificação das regras sobre processo disciplinar, a consagração do referendo interno como instrumento de aprovação ou de ratificação pela profissão de decisões particularmente relevantes e, de uma maneira geral, todas as alterações tornadas necessárias em função da transposição da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0384" title="Link para Directiva da Comunidade Europeia">85/384/CEE</a>, de 10 de Junho, relativa ao reconhecimento mútuo dos diplomas, certificados e outros títulos do domínio da arquitectura.
+Entre as alterações mais significativas introduzidas, cumpre assinalar o reforço da descentralização organizativa e, bem assim, da separação entre órgãos executivos e disciplinares, a abertura à criação de áreas de especialização, a redefinição, em conformidade com os princípios estabelecidos no Código de Ética do Conselho dos Arquitectos da Europa, das regras de deontologia profissional, a clarificação das regras sobre processo disciplinar, a consagração do referendo interno como instrumento de aprovação ou de ratificação pela profissão de decisões particularmente relevantes e, de uma maneira geral, todas as alterações tornadas necessárias em função da transposição da Directiva n.º 85/384/CEE, de 10 de Junho, relativa ao reconhecimento mútuo dos diplomas, certificados e outros títulos do domínio da arquitectura.
 
 Foi ouvida a Associação dos Arquitectos Portugueses.
 

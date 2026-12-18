@@ -92,18 +92,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/47/2006/p/cons/20190416/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-122116638
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-122116638
-  retrieved_at: '2026-10-22T12:25:55Z'
+  retrieved_at: '2026-12-18T10:14:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8448af8fa2eb510b07dab4b1709c6a0d5d65ca22fced1a109e28e9d0f522e87e
+  source_sha256: 81cb2eab7f31fef57c3d22afca68d2c9b7cce719288be875afcfb33a77ae4714
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:25:55Z'
+  generated_at: '2026-12-18T10:14:08Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-47-2006.versoes.json.
 reuse:
   status: permitted
@@ -176,6 +176,14 @@ relationships:
   target: celex:32010L0026
   label: null
   source: null
+- type: transposes
+  target: celex:31997L0068
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0088
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 13
@@ -185,24 +193,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:25:55Z'
+  checked_at: '2026-12-18T10:14:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 47/2006
 
-Decreto-Lei n.º 47/2006
-
-de 27 de Fevereiro
-
-O Decreto-Lei n.º 432/99, de 25 de Outubro, transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias.
+O Decreto-Lei n.º 432/99, de 25 de Outubro, transpôs para a ordem jurídica interna a Directiva n.º 97/68/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias.
 
 Ficou, assim, estabelecido um sistema de controlo das emissões gasosas e partículas dos motores de ignição por compressão, designados por motores diesel, destinados a equipar determinadas máquinas móveis não rodoviárias.
 
-Considerando que as emissões provenientes dos pequenos motores de ignição comandada, designados por motores a gasolina, instalados em máquinas móveis não rodoviárias contribuem de forma significativa para a degradação da qualidade do ar e reconhecendo a necessidade de proteger a saúde das pessoas, através da tomada de medidas contra a emissão de poluentes gasosos para promover a melhoria da qualidade do ar, o controlo das emissões gasosas foi alargado aos motores de ignição comandada, por via da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0088" title="Link para Directiva da Comunidade Europeia">2002/88/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Dezembro, que altera a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+Considerando que as emissões provenientes dos pequenos motores de ignição comandada, designados por motores a gasolina, instalados em máquinas móveis não rodoviárias contribuem de forma significativa para a degradação da qualidade do ar e reconhecendo a necessidade de proteger a saúde das pessoas, através da tomada de medidas contra a emissão de poluentes gasosos para promover a melhoria da qualidade do ar, o controlo das emissões gasosas foi alargado aos motores de ignição comandada, por via da Directiva n.º 2002/88/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, que altera a Directiva n.º 97/68/CE.
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0088" title="Link para Directiva da Comunidade Europeia">2002/88/CE</a>, no que se refere aos aspectos relacionados com os motores de ignição comandada, procedendo-se, posteriormente, à implementação das disposições relativas aos motores de ignição por compressão, bem como das que se verifiquem indispensáveis à coerência de todo o encadeamento legislativo na matéria.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2002/88/CE, no que se refere aos aspectos relacionados com os motores de ignição comandada, procedendo-se, posteriormente, à implementação das disposições relativas aos motores de ignição por compressão, bem como das que se verifiquem indispensáveis à coerência de todo o encadeamento legislativo na matéria.
 
 Assim:
 
@@ -210,11 +214,13 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 > Nota: [Artigo 16.º, Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905) É revogado o Decreto-Lei n.º 47/2006, de 27 de fevereiro, sem prejuízo do disposto na alínea d) do n.º 3 do artigo 3.º e dos n.os 1 a 3 do artigo 14.º do Decreto-Lei n.º 50/2019. de 16 de abril.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
+
 ###### Artigo 1.º — Objecto
 
 1 - O presente diploma define as condições de colocação no mercado de certos motores de combustão interna de ignição comandada, designados por motores a gasolina, destinados a equipar máquinas móveis não rodoviárias tendo em conta os valores limite estabelecidos para as emissões poluentes gasosas.
 
-2 - Transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0088" title="Link para Directiva da Comunidade Europeia">2002/88/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa às medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias, nomeadamente no que diz respeito aos motores de ignição comandada, designados por motores a gasolina.
+2 - Transpõe para a ordem jurídica interna a Directiva n.º 2002/88/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa às medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias, nomeadamente no que diz respeito aos motores de ignição comandada, designados por motores a gasolina.
 
 > Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
 
@@ -2840,7 +2846,7 @@ Comunicação relativa à:
 
 Extensão/recusa/revogação da homologação (ver nota 1)
 
-de um tipo de motor ou família de tipos de motores no que diz respeito à emissão de poluentes nos termos da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>, com a última redacção que lhe foi dada pela Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0088" title="Link para Directiva da Comunidade Europeia">2002/88/CE</a>.
+de um tipo de motor ou família de tipos de motores no que diz respeito à emissão de poluentes nos termos da Directiva n.º 97/68/CE, com a última redacção que lhe foi dada pela Directiva n.º 2002/88/CE.
 
 Número de homologação: ... Número de extensão: ...
 
@@ -3058,7 +3064,7 @@ e 11*97/68 AA*00/000XX*0003*00
 
 e 1* 97/68 EA*00/000XX*0004*02
 
-(nota 1) Deve ser tida em conta a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+(nota 1) Deve ser tida em conta a Directiva n.º 97/68/CE.
 
 > Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
 

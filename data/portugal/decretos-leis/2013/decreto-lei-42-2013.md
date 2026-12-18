@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/42/2013/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-155903217
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-155903217
-  retrieved_at: '2026-10-22T12:37:37Z'
+  retrieved_at: '2026-12-18T10:24:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a5dac01b075af84433287a8baf8333c2e9e33ebb97de5befd21f906491170bfa
+  source_sha256: b79af752761ef6272d38e6403b38e9b78ea805280031b34a3435b2d268bcaa7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:37Z'
+  generated_at: '2026-12-18T10:24:33Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-42-2013.versoes.json.
 reuse:
   status: permitted
@@ -131,20 +131,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:37Z'
+  checked_at: '2026-12-18T10:24:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 42/2013
 
-Decreto-Lei n.º 42/2013
-
 de 22 de março
 
-O Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0261" title="Link para Regulamento da Comunidade Europeia">261/2012</a>, do Parlamento Europeu e do Conselho, de 14 de março de 2012, altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas, no que diz respeito às relações contratuais no setor do leite e dos produtos lácteos.
+O Regulamento (UE) n.º 261/2012, do Parlamento Europeu e do Conselho, de 14 de março de 2012, altera o Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas, no que diz respeito às relações contratuais no setor do leite e dos produtos lácteos.
 
-Efetivamente, e na sequência, designadamente, das recomendações formuladas pelo Grupo de Peritos de Alto Nível para o Setor Leiteiro, o Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0261" title="Link para Regulamento da Comunidade Europeia">261/2012</a>, do Parlamento Europeu e do Conselho, de 14 de março de 2012, adota diversas medidas com os objetivos de reforçar a regulação e a transparência, a estabilização do mercado e a sustentabilidade do mencionado setor, tendo em conta o fim do regime de quotas previsto para o ano de 2015.
+Efetivamente, e na sequência, designadamente, das recomendações formuladas pelo Grupo de Peritos de Alto Nível para o Setor Leiteiro, o Regulamento (UE) n.º 261/2012, do Parlamento Europeu e do Conselho, de 14 de março de 2012, adota diversas medidas com os objetivos de reforçar a regulação e a transparência, a estabilização do mercado e a sustentabilidade do mencionado setor, tendo em conta o fim do regime de quotas previsto para o ano de 2015.
 
 De entre as referidas medidas, são definidas regras harmonizadas para o estabelecimento de relações contratuais para a compra e venda de leite cru, tendo os Estados-Membros a faculdade de prever a obrigatoriedade de as entregas de leite cru, efetuadas nos respetivos territórios entre produtores, intermediários e transformadores, serem objeto de contratos reduzidos a escrito.
 
@@ -224,7 +222,7 @@ O disposto nos artigos 2.º e 5.º não é aplicável à entrega de leite por um
 
 1 - Sem prejuízo de delegação nas organizações interprofissionais do setor do leite ou nas entidades das administrações das Regiões Autónomas, compete ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), acompanhar e monitorizar a aplicação do disposto no presente decreto-lei e na respetiva regulamentação.
 
-2 - Compete, ainda, ao IFAP, I. P., proceder às notificações previstas no n.º 5 do artigo 185.º-F do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro de 2007, na redação que lhe foi conferida pelo Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0261" title="Link para Regulamento da Comunidade Europeia">261/2012</a>, do Parlamento Europeu e do Conselho, de 14 de março de 2012.
+2 - Compete, ainda, ao IFAP, I. P., proceder às notificações previstas no n.º 5 do artigo 185.º-F do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro de 2007, na redação que lhe foi conferida pelo Regulamento (UE) n.º 261/2012, do Parlamento Europeu e do Conselho, de 14 de março de 2012.
 
 3 - Os compradores de leite devem prestar ao IFAP, I. P., ou às entidades nas quais tenha sido delegada a competência de acompanhamento e monitorização nos termos do n.º 1, a informação necessária ao acompanhamento e à monitorização dos contratos celebrados, de acordo com modelo a aprovar pelo IFAP, I. P., e disponível no seu sítio na Internet.
 

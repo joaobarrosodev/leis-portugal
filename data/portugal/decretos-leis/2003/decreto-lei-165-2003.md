@@ -93,18 +93,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/165/2003/p/cons/20201209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-107705445
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-107705445
-  retrieved_at: '2026-10-22T12:12:22Z'
+  retrieved_at: '2026-12-18T10:11:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a1edebc96003ef111012703fa5a1812e9610f718e9cb0cd9bfcebacca11d5988
+  source_sha256: 40e4790b1c772c7c24ea5a17567b4047d5ff577fcbf29964552eda331b89a3ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:12:22Z'
+  generated_at: '2026-12-18T10:11:10Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-165-2003.versoes.json.
 reuse:
   status: permitted
@@ -158,6 +158,14 @@ relationships:
   target: celex:32002L0084
   label: null
   source: http://data.europa.eu/eli/dir/2002/84/oj
+- type: transposes
+  target: celex:32000L0059
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0084
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 2
@@ -167,18 +175,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:12:22Z'
+  checked_at: '2026-12-18T10:11:10Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 165/2003
 
-Decreto-Lei n.º 165/2003
-
-de 24 de Julho
-
-Pelo presente decreto-lei é transposta para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0059" title="Link para Directiva da Comunidade Europeia">2000/59/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Novembro, relativa aos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga, tendo em vista o aumento da protecção do meio marinho, com as alterações introduzidas pelo artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0084" title="Link para Directiva da Comunidade Europeia">2002/84/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Novembro.
+Pelo presente decreto-lei é transposta para a ordem jurídica nacional a Directiva n.º 2000/59/CE, do Parlamento Europeu e do Conselho, de 27 de Novembro, relativa aos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga, tendo em vista o aumento da protecção do meio marinho, com as alterações introduzidas pelo artigo 10.º da Directiva n.º 2002/84/CE, do Parlamento Europeu e do Conselho, de 5 de Novembro.
 
 Assim, estabelecem-se regras respeitantes à criação e à utilização dos meios portuários de recepção de resíduos gerados em navios e de resíduos provenientes da carga, com origem em navios que utilizem portos nacionais, qualquer que seja o pavilhão que arvorem.
 
@@ -193,6 +197,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01
 
 ###### Artigo 1.º — Objecto
 
@@ -344,13 +350,13 @@ b) Aos navios relativamente aos quais da verificação da informação fornecida
 
 3 - Os prejuízos causados pelos atrasos indevidos na entrega ou na recepção de resíduos gerados em navios ou resíduos de carga são indemnizáveis.
 
-4 - A entrega de resíduos gerados em navios e de resíduos de carga é considerada introdução em livre prática na acepção do artigo 79.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</a>, do Conselho, de 12 de Outubro, que estabelece o código aduaneiro comunitário, podendo as autoridades aduaneiras dispensar a entrega da declaração sumária de acordo com o disposto no artigo 45.º do referido código.
+4 - A entrega de resíduos gerados em navios e de resíduos de carga é considerada introdução em livre prática na acepção do artigo 79.º do Regulamento (CEE) n.º 2913/92, do Conselho, de 12 de Outubro, que estabelece o código aduaneiro comunitário, podendo as autoridades aduaneiras dispensar a entrega da declaração sumária de acordo com o disposto no artigo 45.º do referido código.
 
 5 - A autoridade portuária deve fiscalizar a recepção e descarga dos respectivos resíduos no porto e criar procedimentos que permitam receber reclamações relativas a alegadas insuficiências dos meios portuários de recepção.
 
 6 - A autoridade portuária deve informar o IPTM das reclamações referidas no número anterior, para conhecimento da Comissão Europeia.
 
-7 - Compete ao IPTM prestar à Comissão Europeia a colaboração requerida para o cumprimento da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0059" title="Link para Directiva da Comunidade Europeia">2000/59/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Novembro, relativa às instalações dos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga.
+7 - Compete ao IPTM prestar à Comissão Europeia a colaboração requerida para o cumprimento da Directiva n.º 2000/59/CE, do Parlamento Europeu e do Conselho, de 27 de Novembro, relativa às instalações dos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga.
 
 > Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01
 
@@ -468,7 +474,7 @@ A descrição do modo de eliminação dos resíduos gerados em navios e dos res�
 
 Os procedimentos de recepção, recolha, armazenamento, tratamento e eliminação devem obedecer, em todos os aspectos, a um plano de gestão ambiental adequado para a redução progressiva do impacte ambiental destas actividades.
 
-Tais procedimentos serão considerados conformes se cumprirem os requisitos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R1836" title="Link para Regulamento da Comunidade Europeia">1836/93</a>, do Conselho, de 29 de Junho, que permite a participação voluntária das empresas do sector industrial num sistema comunitário de ecogestão e auditoria (JO, n.º L 168, de 10 de Julho de 1993, p. 1).
+Tais procedimentos serão considerados conformes se cumprirem os requisitos do Regulamento (CEE) n.º 1836/93, do Conselho, de 29 de Junho, que permite a participação voluntária das empresas do sector industrial num sistema comunitário de ecogestão e auditoria (JO, n.º L 168, de 10 de Julho de 1993, p. 1).
 
 Informação a disponibilizar aos utilizadores do porto:
 

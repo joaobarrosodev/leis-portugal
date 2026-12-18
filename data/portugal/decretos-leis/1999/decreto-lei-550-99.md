@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/550/1999/p/cons/20110426/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-152849810
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-152849810
-  retrieved_at: '2026-10-22T12:36:37Z'
+  retrieved_at: '2026-12-18T10:08:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 490f79480ac3a1a90996000c23ca8c9003af8c4d62b43c0344cd92faf20adea9
+  source_sha256: aad79022992c7c78d0def2e789f2f11c2256e02605d465e89199b37fd7181255
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:37Z'
+  generated_at: '2026-12-18T10:08:14Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-550-99.versoes.json.
 reuse:
   status: permitted
@@ -136,16 +136,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:37Z'
+  checked_at: '2026-12-18T10:08:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 550/99
-
-Decreto-Lei n.º 550/99
-
-de 15 de Dezembro
 
 A realização de inspecções a veículos está cometida à Direcção-Geral de Viação, nos termos do artigo 11.º do Decreto-Lei n.º 2/98, de 3 de Janeiro, que prevê a possibilidade de aquela Direcção-Geral recorrer, para o efeito, a centros de inspecção que funcionem sob responsabilidade de entidades autorizadas, nos termos de diploma próprio. Com o presente decreto-lei visa-se estabelecer o regime jurídico do sistema de inspecções, no que respeita ao exercício dessa actividade por parte de entidades autorizadas.
 
@@ -165,11 +161,17 @@ Assim, mais rigor na formação e na actualização técnica dos inspectores e a
 
 São adoptadas medidas para que as empresas adquiram maior capacidade técnica, consagrando-se a possibilidade de as pequenas empresas, mediante a criação de agrupamentos complementares, poderem alcançar condições e vantagens semelhantes às empresas de maior dimensão.
 
-Continuando a ser da responsabilidade do Estado o controlo da realização das inspecções, como também está previsto na Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0096" title="Link para Directiva da Comunidade Europeia">96/96/CE</a>, do Conselho, de 20 de Dezembro, são clarificadas as condições em que é feita a fiscalização da actividade nos centros, fixam-se regras para repetição de inspecções, revê-se a forma de sancionar as infracções e contempla-se, agora, a obrigatoriedade de ligação de todos os centros de inspecção ao sistema informático da Direcção-Geral de Viação.
+Continuando a ser da responsabilidade do Estado o controlo da realização das inspecções, como também está previsto na Directiva n.º 96/96/CE, do Conselho, de 20 de Dezembro, são clarificadas as condições em que é feita a fiscalização da actividade nos centros, fixam-se regras para repetição de inspecções, revê-se a forma de sancionar as infracções e contempla-se, agora, a obrigatoriedade de ligação de todos os centros de inspecção ao sistema informático da Direcção-Geral de Viação.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 11/2011 - Diário da República n.º 80/2011, Série I de 2011-04-26](https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123), em vigor a partir de 2011-07-25
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
 
 ### Capítulo I — Disposições gerais
 

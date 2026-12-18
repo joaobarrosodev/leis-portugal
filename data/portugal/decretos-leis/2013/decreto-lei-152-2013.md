@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/152/2013/p/cons/20210614/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-165096501
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-165096501
-  retrieved_at: '2026-10-22T13:25:18Z'
+  retrieved_at: '2026-12-18T10:24:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-04-15T00:00:00Z'
 integrity:
-  source_sha256: 1ea047e33d28b416aed195d1f40e9f94be7fcf4ece096ae6e482e01f868c09f2
+  source_sha256: ae9045bae2fb048f38137c3a1d4e8947c01853ca4a445e60285396390ad011eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:25:18Z'
+  generated_at: '2026-12-18T10:24:40Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-152-2013.versoes.json.
 reuse:
   status: permitted
@@ -138,14 +138,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:25:18Z'
+  checked_at: '2026-12-18T10:24:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 152/2013
-
-Decreto-Lei n.º 152/2013
 
 de 4 de novembro
 
@@ -159,7 +157,7 @@ Neste contexto, o Estatuto do Ensino Particular e Cooperativo aprovado em anexo 
 
 O Estatuto agora aprovado alicerça-se nos princípios estruturantes que foram, nos últimos anos, objeto de debate e negociação com as entidades representativas do sector, e expurga os anacronismos ainda vigentes, em especial no que respeita às relações entre as escolas particulares e a tutela.
 
-Esta aspiração desenvolve-se em torno de cinco grandes vetores estruturantes, que estão em linha com a última alteração legislativa efetuada ao Decreto-Lei n.º 553/80, de 21 de novembro, através da Lei n.º 33/2012, de 23 de agosto, por força da necessidade de o adaptar à Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro, relativa aos serviços no mercado interno. São eles, em primeiro lugar, a liberdade de ensino e a inerente liberdade de criação de escolas particulares, e o consequente compromisso de acompanhamento e supervisão do Estado, tendo por referência a tipologia de contratos existentes e a nova nomenclatura que, entretanto, foi sendo consolidada na ordem jurídica.
+Esta aspiração desenvolve-se em torno de cinco grandes vetores estruturantes, que estão em linha com a última alteração legislativa efetuada ao Decreto-Lei n.º 553/80, de 21 de novembro, através da Lei n.º 33/2012, de 23 de agosto, por força da necessidade de o adaptar à Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro, relativa aos serviços no mercado interno. São eles, em primeiro lugar, a liberdade de ensino e a inerente liberdade de criação de escolas particulares, e o consequente compromisso de acompanhamento e supervisão do Estado, tendo por referência a tipologia de contratos existentes e a nova nomenclatura que, entretanto, foi sendo consolidada na ordem jurídica.
 
 Pretende-se, assim, partindo do modelo existente, aprofundar e concretizar o princípio da integração na rede de oferta pública de educação, numa lógica de articulação de toda a rede de ensino, de forma a melhor atender às necessidades dos alunos, a otimizar o investimento público e aproveitar as capacidades instaladas, não constituindo prioridade do Estado a construção de equipamentos escolares nas zonas onde existe oferta.
 

@@ -164,7 +164,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/339-d/2001/p/cons/20260220/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-116237778
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-116237778
-  retrieved_at: '2026-10-22T12:21:18Z'
+  retrieved_at: '2026-12-18T10:09:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -175,7 +175,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:21:18Z'
+  generated_at: '2026-12-18T10:09:47Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-339-d-2001.versoes.json.
 reuse:
   status: permitted
@@ -237,6 +237,10 @@ relationships:
   target: celex:31998L0093
   label: null
   source: http://data.europa.eu/eli/dir/1998/93/oj
+- type: transposes
+  target: celex:31998L0093
+  label: null
+  source: null
 article_structure:
   article_count: 82
   section_count: 10
@@ -246,7 +250,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:21:18Z'
+  checked_at: '2026-12-18T10:09:47Z'
   warnings: []
   errors: []
 ---
@@ -257,7 +261,7 @@ Decreto-Lei n.º 339-D/2001
 
 de 28 de Dezembro
 
-O Decreto-Lei n.º 10/2001, de 23 de Janeiro, fixou as disposições aplicáveis à obrigação de constituir e manter reservas de segurança de produtos de petróleo em território nacional, operando a transposição da Directiva da Comissão n.º <a href="eurlex.asp?ano=1998&id=398L0093" title="Link para Directiva da Comunidade Europeia">98/93/CE</a>, de 14 de Dezembro.
+O Decreto-Lei n.º 10/2001, de 23 de Janeiro, fixou as disposições aplicáveis à obrigação de constituir e manter reservas de segurança de produtos de petróleo em território nacional, operando a transposição da Directiva da Comissão n.º 98/93/CE, de 14 de Dezembro.
 
 Embora a referida obrigação seja cometida directamente aos operadores que procedem à introdução de produtos petrolíferos no mercado nacional, aquele diploma estabelece, no seu artigo 9.º, que uma parte da obrigação seja realizada, em sua substituição, e mediante pagamento, por uma entidade a criar e a regulamentar em diploma próprio.
 
@@ -630,8 +634,6 @@ Em caso de extinção da EGREP, E. P. E., o Estado assume eventuais perdas deriv
 3 - O primeiro plano de actividades e o orçamento relativos ao ano civil em curso serão elaborados e aprovados no prazo de 30 dias após a entrada em funções dos órgãos sociais.
 
 ## Anexo II — ESTATUTO DA ENTIDADE GESTORA DE RESERVAS DE PRODUTOS PETROLÍFEROS, E. P. E.
-
-> Nota: [Artigo 17.º, Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916) Revoga o presente Anexo que, no entanto, se continua a aplicar, até à conclusão do período de reestruturação da ENSE, E. P. E., redenominada EGREP, E. P. E., para efeitos de composição dos seus órgãos.
 
 ### Capítulo I — Disposições gerais
 
@@ -1469,7 +1471,7 @@ Em caso de extinção da ENMC, E.P.E., o Estado assume eventuais perdas derivada
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente diploma estabelece as disposições relativas à constituição e à manutenção de reservas de segurança de produtos de petróleo, transpondo para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0093" title="Link para Directiva da Comunidade Europeia">98/93/CE</a>, de 14 de Dezembro.
+1 - O presente diploma estabelece as disposições relativas à constituição e à manutenção de reservas de segurança de produtos de petróleo, transpondo para o direito interno a Directiva n.º 98/93/CE, de 14 de Dezembro.
 
 2 - Entende-se por reservas de segurança, adiante designadas por reservas, as quantidades de produtos de petróleo, fixados nos termos do presente diploma, que se encontrem armazenadas em território nacional com o fim de serem introduzidas no consumo, quando expressamente determinado pelo Governo, para fazer face a situações de perturbação no abastecimento.
 

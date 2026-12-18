@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/263/1986/p/cons/20210323/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-162529529
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-162529529
-  retrieved_at: '2026-10-22T12:41:20Z'
+  retrieved_at: '2026-12-18T10:02:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7304e40bed257acb44d95d244ce31467b218c0c379223bab69c863e0fd141e28
+  source_sha256: 172afa7197fafaa9fd71f62a105bded7ff806496bcd455332ce847efba59ba5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:41:20Z'
+  generated_at: '2026-12-18T10:02:48Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-263-86.versoes.json.
 reuse:
   status: permitted
@@ -120,16 +120,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:41:20Z'
+  checked_at: '2026-12-18T10:02:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 263/86
-
-Decreto-Lei n.º 263/86
-
-de 2 de Setembro
 
 Alguns cidadãos estrangeiros habilitados com cursos de enfermagem ministrados em instituições também estrangeiras têm vindo a solicitar a equivalência dos seus cursos aos leccionados em escolas de enfermagem do Ministério da Saúde para efeitos de exercício profissional.
 
@@ -139,9 +135,11 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 ###### Artigo 1.º
 
-- 1 - Aos nacionais de países membros das Comunidades Europeias titulares de diplomas de cursos de enfermagem ministrados em países membros é dada equiparação automática à habilitação conferida por diplomas emitidos pelas escolas portuguesas, desde que concluídos cursos após a entrada em vigor da Directiva do Conselho das Comunidades <a href="eurlex.asp?ano=1977&id=377L0452" title="Link para Directiva da Comunidade Europeia">77/452/CEE</a>, de 27 de Junho de 1977.
+- 1 - Aos nacionais de países membros das Comunidades Europeias titulares de diplomas de cursos de enfermagem ministrados em países membros é dada equiparação automática à habilitação conferida por diplomas emitidos pelas escolas portuguesas, desde que concluídos cursos após a entrada em vigor da Directiva do Conselho das Comunidades 77/452/CEE, de 27 de Junho de 1977.
 
 2 - A equiparação deverá ser solicitada mediante requerimento ao Ministro da Saúde, acompanhado de fotocópia autenticada do respectivo diploma.
 

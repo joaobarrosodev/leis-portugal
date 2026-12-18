@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/111/2011/p/cons/20201231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-75430887
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-75430887
-  retrieved_at: '2026-10-22T12:08:16Z'
+  retrieved_at: '2026-12-18T10:23:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 207f4b0c26c46dfefe83350be8b241bdf701e6636e86d873298768c459f83bae
+  source_sha256: 73e5b1334f19b783c48bf6caa7c30c07d1c69224d2b4d606bcc5fdd8cb3b9fa2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:08:16Z'
+  generated_at: '2026-12-18T10:23:08Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-111-2011.versoes.json.
 reuse:
   status: permitted
@@ -134,14 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:08:16Z'
+  checked_at: '2026-12-18T10:23:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 111/2011
-
-Decreto-Lei n.º 111/2011
 
 de 28 de Novembro
 
@@ -267,7 +265,7 @@ A cobrança das taxas de portagem aos utilizadores nos lanços e nos sublanços 
 
 a) A interoperabilidade com o sistema de portagens electrónico actualmente em utilização nas concessões nacionais;
 
-b) A compatibilidade com o disposto na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0052" title="Link para Directiva da Comunidade Europeia">2004/52/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, sobre interoperabilidade dos sistemas de cobrança electrónica de portagens, transposta para a ordem jurídica interna pela Lei n.º 30/2007, de 6 de Agosto, e nos Decretos-Leis n.os 111/2009, 112/2009, alterado pela Lei n.º 46/2010, de 7 de Setembro, e 113/2009, todos de 18 de Maio.
+b) A compatibilidade com o disposto na Directiva n.º 2004/52/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, sobre interoperabilidade dos sistemas de cobrança electrónica de portagens, transposta para a ordem jurídica interna pela Lei n.º 30/2007, de 6 de Agosto, e nos Decretos-Leis n.os 111/2009, 112/2009, alterado pela Lei n.º 46/2010, de 7 de Setembro, e 113/2009, todos de 18 de Maio.
 
 ###### Artigo 7.º — Tarifas e taxas de portagem
 

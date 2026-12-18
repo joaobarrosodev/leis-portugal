@@ -161,18 +161,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1102-e/2000/p/cons/20230711/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-106448696
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-106448696
-  retrieved_at: '2026-10-22T12:10:32Z'
+  retrieved_at: '2026-12-18T10:31:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 27a3351e05c74b13d11f7bd6f5896b2788865c600e05ce40b2f5b16936159b65
+  source_sha256: fdfd8895b632d3713a059f6af684e624a3c62300816890e69bf0b65fe37ac0ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:10:32Z'
+  generated_at: '2026-12-18T10:31:54Z'
   notes: 13 versão(ões); histórico completo em portaria-1102-e-2000.versoes.json.
 reuse:
   status: permitted
@@ -276,16 +276,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:10:32Z'
+  checked_at: '2026-12-18T10:31:54Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1102-E/2000
-
-Portaria n.º 1102-E/2000
-
-de 22 de Novembro
 
 O Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio, que define as medidas nacionais de conservação dos recursos vivos aplicáveis ao exercício da pesca em águas sob soberania e jurisdição nacionais, determina no seu artigo 3.º quais os métodos de pesca admitidos em águas oceânicas e em águas interiores marítimas, remetendo para portaria do membro do Governo responsável pelo sector das pescas o estabelecimento das disposições reguladoras das características das artes e condições de exercício da pesca por qualquer daqueles métodos.
 
@@ -314,6 +310,8 @@ f) A Portaria n.º 1191/90, de 10 de Dezembro, na redacção dada pela Portaria 
 3.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
 REGULAMENTO DA PESCA POR ARTE DE ARRASTO
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
 
 ### Capítulo I — Disposições gerais
 
@@ -421,7 +419,7 @@ b) Do arrasto de vara e das embarcações previstas no artigo 30.º, n.os 2 e 3,
 
 ###### Artigo 9.º — Fixação de dispositivos às redes
 
-De acordo com o artigo 16.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R0850" title="Link para Regulamento da Comunidade Europeia">850/98</a>, de 30 de Março, é proibida a fixação de dispositivos que possam obstruir as malhas de qualquer parte de uma rede ou grelha, ou reduzir-lhe as dimensões.
+De acordo com o artigo 16.º do Regulamento (CE) n.º 850/98, de 30 de Março, é proibida a fixação de dispositivos que possam obstruir as malhas de qualquer parte de uma rede ou grelha, ou reduzir-lhe as dimensões.
 
 > Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
 

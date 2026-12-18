@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1334-e/2010/p/cons/20231013/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-223039416
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-223039416
-  retrieved_at: '2026-10-22T13:32:23Z'
+  retrieved_at: '2026-12-18T10:33:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-07-22T00:00:00Z'
 integrity:
-  source_sha256: edea184fb5a83639062b9fb875257076e7132e9f8a7ac2a5ec5f2b51ef667478
+  source_sha256: 2e7fb0b9fe4bd841d6d4c7079e0f5dd10b92b7999bb5ad51c0424ac94eee490a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:32:23Z'
+  generated_at: '2026-12-18T10:33:20Z'
   notes: 4 versão(ões); histórico completo em portaria-1334-e-2010.versoes.json.
 reuse:
   status: permitted
@@ -151,14 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:32:23Z'
+  checked_at: '2026-12-18T10:33:20Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1334-E/2010
-
-Portaria n.º 1334-E/2010
 
 de 31 de Dezembro
 
@@ -168,11 +166,11 @@ Nesta sede, importa assinalar as melhorias tecnológicas introduzidas nos divers
 
 A utilização das novas tecnologias de informação nos diversos títulos emitidos aos cidadãos estrangeiros enquadra-se no processo de reforço da segurança dos documentos que titulam a respectiva permanência ou residência em território nacional, em obediência às directrizes fixadas para o efeito, por diversas organizações internacionais, designadamente, a União Europeia.
 
-Neste âmbito, importa assinalar o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0380" title="Link para Regulamento da Comunidade Europeia">380/2008</a>, do Conselho, de 18 de Abril, que alterou o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1030" title="Link para Regulamento da Comunidade Europeia">1030/2002</a>, o qual estabelece um modelo uniforme de título de residência para nacionais de países terceiros.
+Neste âmbito, importa assinalar o Regulamento (CE) n.º 380/2008, do Conselho, de 18 de Abril, que alterou o Regulamento (CE) n.º 1030/2002, o qual estabelece um modelo uniforme de título de residência para nacionais de países terceiros.
 
 A integração de identificadores biométricos permite estabelecer a autenticidade dos títulos de residência, bem como uma ligação mais fiável entre o título de residência e o seu detentor, consubstanciando elemento fulcral para garantir a sua protecção contra o uso fraudulento, em consonância com as especificações dimanadas da Organização de Aviação Civil Internacional.
 
-Também ao nível da emissão dos documentos de viagem se verifica idêntica utilização das tecnologias da informação ao serviço do combate à contrafacção e falsificação documentais [cf. Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0444" title="Link para Regulamento da Comunidade Europeia">444/2009</a>, do Parlamento Europeu e do Conselho, de 28 de Maio, que alterou o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2252" title="Link para Regulamento da Comunidade Europeia">2252/2004</a>].
+Também ao nível da emissão dos documentos de viagem se verifica idêntica utilização das tecnologias da informação ao serviço do combate à contrafacção e falsificação documentais [cf. Regulamento (CE) n.º 444/2009, do Parlamento Europeu e do Conselho, de 28 de Maio, que alterou o Regulamento (CE) n.º 2252/2004].
 
 É, pois, evidente a necessidade inquestionável de utilização de dispositivos de elevado nível técnico nos títulos de residência, passaportes e documentos de viagem, para efeitos de os tornarem mais seguros e estabelecer um nexo mais fiável entre aqueles documentos e o seu titular.
 
@@ -185,6 +183,8 @@ A observância destas normas técnicas em matéria de combate à contrafacção 
 Assim:
 
 Ao abrigo do disposto nos n.os 2 e 3 do artigo 209.º da Lei n.º 23/2007, de 4 de Julho, manda o Governo, pelo Ministro da Administração Interna, o seguinte:
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 307/2023 - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/307-2023-222779383), em vigor a partir de 2023-10-29
 
 ###### Artigo 1.º
 

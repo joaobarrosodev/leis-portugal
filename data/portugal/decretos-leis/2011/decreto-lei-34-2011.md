@@ -122,18 +122,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/34/2011/p/cons/20141020/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-810791334
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-810791334
-  retrieved_at: '2026-10-22T13:12:04Z'
+  retrieved_at: '2026-12-18T10:23:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-08-16T00:00:00Z'
 integrity:
-  source_sha256: e51ec52bc99e2134a918db19042b65b58d4c483589d406f5f70c44b628052720
+  source_sha256: 85abdb7303059a93131e19385472b14eac30c653da5df2b5a9677e6c478b3b29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:12:04Z'
+  generated_at: '2026-12-18T10:23:07Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-34-2011.versoes.json.
 reuse:
   status: permitted
@@ -222,14 +222,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:12:04Z'
+  checked_at: '2026-12-18T10:23:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 34/2011
-
-Decreto-Lei n.º 34/2011
 
 de 8 de Março
 
@@ -600,6 +598,8 @@ c) Eventuais saldos de potências não atribuídas.
 4 - No caso de produtores que não se encontrem enquadrados, para efeitos do IVA, no regime normal de tributação e relativamente às transmissões de bens que venham a derivar exclusivamente da miniprodução de energia eléctrica, é aplicável, com as necessárias adaptações, o regime especial de entrega de imposto previsto no artigo 10.º do Decreto-Lei n.º 122/88, de 20 de Abril, devendo os comercializadores, em sua substituição, dar cumprimento às obrigações de liquidação e entrega do imposto.
 
 5 - Para efeitos do disposto nos n.os 3 e 4, considera-se comercializador o comercializador de último recurso que se encontra obrigado a comprar a eletricidade produzida em unidades de miniprodução.
+
+> Nota: [Artigo 45.º, Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974) Não obstante o presente diploma se encontrar revogado pelo Decreto-Lei n.º 153/2014, de 20 de outubro, mantêm-se ainda em vigor o disposto no n.º 4 artigo 14.º, relativamente a fornecimentos de eletricidade efetuados por produtores abrangidos pelos referidos regimes jurídicos.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24
 

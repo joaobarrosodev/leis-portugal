@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/323-f/2000/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-156102037
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-156102037
-  retrieved_at: '2026-10-22T12:37:50Z'
+  retrieved_at: '2026-12-18T10:09:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a492e17945eec4237532551a5facd83f6a7f1906f757acabe305357811819677
+  source_sha256: 49236e320c8b733f5eb8b9391d9ef016e7307f062f0b505610dbc287b818c8ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:50Z'
+  generated_at: '2026-12-18T10:09:18Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-323-f-2000.versoes.json.
 reuse:
   status: permitted
@@ -132,20 +132,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:50Z'
+  checked_at: '2026-12-18T10:09:18Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 323-F/2000
 
-Decreto-Lei n.º 323-F/2000
+O Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho, estabelece um regime de identificação e registo de bovinos, bem como um regime relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e revogou o Regulamento (CE) n.º 820/97, do Conselho, de 21 de Abril.
 
-de 20 de Dezembro
-
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho, estabelece um regime de identificação e registo de bovinos, bem como um regime relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e revogou o Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0820" title="Link para Regulamento da Comunidade Europeia">820/97</a>, do Conselho, de 21 de Abril.
-
-As regras de execução deste regime foram estabelecidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1825" title="Link para Regulamento da Comunidade Europeia">1825/2000</a>, da Comissão, de 25 de Agosto.
+As regras de execução deste regime foram estabelecidas pelo Regulamento (CE) n.º 1825/2000, da Comissão, de 25 de Agosto.
 
 O regime instituído por aqueles regulamentos tem por finalidade dar satisfação a certas exigências de interesse público, nomeadamente quanto à protecção da saúde humana e da sanidade animal, por forma a manter e reforçar a confiança do consumidor na carne de bovino e dos produtos à base de carne de bovino.
 
@@ -165,7 +161,7 @@ Nos termos do disposto na alínea a) do n.º 1 do artigo 198.º da Constituiçã
 
 1 - O presente decreto-lei estabelece as regras a que deve obedecer a rotulagem obrigatória e facultativa da carne de bovino, desde o abate, e enquanto esta mantenha as características próprias dos seus tecidos musculares, até à entrada em unidades transformadoras ou à venda ao consumidor final, bem como estabelecer o respectivo regime sancionatório.
 
-2 - A rotulagem obrigatória abrange toda a carne de bovino, fresca, refrigerada e congelada, que se integre nos códigos constantes do artigo 12.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho.
+2 - A rotulagem obrigatória abrange toda a carne de bovino, fresca, refrigerada e congelada, que se integre nos códigos constantes do artigo 12.º do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho.
 
 3 - O presente diploma aplica-se igualmente à carne de bovino destinada a ser fornecida a restaurantes, hotéis, hospitais, cantinas e outras actividades similares.
 
@@ -173,13 +169,13 @@ Nos termos do disposto na alínea a) do n.º 1 do artigo 198.º da Constituiçã
 
 ###### Artigo 2.º — Definições
 
-Para efeitos de aplicação do disposto neste diploma, e sem prejuízo das definições constantes do artigo 12.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho, e do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1825" title="Link para Regulamento da Comunidade Europeia">1825/2000</a>, da Comissão, de 25 de Agosto, entende-se por:
+Para efeitos de aplicação do disposto neste diploma, e sem prejuízo das definições constantes do artigo 12.º do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho, e do artigo 5.º do Regulamento (CE) n.º 1825/2000, da Comissão, de 25 de Agosto, entende-se por:
 
 a) Carne pré-embalada - carne acondicionada em embalagem, antes de ser apresentada para venda, de forma que não possa ser alterada sem violação da respectiva embalagem, incluindo aquela que se destina à venda imediata de acordo com o disposto na alínea c) do n.º 1 do artigo 4.º do Decreto-Lei n.º 560/99, de 18 de Dezembro, e a carne pré-acondicionada - embalagem do dia - referida no n.º 1 do artigo 19.º do anexo ao Decreto-Lei n.º 158/97, de 24 de Junho;
 
 b) Carne não pré-embalada - carne apresentada para venda ao consumidor final avulso e carne acondicionada no posto de venda a pedido do comprador;
 
-c) Lote - grupo de animais cujas carcaças ou carne, desmanchadas ou cortadas em estabelecimentos de desmancha aprovados, apresentem as menções obrigatórias nos respectivos rótulos iguais entre si, de acordo com o disposto nas alíneas b) e c) dos n.os 2 e 5 do artigo 13.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho, não podendo a dimensão do grupo, em caso algum, exceder a produção de um dia desse mesmo estabelecimento, ou carne picada, em estabelecimentos aprovados para o efeito, a partir de todos os grupos referidos anteriormente, desde que picados no mesmo dia e proveniente do mesmo país de abate.
+c) Lote - grupo de animais cujas carcaças ou carne, desmanchadas ou cortadas em estabelecimentos de desmancha aprovados, apresentem as menções obrigatórias nos respectivos rótulos iguais entre si, de acordo com o disposto nas alíneas b) e c) dos n.os 2 e 5 do artigo 13.º do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho, não podendo a dimensão do grupo, em caso algum, exceder a produção de um dia desse mesmo estabelecimento, ou carne picada, em estabelecimentos aprovados para o efeito, a partir de todos os grupos referidos anteriormente, desde que picados no mesmo dia e proveniente do mesmo país de abate.
 
 ### Capítulo I — Regime de rotulagem obrigatória da carne de bovino
 
@@ -215,9 +211,9 @@ b) Num mesmo país terceiro, a indicação pode ser «Origem: (nome do país ter
 
 5 - Em derrogação ao disposto no n.º 1:
 
-a) No caso da carne picada, o rótulo deve cumprir as disposições do artigo 14.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho, incluindo aquela que resultar da mistura de carne de varias espécies, quando a percentagem de carne de bovino, relativamente ao total de carne picada, for superior a 50%;
+a) No caso da carne picada, o rótulo deve cumprir as disposições do artigo 14.º do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho, incluindo aquela que resultar da mistura de carne de varias espécies, quando a percentagem de carne de bovino, relativamente ao total de carne picada, for superior a 50%;
 
-b) No caso de carne de bovino proveniente de países terceiros, o rótulo deve respeitar as disposições previstas no artigo 15.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho.
+b) No caso de carne de bovino proveniente de países terceiros, o rótulo deve respeitar as disposições previstas no artigo 15.º do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho.
 
 6 - Não é aplicável à rotulagem da carne de bovino o disposto na alínea f) do n.º 2 do artigo 3.º do Decreto-Lei n.º 560/99, de 18 de Dezembro.
 
@@ -267,7 +263,7 @@ b) No caso dos símbolos nacionais, no máximo, um oitavo da superfície do rót
 
 ###### Artigo 8.º — Âmbito
 
-Caso os operadores pretendam incluir nos rótulos quaisquer outras indicações que não as expressamente previstas no capítulo I do presente diploma e na restante legislação comunitária e nacional em vigor, deverão fazê-lo em conformidade com as regras da secção II do título II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho, e do presente capítulo.
+Caso os operadores pretendam incluir nos rótulos quaisquer outras indicações que não as expressamente previstas no capítulo I do presente diploma e na restante legislação comunitária e nacional em vigor, deverão fazê-lo em conformidade com as regras da secção II do título II do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho, e do presente capítulo.
 
 ###### Artigo 9.º — Competência
 
@@ -275,7 +271,7 @@ Caso os operadores pretendam incluir nos rótulos quaisquer outras indicações 
 
 a) Receber, analisar e aprovar o caderno de especificações, bem como revogar a respectiva aprovação;
 
-b) Autorizar a inclusão no rótulo de outras menções para alem das expressamente previstas no título II, secção I, do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1760" title="Link para Regulamento da Comunidade Europeia">1760/2000</a>, do Parlamento Europeu e do Conselho, de 17 de Julho;
+b) Autorizar a inclusão no rótulo de outras menções para alem das expressamente previstas no título II, secção I, do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de Julho;
 
 c) Reconhecer os organismos independentes de controlo, bem como revogar os reconhecimentos;
 

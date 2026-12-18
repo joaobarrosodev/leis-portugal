@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/949-a/2006/09/11/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70055500
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70055500
-  retrieved_at: '2026-10-22T12:01:40Z'
+  retrieved_at: '2026-12-18T10:32:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c42b2715c64c9570613591186a78c0c262c59427cf7e04d630b55acd374a6436
+  source_sha256: 831f4e14bee918e55b0c64ffa6e35c3e233cd7478fb4a62fea3ca21e5c9984a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:40Z'
+  generated_at: '2026-12-18T10:32:15Z'
   notes: 2 versão(ões); histórico completo em portaria-949-a-2006.versoes.json.
 reuse:
   status: permitted
@@ -104,6 +104,10 @@ relationships:
   target: celex:31998L0034
   label: null
   source: http://data.europa.eu/eli/dir/1998/34/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 1
@@ -113,16 +117,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:40Z'
+  checked_at: '2026-12-18T10:32:15Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 949-A/2006
-
-Portaria n.º 949-A/2006
-
-de 11 de Setembro
 
 O Decreto-Lei n.º 226/2005, de 28 de Dezembro, estabeleceu que as Regras Técnicas das Instalações Eléctricas de Baixa Tensão são aprovadas por portaria do ministro que tutela a área da economia, sob proposta do director-geral de Geologia e Energia.
 
@@ -132,7 +132,7 @@ Na sua elaboração foram considerados os documentos de harmonização relevante
 
 Por esta razão, a ordenação das oito partes em que se subdividem as Regras Técnicas respeita a estrutura seguida pela IEC e adoptada pelo CENELEC, por forma a facilitar futuras actualizações decorrentes daqueles documentos de harmonização.
 
-As Regras Técnicas das Instalações Eléctricas de Baixa Tensão foram objecto dos procedimentos de notificação à Comissão Europeia previstos no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.
+As Regras Técnicas das Instalações Eléctricas de Baixa Tensão foram objecto dos procedimentos de notificação à Comissão Europeia previstos no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs para o direito interno a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 20 de Julho.
 
 Assim:
 

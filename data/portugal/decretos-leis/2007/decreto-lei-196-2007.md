@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/196/2007/p/cons/20190215/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-73045578
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-73045578
-  retrieved_at: '2026-10-22T12:04:57Z'
+  retrieved_at: '2026-12-18T10:18:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 03c44267d165ad22f8cebc7ca32752e3766d9e40935af8a7f7c40b1dc5305356
+  source_sha256: 4aee0910b46d4614e3a75f6ff3b566caf73b259e78287151a54f1d330fc22f2a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:04:57Z'
+  generated_at: '2026-12-18T10:18:17Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-196-2007.versoes.json.
 reuse:
   status: permitted
@@ -132,6 +132,18 @@ relationships:
   target: eli:http://data.europa.eu/eli/reco/1994/820/oj
   label: null
   source: http://data.europa.eu/eli/reco/1994/820/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0115
+  label: null
+  source: null
 article_structure:
   article_count: 8
   section_count: 0
@@ -141,18 +153,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:04:57Z'
+  checked_at: '2026-12-18T10:18:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 196/2007
 
-Decreto-Lei n.º 196/2007
-
-de 15 de Maio
-
-O Decreto-Lei n.º 256/2003, de 21 de Outubro, que transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0115" title="Link para Directiva da Comunidade Europeia">2001/115/CEE</a>, do Conselho, de 20 de Dezembro, prevê a possibilidade da emissão e conservação de facturas e documentos equivalentes por via electrónica.
+O Decreto-Lei n.º 256/2003, de 21 de Outubro, que transpôs para a ordem jurídica interna a Directiva n.º 2001/115/CEE, do Conselho, de 20 de Dezembro, prevê a possibilidade da emissão e conservação de facturas e documentos equivalentes por via electrónica.
 
 Esta medida, que se insere no contexto mais vasto da promoção da modernização e dinamização das empresas, oferece novas oportunidades tanto para o sector económico, através da possibilidade de desmaterialização dos sistemas de facturação, como para a administração tributária, mediante a introdução de novos métodos de controlo.
 
@@ -162,13 +170,15 @@ Este propósito, no entanto, deve ser alcançado sem prejuízo do direito de ace
 
 No que concerne aos mecanismos de certificação e controlo, optou-se por fazer uma remissão para o regime jurídico constante do Decreto-Lei n.º 290-D/99, de 2 de Agosto, que se aplica aos documentos electrónicos e da assinatura digital, na redacção que lhe foi dada pelos Decretos-Leis n.os 62/2003, de 3 de Abril, 165/2004, de 6 de Julho, e 116-A/2006, de 16 de Junho.
 
-Por último, relativamente aos sistemas de transferências electrónicas de dados (EDI), seguiu-se o ditame da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0115" title="Link para Directiva da Comunidade Europeia">2001/115/CEE</a>, do Conselho, de 20 de Dezembro, remetendo-se para o designado «Acordo tipo EDI europeu», tal como se encontra definido no artigo 2.º da Recomendação n.º <a href="eurlex.asp?ano=1994&id=394H0820" title="Link para Recomendação da Comunidade Europeia">1994/820/CE</a>, da Comissão, de 19 de Outubro, relativa aos aspectos jurídicos da transferência electrónica de dados.
+Por último, relativamente aos sistemas de transferências electrónicas de dados (EDI), seguiu-se o ditame da Directiva n.º 2001/115/CEE, do Conselho, de 20 de Dezembro, remetendo-se para o designado «Acordo tipo EDI europeu», tal como se encontra definido no artigo 2.º da Recomendação n.º 1994/820/CE, da Comissão, de 19 de Outubro, relativa aos aspectos jurídicos da transferência electrónica de dados.
 
-Foram observados os procedimentos de notificação à Comissão Europeia previstos no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas.
+Foram observados os procedimentos de notificação à Comissão Europeia previstos no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
 
 ###### Artigo 1.º — Objecto
 

@@ -173,18 +173,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/12/2005/a/cons/20230531/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2005-200269796
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2005-200269796
-  retrieved_at: '2026-10-22T12:52:30Z'
+  retrieved_at: '2026-12-18T10:01:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 19968380f094132dd01af367899f68e093860386440f8bb69628d2a0f54550a1
+  source_sha256: 81aa94a254fb857e48d1da287f1178a9622a6c8ae8c46c11b3af9096772136bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:52:30Z'
+  generated_at: '2026-12-18T10:01:59Z'
   notes: 8 versão(ões); histórico completo em decreto-legislativo-regional-12-2005-a.versoes.json.
 reuse:
   status: permitted
@@ -321,14 +321,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:52:30Z'
+  checked_at: '2026-12-18T10:01:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 12/2005/A
-
-Decreto Legislativo Regional n.º 12/2005/A
 
 Regime jurídico da criação, autonomia e gestão das unidades orgânicas do sistema educativo
 
@@ -351,6 +349,8 @@ Foram ouvidas as associações sindicais do sector da educação.
 Assim:
 
 A Assembleia Legislativa da Região Autónoma dos Açores decreta, nos termos das alíneas a) e c) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e das alíneas c) e e) do n.º 1 do artigo 31.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 ### Capítulo I — Disposições gerais
 

@@ -65,7 +65,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/69/2011/p/cons/20110914/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-56369552
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-56369552
-  retrieved_at: '2026-10-22T11:55:00Z'
+  retrieved_at: '2026-12-18T10:22:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -76,7 +76,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:00Z'
+  generated_at: '2026-12-18T10:22:33Z'
   notes: 1 versão(ões); histórico completo em decreto-lei-69-2011.versoes.json.
 reuse:
   status: permitted
@@ -113,6 +113,10 @@ relationships:
   target: pt:dre:520988:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/144/2007/04/27/p/dre
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 161
   section_count: 39
@@ -122,18 +126,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:00Z'
+  checked_at: '2026-12-18T10:22:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 69/2011
 
-Decreto-Lei n.º 69/2011
-
 de 15 de Junho
 
-A Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços na União Europeia, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
+A Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços na União Europeia, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
 
 Menos burocracia, procedimentos mais rápidos e acesso mais fácil ao exercício de actividades tornam o mercado de serviços mais competitivo, contribuindo para o crescimento económico e para a criação de emprego. Por outro lado, para além da competitividade do mercado dos serviços, garante-se ainda aos consumidores uma maior transparência e informação, proporcionando-lhes uma oferta mais ampla, diversificada e de qualidade superior.
 
@@ -179,7 +181,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei procede à simplificação dos regimes de acesso e exercício das actividades de construção, mediação e angariação imobiliária e altera a orgânica do Instituto da Construção e do Imobiliário, I. P. (InCI, I. P.), aprovada pelo Decreto-Lei n.º 144/2007, de 27 de Abril.
 
-2 - O presente decreto-lei conforma os regimes referidos no número anterior com o Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, a qual estabelece os princípios e as regras necessárias para simplificar o livre acesso e exercício das actividades de serviços.
+2 - O presente decreto-lei conforma os regimes referidos no número anterior com o Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, a qual estabelece os princípios e as regras necessárias para simplificar o livre acesso e exercício das actividades de serviços.
 
 ### Capítulo II — Regime jurídico de ingresso e permanência na actividade da construção
 

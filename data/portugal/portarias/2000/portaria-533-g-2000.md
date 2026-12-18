@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/533-g/2000/p/cons/20130319/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-167651768
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-167651768
-  retrieved_at: '2026-10-22T13:28:29Z'
+  retrieved_at: '2026-12-18T10:31:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-09T00:00:00Z'
 integrity:
-  source_sha256: 217dcdb979e8b7d79c298909de3bb742de47f1ad11b44c6ecd4c6e6c4eef1b0d
+  source_sha256: 32854f37e05bf8da6cd4667f07deb85fca902d45a2e7dc9bc0539db9ccdb9ecd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:29Z'
+  generated_at: '2026-12-18T10:31:44Z'
   notes: 3 versão(ões); histórico completo em portaria-533-g-2000.versoes.json.
 reuse:
   status: permitted
@@ -127,26 +127,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:29Z'
+  checked_at: '2026-12-18T10:31:44Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 533-G/2000
 
-Portaria n.º 533-G/2000
-
-de 1 de Agosto
-
 Constituindo o montado de sobro parte importante da superfície florestal nacional e sendo grande o seu valor económico, designadamente no que se refere ao seu principal produto (a cortiça), é essencial promover o investimento nessa área, tendo em vista o aumento da competitividade da subfileira suberícola e contribuir para o desenvolvimento do sector agro-industrial e do mundo rural.
 
-Com enquadramento no artigo 25.º e no 3.º travessão do n.º 1 do artigo 30.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1999&id=399R1257" title="Link para Regulamento da Comunidade Europeia">1257/99</a>, do Conselho, de 17 de Maio, será, assim, incentivada a realização de investimentos visando a melhoria e a racionalização das operações de extracção da cortiça e das operações de pós-colheita, a instalação de estruturas de recepção de cortiça em bruto, bem como da 1.ª fase de transformação industrial da cortiça e de fabrico de produtos novos em unidades industriais localizadas junto à produção.
+Com enquadramento no artigo 25.º e no 3.º travessão do n.º 1 do artigo 30.º do Regulamento (CE) n.º 1257/99, do Conselho, de 17 de Maio, será, assim, incentivada a realização de investimentos visando a melhoria e a racionalização das operações de extracção da cortiça e das operações de pós-colheita, a instalação de estruturas de recepção de cortiça em bruto, bem como da 1.ª fase de transformação industrial da cortiça e de fabrico de produtos novos em unidades industriais localizadas junto à produção.
 
 Importa salientar, também, pelo seu contributo específico para a defesa do meio ambiente, os apoios ao aproveitamento dos desperdícios habitualmente destinados à queima e das águas de cozedura, assim como à introdução de esquemas de tratamento de efluentes líquidos originados por aquela operação.
 
 Assim, ao abrigo do disposto no n.º 2 do artigo 22.º do Decreto-Lei n.º 163-A/2000, de 27 de Julho:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, que seja aprovado o Regulamento de Aplicação da Acção n.º 3.4: Colheita, Transformação e Comercialização de Cortiça, da Medida n.º 3 do Programa Operacional Agricultura e Desenvolvimento Rural, abreviadamente designado «Programa Agro», em anexo ao presente diploma e do qual faz parte integrante.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-M/2000 - Diário da República n.º 227/2000, 2º Suplemento, Série I-B de 2000-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-m-2000-569899), produz efeitos a partir de 2000-08-06
 
 O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, em 1 de Agosto de 2000.
 

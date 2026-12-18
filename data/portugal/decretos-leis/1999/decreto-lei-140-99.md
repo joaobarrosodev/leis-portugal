@@ -128,7 +128,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/140/1999/p/cons/20260505/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675
-  retrieved_at: '2026-10-22T11:49:21Z'
+  retrieved_at: '2026-12-18T10:08:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -139,7 +139,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:21Z'
+  generated_at: '2026-12-18T10:08:41Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-140-99.versoes.json.
 reuse:
   status: permitted
@@ -219,7 +219,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:21Z'
+  checked_at: '2026-12-18T10:08:41Z'
   warnings: []
   errors: []
 ---
@@ -248,6 +248,8 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Declaração de Rectificação n.º 10-AH/99 - Diário da República n.º 126/1999, 2º Suplemento, Série I-A de 1999-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-ah-1999-692259), em vigor a partir de 1999-04-29
+
 ### Capítulo I — Disposições gerais
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 49/2005 - Diário da República n.º 39/2005, Série I-A de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), em vigor a partir de 2005-02-25
@@ -256,9 +258,9 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente diploma procede à revisão da transposição para o direito interno das seguintes directivas comunitárias:
 
-a) Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia!�79/409/CEE</a>, do Conselho, de 2 de Abril (directiva aves), alterada pelas Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0244" title="Link para Directiva da Comunidade Europeia!�91/244/CEE</a>, da Comissão, de 6 de Março, <a href="eurlex.asp?ano=1994&id=394L0024" title="Link para Directiva da Comunidade Europeia">94/24/CE</a>, do Conselho, de 8 de Junho, e <a href="eurlex.asp?ano=1997&id=397L0049" title="Link para Directiva da Comunidade Europeia">97/49/CE</a>, da Comissão, de 29 de Junho;
+a) Directiva n.º , do Conselho, de 2 de Abril (directiva aves), alterada pelas Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0244" title="Link para Directiva da Comunidade Europeia!�91/244/CEE, da Comissão, de 6 de Março, 94/24/CE, do Conselho, de 8 de Junho, e 97/49/CE, da Comissão, de 29 de Junho;
 
-b) Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</`�, do Conselho, de 21 de Maio (directiva habitats), com as alterações que lhe foram introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0062" title="Link para Directiva da Comunidade Europeia">97/62/CE</a>, do Conselho, de 27 de Outubro.
+b) Directiva n.º 92/43/CEE97/62/CE, do Conselho, de 27 de Outubro.
 
 2 - O presente diploma visa contribuir para assegurar a biodiversidade, através da conservação ou do restabelecimento dos habitats naturais e da flora e da fauna selvagens num estado de conservação favorável, da protecção, gestão e controlo das espécies, bem como da regulamentação da sua exploração.
 

@@ -107,7 +107,8 @@
     "922141978",
     "922141979",
     "922141980"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -116,8 +117,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2020-12-03",
-   "changed_by": [],
-   "markdown": "Decreto-Lei n.º 547/99\n\nde 14 de Dezembro\n\nNa sequência de graves acidentes ocorridos em navios de passageiros que provocaram enormes perdas de vidas humanas, a União Europeia aprovou a Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0041\" title=\"Link para Directiva da Comunidade Europeia\">98/41/CE</a>, do Conselho, de 18 de Junho, que visa aumentar a segurança do transporte marítimo de pessoas e facilitar as operações de busca e salvamento marítimo.\n\nPara atingir tais objectivos, a directiva obriga à contagem e ao registo das pessoas que viajem em navios de passageiros que operem de ou para portos comunitários e à disponibilização desses dados às entidades responsáveis pela busca e salvamento marítimo em caso de acidente.\n\nÉ esta directiva que o presente diploma e legislação complementar transpõem para o direito interno, definindo as entidades nacionais envolvidas na sua aplicação e criando obrigações aos transportadores decorrentes do texto legal comunitário.\n\nForam ouvidos os órgãos de governo próprios das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03"
+   ],
+   "markdown": "Na sequência de graves acidentes ocorridos em navios de passageiros que provocaram enormes perdas de vidas humanas, a União Europeia aprovou a Directiva n.º 98/41/CE, do Conselho, de 18 de Junho, que visa aumentar a segurança do transporte marítimo de pessoas e facilitar as operações de busca e salvamento marítimo.\n\nPara atingir tais objectivos, a directiva obriga à contagem e ao registo das pessoas que viajem em navios de passageiros que operem de ou para portos comunitários e à disponibilização desses dados às entidades responsáveis pela busca e salvamento marítimo em caso de acidente.\n\nÉ esta directiva que o presente diploma e legislação complementar transpõem para o direito interno, definindo as entidades nacionais envolvidas na sua aplicação e criando obrigações aos transportadores decorrentes do texto legal comunitário.\n\nForam ouvidos os órgãos de governo próprios das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:\n\n> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03"
   },
   "147523933": {
    "fragment_id": "147524009",
@@ -277,7 +280,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 547/99\n\nde 14 de Dezembro\n\nNa sequência de graves acidentes ocorridos em navios de passageiros que provocaram enormes perdas de vidas humanas, a União Europeia aprovou a Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0041\" title=\"Link para Directiva da Comunidade Europeia\">98/41/CE</a>, do Conselho, de 18 de Junho, que visa aumentar a segurança do transporte marítimo de pessoas e facilitar as operações de busca e salvamento marítimo.\n\nPara atingir tais objectivos, a directiva obriga à contagem e ao registo das pessoas que viajem em navios de passageiros que operem de ou para portos comunitários e à disponibilização desses dados às entidades responsáveis pela busca e salvamento marítimo em caso de acidente.\n\nÉ esta directiva que o presente diploma e legislação complementar transpõem para o direito interno, definindo as entidades nacionais envolvidas na sua aplicação e criando obrigações aos transportadores decorrentes do texto legal comunitário.\n\nForam ouvidos os órgãos de governo próprios das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
+   "markdown": "Na sequência de graves acidentes ocorridos em navios de passageiros que provocaram enormes perdas de vidas humanas, a União Europeia aprovou a Directiva n.º 98/41/CE, do Conselho, de 18 de Junho, que visa aumentar a segurança do transporte marítimo de pessoas e facilitar as operações de busca e salvamento marítimo.\n\nPara atingir tais objectivos, a directiva obriga à contagem e ao registo das pessoas que viajem em navios de passageiros que operem de ou para portos comunitários e à disponibilização desses dados às entidades responsáveis pela busca e salvamento marítimo em caso de acidente.\n\nÉ esta directiva que o presente diploma e legislação complementar transpõem para o direito interno, definindo as entidades nacionais envolvidas na sua aplicação e criando obrigações aos transportadores decorrentes do texto legal comunitário.\n\nForam ouvidos os órgãos de governo próprios das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
   },
   "922110718": {
    "fragment_id": "147524010",

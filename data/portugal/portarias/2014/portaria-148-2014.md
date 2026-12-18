@@ -99,18 +99,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/148/2014/p/cons/20211217/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-67072255
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-67072255
-  retrieved_at: '2026-10-22T11:58:53Z'
+  retrieved_at: '2026-12-18T10:34:24Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 20f8ec7f1dd9de7a391c27292533f8390fb43144092e3fcaf7849968f6624fc1
+  source_sha256: 22d82ec1bef31776cfa592e0c42118c2ec1baa74c4fa3d442263256188f96648
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:53Z'
+  generated_at: '2026-12-18T10:34:24Z'
   notes: 3 versão(ões); histórico completo em portaria-148-2014.versoes.json.
 reuse:
   status: permitted
@@ -181,14 +181,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:53Z'
+  checked_at: '2026-12-18T10:34:24Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 148/2014
-
-Portaria n.º 148/2014
 
 de 18 de julho
 
@@ -232,7 +230,7 @@ a) Promover a qualidade e a credibilização da atividade das entidades formador
 
 b) Promover a qualificação e as competências necessárias ao exercício das funções do pessoal de segurança privada;
 
-c) Definir os conteúdos da formação profissional prevista no Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1214" title="Link para Regulamento da Comunidade Europeia">1214/2011</a>, do Parlamento Europeu e do Conselho, de 16 de novembro de 2011 relativo ao transporte rodoviário profissional transfronteiriço de notas e moeda de euro entre os Estados membros da área do euro.
+c) Definir os conteúdos da formação profissional prevista no Regulamento (UE) n.º 1214/2011, do Parlamento Europeu e do Conselho, de 16 de novembro de 2011 relativo ao transporte rodoviário profissional transfronteiriço de notas e moeda de euro entre os Estados membros da área do euro.
 
 ###### Artigo 3.º — Autorizações
 
@@ -312,7 +310,7 @@ b) Em caso de requerimento de cartão profissional, quando a última formação 
 
 ###### Artigo 8.º — Formação Complementar
 
-1 - A formação no módulo complementar de formação em transporte rodoviário transfronteiriço de notas e moedas de euro entre Estados membros da área euro é ministrado pelas entidades titulares de alvará ou licença D, de acordo com os conteúdos previstos no Anexo VI a que se refere o artigo 5.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1214" title="Link para Regulamento da Comunidade Europeia">1214/2011</a>, do Parlamento Europeu e do Conselho, de 16 de novembro de 2011, sendo aplicável o disposto no artigo 79.º da Portaria n.º 273/2013, de 20 de agosto.
+1 - A formação no módulo complementar de formação em transporte rodoviário transfronteiriço de notas e moedas de euro entre Estados membros da área euro é ministrado pelas entidades titulares de alvará ou licença D, de acordo com os conteúdos previstos no Anexo VI a que se refere o artigo 5.º do Regulamento (UE) n.º 1214/2011, do Parlamento Europeu e do Conselho, de 16 de novembro de 2011, sendo aplicável o disposto no artigo 79.º da Portaria n.º 273/2013, de 20 de agosto.
 
 2 - A formação complementar prevista no n.º 4 do artigo 5.º é ministrada pelas entidades autorizadas e credenciadas nos termos da lei.
 

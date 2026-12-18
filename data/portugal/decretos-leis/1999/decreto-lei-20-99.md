@@ -77,7 +77,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/20/1999/p/cons/20071102/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34436775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34436775
-  retrieved_at: '2026-10-22T13:16:23Z'
+  retrieved_at: '2026-12-18T10:08:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-26T00:00:00Z'
@@ -88,7 +88,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:16:23Z'
+  generated_at: '2026-12-18T10:08:19Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-20-99.versoes.json.
 reuse:
   status: permitted
@@ -129,7 +129,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:16:23Z'
+  checked_at: '2026-12-18T10:08:19Z'
   warnings: []
   errors: []
 ---
@@ -138,7 +138,7 @@ validation:
 
 A experiência adquirida com a aplicação da regulamentação comunitária em vigor desde 1 de Janeiro de 1988, relativa à contrafacção, revelou a existência de lacunas e deficiências que justificavam profundas alterações, de modo a alcançar um maior grau de eficácia.
 
-A conclusão do Acordo sobre os Aspectos dos Direitos de Propriedade Intelectual Relativos ao Comércio (ADPIC), sob os auspícios do GATT, tornando mais premente a necessidade de alteração daquele quadro normativo, levou à adopção do Regulamento (CE) n.º <a href="eurlex.asp?ano=1994&id=394R3295" title="Link para Regulamento da Comunidade Europeia">3295/94</a>, do Conselho, de 22 de Dezembro de 1994, publicado no Jornal Oficial das Comunidades Europeias, L 341, de 30 de Dezembro de 1994, que estabelece medidas destinadas a proibir a introdução em livre prática, a exportação, a reexportação e a colocação sob um regime suspensivo das mercadorias de contrafacção e das mercadorias pirata.
+A conclusão do Acordo sobre os Aspectos dos Direitos de Propriedade Intelectual Relativos ao Comércio (ADPIC), sob os auspícios do GATT, tornando mais premente a necessidade de alteração daquele quadro normativo, levou à adopção do Regulamento (CE) n.º 3295/94, do Conselho, de 22 de Dezembro de 1994, publicado no Jornal Oficial das Comunidades Europeias, L 341, de 30 de Dezembro de 1994, que estabelece medidas destinadas a proibir a introdução em livre prática, a exportação, a reexportação e a colocação sob um regime suspensivo das mercadorias de contrafacção e das mercadorias pirata.
 
 Determinadas disposições do Regulamento remetem para o direito interno de cada Estado membro a definição das suas condições de aplicação, o que, para uma maior clareza jurídica, implica a reformulação do Decreto-Lei n.º 160/88, de 13 de Maio, adoptado em aplicação da regulamentação comunitária que cessou entretanto a sua vigência.
 
@@ -150,7 +150,7 @@ No uso da autorização legislativa concedida pelo n.º 2 do artigo 49.º da Lei
 
 ###### Artigo 1.º — Competência
 
-1 - Para efeitos de aplicação do Regulamento (CE) n.º <a href="eurlex.asp?ano=1994&id=394R3295" title="Link para Regulamento da Comunidade Europeia">3295/94</a>, do Conselho, de 22 de Dezembro de 1994, adiante designado por Regulamento, compete ao director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo decidir sobre o pedido de intervenção aduaneira.
+1 - Para efeitos de aplicação do Regulamento (CE) n.º 3295/94, do Conselho, de 22 de Dezembro de 1994, adiante designado por Regulamento, compete ao director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo decidir sobre o pedido de intervenção aduaneira.
 
 2 - O Instituto Nacional da Propriedade Industrial (INPI), a Sociedade Portuguesa de Autores (SPA) ou qualquer outra entidade tecnicamente habilitada em matéria de direitos de propriedade intelectual prestará à Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC) todo o apoio técnico que esta lhe solicitar.
 
@@ -188,7 +188,7 @@ Outros serviços a requerimento de partes:
 
 ...
 
-VIII) Pedidos de intervenção aduaneira formulados pelos titulares dos direitos de propriedade intelectual abrangidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1994&id=394R3295" title="Link para Regulamento da Comunidade Europeia">3295/94</a>, do Conselho, de 22 de Dezembro de 1994.
+VIII) Pedidos de intervenção aduaneira formulados pelos titulares dos direitos de propriedade intelectual abrangidos pelo Regulamento (CE) n.º 3295/94, do Conselho, de 22 de Dezembro de 1994.
 
 Por cada pedido:
 

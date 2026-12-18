@@ -84,7 +84,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/92/2010/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34477375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34477375
-  retrieved_at: '2026-10-22T11:44:08Z'
+  retrieved_at: '2026-12-18T10:21:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -95,7 +95,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:08Z'
+  generated_at: '2026-12-18T10:21:23Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-92-2010.versoes.json.
 reuse:
   status: permitted
@@ -193,6 +193,26 @@ relationships:
   target: celex:32009R0988
   label: null
   source: http://data.europa.eu/eli/reg/2009/988/oj
+- type: transposes
+  target: celex:31968L0151
+  label: null
+  source: null
+- type: transposes
+  target: celex:31989L0666
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0018
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0036
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 45
   section_count: 16
@@ -202,7 +222,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:08Z'
+  checked_at: '2026-12-18T10:21:23Z'
   warnings: []
   errors: []
 ---
@@ -229,7 +249,7 @@ Com estas medidas, para além da competitividade do mercado dos serviços, garan
 
 Ficam excluídos do âmbito do presente regime os serviços de interesse geral sem contrapartida económica. Estão igualmente excluídos os regimes legais, regulamentares ou convencionais de natureza laboral e da segurança social e de natureza fiscal e penal, bem como todos os que não regulem ou afectem especificamente actividades de serviços, mas que têm de ser cumpridas pelos prestadores no decurso de outras actividades económicas, como é o caso da indústria.
 
-O presente decreto-lei transpõe ainda para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno. Esta directiva representa uma das prioridades da Estratégia de Lisboa, que fixa como objectivos a melhoria dos níveis de emprego, de coesão social e de crescimento económico sustentável.
+O presente decreto-lei transpõe ainda para a ordem jurídica interna a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno. Esta directiva representa uma das prioridades da Estratégia de Lisboa, que fixa como objectivos a melhoria dos níveis de emprego, de coesão social e de crescimento económico sustentável.
 
 Foram ouvidas a Comissão Nacional de Protecção de Dados e a Autoridade da Concorrência.
 
@@ -243,7 +263,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei estabelece os princípios e as regras para simplificar o livre acesso e exercício das actividades de serviços realizadas em território nacional.
 
-2 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno.
+2 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno.
 
 ###### Artigo 2.º — Âmbito subjectivo
 
@@ -345,15 +365,15 @@ g) Lista dos documentos que devem ser apresentados sob a forma original, autênt
 
 3 - O número anterior não se aplica aos seguintes documentos:
 
-a) Documentos referidos no n.º 1 do artigo 5.º e no artigo 47.º da Lei n.º 9/2009, de 4 de Março, que transpõe para a ordem jurídica interna o n.º 2 do artigo 7.º e o artigo 50.º da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0036" title="Link para Directiva da Comunidade Europeia">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de Setembro, relativa ao reconhecimento das qualificações profissionais;
+a) Documentos referidos no n.º 1 do artigo 5.º e no artigo 47.º da Lei n.º 9/2009, de 4 de Março, que transpõe para a ordem jurídica interna o n.º 2 do artigo 7.º e o artigo 50.º da Directiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de Setembro, relativa ao reconhecimento das qualificações profissionais;
 
-b) Documentos referidos na alínea b) do n.º 1, na alínea b) do n.º 5 e no n.º 6 do artigo 81.º, nos n.os 2 e 3 do artigo 164.º e no artigo 246.º do Código dos Contratos Públicos, que transpõe para a ordem jurídica interna o n.º 3 do artigo 45.º e os artigos 46.º, 49.º e 50.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços;
+b) Documentos referidos na alínea b) do n.º 1, na alínea b) do n.º 5 e no n.º 6 do artigo 81.º, nos n.os 2 e 3 do artigo 164.º e no artigo 246.º do Código dos Contratos Públicos, que transpõe para a ordem jurídica interna o n.º 3 do artigo 45.º e os artigos 46.º, 49.º e 50.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços;
 
-c) Documentos referidos no n.º 3 do artigo 198.º do Estatuto da Ordem dos Advogados, aprovado pela Lei n.º 15/2005, de 26 de Janeiro, alterado pelo Decreto-Lei n.º 226/2008, de 20 de Novembro, e pela Lei n.º 12/2010, de 25 de Junho, que transpõem para a ordem jurídica interna o n.º 2 do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0005" title="Link para Directiva da Comunidade Europeia">98/5/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, tendente a facilitar o exercício permanente da profissão de advogado num Estado membro diferente daquele em que foi adquirida a qualificação profissional;
+c) Documentos referidos no n.º 3 do artigo 198.º do Estatuto da Ordem dos Advogados, aprovado pela Lei n.º 15/2005, de 26 de Janeiro, alterado pelo Decreto-Lei n.º 226/2008, de 20 de Novembro, e pela Lei n.º 12/2010, de 25 de Junho, que transpõem para a ordem jurídica interna o n.º 2 do artigo 3.º da Directiva n.º 98/5/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, tendente a facilitar o exercício permanente da profissão de advogado num Estado membro diferente daquele em que foi adquirida a qualificação profissional;
 
-d) Documentos referidos no Decreto-Lei n.º 257/96, de 31 de Dezembro, na parte em que transpõe para a ordem jurídica interna a Primeira Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0151" title="Link para Directiva da Comunidade Europeia">68/151/CEE</a>, do Conselho, de 9 de Março, relativa à coordenação das garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade;
+d) Documentos referidos no Decreto-Lei n.º 257/96, de 31 de Dezembro, na parte em que transpõe para a ordem jurídica interna a Primeira Directiva n.º 68/151/CEE, do Conselho, de 9 de Março, relativa à coordenação das garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade;
 
-e) Documentos referidos no Decreto-Lei n.º 225/92, de 21 de Outubro, que transpõe para a ordem jurídica interna a Décima Primeira Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0666" title="Link para Directiva da Comunidade Europeia">89/666/CEE</a>, do Conselho, de 21 de Dezembro, relativa à publicidade das sucursais criadas num Estado membro por certas formas de sociedades reguladas pelo direito de outro Estado.
+e) Documentos referidos no Decreto-Lei n.º 225/92, de 21 de Outubro, que transpõe para a ordem jurídica interna a Décima Primeira Directiva n.º 89/666/CEE, do Conselho, de 21 de Dezembro, relativa à publicidade das sucursais criadas num Estado membro por certas formas de sociedades reguladas pelo direito de outro Estado.
 
 4 - Os n.os 1 e 2 aplicam-se igualmente aos documentos, emitidos noutros Estados, elencados em portaria dos membros do Governo responsáveis pela área da modernização administrativa e pelo responsável do procedimento em causa.
 
@@ -525,11 +545,11 @@ e) A actividade de cobrança judicial de dívidas;
 
 f) As matérias abrangidas pelo capítulo II da Lei n.º 9/2009, de 4 de Março, relativa ao reconhecimento das qualificações profissionais, bem como as disposições que reservam certas actividades a uma profissão determinada;
 
-g) As matérias abrangidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0883" title="Link para Regulamento da Comunidade Europeia">883/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0988" title="Link para Regulamento da Comunidade Europeia">988/2009</a>, do Parlamento Europeu e do Conselho, de 16 de Setembro, relativo à coordenação dos sistemas de segurança social;
+g) As matérias abrangidas pelo Regulamento (CE) n.º 883/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, alterado pelo Regulamento (CE) n.º 988/2009, do Parlamento Europeu e do Conselho, de 16 de Setembro, relativo à coordenação dos sistemas de segurança social;
 
 h) No que diz respeito aos serviços de verificação das formalidades administrativas relativas à livre circulação de pessoas e à sua residência, as matérias abrangidas pelas disposições da Lei n.º 37/2006, de 9 de Agosto, que estabelecem formalidades administrativas das autoridades administrativas competentes que devem ser cumpridas pelos beneficiários;
 
-i) No que diz respeito às transferências de resíduos, as matérias abrangidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho de, relativo aos serviços de fiscalização e de controlo das transferências de resíduos no interior, à entrada e à saída da Comunidade Europeia;
+i) No que diz respeito às transferências de resíduos, as matérias abrangidas pelo Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho de, relativo aos serviços de fiscalização e de controlo das transferências de resíduos no interior, à entrada e à saída da Comunidade Europeia;
 
 j) As matérias relativas aos direitos de autor e direitos conexos e os direitos relativos à protecção jurídica das topografias de produtos semicondutores, nos termos do Código da Propriedade Industrial, aprovado pelo Decreto-Lei n.º 36/2003, de 5 de Março, e os direitos constantes do Decreto-Lei n.º 122/2000, de 4 de Julho, relativo à protecção jurídica das bases de dados, bem como os direitos de propriedade industrial;
 
@@ -775,7 +795,7 @@ b) Realização de verificações, de inspecções e de inquéritos aos prestado
 
 2 - Os resultados das verificações, das inspecções e dos inquéritos são imediatamente transmitidos à autoridade administrativa competente solicitante, por via electrónica, assim como as medidas tomadas em consequência das diligências efectivadas e as dificuldades na satisfação do pedido de informação.
 
-3 - As autoridades administrativas competentes asseguram a protecção dos dados pessoais a que tenham acesso no exercício das obrigações que lhes são atribuídas no presente capítulo, nos termos da lei e, em especial, da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0049" title="Link para Decisão da Comunidade Europeia">2008/49/CE</a>, da Comissão, de 12 de Dezembro de 2007.
+3 - As autoridades administrativas competentes asseguram a protecção dos dados pessoais a que tenham acesso no exercício das obrigações que lhes são atribuídas no presente capítulo, nos termos da lei e, em especial, da Decisão n.º 2008/49/CE, da Comissão, de 12 de Dezembro de 2007.
 
 4 - As comunicações entre autoridades administrativas de Estados membros diferentes e entre estas e a Comissão Europeia processam-se por via electrónica, através do Sistema de Informação do Mercado Interno.
 
@@ -1081,7 +1101,7 @@ Os artigos 26.º, 27.º, 31.º e 37.º do Decreto-Lei n.º 306/2007, de 27 de Ag
 
 2 - A colheita de amostras deve ser realizada por laboratórios acreditados para o efeito, ou, em alternativa, ser da responsabilidade da entidade gestora e, neste caso, realizada por técnicos de amostragem de água devidamente certificados para o efeito por um organismo de certificação acreditado.
 
-3 - A acreditação deve ser concedida por um organismo nacional de acreditação, na acepção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, de 9 de Julho, do Parlamento Europeu e do Conselho, signatário do Acordo de Reconhecimento Mútuo relevante da infra-estrutura europeia de acreditação prevista no referido regulamento.
+3 - A acreditação deve ser concedida por um organismo nacional de acreditação, na acepção dada pelo Regulamento (CE) n.º 765/2008, de 9 de Julho, do Parlamento Europeu e do Conselho, signatário do Acordo de Reconhecimento Mútuo relevante da infra-estrutura europeia de acreditação prevista no referido regulamento.
 
 Artigo 27.º
 

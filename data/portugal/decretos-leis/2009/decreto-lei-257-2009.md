@@ -111,7 +111,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/257/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34515575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34515575
-  retrieved_at: '2026-10-22T11:48:07Z'
+  retrieved_at: '2026-12-18T10:20:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -122,7 +122,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:07Z'
+  generated_at: '2026-12-18T10:20:13Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-257-2009.versoes.json.
 reuse:
   status: permitted
@@ -220,6 +220,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2008/62/oj
 - type: transposes
+  target: celex:32008L0062
+  label: null
+  source: null
+- type: transposes
   target: celex:32009L0145
   label: null
   source: null
@@ -232,30 +236,30 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:07Z'
+  checked_at: '2026-12-18T10:20:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 257/2009
 
-A Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0062" title="Link para Directiva da Comunidade Europeia">2008/62/CE</a>, da Comissão, de 20 de Junho, prevê determinadas derrogações aplicáveis à admissão de variedades autóctones e variedades agrícolas naturalmente adaptadas às condições regionais e locais e ameaçadas pela erosão genética, bem como à comercialização de sementes e batata-semente dessas variedades.
+A Directiva n.º 2008/62/CE, da Comissão, de 20 de Junho, prevê determinadas derrogações aplicáveis à admissão de variedades autóctones e variedades agrícolas naturalmente adaptadas às condições regionais e locais e ameaçadas pela erosão genética, bem como à comercialização de sementes e batata-semente dessas variedades.
 
-As derrogações agora estabelecidas com carácter obrigatório incidem sobre o disposto em seis directivas comunitárias, designadamente sobre a Directiva n.º <a href="eurlex.asp?ano=1966&id=366L0401" title="Link para Directiva da Comunidade Europeia">66/401/CEE</a>, do Conselho, de 14 de Junho, relativa à comercialização de sementes de espécies forrageiras, a Directiva n.º <a href="eurlex.asp?ano=1966&id=366L0402" title="Link para Directiva da Comunidade Europeia">66/402/CEE</a>, do Conselho, de 14 de Junho, relativa à comercialização de sementes de cereais, a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0053" title="Link para Directiva da Comunidade Europeia">2002/53/CE</a>, do Conselho, de 13 de Junho, relativa ao catálogo comum das variedades das espécies de plantas agrícolas, a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0054" title="Link para Directiva da Comunidade Europeia">2002/54/CE</a>, do Conselho, de 13 de Junho, relativa à comercialização de sementes de beterraba, a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0056" title="Link para Directiva da Comunidade Europeia">2002/56/CE</a>, do Conselho, de 13 de Junho, relativa à comercialização de batata-semente, e a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0057" title="Link para Directiva da Comunidade Europeia">2002/57/CE</a>, do Conselho, de 13 de Junho, relativa à comercialização de sementes de espécies oleaginosas e fibrosas, com as suas alterações.
+As derrogações agora estabelecidas com carácter obrigatório incidem sobre o disposto em seis directivas comunitárias, designadamente sobre a Directiva n.º 66/401/CEE, do Conselho, de 14 de Junho, relativa à comercialização de sementes de espécies forrageiras, a Directiva n.º 66/402/CEE, do Conselho, de 14 de Junho, relativa à comercialização de sementes de cereais, a Directiva n.º 2002/53/CE, do Conselho, de 13 de Junho, relativa ao catálogo comum das variedades das espécies de plantas agrícolas, a Directiva n.º 2002/54/CE, do Conselho, de 13 de Junho, relativa à comercialização de sementes de beterraba, a Directiva n.º 2002/56/CE, do Conselho, de 13 de Junho, relativa à comercialização de batata-semente, e a Directiva n.º 2002/57/CE, do Conselho, de 13 de Junho, relativa à comercialização de sementes de espécies oleaginosas e fibrosas, com as suas alterações.
 
-As Directivas n.os <a href="eurlex.asp?ano=1966&id=366L0401" title="Link para Directiva da Comunidade Europeia">66/401/CEE</a>, do Conselho, de 14 de Junho, <a href="eurlex.asp?ano=1966&id=366L0402" title="Link para Directiva da Comunidade Europeia">66/402/CEE</a>, do Conselho, de 14 de Junho, <a href="eurlex.asp?ano=2002&id=302L0054" title="Link para Directiva da Comunidade Europeia">2002/54/CE</a>, do Conselho, de 13 de Junho, e <a href="eurlex.asp?ano=2002&id=302L0057" title="Link para Directiva da Comunidade Europeia">2002/57/CE</a>, do Conselho, de 13 de Junho, encontram-se transpostas para a ordem jurídica interna pelo Decreto-Lei n.º 144/2005, de 26 de Agosto, que regula a produção, controlo, certificação e comercialização de sementes de espécies agrícolas e de espécies hortícolas.
+As Directivas n.os 66/401/CEE, do Conselho, de 14 de Junho, 66/402/CEE, do Conselho, de 14 de Junho, 2002/54/CE, do Conselho, de 13 de Junho, e 2002/57/CE, do Conselho, de 13 de Junho, encontram-se transpostas para a ordem jurídica interna pelo Decreto-Lei n.º 144/2005, de 26 de Agosto, que regula a produção, controlo, certificação e comercialização de sementes de espécies agrícolas e de espécies hortícolas.
 
-A Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0053" title="Link para Directiva da Comunidade Europeia">2002/53/CE</a>, do Conselho, de 13 de Junho, encontra-se transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 154/2004, de 30 de Junho, que estabelece o regime geral do Catálogo Nacional de Variedades de Espécies Agrícolas e de Espécies Hortícolas (CNV), bem como os princípios e as condições que estas variedades, incluindo as variedades geneticamente modificadas e os recursos genéticos vegetais de reconhecido interesse, devem observar para que a certificação das suas sementes e propágulos possa ter lugar, bem como a respectiva comercialização.
+A Directiva n.º 2002/53/CE, do Conselho, de 13 de Junho, encontra-se transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 154/2004, de 30 de Junho, que estabelece o regime geral do Catálogo Nacional de Variedades de Espécies Agrícolas e de Espécies Hortícolas (CNV), bem como os princípios e as condições que estas variedades, incluindo as variedades geneticamente modificadas e os recursos genéticos vegetais de reconhecido interesse, devem observar para que a certificação das suas sementes e propágulos possa ter lugar, bem como a respectiva comercialização.
 
-A Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0056" title="Link para Directiva da Comunidade Europeia">2002/56/CE</a>, do Conselho, de 13 de Junho, directiva de codificação, encontra a sua transposição para o direito nacional consagrada no Decreto-Lei n.º 216/2001, de 3 de Agosto, que estabelece as normas relativas à produção, controlo, certificação e comercialização de batata-semente.
+A Directiva n.º 2002/56/CE, do Conselho, de 13 de Junho, directiva de codificação, encontra a sua transposição para o direito nacional consagrada no Decreto-Lei n.º 216/2001, de 3 de Agosto, que estabelece as normas relativas à produção, controlo, certificação e comercialização de batata-semente.
 
-É neste contexto que a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0062" title="Link para Directiva da Comunidade Europeia">2008/62/CE</a>, da Comissão, de 20 de Junho, tem por objectivo assegurar a conservação in situ e a utilização sustentável dos recursos fitogenéticos, estabelecendo, para tal, que as variedades autóctones e as variedades naturalmente adaptadas às condições regionais e locais e ameaçadas de erosão genética, denominadas variedades de conservação, devem ser cultivadas e comercializadas ainda que não cumpram a totalidade dos requisitos gerais respeitantes à admissão de variedades e à comercialização de sementes e batata-semente.
+É neste contexto que a Directiva n.º 2008/62/CE, da Comissão, de 20 de Junho, tem por objectivo assegurar a conservação in situ e a utilização sustentável dos recursos fitogenéticos, estabelecendo, para tal, que as variedades autóctones e as variedades naturalmente adaptadas às condições regionais e locais e ameaçadas de erosão genética, denominadas variedades de conservação, devem ser cultivadas e comercializadas ainda que não cumpram a totalidade dos requisitos gerais respeitantes à admissão de variedades e à comercialização de sementes e batata-semente.
 
 Para alcançar tal finalidade, a directiva vem determinar derrogações aplicáveis à admissão de variedades de conservação, para inclusão nos catálogos nacionais das variedades das espécies de plantas agrícolas e para a produção e comercialização de sementes e batata-semente dessas variedades.
 
 Tais derrogações implicam, necessariamente, o estabelecimento de requisitos e condições para a sua aplicação por referência aos diferentes regimes jurídicos sobre os quais incidem.
 
-Desta forma, importa proceder à transposição da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0062" title="Link para Directiva da Comunidade Europeia">2008/62/CE</a>, da Comissão, de 20 de Junho, estabelecendo no direito nacional o correspectivo regime de aplicação das citadas derrogações.
+Desta forma, importa proceder à transposição da Directiva n.º 2008/62/CE, da Comissão, de 20 de Junho, estabelecendo no direito nacional o correspectivo regime de aplicação das citadas derrogações.
 
 Por último, importa referir que a Direcção-Geral de Agricultura e Desenvolvimento Rural, na qualidade de autoridade fitossanitária nacional, é o serviço central responsável pelo Catálogo Nacional de Variedades de Espécies Agrícolas e de Espécies Hortícolas, bem como pela produção, controlo, certificação e comercialização de batata-semente e de sementes de espécies agrícolas e hortícolas.
 
@@ -267,11 +271,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Decreto-Lei n.º 54/2011 - Diário da República n.º 74/2011, Série I de 2011-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2011-276796), em vigor a partir de 2011-04-19
+
 ### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0062" title="Link para Directiva da Comunidade Europeia">2008/62/CE</a>, da Comissão, de 20 de Junho, que prevê determinadas derrogações aplicáveis à admissão de variedades autóctones e variedades agrícolas naturalmente adaptadas às condições regionais e locais e ameaçadas pela erosão genética, bem como à comercialização de sementes e batata-semente dessas variedades.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2008/62/CE, da Comissão, de 20 de Junho, que prevê determinadas derrogações aplicáveis à admissão de variedades autóctones e variedades agrícolas naturalmente adaptadas às condições regionais e locais e ameaçadas pela erosão genética, bem como à comercialização de sementes e batata-semente dessas variedades.
 
 2 - O presente decreto-lei transpõe, igualmente, a Directiva n.º 2009/145/CE, da Comissão, de 26 de Novembro de 2009, que prevê derrogações à admissão de variedades autóctones de produtos hortícolas e outras variedades tradicionalmente cultivadas em determinadas localidades e regiões e ameaçadas pela erosão genética e de variedades de produtos hortícolas sem valor intrínseco para uma produção vegetal comercial, mas desenvolvidas para cultivo em determinadas condições, e à comercialização de sementes dessas variedades autóctones e outras variedades.
 
@@ -395,9 +401,9 @@ b) Quando decorrer o prazo de 10 dias sem que tenha sido remetida a notificaçã
 
 ###### Artigo 9.º — Denominações varietais
 
-1 - No que respeita às denominações das variedades de conservação é aplicável o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0930" title="Link para Regulamento da Comunidade Europeia">930/2000</a>, da Comissão, de 4 de Maio, que estabelece as regras de execução relativas à adequação das denominações das variedades das espécies agrícolas e hortícolas.
+1 - No que respeita às denominações das variedades de conservação é aplicável o Regulamento (CE) n.º 930/2000, da Comissão, de 4 de Maio, que estabelece as regras de execução relativas à adequação das denominações das variedades das espécies agrícolas e hortícolas.
 
-2 - Para as variedades de conservação conhecidas antes de 25 de Maio de 2000, a DGADR pode autorizar derrogações à aplicação do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0930" title="Link para Regulamento da Comunidade Europeia">930/2000</a>, da Comissão, de 4 de Maio, excepto quando essas derrogações prejudiquem os direitos anteriores de terceiros, protegidos em virtude do disposto no artigo 2.º do referido regulamento.
+2 - Para as variedades de conservação conhecidas antes de 25 de Maio de 2000, a DGADR pode autorizar derrogações à aplicação do Regulamento (CE) n.º 930/2000, da Comissão, de 4 de Maio, excepto quando essas derrogações prejudiquem os direitos anteriores de terceiros, protegidos em virtude do disposto no artigo 2.º do referido regulamento.
 
 3 - A DGADR pode, ainda, admitir mais de um nome para uma variedade, caso esses nomes sejam tradicionalmente conhecidos.
 

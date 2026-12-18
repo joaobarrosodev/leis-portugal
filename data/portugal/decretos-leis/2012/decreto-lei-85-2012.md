@@ -109,7 +109,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/85/2012/p/cons/20121015/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-73727208
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-73727208
-  retrieved_at: '2026-10-22T13:40:11Z'
+  retrieved_at: '2026-12-18T10:24:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-01-23T00:00:00Z'
@@ -120,7 +120,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:40:11Z'
+  generated_at: '2026-12-18T10:24:05Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-85-2012.versoes.json.
 reuse:
   status: permitted
@@ -179,7 +179,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:40:11Z'
+  checked_at: '2026-12-18T10:24:05Z'
   warnings: []
   errors: []
 ---
@@ -190,7 +190,7 @@ Decreto-Lei n.º 85/2012
 
 de 5 de abril
 
-O Decreto-Lei n.º 161/2002, de 10 de julho, dando cumprimento ao disposto na Decisão da Comissão n.º <a href="eurlex.asp?ano=2001&id=301D0618" title="Link para Decisão da Comunidade Europeia">2001/618/CE</a>, de 23 de julho, que determinou garantias adicionais em relação à doença de Aujeszky no trânsito intracomunitário de suínos, estabeleceu as normas técnicas de execução do Plano de Controlo e Erradicação da Doença de Aujeszky, doravante abreviadamente designado por PCEDA ou Plano.
+O Decreto-Lei n.º 161/2002, de 10 de julho, dando cumprimento ao disposto na Decisão da Comissão n.º 2001/618/CE, de 23 de julho, que determinou garantias adicionais em relação à doença de Aujeszky no trânsito intracomunitário de suínos, estabeleceu as normas técnicas de execução do Plano de Controlo e Erradicação da Doença de Aujeszky, doravante abreviadamente designado por PCEDA ou Plano.
 
 A implementação do PCEDA tem evidenciado a necessidade de tornar obrigatória a vacinação contra a doença de Aujeszky em todas as explorações de suínos, transformando-a na principal ferramenta de erradicação da doença.
 
@@ -198,7 +198,7 @@ Acresce ainda que a aplicação do PCEDA conduziu à identificação da exigênc
 
 Nestes termos, visa-se proceder à revisão integral do regime em referência através de um maior envolvimento e partilha de responsabilidades dos produtores de suínos nos objetivos a atingir com o Plano, nomeadamente na organização, execução e controlo das medidas sanitárias aprovadas e no cumprimento das regras de identificação e de movimentação dos animais.
 
-Adequa-se, ainda, a legislação em vigor à Decisão (CE) n.º <a href="eurlex.asp?ano=2008&id=308D0185" title="Link para Decisão da Comunidade Europeia">2008/185</a>, da Comissão, de 21 de fevereiro, relativa a garantias adicionais em relação à doença de Aujeszky no comércio intracomunitário de suíno, aos critérios de notificação desta doença, bem como ao guia, elaborado pela Comissão Europeia no âmbito daquela Decisão, relativo às garantias adicionais para o comércio intracomunitário de suínos relacionadas com a doença de Aujeszky e ao critério para a elaboração de listas dos Estados membros ou regiões livres de doença de Aujeszky ou que tenham um programa de controlo aprovado, que veio abrir novas perspetivas na abordagem à erradicação desta doença.
+Adequa-se, ainda, a legislação em vigor à Decisão (CE) n.º 2008/185, da Comissão, de 21 de fevereiro, relativa a garantias adicionais em relação à doença de Aujeszky no comércio intracomunitário de suíno, aos critérios de notificação desta doença, bem como ao guia, elaborado pela Comissão Europeia no âmbito daquela Decisão, relativo às garantias adicionais para o comércio intracomunitário de suínos relacionadas com a doença de Aujeszky e ao critério para a elaboração de listas dos Estados membros ou regiões livres de doença de Aujeszky ou que tenham um programa de controlo aprovado, que veio abrir novas perspetivas na abordagem à erradicação desta doença.
 
 Assim, afigura-se adequado alterar os procedimentos a implementar no PCEDA, a fim de passar de uma situação de controlo para a erradicação desta doença, assegurando-se igualmente o cumprimento das regras capazes de garantir a continuidade das trocas intracomunitárias.
 

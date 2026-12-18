@@ -280,8 +280,10 @@
    "type": 15,
    "heading": "Diploma — Lei da Protecção de Dados Pessoais (transpõe para a ordem jurídica portuguesa a Directiva n.º >95/46/CE, do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento dos dados pessoais e à livre circulação desses dados).",
    "in_force_from": "2019-08-09",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º, das alíneas b) e c) do n.º 1 do artigo 165.º e do n.º 3 do artigo 166.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º, das alíneas b) e c) do n.º 1 do artigo 165.º e do n.º 3 do artigo 166.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09"
   },
   "43475475": {
    "fragment_id": "35209075",
@@ -297,7 +299,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\nA presente lei transpõe para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=1995&id=395L0046\" title=\"Link para Directiva da Comunidade Europeia\">95/46/CE</a>, do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados."
+   "markdown": "###### Artigo 1.º — Objecto\n\nA presente lei transpõe para a ordem jurídica interna a Directiva n.º 95/46/CE, do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados."
   },
   "43475675": {
    "fragment_id": "36310075",
@@ -929,7 +931,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09"
    ],
-   "markdown": "###### Artigo 1.º — Objecto\n\nA presente lei transpõe para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=1995&id=395L0046\" title=\"Link para Directiva da Comunidade Europeia\">95/46/CE</a>, do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados.\n\n> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09"
+   "markdown": "###### Artigo 1.º — Objecto\n\nA presente lei transpõe para a ordem jurídica interna a Directiva n.º 95/46/CE, do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados.\n\n> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09"
   },
   "123795850": {
    "fragment_id": "36310075",
@@ -1633,5 +1635,12 @@
    ],
    "markdown": "Aprovada em 24 de Setembro de 1998.\n\nO Presidente da Assembleia da República, António de Almeida Santos.\n\nPromulgada em 7 de Outubro de 1998.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendada em 14 de Outubro de 1998.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres.\n\n> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 22/98",
+   "date": "1998-10-27",
+   "published": "1998-11-28"
+  }
+ ]
 }

@@ -31,10 +31,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2019-01-02'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-381-2007.versoes.json
-  count: 2
+  count: 3
   source_lastmod: '2024-06-25'
   versions:
   - date: '2007-11-14'
@@ -46,6 +46,11 @@ version_history:
     amending_title: Lei n.º 66/2018
     changes:
     - Altera Anexo
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/381/2007/p/cons/20250212/pt/html
@@ -60,19 +65,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/381/2007/p/cons/20250212/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-117202789
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-117202789
-  retrieved_at: '2026-10-22T12:22:43Z'
+  retrieved_at: '2026-12-18T10:16:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 874a00d91ec28229f33275d68cb3655867c11e20c1e3ee00c442c762778e074c
+  source_sha256: 8af3eac258afa722467207f68413d9232fa189627b899f0750e1f73f6d5fd7fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:22:43Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-381-2007.versoes.json.
+  generated_at: '2026-12-18T10:16:32Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-381-2007.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -102,18 +107,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:22:43Z'
+  checked_at: '2026-12-18T10:16:32Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 381/2007
 
-Decreto-Lei n.º 381/2007
-
 14 de Novembro
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1893" title="Link para Regulamento da Comunidade Europeia">1893/2006</a>, do Parlamento Europeu e do Conselho, de 20 de Dezembro, aprovou a Nomenclatura das Actividades Económicas da Comunidade Europeia, Revisão 2, abreviadamente designada por NACE - Rev. 2.
+O Regulamento (CE) n.º 1893/2006, do Parlamento Europeu e do Conselho, de 20 de Dezembro, aprovou a Nomenclatura das Actividades Económicas da Comunidade Europeia, Revisão 2, abreviadamente designada por NACE - Rev. 2.
 
 Esta revisão pretende reflectir a evolução tecnológica, as mudanças estruturais na economia e visa assegurar a comparabilidade com a Classificação Internacional Tipo de Actividades, Revisão 4 (CITA - Rev. 4) das Nações Unidas.
 
@@ -129,9 +132,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
+
 ###### Artigo 1.º — Objecto
 
 O presente decreto-lei estabelece a Classificação Portuguesa de Actividades Económicas, Revisão 3, adiante designada por CAE - Rev. 3, que constitui o quadro comum de classificação de actividades económicas a adoptar a nível nacional.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
 
 ###### Artigo 2.º — Estrutura
 
@@ -147,11 +154,15 @@ d) Classes (quarto nível), que identificam as rubricas através de um código d
 
 e) Subclasses (quinto nível), que identificam as rubricas através de um código de cinco dígitos.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
+
 ###### Artigo 3.º — Aplicação
 
 1 - A CAE - Rev. 3 é adoptada de acordo com o programa geral de aplicação, aprovado pelo Conselho Superior de Estatística (CSE).
 
 2 - O Instituto Nacional de Estatística (INE) promove, imediatamente após a entrada em vigor do presente decreto-lei, a divulgação do programa geral de aplicação e assegura as acções necessárias à transição para a CAE - Rev. 3.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
 
 ###### Artigo 4.º — Tabelas de equivalência
 
@@ -161,19 +172,27 @@ e) Subclasses (quinto nível), que identificam as rubricas através de um códig
 
 3 - O INE promove a difusão e a divulgação das tabelas de equivalência e assegura a sua aplicação coordenada.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
+
 ###### Artigo 5.º — Gestão e coordenação
 
 1 - O CSE assegura, dentro do âmbito das suas competências, a gestão e a coordenação da CAE - Rev. 3.
 
 2 - O INE assegura a difusão e a divulgação da CAE - Rev. 3 e dinamiza as orientações aprovadas pelo CSE sobre esta classificação.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
+
 ###### Artigo 6.º — Norma revogatória
 
 É revogado o Decreto-Lei n.º 197/2003, de 27 de Agosto.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
+
 ###### Artigo 7.º — Entrada em vigor
 
 A CAE - Rev. 3 entra em vigor em 1 de Janeiro de 2008.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
 
 Visto e aprovado em Conselho de Ministros de 27 de Setembro de 2007. - José Sócrates Carvalho Pinto de Sousa - Fernando Teixeira dos Santos - Manuel Pedro Cunha da Silva Pereira - Francisco Carlos da Graça Nunes Correia - Manuel António Gomes de Almeida de Pinho.
 
@@ -187,8 +206,12 @@ Referendado em 30 de Outubro de 2007.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
+
 ## Anexo — (a que se refere o artigo 2.º)
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2025 - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2025-907097147), produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 66/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/lei/66-2018-117202784), em vigor a partir de 2019-01-02

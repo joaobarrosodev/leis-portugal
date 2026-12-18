@@ -642,15 +642,222 @@
     "45462875",
     "45468675",
     "45468775"
-   ],
-   "acts_without_text_change": [
+   ]
+  },
+  {
+   "date": "1976-06-16",
+   "future": false,
+   "acts": [
     {
      "id": "pt:dre:617158:por",
      "title": "Decreto-Lei n.º 472-B/76",
      "published": "1976-06-15",
-     "dre_path": "/dr/detalhe/decreto-lei/472-b-1976-617158",
-     "date": "1976-06-16"
+     "dre_path": "/dr/detalhe/decreto-lei/472-b-1976-617158"
     }
+   ],
+   "changes": [
+    "Altera Artigo 37.º"
+   ],
+   "fragments": [
+    "45428575",
+    "45428675",
+    "45428775",
+    "45428875",
+    "45428975",
+    "45429075",
+    "45429175",
+    "45429275",
+    "45429375",
+    "45429475",
+    "45429575",
+    "45429675",
+    "67415480",
+    "45429875",
+    "45429975",
+    "45430075",
+    "45430175",
+    "45430275",
+    "45430375",
+    "45430475",
+    "45430575",
+    "45430675",
+    "45430775",
+    "45430875",
+    "45430975",
+    "45431075",
+    "67415481",
+    "45431275",
+    "45431375",
+    "45431475",
+    "45431575",
+    "45431675",
+    "45431775",
+    "45431875",
+    "67415482",
+    "45432075",
+    "45432175",
+    "45432275",
+    "45432375",
+    "45432475",
+    "45432575",
+    "67415483",
+    "45432775",
+    "45432875",
+    "45432975",
+    "45433075",
+    "45433175",
+    "45433275",
+    "45433375",
+    "45433475",
+    "67415504",
+    "67415484",
+    "45433775",
+    "45433875",
+    "45433975",
+    "67415485",
+    "45434175",
+    "45434275",
+    "45434375",
+    "45434475",
+    "45434575",
+    "45434675",
+    "45434775",
+    "45434875",
+    "45434975",
+    "45435075",
+    "45435175",
+    "67415493",
+    "67415487",
+    "67415488",
+    "67415489",
+    "45435675",
+    "45435775",
+    "45435875",
+    "45435975",
+    "45436075",
+    "45436175",
+    "45436275",
+    "45436375",
+    "45436475",
+    "45436575",
+    "45436675",
+    "45436775",
+    "45436875",
+    "45436975",
+    "45437075",
+    "45437175",
+    "45437275",
+    "45437375",
+    "45437475",
+    "67415503",
+    "45437675",
+    "45437775",
+    "67415490",
+    "45437975",
+    "45438075",
+    "45438175",
+    "45438275",
+    "45438375",
+    "45438475",
+    "45438575",
+    "45438675",
+    "45438775",
+    "45438875",
+    "45438975",
+    "45439075",
+    "45439175",
+    "67415491",
+    "45439375",
+    "67415492",
+    "45439575",
+    "45439675",
+    "45439775",
+    "45439875",
+    "45439975",
+    "67415494",
+    "45440175",
+    "45440275",
+    "45440375",
+    "45440475",
+    "45440575",
+    "45440675",
+    "45440775",
+    "45440875",
+    "45440975",
+    "45441075",
+    "45441175",
+    "45441275",
+    "67415495",
+    "45441475",
+    "45441575",
+    "67415496",
+    "45441775",
+    "45441875",
+    "45441975",
+    "67415497",
+    "45442175",
+    "45442275",
+    "45442375",
+    "67415498",
+    "45442575",
+    "67415499",
+    "45442775",
+    "45442875",
+    "45442975",
+    "45443075",
+    "45443175",
+    "67415500",
+    "45443375",
+    "45443475",
+    "45443575",
+    "45443675",
+    "45443775",
+    "45443875",
+    "45443975",
+    "45444075",
+    "45444175",
+    "45444275",
+    "45444375",
+    "45444475",
+    "45444575",
+    "45444675",
+    "45444775",
+    "67415501",
+    "67415479",
+    "45445075",
+    "45445175",
+    "45445275",
+    "45445375",
+    "45445475",
+    "45445575",
+    "45445675",
+    "45445775",
+    "45445875",
+    "45445975",
+    "45446075",
+    "45446175",
+    "45446275",
+    "45446375",
+    "45446475",
+    "45446575",
+    "45446675",
+    "45446775",
+    "45446875",
+    "45446975",
+    "45447075",
+    "45447175",
+    "45447275",
+    "45447375",
+    "45447475",
+    "45447575",
+    "45447675",
+    "45447775",
+    "45447875",
+    "67415502",
+    "45448075",
+    "45462875",
+    "45468675",
+    "45468775"
    ]
   },
   {
@@ -3034,9 +3241,11 @@
     "45428575",
     "45428675",
     "45428775",
-    "67435798",
-    "45428975",
-    "67433424",
+    "67435822",
+    "67435816",
+    "67435819",
+    "67435823",
+    "67435824",
     "45429175",
     "45429275",
     "45429375",
@@ -5018,7 +5227,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 319-A/76\n\nde 3 de Maio\n\nO presente diploma regula a eleição do Presidente da República e adopta um esquema semelhante ao dos restantes diplomas eleitorais já publicados para a eleição da Assembleia da República, sem prejuízo da diversidade existente entre os órgãos de soberania de tão diferente estrutura.\n\nRespeita-se o disposto no n.º 2 do artigo 124.º da Constituição da República, o qual exige que o direito de voto seja exercido presencialmente no território nacional.\n\nQuanto aos aspectos técnicos de organização do acto eleitoral, máxima da campanha eleitoral e da constituição das mesas das assembleias de voto, bem como, com as necessárias adaptações, o ilícito eleitoral, seguiu-se no essencial a experiência eleitoral anterior.\n\nNestes termos:\n\nUsando da faculdade conferida pelo artigo 3.º, n.º 1, alínea 3), da Lei Constitucional n.º 6/75, de 26 de Março, o Governo decreta e eu promulgo, para valer como lei, o seguinte:"
+   "markdown": "O presente diploma regula a eleição do Presidente da República e adopta um esquema semelhante ao dos restantes diplomas eleitorais já publicados para a eleição da Assembleia da República, sem prejuízo da diversidade existente entre os órgãos de soberania de tão diferente estrutura.\n\nRespeita-se o disposto no n.º 2 do artigo 124.º da Constituição da República, o qual exige que o direito de voto seja exercido presencialmente no território nacional.\n\nQuanto aos aspectos técnicos de organização do acto eleitoral, máxima da campanha eleitoral e da constituição das mesas das assembleias de voto, bem como, com as necessárias adaptações, o ilícito eleitoral, seguiu-se no essencial a experiência eleitoral anterior.\n\nNestes termos:\n\nUsando da faculdade conferida pelo artigo 3.º, n.º 1, alínea 3), da Lei Constitucional n.º 6/75, de 26 de Março, o Governo decreta e eu promulgo, para valer como lei, o seguinte:"
   },
   "45428675": {
    "fragment_id": "35405675",
@@ -5058,7 +5267,7 @@
    "heading": "Artigo 3.º — (Incapacidades eleitorais)",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 3.º — (Incapacidades eleitorais)\n\nNão são cidadãos eleitores:\n\na) Os interditos por sentença com trânsito em julgado;\n\nb) Os notoriamente reconhecidos como dementes, ainda que não estejam interditos por sentença, quando internados em estabelecimento psiquiátrico ou como tais declarados por uma junta de dois médicos;\n\nc) Os definitivamente condenados a pena de prisão por crime doloso infamante, enquanto não hajam expiado a respectiva pena, e os que se encontrem judicialmente privados dos seus direitos políticos;\n\nd) Os feridos por qualquer das incapacidades eleitorais activas previstas no Decreto-Lei n.º 621-B/74, de 15 de Novembro.\n\n> Nota: [Acórdão n.º 748/93 - Diário da República n.º 298/1993, Série I-A de 1993-12-23](https://diariodarepublica.pt/dr/detalhe/acordao/748-1993-541443) Declarada a inconstitucionalidade, com força obrigatória geral, das normas constantes da alínea c) do artigo 3.º do presente diploma, na parte em que estabelecem a incapacidade eleitoral activa dos definitivamente condenados a pena de prisão por crime doloso (ou por crime doloso infamante) enquanto não hajam expiado a respectiva pena, por violação do artigo 30.º, n.º 4, da Constituição."
+   "markdown": "###### Artigo 3.º — (Incapacidades eleitorais)\n\nNão são cidadãos eleitores:\n\na) Os interditos por sentença com trânsito em julgado;\n\nb) Os notoriamente reconhecidos como dementes, ainda que não estejam interditos por sentença, quando internados em estabelecimento psiquiátrico ou como tais declarados por uma junta de dois médicos;\n\nc) Os definitivamente condenados a pena de prisão por crime doloso infamante, enquanto não hajam expiado a respectiva pena, e os que se encontrem judicialmente privados dos seus direitos políticos;\n\nd) Os feridos por qualquer das incapacidades eleitorais activas previstas no Decreto-Lei n.º 621-B/74, de 15 de Novembro."
   },
   "45429175": {
    "fragment_id": "36726775",
@@ -5738,7 +5947,7 @@
    "heading": "Artigo 70.º — (Exercício presencial do voto)",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 70.º — (Exercício presencial do voto)\n\nO direito de voto é exercido presencialmente no território eleitoral.\n\n> Nota: [Resolução n.º 83/81 - Diário da República n.º 94/1981, Série I de 1981-04-23](https://diariodarepublica.pt/dr/detalhe/resolucao/83-1981-394752) Declarada, com força obrigatória geral, a inconstitucionalidade material das normas constantes dos n.os 2 a 8 do artigo 70.º do Decreto-Lei 319-A/76, de 03 de maio (com a redacção do artigo 1.º do Decreto-Lei n.º 456-A/76, de 8 de junho)."
+   "markdown": "###### Artigo 70.º — (Exercício presencial do voto)\n\nO direito de voto é exercido presencialmente no território eleitoral."
   },
   "45437675": {
    "fragment_id": "39889175",
@@ -6636,7 +6845,7 @@
    "heading": "Assinatura",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Visto e aprovado em Conselho de Ministros. - José Baptista Pinheiro de Azevedo - Vasco Fernando Leote de Almeida e Costa - João de Deus Pinheiro Farinha - António de Almeida Santos - Vítor Manuel Ribeiro Constâncio.\n\nVisto e aprovado pelo Conselho da Revolução.\n\nPromulgado em 3 de Maio de 1976.\n\nPublique-se.\n\nO Presidente da República, FRANCISCO DA COSTA GOMES."
+   "markdown": "Visto e aprovado em Conselho de Ministros. - José Baptista Pinheiro de Azevedo - Vasco Fernando Leote de Almeida e Costa - João de Deus Pinheiro Farinha - António de Almeida Santos - Vítor Manuel Ribeiro Constâncio.\n\nVisto e aprovado pelo Conselho da Revolução.\n\nPromulgado em 3 de Maio de 1976.\n\nPublique-se.\n\nO Presidente da República, FRANCISCO DA COSTA GOMES.\n\n> Nota: [Lei n.º 45/80 - Diário da República n.º 280/1980, 1º Suplemento, Série I de 1980-12-04](https://diariodarepublica.pt/dr/detalhe/lei/45-1980-236685) A Lei nº 45/80, de 4 de Dezembro, estabeleceu, em aditamento ao Decreto-Lei n.º 319-A/76, de 3 de Maio, o seguinte: ARTIGO 1.º Com base nos resultados do escrutínio provisório, fornecidos pelo Secretariado Técnico para os Assuntos do Processo Eleitoral, o Presidente do Supremo Tribunal de Justiça, ouvida a Comissão Nacional de Eleições, indicará, até às vinte e quatro horas do dia seguinte ao da votação, os candidatos provisoriamente admitidos ao sufrágio, sem prejuízo do disposto no Decreto-Lei n.º 319-A/76, de 3 de Maio, quanto ao apuramento dos resultados definitivos e ao contencioso eleitoral. ARTIGO 2.º A desistência de qualquer candidato após a realização do primeiro sufrágio só pode ter lugar até às doze horas do segundo dia seguinte ao da votação. ARTIGO 3.º A campanha eleitoral para o segundo sufrágio terá início às vinte e quatro horas do segundo dia seguinte ao da votação e terminará às vinte e quatro horas da antevéspera do dia marcado para a eleição. ARTIGO 4.º 1. A todos os aspectos relacionados com a realização do segundo sufrágio não abrangidos pelas remissões do artigo 113.º do Decreto-Lei n.º 319-A/76, aplicar-se-ão as disposições constantes dos artigos 24.º, 30.º, 32.º, 36.º, 39.º a 43.º, 45.º a 50.º e 120.º a 159.º daquele diploma. 2. O sorteio das candidaturas admitidas ao segundo sufrágio efectuar-se-á no segundo dia seguinte ao da votação, cumprindo-se o preceituado no n.º 1 do artigo 21.º e no artigo 22.º do Decreto-Lei n.º 319-A/76. 3. Para o segundo sufrágio manter-se-ão a constituição e local de reunião das assembleias de voto, bem como a composição das respectivas mesas. 4. Até ao quinto dia anterior ao da realização do segundo sufrágio os candidatos ou os respectivos mandatários poderão designar delegados das candidaturas, entendendo-se, se o não fizerem, que confirmam os designados para o primeiro sufrágio, seguindo-se os termos previstos no artigo 37.º do Decreto-Lei n.º 319-A/76, nomeadamente no que se refere à assinatura e autenticação das credenciais. A Lei nº 45/80, de 4 de Dezembro, foi revogada pela Lei nº 145/83, de 26 de Novembro."
   },
   "45468675": {
    "fragment_id": "35406375",
@@ -6733,7 +6942,7 @@
     "Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)",
     "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05"
    ],
-   "markdown": "###### Artigo 52.º — (Direito de antena)\n\n1. Os candidatos ou representantes por si designados terão direito de acesso, para propaganda eleitoral, às estações de televisão e rádio, tanto públicas como privadas, e quanto a estas, desde que as mesmas tenham feito a declaração prevista no artigo 54.º\n\n2. Durante o período da campanha eleitoral, as estações de rádio e televisão reservarão às candidaturas os seguintes tempos de emissão:\n\na) De segunda-feira a sexta-feira - trinta minutos, no período entre as 20 e as 23 horas, imediatamente a seguir ao serviço informativo.\n\nAos sábados - dez minutos, no período de emissão entre as 12 horas e 45 minutos e as 14 horas e 15 minutos, e quarenta minutos, no período entre as 20 e as 23 horas, estes últimos imediatamente a seguir ao serviço informativo.\n\nAos domingos - dez minutos, no período de emissão entre as 12 horas e 45 minutos e as 14 horas e 15 minutos, e trinta minutos, das 20 horas às 20 horas e 30 minutos;\n\nb) A Radiodifusão Portuguesa (onda média e de frequência modulada), ligada a todos os seus emissores regionais - noventa minutos diários, dos quais sessenta minutos entre as 18 e as 20 horas tendo cada candidato direito a dez minutos dentro do mesmo período de emissão;\n\nc) Os emissores regionais da Radiodifusão Portuguesa - trinta minutos diários;\n\nd) As estações privadas (onda média e de frequência modulada), ligadas a todos os seus emissores, quando os tiverem - noventa minutos diários, dos quais sessenta entre as 20 e as 24 horas.\n\n3. Até vinte e quatro horas antes da abertura da campanha, as estações devem indicar à Comissão Nacional das Eleições o horário previsto para as emissões.\n\n> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05"
+   "markdown": "###### Artigo 52.º — (Direito de antena)\n\n1. Os candidatos ou representantes por si designados terão direito de acesso, para propaganda eleitoral, às estações de televisão e rádio, tanto públicas como privadas, e quanto a estas, desde que as mesmas tenham feito a declaração prevista no artigo 54.º\n\n2. Durante o período da campanha eleitoral, as estações de rádio e televisão reservarão às candidaturas os seguintes tempos de emissão:\n\na) De segunda-feira a sexta-feira - trinta minutos, no período entre as 20 e as 23 horas, imediatamente a seguir ao serviço informativo.\n\nAos sábados - dez minutos, no período de emissão entre as 12 horas e 45 minutos e as 14 horas e 15 minutos, e quarenta minutos, no período entre as 20 e as 23 horas, estes últimos imediatamente a seguir ao serviço informativo.\n\nAos domingos - dez minutos, no período de emissão entre as 12 horas e 45 minutos e as 14 horas e 15 minutos, e trinta minutos, das 20 horas às 20 horas e 30 minutos;\n\nb) A Radiodifusão Portuguesa (onda média e de frequência modulada), ligada a todos os seus emissores regionais - noventa minutos diários, dos quais sessenta minutos entre as 18 e as 20 horas tendo cada candidato direito a dez minutos dentro do mesmo período de emissão;\n\nc) Os emissores regionais da Radiodifusão Portuguesa - trinta minutos diários;\n\nd) As estações privadas (onda média e de frequência modulada), ligadas a todos os seus emissores, quando os tiverem - noventa minutos diários, dos quais sessenta entre as 20 e as 24 horas.\n\n3. Até vinte e quatro horas antes da abertura da campanha, as estações devem indicar à Comissão Nacional das Eleições o horário previsto para as emissões.\n\n> Nota: [Decreto-Lei n.º 472-A/76 - Diário da República n.º 139/1976, 1º Suplemento, Série I de 1976-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-a-1976-617157) O Decreto-Lei n.º 472-A/76, de 15 de Junho, tornou o Decreto-Lei n.º 319-A/76, de 3 de Maio, extensivo ao território de Macau, determinando que seria, para o efeito, considerado abrangido no território eleitoral. Em relação aos actos eleitorais, as referências feitas no Decreto-Lei n.º 319-A/76 a Diário da República, distrito, governador civil, junta de freguesia, corregedor do círculo judicial, chefe de secretaria judicial, Ministério da Comunicação Social e Ministro da Educação e da Investigação Científica, considerar-se-iam feitas a Boletim Oficial, território, governador, câmara municipal, juiz e direito da comarca, escrivão de direito, Centro de Informação e Turismo e Secretário Adjunto para a Educação. Na aplicação a Macau, o artigo presente a seguinte redacção: Art. 52.º Os candidatos e os representantes por si designados terão direito de acesso, para propaganda eleitoral, à emissora oficial de radiodifusão.\n\n> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05"
   },
   "67415488": {
    "fragment_id": "38351675",
@@ -6744,7 +6953,7 @@
     "Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)",
     "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05"
    ],
-   "markdown": "###### Artigo 53.º — (Distribuição dos tempos reservados)\n\n1. Os tempos de emissão reservados pela Radiotelevisão Portuguesa, ligada a todos os seus emissores, e pelas estações de rádio serão atribuídos em condições de igualdade às diversas candidaturas.\n\n2. A Comissão Nacional das Eleições organizará, de acordo com o critério referido no número anterior, tantas séries de emissões quantas as candidaturas com direito a elas, procedendo-se a sorteio, tudo com a antecedência de, pelo menos, dois dias em relação ao dia de abertura da campanha eleitoral.\n\n3. Na organização e repartição das séries de emissões deverá ficar prevista a inclusão de serviços externos.\n\n4. No último dia da campanha todos os candidatos terão acesso às estações oficiais da Radiodifusão Portuguesa e à Radiotelevisão Portuguesa entre as 21 e as 24 horas para uma intervenção de dez minutos do próprio candidato, sendo a ordem de emissão sorteada em especial para este caso.\n\n> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05"
+   "markdown": "###### Artigo 53.º — (Distribuição dos tempos reservados)\n\n1. Os tempos de emissão reservados pela Radiotelevisão Portuguesa, ligada a todos os seus emissores, e pelas estações de rádio serão atribuídos em condições de igualdade às diversas candidaturas.\n\n2. A Comissão Nacional das Eleições organizará, de acordo com o critério referido no número anterior, tantas séries de emissões quantas as candidaturas com direito a elas, procedendo-se a sorteio, tudo com a antecedência de, pelo menos, dois dias em relação ao dia de abertura da campanha eleitoral.\n\n3. Na organização e repartição das séries de emissões deverá ficar prevista a inclusão de serviços externos.\n\n4. No último dia da campanha todos os candidatos terão acesso às estações oficiais da Radiodifusão Portuguesa e à Radiotelevisão Portuguesa entre as 21 e as 24 horas para uma intervenção de dez minutos do próprio candidato, sendo a ordem de emissão sorteada em especial para este caso.\n\n> Nota: [Decreto-Lei n.º 472-A/76 - Diário da República n.º 139/1976, 1º Suplemento, Série I de 1976-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-a-1976-617157) O Decreto-Lei n.º 472-A/76, de 15 de Junho, tornou o Decreto-Lei n.º 319-A/76, de 3 de Maio, extensivo ao território de Macau, determinando que seria, para o efeito, considerado abrangido no território eleitoral. Em relação aos actos eleitorais, as referências feitas no Decreto-Lei n.º 319-A/76 a Diário da República, distrito, governador civil, junta de freguesia, corregedor do círculo judicial, chefe de secretaria judicial, Ministério da Comunicação Social e Ministro da Educação e da Investigação Científica, considerar-se-iam feitas a Boletim Oficial, território, governador, câmara municipal, juiz de direito da comarca, escrivão de direito, Centro de Informação e Turismo e Secretário Adjunto para a Educação. Na aplicação a Macau, o presente artigo teria a seguinte redacção: Art. 53.º 1. A distribuição do tempo de antena será regulamentada pelo Governo do território, de modo a assegurar a igualdade de condições às diversas candidaturas. 2. Para o efeito referido no número anterior, a Comissão Nacional das Eleições remeterá oportunamente ao Governador do território indicação dos candidatos admitidos.\n\n> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05"
   },
   "67415489": {
    "fragment_id": "38351775",
@@ -6765,7 +6974,7 @@
    "changed_by": [
     "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 456-A/76 - Diário da República n.º 134/1976, 2º Suplemento, Série I de 1976-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/456-a-1976-629458), em vigor a partir de 1976-06-09"
    ],
-   "markdown": "###### Artigo 70.º — (Exercício presencial do voto)\n\n1. O direito de voto é exercido presencialmente no território nacional.\n\n2. Podem exercer o direito de voto por intermédio de representante os membros das forças armadas e das forças militarizadas, bem como os trabalhadores das repartições civis do Estado, das autarquias locais, dos estabelecimentos hospitalares, das empresas públicas ou das empresas concessionárias de serviços públicos que, no dia da eleição, estiverem impedidos de se deslocarem à assembleia ou secção de voto em que se encontram inscritos, por imperativo do exercício das suas funções, devendo obrigatoriamente fazer prova desse impedimento.\n\n3. Igual direito é conferido ao cidadão devidamente recenseado que, na data fixada para a eleição, se encontre embarcado, e, por isso, igualmente impedido de se deslocar à assembleia de voto, o qual deverá nomear o seu representante através de mensagem telegráfica assinada por ele e pelo comandante do navio, ou quem as suas vezes fizer, de modelo anexo a este diploma. Esta mensagem, que comprovará o impedimento, será remetida pelo representado ao presidente da comissão administrativa municipal ou, nos concelhos de Lisboa e Porto, ao administrador de bairro respectivo, e outra, de igual conteúdo, será endereçada ao representante, devendo a primeira ser recebida na câmara municipal ou na administração de bairro até ao 4.º dia, inclusive, anterior à eleição. As entidades atrás referidas deverão remetê-la ao presidente da assembleia ou secção de voto respectiva, juntamente com os documentos referidos no artigo 43.º, no prazo de quarenta e oito horas, a contar da sua recepção, a qual a enviará, até quarenta e oito horas antes do dia da eleição, ao presidente da assembleia ou secção de voto respectiva. Ao voto do cidadão embarcado e maneira da sua expressão pelo seu representante aplicam-se todas as demais disposições dos diferentes números deste artigo, no que não seja contrariado pelo estabelecido neste n.º 3.\n\n4. Cada eleitor só poderá nomear validamente um representante e fá-lo-á através de documento isento de selo, com assinatura do representado reconhecida notarialmente. O representante deverá estar devidamente inscrito no recenseamento da mesma freguesia do representado e, por comparência pessoal, poderá exercer o direito de voto do representado.\n\n5. Cada representante só poderá representar validamente um cidadão eleitor, excepto se este for membro das forças armadas. A representação envolve, relativamente ao exercício do direito de voto, a transferência para o representante dos direitos e deveres que pertenciam ao representado.\n\n6. O representado presente no dia da eleição na freguesia correspondente à assembleia de voto em que se encontra inscrito, que já tiver nomeado validamente representante seu, não poderá substituir-se a este no acto de votar.\n\n7. No acto da votação, o representante, apresentando-se perante a mesa, deverá identificar-se ao presidente, nos termos da legislação eleitoral, exibindo também a procuração do representado e documento autenticado pela autoridade a este hierarquicamente superior, comprovativo do impedimento do representado. O presidente da mesa, depois de apreciar a regularidade formal destes documentos e de reconhecer o votante como o representante validamente nomeado, dirá o nome do representado em voz alta e entregará o boletim de voto ao representante.\n\n8. Os nomes dos eleitores que votarem através de representantes constarão obrigatoriamente da acta das operações eleitorais.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 456-A/76 - Diário da República n.º 134/1976, 2º Suplemento, Série I de 1976-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/456-a-1976-629458), em vigor a partir de 1976-06-09"
+   "markdown": "###### Artigo 70.º — (Exercício presencial do voto)\n\n1. O direito de voto é exercido presencialmente no território nacional.\n\n2. Podem exercer o direito de voto por intermédio de representante os membros das forças armadas e das forças militarizadas, bem como os trabalhadores das repartições civis do Estado, das autarquias locais, dos estabelecimentos hospitalares, das empresas públicas ou das empresas concessionárias de serviços públicos que, no dia da eleição, estiverem impedidos de se deslocarem à assembleia ou secção de voto em que se encontram inscritos, por imperativo do exercício das suas funções, devendo obrigatoriamente fazer prova desse impedimento.\n\n3. Igual direito é conferido ao cidadão devidamente recenseado que, na data fixada para a eleição, se encontre embarcado, e, por isso, igualmente impedido de se deslocar à assembleia de voto, o qual deverá nomear o seu representante através de mensagem telegráfica assinada por ele e pelo comandante do navio, ou quem as suas vezes fizer, de modelo anexo a este diploma. Esta mensagem, que comprovará o impedimento, será remetida pelo representado ao presidente da comissão administrativa municipal ou, nos concelhos de Lisboa e Porto, ao administrador de bairro respectivo, e outra, de igual conteúdo, será endereçada ao representante, devendo a primeira ser recebida na câmara municipal ou na administração de bairro até ao 4.º dia, inclusive, anterior à eleição. As entidades atrás referidas deverão remetê-la ao presidente da assembleia ou secção de voto respectiva, juntamente com os documentos referidos no artigo 43.º, no prazo de quarenta e oito horas, a contar da sua recepção, a qual a enviará, até quarenta e oito horas antes do dia da eleição, ao presidente da assembleia ou secção de voto respectiva. Ao voto do cidadão embarcado e maneira da sua expressão pelo seu representante aplicam-se todas as demais disposições dos diferentes números deste artigo, no que não seja contrariado pelo estabelecido neste n.º 3.\n\n4. Cada eleitor só poderá nomear validamente um representante e fá-lo-á através de documento isento de selo, com assinatura do representado reconhecida notarialmente. O representante deverá estar devidamente inscrito no recenseamento da mesma freguesia do representado e, por comparência pessoal, poderá exercer o direito de voto do representado.\n\n5. Cada representante só poderá representar validamente um cidadão eleitor, excepto se este for membro das forças armadas. A representação envolve, relativamente ao exercício do direito de voto, a transferência para o representante dos direitos e deveres que pertenciam ao representado.\n\n6. O representado presente no dia da eleição na freguesia correspondente à assembleia de voto em que se encontra inscrito, que já tiver nomeado validamente representante seu, não poderá substituir-se a este no acto de votar.\n\n7. No acto da votação, o representante, apresentando-se perante a mesa, deverá identificar-se ao presidente, nos termos da legislação eleitoral, exibindo também a procuração do representado e documento autenticado pela autoridade a este hierarquicamente superior, comprovativo do impedimento do representado. O presidente da mesa, depois de apreciar a regularidade formal destes documentos e de reconhecer o votante como o representante validamente nomeado, dirá o nome do representado em voz alta e entregará o boletim de voto ao representante.\n\n8. Os nomes dos eleitores que votarem através de representantes constarão obrigatoriamente da acta das operações eleitorais.\n\n> Nota: [Resolução n.º 83/81 - Diário da República n.º 94/1981, Série I de 1981-04-23](https://diariodarepublica.pt/dr/detalhe/resolucao/83-1981-394752) Declarada, com força obrigatória geral, a inconstitucionalidade material das normas constantes dos n.os 2 a 8 do artigo 70.º do Decreto-Lei 319-A/76, de 03 de maio (com a redacção do artigo 1.º do Decreto-Lei n.º 456-A/76, de 8 de junho).\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 456-A/76 - Diário da República n.º 134/1976, 2º Suplemento, Série I de 1976-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/456-a-1976-629458), em vigor a partir de 1976-06-09"
   },
   "67415490": {
    "fragment_id": "39889375",
@@ -8423,6 +8632,58 @@
    ],
    "markdown": "###### Artigo 70.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.\n\n1 - Qualquer eleitor que esteja nas condições previstas nas alíneas a), b) e c) do artigo anterior pode dirigir-se ao presidente da câmara do município em cuja área se encontre recenseado, entre o 10.º e o 5.º dias anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.\n\n2 - O eleitor identifica-se por forma idêntica à prevista nos n.os 1 e 2 do artigo 87.º e faz prova do impedimento invocado, apresentando documentos autenticados pelo seu superior hierárquico ou pela entidade patronal, consoante os casos.\n\n3 - O presidente da câmara municipal entrega ao eleitor um boletim de voto e dois sobrescritos.\n\n4 - Um dos sobrescritos, de cor branca, destina-se a receber o boletim de voto e o outro, de cor azul, a conter o sobrescrito anterior e o documento comprovativo a que se refere o n.º 2.\n\n5 - O eleitor preenche o boletim em condições que garantam o segredo de voto, dobra-o em quatro, introduzindo-o no sobrescrito de cor branca, que fecha adequadamente.\n\n6 - Em seguida, o sobrescrito de cor branca é introduzido no sobrescrito de cor azul juntamente com o referido documento comprovativo, sendo o sobrescrito azul fechado, lacrado e assinado no verso, de forma legível, pelo presidente da câmara municipal e pelo eleitor.\n\n7 - O presidente da câmara municipal entrega ao eleitor recibo comprovativo do exercício do direito de voto, de modelo anexo a esta lei, do qual constem o seu nome, residência, número do bilhete de identidade e assembleia de voto a que pertence, bem como o respectivo número de inscrição no recenseamento, sendo o documento assinado pelo presidente da câmara e autenticado com o carimbo ou selo branco do município.\n\n8 - O presidente da câmara municipal elabora uma acta das operações efectuadas, nela mencionando expressamente o nome, o número de inscrição e a freguesia onde o eleitor se encontra inscrito, enviando cópia da mesma à assembleia de apuramento distrital respectiva.\n\n9 - O presidente da câmara municipal envia, pelo seguro do correio, o sobrescrito azul à mesa da assembleia de voto em que o eleitor deveria exercer o direito de sufrágio, ao cuidado da respectiva junta de freguesia, até ao 4.º dia anterior ao da realização da eleição.\n\n10 - A junta de freguesia remete os votos recebidos ao presidente da mesa da assembleia de voto até à hora prevista no artigo 32.º\n\n11 - No caso de realização de segundo sufrágio as operações referidas nos n.os 1 a 7 efectuam-se entre o 8.º e o 5.º dias anteriores ao dia da eleição.\n\n> Nota: [Artigo 3.º, Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465) A Lei n.º 11/95, de 22 de abril, aprovou em anexo, o Modelo de recibo comprovativo do exercício antecipado do direito de voto (ver infra) previsto no n.º 7 do presente artigo. Recibo comprovativo do voto antecipado Para efeitos da Lei Eleitoral para o Presidente da República se declara que ... (nome do cidadão eleitor), residente em ..., portador do bilhete de identidade n.º ..., de ... de ... de ..., inscrito na assembleia de voto (ou secção de voto) de ..., com o n.º ..., exerceu antecipadamente o seu direito de voto no dia ... de ... de ... O Presidente da Câmara Municipal de ... ... (assinatura).\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 2/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2001-515638), em vigor a partir de 2001-08-30\n\n> Aditado pelo/a Artigo 2.º do/a [Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465), em vigor a partir de 1995-04-27"
   },
+  "67435822": {
+   "fragment_id": "38347975",
+   "type": 11,
+   "heading": "Artigo 1.º — (Capacidade eleitoral activa)",
+   "in_force_from": "2005-09-13",
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13",
+    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 3/2000 - Diário da República n.º 195/2000, Série I-A de 2000-08-24](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2000-330213), em vigor a partir de 2000-08-29"
+   ],
+   "markdown": "###### Artigo 1.º — (Capacidade eleitoral activa)\n\n1 - São eleitores do Presidente da República os cidadãos portugueses recenseados no território nacional e os cidadãos portugueses residentes no estrangeiro que se encontrem inscritos nos cadernos eleitorais para a eleição da Assembleia da República à data da publicação da presente lei.\n\n2 - São também eleitores do Presidente da República os cidadãos portugueses recenseados no estrangeiro que preencham os requisitos seguintes:\n\na) Cuja inscrição tenha sido posterior à data referida no número anterior, mas efectuada por transferência de inscrição do território nacional ou de inscrição no estrangeiro anterior àquela data;\n\nb) Cuja inscrição tenha sido, ou venha a ser, efectuada com a idade de 18 anos;\n\nc) Tenham exercido o direito de voto na última eleição da Assembleia da República.\n\n3 - São também eleitores do Presidente da República os cidadãos de outros países de língua portuguesa que residam no território nacional e beneficiem do estatuto de igualdade de direitos políticos, nos termos de convenção internacional e em condições de reciprocidade, desde que estejam inscritos como eleitores no território nacional.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 3/2000 - Diário da República n.º 195/2000, Série I-A de 2000-08-24](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2000-330213), em vigor a partir de 2000-08-29"
+  },
+  "67435816": {
+   "fragment_id": "67428900",
+   "type": 11,
+   "heading": "Artigo 1.º-A — Cidadãos em serviço ou em actividade de interesse público no estrangeiro",
+   "in_force_from": "2005-09-13",
+   "changed_by": [
+    "Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
+   ],
+   "markdown": "###### Artigo 1.º-A — Cidadãos em serviço ou em actividade de interesse público no estrangeiro\n\n1 - São admitidos ao recenseamento eleitoral do Presidente da República os cidadãos portugueses residentes no estrangeiro nas seguintes situações:\n\na) Titulares de órgãos da União Europeia e de organizações internacionais;\n\nb) Diplomatas e outros funcionários e agentes em serviço em representações externas do Estado;\n\nc) Funcionários e agentes das comunidades e da União Europeia e de organizações internacionais;\n\nd) Professores de escolas portuguesas, como tal reconhecidas pelo Ministério da Educação;\n\ne) Cooperantes, com estatuto como tal reconhecido pelo Ministério dos Negócios Estrangeiros.\n\n2 - São ainda eleitores do Presidente da República os cônjuges ou equiparados, parentes ou afins que vivam com os cidadãos portugueses residentes no estrangeiro mencionados no número anterior, desde que preencham os requisitos previstos na presente lei.\n\n> Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
+  },
+  "67435819": {
+   "fragment_id": "67428901",
+   "type": 11,
+   "heading": "Artigo 1.º-B — Cidadãos residentes no estrangeiro",
+   "in_force_from": "2005-09-13",
+   "changed_by": [
+    "Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
+   ],
+   "markdown": "###### Artigo 1.º-B — Cidadãos residentes no estrangeiro\n\n1 - São admitidos ao recenseamento eleitoral do Presidente da República os cidadãos portugueses residentes nos Estados membros da União Europeia ou nos países de língua oficial portuguesa que tenham deixado de ter residência habitual no território nacional há menos de 15 anos.\n\n2 - Os cidadãos portugueses residentes nos demais Estados são igualmente admitidos ao recenseamento eleitoral do Presidente da República no caso de terem deixado de residir habitualmente no território nacional há menos de 10 anos.\n\n3 - São também admitidos ao recenseamento eleitoral do Presidente da República, para além dos casos referidos nos números anteriores, os cidadãos portugueses que se tenham deslocado a Portugal e aí permanecido pelo menos 30 dias nos últimos cinco anos e tenham feito prova de conhecimento da língua portuguesa.\n\n> Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
+  },
+  "67435823": {
+   "fragment_id": "38348075",
+   "type": 11,
+   "heading": "Artigo 2.º — (Portugueses plurinacionais)",
+   "in_force_from": "2005-09-13",
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
+   ],
+   "markdown": "###### Artigo 2.º — (Portugueses plurinacionais)\n\n1. Os portugueses havidos também como cidadãos de outro Estado não perdem por esse facto a qualidade de cidadãos eleitores.\n\n2 - Salvo o disposto nos artigos 1.º-A e 1.º-B da presente lei, não são eleitores do Presidente da República os cidadãos portugueses que, sendo também cidadãos de outro Estado, residam no respectivo território.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
+  },
+  "67435824": {
+   "fragment_id": "38348175",
+   "type": 11,
+   "heading": "Artigo 3.º — (Incapacidades eleitorais)",
+   "in_force_from": "2005-09-13",
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465), em vigor a partir de 1995-04-27"
+   ],
+   "markdown": "###### Artigo 3.º — (Incapacidades eleitorais)\n\n1 - Não são eleitores do Presidente da República os cidadãos portugueses que tenham obtido estatuto de igualdade de direitos políticos em país de língua portuguesa, nos termos do n.º 3 do artigo 15.º da Constituição.\n\n2 - Não são também cidadãos eleitores do Presidente da República:\n\na) Os interditos por sentença com trânsito em julgado;\n\nb) Os notoriamente reconhecidos como dementes, ainda que não estejam interditos por sentença, quando internados em estabelecimento psiquiátrico ou como tais declarados por uma junta de dois médicos;\n\nc) Os que estejam privados de direitos políticos, por decisão judicial transitada em julgado.\n\n> Nota: [Acórdão n.º 748/93 - Diário da República n.º 298/1993, Série I-A de 1993-12-23](https://diariodarepublica.pt/dr/detalhe/acordao/748-1993-541443) Declarada a inconstitucionalidade, com força obrigatória geral, das normas constantes da alínea c) do artigo 3.º do presente diploma, na parte em que estabelecem a incapacidade eleitoral activa dos definitivamente condenados a pena de prisão por crime doloso (ou por crime doloso infamante) enquanto não hajam expiado a respectiva pena, por violação do artigo 30.º, n.º 4, da Constituição.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465), em vigor a partir de 1995-04-27"
+  },
   "67435815": {
    "fragment_id": "38348975",
    "type": 11,
@@ -8480,17 +8741,6 @@
     "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
    ],
    "markdown": "###### Artigo 2.º — (Portugueses plurinacionais)\n\n1. Os portugueses havidos também como cidadãos de outro Estado não perdem por esse facto a qualidade de cidadãos eleitores.\n\n2 - (Revogado).\n\n> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 3/2010 - Diário da República n.º 241/2010, Série I de 2010-12-15](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947), em vigor a partir de 2010-12-20\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13"
-  },
-  "67435824": {
-   "fragment_id": "38348175",
-   "type": 11,
-   "heading": "Artigo 3.º — (Incapacidades eleitorais)",
-   "in_force_from": "2005-09-13",
-   "changed_by": [
-    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13",
-    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465), em vigor a partir de 1995-04-27"
-   ],
-   "markdown": "###### Artigo 3.º — (Incapacidades eleitorais)\n\n1 - Não são eleitores do Presidente da República os cidadãos portugueses que tenham obtido estatuto de igualdade de direitos políticos em país de língua portuguesa, nos termos do n.º 3 do artigo 15.º da Constituição.\n\n2 - Não são também cidadãos eleitores do Presidente da República:\n\na) Os interditos por sentença com trânsito em julgado;\n\nb) Os notoriamente reconhecidos como dementes, ainda que não estejam interditos por sentença, quando internados em estabelecimento psiquiátrico ou como tais declarados por uma junta de dois médicos;\n\nc) Os que estejam privados de direitos políticos, por decisão judicial transitada em julgado.\n\n> Nota: [Acórdão n.º 748/93 - Diário da República n.º 298/1993, Série I-A de 1993-12-23](https://diariodarepublica.pt/dr/detalhe/acordao/748-1993-541443) Declarada a inconstitucionalidade, com força obrigatória geral, das normas constantes da alínea c) do artigo 3.º do presente diploma, na parte em que estabelecem a incapacidade eleitoral activa dos definitivamente condenados a pena de prisão por crime doloso (ou por crime doloso infamante) enquanto não hajam expiado a respectiva pena, por violação do artigo 30.º, n.º 4, da Constituição.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465), em vigor a partir de 1995-04-27"
   },
   "67435834": {
    "fragment_id": "38349075",
@@ -9455,7 +9705,14 @@
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 35/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/35-1995-434623), em vigor a partir de 1995-08-23",
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27"
    ],
-   "markdown": "###### Artigo 60.º — (Custo da utilização)\n\n1 - Será gratuita a utilização, nos termos consignados nos artigos precedentes, das emissões das estações públicas e privadas de rádio e de televisão, das publicações de carácter jornalístico e dos edifícios ou recintos públicos.\n\n2 - O Estado, através da administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, compensa as estações de rádio regionais e nacionais e de televisão pela utilização, devidamente comprovada, correspondente às emissões previstas nas alíneas a) a d) do n.º 2 do artigo 52.º, mediante o pagamento de quantia constante de tabelas a homologar pelo membro do Governo responsável pela área da comunicação social até ao sexto dia anterior à abertura da campanha eleitoral.\n\n3 - As tabelas referidas no número anterior são fixadas por uma comissão arbitral composta por um representante da administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, um representante da Inspeção-Geral de Finanças e um representante de cada estação de rádio ou de televisão, consoante o caso.\n\n4 - A compensação das estações de radiodifusão de âmbito local pela utilização, devidamente comprovada, correspondente às emissões previstas na alínea e) do n.º 2 do artigo 52.º, realiza-se nos termos do artigo 61.º da <a href=\"https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039\"><u>Lei Orgânica n.º 1/2001</u></a>, de 14 de agosto.\n\n5 - Os proprietários das salas de espectáculos ou os que as explorem, quando fizerem a declaração prevista no n.º 1 do artigo 55.º ou quando tenha havido a requisição prevista no mesmo número, devem indicar o preço a cobrar pela sua utilização, o qual não poderá ser superior ao correspondente a um quarto da lotação da respectiva sala num espectáculo normal.\n\n6 - O preço referido no número anterior e demais condições de utilização são uniformes para todas as candidaturas.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2026 - Diário da República n.º 141/2026, Série I de 2026-07-23](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2026-1151256045), em vigor a partir de 2026-07-24.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 35/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/35-1995-434623), em vigor a partir de 1995-08-23\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27"
+   "markdown": "###### Artigo 60.º — (Custo da utilização)\n\n1 - Será gratuita a utilização, nos termos consignados nos artigos precedentes, das emissões das estações públicas e privadas de rádio e de televisão, das publicações de carácter jornalístico e dos edifícios ou recintos públicos.\n\n2 - O Estado, através da administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, compensa as estações de rádio regionais e nacionais e de televisão pela utilização, devidamente comprovada, correspondente às emissões previstas nas alíneas a) a d) do n.º 2 do artigo 52.º, mediante o pagamento de quantia constante de tabelas a homologar pelo membro do Governo responsável pela área da comunicação social até ao sexto dia anterior à abertura da campanha eleitoral.\n\n3 - As tabelas referidas no número anterior são fixadas por uma comissão arbitral composta por um representante da administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, um representante da Inspeção-Geral de Finanças e um representante de cada estação de rádio ou de televisão, consoante o caso.\n\n4 - A compensação das estações de radiodifusão de âmbito local pela utilização, devidamente comprovada, correspondente às emissões previstas na alínea e) do n.º 2 do artigo 52.º, realiza-se nos termos do artigo 61.º da [Lei Orgânica n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039), de 14 de agosto.\n\n5 - Os proprietários das salas de espectáculos ou os que as explorem, quando fizerem a declaração prevista no n.º 1 do artigo 55.º ou quando tenha havido a requisição prevista no mesmo número, devem indicar o preço a cobrar pela sua utilização, o qual não poderá ser superior ao correspondente a um quarto da lotação da respectiva sala num espectáculo normal.\n\n6 - O preço referido no número anterior e demais condições de utilização são uniformes para todas as candidaturas.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2026 - Diário da República n.º 141/2026, Série I de 2026-07-23](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2026-1151256045), em vigor a partir de 2026-07-24.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 35/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/35-1995-434623), em vigor a partir de 1995-08-23\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração",
+   "date": "1985-11-27",
+   "published": "1985-12-16"
+  }
+ ]
 }

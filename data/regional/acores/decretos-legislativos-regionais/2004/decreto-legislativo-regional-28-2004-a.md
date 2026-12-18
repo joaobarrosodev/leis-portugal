@@ -67,18 +67,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/28/2004/a/cons/20230111/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2004-206036287
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2004-206036287
-  retrieved_at: '2026-10-22T12:54:46Z'
+  retrieved_at: '2026-12-18T10:01:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4a3a53ecf2f76cbd7ab03153297e337c71190ffd4463b7e17eda9e6c167d89c4
+  source_sha256: 33e5ee074d32dc9b9f8429a83902e222afd959bb9c6449e5b8730ba7da01193b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:54:46Z'
+  generated_at: '2026-12-18T10:01:47Z'
   notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-28-2004-a.versoes.json.
 reuse:
   status: permitted
@@ -134,14 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:54:46Z'
+  checked_at: '2026-12-18T10:01:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 28/2004/A
-
-Decreto Legislativo Regional n.º 28/2004/A
 
 Fomento da empregabilidade e qualificação dos trabalhadores e promoção do emprego
 
@@ -156,6 +154,8 @@ Pelo presente diploma estabelece-se um conjunto de normas orientadoras da actua�
 Por outro lado, a transformação do Gabinete de Gestão Financeira do Emprego em Fundo Regional do Emprego, operada pelo Decreto Legislativo Regional n.º 21/2003/A, de 6 de Maio, com o consequente alargamento do âmbito de intervenção daquele organismo, e a imposição da obrigatoriedade de prestação de garantia real pelo beneficiário para todas as quantias que envolvam o cumprimento de obrigações posteriores obrigam também à alteração das regras de comparticipação em acções de fomento do emprego e da empregabilidade.
 
 Assim, a Assembleia Legislativa Regional decreta, nos termos da alínea a) do n.º 1 do artigo 227.º do Constituição e da alínea c) do n.º 1 do artigo 31.º do Estatuto Político-Administrativo, o seguinte:
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
 
 ### Capítulo I — Disposições gerais
 
@@ -213,7 +213,7 @@ a) «Acreditação» validação e reconhecimento formais da capacidade de uma e
 
 b) «Certificação» emissão, pelo departamento da administração regional autónoma competente em matéria de emprego, após verificação do cumprimento das normas de formação estabelecidas, de documento que ateste a conformidade com os perfis de saída fixados para determinada profissão;
 
-c) «Desempregado» pessoa com idade igual ou superior à legalmente fixada para ingresso no mercado de trabalho que satisfaz os requisitos estabelecidos no anexo I do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1897" title="Link para Regulamento da Comunidade Europeia">1897/2000</a>, de 7 de Setembro;
+c) «Desempregado» pessoa com idade igual ou superior à legalmente fixada para ingresso no mercado de trabalho que satisfaz os requisitos estabelecidos no anexo I do Regulamento (CE) n.º 1897/2000, de 7 de Setembro;
 
 d) «Empregabilidade» características que determinam a capacidade de um trabalhador se inserir no mercado de trabalho;
 
@@ -221,7 +221,7 @@ e) «Formador» o profissional que, na realização de um curso ou acção de fo
 
 f) «Mercado social de emprego» conjunto de iniciativas destinadas à integração ou reintegração sócio-profissional de pessoas desempregadas de difícil empregabilidade, quando a auto-sustentação dessas iniciativas não seja completa e imediata, requerendo apoio público;
 
-g) «Nível de formação profissional» níveis a que se refere o anexo da Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
+g) «Nível de formação profissional» níveis a que se refere o anexo da Decisão n.º 85/368/CEE, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
 
 h) «Posto de trabalho» conjunto de meios materiais e relações sociais que proporcionam a um trabalhador o exercício profissional das suas potencialidades em actividades produtivas, dando origem a determinada remuneração e posição sócio-económica;
 

@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/988/1993/p/cons/20211015/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1993-172878308
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1993-172878308
-  retrieved_at: '2026-10-22T12:46:08Z'
+  retrieved_at: '2026-12-18T10:31:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8c63f50a112bd877967e991709139dd62029526d982c489cec6e8144a623d2ac
+  source_sha256: 13286e39d9c940ffd78e8203d63321ab07208d7b922c0588e7b4ae43cebe83ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:46:08Z'
+  generated_at: '2026-12-18T10:31:26Z'
   notes: 2 versão(ões); histórico completo em portaria-988-93.versoes.json.
 reuse:
   status: permitted
@@ -113,6 +113,10 @@ relationships:
   target: celex:32016R0425
   label: null
   source: null
+- type: transposes
+  target: celex:31989L0656
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 3
@@ -122,18 +126,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:46:08Z'
+  checked_at: '2026-12-18T10:31:26Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 988/93
 
-Portaria n.º 988/93
-
-de 6 de Outubro
-
-O Decreto-Lei n.º 348/93, de 1 de Outubro, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0656" title="Link para Directiva da Comunidade Europeia">89/656/CEE</a>, do Conselho, de 30 de Novembro, relativa às prescrições mínimas de segurança e de saúde dos trabalhadores na utilização de equipamento de protecção individual, prevê, no seu artigo 7.º, que a descrição técnica do equipamento de protecção individual, bem como das actividades e sectores de actividade para os quais aquele pode ser necessário, é objecto de portaria do Ministro do Emprego e da Segurança Social.
+O Decreto-Lei n.º 348/93, de 1 de Outubro, que transpõe para a ordem jurídica interna a Directiva n.º 89/656/CEE, do Conselho, de 30 de Novembro, relativa às prescrições mínimas de segurança e de saúde dos trabalhadores na utilização de equipamento de protecção individual, prevê, no seu artigo 7.º, que a descrição técnica do equipamento de protecção individual, bem como das actividades e sectores de actividade para os quais aquele pode ser necessário, é objecto de portaria do Ministro do Emprego e da Segurança Social.
 
 Cumpre, pois, dar execução àquele preceito legal.
 

@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/32/2011/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-137924859
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-137924859
-  retrieved_at: '2026-10-22T12:33:27Z'
+  retrieved_at: '2026-12-18T10:22:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2c51599ed394427e8c32e87e89075461c8cfe49c6f22404a7afe12aa97062fda
+  source_sha256: b0e1ced9046ce48920c36aea7a0dabb5447c3dc03c48ce0d42cb1edb503cd96a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:27Z'
+  generated_at: '2026-12-18T10:22:03Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-32-2011.versoes.json.
 reuse:
   status: permitted
@@ -120,6 +120,10 @@ relationships:
   target: celex:32006L0123
   label: null
   source: http://data.europa.eu/eli/dir/2006/123/oj
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 27
   section_count: 6
@@ -129,14 +133,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:27Z'
+  checked_at: '2026-12-18T10:22:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 32/2011
-
-Decreto-Lei n.º 32/2011
 
 de 7 de Março
 
@@ -152,7 +154,7 @@ Em terceiro lugar, retiram-se do conceito de campos de férias as actividades de
 
 Em quarto lugar, estabelece-se também a obrigação de se informar o Instituto Português da Juventude, I. P., sobre qualquer alteração à realização dos campos de férias, bem como um regime de validação e certificação do pessoal técnico, a fixar em regulamento próprio, o qual passará por acções de formação e preparação técnica do mesmo.
 
-Por fim, este decreto-lei está também em conformidade com o disposto na Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços na União Europeia, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
+Por fim, este decreto-lei está também em conformidade com o disposto na Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços na União Europeia, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
 
 Foi ouvida a Associação Nacional de Municípios Portugueses.
 
@@ -172,7 +174,7 @@ a) «Campos de férias», as iniciativas destinadas exclusivamente a grupos de c
 
 b) «Entidade organizadora», uma pessoa singular ou colectiva, de natureza pública ou privada, com ou sem fins lucrativos, dotada de pessoal técnico devidamente habilitado, que promova a organização das actividades referidas na alínea anterior.
 
-3 - O presente decreto-lei visa ainda conformar o presente regime com o Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, a qual estabelece os princípios e as regras necessárias para simplificar o livre acesso e exercício das actividades de serviços.
+3 - O presente decreto-lei visa ainda conformar o presente regime com o Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs para a ordem jurídica interna a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, a qual estabelece os princípios e as regras necessárias para simplificar o livre acesso e exercício das actividades de serviços.
 
 ###### Artigo 2.º — Exclusão do âmbito
 

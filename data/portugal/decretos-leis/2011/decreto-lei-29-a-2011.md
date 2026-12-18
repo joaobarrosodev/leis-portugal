@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2011-03-01'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-29-a-2011.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2025-07-16'
   versions:
   - date: '2011-03-01'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/29-a/2011/p/cons/20110429/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/29-a/2011/p/cons/20110429/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34431875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34431875
-  retrieved_at: '2026-10-22T13:32:05Z'
+  retrieved_at: '2026-12-18T10:22:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-07-16T00:00:00Z'
 integrity:
-  source_sha256: a994d2354f3f15e56955d70bfe4e819e109fe8d393c1e2447615e864239ad6ff
+  source_sha256: 28abacb662e26c089889abf1f768c0783de9906a88f21b5697fe31e6628c0f9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:32:05Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-29-a-2011.versoes.json.
+  generated_at: '2026-12-18T10:22:26Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-29-a-2011.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -270,7 +275,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:32:05Z'
+  checked_at: '2026-12-18T10:22:26Z'
   warnings: []
   errors: []
 ---
@@ -905,7 +910,7 @@ a) Ao envio do relatório da execução orçamental, elaborado pelo competente �
 
 b) À previsão da execução orçamental para o conjunto do ano, incluindo a previsão de despesas de anos anteriores a suportar;
 
-c) À indicação da situação da dívida e dos activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3605" title="Link para Regulamento da Comunidade Europeia">3605/93</a>, do Conselho, de 22 de Novembro.
+c) À indicação da situação da dívida e dos activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de Novembro.
 
 5 - Até 15 de Fevereiro e até 10 de Agosto, indicam a receita arrecadada no ano e o saldo de gerência anterior, com origem em fundos comunitários, bem como a despesa paga com aquele financiamento.
 
@@ -939,7 +944,7 @@ c) Na data a indicar na circular de preparação do Orçamento do Estado, a demo
 
 d) Até 28 de Fevereiro do ano seguinte àquele a que os documentos se reportam, a estimativa do balanço e da demonstração de resultados;
 
-e) Até ao dia 30 do mês seguinte ao fim do trimestre, a dívida e os activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3605" title="Link para Regulamento da Comunidade Europeia">3605/93</a>, do Conselho, de 22 de Novembro, trimestralmente.
+e) Até ao dia 30 do mês seguinte ao fim do trimestre, a dívida e os activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de Novembro, trimestralmente.
 
 2 - Para além dos documentos mencionados nos números anteriores, a DGO pode ainda solicitar qualquer outra informação de carácter financeiro necessária à análise do impacto das contas destas entidades no saldo das administrações públicas.
 
@@ -997,9 +1002,11 @@ b) Não tramitação de quaisquer processos que sejam dirigidos à DGO pela enti
 
 3 - Exceptuam-se do disposto no n.º 1 as verbas destinadas a suportar encargos com remunerações certas e permanentes.
 
-4 - O incumprimento, total ou parcial, do disposto no n.º 1 do artigo 49.º implica a retenção de 15 % nas transferências mensais a realizar pela ACSS, I. P., a título de duodécimo ou de adiantamento.
+4 - O incumprimento, total ou parcial, do disposto no n.º 1 do artigo 50.º implica a retenção de 15 % nas transferências mensais a realizar pela ACSS, I. P., a título de duodécimo ou de adiantamento.
 
 5 - Os montantes a que se refere o número anterior são repostos no mês seguinte após a prestação da informação cujo incumprimento determinou a retenção prevista no número anterior.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 12/2011 - Diário da República n.º 83/2011, Série I de 2011-04-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-2011-287161), produz efeitos a partir de 2011-03-02
 
 ### Capítulo III — Execução do orçamento da segurança social
 
@@ -1041,9 +1048,9 @@ c) Até ao final do mês seguinte ao fim do trimestre, a previsão da execução
 
 d) Na data a indicar na circular da DGO relativa à preparação do Orçamento do Estado, a previsão da execução orçamental anual e o orçamento para o ano seguinte;
 
-e) Até 31 de Janeiro e 31 de Julho, os dados referentes à situação da dívida e dos activos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3605" title="Link para Regulamento da Comunidade Europeia">3605/93</a>, do Conselho, de 22 de Novembro;
+e) Até 31 de Janeiro e 31 de Julho, os dados referentes à situação da dívida e dos activos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de Novembro;
 
-f) Até ao final do mês seguinte ao fim do trimestre, a dívida contraída e os activos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1222" title="Link para Regulamento da Comunidade Europeia">1222/2004</a>, do Conselho, de 28 de Junho.
+f) Até ao final do mês seguinte ao fim do trimestre, a dívida contraída e os activos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º 1222/2004, do Conselho, de 28 de Junho.
 
 ###### Artigo 57.º — Alterações orçamentais
 
@@ -1528,6 +1535,18 @@ O presente decreto-lei produz efeitos a 1 de Janeiro de 2011.
 ###### Artigo 91.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+Visto e aprovado em Conselho de Ministros de 20 de Janeiro de 2011. - José Sócrates Carvalho Pinto de Sousa - Luís Filipe Marques Amado - Fernando Teixeira dos Santos - Manuel Pedro Cunha da Silva Pereira - Augusto Ernesto Santos Silva - José Manuel Vieira Conde Rodrigues - Alberto de Sousa Martins - Fernando Medina Maciel Almeida Correia - António Manuel Soares Serrano - António Augusto da Ascenção Mendonça - Dulce dos Prazeres Fidalgo Álvaro Pássaro - Pedro Manuel Dias de Jesus Marques - Ana Maria Teodoro Jorge - Maria Isabel Girão de Melo Veiga Vilar - José Mariano Rebelo Pires Gago - Maria Gabriela da Silveira Ferreira Canavilhas - Jorge Lacão Costa.
+
+Promulgado em 22 de Fevereiro de 2011.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 24 de Fevereiro de 2011.
+
+O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
 ## Anexo I — (a que se refere o artigo 67.º) Transferências das entidades municipais para o Serviço Nacional de Saúde
 

@@ -137,18 +137,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/264/1998/p/cons/20080428/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-206847004
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-206847004
-  retrieved_at: '2026-10-22T12:55:17Z'
+  retrieved_at: '2026-12-18T10:07:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d4acabb54cd8f383a16984120e13890a023c5394edb212c81d6603a4c5e5ee50
+  source_sha256: 5811384fd3b7e06e7aef0ba09239c2e1fc45df6c855f7fd724180ab5d83dbb33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:55:17Z'
+  generated_at: '2026-12-18T10:07:33Z'
   notes: 12 versão(ões); histórico completo em decreto-lei-264-98.versoes.json.
 reuse:
   status: permitted
@@ -265,18 +265,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:55:17Z'
+  checked_at: '2026-12-18T10:07:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 264/98
 
-Decreto-Lei n.º 264/98
-
-de 19 de Agosto
-
-O presente diploma estabelece limitações à comercialização e utilização de substâncias e preparações perigosas, em cumprimento do disposto nas Directivas n.os <a href="eurlex.asp?ano=1994&id=394L0060" title="Link para Directiva da Comunidade Europeia">94/60/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Dezembro, <a href="eurlex.asp?ano=1996&id=396L0055" title="Link para Directiva da Comunidade Europeia">96/55/CE</a>, da Comissão, de 4 de Setembro, <a href="eurlex.asp?ano=1997&id=397L0010" title="Link para Directiva da Comunidade Europeia">97/10/CE</a>, da Comissão, de 26 de Fevereiro, e <a href="eurlex.asp?ano=1997&id=397L0016" title="Link para Directiva da Comunidade Europeia">97/16/CE</a>, do Parlamento Europeu e do Conselho, de 10 de Abril, publicadas no quadro da Directiva <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a>, em consequência do progresso científico e técnico entretanto alcançado.
+O presente diploma estabelece limitações à comercialização e utilização de substâncias e preparações perigosas, em cumprimento do disposto nas Directivas n.os 94/60/CE, do Parlamento Europeu e do Conselho, de 20 de Dezembro, 96/55/CE, da Comissão, de 4 de Setembro, 97/10/CE, da Comissão, de 26 de Fevereiro, e 97/16/CE, do Parlamento Europeu e do Conselho, de 10 de Abril, publicadas no quadro da Directiva 76/769/CEE, em consequência do progresso científico e técnico entretanto alcançado.
 
 Assegura-se, assim, o duplo objectivo de garantir a livre circulação de mercadorias, sem prejuízo da salvaguarda da saúde humana e do ambiente.
 
@@ -824,9 +820,9 @@ b) Aos barómetros [excepto aos barómetros referidos na alínea a) deste númer
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2005 - Diário da República n.º 119/2005, Série I-A de 2005-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2005-226187), em vigor a partir de 2005-06-24
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2005-573911), em vigor a partir de 2005-03-19
-
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2005-573912), em vigor a partir de 2005-03-19
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2005-573911), em vigor a partir de 2005-03-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2004 - Diário da República n.º 121/2004, Série I-A de 2004-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2004-252837), produz efeitos a partir de 2004-08-15
 

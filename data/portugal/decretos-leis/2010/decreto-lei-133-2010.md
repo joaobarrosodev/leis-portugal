@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/133/2010/p/cons/20171011/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-106389972
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-106389972
-  retrieved_at: '2026-10-22T13:28:08Z'
+  retrieved_at: '2026-12-18T10:20:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-05T00:00:00Z'
 integrity:
-  source_sha256: e8906c5ff0eaa9f2966336b0b0df0c1dab700204716b5cb82532ca87ebdb3426
+  source_sha256: 1ccf459c71d95c950a55d8f2713e3f4230259a72fdd84f6ba0370a3fd0e52fc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:08Z'
+  generated_at: '2026-12-18T10:20:54Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-133-2010.versoes.json.
 reuse:
   status: permitted
@@ -115,6 +115,10 @@ relationships:
   target: pt:dre:226235:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/99/2005/06/21/p/dre
+- type: transposes
+  target: celex:32002L0007
+  label: null
+  source: null
 article_structure:
   article_count: 20
   section_count: 8
@@ -124,18 +128,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:08Z'
+  checked_at: '2026-12-18T10:20:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 133/2010
 
-Decreto-Lei n.º 133/2010
-
 de 22 de Dezembro
 
-O Decreto-Lei n.º 99/2005, de 21 de Junho, aprovou o Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação, transpondo para o direito interno a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0007" title="Link para Directiva da Comunidade Europeia">2002/7/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Fevereiro.
+O Decreto-Lei n.º 99/2005, de 21 de Junho, aprovou o Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação, transpondo para o direito interno a Directiva n.º 2002/7/CE, do Parlamento Europeu e do Conselho, de 18 de Fevereiro.
 
 O presente decreto-lei altera o referido Regulamento, adoptando duas medidas essenciais.
 
@@ -148,6 +150,8 @@ Em segundo lugar, procede-se ao ajuste da altura máxima dos veículos pesados d
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
 
 ###### Artigo 1.º — Objecto
 

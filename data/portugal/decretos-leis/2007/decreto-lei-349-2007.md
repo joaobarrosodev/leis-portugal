@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/349/2007/p/cons/20220913/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-201046258
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-201046258
-  retrieved_at: '2026-10-22T12:52:32Z'
+  retrieved_at: '2026-12-18T10:17:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ca5a52c3d723b37fec89bd8f29f884b415574992075fd8752964a1e9b3e99d5c
+  source_sha256: 403caff7e5c4668b6a02e20e80cfc3bfd11ee377d0ac1cf348d7561309af58b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:52:32Z'
+  generated_at: '2026-12-18T10:17:14Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-349-2007.versoes.json.
 reuse:
   status: permitted
@@ -154,6 +154,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1994/28/oj
 - type: cites
+  target: celex:32002D0008
+  label: null
+  source: null
+- type: cites
   target: celex:32003R0807
   label: null
   source: http://data.europa.eu/eli/reg/2003/807/oj
@@ -165,6 +169,22 @@ relationships:
   target: eli:http://data.europa.eu/eli/de
   label: null
   source: http://data.europa.eu/eli/de
+- type: transposes
+  target: celex:31977L0504
+  label: null
+  source: null
+- type: transposes
+  target: celex:31987L0328
+  label: null
+  source: null
+- type: transposes
+  target: celex:31994L0028
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0024
+  label: null
+  source: null
 article_structure:
   article_count: 18
   section_count: 9
@@ -174,32 +194,30 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:52:32Z'
+  checked_at: '2026-12-18T10:17:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 349/2007
 
-Decreto-Lei n.º 349/2007
-
 de 19 de Outubro
 
 A produção de animais da espécie bovina ocupa um lugar muito importante na agricultura da União Europeia, sendo que o alcance de resultados satisfatórios nesse domíno encontra-se dependente da utilização de animais reprodutores de raça pura.
 
-O crescimento da produtividade neste sector depende em boa parte da liberalização das trocas intracomunitárias de reprodutores de raça pura, tendo esta sido iniciada com a publicação da Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0504" title="Link para Directiva da Comunidade Europeia">77/504/CEE</a>, do Conselho, de 25 de Julho, que diz respeito aos animais da espécie bovina reprodutores de raça pura, a qual foi alterada pelas Directivas n.os <a href="eurlex.asp?ano=1979&id=379L0268" title="Link para Directiva da Comunidade Europeia">79/268/CEE</a>, do Conselho, de 5 de Março, <a href="eurlex.asp?ano=1985&id=385L0586" title="Link para Directiva da Comunidade Europeia">85/586/CEE</a>, do Conselho, de 20 de Dezembro, <a href="eurlex.asp?ano=1991&id=391L0174" title="Link para Directiva da Comunidade Europeia">91/174/CEE</a>, do Conselho, de 25 de Março, e <a href="eurlex.asp?ano=1994&id=394L0028" title="Link para Directiva da Comunidade Europeia">94/28/CE</a>, do Conselho, de 23 de Junho, bem como pelos Regulamentos (CE) n.os <a href="eurlex.asp?ano=1985&id=385R3768" title="Link para Regulamento da Comunidade Europeia">3768/85</a>, do Conselho, de 20 de Dezembro, e <a href="eurlex.asp?ano=2003&id=303R0807" title="Link para Regulamento da Comunidade Europeia">807/2003</a>, do Conselho, de 14 de Abril.
+O crescimento da produtividade neste sector depende em boa parte da liberalização das trocas intracomunitárias de reprodutores de raça pura, tendo esta sido iniciada com a publicação da Directiva n.º 77/504/CEE, do Conselho, de 25 de Julho, que diz respeito aos animais da espécie bovina reprodutores de raça pura, a qual foi alterada pelas Directivas n.os 79/268/CEE, do Conselho, de 5 de Março, 85/586/CEE, do Conselho, de 20 de Dezembro, 91/174/CEE, do Conselho, de 25 de Março, e 94/28/CE, do Conselho, de 23 de Junho, bem como pelos Regulamentos (CE) n.os 3768/85, do Conselho, de 20 de Dezembro, e 807/2003, do Conselho, de 14 de Abril.
 
-Contudo, a liberalização total das trocas intracomunitárias de reprodutores de raça pura pressupõe a harmonização das regras no que diz respeito à admissão à reprodução, a qual foi prosseguida com a publicação da Directiva n.º <a href="eurlex.asp?ano=1987&id=387L0328" title="Link para Directiva da Comunidade Europeia">87/328/CEE</a>, do Conselho, de 18 de Junho.
+Contudo, a liberalização total das trocas intracomunitárias de reprodutores de raça pura pressupõe a harmonização das regras no que diz respeito à admissão à reprodução, a qual foi prosseguida com a publicação da Directiva n.º 87/328/CEE, do Conselho, de 18 de Junho.
 
 Os mencionados diplomas comunitários e as respectivas alterações encontram-se transpostos para a ordem jurídica nacional através dos Decretos-Leis n.os 403/89, de 11 de Novembro, e 46/98, de 3 de Março, bem como das Portarias n.os 1055/89, de 6 de Dezembro, e 119/94, de 24 de Fevereiro.
 
-Foi entretanto publicada a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0024" title="Link para Directiva da Comunidade Europeia">2005/24/CE</a>, do Conselho, de 14 de Março, que altera a Directiva n.º <a href="eurlex.asp?ano=1987&id=387L0328" title="Link para Directiva da Comunidade Europeia">87/328/CEE</a>, a qual importa agora transpor para a ordem jurídica interna.
+Foi entretanto publicada a Directiva n.º 2005/24/CE, do Conselho, de 14 de Março, que altera a Directiva n.º 87/328/CEE, a qual importa agora transpor para a ordem jurídica interna.
 
-O presente decreto-lei adopta ainda as normas constantes das Decisões n.os <a href="eurlex.asp?ano=1984&id=384D0247" title="Link para Decisão da Comunidade Europeia">84/247/CEE</a>, da Comissão, de 27 de Abril, que determina os critérios de reconhecimento das organizações e associações de criadores que criem ou mantenham livros genealógicos para bovinos reprodutores de raça pura, <a href="eurlex.asp?ano=1984&id=384D0419" title="Link para Decisão da Comunidade Europeia">84/419/CEE</a>, da Comissão, de 19 de Julho, que determina os critérios de inscrição dos bovinos nos livros genealógicos, <a href="eurlex.asp?ano=1986&id=386D0404" title="Link para Decisão da Comunidade Europeia">86/404/CEE</a>, da Comissão, de 29 de Junho, que estabelece o modelo e os dados a inscrever no certificado genealógico dos animais da espécie bovina reprodutores de raça pura, <a href="eurlex.asp?ano=1988&id=388D0124" title="Link para Decisão da Comunidade Europeia">88/124/CEE</a>, de Comissão, de 21 de Janeiro, que estabelece os modelos dos certificados genealógicos do esperma e dos óvulos fecundados dos animais reprodutores de raça pura da espécie bovina e as menções que deles devem constar, com a última redacção que lhe foi dada pela Decisão n.º <a href="eurlex.asp?ano=2002&id=302D0008" title="Link para Decisão da Comunidade Europeia">2002/8/CE</a>, da Comissão, de 28 de Dezembro, <a href="eurlex.asp?ano=1996&id=396D0080" title="Link para Decisão da Comunidade Europeia">96/80/CE</a>, da Comissão, de 12 de Janeiro, que estabelece o modelo do certificado genealógico relativo aos óvulos de bovinos reprodutores e as informações a fornecer no referido certificado com a última redacção que lhe foi dada pela Decisão n.º <a href="eurlex.asp?ano=2002&id=302D0008" title="Link para Decisão da Comunidade Europeia">2002/8/CE</a>, da Comissão, de 28 de Dezembro, e, finalmente, <a href="eurlex.asp?ano=2006&id=306D0427" title="Link para Decisão da Comunidade Europeia">2006/427/CE</a>, da Comissão, de 20 de Junho, que fixa os métodos de controlo do rendimento e de apreciação do valor genético dos reprodutores de raça pura da espécie bovina.
+O presente decreto-lei adopta ainda as normas constantes das Decisões n.os 84/247/CEE, da Comissão, de 27 de Abril, que determina os critérios de reconhecimento das organizações e associações de criadores que criem ou mantenham livros genealógicos para bovinos reprodutores de raça pura, 84/419/CEE, da Comissão, de 19 de Julho, que determina os critérios de inscrição dos bovinos nos livros genealógicos, 86/404/CEE, da Comissão, de 29 de Junho, que estabelece o modelo e os dados a inscrever no certificado genealógico dos animais da espécie bovina reprodutores de raça pura, 88/124/CEE, de Comissão, de 21 de Janeiro, que estabelece os modelos dos certificados genealógicos do esperma e dos óvulos fecundados dos animais reprodutores de raça pura da espécie bovina e as menções que deles devem constar, com a última redacção que lhe foi dada pela Decisão n.º 2002/8/CE, da Comissão, de 28 de Dezembro, 96/80/CE, da Comissão, de 12 de Janeiro, que estabelece o modelo do certificado genealógico relativo aos óvulos de bovinos reprodutores e as informações a fornecer no referido certificado com a última redacção que lhe foi dada pela Decisão n.º 2002/8/CE, da Comissão, de 28 de Dezembro, e, finalmente, 2006/427/CE, da Comissão, de 20 de Junho, que fixa os métodos de controlo do rendimento e de apreciação do valor genético dos reprodutores de raça pura da espécie bovina.
 
 Aproveita-se, assim, para reunir num só diploma todas as normas respeitantes às trocas intracomunitárias de bovinos reprodutores de raça pura.
 
-O presente decreto-lei aprova as normas relativas às trocas intracomunitárias e à importação de animais da espécie bovina reprodutores de raça pura e respectivos produtos, procedendo à transposição da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0024" title="Link para Directiva da Comunidade Europeia">2005/24/CE</a>, e revogando os Decretos-Leis n.os 403/89, de 11 de Novembro, e 46/98, de 3 de Março, que transpôs a Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0028" title="Link para Directiva da Comunidade Europeia">94/28/CE</a>, do Conselho, de 23 de Junho, bem como as Portarias n.os 1055/89, de 6 de Dezembro, e 119/94, de 24 de Fevereiro.
+O presente decreto-lei aprova as normas relativas às trocas intracomunitárias e à importação de animais da espécie bovina reprodutores de raça pura e respectivos produtos, procedendo à transposição da Directiva n.º 2005/24/CE, e revogando os Decretos-Leis n.os 403/89, de 11 de Novembro, e 46/98, de 3 de Março, que transpôs a Directiva n.º 94/28/CE, do Conselho, de 23 de Junho, bem como as Portarias n.os 1055/89, de 6 de Dezembro, e 119/94, de 24 de Fevereiro.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -207,13 +225,15 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem juridica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0024" title="Link para Directiva da Comunidade Europeia">2005/24/CE</a>, do Conselho, de 14 de Março, que altera a Directiva n.º <a href="eurlex.asp?ano=1987&id=387L0328" title="Link para Directiva da Comunidade Europeia">87/328/CEE</a> no que diz respeito aos centros de armazenagem de sémen e à utilização de óvulos e embriões provenientes de reprodutores de raça pura da espécie bovina, e procede à consolidação da transposição da Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0028" title="Link para Directiva da Comunidade Europeia">94/28/CE</a>, do Conselho, de 23 de Junho, que fixa os princípios relativos às condições zootécnicas e genealógicas aplicáveis às importações de animais, sémen, óvulos e embriões provenientes de países terceiros, e que altera a Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0504" title="Link para Directiva da Comunidade Europeia">77/504/CEE</a>, que diz respeito aos animais da espécie bovina reprodutores de raça pura.
+O presente decreto-lei transpõe para a ordem juridica interna a Directiva n.º 2005/24/CE, do Conselho, de 14 de Março, que altera a Directiva n.º 87/328/CEE no que diz respeito aos centros de armazenagem de sémen e à utilização de óvulos e embriões provenientes de reprodutores de raça pura da espécie bovina, e procede à consolidação da transposição da Directiva n.º 94/28/CE, do Conselho, de 23 de Junho, que fixa os princípios relativos às condições zootécnicas e genealógicas aplicáveis às importações de animais, sémen, óvulos e embriões provenientes de países terceiros, e que altera a Directiva n.º 77/504/CEE, que diz respeito aos animais da espécie bovina reprodutores de raça pura.
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 

@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/10/2014/a/cons/20220304/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2014-180031456
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2014-180031456
-  retrieved_at: '2026-10-22T12:49:45Z'
+  retrieved_at: '2026-12-18T10:02:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b52195950d5042edb5332aa29962317f4f74b424de8dce15f5fd44235e9eeeb5
+  source_sha256: feff84a546daff50e6fddbb3bf770c683a882da535899d16d4ca1c5d9680c992
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:49:45Z'
+  generated_at: '2026-12-18T10:02:31Z'
   notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-10-2014-a.versoes.json.
 reuse:
   status: permitted
@@ -140,14 +140,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:49:45Z'
+  checked_at: '2026-12-18T10:02:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 10/2014/A
-
-Decreto Legislativo Regional n.º 10/2014/A
 
 Cria medidas para a redução do consumo de sacos de plástico
 
@@ -179,6 +177,8 @@ Pretende-se, através da utilização dos mecanismos autonómicos, reforçar a p
 
 Assim, a Assembleia Legislativa da Região Autónoma dos Açores, nos termos das disposições conjugadas do n.º 4 do artigo 112.º e da alínea a) do n.º 1 do artigo 227.º da Constituição da República Portuguesa, do artigo 37.º, do n.º 1 e da alínea a) do n.º 2 do artigo 50.º e do n.º 1 e alíneas a), m) e n) do n.º 2 do artigo 57.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 57.º da Lei das Finanças das Regiões Autónomas, aprovada pela Lei Orgânica n.º 2/2013, de 2 de setembro, decreta o seguinte:
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Legislativo Regional n.º 5/2022/A - Diário da República n.º 45/2022, Série I de 2022-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2022-179993087), em vigor a partir de 2022-03-05
+
 ###### Artigo 1.º — Objeto
 
 O presente diploma cria medidas para a redução do consumo de sacos de plástico e aprova o regime jurídico da taxa ambiental pela utilização de sacos de plástico distribuídos ao consumidor final, adiante designada de Ecotaxa.
@@ -195,7 +195,7 @@ b) «Grande superfície comercial», estabelecimento de comércio a retalho, que
 
 c) «Saco de plástico», toda e qualquer embalagem de transporte ou embalagem terciária, como definida nos termos do disposto na alínea c) do n.º 3 do artigo 4.º do Decreto Legislativo Regional n.º 29/2011/A, de 16 de novembro, cujo componente estrutural principal seja em plástico;
 
-d) «Saco de plástico leve», saco de matéria plástica, em conformidade com a definição constante do n.º 1 do artigo 3.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R0010" title="Link para Regulamento da Comunidade Europeia">10/2011</a>, da Comissão, de 14 de janeiro de 2011, com espessura de parede inferior a 50 (mi)m.
+d) «Saco de plástico leve», saco de matéria plástica, em conformidade com a definição constante do n.º 1 do artigo 3.º do Regulamento (UE) n.º 10/2011, da Comissão, de 14 de janeiro de 2011, com espessura de parede inferior a 50 (mi)m.
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto Legislativo Regional n.º 5/2022/A - Diário da República n.º 45/2022, Série I de 2022-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2022-179993087), em vigor a partir de 2022-03-05
 

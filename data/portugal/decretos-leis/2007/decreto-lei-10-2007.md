@@ -45,16 +45,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2007-01-18'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-10-2007.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2025-02-06'
   versions:
   - date: '2007-01-18'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/10/2007/p/cons/20070319/pt/html
@@ -69,19 +74,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/10/2007/p/cons/20070319/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-207690397
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-207690397
-  retrieved_at: '2026-10-22T13:22:42Z'
+  retrieved_at: '2026-12-18T10:17:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-02-06T00:00:00Z'
 integrity:
-  source_sha256: 96bd0b5fcd26d2355a05559f54525138a89865d083f523d94397388a8289c422
+  source_sha256: fafdc4288e9466421657a3fcac2a0d025aadacacd59aa1fdf819c9c0facfc4ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:22:42Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-10-2007.versoes.json.
+  generated_at: '2026-12-18T10:17:13Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-10-2007.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -141,30 +146,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:22:42Z'
+  checked_at: '2026-12-18T10:17:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 10/2007
 
-Decreto-Lei n.º 10/2007
+A Directiva n.º 76/769/CEE, do Conselho, de 27 de Julho, introduziu limitações à colocação no mercado e à utilização de substâncias e preparações perigosas, com o objectivo de salvaguardar a saúde humana e o ambiente.
 
-de 18 de Janeiro
+Na sequência da Recomendação n.º 98/485/CE, da Comissão, de 1 de Julho, no âmbito da Directiva n.º 92/59/CEE, do Conselho, de 29 de Junho, referente à segurança geral dos produtos, os Estados membros foram convidados a tomar medidas que garantissem um nível elevado de protecção da saúde das crianças relativamente aos artigos de puericultura e brinquedos, que contenham certos ftalatos, destinados a ser postos na boca por crianças com menos de 3 anos de idade.
 
-A Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a>, do Conselho, de 27 de Julho, introduziu limitações à colocação no mercado e à utilização de substâncias e preparações perigosas, com o objectivo de salvaguardar a saúde humana e o ambiente.
+Em resultado da aprovação da Decisão n.º 1999/815/CE, da Comissão, de 7 de Dezembro, no âmbito da mesma directiva, desde o ano de 1999 que a utilização de seis ftalatos em brinquedos e artigos de puericultura destinados a ser postos na boca por crianças com menos de 3 anos de idade ficou sujeita a uma proibição temporária a nível da União Europeia, decisão essa que tem sido regularmente prorrogada.
 
-Na sequência da Recomendação n.º <a href="eurlex.asp?ano=1998&id=398H0485" title="Link para Recomendação da Comunidade Europeia">98/485/CE</a>, da Comissão, de 1 de Julho, no âmbito da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0059" title="Link para Directiva da Comunidade Europeia">92/59/CEE</a>, do Conselho, de 29 de Junho, referente à segurança geral dos produtos, os Estados membros foram convidados a tomar medidas que garantissem um nível elevado de protecção da saúde das crianças relativamente aos artigos de puericultura e brinquedos, que contenham certos ftalatos, destinados a ser postos na boca por crianças com menos de 3 anos de idade.
-
-Em resultado da aprovação da Decisão n.º <a href="eurlex.asp?ano=1999&id=399D0815" title="Link para Decisão da Comunidade Europeia">1999/815/CE</a>, da Comissão, de 7 de Dezembro, no âmbito da mesma directiva, desde o ano de 1999 que a utilização de seis ftalatos em brinquedos e artigos de puericultura destinados a ser postos na boca por crianças com menos de 3 anos de idade ficou sujeita a uma proibição temporária a nível da União Europeia, decisão essa que tem sido regularmente prorrogada.
-
-Considerando que as restrições já adoptadas por determinados Estados membros em relação à colocação no mercado de brinquedos e artigos de puericultura, devido à presença de ftalatos, afectam directamente a realização e o funcionamento do mercado interno e que urgia pôr termo à situação de proibição temporária imposta pela Decisão n.º <a href="eurlex.asp?ano=1999&id=399D0815" title="Link para Decisão da Comunidade Europeia">1999/815/CE</a>, da Comissão, foi adoptada a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0084" title="Link para Directiva da Comunidade Europeia">2005/84/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Dezembro, que aproxima as legislações dos Estados membros no domínio em causa e altera a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a>, que importa agora transpor.
+Considerando que as restrições já adoptadas por determinados Estados membros em relação à colocação no mercado de brinquedos e artigos de puericultura, devido à presença de ftalatos, afectam directamente a realização e o funcionamento do mercado interno e que urgia pôr termo à situação de proibição temporária imposta pela Decisão n.º 1999/815/CE, da Comissão, foi adoptada a Directiva n.º 2005/84/CE, do Parlamento Europeu e do Conselho, de 14 de Dezembro, que aproxima as legislações dos Estados membros no domínio em causa e altera a Directiva n.º 76/769/CEE, que importa agora transpor.
 
 A exemplo de outros Estados membros, a nível nacional foram publicadas as Portarias n.os 116-A/2000, de 3 de Março, e 1201/2000, de 21 de Dezembro, no quadro do Decreto-Lei n.º 311/95, de 20 de Novembro, relativo à segurança geral dos produtos, cuja aplicação se mantém no direito interno sob a forma de regime transitório até 16 de Janeiro de 2007, data em que serão revogadas, face à harmonização legislativa imposta por aquela directiva.
 
-Acresce que, face ao progresso científico e técnico alcançado no domínio da saúde humana e do ambiente, foram ainda adoptadas as Directivas n.os <a href="eurlex.asp?ano=2005&id=305L0059" title="Link para Directiva da Comunidade Europeia">2005/59/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Outubro, <a href="eurlex.asp?ano=2005&id=305L0069" title="Link para Directiva da Comunidade Europeia">2005/69/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Novembro, e <a href="eurlex.asp?ano=2005&id=305L0090" title="Link para Directiva da Comunidade Europeia">2005/90/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, que alteram igualmente a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a> e que se torna igualmente necessário transpor.
+Acresce que, face ao progresso científico e técnico alcançado no domínio da saúde humana e do ambiente, foram ainda adoptadas as Directivas n.os 2005/59/CE, do Parlamento Europeu e do Conselho, de 26 de Outubro, 2005/69/CE, do Parlamento Europeu e do Conselho, de 16 de Novembro, e 2005/90/CE, do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, que alteram igualmente a Directiva n.º 76/769/CEE e que se torna igualmente necessário transpor.
 
-Em conformidade com a metodologia seguida em relação às anteriores transposições de directivas que alteram ou adaptam ao progresso científico e técnico a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a>, o presente decreto-lei vem introduzir novas alterações ao Decreto-Lei n.º 264/98, de 19 de Agosto, republicado pelo Decreto-Lei n.º 446/99, de 3 de Novembro, na redacção que lhe foi conferida pelos Decretos-Leis n.os 256/2000, de 17 de Outubro, 238/2002, de 5 de Novembro, 141/2003, de 2 de Julho, 208/2003, de 15 de Setembro, 123/2004, de 24 de Maio, 72/2005, de 18 de Março, 73/2005, de 18 de Março, 101/2005, de 23 de Junho, e 222/2005, de 27 de Dezembro.
+Em conformidade com a metodologia seguida em relação às anteriores transposições de directivas que alteram ou adaptam ao progresso científico e técnico a Directiva n.º 76/769/CEE, o presente decreto-lei vem introduzir novas alterações ao Decreto-Lei n.º 264/98, de 19 de Agosto, republicado pelo Decreto-Lei n.º 446/99, de 3 de Novembro, na redacção que lhe foi conferida pelos Decretos-Leis n.os 256/2000, de 17 de Outubro, 238/2002, de 5 de Novembro, 141/2003, de 2 de Julho, 208/2003, de 15 de Setembro, 123/2004, de 24 de Maio, 72/2005, de 18 de Março, 73/2005, de 18 de Março, 101/2005, de 23 de Junho, e 222/2005, de 27 de Dezembro.
 
 Pretende-se, deste modo, minorar os efeitos prejudiciais para a saúde humana e para o ambiente, associados à utilização de tolueno e do triclorobenzeno, de hidrocarbonetos aromáticos policíclicos, de alguns ftalatos e de algumas substâncias classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução.
 
@@ -174,7 +175,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna as Directivas n.os <a href="eurlex.asp?ano=2005&id=305L0059" title="Link para Directiva da Comunidade Europeia">2005/59/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Outubro, <a href="eurlex.asp?ano=2005&id=305L0069" title="Link para Directiva da Comunidade Europeia">2005/69/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Novembro, <a href="eurlex.asp?ano=2005&id=305L0084" title="Link para Directiva da Comunidade Europeia">2005/84/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Dezembro, e <a href="eurlex.asp?ano=2005&id=305L0090" title="Link para Directiva da Comunidade Europeia">2005/90/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, relativas à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
+O presente decreto-lei transpõe para a ordem jurídica interna as Directivas n.os 2005/59/CE, do Parlamento Europeu e do Conselho, de 26 de Outubro, 2005/69/CE, do Parlamento Europeu e do Conselho, de 16 de Novembro, 2005/84/CE, do Parlamento Europeu e do Conselho, de 14 de Dezembro, e 2005/90/CE, do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, relativas à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
 
 ###### Artigo 2.º — Definições
 
@@ -338,9 +339,13 @@ ANEXO II
 
 (ver documento original)
 
-###### Artigo 5.º — Norma transitória
+> Retificado pelo/a [Declaração de Rectificação n.º 19/2007 - Diário da República n.º 55/2007, Série I de 2007-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-2007-518638), produz efeitos a partir de 2007-01-23
+
+###### Artigo 5.º — Norma revogatória
 
 São revogadas as Portarias n.os 116-A/2000, de 3 de Março, e 1201/2000, de 21 de Dezembro, com efeitos a partir de 16 de Janeiro de 2007.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 19/2007 - Diário da República n.º 55/2007, Série I de 2007-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-2007-518638), produz efeitos a partir de 2007-01-23
 
 ###### Artigo 6.º — Produção de efeitos
 
@@ -353,6 +358,18 @@ b) A partir do dia 15 de Junho de 2007, no que se refere aos n.os 17 e 18 do ane
 c) A partir do dia 24 de Agosto de 2007, no que se refere aos n.os 1, 2 e 3 do artigo 4.º;
 
 d) A partir do dia 1 de Janeiro de 2010, no que se refere ao n.º 19 do anexo I referido no artigo 3.º
+
+Visto e aprovado em Conselho de Ministros de 23 de Novembro de 2006. - José Sócrates Carvalho Pinto de Sousa - Luís Filipe Marques Amado - Rui Nuno Garcia de Pina Neves Baleiras - Manuel António Gomes de Almeida de Pinho - José António Fonseca Vieira da Silva - António Fernando Correia de Campos.
+
+Promulgado em 4 de Janeiro de 2007.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 8 de Janeiro de 2007.
+
+O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
 ## Anexo I — Lista de substâncias a que se refere o n.º 1 do artigo 4.º
 
@@ -377,6 +394,8 @@ Categoria 2
 Categoria 2
 
 (ver documento original)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 19/2007 - Diário da República n.º 55/2007, Série I de 2007-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-2007-518638), produz efeitos a partir de 2007-01-23
 
 ## Anexo II — Lista de substâncias a que se refere o n.º 2 do artigo 4.º
 
@@ -416,6 +435,10 @@ As entradas com os números de índice 048-006-00-2, 048-008-00-3 e 603-063-00-8
 
 (ver documento original)
 
-## Anexo III — Lista de substâncias a que se refere o n.º 3 do artigo 4.º
+> Retificado pelo/a [Declaração de Rectificação n.º 19/2007 - Diário da República n.º 55/2007, Série I de 2007-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-2007-518638), produz efeitos a partir de 2007-01-23
 
-As entradas com os números de índice 649-062-00-6, 649-063-00-1, 649-064-00-7, 649-065-00-2, 649-066-00-8, 649-067-00-3, 649-068-00-9, 649-069-00-4, 649-070-00-X, 649-071-00-5, 649-072-00-0, 649-073-00-6, 649-074-00-1, 649-075-00-7, 649-076-00-2, 649-077-00-8, 649-078-00-3, 649-079-00-9, 649-080-00-4, 649-081-00-X, 649-082-00-5, 649-083-00-0, 649-084-00-6, 649-085-00-1, 649-086-00-7, 649-087-00-2, 649-089-00-3, 649-090-00-9, 649-091-00-4, 649-092-00-X, 649-093-00-5, 649-094-00-0, 649-095-00-6, 649-096-00-1, 649-097-00-7, 649-098-00-2, 649-099-00-8, 649-100-00-1, 649-101-00-7, 649-102-00-2, 649-103-00-8, 649-104-00-3, 649-105-00-9, 649-106-00-4, 649-107-00-X, 649-108-00-5, 649-109-00-0, 649-110-00-6, 649-111-00-1, 649-112-00-7, 649-113-00-2, 649-114-00-8, 649-115-00-3, 649-116-00-9, 649-117-00-4, 649-199 -00-5, 649-120-00-0, 649-121-00-6, 649-122-00-1, 649-123-00-7, 649-124-00-2, 649-125-00-8, 649-126-00-3, 649-127-00-9, 649-128-00-4, 649-129-00-X, 649-130-00-5, 649-131-00-0, 649-132-00-6, 649-133-00-1, 649-134-00-7, 649-135-00-2, 649-136-00-8, 649-137-00-3, 649-138-00-9, 649-139-00-4, 649-140-00-X, 649-141-00-5, 649-142-00-0, 649-143-00-6, 649-144-00-1, 649-145-00-7, 649-146-00-2, 649-147-00-8, 649-148-00-3, 649-149-00-9, 649-150-00-4, 649-151-0-X, 649-152-00-5, 649-153-00-0, 649-154-00-6, 649-155-00-1, 649-156-00-7, 649-157-00-2, 649-158-00-8, 649-159-00-3, 649-160-00-9, 649-161-00-4, 649-162-00-X, 649-163-00-5, 649-164-00-0, 649-165-00-6, 649-166-00-1, 649-167-00-7, 649-168-00-2, 649-169-00-8, 649-170-00-3, 649-171-00-9, 649-172-00-4, 649-173-00-X, 649-174-00-5, 649-177-00-1, 649-178-00-7, 649-179-00-2, 649-180-00-8, 649-181-00-3, 649-182-00-9, 649-83-0-4, 649-184-00-X, 649-185-00-5, 649-186-00-0, 649-187-00-6, 649-188-00-1, 649-189-00-7, 649-190-00-2, 649-191-00-8, 649-193-00-9, 649-194-00-4, 649-195-00-X, 649-196-00-5, 649-197-00-0, 649-198-00-6, 649-199-00-1, 649-200-00-5, 649-201-00-0, 649-202-00-6, 649-203-00-1, 649-204-00-7, 649-205-00-2, 649-206-00-8, 649-207-00-3, 649-208-00-9, 649-209-00-4 e 649-210-00-X são suprimidas.
+## Anexo III — Lista de substâncias a que se refere o n.º 3 do artigo 4
+
+As entradas com os números de índice 649-062-00-6, 649-063-00-1, 649-064-00-7, 649-065-00-2, 649-066-00-8, 649-067-00-3, 649-068-00-9, 649-069-00-4, 649-070-00-X, 649-071-00-5, 649-072-00-0, 649-073-00-6, 649-074-00-1, 649-075-00-7, 649-076-00-2, 649-077-00-8, 649-078-00-3, 649-079-00-9, 649-080-00-4, 649-081-00-X, 649-082-00-5, 649-083-00-0, 649-084-00-6, 649-085-00-1, 649-086-00-7, 649-087-00-2, 649-089-00-3, 649-090-00-9, 649-091-00-4, 649-092-00-X, 649-093-00-5, 649-094-00-0, 649-095-00-6, 649-096-00-1, 649-097-00-7, 649-098-00-2, 649-099-00-8, 649-100-00-1, 649-101-00-7, 649-102-00-2, 649-103-00-8, 649-104-00-3, 649-105-00-9, 649-106-00-4, 649-107-00-X, 649-108-00-5, 649-109-00-0, 649-110-00-6, 649-111-00-1, 649-112-00-7, 649-113-00-2, 649-114-00-8, 649-115-00-3, 649-116-00-9, 649-117-00-4, 649-199 -00-5, 649-120-00-0, 649-121-00-6, 649-122-00-1, 649-123-00-7, 649-124-00-2, 649-125-00-8, 649-126-00-3, 649-127-00-9, 649-128-00-4, 649-129-00-X, 649-130-00-5, 649-131-00-0, 649-132-00-6, 649-133-00-1, 649-134-00-7, 649-135-00-2, 649-136-00-8, 649-137-00-3, 649-138-00-9, 649-139-00-4, 649-140-00-X, 649-141-00-5, 649-142-00-0, 649-143-00-6, 649-144-00-1, 649-145-00-7, 649-146-00-2, 649-147-00-8, 649-148-00-3, 649-149-00-9, 649-150-00-4, 649-151-0-X, 649-152-00-5, 649-153-00-0, 649-154-00-6, 649-155-00-1, 649-156-00-7, 649-157-00-2, 649-158-00-8, 649-159-00-3, 649-160-00-9, 649-161-00-4, 649-162-00-X, 649-163-00-5, 649-164-00-0, 649-165-00-6, 649-166-00-1, 649-167-00-7, 649-168-00-2, 649-169-00-8, 649-170-00-3, 649-171-00-9, 649-172-00-4, 649-173-00-X, 649-174-00-5, 649-177-00-1, 649-178-00-7, 649-179-00-2, 649-180-00-8, 649-181-00-3, 649-182-00-9, 649-183-00-4, 649-184-00-X, 649-185-00-5, 649-186-00-0, 649-187-00-6, 649-188-00-1, 649-189-00-7, 649-190-00-2, 649-191-00-8, 649-193-00-9, 649-194-00-4, 649-195-00-X, 649-196-00-5, 649-197-00-0, 649-198-00-6, 649-199-00-1, 649-200-00-5, 649-201-00-0, 649-202-00-6, 649-203-00-1, 649-204-00-7, 649-205-00-2, 649-206-00-8, 649-207-00-3, 649-208-00-9, 649-209-00-4 e 649-210-00-X são suprimidas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 19/2007 - Diário da República n.º 55/2007, Série I de 2007-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-2007-518638), produz efeitos a partir de 2007-01-23

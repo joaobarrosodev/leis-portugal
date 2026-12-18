@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/168/1994/p/cons/20050217/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-168384161
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-168384161
-  retrieved_at: '2026-10-22T13:28:23Z'
+  retrieved_at: '2026-12-18T10:05:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-06T00:00:00Z'
 integrity:
-  source_sha256: 91bf3a0baefe857815559507a9fe150a68f50d0645ff079d24765ab111a2958c
+  source_sha256: 7fcb9fb5dff3251415fa09bd3063485fe7afcf5b284576857d098c9593128bcc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:23Z'
+  generated_at: '2026-12-18T10:05:25Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-168-94.versoes.json.
 reuse:
   status: permitted
@@ -142,16 +142,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:23Z'
+  checked_at: '2026-12-18T10:05:25Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 168/94
-
-Decreto-Lei n.º 168/94
-
-de 15 de Junho
 
 Descongestionar o tráfego que diariamente atravessa a actual ponte sobre o rio Tejo e desviar do centro urbano o trânsido de viaturas pesadas que fazem a ligação norte-sul do País e à fronteira com a Espanha foram as razões essenciais que conduziram à decisão tomada pelo Governo de construir uma nova travessia rodoviária sobre o rio Tejo na Região de Lisboa. Com efeito, a não concretização deste objectivo agravaria ainda mais a qualidade de vida da população residente na área metropolitana de Lisboa que atravessa todos os dias aquela ponte nas suas deslocações casa-trabalho e contribuiria para o aumento das assimetrias regionais que se verificam actualmente devido à localização da actual ponte.
 
@@ -361,7 +357,7 @@ x) «Documentos do financiamento» - os contratos de financiamento, o acordo ent
 
 z) «Empreendimento concessionado» - conjunto de bens objecto da concessão;
 
-a') «Empreiteiros independentes» - entidades que não sejam membros do agrupamento nem empresas associadas destes, tal como definidas no artigo 1.º-B da Directiva n.º <a href="eurlex.asp?ano=1971&id=371L0305" title="Link para Directiva da Comunidade Europeia">71/305/CEE</a>, na redacção dada pela Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0440" title="Link para Directiva da Comunidade Europeia">89/440/CEE</a>;
+a') «Empreiteiros independentes» - entidades que não sejam membros do agrupamento nem empresas associadas destes, tal como definidas no artigo 1.º-B da Directiva n.º 71/305/CEE, na redacção dada pela Directiva n.º 89/440/CEE;
 
 b') «Estatutos» - o pacto social da concessionária, tal como aprovado pelo concedente;
 

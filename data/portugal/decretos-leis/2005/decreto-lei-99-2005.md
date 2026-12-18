@@ -103,18 +103,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/99/2005/p/cons/20171011/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-106389902
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-106389902
-  retrieved_at: '2026-10-22T12:10:12Z'
+  retrieved_at: '2026-12-18T10:12:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 26ce7991f3f2229419e027cb508276f42fad57968f31fe7fe597a23f8c9c3a94
+  source_sha256: 8a891322457d1a53fa0928679395ef2252d600687748183e7ffd58742055bb50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:10:12Z'
+  generated_at: '2026-12-18T10:12:55Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-99-2005.versoes.json.
 reuse:
   status: permitted
@@ -178,6 +178,14 @@ relationships:
   target: celex:32002L0007
   label: null
   source: http://data.europa.eu/eli/dir/2002/7/oj
+- type: transposes
+  target: celex:31996L0053
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0007
+  label: null
+  source: null
 article_structure:
   article_count: 23
   section_count: 8
@@ -187,20 +195,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:10:12Z'
+  checked_at: '2026-12-18T10:12:55Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 99/2005
 
-Decreto-Lei n.º 99/2005
+A Directiva n.º 96/53/CE fixou, no âmbito da política comum dos transportes, dimensões máximas harmonizadas dos veículos rodoviários de transporte de mercadorias, sendo agora necessário harmonizar as dimensões máximas autorizadas para os veículos rodoviários de transporte de passageiros, porquanto as diferenças entre as normas em vigor nos Estados membros, no que respeita às dimensões destes veículos, podem ter efeitos desfavoráveis nas condições de concorrência e constituir um obstáculo à circulação entre os mesmos.
 
-de 21 de Junho
-
-A Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0053" title="Link para Directiva da Comunidade Europeia">96/53/CE</a> fixou, no âmbito da política comum dos transportes, dimensões máximas harmonizadas dos veículos rodoviários de transporte de mercadorias, sendo agora necessário harmonizar as dimensões máximas autorizadas para os veículos rodoviários de transporte de passageiros, porquanto as diferenças entre as normas em vigor nos Estados membros, no que respeita às dimensões destes veículos, podem ter efeitos desfavoráveis nas condições de concorrência e constituir um obstáculo à circulação entre os mesmos.
-
-O presente diploma transpõe para o direito interno a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0007" title="Link para Directiva da Comunidade Europeia">2002/7/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Fevereiro, que altera a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0053" title="Link para Directiva da Comunidade Europeia">96/53/CE</a>, do Conselho, de 25 de Julho, e aprova um novo regulamento que fixa os pesos e as dimensões máximos autorizados para os veículos em circulação.
+O presente diploma transpõe para o direito interno a Directiva n.º 2002/7/CE, do Parlamento Europeu e do Conselho, de 18 de Fevereiro, que altera a Directiva n.º 96/53/CE, do Conselho, de 25 de Julho, e aprova um novo regulamento que fixa os pesos e as dimensões máximos autorizados para os veículos em circulação.
 
 Pelo presente diploma procede-se, ainda, à regulamentação do n.º 1 do artigo 57.º e do n.º 3 do artigo 114.º do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de Maio, com a última redacção que lhe foi conferida pelo Decreto-Lei n.º 44/2005, de 23 de Fevereiro.
 
@@ -208,9 +212,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
+
 ###### Artigo 1.º — Objecto
 
-1 - É aprovado o Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação, cujo texto constitui o anexo I ao presente diploma e dele faz parte integrante, transpondo-se para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0007" title="Link para Directiva da Comunidade Europeia">2002/7/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Fevereiro.
+1 - É aprovado o Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação, cujo texto constitui o anexo I ao presente diploma e dele faz parte integrante, transpondo-se para a ordem jurídica interna a Directiva n.º 2002/7/CE, do Parlamento Europeu e do Conselho, de 18 de Fevereiro.
 
 2 - O anexo ao Regulamento ora aprovado faz dele parte integrante.
 
@@ -252,7 +258,7 @@ b) A autoridade competente do Estado membro no qual foram matriculados ou postos
 
 1 - Os veículos referidos no artigo 1.º do Regulamento não pertencentes às categorias M(índice 1) e N(índice 1) devem possuir um dos seguintes elementos comprovativos de conformidade:
 
-a) Uma combinação da placa do construtor e da placa relativa às dimensões, elaboradas e fixadas nos termos da Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0114" title="Link para Directiva da Comunidade Europeia">76/114/CEE</a>, transposta pela Portaria n.º 517-A/96, de 27 de Setembro, com a última redacção que lhe foi conferida pela Portaria n.º 1080/97, de 29 de Outubro;
+a) Uma combinação da placa do construtor e da placa relativa às dimensões, elaboradas e fixadas nos termos da Directiva n.º 76/114/CEE, transposta pela Portaria n.º 517-A/96, de 27 de Setembro, com a última redacção que lhe foi conferida pela Portaria n.º 1080/97, de 29 de Outubro;
 
 b) Uma placa única elaborada e fixada nos termos da citada directiva, contendo as informações das duas placas referidas na alínea anterior;
 
@@ -808,7 +814,7 @@ Fig. 2 - Resposta transitória amortecida
 
 ## Anexo II — Placa de dimensões
 
-I - Na placa de dimensões, fixada, se possível, ao lado da placa referida na Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0114" title="Link para Directiva da Comunidade Europeia">76/114/CEE</a>, devem figurar as seguintes indicações:
+I - Na placa de dimensões, fixada, se possível, ao lado da placa referida na Directiva n.º 76/114/CEE, devem figurar as seguintes indicações:
 
 1) Nome do construtor (ver nota 1);
 

@@ -88,7 +88,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/147/2008/p/cons/20160309/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34503075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34503075
-  retrieved_at: '2026-10-22T11:46:31Z'
+  retrieved_at: '2026-12-18T10:19:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -99,7 +99,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:46:31Z'
+  generated_at: '2026-12-18T10:19:20Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-147-2008.versoes.json.
 reuse:
   status: permitted
@@ -251,6 +251,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32004L0035
+  label: null
+  source: null
+- type: transposes
   target: celex:32006L0021
   label: null
   source: null
@@ -279,7 +283,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:46:31Z'
+  checked_at: '2026-12-18T10:19:20Z'
   warnings: []
   errors: []
 ---
@@ -288,7 +292,7 @@ validation:
 
 Durante muitos anos a problemática da responsabilidade ambiental foi considerada na perspectiva do dano causado às pessoas e às coisas. O problema central consistia na reparação dos danos subsequentes às perturbações ambientais - ou seja, dos danos sofridos por determinada pessoa nos seus bens jurídicos da personalidade ou nos seus bens patrimoniais como consequência da contaminação do ambiente.
 
-Com o tempo, todavia, a progressiva consolidação do Estado de direito ambiental determinou a autonomização de um novo conceito de danos causados à natureza em si, ao património natural e aos fundamentos naturais da vida. A esta realidade foram atribuídas várias designações nem sempre coincidentes: dano ecológico puro; dano ecológico propriamente dito; danos causados ao ambiente; danos no ambiente. Assim, existe um dano ecológico quando um bem jurídico ecológico é perturbado, ou quando um determinado estado-dever de um componente do ambiente é alterado negativamente. É também sobre este tipo de danos que incide a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0035" title="Link para Directiva da Comunidade Europeia">2004/35/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril.
+Com o tempo, todavia, a progressiva consolidação do Estado de direito ambiental determinou a autonomização de um novo conceito de danos causados à natureza em si, ao património natural e aos fundamentos naturais da vida. A esta realidade foram atribuídas várias designações nem sempre coincidentes: dano ecológico puro; dano ecológico propriamente dito; danos causados ao ambiente; danos no ambiente. Assim, existe um dano ecológico quando um bem jurídico ecológico é perturbado, ou quando um determinado estado-dever de um componente do ambiente é alterado negativamente. É também sobre este tipo de danos que incide a Directiva n.º 2004/35/CE, do Parlamento Europeu e do Conselho, de 21 de Abril.
 
 Por outro lado, se num primeiro momento a construção do Estado de direito ambiental se alicerçou sobretudo no princípio da prevenção, actualmente, a par deste princípio, surge como fundamental o princípio da responsabilização, desde logo explicitado na alínea h) do artigo 3.º da Lei de Bases do Ambiente.
 
@@ -300,7 +304,7 @@ Todavia, esse complexo normativo tem conhecido uma difícil aplicação prática
 
 O presente regime jurídico visa, consequentemente, solucionar as dúvidas e dificuldades de que se tem rodeado a matéria da responsabilidade civil ambiental no ordenamento jurídico português, só assim se podendo aspirar a um verdadeiro desenvolvimento sustentável.
 
-Assim, estabelece-se, por um lado, um regime de responsabilidade civil subjectiva e objectiva nos termos do qual os operadores-poluidores ficam obrigados a indemnizar os indivíduos lesados pelos danos sofridos por via de um componente ambiental. Por outro, fixa-se um regime de responsabilidade administrativa destinado a reparar os danos causados ao ambiente perante toda a colectividade, transpondo desta forma para o ordenamento jurídico nacional a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0035" title="Link para Directiva da Comunidade Europeia">2004/35/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, que aprovou, com base no princípio do poluidor-pagador, o regime relativo à responsabilidade ambiental aplicável à prevenção e reparação dos danos ambientais, com a alteração que lhe foi introduzida pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, relativa à gestão de resíduos da indústria extractiva. A Administração assume, nesse contexto, a tarefa de garantir a tutela dos bens ambientais afectados, superando as dificuldades que podem advir da afectação de um universo alargado de lesados. Procura-se também superar as apontadas dificuldades dos regimes de responsabilidade ambiental consagrando um regime de responsabilidade solidária, tanto entre comparticipantes quanto entre as pessoas colectivas e os respectivos directores, gerentes ou administradores, e norteando a demonstração do nexo de causalidade para a preponderância de critérios de verosimilhança e de probabilidade de o facto danoso ser apto a produzir a lesão verificada. Por último, impõe-se ainda a um conjunto de operadores a obrigação de constituírem garantias financeiras que lhes permita assumir a responsabilidade ambiental inerente à actividade que desenvolvem. A implementação dessa obrigação pressupõe, contudo, que o mercado financeiro esteja em condições de fornecer as soluções adequadas aos operadores, pelo que, sem prejuízo de poderem (e deverem, numa lógica cautelar) constituir desde já esses mecanismos, a sua obrigatoriedade só é exigível a partir de 1 de Janeiro de 2010.
+Assim, estabelece-se, por um lado, um regime de responsabilidade civil subjectiva e objectiva nos termos do qual os operadores-poluidores ficam obrigados a indemnizar os indivíduos lesados pelos danos sofridos por via de um componente ambiental. Por outro, fixa-se um regime de responsabilidade administrativa destinado a reparar os danos causados ao ambiente perante toda a colectividade, transpondo desta forma para o ordenamento jurídico nacional a Directiva n.º 2004/35/CE, do Parlamento Europeu e do Conselho, de 21 de Outubro, que aprovou, com base no princípio do poluidor-pagador, o regime relativo à responsabilidade ambiental aplicável à prevenção e reparação dos danos ambientais, com a alteração que lhe foi introduzida pela Directiva n.º 2006/21/CE, do Parlamento Europeu e do Conselho, relativa à gestão de resíduos da indústria extractiva. A Administração assume, nesse contexto, a tarefa de garantir a tutela dos bens ambientais afectados, superando as dificuldades que podem advir da afectação de um universo alargado de lesados. Procura-se também superar as apontadas dificuldades dos regimes de responsabilidade ambiental consagrando um regime de responsabilidade solidária, tanto entre comparticipantes quanto entre as pessoas colectivas e os respectivos directores, gerentes ou administradores, e norteando a demonstração do nexo de causalidade para a preponderância de critérios de verosimilhança e de probabilidade de o facto danoso ser apto a produzir a lesão verificada. Por último, impõe-se ainda a um conjunto de operadores a obrigação de constituírem garantias financeiras que lhes permita assumir a responsabilidade ambiental inerente à actividade que desenvolvem. A implementação dessa obrigação pressupõe, contudo, que o mercado financeiro esteja em condições de fornecer as soluções adequadas aos operadores, pelo que, sem prejuízo de poderem (e deverem, numa lógica cautelar) constituir desde já esses mecanismos, a sua obrigatoriedade só é exigível a partir de 1 de Janeiro de 2010.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -314,7 +318,7 @@ No desenvolvimento do regime jurídico estabelecido pelos artigos 41.º e 48.º 
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime jurídico da responsabilidade por danos ambientais e transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0035" title="Link para Directiva da Comunidade Europeia">2004/35/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, que aprovou, com base no princípio do poluidor-pagador, o regime relativo à responsabilidade ambiental aplicável à prevenção e reparação dos danos ambientais, com a alteração que lhe foi introduzida pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, relativa à gestão de resíduos da indústria extractiva.
+O presente decreto-lei estabelece o regime jurídico da responsabilidade por danos ambientais e transpõe para a ordem jurídica nacional a Directiva n.º 2004/35/CE, do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, que aprovou, com base no princípio do poluidor-pagador, o regime relativo à responsabilidade ambiental aplicável à prevenção e reparação dos danos ambientais, com a alteração que lhe foi introduzida pela Directiva n.º 2006/21/CE, do Parlamento Europeu e do Conselho, relativa à gestão de resíduos da indústria extractiva.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

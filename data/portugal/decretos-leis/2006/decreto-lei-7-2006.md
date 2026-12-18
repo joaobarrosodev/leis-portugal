@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/7/2006/p/cons/20150730/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-69913699
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-69913699
-  retrieved_at: '2026-10-22T12:01:04Z'
+  retrieved_at: '2026-12-18T10:15:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 47317f2f8be9dc65415e288a13e53568ad48d321a0e1c09c90d926561e352de4
+  source_sha256: 7a1357089c7b4b65110857d68c82788f73d35a4b748318542965f0ac53d0fe41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:04Z'
+  generated_at: '2026-12-18T10:15:55Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-7-2006.versoes.json.
 reuse:
   status: permitted
@@ -120,20 +120,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:04Z'
+  checked_at: '2026-12-18T10:15:55Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 7/2006
 
-Decreto-Lei n.º 7/2006
-
-de 4 de Janeiro
-
 O regime jurídico da cabotagem nacional encontra-se fixado no Decreto-Lei n.º 194/98, de 10 de Julho, e no Decreto-Lei n.º 331/99, de 20 de Agosto.
 
-A experiência decorrente da liberalização da cabotagem, ocorrida em 1 de Janeiro de 1999, em resultado da aplicação do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R3577" title="Link para Regulamento da Comunidade Europeia">3577/92</a>, do Conselho, de 7 de Dezembro, relativo à aplicação do princípio da livre prestação de serviços aos transportes marítimos internos nos Estados membros (cabotagem marítima), justifica a reformulação do quadro legal vigente, adequando-o claramente aos princípios consagrados na ordem jurídica comunitária, sem prejuízo da manutenção de obrigações de serviço público, expressas num conjunto de regras claras, precisas e não discriminatórias, que os armadores devem cumprir, por forma a assegurar a prestação de serviços de transporte marítimo regular, estável e fiável, exigível pela natureza específica e ultraperiférica dos tráfegos insulares das Regiões Autónomas.
+A experiência decorrente da liberalização da cabotagem, ocorrida em 1 de Janeiro de 1999, em resultado da aplicação do Regulamento (CEE) n.º 3577/92, do Conselho, de 7 de Dezembro, relativo à aplicação do princípio da livre prestação de serviços aos transportes marítimos internos nos Estados membros (cabotagem marítima), justifica a reformulação do quadro legal vigente, adequando-o claramente aos princípios consagrados na ordem jurídica comunitária, sem prejuízo da manutenção de obrigações de serviço público, expressas num conjunto de regras claras, precisas e não discriminatórias, que os armadores devem cumprir, por forma a assegurar a prestação de serviços de transporte marítimo regular, estável e fiável, exigível pela natureza específica e ultraperiférica dos tráfegos insulares das Regiões Autónomas.
 
 Isto porque o transporte marítimo representa para estas Regiões um vector de vital importância para a sua subsistência, desenvolvimento, fixação e bem-estar das populações, pelo que o livre acesso à prestação destes serviços deve ser efectuado no respeito pelos princípios regulamentares aplicáveis, por forma a garantir que as ilhas dos referidos arquipélagos dos Açores e da Madeira, independentemente da sua dimensão e do tráfego que gerarem, sejam adequada e eficazmente servidas.
 

@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/349-c/2013/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-70912202
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-70912202
-  retrieved_at: '2026-10-22T12:04:06Z'
+  retrieved_at: '2026-12-18T10:34:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 00e95ede648b0a999cf4144e0dab1063c48ec65e783a5e3c16fef7a8ce58ad82
+  source_sha256: 1a3014cbbff8948d993de5a0044cc6719de3f0aef7cfbe09b38eda74063e35c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:04:06Z'
+  generated_at: '2026-12-18T10:34:00Z'
   notes: 3 versão(ões); histórico completo em portaria-349-c-2013.versoes.json.
 reuse:
   status: permitted
@@ -129,6 +129,10 @@ relationships:
   target: celex:32010L0031
   label: null
   source: http://data.europa.eu/eli/dir/2010/31/oj
+- type: transposes
+  target: celex:32010L0031
+  label: null
+  source: null
 article_structure:
   article_count: 2
   section_count: 1
@@ -138,24 +142,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:04:06Z'
+  checked_at: '2026-12-18T10:34:00Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 349-C/2013
 
-Portaria n.º 349-C/2013
-
 de 2 de dezembro
 
-O Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0031" title="Link para Directiva da Comunidade Europeia">2010/31/UE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.
+O Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º 2010/31/UE, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.
 
 Importa agora, no desenvolvimento daquele decreto-lei, determinar os elementos que demonstrem o cumprimento do Regulamento de Desempenho Energético dos Edifícios de Habitação e do Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços.
 
 Assim:
 
 Ao abrigo do disposto nos artigos 31.º e 50.º do Decreto-Lei n.º 118/2013, de 20 de agosto, manda o Governo, pelos Secretários de Estado da Energia e do Ordenamento do Território e da Conservação da Natureza, o seguinte:
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 ###### Artigo 1.º — Objeto
 

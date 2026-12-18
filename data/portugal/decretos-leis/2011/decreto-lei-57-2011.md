@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/57/2011/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157115313
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157115313
-  retrieved_at: '2026-10-22T12:39:28Z'
+  retrieved_at: '2026-12-18T10:22:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 138921857974469645b4b1edffc9206caba179d3c4494a2bba8e81923b06b0bb
+  source_sha256: 624c93f52fd23fd6df1dbaf652000d6c464d4e5412a444d28faa052db70446e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:28Z'
+  generated_at: '2026-12-18T10:22:12Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-57-2011.versoes.json.
 reuse:
   status: permitted
@@ -146,6 +146,14 @@ relationships:
   target: pt:dre:254667:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/41/2002/02/28/p/dre
+- type: transposes
+  target: celex:31999L0036
+  label: null
+  source: null
+- type: transposes
+  target: celex:32010L0035
+  label: null
+  source: null
 article_structure:
   article_count: 38
   section_count: 10
@@ -155,28 +163,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:28Z'
+  checked_at: '2026-12-18T10:22:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 57/2011
 
-Decreto-Lei n.º 57/2011
-
 de 27 de Abril
 
 No âmbito da política comum de transportes, devem ser adoptadas medidas para o progressivo estabelecimento de um mercado único de transportes e, em especial, para a livre circulação dos equipamentos sob pressão transportáveis, adoptando medidas adicionais para garantir um nível de qualidade e de segurança desses equipamentos, contribuindo assim para a segurança dos transportes.
 
-O presente decreto-lei procede à transposição da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0035" title="Link para Directiva da Comunidade Europeia">2010/35/UE</a>, do Parlamento Europeu e do Conselho, de 16 de Junho, a qual actualiza as disposições da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0036" title="Link para Directiva da Comunidade Europeia">1999/36/CE</a>, da Comissão, de 29 de Abril, a fim de evitar normas contraditórias, em especial no que respeita aos requisitos de conformidade, à avaliação da conformidade e aos procedimentos de avaliação da conformidade dos equipamentos sob pressão transportáveis.
+O presente decreto-lei procede à transposição da Directiva n.º 2010/35/UE, do Parlamento Europeu e do Conselho, de 16 de Junho, a qual actualiza as disposições da Directiva n.º 1999/36/CE, da Comissão, de 29 de Abril, a fim de evitar normas contraditórias, em especial no que respeita aos requisitos de conformidade, à avaliação da conformidade e aos procedimentos de avaliação da conformidade dos equipamentos sob pressão transportáveis.
 
 Ao estabelecer normas pormenorizadas no que respeita aos deveres dos vários operadores económicos e aos requisitos que os referidos equipamentos deverão satisfazer, reforça, assim, a segurança dos equipamentos sob pressão aprovados para o transporte terrestre de mercadorias perigosas e assegura a livre circulação destes equipamentos na União Europeia e no Espaço Económico Europeu, incluindo a sua colocação e disponibilização no mercado e a sua utilização.
 
 O presente decreto-lei aplica-se, nomeadamente, aos recipientes sob pressão, às cisternas, aos veículos-bateria, aos vagões-bateria, aos contentores de gás de elementos múltiplos e aos cartuchos de gás, excluindo os aerossóis, os recipientes criogénicos abertos, as garrafas de gás para aparelhos respiratórios e os extintores de incêndio.
 
-Atendendo aos valores em questão, designadamente à promoção da segurança dos transportes e à segurança de todos aqueles que contactam com estes equipamentos, importa, pois, proceder à transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0035" title="Link para Directiva da Comunidade Europeia">2010/35/UE</a>, do Parlamento Europeu e do Conselho, de 16 de Junho, relativa aos equipamentos sob pressão transportáveis, que revoga as Directivas n.os <a href="eurlex.asp?ano=1976&id=376L0767" title="Link para Directiva da Comunidade Europeia">76/767/CEE</a>, de 27 de Julho, <a href="eurlex.asp?ano=1984&id=384L0525" title="Link para Directiva da Comunidade Europeia">84/525/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0526" title="Link para Directiva da Comunidade Europeia">84/526/CEE</a> e <a href="eurlex.asp?ano=1984&id=384L0527" title="Link para Directiva da Comunidade Europeia">84/527/CEE</a>, de 17 de Setembro, e <a href="eurlex.asp?ano=1999&id=399L0036" title="Link para Directiva da Comunidade Europeia">1999/36/CE</a>, de 29 de Abril, todas do Conselho.
+Atendendo aos valores em questão, designadamente à promoção da segurança dos transportes e à segurança de todos aqueles que contactam com estes equipamentos, importa, pois, proceder à transposição para a ordem jurídica interna da Directiva n.º 2010/35/UE, do Parlamento Europeu e do Conselho, de 16 de Junho, relativa aos equipamentos sob pressão transportáveis, que revoga as Directivas n.os 76/767/CEE, de 27 de Julho, 84/525/CEE, 84/526/CEE e 84/527/CEE, de 17 de Setembro, e 1999/36/CE, de 29 de Abril, todas do Conselho.
 
-No presente decreto-lei introduzem-se ainda as necessárias referências ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e ao Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao mesmo regulamento.
+No presente decreto-lei introduzem-se ainda as necessárias referências ao Regulamento (CE) n.º 765/2008, do Parlamento e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e ao Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao mesmo regulamento.
 
 Pelo presente decreto-lei, revoga-se o Decreto-Lei n.º 41/2002, de 28 de Fevereiro.
 
@@ -190,21 +196,21 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece disposições aplicáveis aos equipamentos sob pressão transportáveis, destinadas a reforçar a segurança e assegurar a livre circulação destes equipamentos nos Estados membros da União Europeia e do Espaço Económico Europeu, transpondo a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0035" title="Link para Directiva da Comunidade Europeia">2010/35/UE</a>, do Parlamento Europeu e do Conselho, de 16 de Junho.
+1 - O presente decreto-lei estabelece disposições aplicáveis aos equipamentos sob pressão transportáveis, destinadas a reforçar a segurança e assegurar a livre circulação destes equipamentos nos Estados membros da União Europeia e do Espaço Económico Europeu, transpondo a Directiva n.º 2010/35/UE, do Parlamento Europeu e do Conselho, de 16 de Junho.
 
 2 - O presente decreto-lei aplica-se:
 
 a) Aos equipamentos sob pressão transportáveis novos definidos no artigo 2.º que não ostentem a marcação de conformidade prevista no Decreto-Lei n.º 41/2002, de 28 de Fevereiro, para efeitos da sua disponibilização no mercado;
 
-b) Aos equipamentos sob pressão transportáveis definidos no artigo 2.º que ostentem a marcação de conformidade prevista no presente decreto-lei ou nas Directivas n.os <a href="eurlex.asp?ano=1984&id=384L0525" title="Link para Directiva da Comunidade Europeia">84/525/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0526" title="Link para Directiva da Comunidade Europeia">84/526/CEE</a> e <a href="eurlex.asp?ano=1984&id=384L0527" title="Link para Directiva da Comunidade Europeia">84/527/CEE</a>, de 17 de Setembro, ou <a href="eurlex.asp?ano=1999&id=399L0036" title="Link para Directiva da Comunidade Europeia">1999/36/CE</a>, de 29 de Abril, todas do Conselho, para efeitos das suas inspecções periódicas, inspecções intercalares, verificações excepcionais e utilização;
+b) Aos equipamentos sob pressão transportáveis definidos no artigo 2.º que ostentem a marcação de conformidade prevista no presente decreto-lei ou nas Directivas n.os 84/525/CEE, 84/526/CEE e 84/527/CEE, de 17 de Setembro, ou 1999/36/CE, de 29 de Abril, todas do Conselho, para efeitos das suas inspecções periódicas, inspecções intercalares, verificações excepcionais e utilização;
 
-c) Aos equipamentos sob pressão transportáveis definidos no artigo 2.º que não ostentem a marcação de conformidade prevista na Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0036" title="Link para Directiva da Comunidade Europeia">1999/36/CE</a>, do Conselho, de 29 de Abril, para efeitos da reavaliação da sua conformidade.
+c) Aos equipamentos sob pressão transportáveis definidos no artigo 2.º que não ostentem a marcação de conformidade prevista na Directiva n.º 1999/36/CE, do Conselho, de 29 de Abril, para efeitos da reavaliação da sua conformidade.
 
 3 - O presente decreto-lei não se aplica:
 
 a) Aos equipamentos sob pressão transportáveis colocados no mercado antes da data de início de aplicação do Decreto-Lei n.º 41/2002, de 28 de Fevereiro, e que não tenham sido objecto de reavaliação da conformidade;
 
-b) Aos equipamentos sob pressão transportáveis utilizados exclusivamente para o transporte de mercadorias perigosas entre Estados membros e países terceiros nos termos do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0068" title="Link para Directiva da Comunidade Europeia">2008/68/CE</a>, do Parlamento Europeu e do Conselho, de 24 de Setembro.
+b) Aos equipamentos sob pressão transportáveis utilizados exclusivamente para o transporte de mercadorias perigosas entre Estados membros e países terceiros nos termos do artigo 4.º da Directiva n.º 2008/68/CE, do Parlamento Europeu e do Conselho, de 24 de Setembro.
 
 ###### Artigo 2.º — Equipamentos sob pressão transportáveis
 
@@ -416,7 +422,7 @@ b) Os operadores económicos a quem tenham fornecido equipamentos sob pressão t
 
 3 - Para os efeitos do presente decreto-lei, a marcação «pi» é a única marcação que atesta a conformidade dos equipamentos sob pressão transportáveis com as disposições aplicáveis dos anexos i e ii do Decreto-Lei n.º 41-A/2010, de 29 de Abril, e do presente decreto-lei.
 
-4 - Tratando-se de garrafas de gás que cumpram o disposto nas Directivas n.os <a href="eurlex.asp?ano=1984&id=384L0525" title="Link para Directiva da Comunidade Europeia">84/525/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0526" title="Link para Directiva da Comunidade Europeia">84/526/CEE</a> ou <a href="eurlex.asp?ano=1984&id=384L0527" title="Link para Directiva da Comunidade Europeia">84/527/CEE</a>, todas de 17 de Setembro, do Conselho, a marcação «pi» deve ser aposta pelo organismo notificado ou sob a responsabilidade deste.
+4 - Tratando-se de garrafas de gás que cumpram o disposto nas Directivas n.os 84/525/CEE, 84/526/CEE ou 84/527/CEE, todas de 17 de Setembro, do Conselho, a marcação «pi» deve ser aposta pelo organismo notificado ou sob a responsabilidade deste.
 
 5 - A marcação «pi» apenas pode ser aposta nos equipamentos sob pressão transportáveis que:
 
@@ -442,7 +448,7 @@ b) Cumpram os requisitos de reavaliação da conformidade previstos no artigo 14
 
 1 - Os organismos responsáveis por efectuar os procedimentos de avaliação da conformidade são notificados à Comissão Europeia pelo IMTT, I. P.
 
-2 - Para efeitos de notificação, os organismos referidos no número anterior são previamente acreditados pelo Instituto Português de Acreditação, I. P. (IPAC), consoante as actividades de avaliação pretendidas, nos termos do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento e do Conselho, de 9 de Julho de 2008.
+2 - Para efeitos de notificação, os organismos referidos no número anterior são previamente acreditados pelo Instituto Português de Acreditação, I. P. (IPAC), consoante as actividades de avaliação pretendidas, nos termos do disposto no Regulamento (CE) n.º 765/2008, do Parlamento e do Conselho, de 9 de Julho de 2008.
 
 3 - Presume-se que os organismos de avaliação da conformidade acreditados cumprem os requisitos estabelecidos nos anexos do Decreto-Lei n.º 41-A/2010, de 29 de Abril.
 
@@ -450,7 +456,7 @@ b) Cumpram os requisitos de reavaliação da conformidade previstos no artigo 14
 
 5 - Quando um organismo de avaliação da conformidade deixa de cumprir os requisitos estabelecidos nos anexos i e ii do Decreto-Lei n.º 41-A/2010, de 29 de Abril, ou não cumpre, de forma grave, os seus deveres, a notificação é retirada, suspensa ou restringida.
 
-6 - Para efeitos de retirada, suspensão ou restrição da notificação de um organismo de avaliação da conformidade acreditado, o IMTT, I. P., deve atender às informações prestadas pelo IPAC ao abrigo do n.º 4 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento e do Conselho, de 9 de Julho de 2008.
+6 - Para efeitos de retirada, suspensão ou restrição da notificação de um organismo de avaliação da conformidade acreditado, o IMTT, I. P., deve atender às informações prestadas pelo IPAC ao abrigo do n.º 4 do artigo 5.º do Regulamento (CE) n.º 765/2008, do Parlamento e do Conselho, de 9 de Julho de 2008.
 
 ###### Artigo 17.º — Requisitos relativos à autoridade notificadora
 
@@ -478,7 +484,7 @@ b) Da descrição dos procedimentos relativos à alínea anterior;
 
 c) Da indicação dos equipamentos sob pressão transportáveis para os quais o organismo requerente se considera competente;
 
-d) De um certificado de acreditação, emitido pelo IPAC, nos termos do n.º 1 do artigo 2.º do Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento e do Conselho, de 9 de Julho de 2008, conjugado com o n.º 1 do artigo 5.º deste Regulamento, atestando que o organismo requerente satisfaz os requisitos estabelecidos no artigo 18.º do presente decreto-lei.
+d) De um certificado de acreditação, emitido pelo IPAC, nos termos do n.º 1 do artigo 2.º do Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional do Regulamento (CE) n.º 765/2008, do Parlamento e do Conselho, de 9 de Julho de 2008, conjugado com o n.º 1 do artigo 5.º deste Regulamento, atestando que o organismo requerente satisfaz os requisitos estabelecidos no artigo 18.º do presente decreto-lei.
 
 ###### Artigo 20.º — Procedimento de notificação
 
@@ -520,7 +526,7 @@ O IMTT, I. P., deve assegurar que os organismos por ele notificados participem n
 
 ###### Artigo 25.º — Procedimento aplicável aos equipamentos que representem um risco para as pessoas e bens
 
-1 - Caso tomem medidas ao abrigo do artigo 20.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento e do Conselho, de 9 de Julho de 2008, ou tenham motivos para crer que equipamentos sob pressão transportáveis abrangidos pelo presente decreto-lei representam um risco para a saúde, a segurança ou o interesse público, as autoridades de fiscalização devem proceder a uma avaliação dos equipamentos em causa que abranja todos os requisitos previstos no presente decreto-lei.
+1 - Caso tomem medidas ao abrigo do artigo 20.º do Regulamento (CE) n.º 765/2008, do Parlamento e do Conselho, de 9 de Julho de 2008, ou tenham motivos para crer que equipamentos sob pressão transportáveis abrangidos pelo presente decreto-lei representam um risco para a saúde, a segurança ou o interesse público, as autoridades de fiscalização devem proceder a uma avaliação dos equipamentos em causa que abranja todos os requisitos previstos no presente decreto-lei.
 
 2 - Os operadores económicos devem cooperar com as autoridades de fiscalização, nomeadamente facultando o acesso às suas instalações e fornecendo amostras.
 
@@ -532,7 +538,7 @@ O IMTT, I. P., deve assegurar que os organismos por ele notificados participem n
 
 ###### Artigo 26.º — Medidas correctivas
 
-1 - Às medidas correctivas referidas no n.º 3 do artigo anterior é aplicável o artigo 21.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento e do Conselho, de 9 de Julho de 2008.
+1 - Às medidas correctivas referidas no n.º 3 do artigo anterior é aplicável o artigo 21.º do Regulamento (CE) n.º 765/2008, do Parlamento e do Conselho, de 9 de Julho de 2008.
 
 2 - Se considerar que a não conformidade não se limita ao território nacional, o IMTT, I. P., deve informar a Comissão Europeia e os outros Estados membros dos resultados da avaliação e as medidas que tenha exigido ao operador económico.
 
@@ -642,7 +648,7 @@ O produto das coimas aplicadas pela prática das contraordenações económicas 
 
 ###### Artigo 36.º — Reconhecimento de equivalências
 
-1 - Os certificados de aprovação CEE de modelo para equipamentos sob pressão transportáveis emitidos nos termos das Directivas n.os <a href="eurlex.asp?ano=1984&id=384L0525" title="Link para Directiva da Comunidade Europeia">84/525/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0526" title="Link para Directiva da Comunidade Europeia">84/526/CEE</a> e <a href="eurlex.asp?ano=1984&id=384L0527" title="Link para Directiva da Comunidade Europeia">84/527/CEE</a>, todas de 17 de Setembro, e os certificados de exame CE do projecto emitidos nos termos da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0036" title="Link para Directiva da Comunidade Europeia">1999/36/CE</a>, de 29 de Abril, e do Decreto-Lei n.º 41/2002, de 28 de Fevereiro, devem ser reconhecidos como equivalentes aos certificados de aprovação do tipo referidos nos anexos i e ii do Decreto-Lei n.º 41-A/2010, de 29 de Abril, e ficam sujeitos às disposições sobre reconhecimento temporário de homologação estabelecidas nos referidos anexos i e ii.
+1 - Os certificados de aprovação CEE de modelo para equipamentos sob pressão transportáveis emitidos nos termos das Directivas n.os 84/525/CEE, 84/526/CEE e 84/527/CEE, todas de 17 de Setembro, e os certificados de exame CE do projecto emitidos nos termos da Directiva n.º 1999/36/CE, de 29 de Abril, e do Decreto-Lei n.º 41/2002, de 28 de Fevereiro, devem ser reconhecidos como equivalentes aos certificados de aprovação do tipo referidos nos anexos i e ii do Decreto-Lei n.º 41-A/2010, de 29 de Abril, e ficam sujeitos às disposições sobre reconhecimento temporário de homologação estabelecidas nos referidos anexos i e ii.
 
 2 - As válvulas e acessórios referidos no n.º 3 do artigo 4.º do Decreto-Lei n.º 41/2002, de 28 de Fevereiro, e que ostentem a marcação prevista no Decreto-Lei n.º 211/99, de 14 de Junho, podem continuar a ser utilizadas.
 
@@ -696,7 +702,7 @@ Lista de mercadorias perigosas não incluídas na classe 2
 
 9 - A marcação da data da inspecção periódica ou, se for o caso, da inspecção intercalar deve ser acompanhada do número de identificação do organismo notificado responsável pela inspecção.
 
-10 - Tratando-se de garrafas de gás anteriormente em conformidade com as disposições das Directivas n.os <a href="eurlex.asp?ano=1984&id=384L0525" title="Link para Directiva da Comunidade Europeia">84/525/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0526" title="Link para Directiva da Comunidade Europeia">84/526/CEE</a> ou <a href="eurlex.asp?ano=1984&id=384L0527" title="Link para Directiva da Comunidade Europeia">84/527/CEE</a> e que não ostentem a marcação «pi» aquando da primeira inspecção periódica efectuada nos termos do presente decreto-lei, a marcação «pi» deve preceder o número de identificação do organismo notificado responsável.
+10 - Tratando-se de garrafas de gás anteriormente em conformidade com as disposições das Directivas n.os 84/525/CEE, 84/526/CEE ou 84/527/CEE e que não ostentem a marcação «pi» aquando da primeira inspecção periódica efectuada nos termos do presente decreto-lei, a marcação «pi» deve preceder o número de identificação do organismo notificado responsável.
 
 ## Anexo III — (a que se refere o artigo 14.º)
 

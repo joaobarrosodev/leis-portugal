@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/101/2011/p/cons/20201126/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-149738212
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-149738212
-  retrieved_at: '2026-10-22T12:35:49Z'
+  retrieved_at: '2026-12-18T10:22:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d864cdac1c4afa4c70b594707d15408ce9f8b67c1e742a666ad956aa60ddf724
+  source_sha256: d133da87d861e1486238d7f8b5cd89e3749ab5d6ef302592f8e3de392e27d58a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:35:49Z'
+  generated_at: '2026-12-18T10:22:05Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-101-2011.versoes.json.
 reuse:
   status: permitted
@@ -142,14 +142,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:35:49Z'
+  checked_at: '2026-12-18T10:22:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 101/2011
-
-Decreto-Lei n.º 101/2011
 
 de 30 de Setembro
 
@@ -157,7 +155,7 @@ O Programa do XIX Governo Constitucional para a política energética prevê a p
 
 Simultaneamente, o aprofundamento da liberalização dos mercados da electricidade e do gás natural justifica a adopção de medidas que garantam o acesso a estes serviços essenciais por todos os consumidores, designadamente os economicamente vulneráveis, independentemente do seu prestador.
 
-Também a situação de volatilidade dos custos energéticos que se tem verificado a nível internacional justifica o estabelecimento de medidas concretas de protecção dos consumidores economicamente vulneráveis, em linha com as orientações europeias presentes nos Decretos-Leis n.os 78/2011 e 77/2011, ambos de 20 de Junho, que transpõem para a legislação nacional, respectivamente, as Directivas n.os <a href="eurlex.asp?ano=2009&id=309L0072" title="Link para Directiva da Comunidade Europeia">2009/72/CE</a> e <a href="eurlex.asp?ano=2009&id=309L0073" title="Link para Directiva da Comunidade Europeia">2009/73/CE</a>, do Parlamento Europeu e do Conselho, ambas de 13 de Julho, relativas ao mercado interno da electricidade e do gás natural.
+Também a situação de volatilidade dos custos energéticos que se tem verificado a nível internacional justifica o estabelecimento de medidas concretas de protecção dos consumidores economicamente vulneráveis, em linha com as orientações europeias presentes nos Decretos-Leis n.os 78/2011 e 77/2011, ambos de 20 de Junho, que transpõem para a legislação nacional, respectivamente, as Directivas n.os 2009/72/CE e 2009/73/CE, do Parlamento Europeu e do Conselho, ambas de 13 de Julho, relativas ao mercado interno da electricidade e do gás natural.
 
 Em cumprimento do seu Programa e do Programa de Assistência Financeira assinado pelo Estado Português com a União Europeia, o Fundo Monetário Internacional e o Banco Central Europeu, o Governo adoptou em 28 de Julho a Resolução do Conselho de Ministros n.º 34/2011, que aprovou o calendário para a extinção gradual das tarifas reguladas de venda a clientes finais de electricidade e de gás natural, estabelecendo o prazo de 120 dias para a publicação da legislação necessária à criação de uma tarifa social de venda de gás natural aos clientes finais economicamente vulneráveis, em termos similares à tarifa social já existente para a electricidade.
 

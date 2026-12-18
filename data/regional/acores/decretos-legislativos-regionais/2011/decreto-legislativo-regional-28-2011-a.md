@@ -31,11 +31,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-09-30'
+  consolidation_date: '2026-03-04'
 version_history:
   file: decreto-legislativo-regional-28-2011-a.versoes.json
-  count: 3
-  source_lastmod: '2026-09-30'
+  count: 4
+  source_lastmod: '2026-12-04'
   versions:
   - date: '2011-11-11'
     amending: null
@@ -63,46 +63,17 @@ version_history:
     amending: pt:dre:901147128:por
     amending_title: Decreto Legislativo Regional n.º 14/2024/A
     changes:
-    - Adita Secção I
-    - Adita Artigo 2.º
-    - Adita Artigo 3.º
-    - Adita Artigo 5.º
-    - Adita Secção II
-    - Adita Artigo 6.º
-    - Adita Artigo 13.º
-    - Adita Artigo 14.º
-    - Adita Artigo 16.º
-    - Adita Artigo 19.º
-    - Adita Artigo 23.º
-    - Adita Artigo 24.º
-    - Adita Artigo 25.º
-    - Adita Artigo 31.º
-    - Adita Artigo 32.º
-    - Adita Artigo 33.º
-    - Adita Artigo 34.º
-    - Adita Artigo 35.º
-    - Adita Artigo 36.º
-    - Adita Artigo 37.º
-    - Adita Artigo 38.º
-    - Adita Artigo 39.º
-    - Adita Artigo 40.º
-    - Adita Artigo 45.º
-    - Adita Artigo 46.º
-    - Adita Artigo 47.º
-    - Adita Artigo 48.º
-    - Adita Artigo 49.º
-    - Adita Artigo 50.º
-    - Adita Artigo 51.º
-    - Adita Secção III
-    - Adita Artigo 53.º
-    - Adita Artigo 54.º
-    - Adita Artigo 55.º
-    - Adita Artigo 56.º
-    - Adita Artigo 57.º
-    - Adita Artigo 58.º
-    - Adita Artigo 59.º
-    - Adita Artigo 60.º
-    - Adita Artigo 61.º
+    - Elimina Artigo 7.º
+    - Elimina Artigo 10.º
+    - Elimina Artigo 18.º-A
+    - Elimina Artigo 20.º-A
+    - Elimina Artigo 20.º-B
+    - Elimina Artigo 20.º-C
+  - date: '2026-03-04'
+    amending: pt:dre:1065236029:por
+    amending_title: Decreto Legislativo Regional n.º 6/2026/A
+    changes:
+    - Altera Artigo 18.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/declegreg/28/2011/11/11/a/dre/pt/html
@@ -117,19 +88,19 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/28/2011/11/11/a/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2011-75013135
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2011-75013135
-  retrieved_at: '2026-11-23T15:42:35Z'
+  retrieved_at: '2026-12-18T10:02:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-09-30T00:00:00Z'
+  source_modified_at: '2026-12-04T00:00:00Z'
 integrity:
-  source_sha256: c74e522a201f9ffa55c9a68eba68dae30c3d32dafa602422f2d4ffa11f9db2a0
+  source_sha256: 5c67784b199445a8bc5ef093de124f507f39bc31f72b30bfe05c5d6965a407fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:42:35Z'
-  notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-28-2011-a.versoes.json.
+  generated_at: '2026-12-18T10:02:25Z'
+  notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-28-2011-a.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -173,6 +144,11 @@ relationships:
     Artigo 35.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128
   date: '2024-12-24'
+- type: amended_by
+  target: pt:dre:1065236029:por
+  label: Altera Artigo 18.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2026-1065236029
+  date: '2026-03-03'
 - type: cites
   target: celex:31992L0043
   label: null
@@ -199,14 +175,14 @@ relationships:
   source: null
 article_structure:
   article_count: 116
-  section_count: 37
+  section_count: 56
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:42:35Z'
+  checked_at: '2026-12-18T10:02:25Z'
   warnings: []
   errors: []
 ---
@@ -233,7 +209,7 @@ Assim, a Assembleia Legislativa da Região Autónoma dos Açores, nos termos das
 
 #### Secção I — Rede de áreas marinhas protegidas dos Açores
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 1.º — Objeto
 
@@ -243,29 +219,29 @@ Assim, a Assembleia Legislativa da Região Autónoma dos Açores, nos termos das
 
 3 - Pelo presente diploma é definido o regime jurídico aplicável à RAMPA.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 2.º — Definições
 
 1 - Salvo disposição conflituante em contrário, para efeitos do presente diploma, são adotadas as definições que constam da legislação vigente, nomeadamente a seguinte:
 
-a) <a href="https://diariodarepublica.pt/dr/detalhe/lei/34-2006-539401"><u>Lei n.º 34/2006</u></a>, de 28 de julho, que determina a extensão das zonas marítimas sob soberania ou jurisdição nacional e os poderes que o Estado português nelas exerce, bem como os poderes exercidos no alto mar;
+a) [Lei n.º 34/2006](https://diariodarepublica.pt/dr/detalhe/lei/34-2006-539401), de 28 de julho, que determina a extensão das zonas marítimas sob soberania ou jurisdição nacional e os poderes que o Estado português nelas exerce, bem como os poderes exercidos no alto mar;
 
-b) <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398"><u>Decreto Legislativo Regional n.º 9/2007/A</u></a>, de 19 de abril, que define o quadro legal da pesca dirigida a espécies marinhas, animais ou vegetais, com fins lúdicos nas águas da subárea dos Açores na zona económica exclusiva (ZEE) portuguesa;
+b) [Decreto Legislativo Regional n.º 9/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398), de 19 de abril, que define o quadro legal da pesca dirigida a espécies marinhas, animais ou vegetais, com fins lúdicos nas águas da subárea dos Açores na zona económica exclusiva (ZEE) portuguesa;
 
-c) <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040"><u>Decreto Legislativo Regional n.º 29/2010/A</u></a>, de 9 de novembro, na sua redação atual, que regulamenta o exercício da pesca e da atividade marítima na pesca e define medidas adequadas às especificidades do território marítimo dos Açores - Quadro legal da pesca açoriana, e respetiva legislação regulamentar;
+c) [Decreto Legislativo Regional n.º 29/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040), de 9 de novembro, na sua redação atual, que regulamenta o exercício da pesca e da atividade marítima na pesca e define medidas adequadas às especificidades do território marítimo dos Açores - Quadro legal da pesca açoriana, e respetiva legislação regulamentar;
 
-d) <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893"><u>Decreto Legislativo Regional n.º 15/2012/A</u></a>, de 2 de abril, que estabelece o regime jurídico da conservação da natureza e da biodiversidade;
+d) [Decreto Legislativo Regional n.º 15/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893), de 2 de abril, que estabelece o regime jurídico da conservação da natureza e da biodiversidade;
 
-e) <a href="https://data.europa.eu/eli/dir/1992/43/oj?locale=pt"><u>Diretiva n.º 92/43/CEE</u></a>, do Conselho, de 21 de maio, na sua redação atual, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
+e) [Diretiva n.º 92/43/CEE](https://data.europa.eu/eli/dir/1992/43/oj?locale=pt), do Conselho, de 21 de maio, na sua redação atual, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
 
-f) <a href="https://data.europa.eu/eli/dir/2009/147/oj?locale=pt"><u>Diretiva n.º 2009/147/CE</u></a>, do Parlamento Europeu e do Conselho, de 30 de novembro, na sua redação atual, relativa à conservação das aves selvagens;
+f) [Diretiva n.º 2009/147/CE](https://data.europa.eu/eli/dir/2009/147/oj?locale=pt), do Parlamento Europeu e do Conselho, de 30 de novembro, na sua redação atual, relativa à conservação das aves selvagens;
 
-g) Convenção sobre a Diversidade Biológica, aberta à assinatura em 5 de junho de 1992 e aprovada para ratificação pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto/21-1993-268421"><u>Decreto n.º 21/93</u></a>, de 21 de junho;
+g) Convenção sobre a Diversidade Biológica, aberta à assinatura em 5 de junho de 1992 e aprovada para ratificação pelo [Decreto n.º 21/93](https://diariodarepublica.pt/dr/detalhe/decreto/21-1993-268421), de 21 de junho;
 
-h) Convenção para a Proteção do Meio Marinho do Atlântico Nordeste, Convenção OSPAR, adotada em Paris em 22 de setembro de 1992 e aprovada para ratificação pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto/59-1997-674576"><u>Decreto n.º 59/97</u></a>, de 31 de outubro, e medidas adotadas ao abrigo da mesma;
+h) Convenção para a Proteção do Meio Marinho do Atlântico Nordeste, Convenção OSPAR, adotada em Paris em 22 de setembro de 1992 e aprovada para ratificação pelo [Decreto n.º 59/97](https://diariodarepublica.pt/dr/detalhe/decreto/59-1997-674576), de 31 de outubro, e medidas adotadas ao abrigo da mesma;
 
-i) Convenção sobre Zonas Húmidas de Importância Internacional Especialmente como Habitat de Aves Aquáticas, Convenção de Ramsar, assinada em Ramsar a 2 de fevereiro de 1971 e aprovada para ratificação pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto/101-1980-462207"><u>Decreto n.º 101/80</u></a>, de 9 de outubro.
+i) Convenção sobre Zonas Húmidas de Importância Internacional Especialmente como Habitat de Aves Aquáticas, Convenção de Ramsar, assinada em Ramsar a 2 de fevereiro de 1971 e aprovada para ratificação pelo [Decreto n.º 101/80](https://diariodarepublica.pt/dr/detalhe/decreto/101-1980-462207), de 9 de outubro.
 
 2 - Para efeitos do presente diploma e sem prejuízo das definições comummente aceites pela comunidade científica, entende-se, ainda, por:
 
@@ -281,7 +257,7 @@ e) «Habitats seminaturais», zonas que se distinguem por características espec
 
 f) «Zona de interface terra-mar», abrange a faixa costeira correspondente ao domínio público marítimo, aos ilhéus e aos ecossistemas aquáticos influenciados pelo mar.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 3.º — Estruturação da RAMPA
 
@@ -301,7 +277,7 @@ b) As áreas marinhas protegidas oceânicas integradas no Parque Marinho dos Aç
 
 6 - A gestão das áreas marinhas protegidas integradas na RAMPA é efetuada em conformidade com as competências da União Europeia e o mandato dos organismos internacionais relevantes estabelecidos em tratados ou acordos internacionais que vinculem o Estado português.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 4.º — Âmbito da RAMPA
 
@@ -325,11 +301,11 @@ ii) Zona económica exclusiva, correspondente à subárea dos Açores;
 
 iii) Plataforma continental.
 
-3 - A RAMPA compreende as áreas marinhas protegidas já classificadas ao abrigo do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893"><u>Decreto Legislativo Regional n.º 15/2012/A</u></a>, de 2 de abril, que aprova o regime jurídico da conservação da natureza e da biodiversidade, bem como as que venham a ser classificadas nos termos do presente diploma.
+3 - A RAMPA compreende as áreas marinhas protegidas já classificadas ao abrigo do [Decreto Legislativo Regional n.º 15/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893), de 2 de abril, que aprova o regime jurídico da conservação da natureza e da biodiversidade, bem como as que venham a ser classificadas nos termos do presente diploma.
 
 4 - A RAMPA integra no seu âmbito as áreas relevantes da rede fundamental de conservação da natureza.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 5.º — Regime de usos e atividades da RAMPA
 
@@ -341,11 +317,11 @@ a) Os usos e atividades nas áreas marinhas protegidas que integram a RAMPA, nos
 
 b) Os usos e atividades proibidos ou condicionados definidos no regime aplicável aos PNI, no que se refere às áreas marinhas protegidas costeiras.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção II — Pressupostos, princípios, objetivos de gestão e objetivos de conservação da RAMPA
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 6.º — Pressupostos da RAMPA
 
@@ -363,7 +339,7 @@ d) Fomentar a literacia das novas gerações e da sociedade em geral para a impo
 
 3 - A RAMPA atende, nos seus pressupostos, à orientação estratégica e recomendações nacionais para a implementação de uma Rede Nacional de Áreas Marinhas Protegidas.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 7.º — Princípios
 
@@ -393,7 +369,7 @@ k) Princípio da decisão baseada na ciência, nos termos do qual o sistema de s
 
 l) Princípio do utilizador-pagador, nos termos do qual a gestão das áreas marinhas protegidas pode dar lugar à cobrança de taxas pela utilização dos serviços dos ecossistemas ou pelo usufruto do capital natural destes territórios, devendo aquelas ser ajustadas às condições específicas de cada área marinha protegida e definidas num sistema de cogestão dessas áreas, podendo incluir portagens de acesso, taxas turísticas, entre outras, visando que os montantes cobrados possam, depois, ser objeto de redistribuição entre os atores locais, para execução ou remuneração das ações diretas de gestão com incidência positiva sobre o capital natural valorizado e, também, para financiar um sistema de compensações a ser utilizado na manutenção ou recuperação, incluindo o restauro, da biodiversidade e ecossistemas associados.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 8.º — Objetivos de gestão da RAMPA
 
@@ -439,7 +415,7 @@ e) Fomentar o aumento do conhecimento científico e a produção de informação
 
 f) Garantir o reforço e a promoção da articulação institucional das entidades locais, regionais, nacionais, europeias e internacionais com competência em matéria de conservação da natureza e da biodiversidade marinhas, incluindo em matéria de vigilância, fiscalização e controlo.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 9.º — Objetivos de conservação da RAMPA
 
@@ -479,15 +455,15 @@ p) Assegurar a proteção ou recuperação dos habitats essenciais de espécies 
 
 2 - Os objetivos específicos de conservação que presidem à classificação ou reclassificação de uma área marinha protegida, salvo disposição em contrário, constam da respetiva ficha, conforme disposto no artigo 26.º
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo II — Constituição da RAMPA
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção I — Disposições gerais
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 10.º — Fundamentos
 
@@ -509,7 +485,7 @@ g) A importância para a proteção e gestão dos ecossistemas marinhos costeiro
 
 h) O contributo para a prossecução dos objetivos de conservação da RAMPA previstos no artigo anterior.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 11.º — Inclusão de áreas marinhas protegidas
 
@@ -529,11 +505,11 @@ c) As áreas marinhas protegidas classificadas em zonas da plataforma continenta
 
 3 - Integram e são identificadas, também, na RAMPA, as áreas da rede fundamental de conservação da natureza nos termos da secção iii do capítulo ii.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção II — Categorias e níveis de proteção de áreas marinhas protegidas
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 12.º — Categorias de áreas marinhas protegidas
 
@@ -555,7 +531,7 @@ c) Área marinha protegida para a gestão de recursos.
 
 6 - A RAMPA não prejudica a existência concomitante de parques nacionais que integrem a Rede Nacional de Áreas Marinhas Protegidas, a classificar nos termos do disposto no n.º 3 do artigo 54.º do Decreto-Lei n.º 142/2008, de 24 de julho, na sua redação atual, que aprova o regime jurídico da conservação da natureza e da biodiversidade.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 13.º — Reserva natural marinha
 
@@ -585,7 +561,7 @@ d) Compatibilizar a realização de atividades científicas, educacionais, cultu
 
 6 - Os usos e atividades proibidos ou condicionados nas áreas marinhas protegidas classificadas como reserva natural marinha devem ser adequados ao respetivo nível de proteção.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 14.º — Área marinha protegida para a gestão de habitats ou espécies
 
@@ -609,7 +585,7 @@ c) Compatibilizar a realização de atividades científicas, educacionais, cultu
 
 7 - Os usos e atividades proibidos ou condicionados nas áreas marinhas protegidas classificadas como área marinha protegida para a gestão de habitats ou espécies devem ser adequados aos respetivos níveis de proteção.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 15.º — Áreas marinhas protegidas para a gestão de recursos
 
@@ -635,7 +611,7 @@ d) Compatibilizar a realização de atividades científicas, educacionais, cultu
 
 7 - Os usos e atividades proibidos ou condicionados nas áreas marinhas protegidas classificadas como área marinha protegida para a gestão de recursos devem ser adequados aos respetivos níveis de proteção.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 16.º — Níveis de proteção das áreas marinhas protegidas
 
@@ -655,7 +631,7 @@ c) Nível de proteção ligeira;
 
 d) Nível de proteção mínima.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 17.º — Nível de proteção total
 
@@ -663,29 +639,35 @@ d) Nível de proteção mínima.
 
 2 - Nas áreas ou zonas com nível de proteção total podem ser autorizadas, pela Autoridade de Gestão da RAMPA, mediante fixação de condições, a investigação científica e a bioprospeção, bem como certas atividades não extrativas, educacionais, culturais, recreativas e turísticas, ou outras, que, no seu todo, sejam de mínimo impacto e sujeitas a rigorosas condições de preservação e sustentabilidade dos valores naturais em presença.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 18.º — Nível de proteção alta
 
-Nas áreas ou zonas com nível de proteção alta podem ser autorizadas, pela Autoridade de Gestão da RAMPA, mediante fixação de condições, certas atividades de pesca muito específicas e de mínimo impacto, bem como a investigação científica e a bioprospeção, e atividades educacionais, culturais, recreativas e turísticas, ou outras, igualmente de mínimo impacto, sujeitas a rigorosas condições de preservação e sustentabilidade dos valores naturais em presença.
+1 - Nas áreas ou zonas com nível de proteção alta, são proibidas quaisquer atividades extrativas, destrutivas, ou incompatíveis com o respetivo nível de proteção, sem prejuízo do disposto no número seguinte.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+2 - Nas áreas ou zonas com nível de proteção alta, podem ser autorizadas, pela Autoridade de Gestão da RAMPA, mediante fixação de condições, certas atividades de pesca muito específicas e de mínimo impacto, bem como a investigação científica e a bioprospeção, e atividades educacionais, culturais, recreativas e turísticas, ou outras, igualmente de mínimo impacto, sujeitas a rigorosas condições de preservação e sustentabilidade dos valores naturais em presença.
+
+3 - Nas áreas ou zonas com nível de proteção alta, é permitida a pesca comercial com arte de salto e vara para atum.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 6/2026/A - Diário da República n.º 43/2026, Série I de 2026-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2026-1065236029), em vigor a partir de 2026-03-04.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 19.º — Nível de proteção ligeira
 
 Nas áreas ou zonas com nível de proteção ligeira são proibidas atividades extrativas ou destrutivas com impacto significativo, mas que permitem, mediante fixação de condições excecionais ou gerais, e consoante os casos, a autorização, pela Autoridade de Gestão da RAMPA, de algumas atividades de impacto moderado ou mínimo, incluindo a pesca, aplicando-se, no demais, o regime previsto para as áreas de proteção alta.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 20.º — Nível de proteção mínima
 
 Nas áreas ou zonas com nível de proteção mínima podem ser autorizadas, pela Autoridade de Gestão da RAMPA, mediante a fixação de condições, atividades extrativas de maior impacto ou outras atividades não extrativas, sendo simultaneamente prosseguidos objetivos relevantes de conservação.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção III — Rede fundamental de conservação da natureza
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 21.º — Compatibilização com a rede fundamental de conservação da natureza
 
@@ -699,15 +681,15 @@ b) Estimular o investimento em conservação da natureza e biodiversidade num co
 
 3 - Sem prejuízo dos regimes legais de proteção previstos no número anterior, na RAMPA podem ser estabelecidos regimes mais restritivos com incidência nessas áreas.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
 ###### Artigo 22.º — Rede Natura 2000
 
-1 - A classificação de uma área marinha protegida como ZEC está dependente de prévia aprovação da lista de sítios de importância comunitária pelos órgãos competentes da União Europeia, com base na lista nacional de sítios de interesse comunitário e segundo o procedimento previsto na <a href="https://data.europa.eu/eli/dir/1992/43/oj?locale=pt"><u>Diretiva n.º 92/43/CEE</u></a>, do Conselho, de 21 de maio, na sua redação atual, relativa à preservação dos habitats naturais e da fauna e da flora selvagens.
+1 - A classificação de uma área marinha protegida como ZEC está dependente de prévia aprovação da lista de sítios de importância comunitária pelos órgãos competentes da União Europeia, com base na lista nacional de sítios de interesse comunitário e segundo o procedimento previsto na [Diretiva n.º 92/43/CEE](https://data.europa.eu/eli/dir/1992/43/oj?locale=pt), do Conselho, de 21 de maio, na sua redação atual, relativa à preservação dos habitats naturais e da fauna e da flora selvagens.
 
-2 - Para efeitos do disposto no número anterior, a proposta de inclusão de novos sítios, de exclusão ou de alteração dos limites de sítios preexistentes é aprovada pelo Governo Regional, indicando os tipos de habitats naturais de interesse comunitário e as espécies de interesse comunitário que tais sítios incluem, de acordo com os critérios previstos no anexo iii da citada <a href="https://data.europa.eu/eli/dir/1992/43/oj?locale=pt"><u>Diretiva n.º 92/43/CEE</u></a>, do Conselho, de 21 de maio, na sua redação atual.
+2 - Para efeitos do disposto no número anterior, a proposta de inclusão de novos sítios, de exclusão ou de alteração dos limites de sítios preexistentes é aprovada pelo Governo Regional, indicando os tipos de habitats naturais de interesse comunitário e as espécies de interesse comunitário que tais sítios incluem, de acordo com os critérios previstos no anexo iii da citada [Diretiva n.º 92/43/CEE](https://data.europa.eu/eli/dir/1992/43/oj?locale=pt), do Conselho, de 21 de maio, na sua redação atual.
 
 3 - Os sítios constantes de uma lista nacional, submetida através dos órgãos nacionais competentes à Comissão Europeia, beneficiam de proteção adequada a salvaguardar o interesse ecológico dos mesmos.
 
@@ -715,13 +697,13 @@ b) Estimular o investimento em conservação da natureza e biodiversidade num co
 
 5 - Para efeitos do disposto no n.º 1, logo que possível, e num prazo de seis anos após a comunicação da aprovação pelos órgãos competentes da União Europeia, verificado o estabelecimento das medidas de gestão e conservação adequadas, os SIC são classificados como ZEC, nos termos da legislação em vigor.
 
-6 - A classificação de uma área marinha protegida como ZPE abrange as áreas mais apropriadas, em número e em extensão, para a proteção das espécies de aves constantes do anexo i da <a href="https://data.europa.eu/eli/dir/2009/147/oj?locale=pt"><u>Diretiva n.º 2009/147/CE</u></a>, do Parlamento Europeu e do Conselho, de 30 de novembro, na sua redação atual, relativa à conservação das aves selvagens, que ocorram naturalmente nas zonas costeiras e marítimas adjacentes ao arquipélago dos Açores, e, ainda, das espécies migratórias não incluídas no referido anexo, cuja ocorrência naquelas zonas seja regular.
+6 - A classificação de uma área marinha protegida como ZPE abrange as áreas mais apropriadas, em número e em extensão, para a proteção das espécies de aves constantes do anexo i da [Diretiva n.º 2009/147/CE](https://data.europa.eu/eli/dir/2009/147/oj?locale=pt), do Parlamento Europeu e do Conselho, de 30 de novembro, na sua redação atual, relativa à conservação das aves selvagens, que ocorram naturalmente nas zonas costeiras e marítimas adjacentes ao arquipélago dos Açores, e, ainda, das espécies migratórias não incluídas no referido anexo, cuja ocorrência naquelas zonas seja regular.
 
 7 - A classificação de uma área marinha protegida como ZPE é feita nos termos da legislação em vigor e determina a integração automática da ZPE na Rede Natura 2000.
 
-8 - As áreas suscetíveis de serem classificadas como ZPE beneficiam de proteção provisória nos termos do disposto na <a href="https://data.europa.eu/eli/dir/2009/147/oj?locale=pt"><u>Diretiva n.º 2009/147/CE</u></a>, do Parlamento Europeu e do Conselho, de 30 de novembro, na sua redação atual, relativa à conservação das aves selvagens.
+8 - As áreas suscetíveis de serem classificadas como ZPE beneficiam de proteção provisória nos termos do disposto na [Diretiva n.º 2009/147/CE](https://data.europa.eu/eli/dir/2009/147/oj?locale=pt), do Parlamento Europeu e do Conselho, de 30 de novembro, na sua redação atual, relativa à conservação das aves selvagens.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 23.º — Áreas marinhas protegidas OSPAR
 
@@ -733,7 +715,7 @@ b) Estimular o investimento em conservação da natureza e biodiversidade num co
 
 4 - Após a comunicação da aceitação de inclusão de uma nova área marinha protegida na rede OSPAR, pelo órgão competente da Convenção OSPAR, as normas de gestão aplicáveis, incluindo medidas de proteção, conservação, recuperação e precaução, são fixadas nos termos da legislação em vigor, no prazo máximo de cinco anos.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 24.º — Sítios Ramsar
 
@@ -745,17 +727,17 @@ b) Estimular o investimento em conservação da natureza e biodiversidade num co
 
 4 - Caso algum sítio Ramsar venha a ser incluído no Registo de Montreux, cabe ao departamento do Governo Regional com competência em matéria de ambiente desenvolver as ações necessárias, junto dos organismos competentes do Estado, para a sua rápida remoção daquele registo.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 25.º — Inclusão na RAMPA
 
 Quando a totalidade ou parte de uma nova ZEC, ZPE, zona marinha protegida OSPAR, ou novo sítio Ramsar, se localize fora dos limites da RAMPA, a incorporação no respetivo regime jurídico deve ser feita no prazo máximo de cinco anos após a criação ou alteração da delimitação dos mesmos.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção IV — Classificação e reclassificação de áreas marinhas portuguesas
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 26.º — Requisitos formais de classificação
 
@@ -815,7 +797,7 @@ y) Data de classificação ou de reclassificação da área marinha protegida.
 
 3 - O processo de reclassificação de áreas marinhas protegidas, costeiras ou oceânicas, segue o regime referido nos números anteriores.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 27.º — Iniciativa
 
@@ -841,33 +823,33 @@ b) Justificação da necessidade de classificação ou reclassificação da áre
 
 c) Identificação da categoria ou categorias de áreas marinhas protegidas consideradas mais adequadas aos objetivos de gestão e objetivos específicos de conservação visados.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 28.º — Procedimento
 
-A classificação e reclassificação de áreas marinhas protegidas, costeiras ou oceânicas, observa o disposto no presente diploma e, com as necessárias adaptações, o procedimento previsto nos artigos 47.º a 49.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893"><u>Decreto Legislativo Regional n.º 15/2012/A</u></a>, de 2 de abril, que aprova o regime jurídico da conservação da natureza e da biodiversidade, ou nos diplomas que lhe venham a suceder com o mesmo objeto.
+A classificação e reclassificação de áreas marinhas protegidas, costeiras ou oceânicas, observa o disposto no presente diploma e, com as necessárias adaptações, o procedimento previsto nos artigos 47.º a 49.º do [Decreto Legislativo Regional n.º 15/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893), de 2 de abril, que aprova o regime jurídico da conservação da natureza e da biodiversidade, ou nos diplomas que lhe venham a suceder com o mesmo objeto.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 29.º — Pareceres
 
 Nas situações previstas nas alíneas c) e d) do n.º 1 do artigo 27.º, a classificação e reclassificação de áreas marinhas protegidas, costeiras ou oceânicas, depende de parecer prévio favorável e vinculativo da Autoridade de Gestão e parecer prévio do Conselho Consultivo da RAMPA.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 30.º — Áreas importantes para as aves marinhas
 
 Na classificação e reclassificação de novas áreas marinhas protegidas, costeiras ou oceânicas, devem ponderar-se as áreas importantes para as aves marinhas (IBAS) identificadas em estudos científicos atualizados.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo III — Áreas marinhas protegidas costeiras
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção I — Áreas marinhas protegidas costeiras existentes
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 31.º — Identificação
 
@@ -875,93 +857,93 @@ Na classificação e reclassificação de novas áreas marinhas protegidas, cost
 
 2 - As áreas marinhas protegidas costeiras que integram a RAMPA, nos termos do presente diploma, são as seguintes:
 
-a) Na ilha do Corvo: COR02 - Área marinha protegida de gestão de recursos da Costa do Corvo, prevista no artigo 7.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/44-2008-439151"><u>Decreto Legislativo Regional n.º 44/2008/A</u></a>, de 5 de novembro, que cria o Parque Natural da Ilha do Corvo;
+a) Na ilha do Corvo: COR02 - Área marinha protegida de gestão de recursos da Costa do Corvo, prevista no artigo 7.º do [Decreto Legislativo Regional n.º 44/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/44-2008-439151), de 5 de novembro, que cria o Parque Natural da Ilha do Corvo;
 
-b) Na ilha das Flores: FLO09 - Área marinha protegida de gestão de recursos da Costa Norte, prevista no artigo 21.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2011-278770"><u>Decreto Legislativo Regional n.º 8/2011/A</u></a>, de 23 de março, que cria o Parque Natural da Ilha das Flores;
+b) Na ilha das Flores: FLO09 - Área marinha protegida de gestão de recursos da Costa Norte, prevista no artigo 21.º do [Decreto Legislativo Regional n.º 8/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2011-278770), de 23 de março, que cria o Parque Natural da Ilha das Flores;
 
 c) Na ilha de São Jorge:
 
-i) SJO10 - Área marinha protegida de gestão de recursos da Costa Oeste, prevista na alínea a) do n.º 1 do artigo 19.º e no artigo 20.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642"><u>Decreto Legislativo Regional n.º 10/2011/A</u></a>, de 28 de março, que cria o Parque Natural da Ilha de São Jorge;
+i) SJO10 - Área marinha protegida de gestão de recursos da Costa Oeste, prevista na alínea a) do n.º 1 do artigo 19.º e no artigo 20.º do [Decreto Legislativo Regional n.º 10/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642), de 28 de março, que cria o Parque Natural da Ilha de São Jorge;
 
-ii) SJO11 - Área marinha protegida de gestão de recursos de Entre Morros, prevista na alínea c) do n.º 1 do artigo 19.º e no artigo 22.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642"><u>Decreto Legislativo Regional n.º 10/2011/A</u></a>, de 28 de março, que cria o Parque Natural da Ilha de São Jorge;
+ii) SJO11 - Área marinha protegida de gestão de recursos de Entre Morros, prevista na alínea c) do n.º 1 do artigo 19.º e no artigo 22.º do [Decreto Legislativo Regional n.º 10/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642), de 28 de março, que cria o Parque Natural da Ilha de São Jorge;
 
-iii) SJO12 - Área marinha protegida de gestão de recursos da Costa das Fajãs, prevista na alínea b) do n.º 1 do artigo 19.º e no artigo 21.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642"><u>Decreto Legislativo Regional n.º 10/2011/A</u></a>, de 28 de março, que cria o Parque Natural da Ilha de São Jorge;
+iii) SJO12 - Área marinha protegida de gestão de recursos da Costa das Fajãs, prevista na alínea b) do n.º 1 do artigo 19.º e no artigo 21.º do [Decreto Legislativo Regional n.º 10/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642), de 28 de março, que cria o Parque Natural da Ilha de São Jorge;
 
-iv) SJO13 - Área marinha protegida de gestão de recursos da Costa Nordeste, prevista na alínea d) do n.º 1 do artigo 19.º e no artigo 23.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642"><u>Decreto Legislativo Regional n.º 10/2011/A</u></a>, de 28 de março, que cria o Parque Natural da Ilha de São Jorge.
+iv) SJO13 - Área marinha protegida de gestão de recursos da Costa Nordeste, prevista na alínea d) do n.º 1 do artigo 19.º e no artigo 23.º do [Decreto Legislativo Regional n.º 10/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2011-277642), de 28 de março, que cria o Parque Natural da Ilha de São Jorge.
 
 d) Na ilha do Pico:
 
-i) PICO20 - Área marinha protegida de gestão de recursos do porto das Lajes, prevista na alínea a) do n.º 1 do artigo 30.º e no artigo 31.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2008-456524"><u>Decreto Legislativo Regional n.º 20/2008/A</u></a>, de 9 de julho, que cria o Parque Natural da Ilha do Pico;
+i) PICO20 - Área marinha protegida de gestão de recursos do porto das Lajes, prevista na alínea a) do n.º 1 do artigo 30.º e no artigo 31.º do [Decreto Legislativo Regional n.º 20/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2008-456524), de 9 de julho, que cria o Parque Natural da Ilha do Pico;
 
-ii) PICO21 - Área marinha protegida de gestão de recursos da ponta da ilha, prevista na alínea b) do n.º 1 do artigo 30.º e no artigo 32.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2008-456524"><u>Decreto Legislativo Regional n.º 20/2008/A</u></a>, de 9 de julho, que cria o Parque Natural da Ilha do Pico;
+ii) PICO21 - Área marinha protegida de gestão de recursos da ponta da ilha, prevista na alínea b) do n.º 1 do artigo 30.º e no artigo 32.º do [Decreto Legislativo Regional n.º 20/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2008-456524), de 9 de julho, que cria o Parque Natural da Ilha do Pico;
 
-iii) PICO22 - Área marinha protegida de gestão de recursos do canal Faial-Pico (setor Pico), prevista na alínea c) do n.º 1 do artigo 30.º e no artigo 33.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2008-456524"><u>Decreto Legislativo Regional n.º 20/2008/A</u></a>, de 9 de julho, que cria o Parque Natural da Ilha do Pico.
+iii) PICO22 - Área marinha protegida de gestão de recursos do canal Faial-Pico (setor Pico), prevista na alínea c) do n.º 1 do artigo 30.º e no artigo 33.º do [Decreto Legislativo Regional n.º 20/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2008-456524), de 9 de julho, que cria o Parque Natural da Ilha do Pico.
 
 e) Na ilha do Faial:
 
-i) FAI01 - Reserva Natural marinha das Caldeirinhas, prevista na alínea a) do n.º 1 do artigo 7.º e no artigo 8.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169"><u>Decreto Legislativo Regional n.º 46/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662"><u>Decreto Legislativo Regional n.º 7/2019/A</u></a>, de 27 de março;
+i) FAI01 - Reserva Natural marinha das Caldeirinhas, prevista na alínea a) do n.º 1 do artigo 7.º e no artigo 8.º do [Decreto Legislativo Regional n.º 46/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169), de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo [Decreto Legislativo Regional n.º 7/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), de 27 de março;
 
-ii) FAI10 - Área marinha protegida de gestão de recursos do canal Faial-Pico (setor Faial), prevista na alínea a) do n.º 1 do artigo 19.º e no artigo 20.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169"><u>Decreto Legislativo Regional n.º 46/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662"><u>Decreto Legislativo Regional n.º 7/2019/A</u></a>, de 27 de março;
+ii) FAI10 - Área marinha protegida de gestão de recursos do canal Faial-Pico (setor Faial), prevista na alínea a) do n.º 1 do artigo 19.º e no artigo 20.º do [Decreto Legislativo Regional n.º 46/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169), de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo [Decreto Legislativo Regional n.º 7/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), de 27 de março;
 
-iii) FAI11 - Área marinha protegida de gestão de recursos do Castelo Branco, prevista na alínea b) do n.º 1 do artigo 19.º e no artigo 21.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169"><u>Decreto Legislativo Regional n.º 46/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662"><u>Decreto Legislativo Regional n.º 7/2019/A</u></a>, de 27 de março;
+iii) FAI11 - Área marinha protegida de gestão de recursos do Castelo Branco, prevista na alínea b) do n.º 1 do artigo 19.º e no artigo 21.º do [Decreto Legislativo Regional n.º 46/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169), de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo [Decreto Legislativo Regional n.º 7/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), de 27 de março;
 
-iv) FAI12 - Área marinha protegida de gestão de recursos dos Capelinhos, prevista na alínea c) do n.º 1 do artigo 19.º e no artigo 22.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169"><u>Decreto Legislativo Regional n.º 46/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662"><u>Decreto Legislativo Regional n.º 7/2019/A</u></a>, de 27 de março;
+iv) FAI12 - Área marinha protegida de gestão de recursos dos Capelinhos, prevista na alínea c) do n.º 1 do artigo 19.º e no artigo 22.º do [Decreto Legislativo Regional n.º 46/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169), de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo [Decreto Legislativo Regional n.º 7/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), de 27 de março;
 
-v) FAI13 - Área marinha protegida de gestão de recursos dos Cedros, prevista na alínea d) do n.º 1 do artigo 19.º e no artigo 23.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169"><u>Decreto Legislativo Regional n.º 46/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662"><u>Decreto Legislativo Regional n.º 7/2019/A</u></a>, de 27 de março.
+v) FAI13 - Área marinha protegida de gestão de recursos dos Cedros, prevista na alínea d) do n.º 1 do artigo 19.º e no artigo 23.º do [Decreto Legislativo Regional n.º 46/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/46-2008-439169), de 7 de novembro, que cria o Parque Natural da Ilha do Faial, alterado pelo [Decreto Legislativo Regional n.º 7/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), de 27 de março.
 
 f) Na ilha Graciosa:
 
-i) GRA01 - Reserva Natural marinha do Ilhéu de Baixo, prevista na alínea a) do n.º 1 do artigo 6.º e no artigo 7.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158"><u>Decreto Legislativo Regional n.º 45/2008/A</u></a>, de 5 de novembro, que cria o Parque Natural da Ilha Graciosa;
+i) GRA01 - Reserva Natural marinha do Ilhéu de Baixo, prevista na alínea a) do n.º 1 do artigo 6.º e no artigo 7.º do [Decreto Legislativo Regional n.º 45/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158), de 5 de novembro, que cria o Parque Natural da Ilha Graciosa;
 
-ii) GRA02 - Reserva Natural marinha do Ilhéu da Praia, prevista na alínea b) do n.º 1 do artigo 6.º e no artigo 8.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158"><u>Decreto Legislativo Regional n.º 45/2008/A</u></a>, de 5 de novembro, que cria o Parque Natural da Ilha Graciosa;
+ii) GRA02 - Reserva Natural marinha do Ilhéu da Praia, prevista na alínea b) do n.º 1 do artigo 6.º e no artigo 8.º do [Decreto Legislativo Regional n.º 45/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158), de 5 de novembro, que cria o Parque Natural da Ilha Graciosa;
 
-iii) GRA07 - Área marinha protegida de gestão de recursos da Costa Sudeste, prevista na alínea a) do n.º 1 do artigo 15.º e no artigo 16.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158"><u>Decreto Legislativo Regional n.º 45/2008/A</u></a>, de 5 de novembro, que cria o Parque Natural da Ilha Graciosa;
+iii) GRA07 - Área marinha protegida de gestão de recursos da Costa Sudeste, prevista na alínea a) do n.º 1 do artigo 15.º e no artigo 16.º do [Decreto Legislativo Regional n.º 45/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158), de 5 de novembro, que cria o Parque Natural da Ilha Graciosa;
 
-iv) GRA08 - Área marinha protegida de gestão de recursos da Costa Noroeste, prevista na alínea b) do n.º 1 do artigo 15.º e no artigo 17.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158"><u>Decreto Legislativo Regional n.º 45/2008/A</u></a>, de 5 de novembro, que cria o Parque Natural da Ilha Graciosa.
+iv) GRA08 - Área marinha protegida de gestão de recursos da Costa Noroeste, prevista na alínea b) do n.º 1 do artigo 15.º e no artigo 17.º do [Decreto Legislativo Regional n.º 45/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-439158), de 5 de novembro, que cria o Parque Natural da Ilha Graciosa.
 
 g) Na ilha Terceira:
 
-i) TER15 - Área marinha protegida de gestão de recursos das Quatro Ribeiras, prevista na alínea b) do n.º 1 do artigo 24.º e no artigo 26.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368"><u>Decreto Legislativo Regional n.º 11/2011/A</u></a>, de 20 de abril, que cria o Parque Natural da Ilha Terceira;
+i) TER15 - Área marinha protegida de gestão de recursos das Quatro Ribeiras, prevista na alínea b) do n.º 1 do artigo 24.º e no artigo 26.º do [Decreto Legislativo Regional n.º 11/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368), de 20 de abril, que cria o Parque Natural da Ilha Terceira;
 
-ii) TER16 - Área marinha protegida de gestão de recursos da Costa das Contendas, prevista na alínea c) do n.º 1 do artigo 24.º e no artigo 27.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368"><u>Decreto Legislativo Regional n.º 11/2011/A</u></a>, de 20 de abril, que cria o Parque Natural da Ilha Terceira;
+ii) TER16 - Área marinha protegida de gestão de recursos da Costa das Contendas, prevista na alínea c) do n.º 1 do artigo 24.º e no artigo 27.º do [Decreto Legislativo Regional n.º 11/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368), de 20 de abril, que cria o Parque Natural da Ilha Terceira;
 
-iii) TER17 - Área marinha protegida de gestão de recursos dos Ilhéus das Cabras, prevista na alínea d) do n.º 1 do artigo 24.º e no artigo 28.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368"><u>Decreto Legislativo Regional n.º 11/2011/A</u></a>, de 20 de abril, que cria o Parque Natural da Ilha Terceira;
+iii) TER17 - Área marinha protegida de gestão de recursos dos Ilhéus das Cabras, prevista na alínea d) do n.º 1 do artigo 24.º e no artigo 28.º do [Decreto Legislativo Regional n.º 11/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368), de 20 de abril, que cria o Parque Natural da Ilha Terceira;
 
-iv) TER18 - Área marinha protegida de gestão de recursos das Cinco Ribeiras, prevista na alínea e) do n.º 1 do artigo 24.º e no artigo 29.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368"><u>Decreto Legislativo Regional n.º 11/2011/A</u></a>, de 20 de abril, que cria o Parque Natural da Ilha Terceira;
+iv) TER18 - Área marinha protegida de gestão de recursos das Cinco Ribeiras, prevista na alínea e) do n.º 1 do artigo 24.º e no artigo 29.º do [Decreto Legislativo Regional n.º 11/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368), de 20 de abril, que cria o Parque Natural da Ilha Terceira;
 
-v) TER19 - Área marinha protegida de gestão de recursos da Baixa da Vila Nova, prevista na alínea f) do n.º 1 do artigo 24.º e no artigo 30.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368"><u>Decreto Legislativo Regional n.º 11/2011/A</u></a>, de 20 de abril, que cria o Parque Natural da Ilha Terceira;
+v) TER19 - Área marinha protegida de gestão de recursos da Baixa da Vila Nova, prevista na alínea f) do n.º 1 do artigo 24.º e no artigo 30.º do [Decreto Legislativo Regional n.º 11/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368), de 20 de abril, que cria o Parque Natural da Ilha Terceira;
 
-vi) TER20 - Área marinha protegida de gestão de recursos do Monte Brasil, prevista na alínea g) do n.º 1 do artigo 24.º e no artigo 31.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368"><u>Decreto Legislativo Regional n.º 11/2011/A</u></a>, de 20 de abril, que cria o Parque Natural da Ilha Terceira.
+vi) TER20 - Área marinha protegida de gestão de recursos do Monte Brasil, prevista na alínea g) do n.º 1 do artigo 24.º e no artigo 31.º do [Decreto Legislativo Regional n.º 11/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2011-277368), de 20 de abril, que cria o Parque Natural da Ilha Terceira.
 
 h) Na ilha de São Miguel:
 
-i) SMG06 - Área marinha protegida para a gestão de habitats ou espécies do Ilhéu de Vila Franca do Campo, prevista na alínea a) do n.º 1 do artigo 14.º e no artigo 15.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"><u>Decreto Legislativo Regional n.º 19/2008/A</u></a>, de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
+i) SMG06 - Área marinha protegida para a gestão de habitats ou espécies do Ilhéu de Vila Franca do Campo, prevista na alínea a) do n.º 1 do artigo 14.º e no artigo 15.º do [Decreto Legislativo Regional n.º 19/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515), de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
 
-ii) SMG19 - Área marinha protegida para a gestão de recursos da Caloura - Ilhéu de Vila Franca do Campo, prevista na alínea a) do n.º 1 do artigo 29.º e no artigo 30.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"><u>Decreto Legislativo Regional n.º 19/2008/A</u></a>, de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
+ii) SMG19 - Área marinha protegida para a gestão de recursos da Caloura - Ilhéu de Vila Franca do Campo, prevista na alínea a) do n.º 1 do artigo 29.º e no artigo 30.º do [Decreto Legislativo Regional n.º 19/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515), de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
 
-iii) SMG20 - Área marinha protegida para a gestão de recursos da Costa Este, prevista na alínea b) do n.º 1 do artigo 29.º e no artigo 31.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"><u>Decreto Legislativo Regional n.º 19/2008/A</u></a>, de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
+iii) SMG20 - Área marinha protegida para a gestão de recursos da Costa Este, prevista na alínea b) do n.º 1 do artigo 29.º e no artigo 31.º do [Decreto Legislativo Regional n.º 19/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515), de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
 
-iv) SMG21 - Área marinha protegida para a gestão de recursos da ponta do Cintrão - ponta da Maia, prevista na alínea c) do n.º 1 do artigo 29.º e no artigo 32.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"><u>Decreto Legislativo Regional n.º 19/2008/A</u></a>, de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
+iv) SMG21 - Área marinha protegida para a gestão de recursos da ponta do Cintrão - ponta da Maia, prevista na alínea c) do n.º 1 do artigo 29.º e no artigo 32.º do [Decreto Legislativo Regional n.º 19/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515), de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
 
-v) SMG22 - Área marinha protegida para a gestão de recursos do porto das Capelas - ponta das Calhetas, prevista na alínea d) do n.º 1 do artigo 29.º e no artigo 33.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"><u>Decreto Legislativo Regional n.º 19/2008/A</u></a>, de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
+v) SMG22 - Área marinha protegida para a gestão de recursos do porto das Capelas - ponta das Calhetas, prevista na alínea d) do n.º 1 do artigo 29.º e no artigo 33.º do [Decreto Legislativo Regional n.º 19/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515), de 8 de julho, que cria o Parque Natural da Ilha de São Miguel;
 
-vi) SMG23 - Área marinha protegida para a gestão de recursos da ponta da Ferraria - ponta da Bretanha, prevista na alínea e) do n.º 1 do artigo 29.º e no artigo 34.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"><u>Decreto Legislativo Regional n.º 19/2008/A</u></a>, de 8 de julho, que cria o Parque Natural da Ilha de São Miguel.
+vi) SMG23 - Área marinha protegida para a gestão de recursos da ponta da Ferraria - ponta da Bretanha, prevista na alínea e) do n.º 1 do artigo 29.º e no artigo 34.º do [Decreto Legislativo Regional n.º 19/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515), de 8 de julho, que cria o Parque Natural da Ilha de São Miguel.
 
 i) Na ilha de Santa Maria:
 
-i) SMA02 - Reserva Natural Marinha do Ilhéu da Vila, prevista na alínea b) n.º 1 do artigo 7.º e no artigo 9.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171"><u>Decreto Legislativo Regional n.º 47/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069"><u>Decreto Legislativo Regional n.º 39/2012/A</u></a>, de 19 de setembro;
+i) SMA02 - Reserva Natural Marinha do Ilhéu da Vila, prevista na alínea b) n.º 1 do artigo 7.º e no artigo 9.º do [Decreto Legislativo Regional n.º 47/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171), de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo [Decreto Legislativo Regional n.º 39/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069), de 19 de setembro;
 
-ii) SMA11 - Área marinha protegida para a gestão de recursos da Baía de São Lourenço, prevista na alínea a) do n.º 1 do artigo 21.º e no artigo 22.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171"><u>Decreto Legislativo Regional n.º 47/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069"><u>Decreto Legislativo Regional n.º 39/2012/A</u></a>, de 19 de setembro;
+ii) SMA11 - Área marinha protegida para a gestão de recursos da Baía de São Lourenço, prevista na alínea a) do n.º 1 do artigo 21.º e no artigo 22.º do [Decreto Legislativo Regional n.º 47/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171), de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo [Decreto Legislativo Regional n.º 39/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069), de 19 de setembro;
 
-iii) SMA12 - Área marinha protegida para a gestão de recursos da Costa Norte, prevista na alínea b) do n.º 1 do artigo 21.º e no artigo 23.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171"><u>Decreto Legislativo Regional n.º 47/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069"><u>Decreto Legislativo Regional n.º 39/2012/A</u></a>, de 19 de setembro;
+iii) SMA12 - Área marinha protegida para a gestão de recursos da Costa Norte, prevista na alínea b) do n.º 1 do artigo 21.º e no artigo 23.º do [Decreto Legislativo Regional n.º 47/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171), de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo [Decreto Legislativo Regional n.º 39/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069), de 19 de setembro;
 
-iv) SMA13 - Área marinha protegida para a gestão de recursos da Costa Sul, prevista na alínea c) do n.º 1 do artigo 21.º e no artigo 24.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171"><u>Decreto Legislativo Regional n.º 47/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069"><u>Decreto Legislativo Regional n.º 39/2012/A</u></a>, de 19 de setembro.
+iv) SMA13 - Área marinha protegida para a gestão de recursos da Costa Sul, prevista na alínea c) do n.º 1 do artigo 21.º e no artigo 24.º do [Decreto Legislativo Regional n.º 47/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171), de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo [Decreto Legislativo Regional n.º 39/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069), de 19 de setembro.
 
-3 - A SMA01 - Reserva Natural Marinha dos Ilhéus das Formigas, prevista na alínea a) do artigo 7.º e no artigo 8.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171"><u>Decreto Legislativo Regional n.º 47/2008/A</u></a>, de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069"><u>Decreto Legislativo Regional n.º 39/2012/A</u></a>, de 19 de setembro, é englobada e segue o regime previsto na alínea j) do artigo 41.º e no artigo 51.º relativo à Reserva Natural Marinha dos Ilhéus das Formigas (PMA31).
+3 - A SMA01 - Reserva Natural Marinha dos Ilhéus das Formigas, prevista na alínea a) do artigo 7.º e no artigo 8.º do [Decreto Legislativo Regional n.º 47/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171), de 7 de novembro, que cria o Parque Natural de Santa Maria, alterado pelo [Decreto Legislativo Regional n.º 39/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069), de 19 de setembro, é englobada e segue o regime previsto na alínea j) do artigo 41.º e no artigo 51.º relativo à Reserva Natural Marinha dos Ilhéus das Formigas (PMA31).
 
 4 - A SMA01 - Reserva Natural Marinha dos Ilhéus das Formigas é integrada no Parque Marinho dos Açores, englobada na Reserva Natural Marinha dos Ilhéus das Formigas (PMA31), assumindo a natureza de área marinha protegida oceânica, em razão das suas especificidades geográficas e naturais e correspondentes objetivos de gestão.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 32.º — Usos e atividades proibidos ou condicionados
 
@@ -969,7 +951,7 @@ iv) SMA13 - Área marinha protegida para a gestão de recursos da Costa Sul, pre
 
 2 - Sem prejuízo do disposto no número anterior, até à aprovação da EGRAMPA, a que se refere a secção ii do capítulo v, deve ser observado o regime de compatibilidade de usos e atividades previsto no plano de situação de ordenamento do espaço marítimo, subdivisão Açores, no que se refere ao quadro de usos e atividades proibidos ou condicionados nas áreas marinhas protegidas costeiras referidas no n.º 2 do artigo anterior.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 33.º — Regime de gestão
 
@@ -977,9 +959,9 @@ iv) SMA13 - Área marinha protegida para a gestão de recursos da Costa Sul, pre
 
 2 - A gestão das áreas marinhas protegidas costeiras referidas no n.º 2 do artigo 31.º é efetuada pela Autoridade de Gestão da RAMPA, prevista no n.º 1 do artigo 84.º
 
-3 - Para efeitos do previsto no número anterior, são derrogadas as disposições referidas nos diplomas mencionados no n.º 2 do artigo 31.º relativas às competências cometidas aos órgãos de gestão dos PNI, bem como as que se referem, quanto à mesma matéria, no <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893"><u>Decreto Legislativo Regional n.º 15/2012/A</u></a>, de 2 de abril, que aprova o regime jurídico da conservação da natureza e da biodiversidade.
+3 - Para efeitos do previsto no número anterior, são derrogadas as disposições referidas nos diplomas mencionados no n.º 2 do artigo 31.º relativas às competências cometidas aos órgãos de gestão dos PNI, bem como as que se referem, quanto à mesma matéria, no [Decreto Legislativo Regional n.º 15/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893), de 2 de abril, que aprova o regime jurídico da conservação da natureza e da biodiversidade.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 34.º — Sistema de fiscalização
 
@@ -989,17 +971,17 @@ iv) SMA13 - Área marinha protegida para a gestão de recursos da Costa Sul, pre
 
 3 - O disposto nos números anteriores não prejudica as competências das entidades fiscalizadoras em matéria de pescas.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção II — Novas áreas marinhas protegidas costeiras
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 35.º — Regime geral
 
 Sem prejuízo do disposto no artigo seguinte, o regime previsto no presente diploma é aplicável às novas áreas marinhas protegidas costeiras classificadas ou reclassificadas após a data da sua entrada em vigor.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 36.º — Usos e atividades proibidos ou condicionados
 
@@ -1007,13 +989,13 @@ Sem prejuízo do disposto no artigo seguinte, o regime previsto no presente dipl
 
 2 - Sem prejuízo do disposto no n.º 2 do artigo 101.º, o decreto legislativo regional referido no número anterior deve estabelecer o regime contraordenacional aplicável à violação das disposições sobre usos e atividades proibidos ou condicionados nele previstas, em conformidade, quanto à mesma matéria, com o regime estatuído no presente diploma.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 37.º — Regime de autorização de usos e atividades condicionados
 
 Nas novas áreas marinhas protegidas costeiras, os usos e atividades condicionados estão sujeitos a parecer prévio do departamento do Governo Regional com competência em matéria de ambiente e do órgão de gestão do PNI que estiver em causa, bem como a autorização da Autoridade de Gestão da RAMPA.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 38.º — Compatibilização de regimes
 
@@ -1025,9 +1007,9 @@ b) Plano de situação de ordenamento do espaço marítimo, subdivisão Açores;
 
 c) Planos de ordenamento da orla costeira em vigor;
 
-d) Programa Regional para as Alterações Climáticas, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2019-126669989"><u>Decreto Legislativo Regional n.º 30/2019/A</u></a>, de 28 de novembro;
+d) Programa Regional para as Alterações Climáticas, aprovado pelo [Decreto Legislativo Regional n.º 30/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2019-126669989), de 28 de novembro;
 
-e) Quadro legal da pesca açoriana, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040"><u>Decreto Legislativo Regional n.º 29/2010/A</u></a>, de 9 de novembro, na sua redação atual, designadamente e sem limitar, quanto às seguintes matérias:
+e) Quadro legal da pesca açoriana, aprovado pelo [Decreto Legislativo Regional n.º 29/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040), de 9 de novembro, na sua redação atual, designadamente e sem limitar, quanto às seguintes matérias:
 
 i) Medidas de conservação, gestão e exploração, previstas no artigo 7.º daquele diploma;
 
@@ -1037,9 +1019,9 @@ iii) Interdição ou restrição do exercício da pesca em certas áreas, ou por
 
 iv) Restrições ao exercício da pesca por outros motivos, previstas no artigo 10.º do citado diploma.
 
-f) Regime jurídico da pesca lúdica na ZEE, subárea dos Açores, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398"><u>Decreto Legislativo Regional n.º 9/2007/A</u></a>, de 19 de abril, na sua redação atual, designadamente e sem limitar, quanto às matérias reguladas nos respetivos artigos 21.º, 26.º e 27.º;
+f) Regime jurídico da pesca lúdica na ZEE, subárea dos Açores, aprovado pelo [Decreto Legislativo Regional n.º 9/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398), de 19 de abril, na sua redação atual, designadamente e sem limitar, quanto às matérias reguladas nos respetivos artigos 21.º, 26.º e 27.º;
 
-g) Regime jurídico de extração de inertes na faixa costeira e no mar territorial, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-610428"><u>Decreto Legislativo Regional n.º 9/2010/A</u></a>, de 8 de março, na sua redação atual, bem como a Resolução do Conselho do Governo Regional n.º 3/2014, de 15 de janeiro, designadamente e sem limitar, quanto às seguintes matérias:
+g) Regime jurídico de extração de inertes na faixa costeira e no mar territorial, aprovado pelo [Decreto Legislativo Regional n.º 9/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-610428), de 8 de março, na sua redação atual, bem como a Resolução do Conselho do Governo Regional n.º 3/2014, de 15 de janeiro, designadamente e sem limitar, quanto às seguintes matérias:
 
 i) Zonas interditas, previstas no artigo 3.º do citado diploma;
 
@@ -1053,13 +1035,15 @@ h) Outros regimes que estabeleçam proibições ou condicionamentos de usos ou a
 
 3 - Para efeitos do disposto nos números anteriores, a EGRAMPA deve determinar o sistema de compatibilização dos regimes em presença na RAMPA, bem como a metodologia a utilizar para o efeito.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo IV — Áreas marinhas protegidas oceânicas
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção I — Disposições Gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 39.º — Limites das áreas marinhas protegidas oceânicas
 
@@ -1067,11 +1051,9 @@ h) Outros regimes que estabeleçam proibições ou condicionamentos de usos ou a
 
 2 - Para efeitos de esclarecimento de quaisquer dúvidas, a carta simplificada, a que se refere o anexo ii, deve estar disponível, para consulta, no departamento do Governo Regional com competência em matéria de mar e pescas ou no sítio da Internet do Governo Regional dos Açores - Portal do Governo dos Açores.
 
-3 - O departamento do Governo Regional com competência em matéria de assuntos do mar e pescas mantém atualizada a informação que permita completar a leitura da carta simplificada constante do anexo ii.
+3 - O departamento do Governo Regional com competência em matéria de assuntos do mar e pescas mantém atualizada a informação que permita completar a leitura da carta simplificada constante do anexo ii. 4 - A Autoridade de Gestão da RAMPA, após a sua constituição e entrada em funcionamento, sucede ao departamento do Governo Regional com competência em matéria de assuntos do mar e pescas, nas situações referidas nos números anteriores.
 
-4 - A Autoridade de Gestão da RAMPA, após a sua constituição e entrada em funcionamento, sucede ao departamento do Governo Regional com competência em matéria de assuntos do mar e pescas, nas situações referidas nos números anteriores.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 40.º — Compatibilização de regimes
 
@@ -1081,9 +1063,9 @@ a) Rede fundamental de conservação da natureza, prevista na secção iii do ca
 
 b) Plano de situação de ordenamento do espaço marítimo, subdivisão Açores;
 
-c) Programa Regional para as Alterações Climáticas, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2019-126669989"><u>Decreto Legislativo Regional n.º 30/2019/A</u></a>, de 28 de novembro;
+c) Programa Regional para as Alterações Climáticas, aprovado pelo [Decreto Legislativo Regional n.º 30/2019/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2019-126669989), de 28 de novembro;
 
-d) Quadro legal da pesca açoriana, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040"><u>Decreto Legislativo Regional n.º 29/2010/A</u></a>, de 9 de novembro, na sua redação atual, designadamente e sem limitar, quanto às seguintes matérias:
+d) Quadro legal da pesca açoriana, aprovado pelo [Decreto Legislativo Regional n.º 29/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040), de 9 de novembro, na sua redação atual, designadamente e sem limitar, quanto às seguintes matérias:
 
 i) Medidas de conservação, gestão e exploração, previstas no artigo 7.º do citado diploma;
 
@@ -1093,7 +1075,7 @@ iii) Interdição ou restrição do exercício da pesca em certas áreas, ou por
 
 iv) Restrições ao exercício da pesca por outros motivos, previstas no artigo 10.º do citado diploma.
 
-e) Regime jurídico da pesca lúdica na ZEE, subárea dos Açores, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398"><u>Decreto Legislativo Regional n.º 9/2007/A</u></a>, de 19 de abril, na sua redação atual, designadamente e sem limitar, quanto às matérias reguladas nos respetivos artigos 21.º, 26.º e 27.º;
+e) Regime jurídico da pesca lúdica na ZEE, subárea dos Açores, aprovado pelo [Decreto Legislativo Regional n.º 9/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398), de 19 de abril, na sua redação atual, designadamente e sem limitar, quanto às matérias reguladas nos respetivos artigos 21.º, 26.º e 27.º;
 
 f) Regime de direitos de soberania e poderes de jurisdição aplicável na ZEE e na plataforma continental, em conformidade com a CNUDM.
 
@@ -1101,9 +1083,11 @@ f) Regime de direitos de soberania e poderes de jurisdição aplicável na ZEE e
 
 3 - Para efeitos do disposto nos números anteriores, a EGRAMPA deve determinar o sistema de compatibilização dos regimes em presença na RAMPA, bem como a metodologia a utilizar para o efeito.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção II — Reserva natural marinha
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 41.º — Áreas de reserva natural marinha
 
@@ -1129,7 +1113,7 @@ i) A Reserva Natural Marinha Diogo de Teive (PMA24);
 
 j) A Reserva Natural Marinha dos Ilhéus das Formigas (PMA31).
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 42.º — Reserva Natural Marinha do Banco D. João de Castro
 
@@ -1145,7 +1129,7 @@ b) A Área Marinha Protegida OSPAR Monte Submarino D. João de Castro (O-PT-MIG0
 
 4 - A Reserva Natural Marinha do Banco D. João de Castro é classificada nos termos e de acordo com o regime previsto no anexo iii do presente diploma e que dele faz parte integrante.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 43.º — Reserva Natural Marinha do Campo Hidrotermal Menez Gwen
 
@@ -1185,7 +1169,7 @@ b) A Área Marinha Protegida OSPAR Campo Hidrotermal Menez Gwen (O-PT-020006).
 
 8 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen tem os limites descritos e fixados no anexo i, pelo código PMA02, e representados na carta simplificada constante do anexo ii.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 44.º — Reserva Natural Marinha do Campo Hidrotermal Lucky Strike
 
@@ -1225,7 +1209,7 @@ b) A Área Marinha Protegida OSPAR Campo Hidrotermal Lucky Strike (O-PT-020005).
 
 8 - A Reserva Natural Marinha do Campo Hidrotermal Lucky Strike tem os limites descritos e fixados no anexo i, pelo código PMA03, e representados na carta simplificada constante do anexo ii.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 45.º — Reserva Natural Marinha do Campo Hidrotermal Rainbow
 
@@ -1233,7 +1217,7 @@ b) A Área Marinha Protegida OSPAR Campo Hidrotermal Lucky Strike (O-PT-020005).
 
 2 - A Reserva Natural Marinha do Campo Hidrotermal Rainbow está integrada na Área Marinha Protegida para a gestão de recursos do perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores (PMA13).
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 46.º — Reserva Natural Marinha do Banco Condor
 
@@ -1241,7 +1225,7 @@ b) A Área Marinha Protegida OSPAR Campo Hidrotermal Lucky Strike (O-PT-020005).
 
 2 - A Reserva Natural Marinha do Banco Condor é classificada nos termos e com o regime previsto no anexo iv do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 47.º — Reserva Natural Marinha do Banco Princesa Alice
 
@@ -1249,7 +1233,7 @@ b) A Área Marinha Protegida OSPAR Campo Hidrotermal Lucky Strike (O-PT-020005).
 
 2 - A Reserva Natural Marinha do Banco Princesa Alice é classificada nos termos e com o regime previsto no anexo v do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 48.º — Reserva Natural Marinha Açores Norte
 
@@ -1265,7 +1249,7 @@ a) A área importante para as aves Norte do Corvo-Oceânica (PTM14);
 
 b) A área importante para as aves Norte do Corvo e Faial-Oceânica (PTM15).
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 49.º — Reserva Natural Marinha do Cachalote
 
@@ -1273,7 +1257,7 @@ b) A área importante para as aves Norte do Corvo e Faial-Oceânica (PTM15).
 
 2 - A Reserva Natural Marinha do Cachalote é classificada nos termos e com o regime previsto no anexo vii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 50.º — Reserva Natural Marinha Diogo de Teive
 
@@ -1281,7 +1265,7 @@ b) A área importante para as aves Norte do Corvo e Faial-Oceânica (PTM15).
 
 2 - A Reserva Natural Marinha Diogo de Teive é classificada nos termos e com o regime previsto no anexo viii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 51.º — Reserva Natural Marinha dos Ilhéus das Formigas
 
@@ -1293,15 +1277,17 @@ a) A zona especial de conservação (ZEC) do Ilhéu das Formigas e Recife Dollab
 
 b) A Área Marinha Protegida OSPAR Banco das Formigas e Recife Dollabarat (O-PT020001).
 
-3 - A Reserva Natural Marinha dos Ilhéus das Formigas observa, cumulativamente com o regime definido pelo presente diploma, o regime estabelecido pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2006-353938"><u>Decreto Legislativo Regional n.º 20/2006/A</u></a>, de 6 de junho, que aprova o Plano Setorial Rede Natura 2000 da Região Autónoma dos Açores, na sua redação atual, e os objetivos e limites inerentes à classificação como ZEC Ilhéu das Formigas e Recife Dollabarat, bem como Área Marinha Protegida OSPAR Banco das Formigas e Recife Dollabarat.
+3 - A Reserva Natural Marinha dos Ilhéus das Formigas observa, cumulativamente com o regime definido pelo presente diploma, o regime estabelecido pelo [Decreto Legislativo Regional n.º 20/2006/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2006-353938), de 6 de junho, que aprova o Plano Setorial Rede Natura 2000 da Região Autónoma dos Açores, na sua redação atual, e os objetivos e limites inerentes à classificação como ZEC Ilhéu das Formigas e Recife Dollabarat, bem como Área Marinha Protegida OSPAR Banco das Formigas e Recife Dollabarat.
 
 4 - A Reserva Natural Marinha dos Ilhéus das Formigas é uma área protegida Ramsar n.º 1804 - 3PT024 - sítio Ramsar Ilhéu das Formigas e Recife Dollabarat (oceânico).
 
 5 - A Reserva Natural Marinha dos Ilhéus das Formigas é classificada nos termos e com o regime previsto no anexo ix do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção III — Área marinha protegida para gestão de habitats ou espécies
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 52.º — Áreas marinhas protegidas para a gestão de habitats ou espécies
 
@@ -1343,7 +1329,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - As áreas marinhas protegidas referidas nas alíneas a) a c) do número anterior situam-se na plataforma continental além do limite exterior da ZEE e seguem o regime previsto na secção iv do presente capítulo.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
@@ -1353,7 +1339,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Meteor é classificada nos termos e com o regime previsto no anexo x do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 54.º — Área Marinha Protegida para a gestão de habitats e espécies Açores Sudoeste
 
@@ -1369,7 +1355,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 6 - Para efeitos do disposto no número anterior, a Área Marinha Protegida para a gestão de habitats e espécies Açores Sudoeste integra, igualmente, no seu âmbito o sítio de importância comunitária Lucky Strike (código PTMAZ0002) e a Área Marinha Protegida OSPAR Campo Hidrotermal Lucky Strike (O-PT-020005).
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 55.º — Área Marinha Protegida para a gestão de habitats e espécies Açores Nordeste
 
@@ -1377,7 +1363,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies Açores Nordeste é classificada nos termos e com o regime previsto no anexo xii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 56.º — Área Marinha Protegida para a gestão de habitats e espécies Açores Este
 
@@ -1385,7 +1371,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies Açores Este é classificada nos termos e com o regime previsto no anexo xiii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 57.º — Área Marinha Protegida para a gestão de habitats e espécies Açores Sul
 
@@ -1393,7 +1379,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies Açores Sul é classificada nos termos e com o regime previsto no anexo xiv do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 58.º — Área Marinha Protegida para a gestão de habitats e espécies Açores Oeste
 
@@ -1401,7 +1387,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies Açores Oeste é classificada nos termos e com o regime previsto no anexo xv do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 59.º — Área Marinha Protegida para a gestão de habitats e espécies Alberto do Mónaco
 
@@ -1411,7 +1397,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 3 - A Área Marinha Protegida para a gestão de habitats e espécies Alberto do Mónaco é classificada nos termos e com o regime previsto no anexo xvi do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 60.º — Área Marinha Protegida para a gestão de habitats e espécies do Bugio Norte
 
@@ -1419,7 +1405,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Bugio Norte é classificada nos termos e com o regime previsto no anexo xvii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 61.º — Área Marinha Protegida para a gestão de habitats e espécies do Gigante
 
@@ -1427,7 +1413,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Gigante é classificada nos termos e com o regime previsto no anexo xviii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 62.º — Área Marinha Protegida para a gestão de habitats e espécies do Óscar
 
@@ -1435,7 +1421,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Óscar é classificada nos termos e com o regime previsto no anexo xix do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 63.º — Área Marinha Protegida para a gestão de habitats e espécies do Voador
 
@@ -1443,7 +1429,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Voador é classificada nos termos e com o regime previsto no anexo xx do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 64.º — Área Marinha Protegida para a gestão de habitats e espécies do Pico Sudeste
 
@@ -1451,7 +1437,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Pico Sudeste é classificada nos termos e com o regime previsto no anexo xxi do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 65.º — Área Marinha Protegida para a gestão de habitats e espécies do Tridente
 
@@ -1459,7 +1445,7 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Tridente é classificada nos termos e com o regime previsto no anexo xxii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 66.º — Área Marinha Protegida para a gestão de habitats e espécies do Mar da Prata Sul
 
@@ -1467,9 +1453,11 @@ q) A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Pr
 
 2 - A Área Marinha Protegida para a gestão de habitats e espécies do Mar da Prata Sul é classificada nos termos e com o regime previsto no anexo xxiii do presente diploma e que dele faz parte integrante.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção IV — Áreas marinhas protegidas para a gestão de recursos
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 67.º — Áreas marinhas protegidas para a gestão de recursos
 
@@ -1479,7 +1467,7 @@ a) A Área Marinha Protegida para a gestão de recursos do Arquipélago Submarin
 
 b) A Área Marinha Protegida para a gestão de recursos do perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores (PMA13).
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
@@ -1487,9 +1475,11 @@ b) A Área Marinha Protegida para a gestão de recursos do perímetro de proteç
 
 As áreas marinhas protegidas para a gestão de recursos referidas no artigo anterior situam-se na plataforma continental além do limite exterior da ZEE e seguem o regime previsto na secção seguinte.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção V — Áreas marinhas protegidas oceânicas situadas na plataforma continental além do limite exterior da ZEE, adjacente ao arquipélago dos Açores
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 69.º — Integração no Parque Marinho dos Açores
 
@@ -1521,7 +1511,7 @@ b) Proteger e conservar áreas que melhor representam a diversidade de espécies
 
 7 - Nos fundos marinhos correspondentes às áreas marinhas protegidas referidas no n.º 1 é proibida a prática de quaisquer usos e atividades de natureza extrativa ou que resultem na perturbação dos ecossistemas bentónicos e das espécies bentónicas.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 70.º — Área Marinha Protegida do Monte Submarino Altair
 
@@ -1531,7 +1521,7 @@ b) Proteger e conservar áreas que melhor representam a diversidade de espécies
 
 3 - A Área Marinha Protegida do Monte Submarino Altair tem os limites descritos e fixados no anexo i, pelo código PMA08, e representados na carta simplificada constante do anexo ii, conforme disposto na Decisão OSPAR 2010/3, sobre o estabelecimento da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 38).
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 71.º — Área Marinha Protegida do Monte Submarino Antialtair
 
@@ -1541,7 +1531,7 @@ b) Proteger e conservar áreas que melhor representam a diversidade de espécies
 
 3 - A Área Marinha Protegida do Monte Submarino Antialtair tem os limites descritos e fixados no anexo i, pelo código PMA09, e representados na carta simplificada constante do anexo ii, conforme disposto na Decisão OSPAR 2010/4, sobre o estabelecimento da Área Marinha Protegida Oceânica do Monte Submarino Antialtair (OSPAR 10/23/1-E, anexo n.º 40).
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 72.º — Área Marinha Protegida do MARNA
 
@@ -1551,7 +1541,7 @@ b) Proteger e conservar áreas que melhor representam a diversidade de espécies
 
 3 - A Área Marinha Protegida do MARNA tem os limites descritos e fixados no anexo i, pelo código PMA10, e representados na carta simplificada constante do anexo ii, conforme disposto na Decisão OSPAR 2010/6, sobre o estabelecimento da Área Marinha Protegida Oceânica do MARNA (OSPAR 10/23/1-E, anexo n.º 44).
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 73.º — Área Marinha Protegida do Arquipélago Submarino do Meteor
 
@@ -1561,7 +1551,7 @@ b) Proteger e conservar áreas que melhor representam a diversidade de espécies
 
 3 - Os limites da Área Marinha Protegida do Arquipélago Submarino do Meteor estão descritos e fixados no anexo i, pelo código PMA12, e representados na carta simplificada constante do anexo ii.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
@@ -1585,17 +1575,19 @@ b) Proteger e conservar áreas que melhor representam a diversidade de espécies
 
 9 - A Reserva Natural Marinha do Campo Hidrotermal Rainbow tem os limites descritos e fixados no anexo i, pelo código PMA04, e representados na carta simplificada constante do anexo ii.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
 #### Secção VI — Usos e atividades proibidos nas áreas marinhas protegidas oceânicas
 
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
 ###### Artigo 75.º — Âmbito de aplicação
 
 O disposto na presente secção aplica-se apenas às áreas marinhas protegidas oceânicas classificadas até ao limite das 200 milhas náuticas da zona económica exclusiva, subárea dos Açores.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 76.º — Usos e atividades proibidos nas áreas de reserva natural marinha
 
@@ -1655,7 +1647,7 @@ i) Transporte de matérias perigosas.
 
 2 - A pesca de arrasto ou arrasto de fundo, desenvolvida sobre o leito do mar, constitui uma atividade proibida, nos termos da legislação nacional e europeia em vigor.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 77.º — Usos e atividades proibidos nas áreas marinhas protegidas para a gestão de habitats e espécies
 
@@ -1707,7 +1699,7 @@ g) Transporte de matérias perigosas.
 
 2 - A pesca de arrasto ou arrasto de fundo, desenvolvida sobre o leito do mar, constitui uma atividade proibida, nos termos da legislação nacional e europeia em vigor.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 78.º — Usos e atividades proibidos nas áreas marinhas protegidas para a gestão de recursos
 
@@ -1761,9 +1753,11 @@ g) Transporte de matérias perigosas.
 
 2 - A pesca de arrasto ou arrasto de fundo, desenvolvida sobre o leito do mar, constitui uma atividade proibida, nos termos da legislação nacional e europeia em vigor.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção VII — Usos e atividades condicionados nas áreas marinhas protegidas oceânicas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 79.º — Âmbito de aplicação e regime da autorização
 
@@ -1791,7 +1785,7 @@ h) Taxa aplicável à autorização.
 
 4 - A autorização a que se refere o n.º 2 determina os termos e as condições do exercício efetivo dos usos e atividades condicionados nas áreas marinhas protegidas oceânicas.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 80.º — Usos e atividades condicionados nas áreas de reserva natural marinha
 
@@ -1833,7 +1827,7 @@ d) Bioprospeção no âmbito da biotecnologia marinha;
 
 e) Fundeamento.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 81.º — Usos e atividades condicionados nas áreas marinhas protegidas para a gestão de habitats e espécies
 
@@ -1887,7 +1881,7 @@ f) Bioprospeção no âmbito da biotecnologia marinha.
 
 g) Fundeamento.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 82.º — Usos e atividades condicionados nas áreas marinhas protegidas para a gestão de recursos
 
@@ -1943,13 +1937,15 @@ f) Bioprospeção no âmbito da biotecnologia marinha.
 
 g) Fundeamento.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo V — Sistema de gestão e órgãos da RAMPA
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 83.º — Sistema de Gestão da RAMPA
 
@@ -1973,7 +1969,7 @@ b) Os Planos de Gestão de Área Marinha Protegida (PGAMP).
 
 6 - O Sistema de Gestão da RAMPA deve ser compatibilizado com os diversos regimes jurídicos de âmbito internacional, europeu, nacional, regional e local vigentes na sua área de intervenção.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 84.º — Órgãos da RAMPA
 
@@ -1989,9 +1985,11 @@ b) Os Planos de Gestão de Área Marinha Protegida (PGAMP).
 
 6 - O início de funções da Autoridade de Gestão e do Conselho Consultivo da RAMPA deve ser coincidente com a data de aprovação da EGRAMPA, referida no n.º 3 do artigo anterior.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção II — Estratégia de gestão da RAMPA
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 85.º — Regime
 
@@ -2001,7 +1999,7 @@ b) Os Planos de Gestão de Área Marinha Protegida (PGAMP).
 
 3 - A EGRAMPA define quais as áreas marinhas protegidas que estão sujeitas a POAMP e PGAMP.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 86.º — Conteúdo material da EGRAMPA
 
@@ -2023,11 +2021,11 @@ iv) O programa de monitorização;
 
 v) Os meios e modelo de execução e financiamento.
 
-d) A EGRAMPA desenvolve para a RAMPA os modelos de cogestão definidos no <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2019-124097546"><u>Decreto-Lei n.º 116/2019</u></a>, de 21 de agosto, que define o modelo de cogestão das áreas protegidas;
+d) A EGRAMPA desenvolve para a RAMPA os modelos de cogestão definidos no [Decreto-Lei n.º 116/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2019-124097546), de 21 de agosto, que define o modelo de cogestão das áreas protegidas;
 
 e) A EGRAMPA desenvolve para a RAMPA as bases gerais do sistema de execução e financiamento previsto no presente diploma e que está subjacente à implementação das áreas marinhas protegidas.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 87.º — Conteúdo documental da EGRAMPA
 
@@ -2059,7 +2057,7 @@ viii) A definição do modelo de execução e de financiamento que consubstancia
 
 c) Volume 3, referente ao programa de ação associado ao modelo de execução e de financiamento da RAMPA, que identifica as medidas mínimas necessárias à consecução dos objetivos refletidos nas linhas de orientação estratégica referidas nas subalíneas ii), v) e vi) da alínea anterior, bem como a definição do cronograma para a entrada em vigor do relatório previsto na alínea anterior, e, ainda, a necessidade de se estabelecerem medidas preventivas até à aprovação dos POAMP.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 88.º — Aprovação e revisão da EGRAMPA
 
@@ -2067,19 +2065,21 @@ c) Volume 3, referente ao programa de ação associado ao modelo de execução e
 
 2 - O relatório referido na alínea b) do artigo anterior deve identificar a metodologia e o prazo de revisão da EGRAMPA.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção III — Instrumentos de ordenamento e gestão da área marinha protegida
 
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
 ##### Subsecção I — Planos de ordenamento de área marinha protegida
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 89.º — Objetivos
 
 Os POAMP visam a integração, num único instrumento, dos objetivos de gestão e metodologias de ordenamento da RAMPA, de modo a permitir a regulamentação detalhada dos usos e atividades compatíveis com a utilização sustentável das áreas marinhas protegidas, costeiras e oceânicas, em articulação com os instrumentos de gestão territorial em vigor, com o plano de situação na zona do espaço marítimo nacional adjacente ao arquipélago dos Açores, bem como com as medidas de conservação e condicionantes legais existentes.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 90.º — Conteúdo material dos POAMP
 
@@ -2147,7 +2147,7 @@ b) Medidas complementares necessárias, nomeadamente estudos de caracterização
 
 3 - Até à aprovação dos POAMP, podem ser definidas medidas preventivas para as áreas marinhas protegidas objeto dos mesmos, a aprovar por resolução do Conselho do Governo Regional, mediante proposta da Autoridade de Gestão da RAMPA.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 91.º — Conteúdo documental dos POAMP
 
@@ -2163,7 +2163,7 @@ d) Planta de ordenamento referida na subalínea ii) da alínea g) do n.º 1 do a
 
 e) Regime de usos e atividades permitidos e condicionados referido nas subalíneas iii) e iv) da alínea g) do n.º 1 do artigo anterior.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 92.º — Aprovação dos POAMP
 
@@ -2183,17 +2183,17 @@ e) Regime de usos e atividades permitidos e condicionados referido nas subalíne
 
 8 - A alteração simples dos POAMP segue as regras de aprovação dos mesmos, referidas no n.º 2 anterior e no n.º 4 do artigo 83.º
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ##### Subsecção II — Planos de gestão de área marinha protegida
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 93.º — Natureza
 
 Os PGAMP consubstanciam o instrumento de gestão da RAMPA de natureza mais simples e flexível, obedecendo a um processo de elaboração, alteração ou revisão céleres.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 94.º — Objeto
 
@@ -2203,7 +2203,7 @@ Os PGAMP consubstanciam o instrumento de gestão da RAMPA de natureza mais simpl
 
 3 - Os PGAMP devem ser compatíveis entre si e com os planos de gestão dos PNI existentes, na sua área de intervenção.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 95.º — Conteúdo material dos PGAMP
 
@@ -2221,7 +2221,7 @@ e) Adequação ad hoc do regime neles estabelecido com as atividades marítimo-t
 
 f) Espacialização da respetiva área de intervenção, sempre que justificável.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 96.º — Conteúdo documental dos PGAMP
 
@@ -2229,11 +2229,11 @@ f) Espacialização da respetiva área de intervenção, sempre que justificáve
 
 2 - O conteúdo material dos PGAMP deve ser traduzido num relatório de caracterização e diagnóstico, num programa operacional, num regime de usos e atividades permitidos e condicionados, bem como num programa de execução e financiamento, próprio dos mesmos.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo VI — Sistema de execução e financiamento da RAMPA
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 97.º — Regime
 
@@ -2245,15 +2245,15 @@ f) Espacialização da respetiva área de intervenção, sempre que justificáve
 
 4 - O sistema de execução e financiamento da RAMPA é estabelecido com respeito pela legislação da União Europeia em matéria de política comum das pescas, estratégia marinha e auxílios de Estado.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo VII — Sistemas de fiscalização e regime contraordenacional da RAMPA
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção I — Sistema de Fiscalização
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 98.º — Vigilância, fiscalização e controlo
 
@@ -2269,21 +2269,21 @@ d) Inspeção Regional das Pescas e de Usos Marítimos;
 
 e) Demais entidades, órgãos ou serviços regionais, no âmbito das competências que lhes estejam legalmente conferidas relativamente a matérias objeto do presente diploma.
 
-2 - A Inspeção Regional das Pescas e de Usos Marítimos goza das garantias do exercício da atividade de inspeção previstas no regime jurídico da atividade de inspeção da administração direta e indireta do Estado, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396"><u>Decreto-Lei n.º 276/2007</u></a>, de 31 de julho, na sua redação atual, adaptado à Região Autónoma dos Açores pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2012-175553"><u>Decreto Legislativo Regional n.º 40/2012/A</u></a>, de 8 de outubro.
+2 - A Inspeção Regional das Pescas e de Usos Marítimos goza das garantias do exercício da atividade de inspeção previstas no regime jurídico da atividade de inspeção da administração direta e indireta do Estado, aprovado pelo [Decreto-Lei n.º 276/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), de 31 de julho, na sua redação atual, adaptado à Região Autónoma dos Açores pelo [Decreto Legislativo Regional n.º 40/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2012-175553), de 8 de outubro.
 
 3 - No caso de violação do disposto no presente diploma, e na demais legislação que o desenvolva, as entidades, órgãos e serviços referidos no n.º 1 levantam o respetivo auto de notícia, tomando, de acordo com a lei, as medidas cautelares necessárias quando, no exercício das suas funções, verificarem ou comprovarem pessoal e diretamente, ainda que por forma não imediata, a prática de qualquer contraordenação, remetendo-o à entidade competente para investigação e instrução dos processos.
 
-4 - Para efeitos do referido no número anterior, ficam atribuídas à Inspeção Regional das Pescas e de Usos Marítimos as competências relativas à investigação, instrução e decisão dos processos contraordenacionais, nos termos estabelecidos na Lei Quadro das Contraordenações Ambientais (LQCA), aprovada pela <a href="https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820"><u>Lei n.º 50/2006</u></a>, de 29 de agosto, na sua redação atual, e, subsidiariamente, no Regime de Ilícito de Mera Ordenação Social, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273"><u>Decreto-Lei n.º 433/82</u></a>, de 27 de outubro, na sua redação atual.
+4 - Para efeitos do referido no número anterior, ficam atribuídas à Inspeção Regional das Pescas e de Usos Marítimos as competências relativas à investigação, instrução e decisão dos processos contraordenacionais, nos termos estabelecidos na Lei Quadro das Contraordenações Ambientais (LQCA), aprovada pela [Lei n.º 50/2006](https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820), de 29 de agosto, na sua redação atual, e, subsidiariamente, no Regime de Ilícito de Mera Ordenação Social, aprovado pelo [Decreto-Lei n.º 433/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273), de 27 de outubro, na sua redação atual.
 
 5 - Sem prejuízo do disposto no número anterior, e no decurso da fase de instrução, pode a Inspeção Regional das Pescas e de Usos Marítimos, sempre que o entenda por conveniente, solicitar o apoio técnico especializado ao serviço executivo do departamento do Governo Regional com competência em matéria de gestão marítima e da biodiversidade e política do mar.
 
 6 - É atribuída ao Inspetor Regional das Pescas e de Usos Marítimos a competência para a decisão e aplicação de coimas e sanções acessórias em matéria de pesca e usos marítimos.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção II — Regime contraordenacional
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 99.º — Regime e âmbito
 
@@ -2291,21 +2291,21 @@ e) Demais entidades, órgãos ou serviços regionais, no âmbito das competênci
 
 2 - A violação do presente diploma constitui contraordenação de natureza ambiental, marinha ou costeira, enquanto facto ilícito e censurável que preencha um tipo legal correspondente à violação de disposições legais e regulamentares aqui previstas, e que consagrem direitos ou imponham deveres, para o qual se comine uma coima.
 
-3 - O disposto no presente diploma não prejudica o regime previsto no <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040"><u>Decreto Legislativo Regional n.º 29/2010/A</u></a>, de 9 de setembro, na sua redação atual, no que se refere à fiscalização e à responsabilidade contraordenacional, incluindo a aplicação do sistema de pontos, para efeitos do disposto no artigo 92.º do <a href="https://data.europa.eu/eli/reg/2009/1224/oj?locale=pt"><u>Regulamento (CE) n.º 1224/2009</u></a>, do Conselho, de 20 de novembro, na sua redação atual.
+3 - O disposto no presente diploma não prejudica o regime previsto no [Decreto Legislativo Regional n.º 29/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2010-309040), de 9 de setembro, na sua redação atual, no que se refere à fiscalização e à responsabilidade contraordenacional, incluindo a aplicação do sistema de pontos, para efeitos do disposto no artigo 92.º do [Regulamento (CE) n.º 1224/2009](https://data.europa.eu/eli/reg/2009/1224/oj?locale=pt), do Conselho, de 20 de novembro, na sua redação atual.
 
-4 - O disposto no presente diploma não prejudica o regime previsto no <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398"><u>Decreto Legislativo Regional n.º 9/2007/A</u></a>, de 19 de abril, na sua redação atual, designadamente no que se refere ao regime contraordenacional e fiscalização.
+4 - O disposto no presente diploma não prejudica o regime previsto no [Decreto Legislativo Regional n.º 9/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2007-519398), de 19 de abril, na sua redação atual, designadamente no que se refere ao regime contraordenacional e fiscalização.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 100.º — Classificação das contraordenações
 
 Para determinação da coima aplicável e tendo em conta a relevância dos direitos e interesses violados, as contraordenações praticadas no âmbito do presente diploma classificam-se em muito graves, graves e leves.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção III — Contraordenações na RAMPA
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 101.º — Especificidades de regime
 
@@ -2313,13 +2313,13 @@ Para determinação da coima aplicável e tendo em conta a relevância dos direi
 
 2 - O regime contraordenacional da RAMPA só é aplicável às novas áreas marinhas protegidas costeiras nos termos que vierem a ser definidos no diploma que proceder à respetiva criação e classificação.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 102.º — Contraordenações muito graves
 
 Consubstancia a prática de uma contraordenação muito grave a violação do disposto no n.º 4 do artigo 43.º, no n.º 4 do artigo 44.º, no artigo 76.º, nas alíneas a), b), e) a g) do n.º 1 e n.º 2 do artigo 77.º e nas alíneas e) a g) do n.º 1 e n.º 2 do artigo 78.º
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 103.º — Contraordenações graves
 
@@ -2339,7 +2339,7 @@ f) Na alínea a), subalíneas i), iii) e ix) da alínea c), subalínea i) da al�
 
 g) Nas subalíneas i), iii) e ix) da alínea c), na subalínea i) da alínea e) e na alínea f) do artigo 82.º
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 104.º — Contraordenações leves
 
@@ -2349,11 +2349,11 @@ a) Alínea b), subalínea ii) e subalíneas iv) a viii) e subalínea x) da alín
 
 b) Alínea a), alínea b), subalíneas ii), iv) a viii) e x) da alínea c), alínea d), subalínea ii) da alínea e) e alínea g) do artigo 82.º
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção IV — Das Coimas
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 105.º — Valor das coimas
 
@@ -2375,13 +2375,13 @@ a) Se praticadas por pessoas singulares, de 200 € (duzentos euros) a 2000 € 
 
 b) Se praticadas por pessoas coletivas, de 2000 € (dois mil euros) a 18 000 € (dezoito mil euros), em caso de negligência, e de 6000 € (seis mil euros) a 36 000 € (trinta e seis mil euros), em caso de dolo.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 106.º — Agravantes da medida da coima
 
 A moldura da coima, nas contraordenações muito graves, graves e leves, é sempre elevada para o dobro, nos seus limites mínimo e máximo, quando o facto ilícito prejudique, de modo irreparável, os valores naturais em presença.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 107.º — Atenuação especial da coima
 
@@ -2395,7 +2395,7 @@ b) Terem decorrido dois anos sobre a prática da contraordenação, mantendo o a
 
 3 - Só pode ser considerada uma única vez a circunstância que, por si mesma ou conjuntamente com outras circunstâncias, der lugar, simultaneamente, a uma atenuação prevista no presente artigo.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 108.º — Punibilidade por dolo e negligência
 
@@ -2403,7 +2403,7 @@ b) Terem decorrido dois anos sobre a prática da contraordenação, mantendo o a
 
 2 - A negligência nas contraordenações é sempre punível.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 109.º — Erro sobre a ilicitude
 
@@ -2411,7 +2411,7 @@ b) Terem decorrido dois anos sobre a prática da contraordenação, mantendo o a
 
 2 - Se o erro lhe for censurável, a coima pode ser especialmente atenuada.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 110.º — Pagamento voluntário da coima
 
@@ -2419,7 +2419,7 @@ b) Terem decorrido dois anos sobre a prática da contraordenação, mantendo o a
 
 2 - Em caso de concurso de contraordenações, pode haver lugar ao pagamento voluntário apenas quando todos os regimes legais aplicáveis prevejam essa possibilidade.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 111.º — Reincidência
 
@@ -2429,7 +2429,7 @@ b) Terem decorrido dois anos sobre a prática da contraordenação, mantendo o a
 
 3 - Em caso de reincidência, os limites mínimo e máximo da coima são elevados em um terço do respetivo valor.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 112.º — Destino das receitas das coimas
 
@@ -2443,7 +2443,7 @@ c) 40 % para os cofres da Região Autónoma dos Açores.
 
 2 - Sempre que a entidade que levantar o auto de notícia for um órgão ou serviço da administração regional, o montante previsto na alínea a) do número anterior constitui receita e reverte para os cofres da Região Autónoma dos Açores e para o FUNDOPESCA, em partes iguais.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 113.º — Sanções acessórias
 
@@ -2461,17 +2461,17 @@ e) Perda de benefícios fiscais ou de benefícios de crédito de que o agente ha
 
 f) Imposição das medidas que se mostrem adequadas à prevenção de danos ambientais, à reposição da situação anterior à contraordenação e à minimização dos efeitos decorrentes da mesma.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 #### Secção V — Cadastro Contraordenacional Regional
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 114.º — Competências
 
 A Inspeção Regional das Pescas e de Usos Marítimos é a entidade competente para manter atualizado um cadastro contraordenacional regional da RAMPA, que tem por objeto o registo e o tratamento das sanções principais e acessórias, bem como das medidas cautelares aplicadas em processo de contraordenação, e, ainda, das decisões judiciais relacionadas com aqueles processos, após decisão definitiva e transito em julgado.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 115.º — Regime
 
@@ -2479,17 +2479,17 @@ A Inspeção Regional das Pescas e de Usos Marítimos é a entidade competente p
 
 2 - Sem prejuízo do disposto no número anterior, nos casos em que a decisão de condenação resulte do concurso de contraordenações em matéria de pescas, são aplicáveis as disposições específicas relativas a registos.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ### Capítulo VIII — Disposições Finais
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 ###### Artigo 116.º — Direito supletivo
 
 1 - São aplicáveis, subsidiariamente ao disposto no presente diploma, os seguintes regimes:
 
-a) Regime jurídico da conservação da natureza e da biodiversidade, aprovado pelo <a href="https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893"><u>Decreto Legislativo Regional n.º 15/2012/A</u></a>, de 2 de abril, ou por diplomas que lhe venham a suceder com o mesmo objeto;
+a) Regime jurídico da conservação da natureza e da biodiversidade, aprovado pelo [Decreto Legislativo Regional n.º 15/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2012-553893), de 2 de abril, ou por diplomas que lhe venham a suceder com o mesmo objeto;
 
 b) Planos de ação das reservas da biosfera, desde que os mesmos contenham opções que possam ter incidências que devam ser consideradas nas áreas marinhas protegidas costeiras;
 
@@ -2499,7 +2499,7 @@ d) Planos de ordenamento da orla costeira, sempre que contenham disposições qu
 
 2 - Para efeitos do disposto no número anterior, em caso de conflito de normas, prevalece aquela que apresente um regime de proteção mais restritivo.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 Aprovado pela Assembleia Legislativa da Região Autónoma dos Açores, na Horta, em 28 de Setembro de 2011.
 
@@ -2513,22 +2513,432 @@ O Representante da República para a Região Autónoma dos Açores, Pedro Manuel
 
 ## Anexo I — Identificação e limites das áreas marinhas protegidas incluídas no Parque Marinho dos Açores
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147056.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147057.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147058.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147059.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147060.png)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
 ## Anexo II — Cartas simplificadas das áreas marinhas protegidas incluídas no Parque Marinho dos Açores
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147061.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147062.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147063.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147064.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147065.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147066.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147067.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147068.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147069.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147070.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147071.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147072.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147073.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901147074.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185375.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185376.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185377.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185378.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185379.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185380.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185381.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185382.png)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
 ## Anexo III — PMA11 - Reserva Natural Marinha do Banco D. João de Castro
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185383.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185384.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185385.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185386.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185387.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185388.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185389.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185390.png)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.
 
 ## Anexo IV — PMA14 - Reserva Natural Marinha do Banco Condor
 
-> Aditado pelo/a Anexo IV do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185391.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185392.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185393.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185394.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185395.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185396.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185397.png)
+
+> Aditado pelo/a Anexo IV do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo V — PMA15 - Reserva Natural Marinha do Banco Princesa Alice
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185398.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185399.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185400.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185401.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185402.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185403.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185404.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185405.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo VI — PMA16 - Reserva Natural Marinha Açores Norte
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185406.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185407.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185408.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185409.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185410.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185411.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185412.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185413.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo VII — PMA22 - Reserva Natural Marinha do Cachalote
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185414.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185415.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185416.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185417.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185418.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185419.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo VIII — PMA24 - Reserva Natural Marinha Diogo de Teive
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185420.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185421.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185422.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185423.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185424.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185425.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo IX — PMA31 - Reserva Natural Marinha dos Ilhéus das Formigas
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185426.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185427.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185428.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185429.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185430.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185431.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185432.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185433.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo X — PMA12-A - Área Marinha Protegida para a gestão de habitats e espécies do Meteor
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185434.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185435.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185436.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185437.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185438.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185439.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XI — PMA13-A - Área marinha protegida para a gestão de habitats e espécies Açores Sudoeste
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185440.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185441.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185442.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185443.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185444.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185445.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185446.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185447.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XII — PMA17 - Área Marinha Protegida para gestão de habitats e espécies Açores Nordeste
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185448.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185449.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185450.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185451.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185452.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XIII — PMA18 - Área Marinha Protegida para gestão de habitats e espécies Açores Este
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185453.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185454.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185455.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185456.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185457.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185458.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XIV — PMA19 - Área Marinha Protegida para gestão de habitats e espécies Açores Sul
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185459.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185460.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185461.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185462.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185463.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XV — PMA20 - Área Marinha Protegida para gestão de habitats e espécies Açores Oeste
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185464.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185465.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185466.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185467.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185468.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XVI — PMA21 - Área Marinha Protegida para gestão de habitats e espécies Alberto do Mónaco
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185469.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185470.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185471.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185472.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185473.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185474.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185475.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XVII — PMA23 - Área Marinha Protegida para Gestão de habitats e espécies do Bugio Norte
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185476.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185477.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185478.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185479.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185480.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185481.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XVIII — PMA25 - Área Marinha Protegida para gestão de habitats e espécies do Gigante
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185482.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185483.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185484.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185485.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185486.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185487.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185488.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185489.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185458.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XIX — PMA26 - Área Marinha Protegida para gestão de habitats e espécies do Óscar
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185490.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185491.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185492.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185493.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185494.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185495.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XX — PMA27 - Área Marinha Protegida para gestão de habitats e espécies do Voador
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185496.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185497.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185498.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185499.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185500.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185501.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XXI — PMA28 - Área Marinha Protegida para gestão de habitats e espécies do Pico Sudoeste
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185502.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185503.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185504.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185505.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185506.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185507.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185508.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XXII — PMA29 - Área Marinha Protegida para gestão de habitats e espécies do Tridente
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185509.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185510.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185511.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185512.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185513.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185514.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.
+
+## Anexo XXIII — PMA30 - Área Marinha Protegida para gestão de habitats e espécies do Mar da Prata Sul
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185515.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185516.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185517.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185518.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185519.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185520.png)
+
+![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/901147128/901185521.png)
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2026-01-01.

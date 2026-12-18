@@ -95,18 +95,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/238/1994/p/cons/20200925/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-143853459
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-143853459
-  retrieved_at: '2026-10-22T13:31:10Z'
+  retrieved_at: '2026-12-18T10:05:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-30T00:00:00Z'
 integrity:
-  source_sha256: 2956105475bdaea1b9deadd1f6875bda290376ed0b14023d6190440854eeee11
+  source_sha256: ebff7c6674345b01b241214c3d609dfb24c2aa46a331eac096d1a8aa2fce30bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:31:10Z'
+  generated_at: '2026-12-18T10:05:13Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-238-94.versoes.json.
 reuse:
   status: permitted
@@ -167,16 +167,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:31:10Z'
+  checked_at: '2026-12-18T10:05:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 238/94
-
-Decreto-Lei n.º 238/94
-
-de 19 de Setembro
 
 Portugal adoptou o sistema métrico decimal em meados do século XIX, conquanto tenham continuado a subsistir as medidas aprovadas pela Lei de Almeirim de 26 de Janeiro de 1575, que em 1814 foram adaptadas ao sistema métrico.
 
@@ -186,13 +182,17 @@ Em 19 de Abril de 1911, são determinadas como padrões legais das unidades de c
 
 Desde então o sistema evoluiu para o sistema internacional de unidades estabelecido na 11.ª Conferência Geral de Pesos e Medidas (1960) e este sofreu, por sua vez, várias alterações, que, contrariamente ao que os outros Estados membros foram sucessivamente fazendo, Portugal não integrou, muito embora se tenha mantido ininterruptamente Estado membro da Conferência Geral de Pesos e Medidas.
 
-Na sequência das resoluções da 19.ª Conferência Geral de Pesos e Medidas (1991) e em harmonia com as Directivas do Conselho n.os <a href="eurlex.asp?ano=1980&id=380L0181" title="Link para Directiva da Comunidade Europeia">80/181/CEE</a>, de 20 de Dezembro de 1979, <a href="eurlex.asp?ano=1985&id=385L0001" title="Link para Directiva da Comunidade Europeia">85/1/CEE</a>, de 18 de Dezembro de 1984, e <a href="eurlex.asp?ano=1989&id=389L0617" title="Link para Directiva da Comunidade Europeia">89/617/CEE</a>, de 27 de Novembro de 1989, impõe-se agora voltar a actualizar a legislação relativa a unidades de medida, sendo, naturalmente, conveniente fazê-lo num único diploma que condense todas as disposições pelas quais esta matéria se deve reger.
+Na sequência das resoluções da 19.ª Conferência Geral de Pesos e Medidas (1991) e em harmonia com as Directivas do Conselho n.os 80/181/CEE, de 20 de Dezembro de 1979, 85/1/CEE, de 18 de Dezembro de 1984, e 89/617/CEE, de 27 de Novembro de 1989, impõe-se agora voltar a actualizar a legislação relativa a unidades de medida, sendo, naturalmente, conveniente fazê-lo num único diploma que condense todas as disposições pelas quais esta matéria se deve reger.
 
 A experiência existente determina que seja dado sentido prático à realização física das unidades de medida, o que se articula com os instrumentos já realizados e em curso no Laboratório Central de Metrologia do Instituto Português da Qualidade. Daí a oportunidade de cometer a este organismo do Ministério da Indústria e Energia a competência para aprovar os padrões legais.
 
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 8/94, de 26 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2020 - Diário da República n.º 188/2020, Série I de 2020-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2020-143741481), em vigor a partir de 2020-09-26
+
+> Retificado pelo/a [Declaração de Rectificação n.º 2/95 - Diário da República n.º 26/1995, 1º Suplemento, Série I-A de 1995-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-1995-276223), em vigor a partir de 1995-01-31
 
 ###### Artigo 1.º — Sistema de unidades de medida legais
 

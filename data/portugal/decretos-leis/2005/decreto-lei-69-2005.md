@@ -78,7 +78,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/69/2005/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34540575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34540575
-  retrieved_at: '2026-10-22T11:50:48Z'
+  retrieved_at: '2026-12-18T10:13:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -89,7 +89,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:48Z'
+  generated_at: '2026-12-18T10:13:55Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-69-2005.versoes.json.
 reuse:
   status: permitted
@@ -135,6 +135,10 @@ relationships:
   target: celex:32001L0095
   label: null
   source: http://data.europa.eu/eli/dir/2001/95/oj
+- type: transposes
+  target: celex:32001L0095
+  label: null
+  source: null
 article_structure:
   article_count: 33
   section_count: 6
@@ -144,7 +148,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:48Z'
+  checked_at: '2026-12-18T10:13:55Z'
   warnings: []
   errors: []
 ---
@@ -153,9 +157,9 @@ validation:
 
 A segurança dos produtos e serviços colocados no mercado constitui elemento fundamental de garantia do respeito pelos direitos dos consumidores consagrados na Constituição e na lei, com especial destaque para o direito à protecção da saúde e da sua segurança física.
 
-A Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0059" title="Link para Directiva da Comunidade Europeia">92/59/CEE</a>, do Conselho, de 29 de Junho, veio introduzir ao nível da Comunidade Europeia uma obrigação geral de segurança dos produtos. Esta directiva foi transposta para o direito nacional através do Decreto-Lei n.º 311/95, de 20 de Novembro, diploma que em Portugal passou a regular, genericamente, a matéria da segurança geral dos produtos, mantendo-se em vigor, no respeitante à segurança dos serviços, as disposições do Decreto-Lei n.º 213/87, de 28 de Maio.
+A Directiva n.º 92/59/CEE, do Conselho, de 29 de Junho, veio introduzir ao nível da Comunidade Europeia uma obrigação geral de segurança dos produtos. Esta directiva foi transposta para o direito nacional através do Decreto-Lei n.º 311/95, de 20 de Novembro, diploma que em Portugal passou a regular, genericamente, a matéria da segurança geral dos produtos, mantendo-se em vigor, no respeitante à segurança dos serviços, as disposições do Decreto-Lei n.º 213/87, de 28 de Maio.
 
-Em finais de 2001, o Parlamento Europeu e o Conselho adoptaram uma nova directiva sobre segurança geral de produtos que, revogando a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0059" title="Link para Directiva da Comunidade Europeia">92/59/CEE</a>, entre outros aspectos, visa abranger todos os produtos colocados no mercado, incluindo aqueles que são utilizados para a prestação de um serviço. A Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Dezembro, relativa à segurança geral dos produtos, estabelece uma clara definição das obrigações dos produtores e dos distribuidores em matéria de segurança geral dos produtos, aprofundando a sua responsabilização, nomeadamente pela inclusão da obrigação de retirada do mercado e de recolha de produtos perigosos junto dos consumidores. Por outro lado, visa assegurar maior transparência através da instituição da obrigação, que incumbe aos produtores e distribuidores, de informar as autoridades e colaborar com elas se os produtos forem perigosos.
+Em finais de 2001, o Parlamento Europeu e o Conselho adoptaram uma nova directiva sobre segurança geral de produtos que, revogando a Directiva n.º 92/59/CEE, entre outros aspectos, visa abranger todos os produtos colocados no mercado, incluindo aqueles que são utilizados para a prestação de um serviço. A Directiva n.º 2001/95/CE, do Parlamento Europeu e do Conselho, de 3 de Dezembro, relativa à segurança geral dos produtos, estabelece uma clara definição das obrigações dos produtores e dos distribuidores em matéria de segurança geral dos produtos, aprofundando a sua responsabilização, nomeadamente pela inclusão da obrigação de retirada do mercado e de recolha de produtos perigosos junto dos consumidores. Por outro lado, visa assegurar maior transparência através da instituição da obrigação, que incumbe aos produtores e distribuidores, de informar as autoridades e colaborar com elas se os produtos forem perigosos.
 
 O presente diploma transpõe para a ordem jurídica nacional a directiva mencionada, criando, ainda, a Comissão de Segurança de Serviços e Bens de Consumo, que sucede nas atribuições à extinta Comissão de Segurança e elege como ponto de contacto nacional, para efeitos do funcionamento do sistema de troca rápida de informações (RAPEX), o Instituto do Consumidor, organismo incumbido de um conjunto de tarefas especificadas.
 
@@ -171,7 +175,7 @@ No desenvolvimento do regime jurídico estabelecido pela Lei n.º 24/96, de 31 d
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma estabelece as garantias de segurança dos produtos e serviços colocados no mercado, transpondo para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Dezembro, relativa à segurança geral dos produtos.
+O presente diploma estabelece as garantias de segurança dos produtos e serviços colocados no mercado, transpondo para a ordem jurídica nacional a Directiva n.º 2001/95/CE, do Parlamento Europeu e do Conselho, de 3 de Dezembro, relativa à segurança geral dos produtos.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -401,7 +405,7 @@ i) A sua retirada efectiva e imediata e ou alerta junto dos consumidores quanto 
 
 ii) Se necessário, a sua recolha junto dos consumidores e a destruição em condições adequadas.
 
-3 - As acções de retirada ou de recolha do produto junto dos consumidores devem ser desencadeadas quando as medidas adoptadas pelo produtor e pelo distribuidor se revelem insuficientes ou na sequência de decisão da Comissão Europeia, de acordo com o procedimento previsto no n.º 2 do artigo 15.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>.
+3 - As acções de retirada ou de recolha do produto junto dos consumidores devem ser desencadeadas quando as medidas adoptadas pelo produtor e pelo distribuidor se revelem insuficientes ou na sequência de decisão da Comissão Europeia, de acordo com o procedimento previsto no n.º 2 do artigo 15.º da Directiva n.º 2001/95/CE.
 
 4 - As deliberações da Comissão que imponham a adopção de quaisquer medidas previstas no n.º 2 do presente artigo devem ser comunicadas ao Instituto do Consumidor para efeitos do artigo 16.º, bem como às autoridades responsáveis pelo controlo de mercado e pelo licenciamento das actividades em causa.
 
@@ -421,7 +425,7 @@ Nos termos do respectivo regimento interno, a Comissão pode delegar no seu pres
 
 ###### Artigo 16.º — Ponto de contacto nacional
 
-Para efeitos de funcionamento do sistema comunitário de troca rápida de informações, adiante designado por RAPEX, nomeadamente de emissão de notificações nos termos dos artigos 11.º e 12.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, é considerado o ponto de contacto nacional, quando não se trate de produtos alimentares, o Instituto do Consumidor, que, em tais enquanto tal:
+Para efeitos de funcionamento do sistema comunitário de troca rápida de informações, adiante designado por RAPEX, nomeadamente de emissão de notificações nos termos dos artigos 11.º e 12.º da Directiva n.º 2001/95/CE, é considerado o ponto de contacto nacional, quando não se trate de produtos alimentares, o Instituto do Consumidor, que, em tais enquanto tal:
 
 a) Notifica à Comissão Europeia as medidas que sejam adoptadas pelas autoridades responsáveis pelo controlo do mercado ou pelos produtores e ou distribuidores relativamente aos produtos colocados no mercado;
 
@@ -463,7 +467,7 @@ c) Decide, atendendo à avaliação efectuada, sobre a necessidade de uma acçã
 
 1 - A classificação, com base na avaliação mencionada no artigo anterior, do risco apresentado pelo produto como grave para a saúde e segurança dos consumidores implica a notificação desse produto à Comissão Europeia no âmbito do RAPEX, no prazo máximo de 10 dias a contar da data da adopção da medida.
 
-2 - No caso de o risco apresentado não ser classificado como grave, o produto sobre o qual se decide tomar ou manter medidas que, nomeadamente, visam restringir a sua colocação no mercado ou impor a sua retirada ou a sua recolha junto dos consumidores é objecto de notificação à Comissão Europeia, no âmbito do artigo 11.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, no prazo máximo de 15 dias a contar da tomada da respectiva medida.
+2 - No caso de o risco apresentado não ser classificado como grave, o produto sobre o qual se decide tomar ou manter medidas que, nomeadamente, visam restringir a sua colocação no mercado ou impor a sua retirada ou a sua recolha junto dos consumidores é objecto de notificação à Comissão Europeia, no âmbito do artigo 11.º da Directiva n.º 2001/95/CE, no prazo máximo de 15 dias a contar da tomada da respectiva medida.
 
 3 - As notificações mencionadas nos números anteriores são realizadas através do envio do formulário de notificação.
 
@@ -475,7 +479,7 @@ c) Decide, atendendo à avaliação efectuada, sobre a necessidade de uma acçã
 
 ###### Artigo 20.º — Notificações remetidas pela Comissão Europeia
 
-As notificações remetidas pela Comissão Europeia ao Instituto do Consumidor, no âmbito do RAPEX e, designadamente, as realizadas ao abrigo dos artigos 11.º e 12.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, são transmitidas às respectivas entidades de controlo de mercado, nomeadamente:
+As notificações remetidas pela Comissão Europeia ao Instituto do Consumidor, no âmbito do RAPEX e, designadamente, as realizadas ao abrigo dos artigos 11.º e 12.º da Directiva n.º 2001/95/CE, são transmitidas às respectivas entidades de controlo de mercado, nomeadamente:
 
 a) Inspecção-Geral das Actividades Económicas e Inspecções Regionais das Actividades Económicas dos Açores e da Madeira, em todos os casos;
 

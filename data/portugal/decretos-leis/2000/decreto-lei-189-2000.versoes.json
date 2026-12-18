@@ -387,7 +387,8 @@
     "106409772",
     "106409773",
     "106423186"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -397,7 +398,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 189/2000\n\nde 12 de Agosto\n\nO Decreto-Lei n.º 306/97, de 11 de Novembro, estabeleceu o regime de colocação no mercado dos dispositivos médicos para diagnóstico in vitro, que constituem uma categoria de dispositivos usados em medicina para o estudo in vitro de amostras provenientes do corpo humano e se destinam a avaliar o estado de saúde ou de doença, determinar a segurança e a compatibilidade na transfusão e na transplantação e monitorizar terapêuticas.\n\nPosteriormente, estabelecendo os requisitos essenciais relativos à fiabilidade destes dispositivos e tendo em consideração a sua finalidade e, ainda, a protecção da saúde dos utilizadores e de terceiros, foi adoptada a Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0079\" title=\"Link para Directiva da Comunidade Europeia\">98/79/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, publicada no Jornal Oficial das Comunidades Europeias, n.º L 331, de 7 de Dezembro de 1998, que harmoniza as disposições nacionais dos Estados membros relativas à concepção, fabrico e colocação no mercado dos dispositivos médicos para diagnóstico in vitro, e que o presente diploma transpõe para o ordenamento jurídico interno.\n\nPrevê aquela directiva que, durante um período transitório de cinco anos após a sua entrada em vigor, podem continuar a ser aplicadas as disposições nacionais sobre a matéria. Assim, é mantido em vigor, pelo mesmo período, o Decreto-Lei n.º 306/97, de 11 de Novembro, introduzindo-se-lhe as alterações indispensáveis à clarificação do procedimento relativo à colocação no mercado de certos dispositivos médicos para diagnóstico in vitro.\n\nFoi ouvido o Instituto Português da Qualidade.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "O Decreto-Lei n.º 306/97, de 11 de Novembro, estabeleceu o regime de colocação no mercado dos dispositivos médicos para diagnóstico in vitro, que constituem uma categoria de dispositivos usados em medicina para o estudo in vitro de amostras provenientes do corpo humano e se destinam a avaliar o estado de saúde ou de doença, determinar a segurança e a compatibilidade na transfusão e na transplantação e monitorizar terapêuticas.\n\nPosteriormente, estabelecendo os requisitos essenciais relativos à fiabilidade destes dispositivos e tendo em consideração a sua finalidade e, ainda, a protecção da saúde dos utilizadores e de terceiros, foi adoptada a Directiva n.º 98/79/CE, do Parlamento Europeu e do Conselho, de 27 de Outubro, publicada no Jornal Oficial das Comunidades Europeias, n.º L 331, de 7 de Dezembro de 1998, que harmoniza as disposições nacionais dos Estados membros relativas à concepção, fabrico e colocação no mercado dos dispositivos médicos para diagnóstico in vitro, e que o presente diploma transpõe para o ordenamento jurídico interno.\n\nPrevê aquela directiva que, durante um período transitório de cinco anos após a sua entrada em vigor, podem continuar a ser aplicadas as disposições nacionais sobre a matéria. Assim, é mantido em vigor, pelo mesmo período, o Decreto-Lei n.º 306/97, de 11 de Novembro, introduzindo-se-lhe as alterações indispensáveis à clarificação do procedimento relativo à colocação no mercado de certos dispositivos médicos para diagnóstico in vitro.\n\nFoi ouvido o Instituto Português da Qualidade.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "106409729": {
    "fragment_id": "106415335",
@@ -413,7 +414,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\nO presente diploma transpõe para o ordenamento jurídico interno a Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0079\" title=\"Link para Directiva da Comunidade Europeia\">98/79/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, relativa aos dispositivos médicos para diagnóstico in vitro, e estabelece as regras a que devem obedecer o fabrico, a comercialização e a entrada em serviço dos dispositivos médicos para diagnóstico in vitro e respectivos acessórios, adiante designados por dispositivos."
+   "markdown": "###### Artigo 1.º — Objecto\n\nO presente diploma transpõe para o ordenamento jurídico interno a Directiva n.º 98/79/CE, do Parlamento Europeu e do Conselho, de 27 de Outubro, relativa aos dispositivos médicos para diagnóstico in vitro, e estabelece as regras a que devem obedecer o fabrico, a comercialização e a entrada em serviço dos dispositivos médicos para diagnóstico in vitro e respectivos acessórios, adiante designados por dispositivos."
   },
   "106409731": {
    "fragment_id": "106415337",

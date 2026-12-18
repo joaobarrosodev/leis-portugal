@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/259-a/1987/p/cons/20210323/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-162173178
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-162173178
-  retrieved_at: '2026-10-22T12:41:14Z'
+  retrieved_at: '2026-12-18T10:02:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 429e5dd3cfe3f4a3deb72e51a2bed0b2f5f35d53af4b3f8ae413339e5d29e73f
+  source_sha256: d11b4a9fc4948667f9bde9b0b35ea576dce58693b5e909167e9861c607e5d524
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:41:14Z'
+  generated_at: '2026-12-18T10:02:54Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-259-a-87.versoes.json.
 reuse:
   status: permitted
@@ -116,6 +116,10 @@ relationships:
   label: Revoga Diploma
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990
   date: '2021-03-23'
+- type: cites
+  target: celex:31986R2239
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 0
@@ -125,28 +129,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:41:14Z'
+  checked_at: '2026-12-18T10:02:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 259-A/87
 
-Decreto-Lei n.º 259-A/87
+O presente decreto-lei visa tornar efectivamente aplicável a Portugal o título II («Abandono definitivo da vinha») do Regulamento (CEE) n.º 2239/86, do Conselho, de 14 de Julho, que institui uma acção comum específica para o melhoramento das estruturas vitivinícolas em Portugal.
 
-de 26 de Junho
-
-O presente decreto-lei visa tornar efectivamente aplicável a Portugal o título II («Abandono definitivo da vinha») do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>, do Conselho, de 14 de Julho, que institui uma acção comum específica para o melhoramento das estruturas vitivinícolas em Portugal.
-
-No entanto, a sua função é predominantemente regulamentadora, na medida em que vem adaptar a legislação comunitária às condições e especificidades próprias do quadro organizacional e legislativo nacional. Por isso, as disposições agora introduzidas assumem uma natureza de complementaridade do título II do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>, do Conselho, ou seja, apenas na matéria relativa ao abandono definitivo da vinha.
+No entanto, a sua função é predominantemente regulamentadora, na medida em que vem adaptar a legislação comunitária às condições e especificidades próprias do quadro organizacional e legislativo nacional. Por isso, as disposições agora introduzidas assumem uma natureza de complementaridade do título II do Regulamento (CEE) n.º 2239/86, do Conselho, ou seja, apenas na matéria relativa ao abandono definitivo da vinha.
 
 Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 ###### Artigo 1.º
 
-A atribuição do prémio de abandono definitivo da cultura da vinha, adiante designado por «prémio», rege-se pelo título II do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>, do Conselho, de 14 de Julho, e pelas disposições do presente diploma.
+A atribuição do prémio de abandono definitivo da cultura da vinha, adiante designado por «prémio», rege-se pelo título II do Regulamento (CEE) n.º 2239/86, do Conselho, de 14 de Julho, e pelas disposições do presente diploma.
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
@@ -172,7 +174,7 @@ b) Estabelecer os critérios de acesso ao prémio instituído;
 
 c) Apreciar os pedidos de candidatura e verificar o seu enquadramento nas normas e critérios técnicos estabelecidos;
 
-d) Fiscalizar o cumprimento do estatuído no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a> e no presente decreto-lei;
+d) Fiscalizar o cumprimento do estatuído no Regulamento (CEE) n.º 2239/86 e no presente decreto-lei;
 
 e) Elaborar o relatório nos termos previstos no n.º 2 do artigo 10.º do Regulamento mencionado na alínea anterior;
 
@@ -200,7 +202,7 @@ d) Efectuar o pagamento do prémio ao viticultor;
 
 e) Promover a cobrança das importâncias que forem devidas pelo viticultor, nos termos do artigo 12.º deste diploma;
 
-f) Centralizar, como interlocutor do Fundo Europeu de Orientação e Garantia Agrícola (FEOGA), Secção Orientação, os processos relativos à atribuição do prémio, por abandono definitivo, organizados pelo IVV, instruindo-os com todos os elementos necessários, por forma a obter o reembolso das despesas efectuadas ao abrigo do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>.
+f) Centralizar, como interlocutor do Fundo Europeu de Orientação e Garantia Agrícola (FEOGA), Secção Orientação, os processos relativos à atribuição do prémio, por abandono definitivo, organizados pelo IVV, instruindo-os com todos os elementos necessários, por forma a obter o reembolso das despesas efectuadas ao abrigo do Regulamento (CEE) n.º 2239/86.
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
@@ -228,9 +230,9 @@ b) Manter a viabilidade económica das estruturas existentes, evitando a criaç�
 
 As candidaturas à obtenção do prémio deverão ainda reunir os seguintes requisitos relativamente às vinhas a abandonar:
 
-a) Não se verificarem os condicionalismos previstos no n.º 5 do artigo 6.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>;
+a) Não se verificarem os condicionalismos previstos no n.º 5 do artigo 6.º do Regulamento (CEE) n.º 2239/86;
 
-b) Estarem as vinhas instaladas em terrenos contemplados na disposição do n.º 4 do artigo 2.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>;
+b) Estarem as vinhas instaladas em terrenos contemplados na disposição do n.º 4 do artigo 2.º do Regulamento (CEE) n.º 2239/86;
 
 c) Abrangerem uma área mínima de 0,10 ha;
 
@@ -262,7 +264,7 @@ Sempre que o viticultor a quem o prémio é atribuído for associado de adega co
 
 - 1 - Sempre que a área da vinha de um viticultor que beneficiou de um prémio de abandono definitivo não constitua a totalidade da superfície vitícola da exploração, o viticultor perde 20% do direito de replantação que resulte de qualquer arranque efectuado nas superfícies vitícolas residuais da exploração posterior à concessão do prémio, tendo, contudo, direito ao pagamento de uma compensação por esta redução.
 
-2 - Os viticultores interessados no pagamento da compensação referida no número anterior, no montante expresso na alínea c) do n.º 2 do artigo 6.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>, do Conselho, deverão enviar os seus pedidos ao IVV, que verifica a conformidade destes e notifica o organismo responsável pelo financiamento da Secção Garantia do FEOGA, que procede ao pagamento ao viticultor.
+2 - Os viticultores interessados no pagamento da compensação referida no número anterior, no montante expresso na alínea c) do n.º 2 do artigo 6.º do Regulamento (CEE) n.º 2239/86, do Conselho, deverão enviar os seus pedidos ao IVV, que verifica a conformidade destes e notifica o organismo responsável pelo financiamento da Secção Garantia do FEOGA, que procede ao pagamento ao viticultor.
 
 > Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 

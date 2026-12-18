@@ -77,7 +77,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/186/2009/p/cons/20171229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518375
-  retrieved_at: '2026-10-22T13:16:39Z'
+  retrieved_at: '2026-12-18T10:20:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-30T00:00:00Z'
@@ -88,7 +88,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:16:39Z'
+  generated_at: '2026-12-18T10:20:26Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-186-2009.versoes.json.
 reuse:
   status: permitted
@@ -136,6 +136,18 @@ relationships:
   target: pt:dre:243747:por
   label: null
   source: http://data.dre.pt/eli/lei/64-a/2008/12/31/p/dre
+- type: transposes
+  target: celex:32008L0008
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0009
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0117
+  label: null
+  source: null
 article_structure:
   article_count: 29
   section_count: 7
@@ -145,22 +157,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:16:39Z'
+  checked_at: '2026-12-18T10:20:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 186/2009
 
-O presente decreto-lei visa transpor para a ordem jurídica interna o artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0008" title="Link para Directiva da Comunidade Europeia">2008/8/CE</a>, do Conselho, e a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0009" title="Link para Directiva da Comunidade Europeia">2008/9/CE</a>, do Conselho, ambas de 12 de Fevereiro, bem como a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0117" title="Link para Directiva da Comunidade Europeia">2008/117/CE</a>, do Conselho, de 16 de Dezembro, todas relativas ao sistema comum do imposto sobre o valor acrescentado (IVA), alterando, a partir de 1 de Janeiro de 2010, o Código do IVA (CIVA), o Regime do IVA nas Transacções Intracomunitárias (RITI) e alguma legislação complementar relativa a este imposto.
+O presente decreto-lei visa transpor para a ordem jurídica interna o artigo 2.º da Directiva n.º 2008/8/CE, do Conselho, e a Directiva n.º 2008/9/CE, do Conselho, ambas de 12 de Fevereiro, bem como a Directiva n.º 2008/117/CE, do Conselho, de 16 de Dezembro, todas relativas ao sistema comum do imposto sobre o valor acrescentado (IVA), alterando, a partir de 1 de Janeiro de 2010, o Código do IVA (CIVA), o Regime do IVA nas Transacções Intracomunitárias (RITI) e alguma legislação complementar relativa a este imposto.
 
-Em matéria de regras de localização das prestações de serviços, a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0008" title="Link para Directiva da Comunidade Europeia">2008/8/CE</a>, do Conselho, de 12 de Fevereiro, implica significativas alterações ao artigo 6.º do CIVA, em particular no tratamento das prestações de serviços de carácter transnacional, introduzindo, desde logo, duas regras gerais de localização. No que concerne à anterior regra geral de localização, que define como critério de conexão o lugar da sede, estabelecimento estável ou domicílio do prestador dos serviços, a mesma passa a ser exclusivamente aplicável quando o destinatário dos serviços não seja um sujeito passivo do IVA. Nas prestações de serviços que tenham como destinatários sujeitos passivos do imposto, a regra geral de localização passa a atender ao lugar em que estes disponham da respectiva sede, de um estabelecimento estável ou do domicílio fiscal. Assim, a título de exemplo, nos serviços prestados entre sujeitos passivos estabelecidos em Estados membros diferentes, o correspondente lugar de tributação, quando for aplicável a referida regra geral, passa a ser o Estado membro em que o destinatário dos serviços esteja estabelecido. Paralelamente, em relação a este tipo de serviços de âmbito transnacional, alarga-se o âmbito da regra de inversão do sujeito passivo, atribuindo-se ao destinatário dos mesmos a obrigação de liquidação do IVA devido e da sua entrega ao Estado, sem prejuízo, porém, da dedução do imposto a que esse mesmo sujeito passivo tenha direito nos termos gerais.
+Em matéria de regras de localização das prestações de serviços, a Directiva n.º 2008/8/CE, do Conselho, de 12 de Fevereiro, implica significativas alterações ao artigo 6.º do CIVA, em particular no tratamento das prestações de serviços de carácter transnacional, introduzindo, desde logo, duas regras gerais de localização. No que concerne à anterior regra geral de localização, que define como critério de conexão o lugar da sede, estabelecimento estável ou domicílio do prestador dos serviços, a mesma passa a ser exclusivamente aplicável quando o destinatário dos serviços não seja um sujeito passivo do IVA. Nas prestações de serviços que tenham como destinatários sujeitos passivos do imposto, a regra geral de localização passa a atender ao lugar em que estes disponham da respectiva sede, de um estabelecimento estável ou do domicílio fiscal. Assim, a título de exemplo, nos serviços prestados entre sujeitos passivos estabelecidos em Estados membros diferentes, o correspondente lugar de tributação, quando for aplicável a referida regra geral, passa a ser o Estado membro em que o destinatário dos serviços esteja estabelecido. Paralelamente, em relação a este tipo de serviços de âmbito transnacional, alarga-se o âmbito da regra de inversão do sujeito passivo, atribuindo-se ao destinatário dos mesmos a obrigação de liquidação do IVA devido e da sua entrega ao Estado, sem prejuízo, porém, da dedução do imposto a que esse mesmo sujeito passivo tenha direito nos termos gerais.
 
 No entanto, como é natural, as regras gerais atrás assinaladas comportam várias excepções, aplicáveis a certos serviços especificamente identificados, os quais, pela sua natureza, atenta a preocupação de assegurar, tanto quanto possível, a respectiva tributação no país de consumo, justificam a consagração de critérios de conexão diversos dos que constituem as regras gerais de localização das prestações de serviços. Algumas dessas excepções afastam ambas as regras gerais, como sucede, entre outros, nos serviços relacionados com bens imóveis, nos serviços de transporte de passageiros, nos serviços de restauração e na locação de curta duração de meios de transporte. Outras derrogam apenas a regra geral referente aos serviços prestados a destinatários que não são sujeitos passivos do imposto. Encontram-se neste caso, por exemplo, o transporte de bens, incluindo os serviços acessórios deste, e os trabalhos e peritagens relativos a bens móveis corpóreos, assim como um conjunto de serviços que sejam prestados a destinatários estabelecidos fora da Comunidade Europeia, que já vinham anteriormente enumerados no n.º 8 do artigo 6.º do CIVA.
 
-Um outro aspecto relevante da alteração à legislação do IVA, introduzida por este decreto-lei, consiste na criação de um novo regime de reembolso a sujeitos passivos que suportam IVA em aquisições de bens e serviços, ou em importações, realizadas em Estados membros onde não disponham de sede, estabelecimento estável ou domicílio fiscal. As novas regras nesta matéria definem procedimentos de reembolso mais desburocratizados em relação aos até agora vigentes, mediante, nomeadamente, o recurso a um sistema electrónico de recepção e de processamento dos pedidos de reembolso. Estas alterações ditam a necessidade de proceder à revogação do Decreto-Lei n.º 408/87, de 31 de Dezembro, aprovando em sua substituição o «Regime de reembolso do IVA a sujeitos passivos não estabelecidos no Estado membro de reembolso», publicado em anexo ao presente decreto-lei. A revogação do Decreto-Lei n.º 408/87, de 31 de Dezembro, implica também a passagem para este novo regime das disposições relativas ao reembolso do imposto a empresas não estabelecidas em qualquer Estado membro da Comunidade, assegurando, assim, com as necessárias adaptações, a manutenção na ordem jurídica interna das regras decorrentes da Directiva n.º <a href="eurlex.asp?ano=1986&id=386L0560" title="Link para Directiva da Comunidade Europeia">86/560/CEE</a>, do Conselho, de 17 de Novembro (por vezes identificada por «Décima Terceira Directiva»).
+Um outro aspecto relevante da alteração à legislação do IVA, introduzida por este decreto-lei, consiste na criação de um novo regime de reembolso a sujeitos passivos que suportam IVA em aquisições de bens e serviços, ou em importações, realizadas em Estados membros onde não disponham de sede, estabelecimento estável ou domicílio fiscal. As novas regras nesta matéria definem procedimentos de reembolso mais desburocratizados em relação aos até agora vigentes, mediante, nomeadamente, o recurso a um sistema electrónico de recepção e de processamento dos pedidos de reembolso. Estas alterações ditam a necessidade de proceder à revogação do Decreto-Lei n.º 408/87, de 31 de Dezembro, aprovando em sua substituição o «Regime de reembolso do IVA a sujeitos passivos não estabelecidos no Estado membro de reembolso», publicado em anexo ao presente decreto-lei. A revogação do Decreto-Lei n.º 408/87, de 31 de Dezembro, implica também a passagem para este novo regime das disposições relativas ao reembolso do imposto a empresas não estabelecidas em qualquer Estado membro da Comunidade, assegurando, assim, com as necessárias adaptações, a manutenção na ordem jurídica interna das regras decorrentes da Directiva n.º 86/560/CEE, do Conselho, de 17 de Novembro (por vezes identificada por «Décima Terceira Directiva»).
 
-Por último, no que se refere às medidas de combate à fraude e à evasão fiscal, com particular incidência no domínio das operações intracomunitárias, o presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0117" title="Link para Directiva da Comunidade Europeia">2008/117/CE</a>. Em face das novas regras comunitárias relativas à periodicidade das declarações recapitulativas das operações intracomunitárias, que passam a abranger também as prestações de serviços de carácter intracomunitário, bem como da necessidade da sua desanexação das declarações periódicas de imposto, o presente decreto-lei procede à alteração do artigo 30.º do RITI e introduz os necessários ajustamentos noutras disposições desse regime e no n.º 16 do artigo 29.º do CIVA.
+Por último, no que se refere às medidas de combate à fraude e à evasão fiscal, com particular incidência no domínio das operações intracomunitárias, o presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2008/117/CE. Em face das novas regras comunitárias relativas à periodicidade das declarações recapitulativas das operações intracomunitárias, que passam a abranger também as prestações de serviços de carácter intracomunitário, bem como da necessidade da sua desanexação das declarações periódicas de imposto, o presente decreto-lei procede à alteração do artigo 30.º do RITI e introduz os necessários ajustamentos noutras disposições desse regime e no n.º 16 do artigo 29.º do CIVA.
 
 Assim:
 
@@ -168,7 +180,7 @@ No uso da autorização legislativa concedida pelo artigo 118.º da Lei n.º 64-
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei procede à transposição para a ordem jurídica interna do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0008" title="Link para Directiva da Comunidade Europeia">2008/8/CE</a>, do Conselho, da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0009" title="Link para Directiva da Comunidade Europeia">2008/9/CE</a>, do Conselho, ambas de 12 de Fevereiro, e da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0117" title="Link para Directiva da Comunidade Europeia">2008/117/CE</a>, do Conselho, de 16 de Dezembro, relativas ao sistema comum do imposto sobre o valor acrescentado (IVA), introduzindo alterações na legislação do IVA.
+O presente decreto-lei procede à transposição para a ordem jurídica interna do artigo 2.º da Directiva n.º 2008/8/CE, do Conselho, da Directiva n.º 2008/9/CE, do Conselho, ambas de 12 de Fevereiro, e da Directiva n.º 2008/117/CE, do Conselho, de 16 de Dezembro, relativas ao sistema comum do imposto sobre o valor acrescentado (IVA), introduzindo alterações na legislação do IVA.
 
 ###### Artigo 2.º — Alteração ao Código do IVA
 

@@ -45,10 +45,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2013-07-10'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-183-2009.versoes.json
-  count: 3
+  count: 4
   source_lastmod: '2024-06-25'
   versions:
   - date: '2009-08-10'
@@ -72,6 +72,11 @@ version_history:
     - Altera Anexo I
     - Altera Anexo III
     - Altera Anexo IV
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/183/2009/p/cons/20201210/pt/html
@@ -86,19 +91,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/183/2009/p/cons/20201210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34518175
-  retrieved_at: '2026-10-22T11:48:21Z'
+  retrieved_at: '2026-12-18T10:20:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3dcfb8531912db247237773c5edf9c8f7efdebcd6fb352cecbf967a689e150aa
+  source_sha256: c8dbc223a5eb483dc691ca86892ebed1e9d27eb90504d5e7ebabd993b9eaa013
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:21Z'
-  notes: 3 versão(ões); histórico completo em decreto-lei-183-2009.versoes.json.
+  generated_at: '2026-12-18T10:20:23Z'
+  notes: 4 versão(ões); histórico completo em decreto-lei-183-2009.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -187,6 +192,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32006L0021
+  label: null
+  source: null
+- type: transposes
   target: celex:32011L0097
   label: null
   source: null
@@ -199,20 +208,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:21Z'
+  checked_at: '2026-12-18T10:20:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 183/2009
 
-Desde a publicação do Decreto-Lei n.º 152/2002, de 23 de Maio, o qual procedeu à transposição para a ordem jurídica nacional da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0031" title="Link para Directiva da Comunidade Europeia">1999/31/CE</a>, do Conselho, de 26 de Abril, relativa à deposição de resíduos em aterros, o sector nacional dos resíduos evoluiu significativamente, estando hoje melhor estruturado e capacitado para a plena aplicação do princípio comunitário da hierarquia das operações da gestão de resíduos. Actualmente, o País encontra-se dotado de uma rede de operadores licenciados para a gestão de resíduos e de um conjunto de entidades gestoras de fluxos específicos que orientam as respectivas actividades para a maximização da reciclagem e da valorização, tendo vindo a assistir-se a um reforço substancial da capacidade nacional de valorização material, orgânica e energética de resíduos.
+Desde a publicação do Decreto-Lei n.º 152/2002, de 23 de Maio, o qual procedeu à transposição para a ordem jurídica nacional da Directiva n.º 1999/31/CE, do Conselho, de 26 de Abril, relativa à deposição de resíduos em aterros, o sector nacional dos resíduos evoluiu significativamente, estando hoje melhor estruturado e capacitado para a plena aplicação do princípio comunitário da hierarquia das operações da gestão de resíduos. Actualmente, o País encontra-se dotado de uma rede de operadores licenciados para a gestão de resíduos e de um conjunto de entidades gestoras de fluxos específicos que orientam as respectivas actividades para a maximização da reciclagem e da valorização, tendo vindo a assistir-se a um reforço substancial da capacidade nacional de valorização material, orgânica e energética de resíduos.
 
 Neste sentido, entende-se que o desenvolvimento do sector não será certamente alheio às reformas que têm vindo a ser introduzidas ao nível do quadro legal aplicável, nomeadamente através do regime geral da gestão dos resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro, que cria instrumentos estruturantes e inovadores de incentivo à reciclagem e valorização, com destaque para a taxa de gestão de resíduos, e do regime jurídico da gestão dos resíduos de construção e demolição, aprovado pelo Decreto-Lei n.º 46/2008, de 12 de Março, que concretiza a política de prevenção e valorização para este fluxo, condicionando de forma significativa a sua deposição em aterro.
 
-Não obstante o manifesto esforço de adaptação do sector a elevados padrões de exigência ambiental, importa dar continuidade à política de promoção da reciclagem e valorização, tendo em vista o cumprimento da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0098" title="Link para Directiva da Comunidade Europeia">2008/98/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos, que fixa metas de reciclagem particularmente exigentes, designadamente para resíduos urbanos e de construção e demolição.
+Não obstante o manifesto esforço de adaptação do sector a elevados padrões de exigência ambiental, importa dar continuidade à política de promoção da reciclagem e valorização, tendo em vista o cumprimento da Directiva n.º 2008/98/CE, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos, que fixa metas de reciclagem particularmente exigentes, designadamente para resíduos urbanos e de construção e demolição.
 
-Foi ainda identificada a necessidade de garantir a total conformidade da legislação nacional com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0031" title="Link para Directiva da Comunidade Europeia">1999/31/CE</a>, do Conselho, de 26 de Abril, alterada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1882" title="Link para Regulamento da Comunidade Europeia">1882/2003</a>, do Parlamento Europeu e do Conselho, de 29 de Setembro, designadamente no que se refere ao âmbito de aplicação, aos conceitos, ao conteúdo das licenças, às obrigações de reporte e registo, ao prazo de adaptação aos requisitos da directiva e às medidas de redução dos riscos para o ambiente.
+Foi ainda identificada a necessidade de garantir a total conformidade da legislação nacional com a Directiva n.º 1999/31/CE, do Conselho, de 26 de Abril, alterada pelo Regulamento (CE) n.º 1882/2003, do Parlamento Europeu e do Conselho, de 29 de Setembro, designadamente no que se refere ao âmbito de aplicação, aos conceitos, ao conteúdo das licenças, às obrigações de reporte e registo, ao prazo de adaptação aos requisitos da directiva e às medidas de redução dos riscos para o ambiente.
 
 Todas estas circunstâncias aconselharam a revisão do quadro legal aplicável à deposição de resíduos em aterro, numa lógica, por um lado, de reforço das medidas de promoção da reciclagem e da valorização e de adaptação da operação de deposição de resíduos em aterro a elevados padrões de exigência ambiental e, por outro, de harmonização legislativa e de simplificação e economia processual.
 
@@ -220,7 +229,7 @@ Neste enquadramento, salientam-se diversas alterações introduzidas pelo decret
 
 É reforçada a aplicação do princípio da hierarquia de gestão de resíduos, prevendo a minimização da deposição em aterro de resíduos que tenham potencial de reciclagem e valorização, através de restrições à admissão de resíduos a incluir na respectiva licença em prazo pré-determinado.
 
-No que especificamente concerne à valorização de resíduos urbanos biodegradáveis - pese embora o progressivo e consistente incremento da capacidade nacional instalada ao nível de unidades de tratamento mecânico e ou biológico - a necessidade introdução de ajustamentos físicos e financeiros a diversos projectos de investimento imprescindíveis para o cumprimento das metas de desvio de aterro estabelecidas no Decreto-Lei n.º 152/2002, de 23 de Maio, veio aconselhar a respectiva recalendarização, no uso da faculdade derrogatória consagrada na Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0031" title="Link para Directiva da Comunidade Europeia">1999/31/CE</a>, do Conselho, de 26 de Abril, a exemplo do adoptado noutros Estados membros.
+No que especificamente concerne à valorização de resíduos urbanos biodegradáveis - pese embora o progressivo e consistente incremento da capacidade nacional instalada ao nível de unidades de tratamento mecânico e ou biológico - a necessidade introdução de ajustamentos físicos e financeiros a diversos projectos de investimento imprescindíveis para o cumprimento das metas de desvio de aterro estabelecidas no Decreto-Lei n.º 152/2002, de 23 de Maio, veio aconselhar a respectiva recalendarização, no uso da faculdade derrogatória consagrada na Directiva n.º 1999/31/CE, do Conselho, de 26 de Abril, a exemplo do adoptado noutros Estados membros.
 
 Ainda na perspectiva da maximização da reciclagem e da valorização, cria-se um enquadramento para a recuperação dos resíduos potencialmente valorizáveis encaminhados para aterro, admitindo-se a deposição temporária em célula específica desde que devidamente justificada e desde que identificado o local de destino.
 
@@ -234,7 +243,7 @@ Procede-se a uma articulação deste regime jurídico com os referentes à avali
 
 São definidas as normas relativas à aplicação do regime jurídico ora aprovado a aterros já licenciados ou em funcionamento, bem como as relativas ao dever de registo e informação sobre as licenças emitidas.
 
-No que respeita às regras de admissão de resíduos em aterro, as mesmas são ajustadas tendo em consideração a Decisão n.º <a href="eurlex.asp?ano=2003&id=303D0033" title="Link para Decisão da Comunidade Europeia">2003/33/CE</a>, do Conselho, de 19 de Dezembro de 2002.
+No que respeita às regras de admissão de resíduos em aterro, as mesmas são ajustadas tendo em consideração a Decisão n.º 2003/33/CE, do Conselho, de 19 de Dezembro de 2002.
 
 Finalmente, actualiza-se o regime contra-ordenacional à luz do disposto na lei quadro das contra-ordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de Agosto.
 
@@ -244,7 +253,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 1.º — Objecto
 
@@ -257,6 +270,8 @@ b) Os requisitos gerais a observar na concepção, construção, exploração, e
 2 - O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º 1999/31/CE, do Conselho, de 26 de abril de 1999, relativa à deposição de resíduos em aterros, alterada pelo Regulamento (CE) n.º 1882/2003, do Parlamento Europeu e do Conselho, de 29 de setembro, e pela Diretiva n.º 2011/97/UE, do Conselho, de 5 de dezembro de 2011, no que respeita a critérios específicos relativos à armazenagem de mercúrio metálico considerado resíduo, e aplica a Decisão n.º 2003/33/CE, do Conselho, de 19 de dezembro de 2002.
 
 3 - O presente decreto-lei não prejudica o disposto no regime da prevenção e controlo integrados da poluição, aprovado pelo Decreto-Lei n.º 173/2008, de 26 de Agosto, quando aplicável.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10
 
@@ -276,11 +291,15 @@ d) Deposição de lamas de dragagem não perigosas nas margens de pequenos curso
 
 e) Deposição de solos e rochas e de resíduos, resultantes da prospecção e exploração de depósitos e massas minerais ou de actividades destinadas à transformação de produtos dela resultantes, inclusive nos casos em que aquela deposição ocorra no âmbito da actividade de requalificação ou recuperação ambiental de antigas áreas mineiras degradadas e abandonadas, integrada em planos e projectos aprovados ao abrigo do Decreto-Lei n.º 198-A/2001, de 6 de Julho.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 3.º — Objectivos e caracterização
 
 1 - O presente decreto-lei tem por objectivos evitar ou reduzir os efeitos negativos sobre o ambiente da deposição de resíduos em aterro, quer à escala local, em especial a poluição das águas superficiais e subterrâneas, do solo e da atmosfera, quer à escala global, em particular o efeito de estufa, bem como quaisquer riscos para a saúde humana.
 
 2 - A deposição de resíduos em aterro, prevista no presente decreto-lei, constitui uma operação de gestão de resíduos nos termos do regime geral de gestão de resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 4.º — Definições
 
@@ -342,7 +361,11 @@ b) A armazenagem de resíduos antes da sua valorização ou tratamento, por um p
 
 c) A armazenagem de resíduos antes da sua eliminação, por um período inferior a um ano.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo II — Deposição de resíduos em aterro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 5.º — Resíduos admissíveis em aterros
 
@@ -354,19 +377,23 @@ b) Respeitarem os critérios de admissão definidos no presente decreto-lei, par
 
 2 - Excepcionam-se da alínea a) do número anterior os resíduos inertes cujo tratamento não seja tecnicamente viável ou os resíduos cujo tratamento se comprove não contribuir para os objectivos estabelecidos no artigo 3.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 6.º — Resíduos não admissíveis em aterros
 
 1 - Não podem ser depositados em aterro os seguintes resíduos:
 
 a) Resíduos líquidos;
 
-b) Resíduos que, nas condições de aterro, são explosivos, corrosivos, oxidantes, muito inflamáveis ou inflamáveis na acepção da Lista Europeia de Resíduos, aprovada pela Portaria n.º 209/2004, de 3 de Março, e da Decisão n.º <a href="eurlex.asp?ano=2000&id=300D0532" title="Link para Decisão da Comunidade Europeia">2000/532/CE</a>, da Comissão, de 3 de Maio, alterada pelas Decisões n.os <a href="eurlex.asp?ano=2001&id=301D0118" title="Link para Decisão da Comunidade Europeia">2001/118/CE</a>, da Comissão, de 16 de Janeiro, <a href="eurlex.asp?ano=2001&id=301D0119" title="Link para Decisão da Comunidade Europeia">2001/119/CE</a>, da Comissão, de 22 de Janeiro, e <a href="eurlex.asp?ano=2001&id=301D0573" title="Link para Decisão da Comunidade Europeia">2001/573/CE</a>, da Comissão, de 23 de Julho;
+b) Resíduos que, nas condições de aterro, são explosivos, corrosivos, oxidantes, muito inflamáveis ou inflamáveis na acepção da Lista Europeia de Resíduos, aprovada pela Portaria n.º 209/2004, de 3 de Março, e da Decisão n.º 2000/532/CE, da Comissão, de 3 de Maio, alterada pelas Decisões n.os 2001/118/CE, da Comissão, de 16 de Janeiro, 2001/119/CE, da Comissão, de 22 de Janeiro, e 2001/573/CE, da Comissão, de 23 de Julho;
 
 c) Resíduos hospitalares, de acordo com os critérios estabelecidos no plano específico de gestão de resíduos hospitalares;
 
 d) Pneus usados, com excepção dos pneus utilizados como elementos de protecção em aterros e dos pneus que tenham um diâmetro exterior superior a 1400 mm.
 
 2 - É proibida a diluição ou a mistura de resíduos com o único objectivo de os tornar conformes com os critérios de admissão em aterro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 7.º — Aplicação do princípio da hierarquia de gestão de resíduos
 
@@ -375,6 +402,8 @@ d) Pneus usados, com excepção dos pneus utilizados como elementos de protecç�
 2 - Os resíduos com potencial de reciclagem e valorização, para efeitos do disposto no número anterior, são definidos por portaria do membro do Governo responsável pela área do ambiente, tendo em conta o disposto no plano nacional de gestão de resíduos e nos planos específicos de gestão de resíduos.
 
 3 - Para efeitos do disposto no n.º 1, as licenças para a operação de deposição de resíduos em aterro, emitidas até à data de entrada em vigor da portaria referida no número anterior, devem ser revistas pelas respectivas entidades licenciadoras no prazo máximo de 2 anos após a publicação da mesma.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 8.º — Estratégia de redução dos resíduos urbanos biodegradáveis em aterro
 
@@ -386,6 +415,8 @@ b) Até Julho de 2020 os resíduos urbanos biodegradáveis destinados a aterro d
 
 2 - A Agência Portuguesa do Ambiente (APA), em articulação com as comissões de coordenação e desenvolvimento regional (CCDR), assegura a monitorização dos objectivos referidos no número anterior.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 9.º — Estratégia para a recuperação de resíduos valorizáveis de aterro
 
 1 - Os resíduos potencialmente valorizáveis encaminhados para aterro ou aí depositados podem ser recuperados para efeitos de valorização.
@@ -394,7 +425,11 @@ b) Até Julho de 2020 os resíduos urbanos biodegradáveis destinados a aterro d
 
 3 - A operação referida no número anterior carece de comunicação prévia a efectuar pelo operador à entidade licenciadora, com uma antecedência não inferior a 10 dias, mediante a apresentação de informação que, designadamente, fundamente a necessidade de deposição temporária, as condições técnicas de deposição, a duração e a identificação das unidades de destino.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo III — Classificação e requisitos técnicos de aterros
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 10.º — Classificação de aterros
 
@@ -406,13 +441,21 @@ b) Aterros para resíduos não perigosos;
 
 c) Aterros para resíduos perigosos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 11.º — Requisitos técnicos dos aterros
 
 Os aterros, em função da respectiva classe, estão sujeitos ao cumprimento dos requisitos técnicos constantes do anexo i ao presente decreto-lei, do qual faz parte integrante, referentes à localização, ao controlo de emissões e protecção do solo e das águas, à estabilidade, aos equipamentos, às instalações e infra-estruturas de apoio e ao encerramento e integração paisagística.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo IV — Licenciamento da operação de deposição de resíduos em aterro
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 #### Secção I — Disposições gerais relativas ao licenciamento da operação de deposição de resíduos em aterro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 12.º — Regime de licenciamento da operação de deposição de resíduos em aterro
 
@@ -421,6 +464,8 @@ Os aterros, em função da respectiva classe, estão sujeitos ao cumprimento dos
 2 - O licenciamento da operação de deposição de resíduos em aterro abrange as fases de concepção, construção, exploração, encerramento e pós-encerramento do aterro.
 
 3 - Qualquer modificação ou ampliação de um aterro que seja susceptível de produzir efeitos nocivos e significativos nas pessoas ou no ambiente ou cuja ampliação, em si mesma, corresponda aos limiares estabelecidos para aterros no anexo i do regime de prevenção e controlo integrados da poluição, aprovado pelo Decreto-Lei n.º 173/2008, de 26 de Agosto, determina um novo procedimento de licenciamento nos termos dos artigos 17.º a 27.º
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-21
 
@@ -454,6 +499,8 @@ a) (euro) 250 000, no caso de aterros de resíduos inertes; ou
 
 b) (euro) 1 000 000, no caso de aterros de resíduos não perigosos ou de aterros de resíduos perigosos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-21
 
 ###### Artigo 14.º — Entidades licenciadoras da operação de deposição de resíduos em aterro
@@ -470,9 +517,13 @@ ii) Se destine exclusivamente à deposição de resíduos produzidos nesse estab
 
 c) As CCDR, nos restantes casos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 15.º — Articulação com o regime jurídico de urbanização e edificação
 
 Sempre que a instalação do aterro envolva a realização de operação urbanística sujeita a controlo prévio nos termos do regime jurídico de urbanização e edificação (RJUE), aprovado pelo Decreto-Lei n.º 555/99, de 16 de Dezembro, o requerente pode apresentar à câmara municipal competente, antes de iniciado o procedimento de licenciamento previsto no presente capítulo, pedido de licença ou comunicação prévia, o qual apenas pode ser decidido pela câmara municipal após a decisão favorável ou favorável condicionada da entidade licenciadora relativa à aprovação do projecto a que se refere o artigo 21.º
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 16.º — Localização do aterro
 
@@ -486,7 +537,11 @@ b) O aterro se localize em área expressamente destinada a esse uso prevista em 
 
 c) O aterro esteja inserido num estabelecimento sujeito ao regime de exercício da actividade industrial, cuja localização tenha sido apreciada no âmbito do respectivo procedimento para instalação e exploração de estabelecimento industrial.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 #### Secção II — Procedimento de licenciamento da operação de deposição de resíduos em aterro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 17.º — Pedido de licença da operação de deposição de resíduos em aterro
 
@@ -514,6 +569,8 @@ g) Outros elementos tidos como relevantes pelo requerente para a apreciação do
 
 5 - Sem prejuízo no disposto na alínea a) do n.º 2 do artigo 19.º, a entidade licenciadora rejeita liminarmente o pedido de licença se o mesmo não estiver acompanhado de todos os elementos instrutórios cuja junção é obrigatória.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 18.º — Aterros sujeitos a avaliação de impacte ambiental
 
 1 - No caso de um aterro sujeito a AIA, nos termos do regime jurídico de AIA, aprovado pelo Decreto-Lei n.º 69/2000, de 3 de Maio, o pedido de licença para a operação de deposição de resíduos em aterro é entregue após:
@@ -529,6 +586,8 @@ d) O decurso do prazo necessário para deferimento tácito nos termos previstos 
 2 - Por opção do operador, o procedimento de licenciamento da operação de deposição de resíduos em aterro pode decorrer em simultâneo com o procedimento de AIA desde que este seja relativo a um projecto de execução.
 
 3 - No caso referido no número anterior o procedimento de licenciamento da operação de deposição de resíduos em aterro inicia-se logo que seja emitida a declaração de conformidade do estudo de impacte ambiental, nos termos do n.º 4 do artigo 13.º do regime jurídico da avaliação de impacte ambiental, aprovado pelo Decreto-Lei n.º 69/2000, de 3 de Maio.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 19.º — Instrução do pedido de licenciamento da operação de deposição de resíduos em aterro
 
@@ -548,6 +607,8 @@ b) Indefere liminarmente o pedido, com a consequente extinção do procedimento,
 
 6 - Não ocorrendo indeferimento liminar ou não se verificando a situação referida na alínea a) do n.º 2 considera-se que o pedido de licença foi correctamente instruído.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 20.º — Consultas
 
 1 - No prazo de cinco dias após a regular instrução do pedido de licença nos termos do artigo anterior, a entidade licenciadora promove a consulta das entidades públicas que, nos termos da lei, devam pronunciar-se sobre o pedido de licença, nomeadamente a administração de região hidrográfica (ARH) e a CCDR territorialmente competentes, se não tiverem sido já consultadas no âmbito dos procedimentos estabelecidos no regime jurídico de AIA, aprovado pelo Decreto-Lei n.º 69/2000, de 3 de Maio, ou no regime de prevenção e controlo integrados da poluição, aprovado pelo Decreto-Lei n.º 173/2008, de 26 de Agosto, quando aplicáveis.
@@ -557,6 +618,8 @@ b) Indefere liminarmente o pedido, com a consequente extinção do procedimento,
 3 - As entidades consultadas nos termos dos números anteriores, pronunciam-se no prazo de 20 dias a contar da data de recepção dos elementos do processo remetidos pela entidade licenciadora, sendo a omissão de pronúncia entendida como parecer favorável.
 
 4 - O parecer emitido pela ARH, nos termos do n.º 1, em matéria da sua competência, é vinculativo.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 21.º — Aprovação do projecto de execução e de exploração do aterro
 
@@ -576,6 +639,8 @@ c) A existência de DIA desfavorável quando o procedimento decorra em simultân
 
 5 - A decisão relativa à aprovação do projecto de execução e de exploração do aterro produz efeitos por um período de dois anos, prorrogável a pedido do requerente, o qual deve ser apresentado à entidade licenciadora nos 30 dias anteriores ao termo do referido período e com fundamento em motivo que não lhe seja imputável.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 22.º — Vistoria
 
 1 - O requerente solicita a realização de uma vistoria com uma antecedência mínima de 40 dias relativamente à data prevista para o início da exploração do aterro.
@@ -594,6 +659,8 @@ b) A verificação do cumprimento das condições previamente estabelecidas, pel
 
 6 - Decorrido o prazo previsto no n.º 4 para a realização da vistoria sem que esta seja realizada, por motivo não imputável ao requerente, a entidade licenciadora é obrigada a proceder à devolução ao requerente do valor da taxa paga com o pedido de realização da vistoria, previsto na alínea c) do n.º 2 do artigo 43.º, que constitua receita da entidade licenciadora.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 23.º — Decisão final de licenciamento da operação de deposição de resíduos em aterro
 
 1 - A entidade licenciadora profere a decisão final sobre o pedido de licença para a operação de deposição de resíduos em aterro no prazo de 10 dias a contar da data da realização da vistoria.
@@ -608,6 +675,8 @@ b) Indeferimento do pedido de licença ambiental, quando exigível.
 
 4 - A entidade licenciadora comunica, no prazo de cinco dias, a decisão ao requerente e às entidades consultadas nos termos do artigo 20.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 24.º — Garantia financeira
 
 1 - No prazo de 15 dias após a comunicação da decisão referida no n.º 4 do artigo anterior o operador presta, junto da entidade licenciadora, uma garantia financeira, nos termos da legislação aplicável, destinada a garantir o integral cumprimento das condições impostas na respectiva licença, incluindo as relativas ao processo de encerramento e ao controlo e manutenção pós-encerramento.
@@ -621,6 +690,8 @@ b) Indeferimento do pedido de licença ambiental, quando exigível.
 5 - A garantia mantém-se em vigor até ser total ou parcialmente cancelada na sequência de comunicação escrita dirigida pela entidade licenciadora à instituição emitente.
 
 6 - Estão dispensadas da constituição da garantia financeira referida nos números anteriores as empresas concessionárias de sistemas multimunicipais de gestão de resíduos que tenham prestado garantia financeira no âmbito dos respectivos contratos de concessão, desde que a referida garantia seja alterada de forma a preencher todos os requisitos exigidos pelos números anteriores.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-21
 
@@ -640,6 +711,8 @@ d) Cancelamento integral, após um período mínimo de manutenção e controlo d
 
 3 - A decisão da entidade licenciadora é notificada ao operador nos 15 dias subsequentes à realização da vistoria.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 26.º — Seguro de responsabilidade civil extracontratual
 
 1 - No mesmo prazo da prestação da garantia financeira, o operador faz prova à entidade licenciadora da subscrição de seguro de responsabilidade civil extracontratual, com efeitos a partir do início da exploração do aterro, que cubra os danos emergentes de poluição súbita e acidental provocados pela deposição de resíduos em aterro e os correspondentes custos de despoluição.
@@ -647,6 +720,8 @@ d) Cancelamento integral, após um período mínimo de manutenção e controlo d
 2 - Até ao final dos trabalhos de manutenção e controlo na fase pós-encerramento do aterro, o operador faz, anualmente, prova da existência do seguro à entidade licenciadora.
 
 3 - As condições mínimas do seguro de responsabilidade civil referido no n.º 1 são definidas por portaria dos membros do Governo responsáveis pelas áreas das finanças e do ambiente.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 27.º — Alvará de licença da operação de deposição de resíduos em aterro
 
@@ -668,6 +743,8 @@ f) O prazo de validade, cujo termo, no caso de aterro abrangido pelo regime de p
 
 g) O prazo para manutenção e controlo pós-encerramento, não inferior a 5 anos no caso de aterros para resíduos inertes e a 30 anos para os restantes classes de aterros, fixado em função do tempo durante o qual o aterro pode representar um perigo potencial para o ambiente ou para a saúde humana tendo em conta o disposto na alínea a) do n.º 3 do artigo 42.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 28.º — Registo das licenças da operação de deposição de resíduos em aterro
 
 1 - A APA organiza e mantém actualizado um registo dos alvarás de licença para a operação de deposição de resíduos em aterro emitidos, com recurso a sistemas electrónicos de registo.
@@ -678,7 +755,11 @@ g) O prazo para manutenção e controlo pós-encerramento, não inferior a 5 ano
 
 4 - As informações relativas ao procedimento de licenciamento, os alvarás de licença e os relatórios de actividade são disponibilizados pelas entidades licenciadoras às autoridades estatísticas nacionais e comunitárias que os solicitem.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 #### Secção III — Vicissitudes da licença da operação de deposição de resíduos em aterro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 29.º — Renovação da licença da operação de deposição de resíduos em aterro
 
@@ -689,6 +770,8 @@ g) O prazo para manutenção e controlo pós-encerramento, não inferior a 5 ano
 3 - A decisão de renovação é proferida no prazo de 30 dias a contar da data de apresentação do requerimento.
 
 4 - Os termos da renovação da licença são averbados no alvará original.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 30.º — Alteração da licença da operação de deposição de resíduos em aterro
 
@@ -701,6 +784,8 @@ b) Por requerimento do operador quando pretenda introduzir uma alteração à ex
 2 - No caso da alínea b) do número anterior, o pedido de alteração é instruído com os elementos relevantes referidos no artigo 17.º
 
 3 - Os termos da alteração da licença são averbados no alvará original.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 31.º — Transmissão da licença da operação de deposição de resíduos em aterro
 
@@ -722,6 +807,8 @@ f) Documentos comprovativos da prestação da garantia financeira e da subscriç
 
 3 - A transmissão da licença é averbada no alvará original.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 32.º — Suspensão e revogação da licença da operação de deposição de resíduos em aterro
 
 1 - A entidade licenciadora pode suspender o alvará de licença da operação de deposição de resíduos em aterro nos seguintes casos:
@@ -740,6 +827,8 @@ c) Não adopção das medidas preventivas adequadas ao combate à poluição atr
 
 3 - A entidade licenciadora procede ao averbamento, no respectivo processo, da suspensão ou revogação da licença.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 33.º — Caducidade da licença da operação de deposição de resíduos em aterro
 
 1 - A licença da operação de deposição de resíduos em aterro caduca caso a exploração do aterro não seja iniciada no prazo de um ano a contar da data da emissão do alvará.
@@ -748,7 +837,11 @@ c) Não adopção das medidas preventivas adequadas ao combate à poluição atr
 
 3 - A entidade licenciadora procede ao averbamento, no respectivo processo, da caducidade da licença.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo V — Admissão de resíduos em aterro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 34.º — Critérios de admissão de resíduos por classes de aterros
 
@@ -764,6 +857,8 @@ c) Resíduos perigosos estáveis, não reactivos, nomeadamente os solidificados 
 
 3 - Nos aterros para resíduos perigosos só podem ser depositados resíduos perigosos que satisfaçam os critérios de admissão estabelecidos no n.º 3 da parte B do anexo iv ao presente decreto-lei.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 35.º — Processo de admissão de resíduos em aterro
 
 1 - O processo de admissão de um resíduo em aterro compreende os seguintes níveis de verificação, nos termos previstos no anexo iv ao presente decreto-lei, do qual faz parte integrante:
@@ -776,17 +871,19 @@ c) Verificação no local pelo operador.
 
 2 - Se a caracterização básica e a verificação da conformidade de um resíduo demonstrar que este satisfaz os critérios para a classe de aterro em causa, o operador emite um certificado de aceitação cuja validade não pode exceder um ano.
 
-3 - No acto de recepção de uma carga de resíduos transportada o operador emite um comprovativo da respectiva recepção e verifica a conformidade da documentação que a acompanha, incluindo o certificado de aceitação, as guias de acompanhamento do transporte de resíduos, e sempre que aplicável, os documentos exigidos nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, e no Decreto-Lei n.º 45/2008, de 11 de Março.
+3 - No acto de recepção de uma carga de resíduos transportada o operador emite um comprovativo da respectiva recepção e verifica a conformidade da documentação que a acompanha, incluindo o certificado de aceitação, as guias de acompanhamento do transporte de resíduos, e sempre que aplicável, os documentos exigidos nos termos do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, e no Decreto-Lei n.º 45/2008, de 11 de Março.
 
 4 - Sempre que tal se justifique, para verificação da conformidade do resíduo apresentado com a descrição constante da documentação que o acompanha, pode o operador determinar a recolha de amostras representativas, a expensas do produtor ou detentor do resíduo, as quais devem ser conservadas durante um mês, devendo os resultados das respectivas análises ser conservados pelo período de um ano.
 
 5 - O resíduo não é admitido em caso de não conformidade do mesmo com a descrição constante da documentação que o acompanha ou em caso de inexistência de certificado de aceitação válido.
 
-6 - Nos casos referidos no número anterior, o operador notifica a entidade licenciadora e a Inspecção-Geral do Ambiente e do Ordenamento do Território (IGAOT), no prazo máximo de vinte e quatro horas, identificando o produtor ou detentor, as quantidades e a classificação dos resíduos em causa, sem prejuízo do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, e no Decreto-Lei n.º 45/2008, de 11 de Março.
+6 - Nos casos referidos no número anterior, o operador notifica a entidade licenciadora e a Inspecção-Geral do Ambiente e do Ordenamento do Território (IGAOT), no prazo máximo de vinte e quatro horas, identificando o produtor ou detentor, as quantidades e a classificação dos resíduos em causa, sem prejuízo do disposto no Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, e no Decreto-Lei n.º 45/2008, de 11 de Março.
 
 7 - O operador não pode recusar a recepção de resíduos cuja natureza, classificação e acondicionamento se encontrem em conformidade com as disposições legais e regulamentares em vigor e com as condições do alvará de licença para a operação de deposição de resíduos em aterro, salvo quando se trate de um aterro destinado ao uso exclusivo do operador.
 
 8 - O operador suspende a recepção de resíduos quando a capacidade máxima estabelecida no alvará de licença para a operação de deposição de resíduos em aterro tenha sido atingida.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 36.º — Admissão excepcional de resíduos
 
@@ -794,21 +891,31 @@ c) Verificação no local pelo operador.
 
 2 - A decisão de autorização excepcional referida no número anterior estabelece o procedimento de admissão a observar pelo operador.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 37.º — Registo dos resíduos recebidos
 
 1 - O operador mantém um registo, em formato electrónico, das quantidades e características dos resíduos depositados, com indicação da origem, data de entrega, identificação do produtor ou detentor, e, se aplicável, o motivo da recusa de aceitação do resíduo e ainda, no caso de resíduos perigosos, a indicação exacta da sua localização no aterro.
 
 2 - As informações referidas no número anterior são disponibilizadas à APA, designadamente, para efeitos de reporte às autoridades estatísticas comunitárias que as solicitem para fins estatísticos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo VI — Exploração, encerramento e pós-encerramento do aterro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 38.º — Direcção da exploração do aterro
 
 O operador deve atribuir a direcção da exploração do aterro a um técnico com formação superior e experiência adequadas, cuja identificação e currículo é comunicada à entidade licenciadora sempre que esta o solicite.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 39.º — Formação e actualização profissional
 
 O operador deve assegurar a formação e a actualização profissional do técnico responsável pela direcção de exploração do aterro, bem como do restante pessoal afecto à exploração do aterro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 40.º — Acompanhamento e controlo na fase de exploração
 
@@ -826,11 +933,15 @@ e) Garantir que as análises necessárias à verificação da admissibilidade do
 
 2 - Independentemente da possibilidade de existência de efeitos significativos sobre o ambiente, o operador deve comunicar, à entidade licenciadora, no prazo referido na alínea c) do número anterior, qualquer ocorrência, anomalia ou acidente susceptível de afectar os recursos hídricos, a qual informa de imediato a ARH.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 41.º — Interrupção da exploração do aterro
 
 1 - O operador comunica, no prazo de três dias, à entidade licenciadora qualquer interrupção da exploração do aterro, indicando os motivos para a referida interrupção.
 
 2 - É interdita a interrupção da exploração do aterro por um período igual ou superior a seis meses, salvo quando essa interrupção seja requerida e previamente autorizada pela entidade licenciadora.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 42.º — Encerramento, manutenção e controlo na fase pós-encerramento
 
@@ -860,7 +971,11 @@ d) Ao cumprimento das medidas correctivas definidas e do respectivo programa de 
 
 6 - É aplicável à fase de encerramento e pós-encerramento a obrigação de comunicação prevista no n.º 2 do artigo 40.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo VII — Taxas e tarifas
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 43.º — Taxas de licenciamento da operação de deposição de resíduos em aterro
 
@@ -892,11 +1007,15 @@ b) 30 % a repartir em partes iguais entre as entidades consultadas, nos termos d
 
 5 - O valor das taxas previstas no presente artigo é automaticamente actualizado todos os anos por aplicação do índice de preços no consumidor publicado pelo Instituto Nacional de Estatística, arredondando-se o resultado para a casa decimal superior, devendo as entidades licenciadoras proceder à divulgação regular, no seu sítio da Internet, dos valores em vigor para cada ano.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
 
 ###### Artigo 44.º — Taxa de gestão de resíduos
 
 Pela operação de deposição de resíduos em aterro é devida a taxa de gestão de resíduos prevista no artigo 58.º do regime geral de gestão dos resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro, na redacção dada pelo artigo 121.º da Lei n.º 64-A/2008, de 31 de Dezembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 45.º — Tarifas
 
@@ -906,7 +1025,11 @@ Pela operação de deposição de resíduos em aterro é devida a taxa de gestã
 
 3 - O operador comunica à entidade licenciadora o tarifário a praticar e respectiva fundamentação, um mês antes da aplicação do mesmo.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo VIII — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 46.º — Fiscalização e inspecção
 
@@ -924,11 +1047,15 @@ b) Inspecção, a efectuar pelas entidades dotadas de competência para o efeito
 
 5 - O disposto nos números anteriores não prejudica o exercício dos poderes de fiscalização e polícia que, em razão da matéria, competem às demais autoridades públicas.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 47.º — Nulidade
 
 1 - São nulos os actos que autorizem ou licenciem a execução de um projecto relativo à instalação e exploração de um aterro sem que tenha sido previamente emitida a decisão de aprovação do projecto a que se refere o artigo 21.º
 
 2 - O disposto no número anterior é igualmente aplicável aos casos de modificação ou ampliação de um aterro, sempre que a alteração da operação licenciada esteja sujeita a licenciamento nos termos do presente decreto-lei ou do regime da prevenção e controlo integrados da poluição, aprovado pelo Decreto-Lei n.º 173/2008, de 26 de Agosto.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 48.º — Contra-ordenações
 
@@ -1006,6 +1133,8 @@ g) O não cumprimento da obrigação de comunicar a interrupção de exploraçã
 
 4 - A condenação pela prática das contra-ordenações ambientais previstas nos n.os 1 e 2 pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da lei quadro das contra-ordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de Agosto, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstracta aplicável.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
 
 ###### Artigo 49.º — Instrução de processos e aplicação de sanções
@@ -1014,17 +1143,25 @@ g) O não cumprimento da obrigação de comunicar a interrupção de exploraçã
 
 2 - Quando a entidade autuante não tenha competência para instruir o processo, o mesmo é instruído e decidido pela IGAOT.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
 
 ###### Artigo 50.º — Apreensão cautelar e sanções acessórias
 
 A entidade competente para a aplicação da coima pode proceder a apreensões cautelares e aplicar as sanções acessórias que se mostrem adequadas, nos termos do disposto na lei quadro das contra-ordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de Agosto.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo IX — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 51.º — Regime subsidiário em matéria de gestão de resíduos
 
 Em tudo o que não estiver especialmente regulado no presente decreto-lei em matéria de gestão de resíduos aplica-se subsidiariamente o regime geral de gestão dos resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 52.º — Apresentação de documentos
 
@@ -1034,6 +1171,8 @@ Em tudo o que não estiver especialmente regulado no presente decreto-lei em mat
 
 3 - Quando o requerente apresentar o pedido de licença em suporte informático e por meio electrónico, as subsequentes comunicações entre a entidade licenciadora e o requerente no âmbito do respectivo procedimento são realizadas por meios electrónicos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-21
 
 ###### Artigo 52.º-A — Balcão único e registos informáticos
@@ -1041,6 +1180,8 @@ Em tudo o que não estiver especialmente regulado no presente decreto-lei em mat
 1 - Sem prejuízo da possibilidade de recurso a outras formas de comunicação, todas as comunicações e notificações previstas no presente decreto-lei, bem como o envio de documentos, requerimentos ou informações, são realizadas por via electrónica, através do balcão único electrónico dos serviços.
 
 2 - Os registos que os operadores estão obrigados a manter ao abrigo do presente decreto-lei devem estar disponíveis em suporte informático.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-21
 
@@ -1050,17 +1191,21 @@ Em tudo o que não estiver especialmente regulado no presente decreto-lei em mat
 
 2 - O relatório referido no número anterior é enviado à Comissão Europeia no prazo máximo de nove meses sobre o período a que respeita.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
 
 ###### Artigo 54.º — Regime transitório relativo aos resíduos de indústrias extractivas
 
-1 - Até à data da entrada em vigor do acto legislativo de transposição da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Março, relativa à gestão dos resíduos de indústrias extractivas, o presente decreto-lei é aplicável:
+1 - Até à data da entrada em vigor do acto legislativo de transposição da Directiva n.º 2006/21/CE, do Parlamento Europeu e do Conselho, de 15 de Março, relativa à gestão dos resíduos de indústrias extractivas, o presente decreto-lei é aplicável:
 
 a) Às operações previstas na alínea e) do n.º 2 do artigo 2.º, no que respeita à deposição de resíduos perigosos;
 
 b) Às operações previstas na alínea e) do n.º 2 do artigo 2.º, no que respeita a resíduos não perigosos não inertes.
 
 2 - Nos casos previstos na alínea b) do número anterior, pode ser dispensado o requisito técnico relativo ao controlo de emissões e protecção do solo e das águas constante do n.º 2 do anexo i ao presente decreto-lei, do qual faz parte integrante, desde que sejam depositados em conformidade com requisitos constantes de legislação específica, que evitem a poluição do ambiente ou o perigo para a saúde humana.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 55.º — Regime transitório relativo ao licenciamento da operação de deposição de resíduos em aterro
 
@@ -1074,11 +1219,15 @@ b) Às operações previstas na alínea e) do n.º 2 do artigo 2.º, no que resp
 
 5 - Até à entrada em vigor da portaria referida no n.º 3 do artigo 26.º, mantém-se em vigor o n.º 1 do artigo 21.º do Decreto-Lei n.º 152/2002, de 23 de Maio.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
 
 ###### Artigo 56.º — Transição dos processos para as entidades licenciadoras
 
 Os processos relativos aos aterros já licenciados são remetidos às entidades licenciadoras definidas nos termos do artigo 14.º no prazo máximo de 30 dias úteis contados da publicação do presente decreto-lei.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
 
@@ -1110,6 +1259,8 @@ O artigo 76.º do regime geral de gestão dos resíduos, aprovado pelo Decreto-L
 
 10 - ...»
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 58.º — Regiões Autónomas
 
 1 - O presente decreto-lei aplica-se às Regiões Autónomas dos Açores e da Madeira, com as devidas adaptações, nos termos da respectiva autonomia político-administrativa, cabendo a sua execução administrativa aos serviços e organismos das respectivas administrações regionais autónomas com atribuições e competências no âmbito da gestão de resíduos e sua deposição em aterros, sem prejuízo das atribuições das entidades de âmbito nacional.
@@ -1118,9 +1269,13 @@ O artigo 76.º do regime geral de gestão dos resíduos, aprovado pelo Decreto-L
 
 3 - O produto das taxas e das coimas aplicadas nas regiões autónomas constitui receita própria destas.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 59.º — Norma revogatória
 
 São revogados o Decreto-Lei n.º 152/2002, de 23 de Maio, e o artigo 53.º do regime geral de gestão dos resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 Visto e aprovado em Conselho de Ministros de 5 de Maio de 2009. - Fernando Teixeira dos Santos - João Titterington Gomes Cravinho - Fernando Teixeira dos Santos - José Manuel Vieira Conde Rodrigues - João Manuel Machado Ferrão - António José de Castro Guerra - Jaime de Jesus Lopes Silva - Fernando Medina Maciel Almeida Correia - Francisco Ventura Ramos.
 
@@ -1133,6 +1288,8 @@ O Presidente da República, Aníbal Cavaco Silva.
 Referendado em 30 de Julho de 2009.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ## Anexo I — Requisitos técnicos para todas as classes de aterros a que se refere o artigo 11.º
 
@@ -1280,6 +1437,8 @@ e) Garantir que o local de armazenamento cumpre as condições de segurança con
 
 f) Arrumação dos recipientes de um modo que permita a fácil remoção.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10
 
 ## Anexo II — Elementos do projecto de execução e de exploração do aterro a que se refere a alínea c) do n.º 1 do artigo 17.º
@@ -1327,6 +1486,8 @@ d) Planta e perfis de escavação das células de resíduos;
 e) Planta e perfis de enchimento das células de resíduos;
 
 f) Pormenores da estratigrafia de impermeabilização e selagem das células de resíduos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ## Anexo III — Procedimentos de acompanhamento e controlo nas fases de exploração e pós-encerramento a que se referem os artigos 40.º e 42.º
 
@@ -1605,6 +1766,8 @@ h) As operações supracitadas devem ser custeadas pelo operador.
 20 - Outros requisitos
 
 Em aterros para resíduos não perigosos e exclusivamente com o intuito de promover o processo de degradação biológica dos resíduos, é permitida a humidificação dos mesmos através da reinjecção de concentrado da unidade de tratamento avançado por membranas, de afluente e de lamas da unidade de tratamento dos lixiviados, desde que os potenciais impactes adversos sobre o ambiente sejam minimizados.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10
 
@@ -2175,6 +2338,8 @@ ENV 13370 - análise de eluatos - determinação de amónio, AOX, condutividade,
 prEN 14039 - determinação do teor de hidrocarbonetos na gama C10-C40 através de cromatografia gasosa.
 
 V - Outros métodos podem resultar de normas CEN.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Anexo IV do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10
 

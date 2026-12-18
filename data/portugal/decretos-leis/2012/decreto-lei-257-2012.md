@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/257/2012/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-155903202
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-155903202
-  retrieved_at: '2026-10-22T12:37:34Z'
+  retrieved_at: '2026-12-18T10:23:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e098c04508974d942750fdf107c0f48ffe968bb671cd254b67353db944857217
+  source_sha256: e24f6f6d2dad247b251708a35a5fbc25b1382c8aa62b0e415a1b34d96a4f6d9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:34Z'
+  generated_at: '2026-12-18T10:23:41Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-257-2012.versoes.json.
 reuse:
   status: permitted
@@ -147,24 +147,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:34Z'
+  checked_at: '2026-12-18T10:23:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 257/2012
 
-Decreto-Lei n.º 257/2012
-
 de 29 de novembro
 
-O Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1007" title="Link para Regulamento da Comunidade Europeia">1007/2011</a>, do Parlamento Europeu e do Conselho, de 27 de setembro de 2011, alterado pelo Regulamento Delegado (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0286" title="Link para Regulamento da Comunidade Europeia">286/2012</a>, da Comissão, de 27 de janeiro de 2012, relativo às denominações das fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, revoga a Diretiva n.º <a href="eurlex.asp?ano=1973&id=373L0044" title="Link para Directiva da Comunidade Europeia">73/44/CEE</a>, do Conselho, e as Diretivas n.os <a href="eurlex.asp?ano=1996&id=396L0073" title="Link para Directiva da Comunidade Europeia">96/73/CE</a> e <a href="eurlex.asp?ano=2008&id=308L0121" title="Link para Directiva da Comunidade Europeia">2008/121/CE</a>, do Parlamento Europeu e do Conselho. Este regulamento estabelece as regras aplicáveis à utilização de denominações de fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, à etiquetagem e marcação de produtos têxteis que contenham partes não têxteis de origem animal e à determinação da sua composição em fibras através da análise quantitativa das misturas binárias e ternárias de fibras têxteis, a fim de melhorar o funcionamento do mercado interno e de prestar informações exatas aos consumidores.
+O Regulamento (UE) n.º 1007/2011, do Parlamento Europeu e do Conselho, de 27 de setembro de 2011, alterado pelo Regulamento Delegado (UE) n.º 286/2012, da Comissão, de 27 de janeiro de 2012, relativo às denominações das fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, revoga a Diretiva n.º 73/44/CEE, do Conselho, e as Diretivas n.os 96/73/CE e 2008/121/CE, do Parlamento Europeu e do Conselho. Este regulamento estabelece as regras aplicáveis à utilização de denominações de fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, à etiquetagem e marcação de produtos têxteis que contenham partes não têxteis de origem animal e à determinação da sua composição em fibras através da análise quantitativa das misturas binárias e ternárias de fibras têxteis, a fim de melhorar o funcionamento do mercado interno e de prestar informações exatas aos consumidores.
 
 Com a adoção do regulamento, como instrumento jurídico para a regulação desta matéria, o legislador comunitário prossegue essencialmente dois objetivos: consagrar todas as disposições num único instrumento legal, por motivos de clareza jurídica, e, por outro lado, obstar a que qualquer nova alteração técnica tenha de ser seguida da correspondente transposição para a legislação nacional, o que aconteceria caso se mantivesse a forma de diretiva.
 
 No entanto, ainda que o regulamento seja obrigatório e diretamente aplicável, torna-se necessário adotar as disposições necessárias à concretização de exigências específicas cometidas aos Estados-Membros, nomeadamente, a designação das entidades nacionais com competência na matéria e o estabelecimento regime contraordenacional associado às infrações ao disposto no mesmo. Simultaneamente, procede-se à revogação da legislação nacional que atualmente regula a denominação das fibras têxteis e a correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, motivo pelo qual o presente diploma revoga o Decreto-Lei n.º 163/2004, de 3 de julho, alterado pelos Decretos-Leis n.os 59/2005, de 9 de março, 30/2007, de 13 de fevereiro, 293/2007, de 21 de agosto, e 38/2011, de 11 de março, e a Portaria n.º 693/2005, de 22 de agosto, com vista a assegurar a efetiva execução do regulamento na ordem jurídica nacional.
 
-O Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1007" title="Link para Regulamento da Comunidade Europeia">1007/2011</a>, do Parlamento Europeu e do Conselho, de 27 de setembro de 2011, alterado pelo Regulamento Delegado (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0286" title="Link para Regulamento da Comunidade Europeia">286/2012</a>, da Comissão, de 27 de janeiro de 2012, é aplicável a partir de 8 de maio de 2012, data a partir da qual se consideram revogadas as Diretivas n.os <a href="eurlex.asp?ano=1973&id=373L0044" title="Link para Directiva da Comunidade Europeia">73/44/CEE</a>, <a href="eurlex.asp?ano=1996&id=396L0073" title="Link para Directiva da Comunidade Europeia">96/73/CE</a> e <a href="eurlex.asp?ano=2008&id=308L0121" title="Link para Directiva da Comunidade Europeia">2008/121/CE</a>, relativas às denominações das fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis. É, no entanto, fixado um período transitório para os produtos colocados no mercado até àquela data ao abrigo da legislação anterior.
+O Regulamento (UE) n.º 1007/2011, do Parlamento Europeu e do Conselho, de 27 de setembro de 2011, alterado pelo Regulamento Delegado (UE) n.º 286/2012, da Comissão, de 27 de janeiro de 2012, é aplicável a partir de 8 de maio de 2012, data a partir da qual se consideram revogadas as Diretivas n.os 73/44/CEE, 96/73/CE e 2008/121/CE, relativas às denominações das fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis. É, no entanto, fixado um período transitório para os produtos colocados no mercado até àquela data ao abrigo da legislação anterior.
 
 Foram ouvidos os órgãos de governo próprio da Região Autónoma da Madeira.
 
@@ -176,7 +174,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma visa assegurar a aplicação efetiva no ordenamento jurídico nacional do disposto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1007" title="Link para Regulamento da Comunidade Europeia">1007/2011</a>, do Parlamento Europeu e do Conselho, de 27 de setembro de 2011, alterado pelo Regulamento Delegado (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0286" title="Link para Regulamento da Comunidade Europeia">286/2012</a>, da Comissão, de 27 de janeiro de 2012, relativo às denominações das fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1973&id=373L0044" title="Link para Directiva da Comunidade Europeia">73/44/CEE</a>, do Conselho, e as Diretivas n.os <a href="eurlex.asp?ano=1996&id=396L0073" title="Link para Directiva da Comunidade Europeia">96/73/CE</a> e <a href="eurlex.asp?ano=2008&id=308L0121" title="Link para Directiva da Comunidade Europeia">2008/121/CE</a>, do Parlamento Europeu e do Conselho, adiante designado por Regulamento.
+O presente diploma visa assegurar a aplicação efetiva no ordenamento jurídico nacional do disposto no Regulamento (UE) n.º 1007/2011, do Parlamento Europeu e do Conselho, de 27 de setembro de 2011, alterado pelo Regulamento Delegado (UE) n.º 286/2012, da Comissão, de 27 de janeiro de 2012, relativo às denominações das fibras têxteis e à correspondente etiquetagem e marcação da composição em fibras dos produtos têxteis, e que revoga a Diretiva n.º 73/44/CEE, do Conselho, e as Diretivas n.os 96/73/CE e 2008/121/CE, do Parlamento Europeu e do Conselho, adiante designado por Regulamento.
 
 ###### Artigo 2.º — Acompanhamento e execução
 

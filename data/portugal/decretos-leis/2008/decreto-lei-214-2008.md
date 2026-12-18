@@ -122,7 +122,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/214/2008/p/cons/20130614/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34498075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34498075
-  retrieved_at: '2026-10-22T11:45:53Z'
+  retrieved_at: '2026-12-18T10:19:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -133,7 +133,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:53Z'
+  generated_at: '2026-12-18T10:19:12Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-214-2008.versoes.json.
 reuse:
   status: permitted
@@ -242,7 +242,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:53Z'
+  checked_at: '2026-12-18T10:19:12Z'
   warnings: []
   errors: []
 ---
@@ -274,6 +274,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associ
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
 
 ### Capítulo I — Disposições gerais
 
@@ -321,7 +323,7 @@ d) «Áreas sensíveis» os espaços situados em:
 
 i) Áreas protegidas classificadas ao abrigo do regime jurídico da conservação da natureza e da biodiversidade, aprovado pelo Decreto-Lei n.º 142/2008, de 24 de Julho;
 
-ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de protecção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de Abril, na redacção dada pelo Decreto-Lei n.º 49/2005, de 24 de Fevereiro, no âmbito das Directivas n.os <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de Abril, relativa à conservação das aves selvagens, e <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
+ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de protecção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de Abril, na redacção dada pelo Decreto-Lei n.º 49/2005, de 24 de Fevereiro, no âmbito das Directivas n.os 79/409/CEE, do Conselho, de 2 de Abril, relativa à conservação das aves selvagens, e 92/43/CEE, do Conselho, de 21 de Maio, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
 
 iii) Áreas de protecção dos monumentos nacionais e dos imóveis de interesse público definidas nos termos da Lei n.º 107/2001, de 8 de Setembro;
 
@@ -1175,7 +1177,7 @@ A licença de exploração ou o título de exploração da actividade pecuária 
 
 2 - As actividades pecuárias devem, ainda, assegurar:
 
-a) As actividades pecuárias da classe 1 devem promover a utilização das melhores técnicas disponíveis (MTD), constantes dos respectivos documentos de referência (documentos BREF), publicados ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>, do Conselho, de 24 de Setembro, disponíveis para consulta no sítio da Internet da APA, por forma a melhorar a eficiência ambiental destas actividades;
+a) As actividades pecuárias da classe 1 devem promover a utilização das melhores técnicas disponíveis (MTD), constantes dos respectivos documentos de referência (documentos BREF), publicados ao abrigo da Directiva n.º 96/61/CE, do Conselho, de 24 de Setembro, disponíveis para consulta no sítio da Internet da APA, por forma a melhorar a eficiência ambiental destas actividades;
 
 b) As explorações pecuárias da classe 1 ou da classe 2 que possuam núcleos de produção (NP) com capacidade superior a 75 CN, bem como os entrepostos e centros de agrupamento, devem assegurar a existência e manutenção, de responsabilidade sanitária, por médico veterinário acreditado pela DGV, bem como elaborar e manter actualizado um programa hígio-sanitário e de profilaxia para cada NP, tendo em vista o controlo dos processos infecciosos e parasitários e as medidas de biossegurança que o titular da actividade pecuária deve assegurar;
 
@@ -1193,7 +1195,7 @@ a) Ao cumprimento das normas de bem-estar animal prevista no Decreto-Lei n.º 64
 
 b) Ao cumprimento das disposições referentes à identificação, registo e circulação de animais constantes do Decreto-Lei n.º 142/2006, de 27 de Setembro;
 
-c) A assegurar as regras estabelecidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0178" title="Link para Regulamento da Comunidade Europeia">178/2004</a>, da Comissão, de 30 de Janeiro, relativo à rastreabilidade dos géneros alimentícios, bem como das regras previstas nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, da Comissão, de 29 de Abril, e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, da Comissão, de 29 de Abril;
+c) A assegurar as regras estabelecidas pelo Regulamento (CE) n.º 178/2004, da Comissão, de 30 de Janeiro, relativo à rastreabilidade dos géneros alimentícios, bem como das regras previstas nos Regulamentos (CE) n.os 852/2004, da Comissão, de 29 de Abril, e 853/2004, da Comissão, de 29 de Abril;
 
 d) À validade do título de utilização dos recursos hídricos, quando aplicável.
 

@@ -44,10 +44,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-08-13'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-127-2013.versoes.json
-  count: 3
+  count: 4
   source_lastmod: '2024-06-25'
   versions:
   - date: '2013-08-30'
@@ -90,6 +90,11 @@ version_history:
     - Altera Artigo 110.º
     - Altera Parte 3
     - Altera Parte 7
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/127/2013/p/cons/20250922/pt/html
@@ -104,19 +109,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/127/2013/p/cons/20250922/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-34581375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-34581375
-  retrieved_at: '2026-10-22T11:54:36Z'
+  retrieved_at: '2026-12-18T10:24:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 554ed4c9886562c2355eb5e4cc8fcbcfcc5e951dcf33dced5e8e59206eb17328
+  source_sha256: d60ecf607d3779d75ae6946bc043ecfa80da3daaa825da91dbbc99c7a38bbc94
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:36Z'
-  notes: 3 versão(ões); histórico completo em decreto-lei-127-2013.versoes.json.
+  generated_at: '2026-12-18T10:24:50Z'
+  notes: 4 versão(ões); histórico completo em decreto-lei-127-2013.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -212,9 +217,17 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dec/2002/1600/oj
 - type: cites
+  target: celex:32002R1774
+  label: null
+  source: null
+- type: cites
   target: celex:32003L0035
   label: null
   source: http://data.europa.eu/eli/dir/2003/35/oj
+- type: cites
+  target: celex:32006R1013
+  label: null
+  source: null
 - type: cites
   target: celex:32006R1907
   label: null
@@ -224,7 +237,15 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2008/1/oj
 - type: cites
+  target: celex:32008R0765
+  label: null
+  source: null
+- type: cites
   target: celex:32008R1272
+  label: null
+  source: null
+- type: cites
+  target: celex:32009R1221
   label: null
   source: null
 - type: cites
@@ -235,6 +256,34 @@ relationships:
   target: eli:http://data.europa.eu/eli/reg/2006
   label: null
   source: http://data.europa.eu/eli/reg/2006
+- type: transposes
+  target: celex:31996L0061
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0013
+  label: null
+  source: null
+- type: transposes
+  target: celex:32000L0076
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0080
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0035
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0001
+  label: null
+  source: null
+- type: transposes
+  target: celex:32010L0075
+  label: null
+  source: null
 article_structure:
   article_count: 122
   section_count: 56
@@ -244,7 +293,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:36Z'
+  checked_at: '2026-12-18T10:24:50Z'
   warnings: []
   errors: []
 ---
@@ -255,19 +304,19 @@ Decreto-Lei n.º 127/2013
 
 de 30 de agosto
 
-No quadro da política do ambiente da União Europeia, e no sentido de cumprir as conclusões das comunicações relativas à estratégia temática sobre a poluição atmosférica, a proteção do solo e a prevenção e reciclagem de resíduos, aprovadas na sequência da Decisão n.º <a href="eurlex.asp?ano=2002&id=302D1600" title="Link para Decisão da Comunidade Europeia">1600/2002/CE</a>, do Parlamento Europeu e do Conselho de 22 de junho de 2002, que estabelece o sexto programa comunitário de ação em matéria de ambiente, foi publicada a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0075" title="Link para Directiva da Comunidade Europeia">2010/75/UE</a>, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição - reformulação).
+No quadro da política do ambiente da União Europeia, e no sentido de cumprir as conclusões das comunicações relativas à estratégia temática sobre a poluição atmosférica, a proteção do solo e a prevenção e reciclagem de resíduos, aprovadas na sequência da Decisão n.º 1600/2002/CE, do Parlamento Europeu e do Conselho de 22 de junho de 2002, que estabelece o sexto programa comunitário de ação em matéria de ambiente, foi publicada a Diretiva n.º 2010/75/UE, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição - reformulação).
 
 O reconhecimento de que a existência de abordagens diferentes no controlo das emissões para o ar, para a água e para os solos refletidas em diversos diplomas legais específicos poderia favorecer a transferência dos problemas de poluição entre os vários meios físicos, em vez de favorecer a proteção do ambiente no seu todo, conduziu a uma abordagem integrada do controlo das emissões através de um novo quadro jurídico que agregue num único diploma legal os seguintes regimes:
 
-a) Prevenção e controlo integrado da poluição proveniente de certas atividades, estabelecido pelo Decreto-Lei n.º 173/2008, de 26 de agosto, alterado pelo Decreto-Lei n.º 60/2012, de 14 de março, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>, do Conselho, de 24 de setembro de 1996, com as alterações que lhe foram introduzidas pela Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0035" title="Link para Directiva da Comunidade Europeia">2003/35/CE</a>, do Parlamento Europeu e do Conselho, de 26 de maio de 2003, codificada pela Diretiva n.º <a href="eurlex.asp?ano=2008&id=308L0001" title="Link para Directiva da Comunidade Europeia">2008/1/CE</a>, do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008;
+a) Prevenção e controlo integrado da poluição proveniente de certas atividades, estabelecido pelo Decreto-Lei n.º 173/2008, de 26 de agosto, alterado pelo Decreto-Lei n.º 60/2012, de 14 de março, que transpõe para a ordem jurídica interna a Diretiva n.º 96/61/CE, do Conselho, de 24 de setembro de 1996, com as alterações que lhe foram introduzidas pela Diretiva n.º 2003/35/CE, do Parlamento Europeu e do Conselho, de 26 de maio de 2003, codificada pela Diretiva n.º 2008/1/CE, do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008;
 
-b) Limitação das emissões para o ar de certos poluentes provenientes das grandes instalações de combustão, estabelecido pelo Decreto-Lei n.º 178/2003, de 5 de agosto, alterado pelo Decreto-Lei n.º 60/2012, de 14 de março, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0080" title="Link para Directiva da Comunidade Europeia">2001/80/CE</a>, do Parlamento Europeu e do Conselho, de 23 de outubro de 2001;
+b) Limitação das emissões para o ar de certos poluentes provenientes das grandes instalações de combustão, estabelecido pelo Decreto-Lei n.º 178/2003, de 5 de agosto, alterado pelo Decreto-Lei n.º 60/2012, de 14 de março, que transpõe para a ordem jurídica interna a Diretiva n.º 2001/80/CE, do Parlamento Europeu e do Conselho, de 23 de outubro de 2001;
 
-c) Incineração e coincineração de resíduos, constante do Decreto-Lei n.º 85/2005, de 28 de abril, alterado pelos Decretos-Leis n.os 178/2006, de 5 de setembro, e 92/2010, de 26 de julho, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2000&id=300L0076" title="Link para Directiva da Comunidade Europeia">2000/76/CE</a>, do Parlamento Europeu e do Conselho, de 4 de dezembro de 2000;
+c) Incineração e coincineração de resíduos, constante do Decreto-Lei n.º 85/2005, de 28 de abril, alterado pelos Decretos-Leis n.os 178/2006, de 5 de setembro, e 92/2010, de 26 de julho, que transpõe para a ordem jurídica interna a Diretiva n.º 2000/76/CE, do Parlamento Europeu e do Conselho, de 4 de dezembro de 2000;
 
-d) Limitação da emissão de compostos orgânicos voláteis resultantes da utilização de solventes orgânicos em certas atividades e instalações, constante do Decreto-Lei n.º 242/2001, de 31 de agosto, alterado pelos Decretos-Leis n.os 181/2006, de 6 de setembro, e 98/2010, de 11 de agosto, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=1999&id=399L0013" title="Link para Directiva da Comunidade Europeia">1999/13/CE</a>, do Conselho, de 11 de março de 1999;
+d) Limitação da emissão de compostos orgânicos voláteis resultantes da utilização de solventes orgânicos em certas atividades e instalações, constante do Decreto-Lei n.º 242/2001, de 31 de agosto, alterado pelos Decretos-Leis n.os 181/2006, de 6 de setembro, e 98/2010, de 11 de agosto, que transpõe para a ordem jurídica interna a Diretiva n.º 1999/13/CE, do Conselho, de 11 de março de 1999;
 
-e) Estabelecimento das condições de licenciamento para a descarga, armazenagem, deposição ou injeção no solo de águas residuais ou de resíduos da indústria de dióxido de titânio, constante da Portaria n.º 1147/94, de 28 de dezembro, que transpõe para a ordem jurídica interna as Diretivas n.º <a href="eurlex.asp?ano=1978&id=378L0176" title="Link para Directiva da Comunidade Europeia">78/176/CEE</a>, do Conselho, de 20 de fevereiro de 1978, relativa aos resíduos provenientes da indústria de dióxido de titânio, n.º <a href="eurlex.asp?ano=1982&id=382L0883" title="Link para Directiva da Comunidade Europeia">82/883/CEE</a>, do Conselho, de 3 de dezembro de 1982, relativa às modalidades de vigilância e de controlo dos meios afetados por descargas provenientes da indústria de dióxido de titânio e n.º <a href="eurlex.asp?ano=1992&id=392L0112" title="Link para Directiva da Comunidade Europeia">92/112/CEE</a>, do Conselho, de 15 de dezembro de 1992, que estabelece as regras de harmonização dos programas de redução da poluição causada por resíduos da indústria do dióxido de titânio tendo em vista a sua eliminação.
+e) Estabelecimento das condições de licenciamento para a descarga, armazenagem, deposição ou injeção no solo de águas residuais ou de resíduos da indústria de dióxido de titânio, constante da Portaria n.º 1147/94, de 28 de dezembro, que transpõe para a ordem jurídica interna as Diretivas n.º 78/176/CEE, do Conselho, de 20 de fevereiro de 1978, relativa aos resíduos provenientes da indústria de dióxido de titânio, n.º 82/883/CEE, do Conselho, de 3 de dezembro de 1982, relativa às modalidades de vigilância e de controlo dos meios afetados por descargas provenientes da indústria de dióxido de titânio e n.º 92/112/CEE, do Conselho, de 15 de dezembro de 1992, que estabelece as regras de harmonização dos programas de redução da poluição causada por resíduos da indústria do dióxido de titânio tendo em vista a sua eliminação.
 
 Considerando o objetivo transversal a todas as políticas do XIX Governo Constitucional de promover o crescimento económico e o emprego, o presente regime visa potenciar o ambiente favorável ao investimento e ao desenvolvimento sustentável. Neste contexto, o novo quadro jurídico facilita a captação de novos investimentos e a geração de novos projetos para as empresas, baseado num modelo com procedimentos mais céleres e transparentes, facilita o licenciamento ou autorização no domínio do ambiente e, por outro lado, promove uma maior responsabilização dos operadores económicos e das demais entidades intervenientes no processo.
 
@@ -295,7 +344,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei estabelece o regime de emissões industriais aplicável à prevenção e ao controlo integrados da poluição, bem como as regras destinadas a evitar e ou reduzir as emissões para o ar, a água e o solo e a produção de resíduos, a fim de alcançar um elevado nível de proteção do ambiente no seu todo, e transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0075" title="Link para Directiva da Comunidade Europeia">2010/75/UE</a>, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição).
+O presente decreto-lei estabelece o regime de emissões industriais aplicável à prevenção e ao controlo integrados da poluição, bem como as regras destinadas a evitar e ou reduzir as emissões para o ar, a água e o solo e a produção de resíduos, a fim de alcançar um elevado nível de proteção do ambiente no seu todo, e transpõe para a ordem jurídica interna a Diretiva n.º 2010/75/UE, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição).
 
 ###### Artigo 2.º — Âmbito
 
@@ -311,99 +360,7 @@ c) Atividades de incineração e de coincineração de resíduos.
 
 ###### Artigo 3.º — Definições
 
-Para efeitos do presente decreto-lei, entende-se por: 
-a) «Adesivo», qualquer mistura, incluindo todos os solventes orgânicos ou misturas que contenham solventes orgânicos necessários à sua adequada aplicação, utilizada para colar partes distintas de um determinado produto; 
-b) «Águas subterrâneas», as águas subterrâneas na aceção da definição constante da alínea f) do artigo 4.º da Lei n.º 58/2005, de 29 de dezembro, alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, 103/2010, de 24 de setembro, 60/2012, de 14 de março, e 130/2012, de 22 de junho; 
-c) «Alteração substancial», uma alteração da natureza ou do funcionamento ou uma qualquer modificação ou ampliação de uma instalação, de uma instalação de combustão, de uma instalação de incineração de resíduos ou de uma instalação de coincineração de resíduos, que seja suscetível de produzir efeitos nocivos e significativos na saúde humana ou no ambiente; 
-d) «Licença de exploração» ou «LE», decisão final emitida pela Agência Portuguesa do Ambiente, I.P. (APA, I.P.), sobre o licenciamento da exploração de instalação de incineração ou coincineração de resíduos nos casos em que seja aplicável o procedimento de licenciamento autónomo, previsto na secção II do capítulo IV;
-e) «Aves de capoeira», as aves de capoeira na aceção do n.º 1 do artigo 5.º do anexo VIII ao Decreto-Lei n.º 79/2011, de 20 de junho, relativo às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros; 
-f) «Biomassa», produtos que consistem, na totalidade ou em parte, numa matéria vegetal proveniente da agricultura ou da silvicultura que pode ser utilizada como combustível para efeitos de recuperação do seu teor energético, bem como os seguintes resíduos quando utilizados como combustível: 
-i) Matéria-prima vegetal resultante de atividades nos domínios da agricultura e da silvicultura;
-ii) Resíduos vegetais da indústria de transformação de produtos alimentares, se o calor gerado for recuperado; 
-iii) Resíduos vegetais fibrosos da indústria de pasta virgem e de produção de papel, se forem coincinerados no local de produção e se o calor gerado for recuperado; 
-iv) Matérias-primas de cortiça; 
-v) Resíduos de madeira, com exceção dos que possam conter compostos orgânicos halogenados ou metais pesados resultantes de tratamento com conservantes ou revestimento, incluindo, em especial, resíduos de madeira deste tipo provenientes de obras de construção e demolição; 
-g) «Capacidade nominal da instalação»: 
-i) A capacidade produtiva de uma instalação para um período de laboração de 24 horas, 365 dias por ano, independentemente do seu regime, turnos, horário de laboração ou valor da produção efetiva para resposta à procura do mercado; 
-ii) A capacidade máxima de projeto de uma instalação nas condições de funcionamento normal e com o volume de produção para que foi projetada, no caso das instalações de combustão previstas no capítulo III; 
-iii) A adição das capacidades de incineração dos fornos que constituem uma instalação de incineração de resíduos ou uma instalação de coincineração de resíduos, tal como definidas pelo construtor e confirmadas pelo operador, tendo devidamente em conta o valor calorífico do resíduo, expressas em quantidade de resíduos incinerados por hora; 
-iv) A entrada máxima, expressa em massa, de solventes orgânicos calculada em média diária para uma instalação nas condições normais de funcionamento e com volume de produção para que foi projetada; 
-h) «Caudal mássico de compostos orgânicos voláteis», a quantidade de compostos orgânicos voláteis libertados, expressa em unidades de massa por hora; 
-i) «Chaminé», o órgão de direcionamento ou controlo da exaustão dos efluentes gasosos através do qual se faz a sua descarga para a atmosfera; 
-j) «Combustível», qualquer matéria combustível sólida, líquida ou gasosa; 
-k) «Combustível sólido produzido no país», o combustível sólido presente em estado natural e extraído localmente, queimado numa instalação de combustão especialmente concebida para esse combustível; 
-l) «Combustível determinante», o combustível que, de todos os combustíveis utilizados em instalações de combustão equipadas com fornos mistos que queimem resíduos de destilação e de conversão da refinação de petróleo bruto para consumo próprio, com ou sem outros combustíveis, tenha o valor limite de emissão (VLE) mais elevado fixado nos termos do artigo 46.º, ou, no caso de vários combustíveis terem o mesmo VLE, o combustível com a potência térmica mais elevada de todos os combustíveis utilizados; 
-m) «Composto orgânico», qualquer composto que contenha pelo menos o elemento carbono e um ou mais dos elementos hidrogénio, halogéneos, oxigénio, enxofre, fósforo, silício ou azoto, à exceção dos óxidos de carbono e dos carbonatos e bicarbonatos inorgânicos; 
-n) «Composto orgânico volátil» ou «COV», um composto orgânico, bem como a fração de creosoto, com uma pressão de vapor igual ou superior a 0,01 kPa a 293,15 K ou com uma volatilidade equivalente nas condições de utilização específicas; 
-o) «Condições de confinamento», as condições em que uma instalação funciona de modo a que os COV libertados pela sua atividade sejam recolhidos e emitidos de forma controlada por uma chaminé ou por um equipamento de redução das emissões, não sendo por conseguinte emissões exclusivamente difusas; 
-p) «Condições normais de pressão e temperatura», as condições referidas à temperatura de 273,15 K e à pressão de 101,3 kPa; 
-q) «Consumo», as entradas totais de solventes orgânicos numa instalação por ano civil ou por qualquer outro período de 12 meses, deduzidos os COV recuperados para reutilização; 
-r) «Dioxinas e furanos», todas as policlorodibenzo-p-dioxinas e policlorodibenzofuranos enumerados na parte 1 do anexo VI; 
-s) «Efluentes gasosos», fluxo de poluentes atmosféricos sob a forma de gases, partículas ou aerossóis; 
-t) «Emissão», a libertação direta ou indireta de substâncias, vibrações, calor ou ruído para o ar, água ou solo, a partir de fontes pontuais ou difusas com origem numa instalação; 
-u) «Emissões difusas de COV», quaisquer emissões de COV para o ar, água ou solo, não contidos em efluentes gasosos, bem como de solventes contidos em quaisquer produtos, salvo indicação em contrário constante na parte 2 do anexo VII; 
-v) «Emissões totais», a soma das emissões difusas e das emissões de gases residuais; 
-w) «Entidade coordenadora» ou «EC», a entidade a quem compete, nos termos da legislação aplicável, a coordenação do procedimento de licenciamento ou autorização das atividades abrangidas pelo presente decreto-lei e a emissão da autorização ou da licença para a instalação, alteração e exploração dessas atividades, ou receção da mera comunicação prévia; 
-x) «Entrada», a quantidade de solventes orgânicos e a sua quantidade presente em misturas, utilizadas no exercício de uma atividade, incluindo solventes reciclados dentro e fora de uma instalação e que são contabilizados sempre que sejam utilizadas para executar a atividade; 
-y) «Fornalha mista», qualquer instalação de combustão suscetível de ser alimentada, simultânea ou alternadamente, por dois ou mais tipos de combustível; 
-z) «Horas de funcionamento», o período de tempo, expresso em horas, durante o qual uma instalação de combustão funciona total ou parcialmente e liberta emissões para a atmosfera, excluindo os períodos das operações de arranque e de paragem; 
-aa) «Inspeção ambiental», todas as inspeções, incluindo visitas a locais, controlo das emissões e verificação dos relatórios internos e dos documentos de acompanhamento, verificação do autocontrolo, verificação das técnicas utilizadas e da adequação da gestão ambiental da instalação, efetuadas pela entidade referida no artigo 110.º ou em seu nome, para verificar e promover a conformidade das instalações com as condições de licenciamento e, se necessário, para monitorizar o seu impacto ambiental; 
-bb) «Instalação», uma unidade técnica fixa onde são desenvolvidas uma ou mais atividades previstas nas alíneas a) e b) do n.º 1 do artigo 2.º, bem como outras atividades diretamente associadas ou que tenham uma relação técnica com as atividades exercidas no local e que possam ter efeitos sobre as emissões e a poluição; 
-cc) «Instalação de combustão», qualquer equipamento técnico em que sejam oxidados produtos combustíveis a fim de utilizar o calor assim produzido; 
-dd) «Instalação de combustão mista», qualquer instalação de combustão suscetível de ser alimentada simultânea ou alternadamente por dois ou mais tipos de combustível; 
-ee) «Instalação de coincineração de resíduos», uma unidade técnica fixa ou móvel que tem como principal finalidade a geração de energia ou a produção de materiais e que utiliza resíduos como combustível habitual ou complementar, ou na qual os resíduos são sujeitos a tratamento térmico com vista à sua eliminação através da incineração dos resíduos por oxidação ou por outros processos de tratamento térmico, como a pirólise, a gaseificação ou processos de plasma, se as substâncias resultantes do tratamento forem subsequentemente incineradas; 
-ff) «Instalação de incineração de resíduos», qualquer unidade ou equipamento técnico fixo ou móvel destinado ao tratamento térmico de resíduos, com ou sem valorização do calor gerado pela combustão, através da incineração dos resíduos por oxidação e outros processos de tratamento térmico, como a pirólise, a gaseificação ou processos de plasma, se as substâncias resultantes do tratamento forem subsequentemente incineradas; 
-gg) «Instalação de incineração de resíduos nova», qualquer instalação de incineração de resíduos não abrangida pelo disposto no artigo 59.º; 
-hh) «Licença», autorização para explorar a totalidade ou parte de uma instalação; 
-ii) «Licença ambiental» ou «LA», decisão que visa garantir a prevenção e o controlo integrados da poluição proveniente das instalações que desenvolvem uma ou mais atividades constantes do anexo I, estabelecendo as medidas destinadas a evitar, ou se tal não for possível, a reduzir as emissões para o ar, água e solo, a produção de resíduos e a poluição sonora, constituindo condição necessária da exploração dessas instalações; 
-jj) «Licença padronizada», licença ou autorização que incorpora condições técnicas padronizadas por tipo de atividade prevista no presente decreto-lei e aprovadas por despacho dos membros do Governo responsáveis pela área técnica em causa e do ambiente e que dispensa a permissão administrativa nesse domínio, substituída por termo de responsabilidade de cumprimento de todas aquelas condições técnicas padronizadas; 
-kk) «Motor a gás», um motor de combustão interna que funciona segundo o ciclo de Otto e que utiliza ignição por faísca ou, no caso dos motores duplos, ignição por compressão para queimar combustível; 
-ll) «Motor a diesel», um motor de combustão interna que funciona segundo o ciclo de Diesel e que utiliza ignição por compressão para queimar combustível;
-mm) «Mistura», uma mistura de soluções composta por duas ou mais substâncias, conforme ponto 2 do artigo 3.º do Regulamento (CE) n.º
-
-1907/2006
-
-, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) e que cria a Agência Europeia dos Produtos Químicos, alterado pelo Regulamento (CE) n.º
-
-1272/2008
-
-, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008; 
-nn) «Norma de qualidade ambiental», conjunto de requisitos legais que devem ser satisfeitos num dado momento por um determinado meio físico ou por uma parte específica do mesmo; 
-oo) «Operações de arranque e de paragem», as operações efetuadas para colocar em serviço ou fora de serviço ou para retirar de serviço ou de fora de serviço uma atividade, um equipamento ou um reservatório, excluindo as fases de oscilação nas condições normais de funcionamento; 
-pp) «Operador», qualquer pessoa singular ou coletiva, pública ou privada, que pretenda explorar, explore ou seja proprietário de instalação; 
-qq) «Pequena rede isolada», rede cujo consumo anual, em 1996, tenha sido inferior a 3 000 GWh e em que menos de 5 % do consumo anual seja obtido por interligação a outras redes; 
-rr) «Poluição», a introdução direta ou indireta, em resultado de ação humana, de substâncias, vibrações, calor ou ruído no ar, água ou solo, suscetíveis de prejudicar a saúde humana ou a qualidade do ambiente e de causar deteriorações dos bens materiais ou deterioração ou entraves ao usufruto do ambiente ou a outras utilizações legítimas deste último; 
-ss) «Público interessado», público afetado ou suscetível de ser afetado pela tomada de uma decisão, no âmbito dos procedimentos administrativos de emissão, renovação de uma licença ou atualização das condições de licenciamento ou interessado por essa decisão, designadamente as organizações não-governamentais de ambiente; 
-tt) «Regras vinculativas gerais», VLE ou outras condições, pelo menos a nível setorial, que se destinam a ser diretamente utilizadas na definição de condições de licenciamento; 
-uu) «Relatório de base», informação sobre o estado de contaminação do solo e das águas subterrâneas por substâncias perigosas relevantes; 
-vv) «Resíduo», quaisquer substâncias ou objetos de que o detentor se desfaz ou tem a intenção ou a obrigação de se desfazer; 
-ww) «Resíduo perigoso», os resíduos que apresentam uma ou mais características de perigosidade constantes do anexo III ao Decreto-Lei n.º 178/2006, de 5 de setembro, alterado pelo Decreto-Lei n.º 173/2008, de 26 de agosto, pela Lei n.º 64-A/2008, de 31 de dezembro, e pelos Decretos-Leis n.os 183/2009, de 10 de agosto, e 73/2011, de 17 de junho; 
-xx) «Resíduos produzidos na instalação de incineração ou coincineração de resíduos», qualquer resíduo líquido ou sólido gerado por uma instalação de incineração ou coincineração de resíduos; 
-yy) «Resíduos urbanos mistos», os resíduos domésticos e os resíduos comerciais, industriais e institucionais que, pela sua natureza e pela sua composição, são análogos aos resíduos domésticos, excluindo as frações referidas na posição 20 01 do anexo da Decisão n.º
-
-2000/532/CE
-
-, da Comissão, de 3 de maio de 2000, que são recolhidas separadamente na fonte, bem como os outros resíduos referidos na posição 20 02 desse anexo; 
-zz) «Responsável técnico ambiental», técnico designado pelo operador, competente para a gestão ambiental da instalação de incineração e coincineração de resíduos e ou interlocutor preferencial tanto durante o procedimento de licenciamento como para acompanhamento das licenças emitidas ao abrigo do presente decreto-lei; 
-aaa) «Resumo não técnico», documento que integra o pedido de licenciamento, de suporte à participação do público, que descreve, de forma coerente e sintética, em linguagem e apresentação acessíveis à generalidade do público, as informações constantes do respetivo pedido de licença; 
-bbb) «Reutilização», a utilização de solventes orgânicos recuperados de uma instalação para quaisquer fins técnicos ou comerciais, nomeadamente para utilização como combustível, mas excluindo a sua eliminação definitiva como resíduos; 
-ccc) «Revestimento», qualquer mistura, incluindo solventes orgânicos ou misturas que contenham solventes orgânicos necessários à sua adequada aplicação em superfícies, para fins decorativos, protetores ou outros efeitos funcionais; 
-ddd) «Solo», a camada superior da crosta terrestre situada entre a rocha-mãe e a superfície, composta por partículas minerais, matéria orgânica, água, ar e organismos vivos; 
-eee) «Solvente orgânico», qualquer COV utilizado para um dos seguintes fins: 
-i) Sozinho ou combinado com outros agentes, sem sofrer alteração química, para dissolver matérias-primas, produtos ou resíduos; 
-ii) Como agente de limpeza para dissolver a sujidade; 
-iii) Como dissolvente; 
-iv) Como meio de dispersão; 
-v) Para o ajustamento da viscosidade; 
-vi) Para o ajustamento da tensão superficial; 
-vii) Como plastificante; 
-viii) Como conservante; 
-fff) «Substância», qualquer elemento químico e seus compostos, com exceção das seguintes substâncias: 
-i) «Substâncias radioativas», na aceção do Decreto-Lei n.º 165/2002, de 17 de julho, alterado pelos Decretos-Leis n.os 215/2008, de 10 de novembro, e 30/2012, de 9 de fevereiro, que estabelece as competências dos organismos intervenientes na área da proteção contra radiações ionizantes, bem como os princípios gerais de proteção; 
-ii) «Microrganismos geneticamente modificados», um microrganismo cujo material genético foi modificado de uma forma que não ocorre naturalmente por reprodução sexuada e ou por recombinação natural, nos termos do disposto na alínea b) artigo 2.º do Decreto-Lei n.º 2/2001, de 4 de janeiro; 
-iii) «Organismos geneticamente modificados», qualquer organismo, com exceção do ser humano, cujo material genético foi modificado de uma forma que não ocorre naturalmente por meio de cruzamentos e ou de recombinação natural, entendendo-se que a modificação genética ocorre, pelo menos, quando são utilizadas as técnicas referidas na parte 1 do anexo I-A ao Decreto-Lei n.º 72/2003, de 10 de abril, alterado pelo Decreto-Lei n.º 164/2004, de 3 de julho, sendo que as técnicas referidas na parte 2 do anexo I-A do mesmo decreto-lei não são consideradas como dando origem a modificação genética;
-
-ggg) ‘Substâncias perigosas’, substâncias ou misturas na aceção do artigo 3.º do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+Para efeitos do presente decreto-lei, entende-se por: a) «Adesivo», qualquer mistura, incluindo todos os solventes orgânicos ou misturas que contenham solventes orgânicos necessários à sua adequada aplicação, utilizada para colar partes distintas de um determinado produto; b) «Águas subterrâneas», as águas subterrâneas na aceção da definição constante da alínea f) do artigo 4.º da Lei n.º 58/2005, de 29 de dezembro, alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, 103/2010, de 24 de setembro, 60/2012, de 14 de março, e 130/2012, de 22 de junho; c) «Alteração substancial», uma alteração da natureza ou do funcionamento ou uma qualquer modificação ou ampliação de uma instalação, de uma instalação de combustão, de uma instalação de incineração de resíduos ou de uma instalação de coincineração de resíduos, que seja suscetível de produzir efeitos nocivos e significativos na saúde humana ou no ambiente; d) «Licença de exploração» ou «LE», decisão final emitida pela Agência Portuguesa do Ambiente, I.P. (APA, I.P.), sobre o licenciamento da exploração de instalação de incineração ou coincineração de resíduos nos casos em que seja aplicável o procedimento de licenciamento autónomo, previsto na secção II do capítulo IV; e) «Aves de capoeira», as aves de capoeira na aceção do n.º 1 do artigo 5.º do anexo VIII ao Decreto-Lei n.º 79/2011, de 20 de junho, relativo às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros; f) «Biomassa», produtos que consistem, na totalidade ou em parte, numa matéria vegetal proveniente da agricultura ou da silvicultura que pode ser utilizada como combustível para efeitos de recuperação do seu teor energético, bem como os seguintes resíduos quando utilizados como combustível: i) Matéria-prima vegetal resultante de atividades nos domínios da agricultura e da silvicultura; ii) Resíduos vegetais da indústria de transformação de produtos alimentares, se o calor gerado for recuperado; iii) Resíduos vegetais fibrosos da indústria de pasta virgem e de produção de papel, se forem coincinerados no local de produção e se o calor gerado for recuperado; iv) Matérias-primas de cortiça; v) Resíduos de madeira, com exceção dos que possam conter compostos orgânicos halogenados ou metais pesados resultantes de tratamento com conservantes ou revestimento, incluindo, em especial, resíduos de madeira deste tipo provenientes de obras de construção e demolição; g) «Capacidade nominal da instalação»: i) A capacidade produtiva de uma instalação para um período de laboração de 24 horas, 365 dias por ano, independentemente do seu regime, turnos, horário de laboração ou valor da produção efetiva para resposta à procura do mercado; ii) A capacidade máxima de projeto de uma instalação nas condições de funcionamento normal e com o volume de produção para que foi projetada, no caso das instalações de combustão previstas no capítulo III; iii) A adição das capacidades de incineração dos fornos que constituem uma instalação de incineração de resíduos ou uma instalação de coincineração de resíduos, tal como definidas pelo construtor e confirmadas pelo operador, tendo devidamente em conta o valor calorífico do resíduo, expressas em quantidade de resíduos incinerados por hora; iv) A entrada máxima, expressa em massa, de solventes orgânicos calculada em média diária para uma instalação nas condições normais de funcionamento e com volume de produção para que foi projetada; h) «Caudal mássico de compostos orgânicos voláteis», a quantidade de compostos orgânicos voláteis libertados, expressa em unidades de massa por hora; i) «Chaminé», o órgão de direcionamento ou controlo da exaustão dos efluentes gasosos através do qual se faz a sua descarga para a atmosfera; j) «Combustível», qualquer matéria combustível sólida, líquida ou gasosa; k) «Combustível sólido produzido no país», o combustível sólido presente em estado natural e extraído localmente, queimado numa instalação de combustão especialmente concebida para esse combustível; l) «Combustível determinante», o combustível que, de todos os combustíveis utilizados em instalações de combustão equipadas com fornos mistos que queimem resíduos de destilação e de conversão da refinação de petróleo bruto para consumo próprio, com ou sem outros combustíveis, tenha o valor limite de emissão (VLE) mais elevado fixado nos termos do artigo 46.º, ou, no caso de vários combustíveis terem o mesmo VLE, o combustível com a potência térmica mais elevada de todos os combustíveis utilizados; m) «Composto orgânico», qualquer composto que contenha pelo menos o elemento carbono e um ou mais dos elementos hidrogénio, halogéneos, oxigénio, enxofre, fósforo, silício ou azoto, à exceção dos óxidos de carbono e dos carbonatos e bicarbonatos inorgânicos; n) «Composto orgânico volátil» ou «COV», um composto orgânico, bem como a fração de creosoto, com uma pressão de vapor igual ou superior a 0,01 kPa a 293,15 K ou com uma volatilidade equivalente nas condições de utilização específicas; o) «Condições de confinamento», as condições em que uma instalação funciona de modo a que os COV libertados pela sua atividade sejam recolhidos e emitidos de forma controlada por uma chaminé ou por um equipamento de redução das emissões, não sendo por conseguinte emissões exclusivamente difusas; p) «Condições normais de pressão e temperatura», as condições referidas à temperatura de 273,15 K e à pressão de 101,3 kPa; q) «Consumo», as entradas totais de solventes orgânicos numa instalação por ano civil ou por qualquer outro período de 12 meses, deduzidos os COV recuperados para reutilização; r) «Dioxinas e furanos», todas as policlorodibenzo-p-dioxinas e policlorodibenzofuranos enumerados na parte 1 do anexo VI; s) «Efluentes gasosos», fluxo de poluentes atmosféricos sob a forma de gases, partículas ou aerossóis; t) «Emissão», a libertação direta ou indireta de substâncias, vibrações, calor ou ruído para o ar, água ou solo, a partir de fontes pontuais ou difusas com origem numa instalação; u) «Emissões difusas de COV», quaisquer emissões de COV para o ar, água ou solo, não contidos em efluentes gasosos, bem como de solventes contidos em quaisquer produtos, salvo indicação em contrário constante na parte 2 do anexo VII; v) «Emissões totais», a soma das emissões difusas e das emissões de gases residuais; w) «Entidade coordenadora» ou «EC», a entidade a quem compete, nos termos da legislação aplicável, a coordenação do procedimento de licenciamento ou autorização das atividades abrangidas pelo presente decreto-lei e a emissão da autorização ou da licença para a instalação, alteração e exploração dessas atividades, ou receção da mera comunicação prévia; x) «Entrada», a quantidade de solventes orgânicos e a sua quantidade presente em misturas, utilizadas no exercício de uma atividade, incluindo solventes reciclados dentro e fora de uma instalação e que são contabilizados sempre que sejam utilizadas para executar a atividade; y) «Fornalha mista», qualquer instalação de combustão suscetível de ser alimentada, simultânea ou alternadamente, por dois ou mais tipos de combustível; z) «Horas de funcionamento», o período de tempo, expresso em horas, durante o qual uma instalação de combustão funciona total ou parcialmente e liberta emissões para a atmosfera, excluindo os períodos das operações de arranque e de paragem; aa) «Inspeção ambiental», todas as inspeções, incluindo visitas a locais, controlo das emissões e verificação dos relatórios internos e dos documentos de acompanhamento, verificação do autocontrolo, verificação das técnicas utilizadas e da adequação da gestão ambiental da instalação, efetuadas pela entidade referida no artigo 110.º ou em seu nome, para verificar e promover a conformidade das instalações com as condições de licenciamento e, se necessário, para monitorizar o seu impacto ambiental; bb) «Instalação», uma unidade técnica fixa onde são desenvolvidas uma ou mais atividades previstas nas alíneas a) e b) do n.º 1 do artigo 2.º, bem como outras atividades diretamente associadas ou que tenham uma relação técnica com as atividades exercidas no local e que possam ter efeitos sobre as emissões e a poluição; cc) «Instalação de combustão», qualquer equipamento técnico em que sejam oxidados produtos combustíveis a fim de utilizar o calor assim produzido; dd) «Instalação de combustão mista», qualquer instalação de combustão suscetível de ser alimentada simultânea ou alternadamente por dois ou mais tipos de combustível; ee) «Instalação de coincineração de resíduos», uma unidade técnica fixa ou móvel que tem como principal finalidade a geração de energia ou a produção de materiais e que utiliza resíduos como combustível habitual ou complementar, ou na qual os resíduos são sujeitos a tratamento térmico com vista à sua eliminação através da incineração dos resíduos por oxidação ou por outros processos de tratamento térmico, como a pirólise, a gaseificação ou processos de plasma, se as substâncias resultantes do tratamento forem subsequentemente incineradas; ff) «Instalação de incineração de resíduos», qualquer unidade ou equipamento técnico fixo ou móvel destinado ao tratamento térmico de resíduos, com ou sem valorização do calor gerado pela combustão, através da incineração dos resíduos por oxidação e outros processos de tratamento térmico, como a pirólise, a gaseificação ou processos de plasma, se as substâncias resultantes do tratamento forem subsequentemente incineradas; gg) «Instalação de incineração de resíduos nova», qualquer instalação de incineração de resíduos não abrangida pelo disposto no artigo 59.º; hh) «Licença», autorização para explorar a totalidade ou parte de uma instalação; ii) «Licença ambiental» ou «LA», decisão que visa garantir a prevenção e o controlo integrados da poluição proveniente das instalações que desenvolvem uma ou mais atividades constantes do anexo I, estabelecendo as medidas destinadas a evitar, ou se tal não for possível, a reduzir as emissões para o ar, água e solo, a produção de resíduos e a poluição sonora, constituindo condição necessária da exploração dessas instalações; jj) «Licença padronizada», licença ou autorização que incorpora condições técnicas padronizadas por tipo de atividade prevista no presente decreto-lei e aprovadas por despacho dos membros do Governo responsáveis pela área técnica em causa e do ambiente e que dispensa a permissão administrativa nesse domínio, substituída por termo de responsabilidade de cumprimento de todas aquelas condições técnicas padronizadas; kk) «Motor a gás», um motor de combustão interna que funciona segundo o ciclo de Otto e que utiliza ignição por faísca ou, no caso dos motores duplos, ignição por compressão para queimar combustível; ll) «Motor a diesel», um motor de combustão interna que funciona segundo o ciclo de Diesel e que utiliza ignição por compressão para queimar combustível; mm) «Mistura», uma mistura de soluções composta por duas ou mais substâncias, conforme ponto 2 do artigo 3.º do Regulamento (CE) n.º [1907/2006](https://diariodarepublica.pt/eurlex.asp?ano=2006&id=306R1907), do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) e que cria a Agência Europeia dos Produtos Químicos, alterado pelo Regulamento (CE) n.º [1272/2008](https://diariodarepublica.pt/eurlex.asp?ano=2008&id=308R1272), do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008; nn) «Norma de qualidade ambiental», conjunto de requisitos legais que devem ser satisfeitos num dado momento por um determinado meio físico ou por uma parte específica do mesmo; oo) «Operações de arranque e de paragem», as operações efetuadas para colocar em serviço ou fora de serviço ou para retirar de serviço ou de fora de serviço uma atividade, um equipamento ou um reservatório, excluindo as fases de oscilação nas condições normais de funcionamento; pp) «Operador», qualquer pessoa singular ou coletiva, pública ou privada, que pretenda explorar, explore ou seja proprietário de instalação; qq) «Pequena rede isolada», rede cujo consumo anual, em 1996, tenha sido inferior a 3 000 GWh e em que menos de 5 % do consumo anual seja obtido por interligação a outras redes; rr) «Poluição», a introdução direta ou indireta, em resultado de ação humana, de substâncias, vibrações, calor ou ruído no ar, água ou solo, suscetíveis de prejudicar a saúde humana ou a qualidade do ambiente e de causar deteriorações dos bens materiais ou deterioração ou entraves ao usufruto do ambiente ou a outras utilizações legítimas deste último; ss) «Público interessado», público afetado ou suscetível de ser afetado pela tomada de uma decisão, no âmbito dos procedimentos administrativos de emissão, renovação de uma licença ou atualização das condições de licenciamento ou interessado por essa decisão, designadamente as organizações não-governamentais de ambiente; tt) «Regras vinculativas gerais», VLE ou outras condições, pelo menos a nível setorial, que se destinam a ser diretamente utilizadas na definição de condições de licenciamento; uu) «Relatório de base», informação sobre o estado de contaminação do solo e das águas subterrâneas por substâncias perigosas relevantes; vv) «Resíduo», quaisquer substâncias ou objetos de que o detentor se desfaz ou tem a intenção ou a obrigação de se desfazer; ww) «Resíduo perigoso», os resíduos que apresentam uma ou mais características de perigosidade constantes do anexo III ao Decreto-Lei n.º 178/2006, de 5 de setembro, alterado pelo Decreto-Lei n.º 173/2008, de 26 de agosto, pela Lei n.º 64-A/2008, de 31 de dezembro, e pelos Decretos-Leis n.os 183/2009, de 10 de agosto, e 73/2011, de 17 de junho; xx) «Resíduos produzidos na instalação de incineração ou coincineração de resíduos», qualquer resíduo líquido ou sólido gerado por uma instalação de incineração ou coincineração de resíduos; yy) «Resíduos urbanos mistos», os resíduos domésticos e os resíduos comerciais, industriais e institucionais que, pela sua natureza e pela sua composição, são análogos aos resíduos domésticos, excluindo as frações referidas na posição 20 01 do anexo da Decisão n.º [2000/532/CE](https://diariodarepublica.pt/eurlex.asp?ano=2000&id=300D0532), da Comissão, de 3 de maio de 2000, que são recolhidas separadamente na fonte, bem como os outros resíduos referidos na posição 20 02 desse anexo; zz) «Responsável técnico ambiental», técnico designado pelo operador, competente para a gestão ambiental da instalação de incineração e coincineração de resíduos e ou interlocutor preferencial tanto durante o procedimento de licenciamento como para acompanhamento das licenças emitidas ao abrigo do presente decreto-lei; aaa) «Resumo não técnico», documento que integra o pedido de licenciamento, de suporte à participação do público, que descreve, de forma coerente e sintética, em linguagem e apresentação acessíveis à generalidade do público, as informações constantes do respetivo pedido de licença; bbb) «Reutilização», a utilização de solventes orgânicos recuperados de uma instalação para quaisquer fins técnicos ou comerciais, nomeadamente para utilização como combustível, mas excluindo a sua eliminação definitiva como resíduos; ccc) «Revestimento», qualquer mistura, incluindo solventes orgânicos ou misturas que contenham solventes orgânicos necessários à sua adequada aplicação em superfícies, para fins decorativos, protetores ou outros efeitos funcionais; ddd) «Solo», a camada superior da crosta terrestre situada entre a rocha-mãe e a superfície, composta por partículas minerais, matéria orgânica, água, ar e organismos vivos; eee) «Solvente orgânico», qualquer COV utilizado para um dos seguintes fins: i) Sozinho ou combinado com outros agentes, sem sofrer alteração química, para dissolver matérias-primas, produtos ou resíduos; ii) Como agente de limpeza para dissolver a sujidade; iii) Como dissolvente; iv) Como meio de dispersão; v) Para o ajustamento da viscosidade; vi) Para o ajustamento da tensão superficial; vii) Como plastificante; viii) Como conservante; fff) «Substância», qualquer elemento químico e seus compostos, com exceção das seguintes substâncias: i) «Substâncias radioativas», na aceção do Decreto-Lei n.º 165/2002, de 17 de julho, alterado pelos Decretos-Leis n.os 215/2008, de 10 de novembro, e 30/2012, de 9 de fevereiro, que estabelece as competências dos organismos intervenientes na área da proteção contra radiações ionizantes, bem como os princípios gerais de proteção; ii) «Microrganismos geneticamente modificados», um microrganismo cujo material genético foi modificado de uma forma que não ocorre naturalmente por reprodução sexuada e ou por recombinação natural, nos termos do disposto na alínea b) artigo 2.º do Decreto-Lei n.º 2/2001, de 4 de janeiro; iii) «Organismos geneticamente modificados», qualquer organismo, com exceção do ser humano, cujo material genético foi modificado de uma forma que não ocorre naturalmente por meio de cruzamentos e ou de recombinação natural, entendendo-se que a modificação genética ocorre, pelo menos, quando são utilizadas as técnicas referidas na parte 1 do anexo I-A ao Decreto-Lei n.º 72/2003, de 10 de abril, alterado pelo Decreto-Lei n.º 164/2004, de 3 de julho, sendo que as técnicas referidas na parte 2 do anexo I-A do mesmo decreto-lei não são consideradas como dando origem a modificação genética; ggg) ‘Substâncias perigosas’, substâncias ou misturas na aceção do artigo 3.º do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas;
 
 hhh) «Solvente orgânico halogenado», um solvente orgânico cuja molécula contenha, pelo menos, um átomo de bromo, cloro, flúor ou iodo; 
 iii) «Taxa de dessulfurização», a razão entre a quantidade de enxofre não emitida para a atmosfera por uma instalação de combustão durante um determinado período e a quantidade de enxofre contida no combustível sólido introduzido nos dispositivos da instalação de combustão e utilizado na instalação durante o mesmo período; 
@@ -413,6 +370,8 @@ lll) «Turbina a gás», qualquer máquina rotativa que converta energia térmic
 mmm) «Valores de emissão associados às Melhores Técnicas Disponíveis (MDT)», o leque de níveis de emissão obtidos em condições normais de funcionamento utilizando uma das MTD ou uma combinação de MTD, tal como descritas nas conclusões MTD, expresso em média durante um determinado período, em condições de referência especificadas; 
 nnn) «Valor limite de emissão» ou «VLE», a massa, expressa em função de determinados parâmetros específicos, a concentração ou o nível de uma emissão, que não deve ser excedido durante um ou mais períodos determinados; 
 ooo) «Verniz», um revestimento transparente.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2025/1 - Diário da República n.º 182/2025, Série I de 2025-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2025-935918856), produz efeitos a partir de 2025-08-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13
 
@@ -598,7 +557,7 @@ O operador é dispensado de juntar os elementos que já tenham sido apresentados
 
 2 - Se da verificação sumária dos pedidos de licenciamento resultar a sua não conformidade e caso o processo instrutório tenha sido validado por entidade acreditada, o pedido é liminarmente indeferido e o procedimento extinto.
 
-3 - Consideram-se entidades acreditadas as que sejam reconhecidas formalmente por Organismo Nacional de Acreditação, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 julho de 2008, com competência para realizar atividades específicas no âmbito da instrução do procedimento de licenciamento.
+3 - Consideram-se entidades acreditadas as que sejam reconhecidas formalmente por Organismo Nacional de Acreditação, nos termos do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 julho de 2008, com competência para realizar atividades específicas no âmbito da instrução do procedimento de licenciamento.
 
 > Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
@@ -1332,9 +1291,9 @@ d) Os limiares para os anos de 2017 e 2018 são fixados prevendo uma diminuiçã
 
 e) Caso uma instalação incluída no PTN seja desativada ou deixe de estar abrangida pelo âmbito de aplicação do capítulo III, tal facto não deve constituir justificação para qualquer aumento das emissões totais anuais provenientes das restantes instalações abrangidas pelo plano.
 
-9 - O PTN deve definir os objetivos e as disposições em matéria de monitorização e de comunicação de dados que deem cumprimento às regras de execução estabelecidas nos termos da decisão de execução da Comissão n.º <a href="eurlex.asp?ano=2012&id=312D0115" title="Link para Decisão da Comunidade Europeia">2012/115/UE</a>, de 10 de fevereiro, assim como as medidas previstas para cada uma das instalações, para assegurar o cumprimento atempado dos VLE que são aplicáveis a partir de 1 de julho de 2020.
+9 - O PTN deve definir os objetivos e as disposições em matéria de monitorização e de comunicação de dados que deem cumprimento às regras de execução estabelecidas nos termos da decisão de execução da Comissão n.º 2012/115/UE, de 10 de fevereiro, assim como as medidas previstas para cada uma das instalações, para assegurar o cumprimento atempado dos VLE que são aplicáveis a partir de 1 de julho de 2020.
 
-10 - Se a Comissão Europeia considerar que um PTN não pode ser aceite por não respeitar as regras de execução estabelecidas, nos termos da Decisão de Execução da Comissão n.º <a href="eurlex.asp?ano=2012&id=312D0115" title="Link para Decisão da Comunidade Europeia">2012/115/UE</a>, de 10 de fevereiro de 2012, a APA, I.P. pode submeter uma nova versão do PTN, a avaliar no prazo de seis meses após a sua receção.
+10 - Se a Comissão Europeia considerar que um PTN não pode ser aceite por não respeitar as regras de execução estabelecidas, nos termos da Decisão de Execução da Comissão n.º 2012/115/UE, de 10 de fevereiro de 2012, a APA, I.P. pode submeter uma nova versão do PTN, a avaliar no prazo de seis meses após a sua receção.
 
 11 - A APA, I.P., informa a Comissão Europeia de quaisquer alterações posteriormente introduzidas no PTN.
 
@@ -1478,9 +1437,9 @@ iv) Adicionam-se os VLE ponderados por combustível, determinados de acordo com 
 
 As regras de execução para:
 
-a) A determinação dos períodos das operações de arranque e de paragem, a que se referem a alínea oo) do artigo 3.º e o ponto 1 da parte 4 do anexo V, são estabelecidas pela Decisão de Execução da Comissão Europeia n.º <a href="eurlex.asp?ano=2012&id=312D0249" title="Link para Decisão da Comunidade Europeia">2012/249/UE</a>, de 7 de maio de 2012;
+a) A determinação dos períodos das operações de arranque e de paragem, a que se referem a alínea oo) do artigo 3.º e o ponto 1 da parte 4 do anexo V, são estabelecidas pela Decisão de Execução da Comissão Europeia n.º 2012/249/UE, de 7 de maio de 2012;
 
-b) O PTN, a que se refere o artigo 48.º, e, em especial, a definição dos limiares das emissões e a correspondente monitorização e comunicação de dados são estabelecidos pela Decisão de Execução da Comissão Europeia n.º <a href="eurlex.asp?ano=2012&id=312D0115" title="Link para Decisão da Comunidade Europeia">2012/115/UE</a>, de 10 de fevereiro de 2012.
+b) O PTN, a que se refere o artigo 48.º, e, em especial, a definição dos limiares das emissões e a correspondente monitorização e comunicação de dados são estabelecidos pela Decisão de Execução da Comissão Europeia n.º 2012/115/UE, de 10 de fevereiro de 2012.
 
 ### Capítulo IV — Instalações de incineração e coincineração de resíduos
 
@@ -1508,7 +1467,7 @@ c) Instalações onde apenas sejam tratados os resíduos radioativos;
 
 d) Instalações onde apenas sejam tratados os resíduos resultantes da prospeção e exploração de recursos petrolíferos e de gás a partir de instalações offshore e incinerados a bordo;
 
-e) Instalações onde apenas sejam tratadas carcaças de animais, tal como previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de outubro de 2002, que estabelece as regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano.
+e) Instalações onde apenas sejam tratadas carcaças de animais, tal como previsto no Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de outubro de 2002, que estabelece as regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano.
 
 7 - O presente capítulo não se aplica às instalações de gaseificação ou de pirólise, se os gases resultantes deste tratamento térmico de resíduos atingirem um tal grau de pureza que tenham deixado de constituir resíduos ainda antes de serem incinerados e não puderem produzir emissões superiores às da combustão do gás natural.
 
@@ -2028,7 +1987,7 @@ c) Sempre que a monitorização em contínuo das emissões previstas no presente
 
 2 - Os dados a que se refere o número anterior devem incluir:
 
-a) Todas as informações sobre o processo de produção contidas nos documentos que devem acompanhar os resíduos, nos termos exigidos pelo Decreto-Lei n.º 178/2006, de 5 de setembro, bem como, nos casos aplicáveis, pelo Decreto-Lei n.º 45/2008, de 11 de março, que assegura a execução e garante o cumprimento, na ordem jurídica interna, do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo à transferência de resíduos, e pela legislação relativa ao transporte de mercadorias perigosas;
+a) Todas as informações sobre o processo de produção contidas nos documentos que devem acompanhar os resíduos, nos termos exigidos pelo Decreto-Lei n.º 178/2006, de 5 de setembro, bem como, nos casos aplicáveis, pelo Decreto-Lei n.º 45/2008, de 11 de março, que assegura a execução e garante o cumprimento, na ordem jurídica interna, do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo à transferência de resíduos, e pela legislação relativa ao transporte de mercadorias perigosas;
 
 b) A composição física e, quando possível, química dos resíduos, bem como as demais informações necessárias para avaliar da sua adequação ao processo de incineração ou de coincineração previsto;
 
@@ -2140,7 +2099,7 @@ Consideram-se cumpridos os VLE para o ar e para a água se estiverem preenchidas
 
 ###### Artigo 97.º — Substituição das substâncias perigosas
 
-As substâncias ou misturas às quais são atribuídas ou que devam ser acompanhadas das advertências de perigo H340, H350, H350i, H360D ou H360F, devido ao seu teor de COV classificados como cancerígenos, mutagénicos ou tóxicos para a reprodução, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, devem ser substituídas, na medida do possível, por substâncias ou misturas menos nocivas no mais curto prazo.
+As substâncias ou misturas às quais são atribuídas ou que devam ser acompanhadas das advertências de perigo H340, H350, H350i, H360D ou H360F, devido ao seu teor de COV classificados como cancerígenos, mutagénicos ou tóxicos para a reprodução, nos termos do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, devem ser substituídas, na medida do possível, por substâncias ou misturas menos nocivas no mais curto prazo.
 
 ###### Artigo 98.º — Controlo das emissões
 
@@ -2350,7 +2309,7 @@ a) O impacto potencial e efetivo das instalações em causa na saúde humana e n
 
 b) O historial do cumprimento das condições de licenciamento;
 
-c) A participação do operador no sistema de eco gestão e auditoria da União Europeia (EMAS), em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1221" title="Link para Regulamento da Comunidade Europeia">1221/2009</a>, de 25 de novembro.
+c) A participação do operador no sistema de eco gestão e auditoria da União Europeia (EMAS), em conformidade com o Regulamento (CE) n.º 1221/2009, de 25 de novembro.
 
 8 - São realizadas inspeções ambientais não rotineiras para investigar, logo que possível e, quando apropriado, antes da concessão, da revisão ou da atualização de uma licença, queixas graves e casos graves de acidente, incidente e infração em matéria de ambiente.
 
@@ -2510,7 +2469,7 @@ O Plano Nacional de Redução das Emissões das Grandes Instalações de Combust
 
 5 - As disposições previstas no presente decreto-lei aplicam-se às instalações de combustão abrangidas pelo n.º 4 do artigo 46.º a partir de 7 de janeiro de 2013.
 
-6 - O artigo 97.º é aplicável a partir de 1 de junho de 2015, e até esta data as substâncias ou misturas às quais são atribuídas, ou que devem ostentar, as advertências de perigo H340, H350, H350i, H360D ou H360F, ou as frases de risco R45, R46, R49, R60 ou R61, devido ao seu teor de COV classificados como cancerígenos, mutagénicos ou tóxicos para a reprodução no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, são substituídas, na medida do possível, por substâncias ou misturas menos nocivas no mais curto prazo.
+6 - O artigo 97.º é aplicável a partir de 1 de junho de 2015, e até esta data as substâncias ou misturas às quais são atribuídas, ou que devem ostentar, as advertências de perigo H340, H350, H350i, H360D ou H360F, ou as frases de risco R45, R46, R49, R60 ou R61, devido ao seu teor de COV classificados como cancerígenos, mutagénicos ou tóxicos para a reprodução no Regulamento (CE) n.º 1272/2008, são substituídas, na medida do possível, por substâncias ou misturas menos nocivas no mais curto prazo.
 
 7 - O n.º 5 do artigo 98.º é aplicável a partir de 1 de junho de 2015, e até esta data as emissões de COV aos quais tenham sido atribuídas, ou que devam ostentar, as advertências de perigo H340, H350, H350i, H360D ou H360F ou as frases de risco R45, R46, R49, R60 ou R61, ou de COV halogenados aos quais tenham sido atribuídas, ou que devam ostentar, as advertências de perigo H341 ou H351 ou as frases de risco R40 ou R68, são controladas em condições de confinamento na medida em que tal seja técnica e economicamente viável para salvaguardar a saúde pública e o ambiente, e não podem exceder os VLE relevantes estabelecidos na parte 4 do anexo VII.
 

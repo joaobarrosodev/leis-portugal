@@ -77,7 +77,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/174/2012/p/cons/20150116/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-212137598
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-212137598
-  retrieved_at: '2026-10-22T13:31:44Z'
+  retrieved_at: '2026-12-18T10:23:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-07-08T00:00:00Z'
@@ -88,7 +88,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:31:44Z'
+  generated_at: '2026-12-18T10:23:42Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-174-2012.versoes.json.
 reuse:
   status: permitted
@@ -121,6 +121,10 @@ relationships:
   target: celex:32006L0123
   label: null
   source: http://data.europa.eu/eli/dir/2006/123/oj
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 18
   section_count: 1
@@ -130,7 +134,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:31:44Z'
+  checked_at: '2026-12-18T10:23:42Z'
   warnings: []
   errors: []
 ---
@@ -141,7 +145,7 @@ Decreto-Lei n.º 174/2012
 
 de 2 de agosto
 
-O Decreto-Lei n.º 92/2010, de 26 de julho, transpõe para o ordenamento jurídico interno, a Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno, estabelecendo os princípios e as regras necessárias para simplificar o livre acesso e o exercício à atividade de serviços, agilizando os seus regimes jurídicos, bem como os procedimentos e requisitos de autorização.
+O Decreto-Lei n.º 92/2010, de 26 de julho, transpõe para o ordenamento jurídico interno, a Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno, estabelecendo os princípios e as regras necessárias para simplificar o livre acesso e o exercício à atividade de serviços, agilizando os seus regimes jurídicos, bem como os procedimentos e requisitos de autorização.
 
 Na sequência dos princípios consagrados naquele diploma, importa adequar o regime de licenciamento dos estabelecimentos de exposição e venda de produtos de conteúdo pornográfico ou obsceno, instituído pelo Decreto n.º 647/76, de 31 de julho, alterado pela Lei n.º 30/2006, de 11 de julho.
 

@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/36/2006/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156104084
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156104084
-  retrieved_at: '2026-10-22T12:37:51Z'
+  retrieved_at: '2026-12-18T10:14:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e51e6198e1a6c0804314c587c3777a8c886d761997f0a77e2411162552d66668
+  source_sha256: 21144c28984864e1437dbdf7176c81b3cc2bebe274bc6857cd6932d8dd4c6b22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:51Z'
+  generated_at: '2026-12-18T10:14:19Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-36-2006.versoes.json.
 reuse:
   status: permitted
@@ -132,20 +132,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:51Z'
+  checked_at: '2026-12-18T10:14:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 36/2006
 
-Decreto-Lei n.º 36/2006
+O Regulamento (CE) n.º 1946/2003, do Parlamento e do Conselho, de 15 de Julho, estabeleceu um sistema comum de notificação e informação para os movimentos transfronteiriços de organismos geneticamente modificados (OGM), assegurando uma execução coerente das disposições do Protocolo de Cartagena sobre Segurança Biológica, anexo à Convenção sobre Diversidade Biológica, assinado pela Comunidade e pelos seus Estados membros em 2000 e aprovado pela Comunidade Europeia pela Decisão n.º 2002/768/CE, do Conselho, de 25 de Junho, e pelo Governo Português pelo Decreto n.º 7/2004, de 17 de Abril.
 
-de 20 de Fevereiro
-
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1946" title="Link para Regulamento da Comunidade Europeia">1946/2003</a>, do Parlamento e do Conselho, de 15 de Julho, estabeleceu um sistema comum de notificação e informação para os movimentos transfronteiriços de organismos geneticamente modificados (OGM), assegurando uma execução coerente das disposições do Protocolo de Cartagena sobre Segurança Biológica, anexo à Convenção sobre Diversidade Biológica, assinado pela Comunidade e pelos seus Estados membros em 2000 e aprovado pela Comunidade Europeia pela Decisão n.º <a href="eurlex.asp?ano=2002&id=302D0768" title="Link para Decisão da Comunidade Europeia">2002/768/CE</a>, do Conselho, de 25 de Junho, e pelo Governo Português pelo Decreto n.º 7/2004, de 17 de Abril.
-
-Não obstante o Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1946" title="Link para Regulamento da Comunidade Europeia">1946/2003</a>, do Parlamento e do Conselho, ser directamente aplicável em todos os Estados membros, os seus artigos 17.º e 18.º carecem de desenvolvimento na ordem jurídica nacional, traduzida no estabelecimento de um regime sancionatório e na designação de uma autoridade competente para efeitos de aplicação das disposições do referido regulamento.
+Não obstante o Regulamento (CE) n.º 1946/2003, do Parlamento e do Conselho, ser directamente aplicável em todos os Estados membros, os seus artigos 17.º e 18.º carecem de desenvolvimento na ordem jurídica nacional, traduzida no estabelecimento de um regime sancionatório e na designação de uma autoridade competente para efeitos de aplicação das disposições do referido regulamento.
 
 Tendo em conta o princípio da precaução, é imprescindível assegurar um nível adequado de protecção no domínio da transferência, da manipulação e da utilização seguras de OGM que possam ter efeitos adversos na conservação e na utilização sustentável da diversidade biológica, tendo igualmente em conta os riscos para a saúde humana no que se refere especificamente aos movimentos transfronteiriços, o que só sucede com a adopção do regime sancionatório de desenvolvimento que ora se estabelece.
 
@@ -157,7 +153,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei visa assegurar a execução e garantir o cumprimento, na ordem jurídica nacional, das obrigações decorrentes para o Estado Português do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1946" title="Link para Regulamento da Comunidade Europeia">1946/2003</a>, do Parlamento Europeu e do Conselho, de 15 de Julho, adiante designado por regulamento, relativo ao movimento transfronteiriço de organismos geneticamente modificados.
+O presente decreto-lei visa assegurar a execução e garantir o cumprimento, na ordem jurídica nacional, das obrigações decorrentes para o Estado Português do Regulamento (CE) n.º 1946/2003, do Parlamento Europeu e do Conselho, de 15 de Julho, adiante designado por regulamento, relativo ao movimento transfronteiriço de organismos geneticamente modificados.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

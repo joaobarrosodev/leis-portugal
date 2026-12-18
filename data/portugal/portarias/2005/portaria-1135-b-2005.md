@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1135-b/2005/p/cons/20190731/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2005-123638586
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2005-123638586
-  retrieved_at: '2026-10-22T12:27:30Z'
+  retrieved_at: '2026-12-18T10:32:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 213f5ac56928ac46c1d675c01453d64cb595143cfe2f3e54a483cea1224372f7
+  source_sha256: 308eb7e4fd51e8bde3266d2384815876a126613bc6dd6b34c4f099ba9aa5ee73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:27:30Z'
+  generated_at: '2026-12-18T10:32:09Z'
   notes: 3 versão(ões); histórico completo em portaria-1135-b-2005.versoes.json.
 reuse:
   status: permitted
@@ -119,6 +119,14 @@ relationships:
   target: celex:32003L0127
   label: null
   source: http://data.europa.eu/eli/dir/2003/127/oj
+- type: transposes
+  target: celex:31999L0037
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0127
+  label: null
+  source: null
 article_structure:
   article_count: 5
   section_count: 2
@@ -128,18 +136,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:27:30Z'
+  checked_at: '2026-12-18T10:32:09Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1135-B/2005
 
-Portaria n.º 1135-B/2005
-
-de 31 de Outubro
-
-O Decreto-Lei n.º 178-A/2005, de 28 de Outubro, regula a emissão do certificado de matrícula, transpondo a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0037" title="Link para Directiva da Comunidade Europeia">1999/37/CE</a>, do Conselho, de 29 de Abril, com a redacção dada pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0127" title="Link para Directiva da Comunidade Europeia">2003/127/CE</a>, da Comissão, de 23 de Dezembro, relativa aos documentos de matrícula dos veículos. Nos termos do n.º 2 do artigo 3.º do referido diploma, o modelo do certificado de matrícula dos veículos matriculados em Portugal é aprovado por portaria conjunta dos Ministros de Estado e da Administração Interna e da Justiça. Assim, considerando o anexo do Decreto-Lei n.º 178-A/2005, de 28 de Outubro, estabelece-se quais os elementos que, em concreto, devem constar do modelo do certificado de matrícula, bem como o respectivo formato.
+O Decreto-Lei n.º 178-A/2005, de 28 de Outubro, regula a emissão do certificado de matrícula, transpondo a Directiva n.º 1999/37/CE, do Conselho, de 29 de Abril, com a redacção dada pela Directiva n.º 2003/127/CE, da Comissão, de 23 de Dezembro, relativa aos documentos de matrícula dos veículos. Nos termos do n.º 2 do artigo 3.º do referido diploma, o modelo do certificado de matrícula dos veículos matriculados em Portugal é aprovado por portaria conjunta dos Ministros de Estado e da Administração Interna e da Justiça. Assim, considerando o anexo do Decreto-Lei n.º 178-A/2005, de 28 de Outubro, estabelece-se quais os elementos que, em concreto, devem constar do modelo do certificado de matrícula, bem como o respectivo formato.
 
 Aproveita-se, ainda, para atribuir à Imprensa Nacional-Casa da Moeda, S. A., o exclusivo da emissão do modelo do certificado de matrícula e para clarificar um aspecto da emissão do certificado de matrícula de modo a evitar emissões sucessivas quando são requeridos diversos actos sobre o mesmo veículo e no mesmo momento.
 

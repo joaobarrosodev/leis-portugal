@@ -105,7 +105,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/36-a/2011/p/cons/20181231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34565875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-34565875
-  retrieved_at: '2026-10-22T11:53:13Z'
+  retrieved_at: '2026-12-18T10:22:29Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -116,7 +116,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:13Z'
+  generated_at: '2026-12-18T10:22:29Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-36-a-2011.versoes.json.
 reuse:
   status: permitted
@@ -190,6 +190,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2010/66/oj
 - type: transposes
+  target: celex:32008L0009
+  label: null
+  source: null
+- type: transposes
   target: celex:32009L0049
   label: null
   source: null
@@ -206,7 +210,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:13Z'
+  checked_at: '2026-12-18T10:22:29Z'
   warnings: []
   errors: []
 ---
@@ -245,9 +249,9 @@ De referir, ainda, que o decreto-lei revoga os planos de contas sectoriais basea
 
 Esta solução corresponde a um procedimento faseado, permitindo que o POC para o sector público, baseado no anterior POC, seja previamente adaptado às alterações decorrentes da substituição do POC pelo SNC.
 
-Em terceiro lugar, com o objectivo de reduzir os encargos administrativos para as médias sociedades, alargam-se as situações em que as empresas mãe estão dispensadas de apresentar contas consolidadas, transpondo-se para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0049" title="Link para Directiva da Comunidade Europeia">2009/49/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa a determinados requisitos de divulgação para as médias sociedades e à obrigação de apresentar contas consolidadas.
+Em terceiro lugar, com o objectivo de reduzir os encargos administrativos para as médias sociedades, alargam-se as situações em que as empresas mãe estão dispensadas de apresentar contas consolidadas, transpondo-se para a ordem jurídica nacional a Directiva n.º 2009/49/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, relativa a determinados requisitos de divulgação para as médias sociedades e à obrigação de apresentar contas consolidadas.
 
-Em quarto lugar, transpondo agora para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0066" title="Link para Directiva da Comunidade Europeia">2010/66/UE</a>, do Conselho, de 14 de Outubro, que altera o n.º 1 do artigo 15.º da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0009" title="Link para Directiva da Comunidade Europeia">2008/9/CE</a>, do Conselho, de 12 de Fevereiro, procede-se à alteração do prazo para entrega dos pedidos de reembolso do IVA por sujeitos passivos não estabelecidos no Estado membro de reembolso, referentes aos períodos de imposto do ano de 2009.
+Em quarto lugar, transpondo agora para a ordem jurídica interna a Directiva n.º 2010/66/UE, do Conselho, de 14 de Outubro, que altera o n.º 1 do artigo 15.º da Directiva n.º 2008/9/CE, do Conselho, de 12 de Fevereiro, procede-se à alteração do prazo para entrega dos pedidos de reembolso do IVA por sujeitos passivos não estabelecidos no Estado membro de reembolso, referentes aos períodos de imposto do ano de 2009.
 
 Assim:
 
@@ -673,7 +677,7 @@ Normalização contabilística para microentidades
 
 1 - Apresentação:
 
-1.1 - A normalização contabilística para microentidades (NCM) constitui um modelo de normalização que, embora operando de forma autónoma, recorre a conceitos, definições e procedimentos contabilísticos de aceitação generalizada em Portugal, tal como enunciados no Sistema de Normalização Contabilística e que se pretende coerente com a Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a>, do Conselho, de 25 de Julho (Quarta Directiva).
+1.1 - A normalização contabilística para microentidades (NCM) constitui um modelo de normalização que, embora operando de forma autónoma, recorre a conceitos, definições e procedimentos contabilísticos de aceitação generalizada em Portugal, tal como enunciados no Sistema de Normalização Contabilística e que se pretende coerente com a Directiva n.º 78/660/CEE, do Conselho, de 25 de Julho (Quarta Directiva).
 
 1.2 - A NCM é composta pelos seguintes instrumentos:
 
@@ -819,7 +823,7 @@ Normas interpretativas (NI).
 
 a) Ao SNC, aprovado pelo Decreto-Lei n.º 158/2009, de 13 de Julho, e demais legislação complementar;
 
-b) Às normas internacionais de contabilidade, adoptadas ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho;
+b) Às normas internacionais de contabilidade, adoptadas ao abrigo do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho;
 
 c) Às normas internacionais de contabilidade (IAS) e normas internacionais de relato financeiro (IFRS), emitidas pelo IASB, e respectivas interpretações SIC-IFRIC.
 
@@ -969,7 +973,7 @@ b) O Código de Contas (lista codificada de contas) relativo apenas às especifi
 
 c) As notas de enquadramento às contas específicas das ESNL.
 
-5.2 - O CC, com as especificidades relativas às ESNL, pode ser utilizado pelas entidades que se encontrem obrigadas a aplicar as normas internacionais de contabilidade adoptadas na UE, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho.
+5.2 - O CC, com as especificidades relativas às ESNL, pode ser utilizado pelas entidades que se encontrem obrigadas a aplicar as normas internacionais de contabilidade adoptadas na UE, nos termos do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho.
 
 6 - Norma contabilística e de relato financeiro para entidades sem fins lucrativos (NCRF-ESNL):
 

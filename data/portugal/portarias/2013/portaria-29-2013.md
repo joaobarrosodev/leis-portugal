@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/29/2013/p/cons/20250905/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-213627992
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-213627992
-  retrieved_at: '2026-10-22T12:56:51Z'
+  retrieved_at: '2026-12-18T10:33:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3c0b52948f4be6d4c971f62a87fa63b1e5456e75757d497cb267067c1011a8af
+  source_sha256: 988e75d0d480baf65e69d2b59f7453a7d274551d4477516c0a40f4a706637792
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:56:51Z'
+  generated_at: '2026-12-18T10:33:44Z'
   notes: 3 versão(ões); histórico completo em portaria-29-2013.versoes.json.
 reuse:
   status: permitted
@@ -124,14 +124,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:56:51Z'
+  checked_at: '2026-12-18T10:33:44Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 29/2013
-
-Portaria n.º 29/2013
 
 de 29 de janeiro
 
@@ -140,6 +138,8 @@ O Decreto-Lei n.º 266-F/2012, de 31 de dezembro, definiu a missão, atribuiçõ
 Assim:
 
 Ao abrigo do disposto nos n.os 4 e 5 do artigo 21.º e do n.º 3 do artigo 22.º da Lei n.º 4/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Educação e Ciência, o seguinte:
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 296-A/2025/1 - Diário da República n.º 171/2025, Suplemento, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), em vigor a partir de 2025-09-06
 
 ###### Artigo 1.º — Estrutura nuclear
 
@@ -163,7 +163,7 @@ b) Unidades orgânicas desconcentradas, de âmbito regional:
 
 3 - As unidades orgânicas referidas na alínea b) do n.º 1 do presente artigo são dirigidas por Delegados Regionais de Educação, cargos de direção intermédia de 1.º grau.
 
-4 -As unidades orgânicas desconcentradas, de âmbito regional, exercem as suas competências na respetiva circunscrição territorial que corresponde à estrutura territorial definida nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1059" title="Link para Regulamento da Comunidade Europeia">1059/2003</a> do Parlamento Europeu e do Conselho de 26 de Maio de 2003, correspondente à Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS), de nível II excluindo as regiões autónomas da Madeira e dos Açores.
+4 -As unidades orgânicas desconcentradas, de âmbito regional, exercem as suas competências na respetiva circunscrição territorial que corresponde à estrutura territorial definida nos termos do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho de 26 de Maio de 2003, correspondente à Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS), de nível II excluindo as regiões autónomas da Madeira e dos Açores.
 
 5 - A área geográfica de intervenção dos serviços regionais pode ser temporariamente ajustada, através da reafectação de concelhos ou freguesias, por despacho do membro do Governo responsável pela área da educação.
 

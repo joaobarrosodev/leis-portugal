@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/174/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156249782
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156249782
-  retrieved_at: '2026-10-22T12:38:15Z'
+  retrieved_at: '2026-12-18T10:16:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 92e30cbd4f8f40715fa89979d213d54348ec3b227482274295f08e201a84b990
+  source_sha256: 56c37f81712275f264fb4d9e3468a66e10d54b968a0f9c7fcc9232319c3dd64a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:15Z'
+  generated_at: '2026-12-18T10:16:51Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-174-2007.versoes.json.
 reuse:
   status: permitted
@@ -117,6 +117,14 @@ relationships:
   target: celex:31998L0048
   label: null
   source: http://data.europa.eu/eli/dir/1998/48/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
 article_structure:
   article_count: 22
   section_count: 1
@@ -126,16 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:15Z'
+  checked_at: '2026-12-18T10:16:51Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 174/2007
-
-Decreto-Lei n.º 174/2007
-
-de 8 de Maio
 
 As normas a que deve obedecer o fabrico e a comercialização do vinagre constam do Decreto-Lei n.º 58/85, de 11 de Março, e da Portaria n.º 55/88, de 27 de Janeiro, que regulamenta o primeiro.
 
@@ -147,7 +151,7 @@ Foram, por isso, consideradas as definições, as características e as regras d
 
 O presente decreto-lei estabelece, assim, as regras de fabrico e comercialização do vinagre, revogando o Decreto-Lei n.º 58/85, de 11 de Março, e a Portaria n.º 55/88, de 27 de Janeiro.
 
-Foi cumprido o procedimento de informação no domínio das normas e regras técnicas, previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, e a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, que alterou a primeira.
+Foi cumprido o procedimento de informação no domínio das normas e regras técnicas, previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs para a ordem jurídica interna a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, e a Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, que alterou a primeira.
 
 Assim:
 

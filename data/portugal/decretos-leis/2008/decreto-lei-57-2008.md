@@ -99,7 +99,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/57/2008/p/cons/20230303/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34454075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34454075
-  retrieved_at: '2026-10-22T11:42:52Z'
+  retrieved_at: '2026-12-18T10:19:06Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -110,7 +110,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:52Z'
+  generated_at: '2026-12-18T10:19:06Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-57-2008.versoes.json.
 reuse:
   status: permitted
@@ -206,6 +206,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32004L0039
+  label: null
+  source: null
+- type: transposes
   target: celex:32005L0029
   label: null
   source: null
@@ -218,7 +222,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:52Z'
+  checked_at: '2026-12-18T10:19:06Z'
   warnings: []
   errors: []
 ---
@@ -227,7 +231,7 @@ validation:
 
 O desenvolvimento de práticas comerciais leais é essencial para assegurar a confiança dos consumidores no mercado, para garantir a concorrência e para promover o desenvolvimento de transacções comerciais transfronteiriças.
 
-O presente decreto-lei estabelece uma proibição geral única das práticas comerciais desleais que distorcem o comportamento económico dos consumidores e aplica-se às práticas comerciais desleais, incluindo a publicidade desleal, que prejudicam directamente os interesses económicos dos consumidores e indirectamente os interesses económicos de concorrentes legítimos, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0029" title="Link para Directiva da Comunidade Europeia">2005/29/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Maio, relativa às práticas comerciais desleais das empresas nas relações com os consumidores no mercado interno, e que altera as Directivas n.os <a href="eurlex.asp?ano=1984&id=384L0450" title="Link para Directiva da Comunidade Europeia">84/450/CEE</a>, do Conselho, de 10 de Setembro, <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Directiva da Comunidade Europeia">97/7/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Maio, <a href="eurlex.asp?ano=1998&id=398L0027" title="Link para Directiva da Comunidade Europeia">98/27/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, e <a href="eurlex.asp?ano=2002&id=302L0065" title="Link para Directiva da Comunidade Europeia">2002/65/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Setembro, e o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2006" title="Link para Regulamento da Comunidade Europeia">2006/2004</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro.
+O presente decreto-lei estabelece uma proibição geral única das práticas comerciais desleais que distorcem o comportamento económico dos consumidores e aplica-se às práticas comerciais desleais, incluindo a publicidade desleal, que prejudicam directamente os interesses económicos dos consumidores e indirectamente os interesses económicos de concorrentes legítimos, transpondo para a ordem jurídica interna a Directiva n.º 2005/29/CE, do Parlamento Europeu e do Conselho, de 11 de Maio, relativa às práticas comerciais desleais das empresas nas relações com os consumidores no mercado interno, e que altera as Directivas n.os 84/450/CEE, do Conselho, de 10 de Setembro, 97/7/CE, do Parlamento Europeu e do Conselho, de 20 de Maio, 98/27/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, e 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de Setembro, e o Regulamento (CE) n.º 2006/2004, do Parlamento Europeu e do Conselho, de 27 de Outubro.
 
 Aquela proibição geral aplica-se da mesma forma a práticas comerciais desleais que ocorram antes, durante e após qualquer relação contratual entre um profissional e um consumidor. Esta proibição geral é conjugada com disposições sobre os dois tipos de práticas comerciais desleais mais comuns: as práticas comerciais enganosas e as práticas comerciais agressivas. O carácter leal ou desleal da prática comercial é aferido utilizando-se como referência o consumidor médio.
 
@@ -469,7 +473,7 @@ m) [Revogada];
 
 n) Decreto-Lei n.º 176/2006, de 30 de Agosto, que aprova o regime jurídico relativo aos medicamentos para uso humano; e
 
-o) Decreto-Lei n.º 357-A/2007, de 31 de Outubro, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros.
+o) Decreto-Lei n.º 357-A/2007, de 31 de Outubro, que transpõe para a ordem jurídica interna a Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros.
 
 p) Decreto-Lei n.º 133/2009, de 2 de junho, que estabelece o regime jurídico dos contratos de crédito aos consumidores
 

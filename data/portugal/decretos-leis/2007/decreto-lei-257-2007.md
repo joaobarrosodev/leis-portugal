@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/257/2007/p/cons/20090605/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-222366917
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-222366917
-  retrieved_at: '2026-10-22T12:59:33Z'
+  retrieved_at: '2026-12-18T10:17:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d26e0a8242f3ccdb0d4d9325735806294645bb75b9a1969791724fc34620c06f
+  source_sha256: e615e58fac21512894f9ae6a527ac67a3f6057f299836a82c24a70ad55884735
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:59:33Z'
+  generated_at: '2026-12-18T10:17:26Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-257-2007.versoes.json.
 reuse:
   status: permitted
@@ -173,6 +173,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1996/76/oj
 - type: cites
+  target: celex:31998L0076
+  label: null
+  source: null
+- type: cites
   target: celex:32002R0484
   label: null
   source: http://data.europa.eu/eli/reg/2002/484/oj
@@ -193,18 +197,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:59:33Z'
+  checked_at: '2026-12-18T10:17:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 257/2007
 
-Decreto-Lei n.º 257/2007
-
 de 16 de Julho
 
-O regime jurídico da actividade de transporte rodoviário de mercadorias, adoptado no direito interno em consonância com as Directivas n.os <a href="eurlex.asp?ano=1996&id=396L0026" title="Link para Directiva da Comunidade Europeia">96/26/CE</a>, do Conselho, de 29 de Abril, e <a href="eurlex.asp?ano=1996&id=398L0076" title="Link para Directiva da Comunidade Europeia">98/76/CE</a>, do Conselho, de 1 de Outubro, em vigor desde 1999, veio demonstrar, pela experiência adquirida com a sua aplicação, a necessidade de introduzir alguns ajustamentos.
+O regime jurídico da actividade de transporte rodoviário de mercadorias, adoptado no direito interno em consonância com as Directivas n.os 96/26/CE, do Conselho, de 29 de Abril, e 98/76/CE, do Conselho, de 1 de Outubro, em vigor desde 1999, veio demonstrar, pela experiência adquirida com a sua aplicação, a necessidade de introduzir alguns ajustamentos.
 
 Constatou-se ser aconselhável proceder a alterações ao regime de acesso à actividade, bem como ao regime de organização do mercado do transporte rodoviário de mercadorias, as quais promovam a melhoria das condições de prestação de serviços e melhorem a capacidade competitiva das empresas operando nesse mercado.
 
@@ -214,7 +216,7 @@ No que se refere ao acesso à actividade, foram adequadas as regras relativas ao
 
 Procurando contribuir de uma forma mais activa para a protecção do ambiente, são estabelecidas regras condicionantes do licenciamento de veículos que tenderão a promover a renovação das frotas automóveis e, consequentemente, o abatimento dos veículos mais antigos, ou seja, os mais poluentes.
 
-Formulou-se um regime sancionatório mais ajustado e dissuasor, designadamente no que respeita à aplicação de sanção acessória por excesso de carga, que passa a poder ser aplicada quer a transportadores por conta de outrem quer por conta própria. Foi também introduzida a punição, até aqui inexistente, pela falta de certificado de motorista, exigido aos motoristas nacionais de países terceiros pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0484" title="Link para Regulamento da Comunidade Europeia">484/2002</a>, do Parlamento Europeu e do Conselho, que alterou o Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0881" title="Link para Regulamento da Comunidade Europeia">881/92</a>, também do Parlamento Europeu e do Conselho.
+Formulou-se um regime sancionatório mais ajustado e dissuasor, designadamente no que respeita à aplicação de sanção acessória por excesso de carga, que passa a poder ser aplicada quer a transportadores por conta de outrem quer por conta própria. Foi também introduzida a punição, até aqui inexistente, pela falta de certificado de motorista, exigido aos motoristas nacionais de países terceiros pelo Regulamento (CE) n.º 484/2002, do Parlamento Europeu e do Conselho, que alterou o Regulamento (CEE) n.º 881/92, também do Parlamento Europeu e do Conselho.
 
 Assim:
 
@@ -334,7 +336,7 @@ b) Comprovem curricularmente ter, pelo menos, cinco anos de experiência prátic
 
 3 - Os titulares de certificado de capacidade profis sional, a que se refere o artigo 6.º do Decreto-Lei n.º 3/2001, de 10 de Janeiro, ficam abrangidos pela dispensa a que se refere o número anterior, relativamente às matérias de avaliação comuns.
 
-4 - O IMTT reconhece os certificados de capacidade profissional para transportes rodoviários de mercadorias, emitidos pelas entidades competentes de outros Estados membros da União Europeia, nos termos da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0026" title="Link para Directiva da Comunidade Europeia">96/26/CE</a>, do Conselho, de 29 de Abril, modificada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0076" title="Link para Directiva da Comunidade Europeia">98/76/CE</a>, do Conselho, de 1 de Outubro.
+4 - O IMTT reconhece os certificados de capacidade profissional para transportes rodoviários de mercadorias, emitidos pelas entidades competentes de outros Estados membros da União Europeia, nos termos da Directiva n.º 96/26/CE, do Conselho, de 29 de Abril, modificada pela Directiva n.º 98/76/CE, do Conselho, de 1 de Outubro.
 
 5 - A validade do certificado profissional do responsável da empresa, por período superior a cinco anos, fica dependente do exercício da profissão com boas práticas, tendo em conta as infracções às normas relativas à actividade transportadora, à regulamentação social de transportes, à segurança rodoviária e à protecção do ambiente, bem como a formação profissional.
 
@@ -482,7 +484,7 @@ c) Polícia de Segurança Pública.
 
 1 - A realização de transportes rodoviários de merca dorias por conta de outrem, por meio de veículos automóveis com peso bruto igual ou superior a 2500 kg, por entidade que não seja titular do alvará a que se refere o artigo 3.º, é punível com coima de (euro) 1250 a (euro) 3740 ou de (euro) 5000 a (euro) 15 000, consoante se trate de pessoa singular ou colectiva.
 
-2 - Os transportes por conta de outrem internacionais e de cabotagem referidos nos Regulamentos CEE n.os <a href="eurlex.asp?ano=1992&id=392R0881" title="Link para Regulamento da Comunidade Europeia">881/92</a>, do Parlamento Europeu e do Conselho, de 26 de Março, e <a href="eurlex.asp?ano=1993&id=393R3118" title="Link para Regulamento da Comunidade Europeia">3118/93</a>, do Conselho, de 25 de Outubro, quando efectuados sem a cópia certificada da licença comunitária, consideram-se realizados por entidade não licenciada, sendo aplicáveis as coimas previstas no número anterior.
+2 - Os transportes por conta de outrem internacionais e de cabotagem referidos nos Regulamentos CEE n.os 881/92, do Parlamento Europeu e do Conselho, de 26 de Março, e 3118/93, do Conselho, de 25 de Outubro, quando efectuados sem a cópia certificada da licença comunitária, consideram-se realizados por entidade não licenciada, sendo aplicáveis as coimas previstas no número anterior.
 
 ###### Artigo 23.º-A — Infracção aos transportes de cabotagem por transportadores da União Europeia e do espaço económico europeu
 
@@ -492,7 +494,7 @@ As operações de cabotagem efectuadas em infracção ao disposto no artigo 17.�
 
 ###### Artigo 24.º — Falta de certificado de motorista nacional de país terceiro
 
-A realização de transportes internacionais a coberto de uma licença comunitária, em que o veículo seja conduzido por motorista nacional de um país terceiro, sem o certificado exigido pelo artigo 3.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0881" title="Link para Regulamento da Comunidade Europeia">881/92</a>, do Parlamento Europeu e do Conselho, de 26 de Março, com a redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0484" title="Link para Regulamento da Comunidade Europeia">484/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Março, é punível com coima de (euro) 750 a (euro) 2250.
+A realização de transportes internacionais a coberto de uma licença comunitária, em que o veículo seja conduzido por motorista nacional de um país terceiro, sem o certificado exigido pelo artigo 3.º do Regulamento (CEE) n.º 881/92, do Parlamento Europeu e do Conselho, de 26 de Março, com a redacção que lhe foi dada pelo Regulamento (CE) n.º 484/2002, do Parlamento Europeu e do Conselho, de 19 de Março, é punível com coima de (euro) 750 a (euro) 2250.
 
 ###### Artigo 25.º — Transportes efectuados por entidade diversa do titular do alvará ou da licença comunitária
 
@@ -662,7 +664,7 @@ O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
 Os conhecimentos a tomar em consideração para a comprovação da capacidade profissional devem incidir, pelo menos, nas matérias mencionadas na lista. Os transportadores rodoviários candidatos devem possuir o nível de conhecimentos e aptidões práticas necessários para dirigir uma empresa de transportes.
 
-O nível mínimo de conhecimentos, a seguir indicado, não pode ser inferior ao nível 3 da estrutura dos níveis de formação previsto no anexo à Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, isto é, uma formação adquirida com a escolaridade obrigatória complementada por formação profissional ou formação técnica complementar, ou por formação técnica escolar ou de outro tipo de nível secundário.
+O nível mínimo de conhecimentos, a seguir indicado, não pode ser inferior ao nível 3 da estrutura dos níveis de formação previsto no anexo à Decisão n.º 85/368/CEE, isto é, uma formação adquirida com a escolaridade obrigatória complementada por formação profissional ou formação técnica complementar, ou por formação técnica escolar ou de outro tipo de nível secundário.
 
 As matérias sobre as quais incide essa formação e a graduação indicativa do nível de conhecimentos exigíveis constam da lista seguinte, com referência, nomeadamente, aos temas que o candidato deve conhecer ou ser capaz de interpretar, negociar ou avaliar.
 
@@ -690,7 +692,7 @@ C) Elementos de direito social:
 
 3) Conhecer as regras aplicáveis aos contratos de trabalho relativos às diferentes categorias de trabalhadores das empresas de transporte rodoviário (forma dos contratos, obrigações das partes, condições e tempo de trabalho, férias pagas, remuneração, rescisão do contrato, etc.);
 
-4) Conhecer as disposições do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0561" title="Link para Regulamento da Comunidade Europeia">561/2006</a>, do Parlamento Europeu e do Conselho, de 15 de Março, e do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1985&id=385R3821" title="Link para Regulamento da Comunidade Europeia">3821/85</a>, bem como as respectivas medidas práticas de aplicação.
+4) Conhecer as disposições do Regulamento (CE) n.º 561/2006, do Parlamento Europeu e do Conselho, de 15 de Março, e do Regulamento (CEE) n.º 3821/85, bem como as respectivas medidas práticas de aplicação.
 
 D) Elementos de direito fiscal:
 
@@ -758,7 +760,7 @@ G) Normas técnicas e de exploração:
 
 7) Conhecer técnicas do transporte combinado (rodo-ferroviário ou ro-ro);
 
-8) Ser capaz de pôr em prática os procedimentos destinados a dar cumprimento às regras relativas ao transporte de mercadorias perigosas e de resíduos, procedimentos destinados a dar cumprimento às regras decorrentes das Directivas n.os <a href="eurlex.asp?ano=1994&id=394L0055" title="Link para Directiva da Comunidade Europeia">94/55/CE</a>, e <a href="eurlex.asp?ano=1994&id=396L0035" title="Link para Directiva da Comunidade Europeia">96/35/CE</a> e do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0259" title="Link para Regulamento da Comunidade Europeia">259/93</a>;
+8) Ser capaz de pôr em prática os procedimentos destinados a dar cumprimento às regras relativas ao transporte de mercadorias perigosas e de resíduos, procedimentos destinados a dar cumprimento às regras decorrentes das Directivas n.os 94/55/CE, e 96/35/CE e do Regulamento (CEE) n.º 259/93;
 
 9) Ser capaz de aplicar os procedimentos destinados a dar cumprimento, nomeadamente, às regras decorrentes do acordo relativo aos transportes internacionais de produtos alimentares perecíveis e aos equipamentos especializados a utilizar nestes transportes (ATP);
 

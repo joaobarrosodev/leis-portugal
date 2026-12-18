@@ -105,7 +105,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/503/1999/p/cons/20241231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34565375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34565375
-  retrieved_at: '2026-10-22T11:53:14Z'
+  retrieved_at: '2026-12-18T10:08:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -116,7 +116,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:14Z'
+  generated_at: '2026-12-18T10:08:44Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-503-99.versoes.json.
 reuse:
   status: permitted
@@ -213,7 +213,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:14Z'
+  checked_at: '2026-12-18T10:08:44Z'
   warnings: []
   errors: []
 ---
@@ -226,7 +226,7 @@ Por outro lado, o regime geral constante da Lei n.º 2127, de 3 de Agosto de 196
 
 2 - A Constituição da República Portuguesa, no artigo 63.º, reconhece o direito à segurança social, que abrange a protecção nos acidentes de trabalho e nas doenças profissionais. Por sua vez, o artigo 59.º da Constituição consagra o direito de todos os trabalhadores à assistência e justa reparação, quando vítimas de acidente de trabalho ou de doença profissional, bem como à prestação de trabalho em condições de segurança, higiene e saúde, o que envolve a adopção de políticas de prevenção dos acidentes de trabalho e das doenças profissionais.
 
-3 - De realçar, ainda, que se tiveram em conta os normativos comunitários e internacionais vigentes, em especial o Código Europeu de Segurança Social, o Regulamento (CE) n.º <a href="eurlex.asp?ano=1971&id=371R1408" title="Link para Regulamento da Comunidade Europeia">1408/71</a> e as Convenções n.os 102 e 121, a Recomendação n.º 121 e o Relatório da Reunião n.º 261, de Novembro de 1964, da Organização Internacional do Trabalho (OIT).
+3 - De realçar, ainda, que se tiveram em conta os normativos comunitários e internacionais vigentes, em especial o Código Europeu de Segurança Social, o Regulamento (CE) n.º 1408/71 e as Convenções n.os 102 e 121, a Recomendação n.º 121 e o Relatório da Reunião n.º 261, de Novembro de 1964, da Organização Internacional do Trabalho (OIT).
 
 4 - O presente diploma acolhe, na generalidade, os princípios consagrados na referida Lei n.º 100/97 (lei geral), adaptando-os às especificidades da Administração Pública, e assenta nos seguintes princípios:
 
@@ -397,6 +397,18 @@ g) Pensão aos familiares, no caso de morte.
 6 - As despesas com acidentes em serviço e doenças profissionais, que tenham sido eventualmente suportadas pelo próprio ou por outras entidades, são objecto de reembolso pelas entidades legalmente responsáveis pelo seu pagamento, no prazo, respectivamente, de 30 e de 90 dias consecutivos, contado a partir da data da apresentação dos documentos.
 
 7 - Para efeitos do disposto nos números anteriores, nas prescrições médicas e respectivos documentos de facturação deve constar a situação de acidente em serviço ou doença profissional.
+
+> Nota: [Artigo 205.º, Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918) A aplicação do regime previsto nos n.os 2 e 3 do presente artigo, continua suspensa, durante o ano de 2025, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar directamente aos interessados as despesas decorrentes de acidentes em serviço e doenças profissionais.
+
+> Nota: [Artigo 146.º, Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042) Os n.os 2 e 3 do artigo 6.º do presente artigo, são suspensos, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar diretamente aos interessados as despesas decorrentes de acidentes de trabalho e de doenças profissionais.
+
+> Nota: [Artigo 150.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) A aplicação do regime previsto nos n.os 2 e 3 do presente artigo, continua suspensa, durante o ano de 2023, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar directamente aos interessados as despesas decorrentes de acidentes em serviço e doenças profissionais.
+
+> Nota: [Artigo 202.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) A aplicação do regime previsto nos n.os 2 e 3 do presente artigo, continua suspensa, durante o ano de 2022, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar directamente aos interessados as despesas decorrentes de acidentes em serviço e doenças profissionais.
+
+> Nota: [Artigo 271.º, Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825) A aplicação do regime previsto nos n.os 2 e 3 do presente artigo, continua suspensa, durante o ano de 2021, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar directamente aos interessados as despesas decorrentes de acidentes em serviço e doenças profissionais.
+
+> Nota: [Artigo 249.º, Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436) A aplicação do regime previsto nos n.os 2 e 3 do presente artigo, continua suspensa, durante o ano de 2020, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar directamente aos interessados as despesas decorrentes de acidentes em serviço e doenças profissionais.
 
 > Nota: [Artigo 154.º, Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061) A aplicação do regime previsto nos n.os 2 e 3 do presente artigo, continua suspensa, durante o ano de 2018, sendo repristinadas as normas que permitem à Secretaria-Geral do Ministério das Finanças continuar a pagar directamente aos interessados as despesas decorrentes de acidentes em serviço e doenças profissionais.
 

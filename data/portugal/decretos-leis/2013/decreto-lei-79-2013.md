@@ -175,7 +175,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/79/2013/p/cons/20260423/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-74788790
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-74788790
-  retrieved_at: '2026-11-20T13:48:56Z'
+  retrieved_at: '2026-12-18T10:25:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-23T00:00:00Z'
@@ -186,7 +186,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:48:56Z'
+  generated_at: '2026-12-18T10:25:35Z'
   notes: 16 versão(ões); histórico completo em decreto-lei-79-2013.versoes.json.
 reuse:
   status: permitted
@@ -362,7 +362,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:48:56Z'
+  checked_at: '2026-12-18T10:25:35Z'
   warnings: []
   errors: []
 ---
@@ -371,7 +371,7 @@ validation:
 
 de 11 de junho
 
-A Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0065" title="Link para Directiva da Comunidade Europeia">2011/65/UE</a>, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos (EEE), procedeu à reformulação da Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0095" title="Link para Directiva da Comunidade Europeia">2002/95/CE</a> do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, que foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 230/2004, de 10 de dezembro, que estabelece o regime jurídico a que fica sujeita a gestão de resíduos de EEE.
+A Diretiva n.º 2011/65/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos (EEE), procedeu à reformulação da Diretiva n.º 2002/95/CE do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, que foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 230/2004, de 10 de dezembro, que estabelece o regime jurídico a que fica sujeita a gestão de resíduos de EEE.
 
 As disparidades entre as disposições legislativas ou administrativas adotadas pelos Estados-Membros em matéria de restrição do uso de substâncias perigosas em equipamentos elétricos e eletrónicos podem criar barreiras ao comércio e distorções da concorrência na União Europeia, podendo assim ter um impacte direto no estabelecimento e funcionamento do mercado interno. Assim, importa estabelecer regras neste domínio e contribuir para a proteção da saúde humana e para uma valorização e eliminação ecologicamente corretas dos resíduos de EEE.
 
@@ -383,7 +383,7 @@ As isenções à restrição para certos materiais e componentes específicos de
 
 Neste sentido, pretende-se contribuir para o progresso e desenvolvimento das tecnologias das energias renováveis que não apresentem um impacte negativo para a saúde e o ambiente e que sejam sustentáveis e economicamente viáveis.
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0065" title="Link para Directiva da Comunidade Europeia">2011/65/UE</a>, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, alterada pelas Diretivas Delegadas n.os <a href="eurlex.asp?ano=2012&id=312L0050" title="Link para Directiva da Comunidade Europeia">2012/50/UE</a> e <a href="eurlex.asp?ano=2012&id=312L0051" title="Link para Directiva da Comunidade Europeia">2012/51/UE</a>, ambas da Comissão, de 10 de outubro de 2012, e revê as regras relativas à restrição do uso de determinadas substâncias perigosas em EEE, autonomizando-as, por razões de clareza e certeza jurídicas, num diploma próprio.
+O presente decreto-lei transpõe para a ordem jurídica interna a Diretiva n.º 2011/65/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, alterada pelas Diretivas Delegadas n.os 2012/50/UE e 2012/51/UE, ambas da Comissão, de 10 de outubro de 2012, e revê as regras relativas à restrição do uso de determinadas substâncias perigosas em EEE, autonomizando-as, por razões de clareza e certeza jurídicas, num diploma próprio.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -427,7 +427,7 @@ j) Categoria 10: Distribuidores automáticos;
 
 k) Categoria 11: Outros EEE não incluídos nas categorias 1 a 10.
 
-2 - O disposto no presente decreto-lei não prejudica a aplicação da legislação específica nos domínios das normas de segurança e de saúde e dos produtos químicos, nomeadamente o Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, bem como dos requisitos específicos previstos na legislação relativa à gestão de resíduos.
+2 - O disposto no presente decreto-lei não prejudica a aplicação da legislação específica nos domínios das normas de segurança e de saúde e dos produtos químicos, nomeadamente o Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, bem como dos requisitos específicos previstos na legislação relativa à gestão de resíduos.
 
 3 - Excluem-se do âmbito de aplicação do presente decreto-lei:
 
@@ -625,7 +625,7 @@ Os pedidos de concessão, renovação ou revogação de uma isenção à restri�
 
 a) Garantir que os EEE que colocam no mercado foram projetados e fabricados em conformidade com os requisitos enunciados no artigo 5.º;
 
-b) Elaborar a documentação técnica requerida e aplicar ou mandar aplicar o procedimento de avaliação da conformidade (controlo interno da produção), nos termos do módulo A do anexo II da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>, do Parlamento e do Conselho, de 9 de julho de 2008;
+b) Elaborar a documentação técnica requerida e aplicar ou mandar aplicar o procedimento de avaliação da conformidade (controlo interno da produção), nos termos do módulo A do anexo II da Decisão n.º 768/2008/CE, do Parlamento e do Conselho, de 9 de julho de 2008;
 
 c) Elaborar uma declaração 'UE' de conformidade e apor nos EEE a marcação 'CE', nos termos dos artigos 13.º a 15.º, sempre que a conformidade com os requisitos aplicáveis tenha sido demonstrada através do procedimento referido na alínea anterior;
 
@@ -749,7 +749,7 @@ b) Os operadores económicos a quem tenham fornecido tal equipamento.
 
 ###### Artigo 14.º — Princípios gerais da marcação «CE»
 
-A marcação CE está sujeita aos princípios gerais enunciados no artigo 30.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 julho de 2008.
+A marcação CE está sujeita aos princípios gerais enunciados no artigo 30.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 julho de 2008.
 
 ###### Artigo 15.º — Regras e condições de aposição da marcação «CE»
 
@@ -1310,7 +1310,7 @@ c) Uma justificação demonstrável e referenciada para uma isenção, ou para a
 
 d) Uma análise de eventuais substâncias alternativas em termos de materiais ou conceções com base no ciclo de vida, incluindo, quando disponível, informação sobre investigação independente, estudos revistos pelos pares e atividades de desenvolvimento realizadas pelo requerente e uma análise da disponibilidade dessas alternativas;
 
-e) Informação sobre a eventual preparação para a reutilização ou a reciclagem de materiais provenientes de resíduos de EEE e sobre as disposições apropriadas relativas ao tratamento de resíduos, nos termos do anexo II da Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0096" title="Link para Directiva da Comunidade Europeia">2002/96/CE</a>, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003;
+e) Informação sobre a eventual preparação para a reutilização ou a reciclagem de materiais provenientes de resíduos de EEE e sobre as disposições apropriadas relativas ao tratamento de resíduos, nos termos do anexo II da Diretiva n.º 2002/96/CE, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003;
 
 f) Outras informações relevantes;
 
@@ -1332,7 +1332,7 @@ j) Um resumo do pedido.
 
 4. Objeto da declaração (identificação do EEE, que permita rastreá-lo. Pode incluir uma fotografia, se for caso disso):
 
-5. O objeto da declaração acima mencionada está em conformidade com a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0065" title="Link para Directiva da Comunidade Europeia">2011/65/UE</a> do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos.
+5. O objeto da declaração acima mencionada está em conformidade com a Diretiva n.º 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos.
 
 6. Se for esse o caso, referências às normas harmonizadas aplicáveis utilizadas ou às especificações técnicas em relação às quais é declarada a conformidade:
 

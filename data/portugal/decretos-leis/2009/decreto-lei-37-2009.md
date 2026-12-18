@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/37/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156465146
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156465146
-  retrieved_at: '2026-10-22T12:38:43Z'
+  retrieved_at: '2026-12-18T10:19:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 36f4b1c3698b99454833f48da2e4252dd0300fca079076216726a6fe1ca89b4c
+  source_sha256: aff6f19d660536eec392a3772ddbaee60d70d26bda394333c340d2d187460bb3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:43Z'
+  generated_at: '2026-12-18T10:19:53Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-37-2009.versoes.json.
 reuse:
   status: permitted
@@ -151,6 +151,14 @@ relationships:
   target: pt:dre:688798:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/110/1993/04/10/p/dre
+- type: transposes
+  target: celex:31989L0662
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0041
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 4
@@ -160,14 +168,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:43Z'
+  checked_at: '2026-12-18T10:19:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 37/2009
-
-Decreto-Lei n.º 37/2009
 
 de 10 de Fevereiro
 
@@ -179,11 +185,11 @@ Para o efeito, são harmonizados os requisitos essenciais relativos à protecç�
 
 Contudo, tal não prejudica que possam ser efectuados, por sondagem, no Estado membro de destino, os controlos veterinários que se mostrem necessários em caso, designadamente, de suspeita grave de incumprimento.
 
-As regras a que obedecem os controlos veterinários aplicáveis ao comércio intracomunitário de produtos de origem animal encontram-se fixadas na Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a>, do Conselho, de 11 de Dezembro, e respectivas alterações.
+As regras a que obedecem os controlos veterinários aplicáveis ao comércio intracomunitário de produtos de origem animal encontram-se fixadas na Directiva n.º 89/662/CEE, do Conselho, de 11 de Dezembro, e respectivas alterações.
 
 Este diploma comunitário encontra-se transposto para a ordem jurídica nacional através do Decreto-Lei n.º 110/93, de 10 de Abril, e da Portaria n.º 576/93, de 4 de Junho, com as alterações que lhe foram introduzidas pela Portaria n.º 100/96, de 1 de Abril, e pelo Decreto-Lei n.º 111/2006, de 9 de Junho.
 
-Porém, aqueles diplomas nacionais não contemplam muitas das alterações entretanto introduzidas na Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a>, de 11 de Dezembro.
+Porém, aqueles diplomas nacionais não contemplam muitas das alterações entretanto introduzidas na Directiva n.º 89/662/CEE, de 11 de Dezembro.
 
 Importa, por isso, actualizar as normas aplicáveis aos controlos veterinários dos produtos de origem animal que são objecto do comércio intracomunitário.
 
@@ -195,7 +201,7 @@ A prática tem mostrado ser necessário adequar os prazos fixados para a realiza
 
 Dadas as alterações tecnológicas entretanto ocorridas é conveniente considerar igualmente a possibilidade de utilização, neste domínio, das novas tecnologias.
 
-Assim, o presente decreto-lei aprova as normas a que obedecem os controlos veterinários aplicáveis ao comércio intracomunitário de produtos de origem animal, transpondo a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a>, do Conselho, de 11 de Dezembro, com todas as alterações que lhe foram introduzidas, incluindo a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0041" title="Link para Directiva da Comunidade Europeia">2004/41/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril.
+Assim, o presente decreto-lei aprova as normas a que obedecem os controlos veterinários aplicáveis ao comércio intracomunitário de produtos de origem animal, transpondo a Directiva n.º 89/662/CEE, do Conselho, de 11 de Dezembro, com todas as alterações que lhe foram introduzidas, incluindo a Directiva n.º 2004/41/CE, do Parlamento Europeu e do Conselho, de 21 de Abril.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -205,7 +211,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a>, do Conselho, de 11 de Dezembro, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno, com todas as alterações que lhe foram introduzidas.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 89/662/CEE, do Conselho, de 11 de Dezembro, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno, com todas as alterações que lhe foram introduzidas.
 
 ###### Artigo 2.º — Âmbito
 
@@ -333,7 +339,7 @@ c) Os produtos de países terceiros são sujeitos às regras previstas no Decret
 
 ###### Artigo 8.º — Medidas determinadas no local de destino
 
-1 - No caso de controlo efectuado no local de destino da remessa ou durante o transporte as autoridades competentes do Estado membro de destino verificarem a presença de agentes responsáveis por uma doença referida na Portaria n.º 768/91, de 6 de Agosto, por uma zoonose ou por o que possa constituir um perigo grave para os animais ou para o homem, ou que os produtos provêm de uma região contaminada por uma doença epizoótica, a autoridade competente ordena a destruição do lote ou qualquer outra utilização prevista pela regulamentação comunitária, excepto no que respeitar a aspectos de polícia sanitária caso se trate de produtos sujeitos a um dos tratamentos referidos no n.º 1 do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+1 - No caso de controlo efectuado no local de destino da remessa ou durante o transporte as autoridades competentes do Estado membro de destino verificarem a presença de agentes responsáveis por uma doença referida na Portaria n.º 768/91, de 6 de Agosto, por uma zoonose ou por o que possa constituir um perigo grave para os animais ou para o homem, ou que os produtos provêm de uma região contaminada por uma doença epizoótica, a autoridade competente ordena a destruição do lote ou qualquer outra utilização prevista pela regulamentação comunitária, excepto no que respeitar a aspectos de polícia sanitária caso se trate de produtos sujeitos a um dos tratamentos referidos no n.º 1 do anexo i do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 2 - As despesas decorrentes da destruição do lote ficam a cargo do expedidor ou do seu mandatário.
 
@@ -459,16 +465,16 @@ ANEXO I
 
 ### Capítulo I
 
-Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0099" title="Link para Directiva da Comunidade Europeia">2002/99/CE</a>, do Conselho, de 16 de Dezembro, que estabelece as regras de polícia sanitária aplicáveis à produção, transformação, distribuição e introdução de produtos de origem animal destinados ao consumo humano.
+Directiva n.º 2002/99/CE, do Conselho, de 16 de Dezembro, que estabelece as regras de polícia sanitária aplicáveis à produção, transformação, distribuição e introdução de produtos de origem animal destinados ao consumo humano.
 
-Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal.
+Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal.
 
 ### Capítulo II
 
-Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0118" title="Link para Directiva da Comunidade Europeia">92/118/CEE</a>, do Conselho, de 17 de Dezembro, que define as condições sanitárias e de polícia sanitária que regem o comércio e as importações na Comunidade de produtos não sujeitos às referidas condições previstas nas regulamentações comunitárias específicas referidas no capítulo i do anexo A da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a> e, no que respeita aos agentes patogénicos, da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0425" title="Link para Directiva da Comunidade Europeia">90//425/CEE</a>.
+Directiva n.º 92/118/CEE, do Conselho, de 17 de Dezembro, que define as condições sanitárias e de polícia sanitária que regem o comércio e as importações na Comunidade de produtos não sujeitos às referidas condições previstas nas regulamentações comunitárias específicas referidas no capítulo i do anexo A da Directiva n.º 89/662/CEE e, no que respeita aos agentes patogénicos, da Directiva n.º 90//425/CEE.
 
-Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano.
+Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano.
 
 ## Anexo II
 
-Outros produtos de origem animal que não constam nem do anexo A da presente directiva nem do anexo da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0425" title="Link para Directiva da Comunidade Europeia">90/425/CEE</a>: são definidos de acordo com o procedimento comunitariamente previsto.
+Outros produtos de origem animal que não constam nem do anexo A da presente directiva nem do anexo da Directiva n.º 90/425/CEE: são definidos de acordo com o procedimento comunitariamente previsto.

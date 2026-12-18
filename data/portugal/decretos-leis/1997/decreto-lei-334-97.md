@@ -42,7 +42,7 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1997-11-27'
+  consolidation_date: '2023-07-04'
 version_history:
   file: decreto-lei-334-97.versoes.json
   count: 2
@@ -52,7 +52,7 @@ version_history:
     amending: null
     amending_title: null
     changes: []
-  - date: '2032-07-04'
+  - date: '2023-07-04'
     amending: pt:dre:214524782:por
     amending_title: Decreto-Lei n.º 47/2023
     changes:
@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/334/1997/p/cons/20230619/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34490875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34490875
-  retrieved_at: '2026-10-22T11:45:24Z'
+  retrieved_at: '2026-12-18T10:06:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b8656cb1976a93027ffed360a7e29981de86730d13673306049cde689a64da5b
+  source_sha256: 90bf60eeb920fe46bc1401fdf6bdc8f97bd73b83a0c69ef2b93c7ef6f0f1a60c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:24Z'
+  generated_at: '2026-12-18T10:06:43Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-334-97.versoes.json.
 reuse:
   status: permitted
@@ -105,6 +105,10 @@ relationships:
   target: celex:31993L0098
   label: null
   source: http://data.europa.eu/eli/dir/1993/98/oj
+- type: transposes
+  target: celex:31993L0098
+  label: null
+  source: null
 article_structure:
   article_count: 5
   section_count: 0
@@ -114,14 +118,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:24Z'
+  checked_at: '2026-12-18T10:06:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 334/97
 
-O presente decreto-lei visa transpor para a ordem jurídica portuguesa a Directiva comunitária n.º <a href="eurlex.asp?ano=1993&id=393L0098" title="Link para Directiva da Comunidade Europeia">93/98/CEE</a>, do Conselho, de 29 de Outubro, que implica alterações ao Código do Direito de Autor e dos Direitos Conexos, em matéria respeitante à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos.
+O presente decreto-lei visa transpor para a ordem jurídica portuguesa a Directiva comunitária n.º 93/98/CEE, do Conselho, de 29 de Outubro, que implica alterações ao Código do Direito de Autor e dos Direitos Conexos, em matéria respeitante à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos.
 
 Assim:
 
@@ -129,7 +133,7 @@ No uso da autorização legislativa concedida pela alínea c) do artigo 2.º da 
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0098" title="Link para Directiva da Comunidade Europeia">93/98/CEE</a>, do Conselho, de 29 de Outubro, relativa à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos.
+O presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º 93/98/CEE, do Conselho, de 29 de Outubro, relativa à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos.
 
 ###### Artigo 2.º — Alteração
 
@@ -233,6 +237,8 @@ c) Após a primeira emissão pelo organismo de radiodifusão, quer a emissão se
 
 A caducidade só opera após o dia 1 de Janeiro do ano seguinte àquele em que o prazo se completar.
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04.
+
 ###### Artigo 4.º — Revogação
 
 São revogados os artigos 186.º e 188.º do Código do Direito de Autor e dos Direitos Conexos e 4.º do Decreto-Lei n.º 252/94, de 20 de Outubro.
@@ -242,3 +248,15 @@ São revogados os artigos 186.º e 188.º do Código do Direito de Autor e dos D
 1 - As disposições deste diploma são aplicáveis desde o dia 1 de Julho de 1995 e aplicam-se a todas as obras, prestações e produções protegidas nessa data em qualquer país da União Europeia.
 
 2 - Os sucessores do autor beneficiam da reactivação dos direitos decorrente do disposto no número anterior, sem prejuízo dos actos de exploração já praticados e dos direitos adquiridos por terceiros.
+
+Visto e aprovado em Conselho de Ministros de 18 de Setembro de 1997. - António Manuel de Oliveira Guterres - António Manuel de Carvalho Ferreira Vitorino - Maria Manuela de Brito Arcanjo Marques da Costa - José Eduardo Vera Cruz Jardim - Manuel Maria Ferreira Carrilho - José Mariano Rebelo Pires Gago.
+
+Promulgado em 13 de Novembro de 1997.
+
+Publique-se.
+
+O Presidente da República, JORGE SAMPAIO.
+
+Referendado em 17 de Novembro de 1997.
+
+O Primeiro-Ministro, António Manuel de Oliveira Guterres.

@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/7/2010/a/cons/20190124/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-118461872
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-118461872
-  retrieved_at: '2026-10-22T12:23:51Z'
+  retrieved_at: '2026-12-18T10:02:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3da7c44f2b62dc8eb0a56024c30f8ebb493bb304754ea2b6b11ef8274dec453d
+  source_sha256: 13f373b410ab601bd197462e16efc1894192e08a9ce9f38837367dbecf24e49c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:23:51Z'
+  generated_at: '2026-12-18T10:02:17Z'
   notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-7-2010-a.versoes.json.
 reuse:
   status: permitted
@@ -191,22 +191,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:23:51Z'
+  checked_at: '2026-12-18T10:02:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 7/2010/A
 
-Decreto Legislativo Regional n.º 7/2010/A
-
-Estabelece o regime jurídico aplicável ao transporte rodoviário de mercadorias por conta de outrem efectuado na Região Autónoma dos Açores por meio de veículos com peso bruto igual ou superior a 2500 kg.
-
 O novo regime jurídico de transporte rodoviário de mercadorias por conta de outrem, aprovado pelo Decreto-Lei n.º 257/2007, de 16 de Julho, veio colocar novas exigências ao mercado do transporte rodoviário de mercadorias, as quais não se coadunam integralmente com a realidade regional, nomeadamente com a estrutura empresarial, a reduzida dimensão do mercado e as diferentes condições inerentes à prestação de serviços, pelo que se revela necessário criar um regime jurídico próprio e ajustado à realidade regional.
 
 Com efeito, a insularidade e a descontinuidade territorial da Região Autónoma dos Açores, bem como a sua baixa densidade demográfica quando comparada com outras zonas do País, conferem ao mercado regional de transporte rodoviário de mercadorias características específicas, sendo constituído em regra por microempresas e pequenas empresas que efectuam transportes de curta distância.
 
-Nesta conformidade, sem prejuízo da legislação comunitária aplicável - a Directiva <a href="eurlex.asp?ano=1996&id=396L0026" title="Link para Directiva da Comunidade Europeia">96/26/CE</a>, do Conselho, de 29 de Abril, e a Directiva <a href="eurlex.asp?ano=1998&id=398L0076" title="Link para Directiva da Comunidade Europeia">98/76/CE</a>, do Conselho, de 1 de Outubro - pelo presente diploma estabelece-se um regime mais consentâneo com as necessidades e características específicas da Região em matéria de acesso à actividade e de organização do mercado do transporte rodoviário de mercadorias, neste se incluindo um regime transitório, devidamente enquadrado, que permite uma gradual e efectiva transição do sector para uma estrutura empresarial baseada em novas exigências.
+Nesta conformidade, sem prejuízo da legislação comunitária aplicável - a Directiva 96/26/CE, do Conselho, de 29 de Abril, e a Directiva 98/76/CE, do Conselho, de 1 de Outubro - pelo presente diploma estabelece-se um regime mais consentâneo com as necessidades e características específicas da Região em matéria de acesso à actividade e de organização do mercado do transporte rodoviário de mercadorias, neste se incluindo um regime transitório, devidamente enquadrado, que permite uma gradual e efectiva transição do sector para uma estrutura empresarial baseada em novas exigências.
 
 Finalmente, estabelecem-se e clarificam-se as competências dos serviços da administração regional autónoma dos Açores com responsabilidade na área dos transportes terrestres para intervir no âmbito do licenciamento, regulação e fiscalização da actividade de transporte rodoviário de mercadorias.
 
@@ -558,7 +554,7 @@ Os modelos dos alvarás, certificados, licenças e autorizações referidos nos 
 
 3 - Aos transportes rodoviários referidos nos números anteriores aplicam-se os artigos 19.º, 33.º e 34.º do presente diploma.
 
-4 - A direcção regional referida no n.º 1 do artigo 3.º reconhece os certificados de capacidade profissional para transportes rodoviários de mercadorias emitidos pelo IMTT ou pelas entidades competentes de outros Estados membros da União Europeia, nos termos da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0026" title="Link para Directiva da Comunidade Europeia">96/26/CE</a>, do Conselho, de 29 de Abril, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0076" title="Link para Directiva da Comunidade Europeia">98/76/CE</a>, do Conselho, de 1 de Outubro.
+4 - A direcção regional referida no n.º 1 do artigo 3.º reconhece os certificados de capacidade profissional para transportes rodoviários de mercadorias emitidos pelo IMTT ou pelas entidades competentes de outros Estados membros da União Europeia, nos termos da Directiva n.º 96/26/CE, do Conselho, de 29 de Abril, alterada pela Directiva n.º 98/76/CE, do Conselho, de 1 de Outubro.
 
 ###### Artigo 37.º — Normas transitórias
 
@@ -594,7 +590,7 @@ O Representante da República para a Região Autónoma dos Açores, José Antón
 
 Os conhecimentos a tomar em consideração para a comprovação da capacidade profissional devem incidir, pelo menos, nas matérias mencionadas na lista. Os transportadores rodoviários candidatos devem possuir o nível de conhecimentos e aptidões práticas necessários para dirigir uma empresa de transportes.
 
-O nível mínimo de conhecimentos, a seguir indicado, não pode ser inferior ao nível 3 da estrutura dos níveis de formação previsto no anexo da Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, isto é, uma formação adquirida com a escolaridade obrigatória complementada por formação profissional ou formação técnica complementar, ou por formação técnica escolar ou de outro tipo de nível secundário.
+O nível mínimo de conhecimentos, a seguir indicado, não pode ser inferior ao nível 3 da estrutura dos níveis de formação previsto no anexo da Decisão n.º 85/368/CEE, isto é, uma formação adquirida com a escolaridade obrigatória complementada por formação profissional ou formação técnica complementar, ou por formação técnica escolar ou de outro tipo de nível secundário.
 
 As matérias sobre as quais incide essa formação e a graduação indicativa do nível de conhecimentos exigíveis constam da lista seguinte, com referência, nomeadamente, aos temas que o candidato deve conhecer ou ser capaz de interpretar, negociar ou avaliar.
 
@@ -620,7 +616,7 @@ C) Elementos do direito social:
 
 3) Conhecer as regras aplicáveis aos contratos de trabalho relativos às diferentes categorias de trabalhadores das empresas de transporte rodoviário (forma dos contratos, obrigações das partes, condições e tempo de trabalho, férias pagas, remuneração, rescisão do contrato, etc.);
 
-4) Conhecer as disposições do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0561" title="Link para Regulamento da Comunidade Europeia">561/2006</a>, do Parlamento Europeu e do Conselho, de 15 de Março, e do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1985&id=385R3821" title="Link para Regulamento da Comunidade Europeia">3821/85</a>, bem como as respectivas medidas práticas de aplicação.
+4) Conhecer as disposições do Regulamento (CE) n.º 561/2006, do Parlamento Europeu e do Conselho, de 15 de Março, e do Regulamento (CEE) n.º 3821/85, bem como as respectivas medidas práticas de aplicação.
 
 D) Elementos do direito fiscal:
 
@@ -686,7 +682,7 @@ G) Normas técnicas e de exploração:
 
 6) Conhecer os diferentes tipos de dispositivos de movimentação e de carregamento (plataformas traseiras, contentores, paletas, etc.), procedimentos e instruções relativos às operações de carga e descarga das mercadorias (distribuição da carga, empilhamento, estiva, fixação, etc.);
 
-7) Ser capaz de pôr em prática os procedimentos destinados a dar cumprimento às regras relativas ao transporte de mercadorias perigosas e de resíduos, procedimentos destinados a dar cumprimento às regras decorrentes das Directivas n.os <a href="eurlex.asp?ano=1994&id=394L0055" title="Link para Directiva da Comunidade Europeia">94/55/CE</a> e <a href="eurlex.asp?ano=1996&id=396L0035" title="Link para Directiva da Comunidade Europeia">96/35/CE</a> e do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0259" title="Link para Regulamento da Comunidade Europeia">259/93</a>;
+7) Ser capaz de pôr em prática os procedimentos destinados a dar cumprimento às regras relativas ao transporte de mercadorias perigosas e de resíduos, procedimentos destinados a dar cumprimento às regras decorrentes das Directivas n.os 94/55/CE e 96/35/CE e do Regulamento (CEE) n.º 259/93;
 
 8) Ser capaz de aplicar os procedimentos destinados a dar cumprimento, nomeadamente, às regras decorrentes do acordo relativo aos transportes internacionais de produtos alimentares perecíveis e aos equipamentos especializados a utilizar nestes transportes (ATP);
 

@@ -183,18 +183,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/232-a/2008/p/cons/20140129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169616804
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169616804
-  retrieved_at: '2026-10-22T13:19:33Z'
+  retrieved_at: '2026-12-18T10:32:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-11-14T00:00:00Z'
 integrity:
-  source_sha256: 6cc322b8b7b882d82d99ca406409676142437f3929a64e4dfcdf0fa5ad62af28
+  source_sha256: f3e46df0835f5d94d8dabb3c7b806ee7794827c5af65412312602818a9f84b2a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:19:33Z'
+  generated_at: '2026-12-18T10:32:41Z'
   notes: 6 versão(ões); histórico completo em portaria-232-a-2008.versoes.json.
 reuse:
   status: permitted
@@ -304,18 +304,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:19:33Z'
+  checked_at: '2026-12-18T10:32:41Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 232-A/2008
 
-Portaria n.º 232-A/2008
-
 de 11 de Março
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.
+O Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.
 
 A medida n.º 2.4, designada «Intervenções territoriais integradas», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, visa promover uma gestão dos sistemas agrícolas e florestais adequada à conservação de valores de biodiversidade e de manutenção da paisagem em áreas designadas da Rede Natura e na Zona Demarcada do Douro.
 

@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/949/2004/p/cons/20130319/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-167850429
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-167850429
-  retrieved_at: '2026-10-22T12:44:01Z'
+  retrieved_at: '2026-12-18T10:32:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c0c60220be7473a205928cc8ad905279a5b68e4351aeef711d0c244949254295
+  source_sha256: 2668496b8dfe94d7c1e2a9f174285cebe7788d398f6dadc440d1e4ec37aa09a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:44:01Z'
+  generated_at: '2026-12-18T10:32:00Z'
   notes: 3 versão(ões); histórico completo em portaria-949-2004.versoes.json.
 reuse:
   status: permitted
@@ -156,16 +156,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:44:01Z'
+  checked_at: '2026-12-18T10:32:00Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 949/2004
-
-Portaria n.º 949/2004
-
-de 28 de Julho
 
 Efectuada a avaliação intercalar do Programa Operacional Agricultura e Desenvolvimento Rural (Programa AGRO) e analisada a eficácia da sua execução face aos objectivos inicialmente estabelecidos, há que proceder à revisão dos regulamentos de aplicação de algumas das medidas que o integram.
 
@@ -194,6 +190,8 @@ O Ministro da Agricultura, Desenvolvimento Rural e Pescas, Armando José Cordeir
 ANEXO
 
 Regulamento de aplicação da Medida n.º 2, «Transformação e comercialização de produtos agrícolas», do Programa AGRO
+
+> Alterado pelo/a [Portaria n.º 1265/2004 - Diário da República n.º 232/2004, Série I-B de 2004-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/1265-2004-583065), em vigor a partir de 2004-10-06
 
 ###### Artigo 1.º — Objecto e objectivos
 
@@ -319,7 +317,7 @@ l) Serem viáveis técnica, económica e financeiramente.
 
 3 - O diagnóstico referido na alínea e) do n.º 1 não pode ter sido concluído há mais de 120 dias a contar da data de apresentação da candidatura.
 
-4 - O disposto na alínea h) do n.º 1 não se aplica aos investimentos em modernização sem aumento da capacidade de vinificação instalada, quando promovidos por vitivinicultores-engarrafadores na acepção do Decreto-Lei n.º 178/99, de 21 de Maio, e dos que, promovidos por aqueles, visem o aumento daquela capacidade em nível tecnicamente adequado ao acréscimo da produção de vinho proveniente das novas áreas de vinha instaladas, no âmbito de novos direitos de plantação concedidos ao abrigo do n.º 2 do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1999&id=399R1473" title="Link para Regulamento da Comunidade Europeia">1473/99</a>, do Conselho, de 17 de Maio.
+4 - O disposto na alínea h) do n.º 1 não se aplica aos investimentos em modernização sem aumento da capacidade de vinificação instalada, quando promovidos por vitivinicultores-engarrafadores na acepção do Decreto-Lei n.º 178/99, de 21 de Maio, e dos que, promovidos por aqueles, visem o aumento daquela capacidade em nível tecnicamente adequado ao acréscimo da produção de vinho proveniente das novas áreas de vinha instaladas, no âmbito de novos direitos de plantação concedidos ao abrigo do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1473/99, do Conselho, de 17 de Maio.
 
 5 - Será excluído na totalidade o projecto que não satisfaça o indicador referido na alínea i) do n.º 1.
 
@@ -533,7 +531,7 @@ b) Relativos a produtos para os quais seja demonstrado um crescimento significat
 
 2.3 - São, ainda, excluídos:
 
-a) Os investimentos promovidos por organizações de produtores (OP) que estejam previstos em programas operacionais inscritos na respectiva OCM - Regulamento (CE) n.º <a href="eurlex.asp?ano=1996&id=396R2200" title="Link para Regulamento da Comunidade Europeia">2200/96</a>;
+a) Os investimentos promovidos por organizações de produtores (OP) que estejam previstos em programas operacionais inscritos na respectiva OCM - Regulamento (CE) n.º 2200/96;
 
 b) Os investimentos promovidos por OP cujo montante seja inferior a 5% ou 10% do valor anual da produção comercializada considerada nos programas operacionais referidos na alínea anterior, com a duração de três ou cinco anos, respectivamente;
 

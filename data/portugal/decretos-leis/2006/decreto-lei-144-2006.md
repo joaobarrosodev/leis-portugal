@@ -105,7 +105,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/144/2006/p/cons/20190116/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529875
-  retrieved_at: '2026-10-22T11:49:55Z'
+  retrieved_at: '2026-12-18T10:15:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -116,7 +116,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:55Z'
+  generated_at: '2026-12-18T10:15:05Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-144-2006.versoes.json.
 reuse:
   status: permitted
@@ -184,6 +184,10 @@ relationships:
   target: celex:32002L0092
   label: null
   source: http://data.europa.eu/eli/dir/2002/92/oj
+- type: transposes
+  target: celex:32002L0092
+  label: null
+  source: null
 article_structure:
   article_count: 108
   section_count: 22
@@ -193,14 +197,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:55Z'
+  checked_at: '2026-12-18T10:15:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 144/2006
 
-Pelo presente decreto-lei procede-se à transposição da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0092" title="Link para Directiva da Comunidade Europeia">2002/92/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros, adiante designada por directiva, que visa, por um lado, a coordenação das disposições nacionais relativas aos requisitos profissionais e ao registo das pessoas que nos diversos Estados membros exercem a actividade de mediação de seguros ou de resseguros, tendo em vista a realização do mercado único no sector e, por outro lado, o reforço da protecção dos consumidores neste domínio.
+Pelo presente decreto-lei procede-se à transposição da Directiva n.º 2002/92/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros, adiante designada por directiva, que visa, por um lado, a coordenação das disposições nacionais relativas aos requisitos profissionais e ao registo das pessoas que nos diversos Estados membros exercem a actividade de mediação de seguros ou de resseguros, tendo em vista a realização do mercado único no sector e, por outro lado, o reforço da protecção dos consumidores neste domínio.
 
 A necessidade de transposição da directiva constitui, ainda, a oportunidade para a revisão global do actual ordenamento jurídico nacional em matéria de mediação de seguros, uma vez que se reconhece que o mesmo carece de actualização face à evolução do mercado segurador, às novas técnicas de comercialização de seguros e às exigências de aumento da confiança no mercado, mediante o incremento da profissionalização, da credibilidade e da transparência na actividade de mediação de seguros.
 
@@ -268,6 +272,12 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 11/2006, de 4 de Abril, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
+> Alterado pelo/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 359/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/359-2007-629411), em vigor a partir de 2007-11-03
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
@@ -278,7 +288,7 @@ No uso da autorização legislativa concedida pela Lei n.º 11/2006, de 4 de Abr
 
 2 - O presente decreto-lei regula ainda as condições de exercício da actividade de mediação de seguros ou de resseguros, no território português, por mediadores de seguros ou de resseguros registados em outros Estados membros da União Europeia.
 
-3 - O presente decreto-lei transpõe para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0092" title="Link para Directiva da Comunidade Europeia">2002/92/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros.
+3 - O presente decreto-lei transpõe para o ordenamento jurídico interno a Directiva n.º 2002/92/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros.
 
 > Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
@@ -474,7 +484,7 @@ a) Detiverem, como habilitações literárias mínimas, a escolaridade obrigató
 
 b) Forem titulares de curso de bacharelato ou de licenciatura, ou de formação de nível pós-secundário, superior ou não, conferente de diploma, cujo plano de estudos inclua os conteúdos mínimos referidos na alínea anterior;
 
-c) Tiverem estado registados como mediadores de seguros ou de resseguros noutro Estado membro da União Europeia ao abrigo de regime resultante da transposição da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0092" title="Link para Directiva da Comunidade Europeia">2002/92/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Dezembro, no ano precedente ao do pedido de inscrição no registo junto do Instituto de Seguros de Portugal.
+c) Tiverem estado registados como mediadores de seguros ou de resseguros noutro Estado membro da União Europeia ao abrigo de regime resultante da transposição da Directiva n.º 2002/92/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, no ano precedente ao do pedido de inscrição no registo junto do Instituto de Seguros de Portugal.
 
 2 - O reconhecimento pelo Instituto de Seguros de Portugal dos cursos referidos na alínea a) do número anterior é precedido de parecer por uma comissão técnica composta por um representante designado pelas associações de empresas de seguros, um representante designado pelas associações de mediadores de seguros e dois representantes designados pelo Instituto de Seguros de Portugal, um dos quais preside à comissão.
 

@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/74/2012/p/cons/20150130/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-58410673
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-58410673
-  retrieved_at: '2026-10-22T11:55:41Z'
+  retrieved_at: '2026-12-18T10:23:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3793fa9af76f3d6eca374a63607319d6a4498809036873f19e18d42f8ee8f665
+  source_sha256: 5cdd3ded3a74e8bdac5f78ad97b1911716fd29e20651ca97899d182639093297
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:41Z'
+  generated_at: '2026-12-18T10:23:53Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-74-2012.versoes.json.
 reuse:
   status: permitted
@@ -131,22 +131,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:41Z'
+  checked_at: '2026-12-18T10:23:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 74/2012
 
-Decreto-Lei n.º 74/2012
-
 de 26 de março
 
 O Memorando de Entendimento sobre as Condicionalidades de Política Económica, celebrado entre a República Portuguesa e o Banco Central Europeu, a Comissão Europeia e o Fundo Monetário Internacional, no quadro do programa de auxílio financeiro a Portugal, obriga à extinção das tarifas reguladas de venda de eletricidade e gás natural a clientes finais até 1 de janeiro de 2013.
 
-A prossecução destes objetivos, no âmbito do sector do gás natural, decorre também da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0073" title="Link para Directiva da Comunidade Europeia">2009/73/CE</a>, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, a qual, estabelecendo regras comuns para o mercado interno do gás natural, obriga à sua liberalização.
+A prossecução destes objetivos, no âmbito do sector do gás natural, decorre também da Diretiva n.º 2009/73/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, a qual, estabelecendo regras comuns para o mercado interno do gás natural, obriga à sua liberalização.
 
-Assim, em cumprimento da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0073" title="Link para Directiva da Comunidade Europeia">2009/73/CE</a>, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e do referido Memorando de Entendimento, o Governo aprovou, em 28 de julho, a Resolução do Conselho de Ministros n.º 34/2011, apresentando, desta forma, o calendário para a extinção gradual das tarifas reguladas de venda a clientes finais de eletricidade e de gás natural.
+Assim, em cumprimento da Diretiva n.º 2009/73/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e do referido Memorando de Entendimento, o Governo aprovou, em 28 de julho, a Resolução do Conselho de Ministros n.º 34/2011, apresentando, desta forma, o calendário para a extinção gradual das tarifas reguladas de venda a clientes finais de eletricidade e de gás natural.
 
 No presente decreto-lei, estabelece-se o regime destinado a permitir a extinção, de forma gradual, por escalão de consumo anual, de todas as tarifas reguladas de venda de gás natural a clientes finais no território continental, concluindo assim o processo iniciado pelo Decreto-Lei n.º 66/2010, de 11 de junho, alterado pelo Decreto-Lei n.º 77/2011, de 20 de junho, que determinou a extinção das aludidas tarifas reguladas para clientes finais com consumos anuais superiores a 10 000 m3.
 

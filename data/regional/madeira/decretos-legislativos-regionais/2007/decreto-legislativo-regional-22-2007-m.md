@@ -69,7 +69,7 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/22/2007/12/07/m/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2007-119474490
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2007-119474490
-  retrieved_at: '2026-11-23T15:52:05Z'
+  retrieved_at: '2026-12-18T10:01:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-21T00:00:00Z'
@@ -80,7 +80,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:52:05Z'
+  generated_at: '2026-12-18T10:01:59Z'
   notes: 1 versão(ões); histórico completo em decreto-legislativo-regional-22-2007-m.versoes.json.
 reuse:
   status: permitted
@@ -129,7 +129,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:52:05Z'
+  checked_at: '2026-12-18T10:01:59Z'
   warnings: []
   errors: []
 ---
@@ -262,7 +262,7 @@ d) Prémio de realização.
 
 ###### Artigo 12.º — Elegibilidade das despesas
 
-As despesas elegíveis e não elegíveis em cada instrumento de apoio são definidas em regulamentação específica, devendo respeitar o estabelecido no Regulamento do FEDER - Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1080" title="Link para Regulamento da Comunidade Europeia">1080/2006</a>, de 5 de Julho de 2006 - e demais legislação nacional e comunitária aplicável.
+As despesas elegíveis e não elegíveis em cada instrumento de apoio são definidas em regulamentação específica, devendo respeitar o estabelecido no Regulamento do FEDER - Regulamento (CE) n.º 1080/2006, de 5 de Julho de 2006 - e demais legislação nacional e comunitária aplicável.
 
 ### Capítulo VII — Procedimentos
 
@@ -318,7 +318,7 @@ b) Conservarem os documentos comprovativos das despesas e das auditorias relativ
 
 c) Manterem-se em actividade e não afectarem a outras finalidades, durante o período de vigência do contrato, os bens e serviços adquiridos no âmbito da operação sem prévia autorização do IDE-RAM, não podendo igualmente os mesmos ser locados, alienados ou por qualquer modo onerados, no todo ou em parte, sem a mesma autorização prévia;
 
-d) Procederem à publicitação dos apoios que lhe forem atribuídos respeitando, nomeadamente, os termos do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1828" title="Link para Regulamento da Comunidade Europeia">1828/2006</a>, da Comissão, de 8 de Dezembro.
+d) Procederem à publicitação dos apoios que lhe forem atribuídos respeitando, nomeadamente, os termos do artigo 8.º do Regulamento (CE) n.º 1828/2006, da Comissão, de 8 de Dezembro.
 
 ###### Artigo 18.º — Financiamento
 

@@ -73,7 +73,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/159/2009/p/cons/20121231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34517275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34517275
-  retrieved_at: '2026-10-22T13:28:57Z'
+  retrieved_at: '2026-12-18T10:20:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-12T00:00:00Z'
@@ -84,7 +84,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:57Z'
+  generated_at: '2026-12-18T10:20:22Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-159-2009.versoes.json.
 reuse:
   status: permitted
@@ -123,14 +123,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:57Z'
+  checked_at: '2026-12-18T10:20:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 159/2009
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, veio introduzir a obrigação de, relativamente aos exercícios iniciados em ou após 1 de Janeiro de 2005, as sociedades com valores mobiliários cotados elaborarem as suas contas consolidadas em conformidade com as normas internacionais de contabilidade (NIC) tal como adoptadas pela União Europeia, e atribuir a cada Estado membro a opção de alargamento do âmbito de aplicação daquelas normas a outras situações, designadamente às contas anuais individuais de sociedades cotadas e às contas consolidadas e ou contas anuais individuais das restantes sociedades.
+O Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, veio introduzir a obrigação de, relativamente aos exercícios iniciados em ou após 1 de Janeiro de 2005, as sociedades com valores mobiliários cotados elaborarem as suas contas consolidadas em conformidade com as normas internacionais de contabilidade (NIC) tal como adoptadas pela União Europeia, e atribuir a cada Estado membro a opção de alargamento do âmbito de aplicação daquelas normas a outras situações, designadamente às contas anuais individuais de sociedades cotadas e às contas consolidadas e ou contas anuais individuais das restantes sociedades.
 
 O Decreto-Lei n.º 35/2005, de 17 de Fevereiro, veio consagrar a possibilidade de sociedades não cotadas sujeitas ao Plano Oficial de Contabilidade elaborarem as suas contas consolidadas em conformidade com as NIC e permitir que as entidades incluídas no âmbito da consolidação das entidades que estejam obrigadas ou que optem pela aplicação das NIC às suas contas consolidadas, desde que sejam objecto de certificação legal de contas, elaborem as suas contas anuais individuais em conformidade com aquelas normas.
 
@@ -169,6 +169,8 @@ Foi promovida a audição da Comissão de Normalização Contabilística.
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 74.º da Lei n.º 64-A/2008, de 31 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 67-A/2009 - Diário da República n.º 177/2009, 1º Suplemento, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-a-2009-239468), produz efeitos a partir de 2009-07-18
 
 ###### Artigo 1.º — Objecto
 
@@ -908,7 +910,7 @@ Empresas de seguros
 
 5 - O regime transitório estabelecido nos números anteriores é igualmente aplicável à adopção, pela primeira vez, do Sistema de Normalização Contabilística, aprovado pelo Decreto-Lei n.º 158/2009, de 13 de Julho, das Normas de Contabilidade Ajustadas, aprovadas pelo Aviso do Banco de Portugal n.º 1/2005, ou do Plano de Contas para as Empresas de Seguros, aprovado pela Norma Regulamentar n.º 4/2007-R, de 27 de Abril, do Instituto de Seguros de Portugal, sem prejuízo de, relativamente às entidades que já vinham aplicando estes novos referenciais contabilísticos, o período referido no n.º 1 se contar a partir do período de tributação em que os mesmos tenham sido adoptados pela primeira vez.
 
-6 - Relativamente às entidades que tenham optado, nos termos do Decreto-Lei n.º 35/2005, de 17 de Fevereiro, por elaborar as respectivas contas individuais em conformidade com as normas internacionais de contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, os efeitos a que se refere o n.º 1 deste artigo são apurados tomando por referência as contas individuais, organizadas de acordo com a normalização contabilística nacional, previstas no artigo 14.º daquele decreto-lei.
+6 - Relativamente às entidades que tenham optado, nos termos do Decreto-Lei n.º 35/2005, de 17 de Fevereiro, por elaborar as respectivas contas individuais em conformidade com as normas internacionais de contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, os efeitos a que se refere o n.º 1 deste artigo são apurados tomando por referência as contas individuais, organizadas de acordo com a normalização contabilística nacional, previstas no artigo 14.º daquele decreto-lei.
 
 ###### Artigo 5.º-A — Regime transitório nos contratos de concessão de sistemas multimunicipais
 

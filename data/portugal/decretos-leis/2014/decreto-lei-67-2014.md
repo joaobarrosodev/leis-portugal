@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/67/2014/p/cons/20201210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-75662194
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-75662194
-  retrieved_at: '2026-10-22T12:08:52Z'
+  retrieved_at: '2026-12-18T10:26:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 68c470cd8285d53a867149154b66f62073aff1e7dac3ef2abb5e7df4999ace70
+  source_sha256: 617ef15d9b4a4bf36e114b35406f9ae562a7a957137651a7028053ccf59c72a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:08:52Z'
+  generated_at: '2026-12-18T10:26:08Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-67-2014.versoes.json.
 reuse:
   status: permitted
@@ -178,6 +178,14 @@ relationships:
   target: celex:32012L0019
   label: null
   source: http://data.europa.eu/eli/dir/2012/19/oj
+- type: transposes
+  target: celex:32002L0096
+  label: null
+  source: null
+- type: transposes
+  target: celex:32012L0019
+  label: null
+  source: null
 article_structure:
   article_count: 49
   section_count: 24
@@ -187,26 +195,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:08:52Z'
+  checked_at: '2026-12-18T10:26:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 67/2014
 
-Decreto-Lei n.º 67/2014
-
 de 7 de maio
 
 As disparidades entre as disposições legislativas ou administrativas adotadas pelos Estados-Membros em matéria de gestão de resíduos de equipamentos elétricos e eletrónicos (REEE) originam encargos financeiros desnecessários sobre os operadores económicos e prejudicam a eficácia das políticas de reciclagem.
 
-No sentido de aproximar as medidas nacionais dos Estados-Membros e as práticas atualmente aplicadas, a Diretiva n.º <a href="eurlex.asp?ano=2012&id=312L0019" title="Link para Directiva da Comunidade Europeia">2012/19/UE</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos REEE, procedeu à reformulação da Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0096" title="Link para Directiva da Comunidade Europeia">2002/96/CE</a>, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, transposta para o ordenamento nacional através do Decreto-Lei n.º 230/2004, de 10 de dezembro, alterado pelos Decretos-Leis n.os 174/2005, de 25 de outubro, 178/2006, de 5 de setembro, 132/2010, de 17 de dezembro, 73/2011, de 17 de junho, e 79/2013, de 11 de junho, que estabelece o regime jurídico a que fica sujeita a gestão de REEE.
+No sentido de aproximar as medidas nacionais dos Estados-Membros e as práticas atualmente aplicadas, a Diretiva n.º 2012/19/UE, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos REEE, procedeu à reformulação da Diretiva n.º 2002/96/CE, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, transposta para o ordenamento nacional através do Decreto-Lei n.º 230/2004, de 10 de dezembro, alterado pelos Decretos-Leis n.os 174/2005, de 25 de outubro, 178/2006, de 5 de setembro, 132/2010, de 17 de dezembro, 73/2011, de 17 de junho, e 79/2013, de 11 de junho, que estabelece o regime jurídico a que fica sujeita a gestão de REEE.
 
 O programa comunitário de política e ação relacionado com o ambiente e o desenvolvimento sustentável («Quinto Programa de Ação em Matéria de Ambiente») menciona os REEE como um dos domínios-alvo a regular, com vista à aplicação dos princípios da prevenção, da valorização e da eliminação segura dos resíduos.
 
 O presente decreto-lei tem por objetivo contribuir para uma produção e um consumo sustentáveis mediante, prioritariamente, a prevenção de REEE e, adicionalmente, através da preparação para reutilização, reciclagem e outras formas de valorização, de modo a reduzir a quantidade de resíduos a eliminar e a contribuir para a utilização eficiente dos recursos e a recuperação de matérias-primas secundárias valiosas. Procura igualmente corresponsabilizar todos os intervenientes no ciclo de vida dos equipamentos elétricos e eletrónicos (EEE) e melhorar o seu desempenho ambiental, nomeadamente os produtores, distribuidores e utilizadores e, em especial, os operadores diretamente envolvidos na recolha e tratamento de REEE.
 
-A Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0065" title="Link para Directiva da Comunidade Europeia">2011/65/UE</a>, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em EEE, transposta para a ordem jurídica interna através do Decreto-Lei n.º 79/2013, de 11 de junho, restringe a utilização de determinadas substâncias perigosas em EEE, contudo, algumas destas substâncias, como o mercúrio, o cádmio, o chumbo e o crómio hexavalente, continuarão presentes nos REEE por muitos anos. Por conseguinte, o teor de componentes perigosos nos EEE constitui grande preocupação durante a fase de gestão dos resíduos.
+A Diretiva n.º 2011/65/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em EEE, transposta para a ordem jurídica interna através do Decreto-Lei n.º 79/2013, de 11 de junho, restringe a utilização de determinadas substâncias perigosas em EEE, contudo, algumas destas substâncias, como o mercúrio, o cádmio, o chumbo e o crómio hexavalente, continuarão presentes nos REEE por muitos anos. Por conseguinte, o teor de componentes perigosos nos EEE constitui grande preocupação durante a fase de gestão dos resíduos.
 
 Com vista à redução do seu elevado impacto ambiental são adotadas medidas adequadas para reduzir a eliminação de REEE como resíduos urbanos não triados, de modo a alcançar um elevado nível de recolha seletiva dos REEE, em especial de equipamentos de refrigeração e congelação que contenham substâncias que empobrecem a camada de ozono e gases fluorados com efeito de estufa.
 
@@ -222,7 +228,7 @@ Considera-se indispensável, a fim de evitar a dispersão de poluentes no materi
 
 Por fim, são previstas medidas para assegurar a correta aplicação do presente decreto-lei e promover a equidade entre os operadores económicos, incluindo requisitos mínimos para as transferências de EEE, a fim de evitar as transferências ilegais de REEE para os países em desenvolvimento.
 
-O presente decreto-lei vem, deste modo, rever o regime jurídico aplicável à gestão de REEE, transpondo para o ordenamento nacional a Diretiva n.º <a href="eurlex.asp?ano=2012&id=312L0019" title="Link para Directiva da Comunidade Europeia">2012/19/UE</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, e revogar o Decreto-Lei n.º 230/2004, de 10 de dezembro, alterado pelos Decretos-Leis n.os 174/2005, de 25 de outubro, 178/2006, de 5 de setembro, 132/2010, de 17 de dezembro, 73/2011, de 17 de junho, e 79/2013, de 11 de junho.
+O presente decreto-lei vem, deste modo, rever o regime jurídico aplicável à gestão de REEE, transpondo para o ordenamento nacional a Diretiva n.º 2012/19/UE, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, e revogar o Decreto-Lei n.º 230/2004, de 10 de dezembro, alterado pelos Decretos-Leis n.os 174/2005, de 25 de outubro, 178/2006, de 5 de setembro, 132/2010, de 17 de dezembro, 73/2011, de 17 de junho, e 79/2013, de 11 de junho.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Comissão Nacional de Proteção de Dados e as associações representativas do sector.
 
@@ -232,6 +238,10 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
@@ -240,7 +250,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei aprova o regime jurídico da gestão de resíduos de equipamentos elétricos e eletrónicos (REEE), estabelecendo medidas de proteção do ambiente e da saúde humana, com os objetivos de prevenir ou reduzir os impactes adversos decorrentes da produção e gestão desses resíduos, diminuir os impactes globais da utilização dos recursos, melhorar a eficiência dessa utilização, e contribuir para o desenvolvimento sustentável, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2012&id=312L0019" title="Link para Directiva da Comunidade Europeia">2012/19/UE</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos REEE, que reformula a Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0096" title="Link para Directiva da Comunidade Europeia">2002/96/CE</a>, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003.
+O presente decreto-lei aprova o regime jurídico da gestão de resíduos de equipamentos elétricos e eletrónicos (REEE), estabelecendo medidas de proteção do ambiente e da saúde humana, com os objetivos de prevenir ou reduzir os impactes adversos decorrentes da produção e gestão desses resíduos, diminuir os impactes globais da utilização dos recursos, melhorar a eficiência dessa utilização, e contribuir para o desenvolvimento sustentável, transpondo para a ordem jurídica interna a Diretiva n.º 2012/19/UE, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos REEE, que reformula a Diretiva n.º 2002/96/CE, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003.
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -312,7 +322,7 @@ j) Dispositivos médicos e dispositivos médicos de diagnóstico in vitro ou ace
 
 k) Dispositivos médicos implantáveis ativos.
 
-4 - O disposto no presente decreto-lei não prejudica a aplicação da legislação específica nos domínios das normas de segurança e de saúde e dos produtos químicos, nomeadamente do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, cuja execução é assegurada na ordem jurídica interna pelo Decreto-Lei n.º 293/2009, de 13 de outubro, bem como dos requisitos específicos previstos na legislação relativa à gestão de resíduos e, ainda, à conceção de produtos, constante do Decreto-Lei n.º 12/2011, de 24 de janeiro.
+4 - O disposto no presente decreto-lei não prejudica a aplicação da legislação específica nos domínios das normas de segurança e de saúde e dos produtos químicos, nomeadamente do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, cuja execução é assegurada na ordem jurídica interna pelo Decreto-Lei n.º 293/2009, de 13 de outubro, bem como dos requisitos específicos previstos na legislação relativa à gestão de resíduos e, ainda, à conceção de produtos, constante do Decreto-Lei n.º 12/2011, de 24 de janeiro.
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -606,9 +616,9 @@ c) O transporte entre o ponto de recolha e o centro de receção.
 
 3 - Os produtores, individualmente ou através de uma entidade gestora licenciada nos termos do artigo 26.º, devem implementar sistemas que utilizem as melhores técnicas disponíveis para o tratamento dos REEE.
 
-4 - A preparação para reutilização, valorização e reciclagem de resíduos de equipamento de refrigeração e respetivas substâncias, misturas ou componentes, é feita de acordo com a legislação aplicável, designadamente, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1005" title="Link para Regulamento da Comunidade Europeia">1005/2009</a>, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às substâncias que empobrecem a camada de ozono, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0842" title="Link para Regulamento da Comunidade Europeia">842/2006</a>, do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativo a determinados gases fluorados com efeito de estufa, o Decreto-Lei n.º 152/2005, de 31 de agosto, alterado pelo Decreto-Lei n.º 35/2008, de 27 de fevereiro, e o Decreto-Lei n.º 56/2011, de 21 de abril.
+4 - A preparação para reutilização, valorização e reciclagem de resíduos de equipamento de refrigeração e respetivas substâncias, misturas ou componentes, é feita de acordo com a legislação aplicável, designadamente, o Regulamento (CE) n.º 1005/2009, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às substâncias que empobrecem a camada de ozono, o Regulamento (CE) n.º 842/2006, do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativo a determinados gases fluorados com efeito de estufa, o Decreto-Lei n.º 152/2005, de 31 de agosto, alterado pelo Decreto-Lei n.º 35/2008, de 27 de fevereiro, e o Decreto-Lei n.º 56/2011, de 21 de abril.
 
-5 - A APA, I. P., pode propor a realização de acordos com os setores económicos envolvidos de forma a incentivar as entidades que efetuem operações de tratamento a introduzir sistemas certificados de gestão ambiental, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1221" title="Link para Regulamento da Comunidade Europeia">1221/2009</a>, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), e do Decreto-Lei n.º 95/2012, de 20 de abril.
+5 - A APA, I. P., pode propor a realização de acordos com os setores económicos envolvidos de forma a incentivar as entidades que efetuem operações de tratamento a introduzir sistemas certificados de gestão ambiental, nos termos do Regulamento (CE) n.º 1221/2009, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), e do Decreto-Lei n.º 95/2012, de 20 de abril.
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -664,13 +674,13 @@ e) Informação adequada aos utilizadores.
 
 ###### Artigo 15.º — Transferências de resíduos de equipamentos elétricos e eletrónicos
 
-1 - As transferências de REEE para tratamento fora do território nacional devem ser efetuadas nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo a transferências de resíduos, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1418" title="Link para Regulamento da Comunidade Europeia">1418/2007</a> da Comissão, de 29 de novembro de 2007, relativo à exportação de determinados resíduos para fins de valorização, enumerados no anexo III ou no anexo III-A do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, para certos países não abrangidos pela Decisão da Organização para a Cooperação e Desenvolvimento Económico (OCDE) sobre o controlo dos movimentos transfronteiriços de resíduos.
+1 - As transferências de REEE para tratamento fora do território nacional devem ser efetuadas nos termos do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo a transferências de resíduos, e do Regulamento (CE) n.º 1418/2007 da Comissão, de 29 de novembro de 2007, relativo à exportação de determinados resíduos para fins de valorização, enumerados no anexo III ou no anexo III-A do Regulamento (CE) n.º 1013/2006, para certos países não abrangidos pela Decisão da Organização para a Cooperação e Desenvolvimento Económico (OCDE) sobre o controlo dos movimentos transfronteiriços de resíduos.
 
 2 - Sem prejuízo do disposto no número anterior, as operações de tratamento de REEE devem decorrer preferencialmente em Portugal e obedecendo a critérios de proximidade, de acordo com os princípios da autossuficiência e da proximidade consagrados no artigo 4.º do Decreto-Lei n.º 178/2006, de 5 de setembro, alterado pelo Decreto-Lei n.º 173/2008, de 26 de agosto, pela Lei n.º 64-A/2008, de 31 de dezembro, e pelos Decretos-Leis n.os 183/2009, de 10 de agosto, 73/2011, de 17 de junho, e 127/2013, de 30 de agosto.
 
 3 - Os REEE exportados a partir de Portugal só contam para o cumprimento dos objetivos de valorização previstos no artigo 6.º se o exportador puder provar que o tratamento ocorreu em condições equivalentes aos requisitos do presente decreto-lei, de acordo com os critérios de avaliação da equivalência das condições que vierem a ser adotados a nível comunitário.
 
-4 - Sem prejuízo do disposto no número anterior, a APA, I. P., pode definir mecanismos específicos de controlo e verificação das transferências, nos termos previstos no artigo 49.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, com vista a assegurar que os REEE transferidos a partir de Portugal são geridos sem pôr em perigo a saúde humana e de forma ambientalmente correta.
+4 - Sem prejuízo do disposto no número anterior, a APA, I. P., pode definir mecanismos específicos de controlo e verificação das transferências, nos termos previstos no artigo 49.º do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, com vista a assegurar que os REEE transferidos a partir de Portugal são geridos sem pôr em perigo a saúde humana e de forma ambientalmente correta.
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -2092,7 +2102,7 @@ l) Cabos elétricos para exterior;
 
 m) Componentes contendo fibras cerâmicas refratárias, tal como definidos no Decreto-Lei n.º 209/99, de 11 de junho;
 
-n) Componentes contendo substâncias radioativas, com exceção dos componentes que estejam abaixo dos limiares de isenção estabelecidos no artigo 3.º e no anexo I da Diretiva n.º <a href="eurlex.asp?ano=1996&id=396L0029" title="Link para Directiva da Comunidade Europeia">96/29/EURATOM</a>, do Conselho, de 13 de maio de 1996, que fixa as normas de segurança de base relativas à proteção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes, transposta para o direito nacional pelo Decreto-Lei n.º 140/2005, de 17 de agosto;
+n) Componentes contendo substâncias radioativas, com exceção dos componentes que estejam abaixo dos limiares de isenção estabelecidos no artigo 3.º e no anexo I da Diretiva n.º 96/29/EURATOM, do Conselho, de 13 de maio de 1996, que fixa as normas de segurança de base relativas à proteção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes, transposta para o direito nacional pelo Decreto-Lei n.º 140/2005, de 17 de agosto;
 
 o) Condensadores eletrolíticos que contenham substâncias que causam preocupação (altura: (maior que) 25 mm, diâmetro (maior que) 25 mm ou volumes de proporções semelhantes).
 
@@ -2102,7 +2112,7 @@ o) Condensadores eletrolíticos que contenham substâncias que causam preocupaç
 
 a) Tubos de raios catódicos: o revestimento fluorescente deve ser retirado;
 
-b) Equipamentos contendo gases que empobreçam a camada de ozono ou tenham um potencial de aquecimento global (GWP) superior a 15, como os que se encontram na espuma e nos circuitos de refrigeração: os gases têm de ser devidamente extraídos e devidamente tratados. Os gases que empobrecem a camada de ozono têm que ser devidamente tratados em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1005" title="Link para Regulamento da Comunidade Europeia">1005/2009</a>, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009;
+b) Equipamentos contendo gases que empobreçam a camada de ozono ou tenham um potencial de aquecimento global (GWP) superior a 15, como os que se encontram na espuma e nos circuitos de refrigeração: os gases têm de ser devidamente extraídos e devidamente tratados. Os gases que empobrecem a camada de ozono têm que ser devidamente tratados em conformidade com o Regulamento (CE) n.º 1005/2009, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009;
 
 c) Lâmpadas de descarga de gás: o mercúrio deve ser retirado.
 
@@ -2166,7 +2176,7 @@ a) Documento de transporte pertinente, de acordo com a Convenção relativa ao C
 
 b) Declaração da pessoa responsável atestando a sua responsabilidade.
 
-5 - Na ausência de provas de que um objeto constitui EEE usado e não REEE através da documentação adequada exigida nos números anteriores e na falta de proteção adequada contra eventuais danos durante o transporte, a carga ou a descarga, nomeadamente através de embalagens adequadas e de um empilhamento apropriado da carga, que são obrigações do detentor que organiza o transporte, as entidades de fiscalização devem considerar que os produtos são REEE e presumir que a carga constitui uma transferência ilegal. Nestas circunstâncias, a carga deve ser tratada de acordo com os artigos 24.º e 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de junho, relativo a transferências de resíduos.
+5 - Na ausência de provas de que um objeto constitui EEE usado e não REEE através da documentação adequada exigida nos números anteriores e na falta de proteção adequada contra eventuais danos durante o transporte, a carga ou a descarga, nomeadamente através de embalagens adequadas e de um empilhamento apropriado da carga, que são obrigações do detentor que organiza o transporte, as entidades de fiscalização devem considerar que os produtos são REEE e presumir que a carga constitui uma transferência ilegal. Nestas circunstâncias, a carga deve ser tratada de acordo com os artigos 24.º e 25.º do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de junho, relativo a transferências de resíduos.
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
@@ -2234,7 +2244,7 @@ Nomeia [Identificação do representante autorizado - nome e número de identifi
 
 Portugal
 
-como seu representante autorizado em Portugal, nos termos da Diretiva n.º <a href="eurlex.asp?ano=2012&id=312L0019" title="Link para Directiva da Comunidade Europeia">2012/19/UE</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos resíduos de equipamentos elétricos e eletrónicos (REEE).
+como seu representante autorizado em Portugal, nos termos da Diretiva n.º 2012/19/UE, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos resíduos de equipamentos elétricos e eletrónicos (REEE).
 
 O presente mandato abrange as seguintes categorias de EEE: ...
 

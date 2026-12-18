@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/167/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156566037
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156566037
-  retrieved_at: '2026-10-22T12:38:49Z'
+  retrieved_at: '2026-12-18T10:19:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 53f1ab666a56630f3b367deda6887963e4a079a25310baaf613c56ecbd21dfe0
+  source_sha256: 3ee6246bd3ad3b385b3119eedf631e376ffdba243037b8a029b040d73178bd17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:49Z'
+  generated_at: '2026-12-18T10:19:57Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-167-2009.versoes.json.
 reuse:
   status: permitted
@@ -121,6 +121,10 @@ relationships:
   target: celex:32009D0251
   label: null
   source: http://data.europa.eu/eli/dec/2009/251/oj
+- type: transposes
+  target: celex:31998L0008
+  label: null
+  source: null
 article_structure:
   article_count: 10
   section_count: 0
@@ -130,14 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:49Z'
+  checked_at: '2026-12-18T10:19:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 167/2009
-
-Decreto-Lei n.º 167/2009
 
 de 31 de Julho
 
@@ -145,11 +147,11 @@ A utilização, ao nível da União Europeia, do sistema de alerta rápido de in
 
 O DMF é uma substância química, considerado, exclusivamente para efeitos de aplicação deste diploma, como um biocida. O DMF é utilizado para prevenir o desenvolvimento de bolores susceptíveis de deteriorar o mobiliário e o calçado de couro durante a armazenagem ou o transporte num meio húmido, encontrando-se, na maior parte dos casos, em saquinhos colocados no interior do mobiliário ou dentro das caixas de calçado. Ao evaporar-se, o DMF impregna os produtos, protegendo-os de bolores, mas afecta a saúde dos consumidores que estão em contacto com esses produtos. O DMF atinge a pele dos consumidores através do vestuário, provocando dermatites por contacto, dolorosas, particularmente difíceis de tratar, incluindo prurido, irritação, vermelhidão e queimaduras. Nalguns casos, foram notificadas no sistema RAPEX afecções respiratórias agudas. A presença de DMF em produtos utilizados por consumidores constitui, por estes motivos, um risco grave.
 
-Nos termos da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Dezembro, relativa à segurança geral dos produtos, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 69/2005, de 17 de Março, os produtores, entendendo-se como tal o fabricante de um produto, o representante do fabricante ou outros profissionais da cadeia de comercialização, são obrigados a colocar no mercado unicamente produtos seguros.
+Nos termos da Directiva n.º 2001/95/CE, do Parlamento Europeu e do Conselho, de 3 de Dezembro, relativa à segurança geral dos produtos, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 69/2005, de 17 de Março, os produtores, entendendo-se como tal o fabricante de um produto, o representante do fabricante ou outros profissionais da cadeia de comercialização, são obrigados a colocar no mercado unicamente produtos seguros.
 
-A Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação de produtos biocidas no mercado, transposta para o ordenamento jurídico português pelo Decreto-Lei n.º 121/2002, de 3 de Maio, alterado pelos Decretos-Leis n.os 332/2007, de 9 de Outubro, e 138/2008, de 21 de Julho, estabelece que os Estados membros devem determinar que os produtos biocidas só podem ser colocados no mercado e utilizados no seu território caso tenham sido autorizados em conformidade com o disposto na mesma directiva. Os produtos biocidas que contenham DMF não estão autorizados na Comunidade ao abrigo desta directiva. Por conseguinte, não estão legalmente disponíveis na Comunidade produtos biocidas que contenham DMF para tratamento de produtos contra bolores, pelo que nenhum produto fabricado na UE deve conter DMF. Todavia, não existe qualquer restrição quando o DMF está presente em produtos (ou matérias-primas de produtos) que são importados para a Comunidade.
+A Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação de produtos biocidas no mercado, transposta para o ordenamento jurídico português pelo Decreto-Lei n.º 121/2002, de 3 de Maio, alterado pelos Decretos-Leis n.os 332/2007, de 9 de Outubro, e 138/2008, de 21 de Julho, estabelece que os Estados membros devem determinar que os produtos biocidas só podem ser colocados no mercado e utilizados no seu território caso tenham sido autorizados em conformidade com o disposto na mesma directiva. Os produtos biocidas que contenham DMF não estão autorizados na Comunidade ao abrigo desta directiva. Por conseguinte, não estão legalmente disponíveis na Comunidade produtos biocidas que contenham DMF para tratamento de produtos contra bolores, pelo que nenhum produto fabricado na UE deve conter DMF. Todavia, não existe qualquer restrição quando o DMF está presente em produtos (ou matérias-primas de produtos) que são importados para a Comunidade.
 
-Atendendo a que a imposição de uma restrição ao DMF, ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>, do Parlamento Europeu e do Conselho, de 18 de Dezembro, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, não é possível a curto prazo e não é, por conseguinte, suficiente face à urgência na gestão do risco, a Comissão Europeia adoptou a Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0251" title="Link para Decisão da Comunidade Europeia">2009/251/CE</a>, de 17 de Março, que exige que os Estados membros assegurem que não sejam colocados nem disponibilizados no mercado produtos que contenham o biocida DMF.
+Atendendo a que a imposição de uma restrição ao DMF, ao abrigo do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de Dezembro, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, não é possível a curto prazo e não é, por conseguinte, suficiente face à urgência na gestão do risco, a Comissão Europeia adoptou a Decisão n.º 2009/251/CE, de 17 de Março, que exige que os Estados membros assegurem que não sejam colocados nem disponibilizados no mercado produtos que contenham o biocida DMF.
 
 O presente decreto-lei visa, assim, implementar aquela decisão com o objectivo de proteger a saúde dos consumidores consagrando a proibição de colocação e disponibilização no mercado de produtos destinados aos consumidores ou susceptíveis, em circunstâncias razoavelmente previsíveis, de serem utilizados pelos mesmos, que contenham o biocida DMF.
 
@@ -169,7 +171,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei dá cumprimento à Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0251" title="Link para Decisão da Comunidade Europeia">2009/251/CE</a>, de 17 de Março, da Comissão Europeia, que exige que os Estados membros assegurem que não sejam colocados nem disponibilizados no mercado produtos que contenham o biocida fumarato de dimetilo (DMF), proibindo a colocação e a disponibilização no mercado de produtos que contenham este biocida, sem prejuízo do disposto no Decreto-Lei n.º 121/2002, de 3 de Maio, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação no mercado de produtos biocidas.
+O presente decreto-lei dá cumprimento à Decisão n.º 2009/251/CE, de 17 de Março, da Comissão Europeia, que exige que os Estados membros assegurem que não sejam colocados nem disponibilizados no mercado produtos que contenham o biocida fumarato de dimetilo (DMF), proibindo a colocação e a disponibilização no mercado de produtos que contenham este biocida, sem prejuízo do disposto no Decreto-Lei n.º 121/2002, de 3 de Maio, que transpõe para a ordem jurídica interna a Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação no mercado de produtos biocidas.
 
 ###### Artigo 2.º — Definições
 
@@ -177,7 +179,7 @@ Para efeitos da aplicação do presente decreto-lei, entende-se por:
 
 a) «DMF» o produto químico fumarato de dimetilo, com a denominação IUPAC (E)-butenodioato de dimetilo, número CAS 624-49-7 e número EINECS 210-849-0;
 
-b) «Produto» qualquer produto, ainda que utilizado numa prestação de serviços, destinado aos consumidores ou susceptível, em circunstâncias razoavelmente previsíveis, de ser utilizado pelos consumidores mesmo que não lhes seja destinado, que tenha sido fornecido ou disponibilizado a título oneroso ou gratuito no âmbito de uma actividade comercial, seja ele novo, usado ou recuperado, tal como definido na alínea a) do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0095" title="Link para Directiva da Comunidade Europeia">2001/95/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Dezembro;
+b) «Produto» qualquer produto, ainda que utilizado numa prestação de serviços, destinado aos consumidores ou susceptível, em circunstâncias razoavelmente previsíveis, de ser utilizado pelos consumidores mesmo que não lhes seja destinado, que tenha sido fornecido ou disponibilizado a título oneroso ou gratuito no âmbito de uma actividade comercial, seja ele novo, usado ou recuperado, tal como definido na alínea a) do artigo 2.º da Directiva n.º 2001/95/CE, do Parlamento Europeu e do Conselho, de 3 de Dezembro;
 
 c) «Produto que contenha DMF» qualquer produto ou qualquer parte de um produto no qual:
 

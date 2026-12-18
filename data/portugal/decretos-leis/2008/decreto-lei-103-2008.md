@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/103/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-107720290
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-107720290
-  retrieved_at: '2026-10-22T12:12:29Z'
+  retrieved_at: '2026-12-18T10:18:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e2e07c7edb00b2682eee67b4ff4f8a2849be18bae3c010c073f8422434467b05
+  source_sha256: 206c930bbb4d5f02feb0d467d9c59ddebe7731f98fcf7f7e8c8b0512e5d3e949
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:12:29Z'
+  generated_at: '2026-12-18T10:18:27Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-103-2008.versoes.json.
 reuse:
   status: permitted
@@ -176,6 +176,30 @@ relationships:
   target: celex:32009R1107
   label: null
   source: null
+- type: transposes
+  target: celex:31970L0156
+  label: null
+  source: null
+- type: transposes
+  target: celex:31995L0016
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0024
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0037
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0042
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0095
+  label: null
+  source: null
 article_structure:
   article_count: 24
   section_count: 17
@@ -185,26 +209,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:12:29Z'
+  checked_at: '2026-12-18T10:18:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 103/2008
 
-Decreto-Lei n.º 103/2008
-
 de 24 de Junho
 
-O Decreto-Lei n.º 320/2001, de 12 de Dezembro, procedeu à codificação da legislação nacional que regulamenta a colocação no mercado e entrada em serviço das máquinas, à semelhança do que foi efectuado a nível comunitário com a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0037" title="Link para Directiva da Comunidade Europeia">98/37/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa à aproximação das legislações dos Estados membros respeitantes às máquinas.
+O Decreto-Lei n.º 320/2001, de 12 de Dezembro, procedeu à codificação da legislação nacional que regulamenta a colocação no mercado e entrada em serviço das máquinas, à semelhança do que foi efectuado a nível comunitário com a Directiva n.º 98/37/CE, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa à aproximação das legislações dos Estados membros respeitantes às máquinas.
 
-A Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0037" title="Link para Directiva da Comunidade Europeia">98/37/CE</a>  será revogada, a partir de 29 de Dezembro de 2009, pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas e que altera a Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0016" title="Link para Directiva da Comunidade Europeia">95/16/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos ascensores, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 295/98, de 22 de Setembro.
+A Directiva n.º 98/37/CE  será revogada, a partir de 29 de Dezembro de 2009, pela Directiva n.º 2006/42/CE, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas e que altera a Directiva n.º 95/16/CE, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos ascensores, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 295/98, de 22 de Setembro.
 
-No que diz respeito à alteração efectuada à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0016" title="Link para Directiva da Comunidade Europeia">95/16/CE</a> pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a>, que tem por objectivo clarificar a fronteira de aplicação entre a Directiva Máquinas e a Directiva Ascensores, a transposição será assegurada por diploma autónomo, tendo por base, na ordem jurídica interna, o Decreto-Lei n.º 295/98, de 22 de Setembro.
+No que diz respeito à alteração efectuada à Directiva n.º 95/16/CE pela Directiva n.º 2006/42/CE, que tem por objectivo clarificar a fronteira de aplicação entre a Directiva Máquinas e a Directiva Ascensores, a transposição será assegurada por diploma autónomo, tendo por base, na ordem jurídica interna, o Decreto-Lei n.º 295/98, de 22 de Setembro.
 
-A Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a>  também delimita de forma precisa a fronteira entre o seu âmbito de aplicação e o da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0095" title="Link para Directiva da Comunidade Europeia">2006/95/CE</a>, do Conselho, de 12 de Dezembro, relativa à harmonização das legislações dos Estados membros no domínio do material eléctrico destinado a ser utilizado dentro de certos limites de tensão, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 6/2008, de 10 de Janeiro. Esta delimitação encontra-se reflectida no presente decreto-lei.
+A Directiva n.º 2006/42/CE  também delimita de forma precisa a fronteira entre o seu âmbito de aplicação e o da Directiva n.º 2006/95/CE, do Conselho, de 12 de Dezembro, relativa à harmonização das legislações dos Estados membros no domínio do material eléctrico destinado a ser utilizado dentro de certos limites de tensão, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 6/2008, de 10 de Janeiro. Esta delimitação encontra-se reflectida no presente decreto-lei.
 
-O presente decreto-lei tem, assim, como objectivo regulamentar a colocação no mercado e a entrada em serviço das máquinas, transpondo para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a> na parte que respeita às máquinas.
+O presente decreto-lei tem, assim, como objectivo regulamentar a colocação no mercado e a entrada em serviço das máquinas, transpondo para o ordenamento jurídico interno a Directiva n.º 2006/42/CE na parte que respeita às máquinas.
 
 Pretende-se com o presente decreto-lei consolidar os resultados alcançados em termos de livre circulação e de segurança das máquinas e simultaneamente melhorar a aplicação da legislação vigente, definindo com maior precisão o âmbito e os conceitos relativos à sua aplicação.
 
@@ -230,7 +252,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece as regras a que deve obedecer a colocação no mercado e a entrada em serviço das máquinas bem como a colocação no mercado das quase-máquinas, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas e que altera a Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0016" title="Link para Directiva da Comunidade Europeia">95/16/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos ascensores.
+O presente decreto-lei estabelece as regras a que deve obedecer a colocação no mercado e a entrada em serviço das máquinas bem como a colocação no mercado das quase-máquinas, transpondo para a ordem jurídica interna a Directiva n.º 2006/42/CE, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas e que altera a Directiva n.º 95/16/CE, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos ascensores.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -262,11 +284,11 @@ d) As armas, incluindo as armas de fogo;
 
 e) Os seguintes meios de transporte:
 
-i) Tractores agrícolas e florestais para os riscos cobertos pelo Decreto-Lei n.º 74/2005, de 24 de Março, que aprova o Regulamento da Homologação de Tractores Agrícolas ou Florestais, Seus Reboques e Máquinas Intermutáveis Rebocadas, e dos Sistemas, Componentes e Unidades Técnicas, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0037" title="Link para Directiva da Comunidade Europeia">2003/37/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, com excepção das máquinas montadas nesses veículos;
+i) Tractores agrícolas e florestais para os riscos cobertos pelo Decreto-Lei n.º 74/2005, de 24 de Março, que aprova o Regulamento da Homologação de Tractores Agrícolas ou Florestais, Seus Reboques e Máquinas Intermutáveis Rebocadas, e dos Sistemas, Componentes e Unidades Técnicas, transpondo para a ordem jurídica interna a Directiva n.º 2003/37/CE, do Parlamento Europeu e do Conselho, de 26 de Maio, com excepção das máquinas montadas nesses veículos;
 
-ii) Veículos a motor e seus reboques abrangidos pelo Decreto-Lei n.º 72/2000, de 6 de Maio, que aprova o Regulamento da Homologação CE de Modelo de Automóveis e Reboques, Seus Sistemas, Componentes e Unidades Técnicas, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a>, do Conselho, de 6 de Fevereiro, com excepção das máquinas montadas nesses veículos;
+ii) Veículos a motor e seus reboques abrangidos pelo Decreto-Lei n.º 72/2000, de 6 de Maio, que aprova o Regulamento da Homologação CE de Modelo de Automóveis e Reboques, Seus Sistemas, Componentes e Unidades Técnicas, transpondo para a ordem jurídica interna a Directiva n.º 70/156/CEE, do Conselho, de 6 de Fevereiro, com excepção das máquinas montadas nesses veículos;
 
-iii) Veículos abrangidos pelo Decreto-Lei n.º 30/2002, de 16 de Fevereiro, que aprova o Regulamento da Homologação de Veículos a Motor de Duas e Três Rodas e Respectivo Indicador de Velocidade, que transpõe para ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0024" title="Link para Directiva da Comunidade Europeia">2002/24/CE</a> , do Parlamento Europeu e do Conselho, de 18 de Março, com excepção das máquinas montadas nesses veículos;
+iii) Veículos abrangidos pelo Decreto-Lei n.º 30/2002, de 16 de Fevereiro, que aprova o Regulamento da Homologação de Veículos a Motor de Duas e Três Rodas e Respectivo Indicador de Velocidade, que transpõe para ordem jurídica interna a Directiva n.º 2002/24/CE , do Parlamento Europeu e do Conselho, de 18 de Março, com excepção das máquinas montadas nesses veículos;
 
 iv) Veículos a motor exclusivamente destinados à competição; e
 
@@ -282,7 +304,7 @@ i) Os ascensores para poços de minas;
 
 j) As máquinas destinadas a mover artistas durante representações artísticas;
 
-l) Na medida em que se encontrem abrangidos pelo Decreto-Lei n.º 6/2008, de 10 de Janeiro, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0095" title="Link para Directiva da Comunidade Europeia">2006/95/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa à harmonização das legislações dos Estados membros no domínio do equipamento eléctrico destinado a ser utilizado dentro de certos limites de tensão, os produtos eléctricos e electrónicos a seguir indicados:
+l) Na medida em que se encontrem abrangidos pelo Decreto-Lei n.º 6/2008, de 10 de Janeiro, que transpõe para a ordem jurídica interna a Directiva n.º 2006/95/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa à harmonização das legislações dos Estados membros no domínio do equipamento eléctrico destinado a ser utilizado dentro de certos limites de tensão, os produtos eléctricos e electrónicos a seguir indicados:
 
 i) Aparelhos domésticos destinados a utilização doméstica;
 
@@ -354,7 +376,7 @@ j) «Mandatário» qualquer pessoa singular ou colectiva, estabelecida na Comuni
 
 l) «Entrada em serviço» a primeira utilização, na Comunidade, de uma máquina abrangida pelo presente decreto-lei de acordo com o fim a que se destina;
 
-m) «Norma harmonizada» a especificação técnica, não obrigatória, adoptada por um organismo de normalização, a saber, o Comité Europeu de Normalização (CEN), o Comité Europeu de Normalização Electrotécnica (CENELEC) ou o Instituto Europeu de Normas de Telecomunicações (ETSI), com base num mandato conferido pela Comissão de acordo com os procedimentos estabelecidos na Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a> , do Parlamento Europeu e do Conselho, de 22 de Junho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 58/2000, de 18 de Abril, com as alterações de que foi objecto.
+m) «Norma harmonizada» a especificação técnica, não obrigatória, adoptada por um organismo de normalização, a saber, o Comité Europeu de Normalização (CEN), o Comité Europeu de Normalização Electrotécnica (CENELEC) ou o Instituto Europeu de Normas de Telecomunicações (ETSI), com base num mandato conferido pela Comissão de acordo com os procedimentos estabelecidos na Directiva n.º 98/34/CE , do Parlamento Europeu e do Conselho, de 22 de Junho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 58/2000, de 18 de Abril, com as alterações de que foi objecto.
 
 n) 'Requisitos essenciais de saúde e de segurança', as disposições obrigatórias relativas à concepção e ao fabrico dos produtos abrangidos pelo presente decreto-lei destinadas a assegurar um nível elevado de protecção da saúde e da segurança das pessoas e, se for o caso, dos animais domésticos e dos bens e, quando aplicável, do ambiente, constantes do anexo i, sendo que os requisitos essenciais de saúde e segurança para a protecção do ambiente aplicam-se apenas às máquinas referidas na secção 2.4 do referido anexo.
 
@@ -1048,7 +1070,7 @@ A regulação dos dispositivos de protecção deve exigir uma acção voluntári
 
 1.5.1 - Energia eléctrica. - Se a máquina for alimentada com energia eléctrica, deve ser concebida, fabricada e equipada de modo a prevenir ou permitir prevenir todos os perigos de origem eléctrica.
 
-Aplicam-se às máquinas os objectivos de segurança fixados na Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0095" title="Link para Directiva da Comunidade Europeia">2006/95/CE</a>, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 6/2008, de 10 de Janeiro. Todavia, as obrigações em matéria de avaliação da conformidade e de colocação no mercado e ou entrada em serviço das máquinas no que se refere aos perigos eléctricos são regidas exclusivamente pelo presente decreto-lei.
+Aplicam-se às máquinas os objectivos de segurança fixados na Directiva n.º 2006/95/CE, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 6/2008, de 10 de Janeiro. Todavia, as obrigações em matéria de avaliação da conformidade e de colocação no mercado e ou entrada em serviço das máquinas no que se refere aos perigos eléctricos são regidas exclusivamente pelo presente decreto-lei.
 
 1.5.2 - Electricidade estática. - A máquina deve ser concebida e fabricada de modo a evitar ou restringir a acumulação de cargas electrostáticas potencialmente perigosas e ou estar equipada com meios que permitam a respectiva descarga.
 
@@ -1894,7 +1916,7 @@ A declaração CE de conformidade deve incluir os seguintes elementos:
 
 3) Descrição e identificação da máquina, incluindo: denominação genérica, função, modelo, tipo, número de série e marca;
 
-4) Declaração expressa de que a máquina satisfaz todas as disposições relevantes da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a> e, se for caso disso, declaração análoga quanto à conformidade com outras directivas e ou disposições relevantes a que a máquina dê cumprimento. Estas referências devem ser as dos textos publicados no Jornal Oficial da União Europeia;
+4) Declaração expressa de que a máquina satisfaz todas as disposições relevantes da Directiva n.º 2006/42/CE e, se for caso disso, declaração análoga quanto à conformidade com outras directivas e ou disposições relevantes a que a máquina dê cumprimento. Estas referências devem ser as dos textos publicados no Jornal Oficial da União Europeia;
 
 5) Sendo caso disso, nome, endereço e número de identificação do organismo notificado que tiver efectuado o exame CE de tipo referido no anexo ix, bem como o número do certificado de exame CE de tipo;
 
@@ -1920,7 +1942,7 @@ A declaração de incorporação deve incluir os seguintes elementos:
 
 3) Descrição e identificação da quase-máquina, incluindo: denominação genérica, função, modelo, tipo, número de série e marca;
 
-4) Declaração dos requisitos essenciais da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a> que se aplicam e são cumpridos e de que a documentação técnica relevante foi elaborada nos termos da parte B do anexo vii e, se for caso disso, declaração da conformidade da quase-máquina com outras directivas aplicáveis. Estas referências devem ser as dos textos publicados no Jornal Oficial da União Europeia;
+4) Declaração dos requisitos essenciais da Directiva n.º 2006/42/CE que se aplicam e são cumpridos e de que a documentação técnica relevante foi elaborada nos termos da parte B do anexo vii e, se for caso disso, declaração da conformidade da quase-máquina com outras directivas aplicáveis. Estas referências devem ser as dos textos publicados no Jornal Oficial da União Europeia;
 
 5) Compromisso de fornecer, em resposta a um pedido fundamentado das autoridades nacionais competentes, informações pertinentes sobre a quase-máquina. Este compromisso incluirá as modalidades de transmissão e não prejudicará os direitos de propriedade intelectual do fabricante da quase-máquina;
 

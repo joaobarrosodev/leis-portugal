@@ -130,18 +130,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/281/2000/p/cons/20211203/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-175366885
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-175366885
-  retrieved_at: '2026-10-22T12:47:12Z'
+  retrieved_at: '2026-12-18T10:09:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ce6033467fc9105145b6e1dab7cbc4f5a4914fa9b63d547203c24aa485caaf1f
+  source_sha256: 06545be694e2f429500241fa12764ba97c3eb2ab85b25279f01d666bcc16a6a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:47:12Z'
+  generated_at: '2026-12-18T10:09:23Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-281-2000.versoes.json.
 reuse:
   status: permitted
@@ -220,6 +220,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31993L0012
+  label: null
+  source: null
+- type: transposes
   target: celex:31999L0032
   label: null
   source: null
@@ -232,16 +236,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:47:12Z'
+  checked_at: '2026-12-18T10:09:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 281/2000
-
-Decreto-Lei n.º 281/2000
-
-de 10 de Novembro
 
 O objectivo de redução das emissões de dióxido de enxofre para a atmosfera insere-se nas orientações políticas gerais do Governo em matéria de ambiente, sendo conhecidos os impactes negativos deste poluente sobre os ecossistemas e a saúde humana.
 
@@ -251,7 +251,7 @@ No cômputo das principais fontes de emissão de dióxido de enxofre, os process
 
 Desta forma, por via da publicação do Decreto-Lei n.º 104/2000, de 3 de Junho, foram já estabelecidas novas disposições relativas à qualidade das gasolinas e dos combustíveis para motores diesel.
 
-O presente decreto-lei, prosseguindo os mesmos propósitos, vem agora contribuir para a gradual redução das emissões de dióxido de enxofre resultantes da combustão de gasóleos não rodoviários e navais e de fuelóleo pesado, procedendo simultaneamente à transposição da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0032" title="Link para Directiva da Comunidade Europeia">1999/32/CE</a>, de 26 de Abril, que por sua vez altera a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0012" title="Link para Directiva da Comunidade Europeia">93/12/CEE</a>, de 23 de Março.
+O presente decreto-lei, prosseguindo os mesmos propósitos, vem agora contribuir para a gradual redução das emissões de dióxido de enxofre resultantes da combustão de gasóleos não rodoviários e navais e de fuelóleo pesado, procedendo simultaneamente à transposição da Directiva n.º 1999/32/CE, de 26 de Abril, que por sua vez altera a Directiva n.º 93/12/CEE, de 23 de Março.
 
 Foram ouvidos os órgãos de governo próprios das Regiões Autónomas dos Açores e da Madeira.
 

@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/170/2005/p/cons/20080710/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-137618101
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-137618101
-  retrieved_at: '2026-10-22T12:33:12Z'
+  retrieved_at: '2026-12-18T10:13:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e738551fddfa644f871cbd4654d9e9f853985b539d3a840884430f8d6ea0022e
+  source_sha256: 56782206cdb21d0ba6251b227fd5790dbc5e279ebd0859c66eafbcfee52393ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:12Z'
+  generated_at: '2026-12-18T10:13:04Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-170-2005.versoes.json.
 reuse:
   status: permitted
@@ -130,16 +130,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:12Z'
+  checked_at: '2026-12-18T10:13:04Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 170/2005
-
-Decreto-Lei n.º 170/2005
-
-de 10 de Outubro
 
 O presente decreto-lei tem por objectivo dar cumprimento à recomendação n.º 3/2004 da Autoridade da Concorrência no que à indicação do preço de venda a retalho dos combustíveis se refere, estabelecendo os termos em que é exercida essa obrigação de indicação dos preços nos postos de abastecimento de combustíveis, independentemente da sua localização.
 
@@ -147,7 +143,7 @@ Nos termos dos artigos 6.º e 7.º do Decreto-Lei n.º 10/2003, de 18 de Janeiro
 
 A Autoridade da Concorrência, na referida recomendação, considera que a informação e transparência dos preços dos combustíveis ao consumidor constitui um dos factores de dinamização da concorrência pelo preço e recomenda ao Governo o seguinte: «Deverá ser instituída a obrigatoriedade de publicitação, de forma bem visível para o automobilista, dos PVP em vigor, em todos os postos de abastecimento ao público e para todos os combustíveis comercializados nos mesmos. A afixação de preços deverá constar de painéis colocados na via rodoviária, fora do posto, de modo a permitir ao consumidor fazer a sua opção de abastecimento antes de entrar no posto.»
 
-Em matéria de indicação de preços dos bens e serviços colocados à disposição do consumidor no mercado, Portugal possui já legislação adequada. De facto, o Decreto-Lei n.º 138/90, de 26 de Abril, que revogou o Decreto-Lei n.º 533/75, de 26 de Setembro, bem como o Decreto-Lei n.º 162/99, de 13 de Maio, adoptaram o regime resultante de directivas comunitárias, nomeadamente da Directiva do Conselho n.º <a href="eurlex.asp?ano=1988&id=388L0315" title="Link para Directiva da Comunidade Europeia">88/315/CEE</a>, de 7 de Junho, e da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0006" title="Link para Directiva da Comunidade Europeia">98/6/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro.
+Em matéria de indicação de preços dos bens e serviços colocados à disposição do consumidor no mercado, Portugal possui já legislação adequada. De facto, o Decreto-Lei n.º 138/90, de 26 de Abril, que revogou o Decreto-Lei n.º 533/75, de 26 de Setembro, bem como o Decreto-Lei n.º 162/99, de 13 de Maio, adoptaram o regime resultante de directivas comunitárias, nomeadamente da Directiva do Conselho n.º 88/315/CEE, de 7 de Junho, e da Directiva n.º 98/6/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro.
 
 No entanto, atenta a especificidade da venda a retalho de combustíveis em postos de abastecimento ao público, julga-se adequado proceder à disciplina da mesma, legislando no sentido de tornar obrigatória a indicação dos preços dos combustíveis no posto de abastecimento e fora dele, por forma a possibilitar ao consumidor a opção de abastecimento antes de entrar no posto. Do mesmo modo e no que se refere ao fornecimento de combustíveis nas auto-estradas, entende-se ser necessário legislar segundo a orientação constante da recomendação supra-identificada, a qual refere claramente que «o consumidor necessita de informação sobre os preços praticados ao longo do percurso, sob pena de não integrar na sua opção de escolha o factor preço».
 

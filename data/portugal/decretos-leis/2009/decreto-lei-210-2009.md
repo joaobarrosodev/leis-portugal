@@ -41,10 +41,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2011-06-18'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-210-2009.versoes.json
-  count: 2
+  count: 3
   source_lastmod: '2024-06-25'
   versions:
   - date: '2009-09-03'
@@ -58,6 +58,11 @@ version_history:
     - Altera Artigo 2.º
     - Altera Artigo 11.º
     - Altera Artigo 19.º
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/210/2009/p/cons/20201210/pt/html
@@ -72,19 +77,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/210/2009/p/cons/20201210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-105778654
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-105778654
-  retrieved_at: '2026-10-22T12:09:57Z'
+  retrieved_at: '2026-12-18T10:19:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0bf4d3cbe5a64a0b22106eba84ea60c8669eb4ec0c00728ad852f0ed86dbb561
+  source_sha256: 6be1546ac7ab96dcc81765647b64edc962550883604ba04fdfc303c5e9b11243
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:09:57Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-210-2009.versoes.json.
+  generated_at: '2026-12-18T10:19:40Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-210-2009.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -136,14 +141,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:09:57Z'
+  checked_at: '2026-12-18T10:19:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 210/2009
-
-Decreto-Lei n.º 210/2009
 
 de 3 de Setembro
 
@@ -157,7 +160,7 @@ Resta dizer que se a legislação em vigor permite já que os agentes económico
 
 O presente decreto-lei vem ainda suprir as necessidades de regulação no âmbito do acompanhamento e controlo, por parte da administração, das actividades das entidades gestoras de mercados organizados de resíduos, assim como da articulação entre as plataformas electrónicas dos mercados organizados e a plataforma SIRAPA (Sistema Integrado de Registo da Agência Portuguesa do Ambiente), um desenvolvimento do Sistema Integrado de Registo Electrónico de Resíduos (SIRER) previsto também no regime geral da gestão de resíduos.
 
-A Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0098" title="Link para Directiva da Comunidade Europeia">2008/98/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos, estabelece como condição essencial para que um subproduto saia do âmbito da gestão de resíduos a garantia de escoamento para posterior utilização. O mercado organizado de resíduos assume especial relevância neste domínio por potenciar o cumprimento deste critério para futuros processos de desclassificação de resíduos.
+A Directiva n.º 2008/98/CE, do Parlamento Europeu e do Conselho, de 19 de Novembro, relativa aos resíduos, estabelece como condição essencial para que um subproduto saia do âmbito da gestão de resíduos a garantia de escoamento para posterior utilização. O mercado organizado de resíduos assume especial relevância neste domínio por potenciar o cumprimento deste critério para futuros processos de desclassificação de resíduos.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -167,11 +170,17 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 1.º — Objecto
 
 O presente decreto-lei estabelece o regime de constituição, gestão e funcionamento do mercado organizado de resíduos, nos termos do n.º 2 do artigo 62.º do regime geral da gestão de resíduos, aprovado pelo Decreto-Lei n.º 178/2006, de 5 de Setembro, alterado pelo Decreto-Lei n.º 173/2008, de 26 de Agosto, e pela Lei n.º 64-A/2008, de 31 de Dezembro,
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 2.º — Natureza do mercado organizado de resíduos
 
@@ -181,13 +190,19 @@ O presente decreto-lei estabelece o regime de constituição, gestão e funciona
 
 3 - A transacção no mercado de fluxos específicos de resíduos abrangidos por sistemas de gestão previstos na legislação nacional e comunitária não pode prejudicar a actividade das entidades licenciadas para a gestão dos mesmos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
 ### Capítulo II — Funcionamento do mercado
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 3.º — Constituição do mercado
 
 O mercado organizado de resíduos compreende todas as plataformas de negociação objecto de reconhecimento por parte da Agência Portuguesa para o Ambiente (APA), verificados os pressupostos previstos no presente decreto-lei.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 4.º — Entidades gestoras
 
@@ -199,21 +214,29 @@ O mercado organizado de resíduos compreende todas as plataformas de negociaçã
 
 4 - A entidade gestora pode disponibilizar serviços acessórios e complementares do serviço de gestão da plataforma de negociação, sem prejuízo do disposto no artigo 6.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 5.º — Plataformas de negociação
 
 1 - As plataformas de negociação são plataformas electrónicas que suportam a negociação de resíduos, mediante o processamento de consultas ao mercado, de indicações de interesse e das transacções.
 
 2 - Na concepção, manutenção, desenvolvimento e funcionamento das plataformas de negociação é assegurado o cumprimento do disposto no presente decreto-lei.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 6.º — Universalidade e igualdade
 
 As plataformas de negociação e as operações nelas realizadas são de acesso universal e igualitário por parte de todos os potenciais utilizadores.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 7.º — Informação
 
 1 - As plataformas de negociação devem assegurar a transparência, a universalidade, a actualidade e o rigor da informação que nelas circula.
 
 2 - As entidades gestoras estão sujeitas ao dever de sigilo relativamente às operações realizadas nas respectivas plataformas de negociação.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 8.º — Segurança
 
@@ -227,11 +250,15 @@ b) Adoptar medidas impeditivas do acesso ao sistema por parte de quem não possu
 
 c) Ser alojadas em servidores seguros com elevados níveis de redundância no seu funcionamento e sistemas de segurança de dados.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 9.º — Sustentabilidade
 
 1 - As plataformas de negociação devem ser financeiramente auto-sustentáveis.
 
 2 - As entidades gestoras podem cobrar comissões de transacção, quotas anuais de adesão ou arrecadar outras receitas, nomeadamente as provenientes da prestação de serviços acessórios e complementares.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 10.º — Interconexão e comunicação de dados
 
@@ -242,6 +269,8 @@ c) Ser alojadas em servidores seguros com elevados níveis de redundância no se
 3 - Só pode ser fornecida a informação referida no número anterior relativa aos produtores de resíduos que manifestem expressamente a sua autorização para a utilização, pelas entidades gestoras, dos seus dados registados.
 
 4 - As entidades gestoras que recebam a informação a que se refere o n.º 2 ficam sujeitas a dever de sigilo relativamente à mesma, sendo proibida a sua transmissão, por qualquer forma ou acto, a terceiros.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 11.º — Dever de informação e registos
 
@@ -256,6 +285,8 @@ c) Registo de todos os acessos, submissões e anomalias no funcionamento da sua 
 2 - Para fins de supervisão, os registos referidos no número anterior devem ser disponibilizados à APA, em formato electrónico, sempre que tal seja solicitado, no prazo de cinco dias.
 
 3 - Sem prejuízo do disposto no número anterior, a APA realiza uma supervisão anual, a qual contempla o balanço de actividade da entidade gestora e do funcionamento da plataforma de negociação através da análise do relatório de actividades do qual faz parte integrante o parecer e relatório do ROC.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
@@ -279,7 +310,11 @@ f) Os procedimentos de certificação de bens transaccionados;
 
 g) Todos os aspectos relativos ao funcionamento da plataforma de acordo com o referido no presente decreto-lei.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo III — Autorização
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 13.º — Autorização de acesso ao mercado
 
@@ -319,6 +354,8 @@ a) Do cumprimento das obrigações constantes do presente decreto-lei e do regim
 
 b) Da adequação do modelo proposto para o cumprimento dos objectivos estabelecidos nos planos de gestão de resíduos, previstos no regime geral da gestão de resíduos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 14.º — Validade e renovação da autorização
 
 1 - A autorização é válida pelo período fixado pela APA no momento da sua concessão.
@@ -330,6 +367,8 @@ b) Da adequação do modelo proposto para o cumprimento dos objectivos estabelec
 4 - A APA pode determinar ao requerente a apresentação de um novo pedido de autorização nos termos do artigo anterior quando verificar que, da introdução de todas as alterações requeridas, resultará o funcionamento de uma plataforma substancialmente diferente da originalmente autorizada.
 
 5 - A autorização pode ser revogada, a todo o tempo, sempre que se verifique o incumprimento dos termos em que a mesma foi emitida ou quando deixe de se verificar algum dos requisitos previstos no presente decreto-lei.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 15.º — Transmissão
 
@@ -345,9 +384,13 @@ b) A identificação integral da entidade gestora em termos idênticos aos const
 
 4 - A falta de decisão no prazo referido no número anterior equivale ao deferimento do pedido de transmissão.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 16.º — Logótipo e designação
 
 A autorização prevista no artigo 13.º permite à entidade gestora o uso de um logótipo, definido por portaria a aprovar pelo membro do Governo responsável pela área do ambiente, bem como da designação «Plataforma integrada no mercado organizado de resíduos» em todos os suportes de comunicação referentes à sua plataforma.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 17.º — Taxas
 
@@ -359,7 +402,11 @@ b) Avaliação de pedidos de alteração das condições da autorização - (eur
 
 c) Taxa anual de supervisão - (euro) 1 000.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo IV — Mecanismos de incentivo à adesão ao mercado organizado de resíduos
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 18.º — Mecanismos de incentivo financeiro
 
@@ -383,6 +430,8 @@ f) A eficácia e adequabilidade dos mecanismos de divulgação e informação;
 
 g) A inovação em termos do sistema proposto.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 19.º — Mecanismos de incentivo administrativo
 
 1 - Os utilizadores que adiram a uma plataforma de negociação autorizada pela APA nos termos do Decreto-Lei n.º 178/2006, de 6 de Setembro, alterado pela Lei n.º 64-A/2008, de 31 de Dezembro, e pelos Decretos-Leis n.os 183/2009, de 10 de Agosto, e 73/2011, de 17 de Junho, podem ficar isentas de licenciamento nos termos definidos no n.º 6 do artigo 23.º do mesmo decreto-lei.
@@ -391,9 +440,13 @@ g) A inovação em termos do sistema proposto.
 
 3 - (Revogado.)
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
 ### Capítulo V — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 20.º — Fiscalização
 
@@ -401,9 +454,13 @@ g) A inovação em termos do sistema proposto.
 
 2 - As entidades referidas no número anterior devem remeter o auto de notícia ou a participação, no prazo de 10 dias úteis, à autoridade competente para a instrução do processo.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 21.º — Instrução de processos e aplicação de sanções
 
 Compete à IGAOT a instrução dos processos de contra-ordenação instaurados no âmbito do presente decreto-lei, bem como a aplicação das correspondentes coimas e sanções acessórias.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 22.º — Contra-ordenações
 
@@ -419,17 +476,25 @@ d) A violação dos deveres de informação constantes do n.º 1 do artigo 11.º
 
 e) A utilização do logótipo e da designação a que se refere o artigo 16.º, sem que a plataforma tenha sido objecto de autorização nos termos do artigo 13.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 23.º — Sanções acessórias
 
 1 - Sempre que a gravidade da infracção o justifique, pode a entidade competente, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de Agosto.
 
 2 - A autoridade competente pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 24.º — Produto das coimas
 
 O produto das coimas previstas no presente decreto-lei é afectado de acordo com o disposto no artigo 73.º da Lei n.º 50/2006, de 29 de Agosto.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 25.º — Apresentação de requerimentos
 
@@ -439,9 +504,13 @@ O produto das coimas previstas no presente decreto-lei é afectado de acordo com
 
 3 - Quando o interessado apresentar um requerimento inicial em suporte informático e por meio electrónico, as subsequentes comunicações com o interessado são realizadas por meios electrónicos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 26.º — Aplicação às Regiões Autónomas
 
 O presente decreto-lei aplica-se às Regiões Autónomas dos Açores e da Madeira, com as devidas adaptações, nos termos da respectiva autonomia político-administrativa, cabendo a sua execução administrativa aos serviços e organismos das respectivas administrações regionais com atribuições e competências na área dos resíduos, sem prejuízo das atribuições das entidades de âmbito nacional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 Visto e aprovado em Conselho de Ministros de 25 de Junho de 2009. - José Sócrates Carvalho Pinto de Sousa - Fernando Teixeira dos Santos - Alberto Bernardes Costa - Francisco Carlos da Graça Nunes Correia - Manuel António Gomes de Almeida de Pinho.
 
@@ -454,3 +523,5 @@ O Presidente da República, Aníbal Cavaco Silva.
 Referendado em 20 de Agosto de 2009.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01

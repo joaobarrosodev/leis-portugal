@@ -502,7 +502,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/48/1995/p/cons/20260728/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675
-  retrieved_at: '2026-10-22T13:51:58Z'
+  retrieved_at: '2026-12-18T10:06:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-08-27T00:00:00Z'
@@ -513,7 +513,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:51:58Z'
+  generated_at: '2026-12-18T10:06:46Z'
   notes: 43 versão(ões); histórico completo em decreto-lei-48-95.versoes.json.
 reuse:
   status: permitted
@@ -927,7 +927,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:51:58Z'
+  checked_at: '2026-12-18T10:06:46Z'
   warnings: []
   errors: []
 ---
@@ -1035,6 +1035,8 @@ Finalmente, de entre a legislação revogada destaca-se o n.º 1 do artigo 28.º
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 35/94, de 15 de Setembro, rectificada pela Declaração de rectificação n.º 17/94, de 13 de Dezembro, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Acórdão do Supremo Tribunal de Justiça n.º 7/2016 - Diário da República n.º 56/2016, Série I de 2016-03-21](https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-justica/7-2016-73908229) Em caso de condenação em pena de multa de substituição, nos termos do art. 43.º, n.º 1, do CP, pode o condenado, após o trânsito em julgado daquela decisão, requerer, ao abrigo do disposto no art. 48.º, do CP, o seu cumprimento em dias de trabalho, observados os requisitos dos arts. 489.º e 490.º do CPP.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73-A/95 - Diário da República n.º 136/1995, 1º Suplemento, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-a-1995-230904), em vigor a partir de 1995-10-01
 
 ###### Artigo 1.º
 
@@ -3304,7 +3306,7 @@ Quem matar outra pessoa dominado por compreensível emoção violenta, compaixã
 
 3 - A conduta não é punível quando realizada no cumprimento das condições estabelecidas na Lei n.º 22/2023.
 
-> Nota: [Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831) A alteração ao presente artigo entra em vigor 30 dias após a publicação da respetiva regulamentação.
+> Nota: [Artigo 28.º, Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831) A alteração ao presente artigo entra em vigor 30 dias após a publicação da respetiva regulamentação.
 
 > Alterado pelo/a Artigo 28.º do/a [Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831)
 
@@ -3316,7 +3318,7 @@ Quem matar outra pessoa dominado por compreensível emoção violenta, compaixã
 
 3 - A conduta não é punível quando realizada no cumprimento das condições estabelecidas na Lei n.º 22/2023.
 
-> Nota: [Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831) A alteração ao presente artigo entra em vigor 30 dias após a publicação da respetiva regulamentação.
+> Nota: [Artigo 28.º, Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831) A alteração ao presente artigo entra em vigor 30 dias após a publicação da respetiva regulamentação.
 
 > Alterado pelo/a Artigo 28.º do/a [Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831)
 
@@ -3356,7 +3358,7 @@ b) A morte, o agente é punido com pena de prisão de 3 a 10 anos.
 
 2 - Não é punido o médico ou enfermeiro que, não incitando nem fazendo propaganda, apenas preste informação, a pedido expresso de outra pessoa, sobre o suicídio medicamente assistido, de acordo com o n.º 3 do artigo 135.º
 
-> Nota: [Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831) A alteração ao presente artigo entra em vigor 30 dias após a publicação da respetiva regulamentação.
+> Nota: [Artigo 28.º, Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831) A alteração ao presente artigo entra em vigor 30 dias após a publicação da respetiva regulamentação.
 
 > Alterado pelo/a Artigo 28.º do/a [Lei n.º 22/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/22-2023-213498831)
 

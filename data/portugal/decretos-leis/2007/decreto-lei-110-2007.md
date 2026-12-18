@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/110/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-158215454
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-158215454
-  retrieved_at: '2026-10-22T12:39:52Z'
+  retrieved_at: '2026-12-18T10:17:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 386d0a0f76660c1b71a725b275fd0c4e16828915867fd3536febb300d787eb0a
+  source_sha256: 2a94ee39473aae88d6831947f82d772eb910d8328558c38e286624ff66a8e2b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:52Z'
+  generated_at: '2026-12-18T10:17:08Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-110-2007.versoes.json.
 reuse:
   status: permitted
@@ -188,6 +188,14 @@ relationships:
   target: celex:32006D0437
   label: null
   source: http://data.europa.eu/eli/dec/2006/437/oj
+- type: transposes
+  target: celex:31992L0040
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0094
+  label: null
+  source: null
 article_structure:
   article_count: 73
   section_count: 38
@@ -197,16 +205,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:52Z'
+  checked_at: '2026-12-18T10:17:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 110/2007
-
-Decreto-Lei n.º 110/2007
-
-de 16 de Abril
 
 A gripe aviária é uma doença grave e altamente contagiosa das aves de capoeira e de outras aves em cativeiro, provocada por diferentes tipos de vírus da gripe.
 
@@ -216,7 +220,7 @@ Os vírus da gripe apresentam um grande número de estirpes virais diferentes, p
 
 A infecção por determinadas estirpes de vírus da gripe de origem aviária pode desencadear focos de proporções epizoóticas em aves domésticas, provocando mortalidade e perturbações no sector das aves de capoeira a uma escala susceptível de constituir uma ameaça, designadamente, para a rentabilidade global da criação de aves de capoeira.
 
-Com o objectivo de assegurar a protecção da sanidade animal e de contribuir para o desenvolvimento do sector das aves de capoeira, a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0040" title="Link para Directiva da Comunidade Europeia">92/40/CEE</a>, do Conselho, de 19 de Maio de 1992, introduziu medidas de luta contra a gripe aviária.
+Com o objectivo de assegurar a protecção da sanidade animal e de contribuir para o desenvolvimento do sector das aves de capoeira, a Directiva n.º 92/40/CEE, do Conselho, de 19 de Maio de 1992, introduziu medidas de luta contra a gripe aviária.
 
 A identificada directiva foi transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 175/93, de 12 de Maio, e pela Portaria n.º 499/93, de 12 de Maio.
 
@@ -226,9 +230,9 @@ As novas medidas têm igualmente em conta os pareceres mais recentes emitidos pe
 
 Em certas circunstâncias, determinados vírus da gripe de origem aviária podem também afectar o ser humano e representar então um grave risco para a saúde pública, podendo as disposições do presente decreto-lei, que se destinam a lutar contra a doença nos animais de criação, contribuir de forma indirecta para prevenir problemas de saúde pública.
 
-A nível comunitário, os riscos para a saúde humana colocados pelos vírus da gripe são essencialmente abordados por outras acções, que dizem respeito, designadamente, ao Centro Europeu de Prevenção e Controlo das Doenças (CEPCD), criado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0851" title="Link para Regulamento da Comunidade Europeia">851/2004</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, às recomendações emitidas pela Comissão em matéria de preparação e planificação da resposta da Comunidade em caso de pandemia de gripe, ao Sistema de Alerta Rápido e Resposta e à criação do Programa Europeu de Vigilância da Gripe.
+A nível comunitário, os riscos para a saúde humana colocados pelos vírus da gripe são essencialmente abordados por outras acções, que dizem respeito, designadamente, ao Centro Europeu de Prevenção e Controlo das Doenças (CEPCD), criado pelo Regulamento (CE) n.º 851/2004, do Parlamento Europeu e do Conselho, de 21 de Abril, às recomendações emitidas pela Comissão em matéria de preparação e planificação da resposta da Comunidade em caso de pandemia de gripe, ao Sistema de Alerta Rápido e Resposta e à criação do Programa Europeu de Vigilância da Gripe.
 
-Todas as medidas acima referidas foram consagradas na Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0094" title="Link para Directiva da Comunidade Europeia">2005/94/CE</a>, do Conselho, de 20 de Dezembro, que revoga a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0040" title="Link para Directiva da Comunidade Europeia">92/40/CE</a>, de 19 de Maio de 1990, que importa transpor para a ordem jurídica nacional.
+Todas as medidas acima referidas foram consagradas na Directiva n.º 2005/94/CE, do Conselho, de 20 de Dezembro, que revoga a Directiva n.º 92/40/CE, de 19 de Maio de 1990, que importa transpor para a ordem jurídica nacional.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -240,7 +244,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0094" title="Link para Directiva da Comunidade Europeia">2005/94/CE</a>, do Conselho, de 20 de Dezembro, relativa a medidas comunitárias de luta contra a gripe aviária e que revoga a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0040" title="Link para Directiva da Comunidade Europeia">92/40/CE</a>.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2005/94/CE, do Conselho, de 20 de Dezembro, relativa a medidas comunitárias de luta contra a gripe aviária e que revoga a Directiva n.º 92/40/CE.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -272,7 +276,7 @@ g) «Bando» todas as aves de capoeira ou outras aves em cativeiro pertencentes 
 
 h) «Cadáveres» aves de capoeira ou outras aves em cativeiro que tenham morrido ou sido submetidas a occisão e sejam impróprias para consumo humano, ou partes das mesmas;
 
-i) «Eliminação» o acto de recolher, transportar, armazenar, manusear, transformar e utilizar ou eliminar subprodutos animais em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, ou as normas comunitariamente aprovadas para o efeito;
+i) «Eliminação» o acto de recolher, transportar, armazenar, manusear, transformar e utilizar ou eliminar subprodutos animais em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, ou as normas comunitariamente aprovadas para o efeito;
 
 j) «Estratégia de diferenciação dos animais infectados dos vacinados (estratégia DIVA)» uma estratégia de vacinação que permite a diferenciação entre animais vacinados ou infectados e animais vacinados não infectados, mediante a aplicação de um teste de diagnóstico concebido para detectar anticorpos contra o vírus selvagem e a utilização de aves sentinela não vacinadas;
 
@@ -396,7 +400,7 @@ h) São usados meios adequados de desinfecção nas entradas e saídas dos edif�
 
 3 - Não obstante a proibição estabelecida na alínea f) do n.º 2 do artigo anterior, a autoridade competente pode autorizar que os ovos sejam enviados:
 
-a) Directamente para um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, de 29 de Abril, devendo essa autorização, respeitar as condições definidas no anexo III do presente decreto-lei, que dele faz parte integrante;
+a) Directamente para um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004, de 29 de Abril, devendo essa autorização, respeitar as condições definidas no anexo III do presente decreto-lei, que dele faz parte integrante;
 
 b) Para eliminação.
 
@@ -470,7 +474,7 @@ i) No território nacional, de acordo com as instruções da autoridade competen
 
 ii) Noutro Estado membro, desde que este dê o seu acordo.
 
-3 - A autoridade competente pode conceder derrogações às medidas previstas no n.º 7 do artigo 11.º, para que os ovos sejam enviados directamente para um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, de 29 de Abril, devendo essas autorizações respeitar as condições definidas no anexo III do presente decreto-lei.
+3 - A autoridade competente pode conceder derrogações às medidas previstas no n.º 7 do artigo 11.º, para que os ovos sejam enviados directamente para um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004, de 29 de Abril, devendo essas autorizações respeitar as condições definidas no anexo III do presente decreto-lei.
 
 ###### Artigo 14.º — Medidas a aplicar em caso de foco de GAAP em unidades de produção separadas
 
@@ -588,7 +592,7 @@ Proibição de remover ou espalhar material de cama utilizado, estrume ou chorum
 
 1 - É proibido remover ou espalhar material de cama utilizado, estrume ou chorume provenientes das explorações situadas nas zonas de protecção a menos que a autoridade competente o autorize.
 
-2 - Pode, no entanto, ser autorizada a saída de estrume ou chorume de explorações abrangidas por medidas de biossegurança com destino a uma instalação designada, para efeitos de tratamento ou armazenamento intermédio com vista a posterior tratamento destinado a destruir qualquer vírus da gripe aviária eventualmente presente, em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento e do Conselho, de 3 de Outubro, ou com as normas específicas que sejam adoptadas pela Comissão Europeia.
+2 - Pode, no entanto, ser autorizada a saída de estrume ou chorume de explorações abrangidas por medidas de biossegurança com destino a uma instalação designada, para efeitos de tratamento ou armazenamento intermédio com vista a posterior tratamento destinado a destruir qualquer vírus da gripe aviária eventualmente presente, em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento e do Conselho, de 3 de Outubro, ou com as normas específicas que sejam adoptadas pela Comissão Europeia.
 
 ###### Artigo 21.º
 
@@ -692,7 +696,7 @@ d) Sejam aplicadas na incubadora designada medidas de biossegurança, em conform
 
 a) Para um centro de acondicionamento por si designado, desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança oficialmente determinadas;
 
-b) Para um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, de 29 de Abril;
+b) Para um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004, de 29 de Abril;
 
 c) Para eliminação.
 
@@ -732,7 +736,7 @@ iv) Ovos de incubação com destino a uma incubadora designada situada dentro ou
 
 v) Ovos de mesa com destino a um centro de acondicionamento designado, desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente;
 
-vi) Ovos com destino a um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, de 29 de Abril, situado dentro ou fora da zona de vigilância, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, de 29 de Abril;
+vi) Ovos com destino a um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, de 29 de Abril, situado dentro ou fora da zona de vigilância, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004, de 29 de Abril;
 
 vii) Ovos para eliminação;
 
@@ -748,7 +752,7 @@ ii) Não têm qualquer acesso às gaiolas ou áreas em que são mantidas as aves
 
 g) Qualquer aumento de morbilidade ou mortalidade, ou qualquer diminuição significativa dos dados de produção nas explorações, é imediatamente comunicado à autoridade competente, que deve proceder a investigações adequadas, de acordo com o manual de diagnóstico;
 
-h) É proibido remover ou espalhar material de cama utilizado, estrume ou chorume, a menos que a autoridade competente o autorize, podendo ser autorizada a saída de estrume de uma exploração situada na zona de vigilância abrangida por medidas de biossegurança com destino a uma instalação designada para efeitos de tratamento ou armazenamento intermédio para posterior tratamento destrua qualquer vírus da gripe aviária eventualmente presente, em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento e do Conselho, de 3 de Outubro, ou com as normas específicas que possam ser adoptadas nos termos comunitariamente previstos;
+h) É proibido remover ou espalhar material de cama utilizado, estrume ou chorume, a menos que a autoridade competente o autorize, podendo ser autorizada a saída de estrume de uma exploração situada na zona de vigilância abrangida por medidas de biossegurança com destino a uma instalação designada para efeitos de tratamento ou armazenamento intermédio para posterior tratamento destrua qualquer vírus da gripe aviária eventualmente presente, em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento e do Conselho, de 3 de Outubro, ou com as normas específicas que possam ser adoptadas nos termos comunitariamente previstos;
 
 i) São proibidos feiras, mercados, espectáculos ou outras situações que originem concentrações de aves de capoeira ou de outras aves em cativeiro;
 
@@ -898,7 +902,7 @@ c) Os ovos já presentes na exploração ou que nela tenham sido produzidos post
 
 i) Para um centro de acondicionamento designado pela autoridade competente desde que sejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente;
 
-ii) Para um estabelecimento de fabrico de ovoprodutos conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, de 29 de Abril;
+ii) Para um estabelecimento de fabrico de ovoprodutos conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, de 29 de Abril, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004, de 29 de Abril;
 
 iii) Para eliminação;
 
@@ -990,7 +994,7 @@ iv) Ovos de incubação com destino a uma incubadora designada, devendo os ovos 
 
 v) Ovos de mesa com destino a um centro de acondicionamento, desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente;
 
-vi) Ovos com destino a um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, situado dentro ou fora da zona submetida a restrições, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>;
+vi) Ovos com destino a um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, situado dentro ou fora da zona submetida a restrições, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004;
 
 vii) Ovos para eliminação;
 
@@ -1006,7 +1010,7 @@ i) Não têm qualquer contacto com as aves de capoeira ou outras aves em cativei
 
 ii) Não têm qualquer acesso às gaiolas ou áreas em que são mantidas as aves de capoeira ou outras aves em cativeiro existentes na exploração;
 
-i) É proibido remover ou espalhar material de cama utilizado, estrume ou chorume, a menos que a autoridade competente o autorize, podendo ser autorizada a saída de estrume ou chorume de uma exploração situada na zona submetida a restrições abrangida por medidas de biossegurança com destino a uma instalação designada, para efeitos de tratamento ou armazenamento intermédio com vista a posterior tratamento para destruir qualquer vírus da gripe aviária eventualmente presente, em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento e do Conselho, de 3 de Outubro, ou com as normas específicas que possam ser adoptadas pela Comissão Europeia;
+i) É proibido remover ou espalhar material de cama utilizado, estrume ou chorume, a menos que a autoridade competente o autorize, podendo ser autorizada a saída de estrume ou chorume de uma exploração situada na zona submetida a restrições abrangida por medidas de biossegurança com destino a uma instalação designada, para efeitos de tratamento ou armazenamento intermédio com vista a posterior tratamento para destruir qualquer vírus da gripe aviária eventualmente presente, em conformidade com o Regulamento (CE) n.º 1774/2002, do Parlamento e do Conselho, de 3 de Outubro, ou com as normas específicas que possam ser adoptadas pela Comissão Europeia;
 
 j) São proibidos feiras, mercados, espectáculos ou outras situações que originem concentrações de aves de capoeira ou de outras aves em cativeiro, a menos que a autoridade competente o autorize;
 
@@ -1100,13 +1104,13 @@ g) Qualquer alteração significativa dos dados de produção, referidos na alí
 
 ###### Artigo 50.º — Procedimentos de diagnóstico e manual de diagnóstico
 
-1 - Os procedimentos de diagnóstico, a amostragem e os testes laboratoriais destinados a detectar a presença de gripe aviária em aves de capoeira ou outras aves em cativeiro, ou do vírus da gripe aviária em mamíferos, são efectuados de acordo com o manual de diagnóstico aprovado pela Decisão n.º <a href="eurlex.asp?ano=2006&id=306D0437" title="Link para Decisão da Comunidade Europeia">2006/437/CE</a>, da Comissão, de 4 de Agosto, a fim de garantir a uniformidade dos procedimentos utilizados para o diagnóstico da gripe aviária.
+1 - Os procedimentos de diagnóstico, a amostragem e os testes laboratoriais destinados a detectar a presença de gripe aviária em aves de capoeira ou outras aves em cativeiro, ou do vírus da gripe aviária em mamíferos, são efectuados de acordo com o manual de diagnóstico aprovado pela Decisão n.º 2006/437/CE, da Comissão, de 4 de Agosto, a fim de garantir a uniformidade dos procedimentos utilizados para o diagnóstico da gripe aviária.
 
 2 - O vírus da gripe aviária, os seus genomas e antigénios e as vacinas utilizadas na investigação, diagnóstico ou fabrico de vacinas são manipulados ou utilizados apenas em locais, estabelecimentos ou laboratórios aprovados pela autoridade competente e em que estejam garantidos os requisitos de biossegurança adequados.
 
 ###### Artigo 51.º — Laboratórios de referência
 
-1 - O laboratório referido no n.º 1 do anexo VII do presente decreto-lei, que dele faz parte integrante, é o laboratório comunitário de referência para a gripe aviária, que sem prejuízo da Decisão n.º <a href="eurlex.asp?ano=1990&id=390D0424" title="Link para Decisão da Comunidade Europeia">90/424/CEE</a> deve executar as funções e obrigações enumeradas no n.º 2 do mesmo anexo.
+1 - O laboratório referido no n.º 1 do anexo VII do presente decreto-lei, que dele faz parte integrante, é o laboratório comunitário de referência para a gripe aviária, que sem prejuízo da Decisão n.º 90/424/CEE deve executar as funções e obrigações enumeradas no n.º 2 do mesmo anexo.
 
 2 - O laboratório nacional responsável pela coordenação das normas e métodos de diagnóstico previstos no presente decreto-lei é aquele que consta no sítio da Internet da DGV, acessível através do Portal do Cidadão e do Portal da Empresa, cujas funções e obrigações constam do anexo viii ao presente decreto-lei.
 
@@ -1126,7 +1130,7 @@ g) Qualquer alteração significativa dos dados de produção, referidos na alí
 
 2 - O manuseamento, o fabrico, o armazenamento, o fornecimento, a distribuição e a venda de vacinas contra a gripe aviária no território nacional são efectuados sob supervisão oficial.
 
-3 - Apenas é permitida a utilização de vacinas autorizadas em conformidade com o código comunitário relativo aos medicamentos veterinários ou com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de Março, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos.
+3 - Apenas é permitida a utilização de vacinas autorizadas em conformidade com o código comunitário relativo aos medicamentos veterinários ou com o Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de Março, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos.
 
 #### Secção II — Vacinação de emergência
 
@@ -1212,7 +1216,7 @@ A aprovação do plano de vacinação preventiva, previsto no n.º 2 do artigo a
 
 ###### Artigo 58.º — Banco comunitário de vacinas
 
-A Comissão Europeia pode criar um banco comunitário de vacinas para o armazenamento das reservas comunitárias de vacinas contra a gripe aviária autorizadas em conformidade com o código comunitário relativo aos medicamentos veterinários se o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, que será de acesso livre, mediante pedido, por parte dos Estados membros.
+A Comissão Europeia pode criar um banco comunitário de vacinas para o armazenamento das reservas comunitárias de vacinas contra a gripe aviária autorizadas em conformidade com o código comunitário relativo aos medicamentos veterinários se o Regulamento (CE) n.º 726/2004, que será de acesso livre, mediante pedido, por parte dos Estados membros.
 
 ###### Artigo 59.º — Bancos nacionais de vacinas
 
@@ -1224,7 +1228,7 @@ A Comissão Europeia pode criar um banco comunitário de vacinas para o armazena
 
 ###### Artigo 60.º — Controlos comunitários
 
-Os peritos da Comissão Europeia podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decreto-lei, em conformidade com a Decisão n.º <a href="eurlex.asp?ano=1998&id=398D0139" title="Link para Decisão da Comunidade Europeia">98/139/CE</a>, da Comissão, de 4 de Fevereiro, que fixa determinadas regras específicas relativas aos controlos no local, no domínio veterinário, de acordo com o artigo 45.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais.
+Os peritos da Comissão Europeia podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decreto-lei, em conformidade com a Decisão n.º 98/139/CE, da Comissão, de 4 de Fevereiro, que fixa determinadas regras específicas relativas aos controlos no local, no domínio veterinário, de acordo com o artigo 45.º do Regulamento (CE) n.º 882/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais.
 
 ###### Artigo 61.º — Planos de emergência
 
@@ -1264,7 +1268,7 @@ h) Determinação do destino, forma de aproveitamento ou:
 
 i) Abate dos animais atacados ou suspeitos;
 
-ii) Destruição dos cadáveres nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento e do Conselho, de 3 de Outubro;
+ii) Destruição dos cadáveres nos termos do Regulamento (CE) n.º 1774/2002, do Parlamento e do Conselho, de 3 de Outubro;
 
 iii) Destruição, nos termos do mesmo Regulamento, dos produtos, directa ou indirectamente derivados de animais atacados ou suspeitos e que constituam perigo sanitário;
 
@@ -1492,7 +1496,7 @@ iii) No caso de as aves de capoeira ou as outras aves em cativeiro existentes na
 
 Autorização para retirar ovos de uma exploração em conformidade com o n.º 3 do artigo 8.º e o n.º 3 do artigo 13.º
 
-A autoridade competente pode autorizar o transporte de ovos de uma exploração sujeita às disposições previstas no n.º 3 do artigo 9.º e no n.º 3 do artigo 13.º do presente decreto-lei para um estabelecimento aprovado para o fabrico de produtos em conformidade com o disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, desde que sejam cumpridas as seguintes condições:
+A autoridade competente pode autorizar o transporte de ovos de uma exploração sujeita às disposições previstas no n.º 3 do artigo 9.º e no n.º 3 do artigo 13.º do presente decreto-lei para um estabelecimento aprovado para o fabrico de produtos em conformidade com o disposto no Regulamento (CE) n.º 853/2004, desde que sejam cumpridas as seguintes condições:
 
 1 - Os ovos devem ser enviados directamente da exploração suspeita para o estabelecimento designado, devendo cada remessa ser selada antes da expedição pelo veterinário oficial responsável pela exploração suspeita, ou sob a sua supervisão, e permanecer selada durante todo o tempo de transporte até ao estabelecimento designado.
 
@@ -1614,7 +1618,7 @@ iv) Ser amontoados e expostos ao calor, aspergidos com desinfectante e deixados 
 
 b) O chorume deve ser armazenado durante, pelo menos, 60 dias após a última adição de material infeccioso, a menos que a autoridade competente autorize um período de armazenamento mais curto para o chorume que tiver sido tratado eficazmente, de acordo com as instruções do veterinário oficial, por forma a assegurar a destruição do vírus.
 
-A autoridade competente pode autorizar o transporte de estrume e material de cama susceptíveis de estarem contaminados quer para uma instalação de tratamento aprovada, na qual será efectuado um tratamento que garanta a destruição de qualquer vírus da gripe aviária, quer para uma instalação de armazenamento intermédio antes de destruição ou tratamento, em conformidade com o disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento e do Conselho, de 3 de Outubro, ou outras normas comunitárias específicas. Esse transporte deve efectuar-se em veículos ou contentores fechados e estanques, sob supervisão oficial e de forma a impedir a propagação do vírus da gripe aviária.
+A autoridade competente pode autorizar o transporte de estrume e material de cama susceptíveis de estarem contaminados quer para uma instalação de tratamento aprovada, na qual será efectuado um tratamento que garanta a destruição de qualquer vírus da gripe aviária, quer para uma instalação de armazenamento intermédio antes de destruição ou tratamento, em conformidade com o disposto no Regulamento (CE) n.º 1774/2002, do Parlamento e do Conselho, de 3 de Outubro, ou outras normas comunitárias específicas. Esse transporte deve efectuar-se em veículos ou contentores fechados e estanques, sob supervisão oficial e de forma a impedir a propagação do vírus da gripe aviária.
 
 4 - Contudo, em derrogação aos n.os 1 e 2, a autoridade competente pode estabelecer procedimentos específicos para a limpeza e a desinfecção, tomando em consideração o tipo de exploração e as condições climáticas e sempre que for aplicada esta derrogação, a autoridade competente deve notificar a Comissão do facto e deve comunicar-lhe pormenorizadamente os procedimentos específicos em causa.
 
@@ -1724,7 +1728,7 @@ b) Os ovos devem provir de bandos de aves poedeiras, vacinadas ou não vacinadas
 
 i) Um centro de acondicionamento designado pela autoridade competente, desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente; ou
 
-ii) Um estabelecimento de fabrico de produtos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>;
+ii) Um estabelecimento de fabrico de produtos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004;
 
 c) Os pintos do dia devem:
 
@@ -1758,7 +1762,7 @@ b) Os ovos devem ser transportados para:
 
 i) Um centro de acondicionamento designado pela autoridade competente, desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente; ou
 
-ii) Um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>;
+ii) Um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004;
 
 c) Os pintos do dia devem ser colocados numa capoeira ou pavilhão nos quais não existam quaisquer aves de capoeira;
 
@@ -1786,7 +1790,7 @@ b) Os ovos devem provir de bandos de aves poedeiras, vacinadas ou não vacinadas
 
 i) Um centro de acondicionamento designado pela autoridade competente, desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biosegurança exigidas pela autoridade competente; ou
 
-ii) Um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>;
+ii) Um estabelecimento de fabrico de ovoprodutos, conforme definido no capítulo II da secção X do anexo III do Regulamento (CE) n.º 853/2004, a fim de serem manuseados e tratados em conformidade com o capítulo XI do anexo II do Regulamento (CE) n.º 852/2004;
 
 c) Os pintos do dia devem:
 

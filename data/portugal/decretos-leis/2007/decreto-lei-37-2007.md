@@ -113,18 +113,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/37/2007/p/cons/20250310/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-117655922
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-117655922
-  retrieved_at: '2026-10-22T12:23:39Z'
+  retrieved_at: '2026-12-18T10:16:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 80a522d4802140c149a5b6a5b07e28b7309af59db199ab52e39802d09b1bbf56
+  source_sha256: 4aab58ee2d87f44ae1cbc59dccdf29d29c3f2345b7c7b99e92f6a5f1e3231f95
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:23:39Z'
+  generated_at: '2026-12-18T10:16:40Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-37-2007.versoes.json.
 reuse:
   status: permitted
@@ -197,6 +197,10 @@ relationships:
   target: celex:32004L0018
   label: null
   source: http://data.europa.eu/eli/dir/2004/18/oj
+- type: transposes
+  target: celex:32004L0018
+  label: null
+  source: null
 article_structure:
   article_count: 34
   section_count: 12
@@ -206,16 +210,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:23:39Z'
+  checked_at: '2026-12-18T10:16:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 37/2007
-
-Decreto-Lei n.º 37/2007
-
-de 19 de Fevereiro
 
 O Programa do XVII Governo Constitucional preconiza um processo reformador da Administração Pública feito de passos positivos, firmes e consequentes para alcançar uma administração eficaz, que sirva bem os cidadãos e as empresas, à altura do que se espera de um Estado moderno. As acções a desenvolver enquadram-se em três linhas de actuação: facilitar a vida aos cidadãos e às empresas, melhorar a qualidade do serviço pela valorização dos recursos humanos e das condições de trabalho e tornar a Administração «amiga» da economia, ajustando-a aos recursos financeiros sustentáveis do País e contribuindo para um ambiente favorável ao crescimento.
 
@@ -227,9 +227,9 @@ Este é o desiderato do presente diploma, com as linhas orientadoras e motivaç�
 
 Procede-se, por um lado, à definição do sistema nacional de compras públicas (SNCP), assente nos seguintes pilares: integração de entidades compradoras por imposição legal e de entidades compradoras de adesão voluntária de base contratual; segregação das funções de contratação e de compras e pagamentos assente na adopção de procedimentos centralizados, aos níveis global e sectorial, de acordos quadro ou outros contratos públicos e na subsequente compra e pagamento pelas entidades compradoras; modelo híbrido de gestão do SNCP, com base numa entidade gestora central articulada com unidades ministeriais de compras (UMC) e entidades compradoras, funcionando em rede.
 
-Por outro lado, procede-se à criação e aprovação dos estatutos da Agência Nacional de Compras Públicas, E. P. E. (ANCP), com as funções de entidade gestora do SNCP e a fisionomia de central de compras, na acepção da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, publicada no Jornal Oficial, n.º L 134, de 30 de Abril de 2004, e com natureza jurídica de entidade pública empresarial, nos moldes previstos no regime jurídico do sector empresarial do Estado.
+Por outro lado, procede-se à criação e aprovação dos estatutos da Agência Nacional de Compras Públicas, E. P. E. (ANCP), com as funções de entidade gestora do SNCP e a fisionomia de central de compras, na acepção da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, publicada no Jornal Oficial, n.º L 134, de 30 de Abril de 2004, e com natureza jurídica de entidade pública empresarial, nos moldes previstos no regime jurídico do sector empresarial do Estado.
 
-Não se pretende, todavia, proceder através do presente decreto-lei à transposição da referida Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, nem regular nenhum aspecto relativo à matéria da contratação pública, devendo a ANCP observar as regras legais em vigor em cada momento, nesse domínio.
+Não se pretende, todavia, proceder através do presente decreto-lei à transposição da referida Directiva n.º 2004/18/CE, nem regular nenhum aspecto relativo à matéria da contratação pública, devendo a ANCP observar as regras legais em vigor em cada momento, nesse domínio.
 
 A ANCP assume-se ainda como gestora do PVE, centralizando a aquisição de veículos e dos respectivos serviços complementares, bem como a gestão de todo o parque de veículos, com vista a tornar essa gestão mais ágil, mais simples e mais racional. Deste modo, estabelece-se a base organizacional que permitirá a futura consagração de um regime jurídico de gestão centralizada do PVE mais moderno, que se fundamente não só no princípio da centralização das aquisições e da gestão do PVE, mas também nos princípios da onerosidade da utilização dos veículos, da responsabilidade das entidades utilizadoras, do controlo da despesa orçamental e da preferência pela composição da frota de automóveis ecologicamente limpos.
 

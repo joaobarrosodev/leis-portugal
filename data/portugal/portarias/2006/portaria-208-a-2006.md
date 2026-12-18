@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/208-a/2006/p/cons/20060518/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-167607982
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-167607982
-  retrieved_at: '2026-10-22T12:43:45Z'
+  retrieved_at: '2026-12-18T10:32:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3be8f8f0ed3c25463e40ed425eb0b84f66061d76a0aaa696f7561cbba9bb1c24
+  source_sha256: 97dd9dc4233706ca81b446abc8e05f7b026af678d6db54078b8918d8b6563a9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:43:45Z'
+  generated_at: '2026-12-18T10:32:05Z'
   notes: 2 versão(ões); histórico completo em portaria-208-a-2006.versoes.json.
 reuse:
   status: permitted
@@ -121,16 +121,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:43:45Z'
+  checked_at: '2026-12-18T10:32:05Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 208-A/2006
-
-Portaria n.º 208-A/2006
-
-de 2 de Março
 
 Sendo a amêijoa branca (Spisula solida), a conquilha (Donax spp.), a navalha (Pharus legumen), o longueirão (Solen spp.) e pé-de-burrinho (Chamelea gallina) as principais espécies com interesse comercial para a frota de pesca com ganchorra na zona sul, a gestão da respectiva pescaria tem vindo a ser objecto de especial acompanhamento por parte da Administração, investigadores, associações de armadores e organizações de produtores (OP).
 
@@ -140,7 +136,7 @@ As medidas ora tomadas passam pela interdição da pesca durante dois meses, sen
 
 Assim:
 
-Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do disposto na alínea a) do n.º 1 do artigo 16.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1999&id=399R2792" title="Link para Regulamento da Comunidade Europeia">2792/99</a>, do Conselho, de 17 de Dezembro, na alínea d) do n.º 2 do artigo 4.º do Decreto-Lei n.º 278/87, de 7 de Julho, na redacção dada pelo Decreto-Lei n.º 383/98, de 27 de Novembro, na alínea n) do n.º 2 do artigo 2.º do Decreto-Lei n.º 224/2000, de 9 de Setembro, e no artigo 49.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, o seguinte:
+Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do disposto na alínea a) do n.º 1 do artigo 16.º do Regulamento (CE) n.º 2792/99, do Conselho, de 17 de Dezembro, na alínea d) do n.º 2 do artigo 4.º do Decreto-Lei n.º 278/87, de 7 de Julho, na redacção dada pelo Decreto-Lei n.º 383/98, de 27 de Novembro, na alínea n) do n.º 2 do artigo 2.º do Decreto-Lei n.º 224/2000, de 9 de Setembro, e no artigo 49.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, o seguinte:
 
 1.º De 1 de Março a 30 de Abril de 2006, é interdita a captura, manutenção a bordo, desembarque e comercialização de amêijoa branca, pé-de-burrinho, conquilha, navalha e longueirão na zona delimitada a norte pela linha de costa e pelo paralelo que passa pelo farol do cabo de São Vicente (37º01'17"N.), conforme aplicável, e a este pelo limite do mar territorial, ressalvado o disposto no número seguinte.
 
@@ -237,6 +233,8 @@ i) Não exercer qualquer actividade profissional remunerada durante o período d
 ii) Manter as condições que suportaram a decisão de concessão do apoio durante o período a que aquela respeita.
 
 22.º A presente portaria produz efeitos a partir de 1 de Março de 2006.
+
+> Alterado pelo/a [Portaria n.º 460/2006 - Diário da República n.º 96/2006, Série I-B de 2006-05-18](https://diariodarepublica.pt/dr/detalhe/portaria/460-2006-633531), em vigor a partir de 2006-05-23, produz efeitos a partir de 2006-03-01
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Medeiros Vieira, Secretário de Estado Adjunto, da Agricultura e das Pescas, em 24 de Fevereiro de 2006.
 

@@ -154,18 +154,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/325/1993/p/cons/19991222/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-169709944
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-169709944
-  retrieved_at: '2026-10-22T13:31:25Z'
+  retrieved_at: '2026-12-18T10:04:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-30T00:00:00Z'
 integrity:
-  source_sha256: 833c200f67392610acc896743486fc3803eb646b9c628ec3e186d7a920ee363f
+  source_sha256: b7ffbac28077a36e240d2d1b0be48cab6939e3450f86d2554fb9166040f69247
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:31:25Z'
+  generated_at: '2026-12-18T10:04:49Z'
   notes: 12 versão(ões); histórico completo em decreto-lei-325-93.versoes.json.
 reuse:
   status: permitted
@@ -281,18 +281,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:31:25Z'
+  checked_at: '2026-12-18T10:04:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 325/93
 
-Decreto-Lei n.º 325/93
-
-de 25 de Setembro
-
-O presente diploma estabelece o novo regime fiscal dos tabacos manufacturados, transpondo para a ordem jurídica interna as Directivas do Conselho n.os <a href="eurlex.asp?ano=1992&id=392L0078" title="Link para Directiva da Comunidade Europeia">92/78/CEE</a>, <a href="eurlex.asp?ano=1992&id=392L0079" title="Link para Directiva da Comunidade Europeia">92/79/CEE</a> e <a href="eurlex.asp?ano=1992&id=392L0080" title="Link para Directiva da Comunidade Europeia">92/80/CEE</a>, de 19 de Outubro, as quais procederam à harmonização fiscal comunitária da estrutura e das taxas do imposto de consumo sobre os tabacos manufacturados.
+O presente diploma estabelece o novo regime fiscal dos tabacos manufacturados, transpondo para a ordem jurídica interna as Directivas do Conselho n.os 92/78/CEE, 92/79/CEE e 92/80/CEE, de 19 de Outubro, as quais procederam à harmonização fiscal comunitária da estrutura e das taxas do imposto de consumo sobre os tabacos manufacturados.
 
 Por outro lado, transfere-se para a Direcção-Geral das Alfândegas (DGAIEC) a competência da administração integral do imposto de consumo sobre os tabacos manufacturados, actualmente cometida à Inspecção-Geral de Finanças (IGF), com as necessárias adaptações na organização destes serviços.
 
@@ -305,6 +301,14 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açore
 Assim:
 
 No uso da autorização legislativa concedida pelos n.os 1 e 2 do artigo 44.º da Lei n.º 30-C/92, de 28 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22
 
 ## Título I — Imposto de consumo sobre o tabaco
 
@@ -1118,7 +1122,7 @@ d) A garantia prestada isoladamente é válida até ao apuramento do regime de s
 
 ###### Artigo 32.º — Circulação de tabaco manufacturado entre entrepostos fiscais
 
-O tabaco manufacturado que circule em regime suspensivo em território nacional está sujeito ao regime do documento de acompanhamento previsto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2719" title="Link para Regulamento da Comunidade Europeia">2719/92</a>, da Comissão, de 11 de Setembro de 1992.
+O tabaco manufacturado que circule em regime suspensivo em território nacional está sujeito ao regime do documento de acompanhamento previsto no Regulamento (CEE) n.º 2719/92, da Comissão, de 11 de Setembro de 1992.
 
 > Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
 
@@ -1138,7 +1142,7 @@ O tabaco manufacturado objecto de exportação sairá dos entrepostos fiscais co
 
 ###### Artigo 34.º — Circulação de tabaco manufacturado entre o território do continente e o das Regiões Autónomas
 
-O tabaco manufacturado que circule em regime suspensivo entre o território do continente e o de qualquer uma das Regiões Autónomas dos Açores e da Madeira e entre o território destas está sujeito ao regime do documento de acompanhamento previsto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2719" title="Link para Regulamento da Comunidade Europeia">2719/92</a>, da Comissão, de 11 de Setembro de 1992.
+O tabaco manufacturado que circule em regime suspensivo entre o território do continente e o de qualquer uma das Regiões Autónomas dos Açores e da Madeira e entre o território destas está sujeito ao regime do documento de acompanhamento previsto no Regulamento (CEE) n.º 2719/92, da Comissão, de 11 de Setembro de 1992.
 
 > Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
 

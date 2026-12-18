@@ -98,7 +98,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/85/2005/p/cons/20130830/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34527875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34527875
-  retrieved_at: '2026-10-22T11:49:21Z'
+  retrieved_at: '2026-12-18T10:13:52Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -109,7 +109,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:21Z'
+  generated_at: '2026-12-18T10:13:52Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-85-2005.versoes.json.
 reuse:
   status: permitted
@@ -197,6 +197,10 @@ relationships:
   target: celex:32003R0808
   label: null
   source: http://data.europa.eu/eli/reg/2003/808/oj
+- type: transposes
+  target: celex:32000L0076
+  label: null
+  source: null
 article_structure:
   article_count: 50
   section_count: 21
@@ -206,7 +210,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:21Z'
+  checked_at: '2026-12-18T10:13:52Z'
   warnings: []
   errors: []
 ---
@@ -215,15 +219,15 @@ validation:
 
 Consagrando o enquadramento legal da gestão dos resíduos, o Decreto-Lei n.º 239/97, de 9 de Setembro, estabeleceu os princípios e as normas reguladoras da gestão dos resíduos, nas diversas vertentes da recolha, transporte, armazenagem, tratamento, valorização e eliminação, atentas as finalidades de redução da produção de resíduos e de promoção da sua reutilização e reciclagem, com vista à protecção da saúde humana e do ambiente, tal como preconizado na Lei n.º 11/87, de 7 de Abril, a Lei de Bases do Ambiente.
 
-Dos objectivos gerais visados no citado Decreto-Lei n.º 239/97, que, aliás, transpôs para a ordem jurídica interna as Directivas n.os <a href="eurlex.asp?ano=1975&id=375L0442" title="Link para Directiva da Comunidade Europeia">75/442/CEE</a>, do Conselho, de 15 de Julho, e <a href="eurlex.asp?ano=1991&id=391L0156" title="Link para Directiva da Comunidade Europeia">91/156/CEE</a>, do Conselho, de 18 de Março, relativas aos resíduos, decorre que subsidiariamente à redução da produção de resíduos e da sua perigosidade a gestão adequada dos resíduos visa assegurar a respectiva reutilização e valorização e, por último, a eliminação segura dos resíduos.
+Dos objectivos gerais visados no citado Decreto-Lei n.º 239/97, que, aliás, transpôs para a ordem jurídica interna as Directivas n.os 75/442/CEE, do Conselho, de 15 de Julho, e 91/156/CEE, do Conselho, de 18 de Março, relativas aos resíduos, decorre que subsidiariamente à redução da produção de resíduos e da sua perigosidade a gestão adequada dos resíduos visa assegurar a respectiva reutilização e valorização e, por último, a eliminação segura dos resíduos.
 
 Das várias e comummente denominadas «soluções de fim-de-linha» para um adequado tratamento dos resíduos, perfilam-se a incineração e a co-incineração, as quais devem ser efectuadas, sempre que possível, com o máximo de aproveitamento energético que a respectiva actividade sustente.
 
-Contudo, porque estas operações de gestão de resíduos comportam riscos para o ambiente e para a saúde humana, foram igualmente reguladas ao nível da União Europeia, de forma a prevenir ou, na medida do possível, reduzir ao mínimo os potenciais efeitos negativos para a atmosfera, para o solo e para as águas superficiais e subterrâneas. Os meios fundamentais escrutinados para o cumprimento de tal desiderato foram a imposição de rigorosas condições de funcionamento e de requisitos técnicos às instalações de incineração e a fixação de patamares ou valores limites para as emissões de substâncias poluentes de tais instalações, conforme decorre da Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0067" title="Link para Directiva da Comunidade Europeia">94/67/CE</a>, do Conselho, de 16 de Dezembro, relativa à incineração de resíduos perigosos, transposta para o direito interno pelo Decreto-Lei n.º 273/98, de 2 de Setembro.
+Contudo, porque estas operações de gestão de resíduos comportam riscos para o ambiente e para a saúde humana, foram igualmente reguladas ao nível da União Europeia, de forma a prevenir ou, na medida do possível, reduzir ao mínimo os potenciais efeitos negativos para a atmosfera, para o solo e para as águas superficiais e subterrâneas. Os meios fundamentais escrutinados para o cumprimento de tal desiderato foram a imposição de rigorosas condições de funcionamento e de requisitos técnicos às instalações de incineração e a fixação de patamares ou valores limites para as emissões de substâncias poluentes de tais instalações, conforme decorre da Directiva n.º 94/67/CE, do Conselho, de 16 de Dezembro, relativa à incineração de resíduos perigosos, transposta para o direito interno pelo Decreto-Lei n.º 273/98, de 2 de Setembro.
 
-Por outro lado, a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0076" title="Link para Directiva da Comunidade Europeia">2000/76/CE</a>, do Parlamento Europeu e do Conselho, de 4 de Dezembro, relativa à incineração de resíduos, veio estabelecer novos requisitos mínimos para as instalações de incineração e co-incineração de resíduos, muitos dos quais consistem na imposição de valores limites de emissão de certos poluentes a que a União Europeia se encontra já vinculada por força da assinatura de outros instrumentos de direito internacional, tais como o Protocolo Relativo aos Poluentes Orgânicos Persistentes e o Protocolo Relativo a Metais Pesados, aos quais o Estado Português se encontra igualmente adstrito.
+Por outro lado, a Directiva n.º 2000/76/CE, do Parlamento Europeu e do Conselho, de 4 de Dezembro, relativa à incineração de resíduos, veio estabelecer novos requisitos mínimos para as instalações de incineração e co-incineração de resíduos, muitos dos quais consistem na imposição de valores limites de emissão de certos poluentes a que a União Europeia se encontra já vinculada por força da assinatura de outros instrumentos de direito internacional, tais como o Protocolo Relativo aos Poluentes Orgânicos Persistentes e o Protocolo Relativo a Metais Pesados, aos quais o Estado Português se encontra igualmente adstrito.
 
-Preconizando um elevado nível de protecção do ambiente e da saúde humana, a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0076" title="Link para Directiva da Comunidade Europeia">2000/76/CE</a>, cuja transposição para o direito interno fica assegurada com o presente diploma, visa o estabelecimento e a manutenção rigorosa de condições de exploração, requisitos técnicos, valores limites de emissão e condições de monitorização para as instalações de incineração e de co-incineração de resíduos perigosos e não perigosos. Assim, o novo regime unifica o quadro legal aplicável à incineração ou co-incineração de resíduos perigosos e de resíduos não perigosos, integrando o conteúdo e a estrutura do já referido Decreto-Lei n.º 273/98, de 2 de Setembro, cuja revogação se determina num horizonte temporal próximo.
+Preconizando um elevado nível de protecção do ambiente e da saúde humana, a Directiva n.º 2000/76/CE, cuja transposição para o direito interno fica assegurada com o presente diploma, visa o estabelecimento e a manutenção rigorosa de condições de exploração, requisitos técnicos, valores limites de emissão e condições de monitorização para as instalações de incineração e de co-incineração de resíduos perigosos e não perigosos. Assim, o novo regime unifica o quadro legal aplicável à incineração ou co-incineração de resíduos perigosos e de resíduos não perigosos, integrando o conteúdo e a estrutura do já referido Decreto-Lei n.º 273/98, de 2 de Setembro, cuja revogação se determina num horizonte temporal próximo.
 
 Trata-se, em suma, de uma maior exigência do ponto de vista da salvaguarda dos valores ambientais e da saúde humana, visando a aplicação dos mesmos valores limites de emissão à incineração ou co-incineração de resíduos perigosos e de resíduos não perigosos, admitindo, todavia, diferentes técnicas e condições de incineração ou de co-incineração e diferentes medidas de avaliação para a recepção dos resíduos, atenta a respectiva perigosidade.
 
@@ -233,13 +237,15 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma estabelece o regime a que fica sujeita a incineração e a co-incineração de resíduos, com o objectivo de prevenir ou, tanto quanto possível, reduzir ao mínimo os seus efeitos negativos no ambiente, em especial a poluição resultante das emissões para a atmosfera, para o solo e para as águas superficiais e subterrâneas, bem como os riscos para a saúde humana, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0076" title="Link para Directiva da Comunidade Europeia">2000/76/CE</a>, do Parlamento Europeu e do Conselho, de 4 de Dezembro, relativa à incineração de resíduos.
+1 - O presente diploma estabelece o regime a que fica sujeita a incineração e a co-incineração de resíduos, com o objectivo de prevenir ou, tanto quanto possível, reduzir ao mínimo os seus efeitos negativos no ambiente, em especial a poluição resultante das emissões para a atmosfera, para o solo e para as águas superficiais e subterrâneas, bem como os riscos para a saúde humana, transpondo para a ordem jurídica interna a Directiva n.º 2000/76/CE, do Parlamento Europeu e do Conselho, de 4 de Dezembro, relativa à incineração de resíduos.
 
 2 - O presente regime é aplicável sem prejuízo da demais legislação em vigor no domínio da protecção do ambiente, nomeadamente a relativa à gestão de resíduos, à protecção da qualidade do ar, da qualidade da água e à protecção da saúde e segurança dos trabalhadores.
 
@@ -267,7 +273,7 @@ v) Resíduos de cortiça;
 
 vi) Resíduos radioactivos;
 
-vii) Carcaças de animais, entendendo-se como tal o corpo ou parte do corpo do animal não destinado ao consumo humano, conforme o estabelecido no n.º 1 do artigo 4.º [com excepção das alíneas c), d, e) e f)], no n.º 1 do artigo 5.º [com excepção das alíneas a), b), c), d), f) e g)] e no n.º 1 do artigo 6.º [com excepção das alíneas c), d), e), f), g), j) e l)] do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0808" title="Link para Regulamento da Comunidade Europeia">808/2003</a>, da Comissão, de 12 de Maio;
+vii) Carcaças de animais, entendendo-se como tal o corpo ou parte do corpo do animal não destinado ao consumo humano, conforme o estabelecido no n.º 1 do artigo 4.º [com excepção das alíneas c), d, e) e f)], no n.º 1 do artigo 5.º [com excepção das alíneas a), b), c), d), f) e g)] e no n.º 1 do artigo 6.º [com excepção das alíneas c), d), e), f), g), j) e l)] do Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, alterado pelo Regulamento (CE) n.º 808/2003, da Comissão, de 12 de Maio;
 
 viii) Resíduos resultantes da prospecção e exploração de recursos petrolíferos e de gás a partir de instalações offshore e incinerados a bordo.
 
@@ -359,9 +365,9 @@ O Instituto dos Resíduos é a autoridade competente para efeito do acompanhamen
 
 a) Tratando-se de instalações de incineração ou de co-incineração de resíduos hospitalares, a autoridade competente é a Direcção-Geral da Saúde;
 
-b) Tratando-se de instalações dedicadas exclusivamente à incineração de subprodutos de animais, a que se aplique o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, a autoridade competente é a Direcção-Geral de Veterinária;
+b) Tratando-se de instalações dedicadas exclusivamente à incineração de subprodutos de animais, a que se aplique o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, a autoridade competente é a Direcção-Geral de Veterinária;
 
-c) Tratando-se de instalações de incineração e de co-incineração de subprodutos de animais e de produtos transformados a que se aplique o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, integradas em instalações de outra natureza, a autoridade competente é a entidade coordenadora do licenciamento destas últimas instalações.
+c) Tratando-se de instalações de incineração e de co-incineração de subprodutos de animais e de produtos transformados a que se aplique o Regulamento (CE) n.º 1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, integradas em instalações de outra natureza, a autoridade competente é a entidade coordenadora do licenciamento destas últimas instalações.
 
 > Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
@@ -729,7 +735,7 @@ c) Sempre que as medições contínuas previstas no presente diploma indiquem qu
 
 2 - Os dados a que se refere o número anterior devem incluir:
 
-a) Todas as informações sobre o processo de produção contidas nos documentos exigidos pelo Decreto-Lei n.º 239/97, de 9 de Setembro, e disposições regulamentares, e, sendo caso disso, pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0259" title="Link para Regulamento da Comunidade Europeia">259/1993</a>, do Conselho, de 1 de Fevereiro, relativo à fiscalização e ao controlo das transferências de resíduos no interior, à entrada e à saída da Comunidade, bem como pela regulamentação relativa ao transporte de mercadorias perigosas;
+a) Todas as informações sobre o processo de produção contidas nos documentos exigidos pelo Decreto-Lei n.º 239/97, de 9 de Setembro, e disposições regulamentares, e, sendo caso disso, pelo Regulamento (CEE) n.º 259/1993, do Conselho, de 1 de Fevereiro, relativo à fiscalização e ao controlo das transferências de resíduos no interior, à entrada e à saída da Comunidade, bem como pela regulamentação relativa ao transporte de mercadorias perigosas;
 
 b) A composição física e, na medida do possível, química dos resíduos, bem como todas as demais informações necessárias para avaliar da sua adequação ao processo de incineração ou de co-incineração previsto;
 

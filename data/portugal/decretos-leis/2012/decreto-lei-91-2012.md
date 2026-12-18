@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/91/2012/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-155732605
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-155732605
-  retrieved_at: '2026-10-22T12:37:22Z'
+  retrieved_at: '2026-12-18T10:23:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6208f3b9b6ed01f4d122922eff3dcb7a17ccd0a6bc0bc407ebb633b97f664820
+  source_sha256: 1db08b46e9bf615023a8611034bb0badd4f819e06788e218be10af182724188d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:22Z'
+  generated_at: '2026-12-18T10:23:37Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-91-2012.versoes.json.
 reuse:
   status: permitted
@@ -137,6 +137,14 @@ relationships:
   target: celex:32010L0060
   label: null
   source: http://data.europa.eu/eli/dir/2010/60/oj
+- type: transposes
+  target: celex:31992L0043
+  label: null
+  source: null
+- type: transposes
+  target: celex:32010L0060
+  label: null
+  source: null
 article_structure:
   article_count: 22
   section_count: 4
@@ -146,26 +154,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:22Z'
+  checked_at: '2026-12-18T10:23:37Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 91/2012
 
-Decreto-Lei n.º 91/2012
-
 de 12 de abril
 
-Foi aprovada a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0060" title="Link para Directiva da Comunidade Europeia">2010/60/UE</a>, da Comissão, de 30 de agosto de 2010, que prevê determinadas derrogações à comercialização de misturas de sementes de plantas forrageiras destinadas a serem utilizadas na preservação do meio natural.
+Foi aprovada a Diretiva n.º 2010/60/UE, da Comissão, de 30 de agosto de 2010, que prevê determinadas derrogações à comercialização de misturas de sementes de plantas forrageiras destinadas a serem utilizadas na preservação do meio natural.
 
 As medidas constantes desta diretiva visam possibilitar a comercialização, na sua região de origem, de misturas de sementes de plantas forrageiras e outras, especialmente previstas, designadas de misturas de preservação, destinadas a serem utilizadas na preservação do meio natural no contexto da conservação de recursos genéticos, ainda que não cumpram a totalidade dos requisitos gerais respeitantes à comercialização destas sementes.
 
-Com este objetivo, a diretiva estabelece derrogações com carácter obrigatório ao regime geral constante da Diretiva n.º <a href="eurlex.asp?ano=1966&id=366L0401" title="Link para Directiva da Comunidade Europeia">66/401/CEE</a>, do Conselho, de 14 de junho de 1966, relativa à comercialização de sementes de espécies forrageiras, transposta para o direito interno pelo Decreto-Lei n.º 88/2010, de 20 de julho, que regula a produção, controlo, certificação e comercialização de sementes de espécies agrícolas e de espécies hortícolas, com exceção das utilizadas para fins ornamentais.
+Com este objetivo, a diretiva estabelece derrogações com carácter obrigatório ao regime geral constante da Diretiva n.º 66/401/CEE, do Conselho, de 14 de junho de 1966, relativa à comercialização de sementes de espécies forrageiras, transposta para o direito interno pelo Decreto-Lei n.º 88/2010, de 20 de julho, que regula a produção, controlo, certificação e comercialização de sementes de espécies agrícolas e de espécies hortícolas, com exceção das utilizadas para fins ornamentais.
 
 Tais derrogações implicam, necessariamente, o estabelecimento de requisitos e condições para a sua aplicação por referência ao regime jurídico sobre o qual incidem.
 
-Desta forma, importa proceder à transposição da Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0060" title="Link para Directiva da Comunidade Europeia">2010/60/UE</a>, da Comissão, de 30 de agosto de 2010, estabelecendo no direito nacional o correspetivo regime de aplicação das citadas derrogações.
+Desta forma, importa proceder à transposição da Diretiva n.º 2010/60/UE, da Comissão, de 30 de agosto de 2010, estabelecendo no direito nacional o correspetivo regime de aplicação das citadas derrogações.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -177,7 +183,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei estabelece o regime de derrogações aplicáveis à comercialização de misturas de preservação destinadas a serem utilizadas na preservação do meio natural no contexto da conservação dos recursos genéticos, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0060" title="Link para Directiva da Comunidade Europeia">2010/60/UE</a>, da Comissão, de 30 de agosto de 2010, que prevê determinadas derrogações à comercialização de misturas de sementes de plantas forrageiras destinadas a serem utilizadas na preservação do meio natural.
+O presente decreto-lei estabelece o regime de derrogações aplicáveis à comercialização de misturas de preservação destinadas a serem utilizadas na preservação do meio natural no contexto da conservação dos recursos genéticos, transpondo para a ordem jurídica interna a Diretiva n.º 2010/60/UE, da Comissão, de 30 de agosto de 2010, que prevê determinadas derrogações à comercialização de misturas de sementes de plantas forrageiras destinadas a serem utilizadas na preservação do meio natural.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -191,7 +197,7 @@ Para efeitos do presente decreto-lei, entende-se por:
 
 a) «Área-fonte»:
 
-i) Uma área designada como zona especial de conservação, como tal definida e regulada pelo Decreto-Lei n.º 140/99, de 24 de abril, alterado e republicado pelo Decreto-Lei n.º 49/2005, de 24 de fevereiro, que transpõe a Diretiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de maio, relativa à preservação dos habitats naturais e da fauna e flora selvagens;
+i) Uma área designada como zona especial de conservação, como tal definida e regulada pelo Decreto-Lei n.º 140/99, de 24 de abril, alterado e republicado pelo Decreto-Lei n.º 49/2005, de 24 de fevereiro, que transpõe a Diretiva n.º 92/43/CEE, do Conselho, de 21 de maio, relativa à preservação dos habitats naturais e da fauna e flora selvagens;
 
 ii) Uma área que contribui para a conservação de recursos fitogenéticos e que integra o Sistema Nacional de Áreas Classificadas, ao abrigo do Decreto-Lei n.º 142/2008, de 24 de julho, que estabelece o regime jurídico da conservação da natureza e da biodiversidade;
 

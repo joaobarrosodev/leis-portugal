@@ -199,7 +199,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/29/2006/p/cons/20220114/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34575875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34575875
-  retrieved_at: '2026-10-22T11:53:56Z'
+  retrieved_at: '2026-12-18T10:15:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -210,7 +210,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:56Z'
+  generated_at: '2026-12-18T10:15:44Z'
   notes: 10 versão(ões); histórico completo em decreto-lei-29-2006.versoes.json.
 reuse:
   status: permitted
@@ -353,7 +353,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:56Z'
+  checked_at: '2026-12-18T10:15:44Z'
   warnings: []
   errors: []
 ---
@@ -362,15 +362,15 @@ validation:
 
 O quadro organizativo do sistema eléctrico nacional foi aprovado em 1995 e estabeleceu a coexistência de um sistema eléctrico de serviço público e de um sistema eléctrico independente, sendo este último organizado segundo uma lógica de mercado.
 
-Aquele quadro sofreu alterações em 1997, de forma a consagrar, na íntegra, os princípios da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0092" title="Link para Directiva da Comunidade Europeia">96/92/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Dezembro.
+Aquele quadro sofreu alterações em 1997, de forma a consagrar, na íntegra, os princípios da Directiva n.º 96/92/CE, do Parlamento Europeu e do Conselho, de 19 de Dezembro.
 
-A Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, revogou a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0092" title="Link para Directiva da Comunidade Europeia">96/92/CE</a> e estabeleceu novas regras para o mercado interno da electricidade, implicando a alteração da legislação aprovada em 1995 e 1997.
+A Directiva n.º 2003/54/CE, do Parlamento Europeu e do Conselho, de 26 de Junho, revogou a Directiva n.º 96/92/CE e estabeleceu novas regras para o mercado interno da electricidade, implicando a alteração da legislação aprovada em 1995 e 1997.
 
 As alterações legislativas ocorridas em 2003 e em 2004 assumiram um carácter meramente transitório, faltando-lhes a sua integração num quadro legislativo devidamente sistematizado e coerente.
 
 A Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, que aprovou a estratégia nacional para a energia, estabelece como uma das linhas de orientação a liberalização e a promoção da concorrência nos mercados energéticos, através da alteração dos respectivos enquadramentos estruturais.
 
-O presente decreto-lei, concretizando no plano normativo a orientação estratégica da Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, define para o sector eléctrico um quadro legislativo coerente e articulado com a legislação comunitária e os principais objectivos estratégicos aprovados na referida resolução. Neste sentido, são estabelecidos os princípios de organização e funcionamento do sistema eléctrico nacional, bem como as regras gerais aplicáveis ao exercício das actividades de produção, transporte, distribuição e comercialização, transpondo-se, desta forma, os princípios da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, tendo por finalidade o incremento de um mercado livre e concorrencial.
+O presente decreto-lei, concretizando no plano normativo a orientação estratégica da Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, define para o sector eléctrico um quadro legislativo coerente e articulado com a legislação comunitária e os principais objectivos estratégicos aprovados na referida resolução. Neste sentido, são estabelecidos os princípios de organização e funcionamento do sistema eléctrico nacional, bem como as regras gerais aplicáveis ao exercício das actividades de produção, transporte, distribuição e comercialização, transpondo-se, desta forma, os princípios da Directiva n.º 2003/54/CE, do Parlamento Europeu e do Conselho, de 26 de Junho, tendo por finalidade o incremento de um mercado livre e concorrencial.
 
 Em contraposição com o anterior regime, o novo quadro estabelece um sistema eléctrico nacional integrado, em que as actividades de produção e comercialização são exercidas em regime de livre concorrência, mediante a atribuição de licença, e as actividades de transporte e distribuição são exercidas mediante a atribuição de concessões de serviço público. Estas actividades são exercidas tendo em conta a racionalidade dos meios a utilizar e a protecção do ambiente, nomeadamente através da eficiência energética e da promoção das energias renováveis e sem prejuízo das obrigações de serviço público.
 
@@ -397,6 +397,20 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associa
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
+> Alterado pelo/a [Declaração de Retificação n.º 74/2012 - Diário da República n.º 237/2012, Série I de 2012-12-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/74-2012-190642), em vigor a partir de 2012-10-09
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
+
+> Alterado pelo/a [Decreto-Lei n.º 112/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2012-177864), em vigor a partir de 2012-05-24
+
+> Alterado pelo/a [Decreto-Lei n.º 75/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927), em vigor a partir de 2012-03-27
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 104/2010 - Diário da República n.º 190/2010, Série I de 2010-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644), em vigor a partir de 2010-09-30
 
 ### Capítulo I — Disposições gerais
 
@@ -458,7 +472,7 @@ o) «Distribuição» a veiculação de electricidade em redes de distribuição
 
 p) «Distribuidor» a entidade titular de uma concessão de distribuição de electricidade;
 
-q) «Empresa coligada» uma empresa filial, na acepção do artigo 41.º da Sétima Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, do Conselho, de 13 de Junho, baseada na alínea g) do n.º 2 do artigo 44.º do Tratado da Comunidade Europeia e relativa às contas consolidadas, ou uma empresa associada, na acepção do n.º 1 do artigo 33.º da mesma directiva, ou ainda empresas que pertençam aos mesmos accionistas;
+q) «Empresa coligada» uma empresa filial, na acepção do artigo 41.º da Sétima Directiva n.º 83/349/CEE, do Conselho, de 13 de Junho, baseada na alínea g) do n.º 2 do artigo 44.º do Tratado da Comunidade Europeia e relativa às contas consolidadas, ou uma empresa associada, na acepção do n.º 1 do artigo 33.º da mesma directiva, ou ainda empresas que pertençam aos mesmos accionistas;
 
 r) «Empresas de eletricidade» os intervenientes no SEN, nos termos do artigo 14.º do presente decreto-lei, com exceção dos consumidores de eletricidade;
 

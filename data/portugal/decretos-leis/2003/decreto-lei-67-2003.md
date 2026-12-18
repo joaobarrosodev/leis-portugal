@@ -95,7 +95,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/67/2003/p/cons/20211018/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34445575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34445575
-  retrieved_at: '2026-10-22T11:41:56Z'
+  retrieved_at: '2026-12-18T10:11:52Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -106,7 +106,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:56Z'
+  generated_at: '2026-12-18T10:11:52Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-67-2003.versoes.json.
 reuse:
   status: permitted
@@ -164,18 +164,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:56Z'
+  checked_at: '2026-12-18T10:11:52Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 67/2003
 
-Importa proceder à transposição para o ordenamento jurídico português da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0044" title="Link para Directiva da Comunidade Europeia">1999/44/CE</a>, do Parlamento Europeu e do Conselho, de 25 de Maio, que tem por objectivo a aproximação das disposições dos Estados membros da União Europeia sobre certos aspectos da venda de bens de consumo e das garantias a ela relativas.
+Importa proceder à transposição para o ordenamento jurídico português da Directiva n.º 1999/44/CE, do Parlamento Europeu e do Conselho, de 25 de Maio, que tem por objectivo a aproximação das disposições dos Estados membros da União Europeia sobre certos aspectos da venda de bens de consumo e das garantias a ela relativas.
 
 O presente diploma procede a tal transposição através da aprovação de um novo regime jurídico para a conformidade dos bens móveis com o respectivo contrato de compra e venda, celebrado entre profissional e vendedor.
 
-O regime jurídico aprovado respeita as exigências da referida Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0044" title="Link para Directiva da Comunidade Europeia">1999/44/CE</a>. Entre as principais inovações, há que referir a adopção expressa da noção de conformidade com o contrato, que se presume não verificada sempre que ocorrer algum dos factos descritos no regime agora aprovado.
+O regime jurídico aprovado respeita as exigências da referida Directiva n.º 1999/44/CE. Entre as principais inovações, há que referir a adopção expressa da noção de conformidade com o contrato, que se presume não verificada sempre que ocorrer algum dos factos descritos no regime agora aprovado.
 
 É equiparada à falta de conformidade a má instalação da coisa realizada pelo vendedor ou sob sua responsabilidade, ou resultante de incorrecção das respectivas instruções.
 
@@ -200,6 +200,10 @@ Foi ouvido o Conselho Nacional do Consumo.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2021 - Diário da República n.º 202/2021, Série I de 2021-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2021-172938301), em vigor a partir de 2022-01-01
+
+> Alterado pelo/a [Decreto-Lei n.º 84/2008 - Diário da República n.º 98/2008, Série I de 2008-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2008-249259), em vigor a partir de 2008-06-20
 
 ###### Artigo 1.º — Objecto
 

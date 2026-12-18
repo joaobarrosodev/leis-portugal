@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/92/2003/p/cons/20171129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-75491436
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-75491436
-  retrieved_at: '2026-10-22T12:08:33Z'
+  retrieved_at: '2026-12-18T10:12:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4784c3bc490f1dea2c1362a7f4358528aacae760beb4a7690e4c5c4d203ae6a7
+  source_sha256: 504cd4f62866553bfd58178688248fc00b8847dd35bbfb09a91334daa0c3d22c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:08:33Z'
+  generated_at: '2026-12-18T10:12:27Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-92-2003.versoes.json.
 reuse:
   status: permitted
@@ -141,6 +141,10 @@ relationships:
   target: celex:32000L0030
   label: null
   source: http://data.europa.eu/eli/dir/2000/30/oj
+- type: transposes
+  target: celex:32000L0030
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 2
@@ -150,18 +154,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:08:33Z'
+  checked_at: '2026-12-18T10:12:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 92/2003
 
-Decreto-Lei n.º 92/2003
-
-de 30 de Abril
-
-A Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0030" title="Link para Directiva da Comunidade Europeia">2000/30/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Junho, visa estabelecer e harmonizar um sistema de inspecções técnicas na estrada para veículos pesados e seus reboques, com vista ao reforço das medidas constantes de outros instrumentos comunitários em vigor sobre a segurança rodoviária, a concorrência equitativa e a protecção ambiental.
+A Directiva n.º 2000/30/CE, do Parlamento Europeu e do Conselho, de 6 de Junho, visa estabelecer e harmonizar um sistema de inspecções técnicas na estrada para veículos pesados e seus reboques, com vista ao reforço das medidas constantes de outros instrumentos comunitários em vigor sobre a segurança rodoviária, a concorrência equitativa e a protecção ambiental.
 
 A execução eficaz deste novo sistema constitui também uma medida económica importante e rentável que permite controlar o nível de manutenção dos veículos abrangidos e em circulação.
 
@@ -173,9 +173,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 144/2017 - Diário da República n.º 230/2017, Série I de 2017-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584), em vigor a partir de 2018-01-01
+
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0030" title="Link para Directiva da Comunidade Europeia">2000/30/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Junho, relativa à inspecção técnica na estrada dos veículos que circulam no território da Comunidade.
+1 - O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 2000/30/CE, do Parlamento Europeu e do Conselho, de 6 de Junho, relativa à inspecção técnica na estrada dos veículos que circulam no território da Comunidade.
 
 2 - Os anexos I e II ao presente diploma fazem parte integrante do mesmo.
 

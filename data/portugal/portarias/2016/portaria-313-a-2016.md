@@ -98,18 +98,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/313-a/2016/p/cons/20250617/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2016-107968059
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2016-107968059
-  retrieved_at: '2026-10-22T12:13:41Z'
+  retrieved_at: '2026-12-18T10:34:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2807a65e2b976f3b0ceb144522b3889c00323dc1982947100ce55295f4572a76
+  source_sha256: 66bd902ff0942ea8ebd8b318193985c265c6dece81129693a8ef67d572456e30
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:13:41Z'
+  generated_at: '2026-12-18T10:34:32Z'
   notes: 6 versão(ões); histórico completo em portaria-313-a-2016.versoes.json.
 reuse:
   status: permitted
@@ -205,16 +205,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:13:41Z'
+  checked_at: '2026-12-18T10:34:32Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 313-A/2016
-
-Portaria n.º 313-A/2016
-
-de 12 de dezembro
 
 O Regulamento (UE) n.º 1305/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), estabelece como objetivos o incentivo da competitividade da agricultura, a gestão sustentável dos recursos naturais e ações do domínio do clima e o desenvolvimento territorial equilibrado das economias e comunidades rurais. O Decreto-Lei n.º 137/2014, de 12 de setembro, que estabeleceu o modelo de governação dos fundos europeus estruturais e de investimento (FEEI), entre os quais se inclui o Fundo Europeu Agrícola e de Desenvolvimento Rural (FEADER), determinou a estruturação operacional deste fundo em três programas de desenvolvimento rural (PDR), um para o continente, designado PDR 2020, outro para a região autónoma dos Açores, designado PRORURAL+, e outro para a região autónoma da Madeira, designado PRODERAM 2020.
 
@@ -650,11 +646,11 @@ Investimentos imateriais:
 
 N.º 1
 
-<a href="https://dre.pt/application/conteudo/124716451" style="color: #0000ff; text-decoration: underline" target="blank">(ver documento original)</a>
+[(ver documento original)](https://dre.pt/application/conteudo/124716451)
 
 N.º 2
 
-<a href="https://dre.pt/application/conteudo/124716451" style="color: #0000ff; text-decoration: underline" target="blank">(ver documento original)</a>
+[(ver documento original)](https://dre.pt/application/conteudo/124716451)
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 309/2019 - Diário da República n.º 177/2019, Série I de 2019-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/309-2019-124716451), em vigor a partir de 2019-09-17
 

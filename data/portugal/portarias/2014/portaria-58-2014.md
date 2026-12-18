@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/58/2014/p/cons/20251007/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-153492585
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-153492585
-  retrieved_at: '2026-10-22T12:36:53Z'
+  retrieved_at: '2026-12-18T10:34:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3e8ef9e72d60b8441050acde3e43fa81e49369eee49c3c8399b0b89dbcb03e68
+  source_sha256: 13b1f15257cb6ab6dee6537087dd0196353fa27d0a7dd21ed7248c3554306f08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:53Z'
+  generated_at: '2026-12-18T10:34:23Z'
   notes: 3 versão(ões); histórico completo em portaria-58-2014.versoes.json.
 reuse:
   status: permitted
@@ -224,36 +224,34 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:53Z'
+  checked_at: '2026-12-18T10:34:23Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 58/2014
 
-Portaria n.º 58/2014
-
 de 7 de março
 
 A regulamentação europeia prevê, em determinadas situações, a obrigatoriedade de os Estados membros designarem no seu território os portos onde podem ocorrer as descargas ou os transbordos de um conjunto de espécies capturadas nas águas da União ou em áreas geridas por Organizações Regionais de Pesca.
 
-O Regulamento de Execução (UE) n.º <a href="eurlex.asp?ano=2011&id=311R0404" title="Link para Regulamento da Comunidade Europeia">404/2011</a>, da Comissão, de 8 de abril, que estabelece as regras de execução do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1224" title="Link para Regulamento da Comunidade Europeia">1224/2009</a>, do Conselho, de 20 de novembro, impõe, nos artigos 78.º e 79.º, que todas as descargas das espécies arenque, sarda e carapau, ou de uma mistura destas espécies, em quantidades superiores a 10 toneladas, apenas possam ser efetuadas em portos específicos que cumpram certos requisitos em matéria de funcionamento e que adotem procedimentos de inspeção e vigilância.
+O Regulamento de Execução (UE) n.º 404/2011, da Comissão, de 8 de abril, que estabelece as regras de execução do Regulamento (CE) n.º 1224/2009, do Conselho, de 20 de novembro, impõe, nos artigos 78.º e 79.º, que todas as descargas das espécies arenque, sarda e carapau, ou de uma mistura destas espécies, em quantidades superiores a 10 toneladas, apenas possam ser efetuadas em portos específicos que cumpram certos requisitos em matéria de funcionamento e que adotem procedimentos de inspeção e vigilância.
 
-Acresce que o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2347" title="Link para Regulamento da Comunidade Europeia">2347/2002</a>, do Conselho, de 16 de dezembro, que estabelece os requisitos específicos em matéria de acesso à pesca de unidades populacionais de profundidade e as condições a eles associados, determina a necessidade de serem designados portos para as descargas destas espécies.
+Acresce que o Regulamento (CE) n.º 2347/2002, do Conselho, de 16 de dezembro, que estabelece os requisitos específicos em matéria de acesso à pesca de unidades populacionais de profundidade e as condições a eles associados, determina a necessidade de serem designados portos para as descargas destas espécies.
 
-Para além disso, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0302" title="Link para Regulamento da Comunidade Europeia">302/2009</a>, do Conselho, de 6 de abril, com as alterações introduzidas pelo Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0500" title="Link para Regulamento da Comunidade Europeia">500/2012</a>, do Parlamento Europeu e do Conselho, de 13 de junho, que estabelece um plano de recuperação do atum-rabilho no Atlântico Este e no Mediterrâneo, no âmbito da Comissão Internacional para a Conservação de Atuns do Atlântico (ICCAT), também determina a designação de portos e locais autorizados para operações de descarga ou transbordo.
+Para além disso, o Regulamento (CE) n.º 302/2009, do Conselho, de 6 de abril, com as alterações introduzidas pelo Regulamento (UE) n.º 500/2012, do Parlamento Europeu e do Conselho, de 13 de junho, que estabelece um plano de recuperação do atum-rabilho no Atlântico Este e no Mediterrâneo, no âmbito da Comissão Internacional para a Conservação de Atuns do Atlântico (ICCAT), também determina a designação de portos e locais autorizados para operações de descarga ou transbordo.
 
-Considerando, ainda, o disposto no artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1005" title="Link para Regulamento da Comunidade Europeia">1005/2008</a>, do Conselho, de 29 de setembro, torna-se necessário designar portos para descarga de pescado e para prestação de serviços portuários a navios de pesca de países terceiros. Adicionalmente, é ainda necessário identificar os aeroportos para descarga de pescado de idêntica origem.
+Considerando, ainda, o disposto no artigo 5.º do Regulamento (CE) n.º 1005/2008, do Conselho, de 29 de setembro, torna-se necessário designar portos para descarga de pescado e para prestação de serviços portuários a navios de pesca de países terceiros. Adicionalmente, é ainda necessário identificar os aeroportos para descarga de pescado de idêntica origem.
 
-Finalmente, impõe-se, ainda, em cumprimento do disposto no artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R2115" title="Link para Regulamento da Comunidade Europeia">2115/2005</a> do Conselho, de 20 de dezembro, e no artigo 23.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1236" title="Link para Regulamento da Comunidade Europeia">1236/2010</a> do Parlamento Europeu e do Conselho, de 15 de dezembro, designar os portos para a descarga ou transbordo, respetivamente, de palmeta capturada na área regulamentar da Organização das Pescarias do Noroeste do Atlântico (NAFO) e de pescado congelado após captura na área da Comissão de Pescas do Atlântico Nordeste (NEAFC).
+Finalmente, impõe-se, ainda, em cumprimento do disposto no artigo 8.º do Regulamento (CE) n.º 2115/2005 do Conselho, de 20 de dezembro, e no artigo 23.º do Regulamento (UE) n.º 1236/2010 do Parlamento Europeu e do Conselho, de 15 de dezembro, designar os portos para a descarga ou transbordo, respetivamente, de palmeta capturada na área regulamentar da Organização das Pescarias do Noroeste do Atlântico (NAFO) e de pescado congelado após captura na área da Comissão de Pescas do Atlântico Nordeste (NEAFC).
 
 Foram ouvidos os órgãos de governo próprios das Regiões Autónomas da Madeira e dos Açores.
 
-Assim, ao abrigo do disposto no n.º 2 do artigo 79.º do Regulamento de Execução (UE) n.º <a href="eurlex.asp?ano=2011&id=311R0404" title="Link para Regulamento da Comunidade Europeia">404/2011</a>, da Comissão, de 8 de abril, do n.º 2 do artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2347" title="Link para Regulamento da Comunidade Europeia">2347/2002</a>, do Conselho, de 16 de dezembro, do n.º 1 do artigo 17.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0302" title="Link para Regulamento da Comunidade Europeia">302/2009</a>, do Conselho, de 6 de abril, do n.º 2 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R2115" title="Link para Regulamento da Comunidade Europeia">2115/2005</a>, do Conselho, de 20 de dezembro, do n.º 1 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1005" title="Link para Regulamento da Comunidade Europeia">1005/2008</a>, do Conselho, de 29 de setembro, do artigo 23.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1236" title="Link para Regulamento da Comunidade Europeia">1236/2010</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro, e no uso das competências delegadas pela Ministra da Agricultura e do Mar, manda o Governo, pelo Secretário de Estado do Mar, o seguinte:
+Assim, ao abrigo do disposto no n.º 2 do artigo 79.º do Regulamento de Execução (UE) n.º 404/2011, da Comissão, de 8 de abril, do n.º 2 do artigo 7.º do Regulamento (CE) n.º 2347/2002, do Conselho, de 16 de dezembro, do n.º 1 do artigo 17.º do Regulamento (CE) n.º 302/2009, do Conselho, de 6 de abril, do n.º 2 do artigo 8.º do Regulamento (CE) n.º 2115/2005, do Conselho, de 20 de dezembro, do n.º 1 do artigo 5.º do Regulamento (CE) n.º 1005/2008, do Conselho, de 29 de setembro, do artigo 23.º do Regulamento (UE) n.º 1236/2010, do Parlamento Europeu e do Conselho, de 15 de dezembro, e no uso das competências delegadas pela Ministra da Agricultura e do Mar, manda o Governo, pelo Secretário de Estado do Mar, o seguinte:
 
 ###### Artigo 1.º — Portos designados para descarga de arenque, sarda e carapau
 
-Os portos designados para a descarga de produtos da pesca constituídos por arenque (Clupea harengus), sarda (Scomber scombrus) e carapaus (Trachurus spp.) ou por uma mistura destas espécies, nos termos do artigo 78.º e do artigo 79.º do Regulamento de Execução (UE) n.º <a href="eurlex.asp?ano=2011&id=311R0404" title="Link para Regulamento da Comunidade Europeia">404/2011</a>, da Comissão, de 8 de abril de 2011, são:
+Os portos designados para a descarga de produtos da pesca constituídos por arenque (Clupea harengus), sarda (Scomber scombrus) e carapaus (Trachurus spp.) ou por uma mistura destas espécies, nos termos do artigo 78.º e do artigo 79.º do Regulamento de Execução (UE) n.º 404/2011, da Comissão, de 8 de abril de 2011, são:
 
 a) No Continente: Viana do Castelo, Matosinhos, Aveiro, Figueira da Foz, Peniche, Sesimbra, Sines e Portimão;
 
@@ -263,7 +261,7 @@ c) Na Região Autónoma dos Açores: Horta, Praia da Vitória e Ponta Delgada.
 
 ###### Artigo 2.º — Portos designados para descarga de espécies de profundidade
 
-Os portos designados para a descarga de qualquer mistura de produtos da pesca constituídos por espécies de profundidade constantes do anexo I do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2347" title="Link para Regulamento da Comunidade Europeia">2347/2002</a>, do Conselho, de 16 de dezembro, em quantidade superior à estipulada no artigo 7.º e para as capturas efetuadas nas áreas mencionadas no artigo 1.º, ambos daquele Regulamento, são:
+Os portos designados para a descarga de qualquer mistura de produtos da pesca constituídos por espécies de profundidade constantes do anexo I do Regulamento (CE) n.º 2347/2002, do Conselho, de 16 de dezembro, em quantidade superior à estipulada no artigo 7.º e para as capturas efetuadas nas áreas mencionadas no artigo 1.º, ambos daquele Regulamento, são:
 
 a) No Continente: Viana do Castelo, Póvoa do Varzim, Matosinhos, Aveiro, Figueira da Foz, Nazaré, Peniche, Sesimbra, Setúbal, Sines, Sagres, Portimão, Olhão e Vila Real de Santo António;
 
@@ -343,9 +341,9 @@ A designação dos aeroportos destinados à descarga de remessas de importação
 
 ###### Artigo 6.º — Locais perto do litoral para operações de transbordo
 
-1 - A Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), a Inspeção Regional das Pescas dos Açores (IRPA) e a Direção Regional de Pescas da Madeira (DRPM) podem, caso a caso, designar locais perto do litoral para transbordo de produtos da pesca, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1005" title="Link para Regulamento da Comunidade Europeia">1005/2008</a>, do Conselho, de 29 de setembro de 2008, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1224" title="Link para Regulamento da Comunidade Europeia">1224/2009</a>, do Conselho, de 20 de novembro de 2009.
+1 - A Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), a Inspeção Regional das Pescas dos Açores (IRPA) e a Direção Regional de Pescas da Madeira (DRPM) podem, caso a caso, designar locais perto do litoral para transbordo de produtos da pesca, nos termos previstos no Regulamento (CE) n.º 1005/2008, do Conselho, de 29 de setembro de 2008, e no Regulamento (CE) n.º 1224/2009, do Conselho, de 20 de novembro de 2009.
 
-2 - A designação dos locais perto do litoral para as operações de transbordo só pode ser efetuada desde que estejam garantidas as condições previstas designadamente nos artigos 4.º e 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1005" title="Link para Regulamento da Comunidade Europeia">1005/2008</a>, do Conselho, de 29 de setembro de 2008, e dos artigos 20.º e 43.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1224" title="Link para Regulamento da Comunidade Europeia">1224/2009</a>, do Conselho, de 20 de novembro de 2009, e para os seguintes transbordos:
+2 - A designação dos locais perto do litoral para as operações de transbordo só pode ser efetuada desde que estejam garantidas as condições previstas designadamente nos artigos 4.º e 5.º do Regulamento (CE) n.º 1005/2008, do Conselho, de 29 de setembro de 2008, e dos artigos 20.º e 43.º do Regulamento (CE) n.º 1224/2009, do Conselho, de 20 de novembro de 2009, e para os seguintes transbordos:
 
 a) Para exportação de produtos da pesca nacionais;
 
@@ -353,7 +351,7 @@ b) Entre navios de pesca registados na União Europeia ou que arvoram pavilhão 
 
 3 - Sempre que as operações de transbordo previstas na alínea a) do número anterior envolvam navios de pesca de países terceiros como recetores, os responsáveis pelo governo dos referidos navios notificam as entidades competentes nos termos do artigo 5.º
 
-4 - No caso de operações de transbordo referidas na alínea b) do n.º 2, os responsáveis pelo governo dos referidos navios notificam as entidades previstas no n.º 1 do artigo 5.º, com os elementos mencionados nas alíneas a) a d) do n.º 2 do artigo 21.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1224" title="Link para Regulamento da Comunidade Europeia">1224/2009</a>, do Conselho, de 20 de novembro de 2009.
+4 - No caso de operações de transbordo referidas na alínea b) do n.º 2, os responsáveis pelo governo dos referidos navios notificam as entidades previstas no n.º 1 do artigo 5.º, com os elementos mencionados nas alíneas a) a d) do n.º 2 do artigo 21.º do Regulamento (CE) n.º 1224/2009, do Conselho, de 20 de novembro de 2009.
 
 ###### Artigo 7.º — Norma revogatória
 
@@ -369,7 +367,7 @@ O Secretário de Estado do Mar, Manuel Pinto de Abreu, em 5 de março de 2014.
 
 (ver documento original)
 
-[01] e [02] de acordo com a Decisão da Comissão <a href="eurlex.asp?ano=2009&id=309D0821" title="Link para Decisão da Comunidade Europeia">2009/821/CE</a>, de 28 de setembro de 2009.
+[01] e [02] de acordo com a Decisão da Comissão 2009/821/CE, de 28 de setembro de 2009.
 
 [02]: A(aeroporto); P (porto)
 

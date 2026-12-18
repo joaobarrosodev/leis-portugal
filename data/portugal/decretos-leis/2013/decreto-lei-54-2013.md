@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/54/2013/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-155903236
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-155903236
-  retrieved_at: '2026-10-22T12:37:38Z'
+  retrieved_at: '2026-12-18T10:24:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c1dbf30c3efb7fccaa95d3e0df5d99334ffe921d9914c028398a017e688570a0
+  source_sha256: 5236e80126b6bfa324e023819ccdb775585c006731f1af1790198645a369f4c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:38Z'
+  generated_at: '2026-12-18T10:24:35Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-54-2013.versoes.json.
 reuse:
   status: permitted
@@ -159,14 +159,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:38Z'
+  checked_at: '2026-12-18T10:24:35Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 54/2013
-
-Decreto-Lei n.º 54/2013
 
 de 17 de abril
 
@@ -174,7 +172,7 @@ de 17 de abril
 
 O seu consumo, por ingestão, por inalação, por aspiração, por aplicação sobre a pele ou por quaisquer outras vias de absorção humana, representa comprovadamente um perigo concreto para a integridade física e psíquica das pessoas e, consequentemente, um risco para a saúde pública. O grau de dependência física e psíquica provocado por estas substâncias aproxima-se e, em determinadas situações, pode exceder, aquele que é causado por muitas substâncias ilícitas. Além disso, tem sido identificado clinicamente um nexo de causalidade com distúrbios psiquiátricos, incluindo episódios psicóticos, com distúrbios neurológicos e com complicações cardíacas graves. Acresce que neste mercado circulam substâncias cujos efeitos sobre a fisiologia humana são muitas vezes ainda mal conhecidas na sua plenitude, o que torna muito difícil o tratamento das intoxicações agudas e dos efeitos de longo prazo.
 
-Comercializadas, não raro, a preços módicos, sob a forma de incensos, sais de banho, pílulas sem outra caracterização, ervas, fungos ou fertilizantes, as novas substâncias psicoativas vêm conhecendo uma procura crescente, sobretudo entre os adolescentes. Sob variadas designações, sendo a mais comum a de «smartshops», os locais de venda publicitam como inócuas para a saúde drogas sintéticas, plantas e fungos que vêm sendo objeto de alerta por instâncias internacionais e da União Europeia, designadamente o Observatório Europeu da Droga e da Toxicodependência, assim como o Conselho, através da Decisão n.º <a href="eurlex.asp?ano=2005&id=305D0387" title="Link para Decisão da Comunidade Europeia">2005/387/JAI</a>, de 10 de maio de 2005, relativa ao intercâmbio de informações, avaliação de riscos e controlo de novas substâncias psicoativas. Especialmente difícil de controlar mostra-se a venda à distância, facilitada por encomendas e pagamentos efetuados por meios eletrónicos, e que apresenta sinais de expansão.
+Comercializadas, não raro, a preços módicos, sob a forma de incensos, sais de banho, pílulas sem outra caracterização, ervas, fungos ou fertilizantes, as novas substâncias psicoativas vêm conhecendo uma procura crescente, sobretudo entre os adolescentes. Sob variadas designações, sendo a mais comum a de «smartshops», os locais de venda publicitam como inócuas para a saúde drogas sintéticas, plantas e fungos que vêm sendo objeto de alerta por instâncias internacionais e da União Europeia, designadamente o Observatório Europeu da Droga e da Toxicodependência, assim como o Conselho, através da Decisão n.º 2005/387/JAI, de 10 de maio de 2005, relativa ao intercâmbio de informações, avaliação de riscos e controlo de novas substâncias psicoativas. Especialmente difícil de controlar mostra-se a venda à distância, facilitada por encomendas e pagamentos efetuados por meios eletrónicos, e que apresenta sinais de expansão.
 
 A defesa da saúde é um dever consagrado no n.º 1 do artigo 64.º da Constituição da República Portuguesa, pelo que, existindo consenso formado em torno da perigosidade de novas substâncias psicoativas já conhecidas e da suscetibilidade de, assim, prever novas contraordenações, julgou-se, ainda, indispensável estabelecer medidas sanitárias de efeito imediato contra a produção, distribuição, venda, dispensa, importação, exportação e publicidade de outras novas substâncias que venham a surgir no mercado, perante a ameaça grave e imprevisível que estas substâncias encerram.
 
@@ -382,7 +380,7 @@ e) Aos produtos agrícolas, hortícolas, frutícolas e outros de origem vegetal;
 
 f) Aos produtos cosméticos e de higiene corporal;
 
-g) Ao controlo do mercado lícito de estupefacientes e substâncias psicotrópicas, de precursores e outros produtos químicos suscetíveis de utilização no fabrico de droga, inventariadas nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0273" title="Link para Regulamento da Comunidade Europeia">273/2004</a>, do Parlamento Europeu e do Conselho, de 11 de fevereiro, e <a href="eurlex.asp?ano=2005&id=305R0111" title="Link para Regulamento da Comunidade Europeia">111/2005</a>, do Conselho, de 22 de dezembro de 2004;
+g) Ao controlo do mercado lícito de estupefacientes e substâncias psicotrópicas, de precursores e outros produtos químicos suscetíveis de utilização no fabrico de droga, inventariadas nos Regulamentos (CE) n.os 273/2004, do Parlamento Europeu e do Conselho, de 11 de fevereiro, e 111/2005, do Conselho, de 22 de dezembro de 2004;
 
 h) Ao tabagismo;
 

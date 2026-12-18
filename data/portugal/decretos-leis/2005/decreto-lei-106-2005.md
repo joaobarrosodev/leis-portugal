@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/106/2005/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-156697062
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-156697062
-  retrieved_at: '2026-10-22T12:39:05Z'
+  retrieved_at: '2026-12-18T10:13:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e60edb7ac94211db09bd57bd03939efa6309e4743cc4c8a7f04d6ed446fd5b8e
+  source_sha256: 9a29f3e9876e72019e5c5910b8a43e511bfbdba6801a191fe02fcbf2ef19df13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:05Z'
+  generated_at: '2026-12-18T10:13:15Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-106-2005.versoes.json.
 reuse:
   status: permitted
@@ -141,16 +141,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:05Z'
+  checked_at: '2026-12-18T10:13:15Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 106/2005
-
-Decreto-Lei n.º 106/2005
-
-de 29 de Junho
 
 O Decreto-Lei n.º 32/94, de 5 de Fevereiro, estabeleceu um novo regime para as gorduras e óleos comestíveis, tendo sido regulamentado, entre outros, pela Portaria n.º 928/98, de 23 de Outubro, que fixou as características a que devem obedecer as gorduras e os óleos vegetais destinados à alimentação humana e as condições a observar na sua obtenção ou tratamento, bem como as regras da sua comercialização.
 
@@ -160,7 +156,7 @@ Por outro lado, as normas relativas aos óleos e gorduras vegetais destinados à
 
 O presente diploma estabelece, assim, as características das gorduras e dos óleos vegetais destinados à alimentação humana, as condições a observar na sua obtenção ou tratamento, bem como as regras da sua comercialização, e o respectivo regime sancionatório, procedendo à revogação da Portaria n.º 928/98, de 23 de Outubro.
 
-Relativamente a este diploma, foi cumprido o procedimento de informação no domínio das normas e regras técnicas, previsto na Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho.
+Relativamente a este diploma, foi cumprido o procedimento de informação no domínio das normas e regras técnicas, previsto na Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho.
 
 Assim:
 
@@ -456,7 +452,7 @@ Para efeitos de verificação das características das gorduras e dos óleos veg
 
 ###### Artigo 14.º — Reconhecimento mútuo
 
-O disposto no presente diploma aplica-se sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo sobre o Espaço Económico Europeu (Acordo EEE), incluindo os produtos legalmente fabricados ou comercializados na Turquia, na medida em que tais produtos não acarretam um risco para a saúde ou para a vida das pessoas na acepção do artigo 30.º do <a href="eurlex/ec_cons_treaty_pt.asp">Tratado CE</a> e do artigo 13.º do Acordo EEE.
+O disposto no presente diploma aplica-se sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo sobre o Espaço Económico Europeu (Acordo EEE), incluindo os produtos legalmente fabricados ou comercializados na Turquia, na medida em que tais produtos não acarretam um risco para a saúde ou para a vida das pessoas na acepção do artigo 30.º do Tratado CE e do artigo 13.º do Acordo EEE.
 
 ###### Artigo 15.º — Fiscalização
 

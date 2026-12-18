@@ -101,18 +101,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/394/2007/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-58908572
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-58908572
-  retrieved_at: '2026-10-22T11:56:27Z'
+  retrieved_at: '2026-12-18T10:18:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 588b5b1ee28d089a563a548e6c14b61a01e68498e70c46a88b3ee4c08da6a06a
+  source_sha256: e687a7f859bb54a54c2545fefb5c548417eaf5472dd31de6eebadee7720b7796
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:27Z'
+  generated_at: '2026-12-18T10:18:15Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-394-2007.versoes.json.
 reuse:
   status: permitted
@@ -162,6 +162,14 @@ relationships:
   target: celex:32016R0796
   label: null
   source: null
+- type: transposes
+  target: celex:31995L0018
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0049
+  label: null
+  source: null
 article_structure:
   article_count: 21
   section_count: 1
@@ -171,14 +179,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:27Z'
+  checked_at: '2026-12-18T10:18:15Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 394/2007
-
-Decreto-Lei n.º 394/2007
 
 de 31 de Dezembro
 
@@ -192,9 +198,9 @@ Por cada ocorrência, o organismo de inquérito deve desenvolver os procedimento
 
 O comummente designado «Pacote Ferroviário II» integra um conjunto de directivas comunitárias, transpostas para a ordem jurídica interna pelos Decretos-Leis n.os 177/2007, de 8 de Maio, 178/2007, de 8 de Maio, e 231/2007, de 14 de Junho.
 
-O referido Decreto-Lei n.º 231/2007, de 14 de Junho, procedeu à transposição parcial da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da comunidade, deixando para momento ulterior a especificação das competências e metodologias em sede de promoção de inquéritos e investigação sobre acidentes e incidentes ferroviários.
+O referido Decreto-Lei n.º 231/2007, de 14 de Junho, procedeu à transposição parcial da Directiva n.º 2004/49/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da comunidade, deixando para momento ulterior a especificação das competências e metodologias em sede de promoção de inquéritos e investigação sobre acidentes e incidentes ferroviários.
 
-Assim, o Governo entende que as acções a desenvolver neste âmbito são fundamentais e necessárias para a instituição de um quadro de prevenção e segurança da circulação na rede ferroviária, pelo que importa proceder à transposição da parte remanescente da citada Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, nomeadamente no que respeita às competências e metodologias a aplicar pelo organismo responsável pela investigação de acidentes e incidentes ferroviários, consagrando o princípio da sua independência em relação aos outros intervenientes do sector ferroviário, nomeadamente entidades reguladoras ferroviárias, entidades responsáveis pela segurança, operadores e gestores da infra-estrutura ferroviária.
+Assim, o Governo entende que as acções a desenvolver neste âmbito são fundamentais e necessárias para a instituição de um quadro de prevenção e segurança da circulação na rede ferroviária, pelo que importa proceder à transposição da parte remanescente da citada Directiva n.º 2004/49/CE, nomeadamente no que respeita às competências e metodologias a aplicar pelo organismo responsável pela investigação de acidentes e incidentes ferroviários, consagrando o princípio da sua independência em relação aos outros intervenientes do sector ferroviário, nomeadamente entidades reguladoras ferroviárias, entidades responsáveis pela segurança, operadores e gestores da infra-estrutura ferroviária.
 
 Assim:
 
@@ -202,7 +208,7 @@ No uso da autorização legislativa concedida pela Lei n.º 44/2007, de 24 de Ag
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0018" title="Link para Directiva da Comunidade Europeia">95/18/CE</a>, do Conselho, de 29 de Julho, relativa à repartição de capacidade da infra-estrutura ferroviária, à aplicação de taxas de utilização da infra-estrutura ferroviária e à certificação de segurança.
+O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º 2004/49/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Directiva n.º 95/18/CE, do Conselho, de 29 de Julho, relativa à repartição de capacidade da infra-estrutura ferroviária, à aplicação de taxas de utilização da infra-estrutura ferroviária e à certificação de segurança.
 
 ###### Artigo 2.º — Definições
 

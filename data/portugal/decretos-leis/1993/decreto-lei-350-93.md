@@ -86,7 +86,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/350/1993/p/cons/20040818/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-122978971
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-122978971
-  retrieved_at: '2026-10-22T13:39:03Z'
+  retrieved_at: '2026-12-18T10:04:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-12-22T00:00:00Z'
@@ -97,7 +97,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:39:03Z'
+  generated_at: '2026-12-18T10:04:33Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-350-93.versoes.json.
 reuse:
   status: permitted
@@ -170,7 +170,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:39:03Z'
+  checked_at: '2026-12-18T10:04:33Z'
   warnings: []
   errors: []
 ---
@@ -191,15 +191,21 @@ Todavia, as mudanças políticas entretanto ocorridas na sociedade portuguesa, a
 
 Assim, por um lado, procede-se pelo presente diploma à supressão do regime do visto, com algumas conotações censórias, e à sua substituição por uma simples comunicação, de efeitos meramente declarativos e mais conforme ao clima de inteira liberdade que se pretende sedimentar nestes domínios da criação artística, sem deixar de assegurar o controlo estatístico e o acompanhamento económico da actividade.
 
-Por outro, a adesão de Portugal à Comunidade Europeia acarretou, findo o período transitório então acordado, a eliminação das restrições impostas no sector do cinema em matéria de direito de estabelecimento e de livre prestação de serviços por parte dos cidadãos nacionais dos Estados membros. Em consequência, procede o presente diploma à adequação do direito interno português ao conjunto de directivas comunitárias aplicáveis a este sector: <a href="eurlex.asp?ano=1963&id=363L0607" title="Link para Directiva da Comunidade Europeia">63/607/CEE</a>, atinente à livre circulação dos filmes entre os Estados membros, <a href="eurlex.asp?ano=1965&id=365L0264" title="Link para Directiva da Comunidade Europeia">65/264/CEE</a>, sobre a suspensão das restrições à importação e projecção de filmes, <a href="eurlex.asp?ano=1968&id=368L0369" title="Link para Directiva da Comunidade Europeia">68/369/CEE</a>, respeitante às actividades não assalariadas da distribuição de filmes, e <a href="eurlex.asp?ano=1970&id=370L0451" title="Link para Directiva da Comunidade Europeia">70/451/CEE</a>, relativa às actividades não assalariadas de produção de filmes.
+Por outro, a adesão de Portugal à Comunidade Europeia acarretou, findo o período transitório então acordado, a eliminação das restrições impostas no sector do cinema em matéria de direito de estabelecimento e de livre prestação de serviços por parte dos cidadãos nacionais dos Estados membros. Em consequência, procede o presente diploma à adequação do direito interno português ao conjunto de directivas comunitárias aplicáveis a este sector: 63/607/CEE, atinente à livre circulação dos filmes entre os Estados membros, 65/264/CEE, sobre a suspensão das restrições à importação e projecção de filmes, 68/369/CEE, respeitante às actividades não assalariadas da distribuição de filmes, e 70/451/CEE, relativa às actividades não assalariadas de produção de filmes.
 
-Por último, também a profunda revolução operada pelo vídeo e as alterações que se verificaram no domínio da produção televisiva, postulando que fossem reguladas as relações entre o cinema, a televisão e o vídeo, não podiam deixar de ser consideradas na definição das regras e mecanismos aplicáveis à produção, distribuição e exibição de filmes. Neste particular, mais se não fez que adequar o normativo do sector à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0552" title="Link para Directiva da Comunidade Europeia">89/552/CEE</a>, que regula as referidas relações.
+Por último, também a profunda revolução operada pelo vídeo e as alterações que se verificaram no domínio da produção televisiva, postulando que fossem reguladas as relações entre o cinema, a televisão e o vídeo, não podiam deixar de ser consideradas na definição das regras e mecanismos aplicáveis à produção, distribuição e exibição de filmes. Neste particular, mais se não fez que adequar o normativo do sector à Directiva n.º 89/552/CEE, que regula as referidas relações.
 
 Inovações relevantes do presente diploma serão, decerto, a introdução do registo público das obras, enquanto medida propiciadora de uma maior segurança no seu tráfego jurídico, aspecto em que foi tida em devida conta a intervenção pedagógica e padronizada das instâncias internacionais, como o Conselho da Europa, a consagração do depósito obrigatório das produções nacionais do sector, que permitirão constituir um repositório desse património cultural no futuro arquivo nacional das imagens em movimento, e, bem assim, a instituição de um sistema de apoios tendencialmente baseados na modalidade do empréstimo sobre as receitas de exploração, a par da introdução progressiva de elementos que atendam marcadamente a critérios objectivos de apreciação, como o sucesso público das obras e a atracção de investimentos externos para a sua produção.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 ### Capítulo I — Disposições gerais
 

@@ -115,18 +115,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/198/2012/p/cons/20221221/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-106458692
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-106458692
-  retrieved_at: '2026-10-22T12:10:28Z'
+  retrieved_at: '2026-12-18T10:23:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: de56feae6c0967dba9f6e92cc0bba999067a341367d2d8aeb1e511e6d3432851
+  source_sha256: 6d08167d65f8a5f52f5279c8e12ae21e8fdc2920be89313e139c6d2984dcab6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:10:28Z'
+  generated_at: '2026-12-18T10:23:22Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-198-2012.versoes.json.
 reuse:
   status: permitted
@@ -199,14 +199,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:10:28Z'
+  checked_at: '2026-12-18T10:23:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 198/2012
-
-Decreto-Lei n.º 198/2012
 
 de 24 de agosto
 
@@ -804,7 +802,7 @@ a) Os produtos sujeitos a impostos especiais de consumo, tal como são definidos
 
 b) Os bens respeitantes a transações intracomunitárias a que se refere o Decreto-Lei n.º 290/92, de 28 de dezembro;
 
-c) Os bens respeitantes a transações com países ou territórios terceiros quando em circulação em território nacional sempre que sujeitos a um destino aduaneiro, designadamente os regimes de trânsito e de exportação, nos termos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</a>, do Conselho, de 12 de outubro;
+c) Os bens respeitantes a transações com países ou territórios terceiros quando em circulação em território nacional sempre que sujeitos a um destino aduaneiro, designadamente os regimes de trânsito e de exportação, nos termos do Regulamento (CEE) n.º 2913/92, do Conselho, de 12 de outubro;
 
 d) Os bens que circulem por motivo de mudança de instalações do sujeito passivo, desde que o facto e a data da sua realização sejam comunicados às direções de finanças dos distritos do itinerário, com pelo menos oito dias úteis de antecedência, devendo neste caso o transportador fazer-se acompanhar de cópia dessas comunicações.
 

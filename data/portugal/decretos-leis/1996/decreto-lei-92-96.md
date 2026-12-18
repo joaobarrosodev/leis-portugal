@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/92/1996/p/cons/20190311/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-120713479
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-120713479
-  retrieved_at: '2026-10-22T12:24:55Z'
+  retrieved_at: '2026-12-18T10:06:06Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7e4b603a792f88f88b62020ebbe27cb8192a5b18d75fc5e9cd2fccc1afb01b37
+  source_sha256: 4e8b25b54d9f853802187d667f7b94bb3c565f86efa2db5c73b5323a799c9ca2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:24:55Z'
+  generated_at: '2026-12-18T10:06:06Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-92-96.versoes.json.
 reuse:
   status: permitted
@@ -130,22 +130,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:24:55Z'
+  checked_at: '2026-12-18T10:06:06Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 92/96
 
-Decreto-Lei n.º 92/96
-
-de 12 de Julho
-
-O Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R2847" title="Link para Regulamento da Comunidade Europeia">2847/93</a>, do Conselho, de 12 de Outubro, que institui um regime de controlo aplicável à política comum das pescas, considera no respectivo preâmbulo que «o êxito da Política Comum das Pescas pressupõe a aplicação de um regime de controlo eficaz que abranja todos os aspectos dessa política», salientando que esse controlo passa não só por medidas de conservação e de gestão de recursos, medidas estruturais e de organização do mercado como também pelo estabelecimento das sanções adequadas que garantam a sua eficácia.
+O Regulamento (CEE) n.º 2847/93, do Conselho, de 12 de Outubro, que institui um regime de controlo aplicável à política comum das pescas, considera no respectivo preâmbulo que «o êxito da Política Comum das Pescas pressupõe a aplicação de um regime de controlo eficaz que abranja todos os aspectos dessa política», salientando que esse controlo passa não só por medidas de conservação e de gestão de recursos, medidas estruturais e de organização do mercado como também pelo estabelecimento das sanções adequadas que garantam a sua eficácia.
 
 Tais objectivos implicam que a política de gestão de recursos seja complementada por uma eficiente gestão dos esforços de pesca, o que, obviamente, pressupõe o controlo das capacidades e das actividades de pesca e muito em especial a fiscalização dos desembarques de pescado em portos nacionais, por embarcações que arvorem quer bandeira de país comunitário, quer de país terceiro.
 
-Se relativamente às primeiras embarcações o quadro legal em vigor acautela as preocupações referidas, importa agora regular de forma adequada o controlo de capturas, as descargas e transbordos efectuados por embarcações que arvorem bandeira de país terceiro, dando assim cumprimento ao disposto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R2847" title="Link para Regulamento da Comunidade Europeia">2847/93</a> quando estipula no artigo 10.º que os Estados membros definirão as respectivas normas de aplicação.
+Se relativamente às primeiras embarcações o quadro legal em vigor acautela as preocupações referidas, importa agora regular de forma adequada o controlo de capturas, as descargas e transbordos efectuados por embarcações que arvorem bandeira de país terceiro, dando assim cumprimento ao disposto no Regulamento (CEE) n.º 2847/93 quando estipula no artigo 10.º que os Estados membros definirão as respectivas normas de aplicação.
 
 Aliás, idênticas preocupações estão vertidas no recente acordo de Nova Iorque relativo à conservação e gestão das populações transzonais e espécies altamente migratórias quando, nomeadamente, no seu artigo 23.º prevê que «um Estado de porto tem o direito e o dever de, em conformidade com o direito internacional, tomar medidas para garantir a eficácia das medidas de conservação e gestão sub-regionais, regionais e globais».
 
@@ -154,6 +150,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açore
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 ###### Artigo 1.º
 
@@ -193,7 +191,7 @@ g) A data e o local onde foi efectuada a respectiva captura, bem como as artes d
 
 h) O tipo de comercialização a que se destina.
 
-2 - A comunicação referida no número anterior deve ser feita com, pelo menos, setenta e duas horas de antecedência relativamente à data prevista para a chegada ao porto, sem prejuízo do disposto no n.º 2 do artigo 10.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R2847" title="Link para Regulamento da Comunidade Europeia">2847/93</a>, do Conselho, de 12 de Outubro.
+2 - A comunicação referida no número anterior deve ser feita com, pelo menos, setenta e duas horas de antecedência relativamente à data prevista para a chegada ao porto, sem prejuízo do disposto no n.º 2 do artigo 10.º do Regulamento (CEE) n.º 2847/93, do Conselho, de 12 de Outubro.
 
 3 - A Direcção-Geral das Pescas informa de imediato a Direcção-Geral das Alfândegas de todas as comunicações que receber, transmitindo os dados delas constantes.
 

@@ -103,18 +103,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/48/2011/p/cons/20150116/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67343819
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67343819
-  retrieved_at: '2026-10-22T11:59:50Z'
+  retrieved_at: '2026-12-18T10:22:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bb15bcc929292406f39e8ee72e218858a472edb30d01d4e7798918051d8644af
+  source_sha256: 94084749f926f4cfa90d13fe8f4c7b073941561098f2503bc0d7bc2a0395841e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:50Z'
+  generated_at: '2026-12-18T10:22:48Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-48-2011.versoes.json.
 reuse:
   status: permitted
@@ -190,6 +190,10 @@ relationships:
   target: pt:dre:344942:por
   label: null
   source: http://data.dre.pt/eli/lei/55-a/2010/12/31/p/dre
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 75
   section_count: 28
@@ -199,14 +203,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:50Z'
+  checked_at: '2026-12-18T10:22:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 48/2011
-
-Decreto-Lei n.º 48/2011
 
 de 1 de Abril
 
@@ -220,7 +222,7 @@ Algumas das iniciativas do Programa SIMPLEX resultaram, aliás, da contribuiçã
 
 É neste contexto que se insere a iniciativa «Licenciamento zero», destinada a reduzir encargos administrativos sobre os cidadãos e as empresas, por via da eliminação de licenças, autorizações, vistorias e condicionamentos prévios para actividades específicas, substituindo-os por acções sistemáticas de fiscalização a posteriori e mecanismos de responsabilização efectiva dos promotores.
 
-Com a iniciativa «Licenciamento zero» visa-se também desmaterializar procedimentos administrativos e modernizar a forma de relacionamento da Administração com os cidadãos e empresas, concretizando desse modo as obrigações decorrentes da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, que foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
+Com a iniciativa «Licenciamento zero» visa-se também desmaterializar procedimentos administrativos e modernizar a forma de relacionamento da Administração com os cidadãos e empresas, concretizando desse modo as obrigações decorrentes da Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, que foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
 
 Por um lado, contribui-se para a adaptação do regime jurídico das actividades de prestação de serviços aos princípios e regras previstos na directiva e, por outro, concretiza-se o princípio do balcão único electrónico, de forma que seja possível num só ponto cumprir todos os actos e formalidades necessários para aceder e exercer uma actividade de serviços, incluindo a disponibilização de meios de pagamento electrónico. Esse balcão vai estar disponível em três línguas e acessível a todas as autoridades administrativas competentes.
 
@@ -264,7 +266,7 @@ f)  [Revogada];
 
 g)  [Revogada];
 
-3 - O presente decreto-lei visa ainda adequar o regime de acesso e de exercício de actividades económicas com o Decreto-Lei n.º 92/2010, de 26 de Junho, que transpôs a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, a qual estabelece os princípios e as regras necessários para simplificar o livre acesso e exercício das actividades de serviços.
+3 - O presente decreto-lei visa ainda adequar o regime de acesso e de exercício de actividades económicas com o Decreto-Lei n.º 92/2010, de 26 de Junho, que transpôs a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa aos serviços no mercado interno, a qual estabelece os princípios e as regras necessários para simplificar o livre acesso e exercício das actividades de serviços.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
 
@@ -348,7 +350,7 @@ b) Nos dirigentes dos serviços municipais.
 
 4 - O presidente da câmara pode proceder à consulta de outras entidades, designadamente a Direcção-Geral das Actividades Económicas (DGAE), sem que essa consulta suspenda o prazo da comunicação prévia.
 
-5 - A dispensa pode ser deferida desde que não se trate de condicionamentos legais ou regulamentares imperativos relativos à segurança contra incêndios, à saúde pública ou a operações de gestão de resíduos, nem de requisitos imperativos de higiene dos géneros alimentícios expressamente previstos nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a> e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+5 - A dispensa pode ser deferida desde que não se trate de condicionamentos legais ou regulamentares imperativos relativos à segurança contra incêndios, à saúde pública ou a operações de gestão de resíduos, nem de requisitos imperativos de higiene dos géneros alimentícios expressamente previstos nos Regulamentos (CE) n.os 852/2004 e 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 6 - Constituem nomeadamente fundamento de deferimento da dispensa de requisitos:
 
@@ -638,7 +640,7 @@ b) Identificar e caracterizar a oferta comercial, em estabelecimento comercial e
 
 c) Facilitar o controlo de actividades exercidas em estabelecimentos de comércio por grosso e a retalho de produtos não alimentares e de prestação de serviços que podem envolver riscos para a saúde e a segurança das pessoas;
 
-d) Servir de base ao controlo oficial em matéria de segurança alimentar nos sectores da restauração ou de bebidas e do comércio, nos termos do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+d) Servir de base ao controlo oficial em matéria de segurança alimentar nos sectores da restauração ou de bebidas e do comércio, nos termos do artigo 6.º do Regulamento (CE) n.º 852/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 3 - Sem prejuízo da divulgação periódica de informação estatística pela DGAE e da protecção dos dados pessoais nos termos do respectivo regime legal, a informação constante dos registos sectoriais de comércio e serviços é pública, devendo ser promovida a sua reutilização.
 
@@ -1084,11 +1086,11 @@ Comércio por grosso - Secção G, divisão 46, subclasses
 
 46312 Comércio por grosso de batata.
 
-46320 Comércio por grosso de carne e produtos à base de carne que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46320 Comércio por grosso de carne e produtos à base de carne que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
-46331 Comércio por grosso de leite, seus derivados e ovos que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46331 Comércio por grosso de leite, seus derivados e ovos que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
-46332 Comércio por grosso de azeite, óleos e gorduras alimentares que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46332 Comércio por grosso de azeite, óleos e gorduras alimentares que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 46341 Comércio por grosso de bebidas alcoólicas.
 
@@ -1100,9 +1102,9 @@ Comércio por grosso - Secção G, divisão 46, subclasses
 
 46370 Comércio por grosso de café, chá, cacau e especiarias.
 
-46381 Comércio por grosso de peixe, crustáceos e moluscos que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46381 Comércio por grosso de peixe, crustáceos e moluscos que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
-46382 Comércio por grosso de outros produtos alimentares, n. e. que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46382 Comércio por grosso de outros produtos alimentares, n. e. que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 46390 Comércio por grosso não especializado de produtos alimentares, de bebidas e tabaco.
 
@@ -1180,7 +1182,7 @@ Armazéns
 
 (a que se refere o n.º 1 do artigo 2.º)
 
-52101 Armazenagem frigorífica de géneros alimentícios que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+52101 Armazenagem frigorífica de géneros alimentícios que não exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 52102 Armazenagem não frigorífica de géneros alimentícios (CAE parcial).
 
@@ -1352,17 +1354,17 @@ Comércio por grosso - Secção G, divisão 46, subclasses
 
 46240 Comércio por grosso de peles e couro.
 
-46320 Comércio por grosso de carne e produtos à base de carne que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46320 Comércio por grosso de carne e produtos à base de carne que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
-46331 Comércio por grosso de leite, seus derivados e ovos que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46331 Comércio por grosso de leite, seus derivados e ovos que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
-46332 Comércio por grosso de gorduras alimentares que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46332 Comércio por grosso de gorduras alimentares que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 46350 Comércio por grosso de tabaco.
 
-46381 Comércio por grosso de peixe, crustáceos e moluscos que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46381 Comércio por grosso de peixe, crustáceos e moluscos que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
-46382 Comércio por grosso de outros produtos alimentares, n. e. que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+46382 Comércio por grosso de outros produtos alimentares, n. e. que exijam condições de temperatura controlada nos termos da alínea c) do n.º 2 do artigo 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 46410 Comércio por grosso de têxteis.
 
@@ -1590,17 +1592,17 @@ e) Regime Geral da Gestão de Resíduos - Decreto-Lei n.º 178/2006, de 5 de Set
 
 a) Higiene dos géneros alimentícios e comercialização de determinados produtos de origem animal destinados ao consumo humano:
 
-Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
+Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
-Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+Regulamento (CE) n.º 852/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
-Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
 Decreto-Lei n.º 111/2006, de 9 de Junho;
 
 Decreto-Lei n.º 113/2006, de 12 de Junho, alterado pelo Decreto-Lei n.º 223/2008, de 18 de Novembro;
 
-b) Estabelecimentos de comércio por grosso ou de armazenagem de géneros alimentícios de origem animal abrangidos pelo disposto na alínea b) do n.º 3 do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, e pelos artigos 1.º e 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril - Decreto-Lei n.º 370/99, de 18 de Setembro;
+b) Estabelecimentos de comércio por grosso ou de armazenagem de géneros alimentícios de origem animal abrangidos pelo disposto na alínea b) do n.º 3 do artigo 6.º do Regulamento (CE) n.º 852/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, e pelos artigos 1.º e 4.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril - Decreto-Lei n.º 370/99, de 18 de Setembro;
 
 c) Regulamento das condições higiénicas e técnicas a observar na distribuição e venda de carnes e seus produtos - Decreto-Lei n.º 147/2006, de 31 de Julho, alterado pelo Decreto-Lei n.º 207/2008, de 23 de Outubro;
 
@@ -1610,7 +1612,7 @@ e) Qualidade da água destinada ao consumo humano - Decreto-Lei n.º 306/2007, d
 
 4 - Requisitos a observar em estabelecimentos de comércio de produtos não alimentares, sujeitos a legislação específica:
 
-a) Estabelecimentos de comércio por grosso e a retalho de alimentos para animais abrangidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0183" title="Link para Regulamento da Comunidade Europeia">183/2005</a>, do Parlamento Europeu e do Conselho, de 12 de Janeiro - Decreto-Lei n.º 370/99, de 18 de Setembro, alterado pelos Decretos-Leis n.os 9/2002, de 24 de Janeiro, e 259/2007, de 17 de Julho.
+a) Estabelecimentos de comércio por grosso e a retalho de alimentos para animais abrangidos pelo Regulamento (CE) n.º 183/2005, do Parlamento Europeu e do Conselho, de 12 de Janeiro - Decreto-Lei n.º 370/99, de 18 de Setembro, alterado pelos Decretos-Leis n.os 9/2002, de 24 de Janeiro, e 259/2007, de 17 de Julho.
 
 5 - Requisitos a observar em estabelecimentos de prestação de serviços especializados:
 

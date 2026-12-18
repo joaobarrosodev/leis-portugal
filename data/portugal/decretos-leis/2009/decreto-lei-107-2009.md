@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/107/2009/p/cons/20100330/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-75033781
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-75033781
-  retrieved_at: '2026-10-22T12:07:15Z'
+  retrieved_at: '2026-12-18T10:20:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0987e2fdb01062298419784c44c7e38a5e935d652b31e437058cbf4f53983f99
+  source_sha256: cc29a77774c3b6c51ff349b0b88aa0d696ea06a42781ff433dd1eb6fc8be517c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:07:15Z'
+  generated_at: '2026-12-18T10:20:49Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-107-2009.versoes.json.
 reuse:
   status: permitted
@@ -117,6 +117,10 @@ relationships:
   target: celex:32000L0060
   label: null
   source: http://data.europa.eu/eli/dir/2000/60/oj
+- type: transposes
+  target: celex:32000L0060
+  label: null
+  source: null
 article_structure:
   article_count: 41
   section_count: 11
@@ -126,14 +130,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:07:15Z'
+  checked_at: '2026-12-18T10:20:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 107/2009
-
-Decreto-Lei n.º 107/2009
 
 de 15 de Maio
 
@@ -149,7 +151,7 @@ Já em 2002, através do Decreto Regulamentar n.º 3/2002, de 4 de Fevereiro, pr
 
 Os diplomas mencionados constituíram, até à data, o enquadramento legal para a classificação de um conjunto significativo de albufeiras de águas públicas de serviço público e para a elaboração e aprovação dos respectivos planos de ordenamento.
 
-Mais recentemente, a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, procedeu à transposição da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro, que estabelece um quadro de acção comunitário no domínio da política da água e tem como objectivo principal criar um enquadramento para a protecção das águas de superfície interiores, das águas de transição, das águas costeiras e das águas subterrâneas.
+Mais recentemente, a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, procedeu à transposição da Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, de 23 de Outubro, que estabelece um quadro de acção comunitário no domínio da política da água e tem como objectivo principal criar um enquadramento para a protecção das águas de superfície interiores, das águas de transição, das águas costeiras e das águas subterrâneas.
 
 A referida directiva estabelece, em particular, a obrigação de os Estados membros protegerem e melhorarem todas as massas de água por forma a alcançar um bom estado das águas, o mais tardar até Dezembro de 2015, tornando ainda mais premente a necessidade de se adoptarem, a nível nacional, medidas que, de forma eficaz e numa perspectiva preventiva, evitem e impeçam a degradação e a poluição dos recursos hídricos, nomeadamente das massas de água compostas pelas albufeiras, lagoas e lagos de águas públicas.
 

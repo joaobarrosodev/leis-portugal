@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/174/1998/p/cons/20150820/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-70054444
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-70054444
-  retrieved_at: '2026-10-22T12:01:38Z'
+  retrieved_at: '2026-12-18T10:07:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 04de47bfa4318df8c4a6af672ac023f72fe02939ba1470c8ed75a33816844ade
+  source_sha256: 8a4fe9e1841f0bf5428a6e5d6267bf964e90fed3da1b3b796bef11a37c994c69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:38Z'
+  generated_at: '2026-12-18T10:07:53Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-174-98.versoes.json.
 reuse:
   status: permitted
@@ -121,16 +121,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:38Z'
+  checked_at: '2026-12-18T10:07:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 174/98
-
-Decreto-Lei n.º 174/98
-
-de 27 de Junho
 
 A criação da Ordem dos Economistas, associação profissional de direito público, através da transformação da APEC - Associação Portuguesa de Economistas, associação de direito privado, responde à necessidade de valorizar a profissão de economista, a qual adquiriu, nos nossos dias, uma importância económica e social acentuada e, nessa medida, exige uma entidade que a discipline, salvaguarde valores e crie condições de enquadramento e valorização técnico-profissional.
 

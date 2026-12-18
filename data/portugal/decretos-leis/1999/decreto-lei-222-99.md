@@ -95,7 +95,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/222/1999/p/cons/20211231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34488075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34488075
-  retrieved_at: '2026-10-22T11:45:11Z'
+  retrieved_at: '2026-12-18T10:08:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -106,7 +106,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:11Z'
+  generated_at: '2026-12-18T10:08:33Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-222-99.versoes.json.
 reuse:
   status: permitted
@@ -168,6 +168,10 @@ relationships:
   target: celex:31997L0009
   label: null
   source: http://data.europa.eu/eli/dir/1997/9/oj
+- type: transposes
+  target: celex:31997L0009
+  label: null
+  source: null
 article_structure:
   article_count: 26
   section_count: 5
@@ -177,14 +181,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:11Z'
+  checked_at: '2026-12-18T10:08:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 222/99
 
-Com o presente decreto-lei é criado o Sistema de Indemnização aos Investidores, transpondo-se para a ordem jurídica portuguesa a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0009" title="Link para Directiva da Comunidade Europeia">97/9/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Março. A preservação da confiança no sistema financeiro e a protecção dos interesses de todos os que a ele recorrem, na perspectiva de aplicação das suas poupanças, constituem elementos fundamentais para a realização e bom funcionamento do mercado interno dos serviços financeiros.
+Com o presente decreto-lei é criado o Sistema de Indemnização aos Investidores, transpondo-se para a ordem jurídica portuguesa a Directiva n.º 97/9/CE, do Parlamento Europeu e do Conselho, de 3 de Março. A preservação da confiança no sistema financeiro e a protecção dos interesses de todos os que a ele recorrem, na perspectiva de aplicação das suas poupanças, constituem elementos fundamentais para a realização e bom funcionamento do mercado interno dos serviços financeiros.
 
 Em paralelo com a protecção já conferida pelo Fundo de Garantia de Depósitos, cujo limite máximo de garantia se ajusta, o Sistema tem em vista diferentes tipos de operações sobre valores mobiliários e outros instrumentos financeiros, conferindo aos investidores meios efectivos de ressarcimento de direitos que não possam ser satisfeitos devido à situação financeira da entidade prestadora dos serviços de investimento, quer seja uma instituição de crédito, quer seja uma empresa de investimento, que sejam participantes do Sistema.
 
@@ -216,7 +220,7 @@ Assim, nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o 
 
 a) «Empresa de investimento», uma empresa de investimento tal como definida no Regime das Empresas de Investimento;
 
-b) Instrumentos financeiros: os indicados na secção B do anexo à Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio;
+b) Instrumentos financeiros: os indicados na secção B do anexo à Directiva n.º 93/22/CEE, do Conselho, de 10 de Maio;
 
 c) Operações de investimento: qualquer serviço de investimento nos termos previstos no n.º 1 do artigo 199.º-A do RGIC e o serviço de custódia e administração de um ou mais instrumentos financeiros;
 

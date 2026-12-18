@@ -44,16 +44,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1997-01-28'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-32-a-97.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-07-02'
   versions:
   - date: '1997-01-28'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/32-a/1997/p/cons/19981204/pt/html
@@ -68,19 +73,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/32-a/1997/p/cons/19981204/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-870757885
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-870757885
-  retrieved_at: '2026-10-22T13:10:28Z'
+  retrieved_at: '2026-12-18T10:07:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-07-02T00:00:00Z'
 integrity:
-  source_sha256: f2fab2f2e3cee0066b3c477f3eb4e7c9c63d84df0c6fdc3e96f54cce0b2157dc
+  source_sha256: f257361d2c12fae4c80c8465e3f3f15c76b8a05c4eb17952ed99b04991d40e30
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:10:28Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-32-a-97.versoes.json.
+  generated_at: '2026-12-18T10:07:04Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-32-a-97.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -144,16 +149,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:10:28Z'
+  checked_at: '2026-12-18T10:07:04Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 32-A/97
-
-Decreto-Lei n.º 32-A/97
-
-de 28 de Janeiro
 
 As encefalopatias espongiformes constituem quadros nosológicos de extrema gravidade, quer no animal, quer no homem, não sendo conhecido, por enquanto, qualquer tratamento.
 
@@ -226,6 +227,18 @@ c) Suspensão das autorizações, licenças ou alvarás.
 a) 40% para o Serviço Nacional de Saúde;
 
 b) 60% para o INFARMED, Direcção-Geral da Saúde, Direcção-Geral de Veterinária ou Direcção-Geral da Fiscalização e Controlo da Qualidade Alimentar, consoante as respectivas áreas de fiscalização.
+
+Visto e aprovado em Conselho de Ministros de 21 de Novembro de 1996. - António Manuel de Oliveira Guterres - Augusto Carlos Serra Ventura Mateus - Fernando Manuel Van-Zeller Gomes da Silva - Maria de Belém Roseira Martins Coelho Henriques de Pina - Elisa Maria da Costa Guimarães Ferreira.
+
+Promulgado em 27 de Janeiro de 1997.
+
+Publique-se.
+
+O Presidente da República, JORGE SAMPAIO.
+
+Referendado em 27 de Janeiro de 1997.
+
+O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
 ## Anexo
 

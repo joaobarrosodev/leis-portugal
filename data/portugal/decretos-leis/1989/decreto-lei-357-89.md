@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/357/1989/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-155903299
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-155903299
-  retrieved_at: '2026-10-22T12:37:41Z'
+  retrieved_at: '2026-12-18T10:03:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 918042a456006f0196a019cd0900f926f50cd689148dd7b61990cf4429ae95ed
+  source_sha256: 648af89b86646baa16f7f65d2fdfd54b9003b8219098add4e238cdde2e952dfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:41Z'
+  generated_at: '2026-12-18T10:03:10Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-357-89.versoes.json.
 reuse:
   status: permitted
@@ -117,16 +117,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:41Z'
+  checked_at: '2026-12-18T10:03:10Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 357/89
-
-Decreto-Lei n.º 357/89
-
-de 17 de Outubro
 
 O direito dos consumidores à informação e à protecção dos seus interesses económicos e a proibição de todas as formas de publicidade oculta, indirecta ou dolosa, foram já objecto da indispensável disciplina básica com a publicação da Lei n.º 29/81, de 22 de Agosto - Lei de Defesa do Consumidor -, em cujos artigos 3.º e 9.º se estabelece o direito do consumidor à protecção contra as práticas desleais ou irregulares e contra o risco de lesão dos seus interesses e o direito à informação sobre as características essenciais dos bens ou serviços que lhe são fornecidos.
 
@@ -134,7 +130,7 @@ No sector do vidro - cristal e vidro sonoro verifica-se, porém, que, muitas vez
 
 Os referidos produtos foram, aliás, objecto de uma directiva comunitária cuja introdução na nossa ordem jurídica se impõe.
 
-O presente diploma destina-se pois, em execução da Lei n.º 29/81, de 22 de Agosto, e de acordo com a Directiva do Conselho <a href="eurlex.asp?ano=1969&id=369L0493" title="Link para Directiva da Comunidade Europeia">69/493/CEE</a>, de 15 de Dezembro de 1969, a estabelecer as regras necessárias para assegurar aqueles direitos dos consumidores e simultaneamente a concorrência leal no sector, protegendo os fabricantes que produzem de acordo com as disposições constantes da citada directiva.
+O presente diploma destina-se pois, em execução da Lei n.º 29/81, de 22 de Agosto, e de acordo com a Directiva do Conselho 69/493/CEE, de 15 de Dezembro de 1969, a estabelecer as regras necessárias para assegurar aqueles direitos dos consumidores e simultaneamente a concorrência leal no sector, protegendo os fabricantes que produzem de acordo com as disposições constantes da citada directiva.
 
 Assim:
 

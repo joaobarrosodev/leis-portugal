@@ -584,7 +584,8 @@
     "175216966",
     "175216967",
     "175216968"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -593,8 +594,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2021-12-15",
-   "changed_by": [],
-   "markdown": "Lei n.º 38/2012\n\nde 28 de agosto\n\nAprova a lei antidopagem no desporto, adotando na ordem jurídica interna as regras estabelecidas no Código Mundial Antidopagem\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15"
+   ],
+   "markdown": "de 28 de agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15"
   },
   "58888721": {
    "fragment_id": "58888817",
@@ -1370,7 +1373,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 38/2012\n\nde 28 de agosto\n\nAprova a lei antidopagem no desporto, adotando na ordem jurídica interna as regras estabelecidas no Código Mundial Antidopagem\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 28 de agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "70016022": {
    "fragment_id": "58888819",

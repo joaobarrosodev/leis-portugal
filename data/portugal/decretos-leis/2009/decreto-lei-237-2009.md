@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/237/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34513775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34513775
-  retrieved_at: '2026-10-22T11:47:47Z'
+  retrieved_at: '2026-12-18T10:20:06Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ca52f2bfd3782a5c17db3db24b5fa70f5db2a0052a57fc401a453cfee4ce7fbe
+  source_sha256: 4e3ab7ba750ba3485f9c989b6c336b4e4ff2d821131e666f1d456421e6daad82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:47Z'
+  generated_at: '2026-12-18T10:20:06Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-237-2009.versoes.json.
 reuse:
   status: permitted
@@ -131,16 +131,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:47Z'
+  checked_at: '2026-12-18T10:20:06Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 237/2009
-
-Decreto-Lei n.º 237/2009
-
-de 15 de Setembro
 
 O Decreto-Lei n.º 232/99, de 24 de Junho, estabelece as normas relativas ao fabrico, autorização de introdução no mercado, armazenamento, comercialização e utilização de produtos de uso veterinário.
 
@@ -434,13 +430,13 @@ d) Comprovativo do pagamento da taxa.
 
 1 - O nome de fantasia proposto para cada PUV deve ser único e inconfundível, não podendo ser susceptível de criar equívocos quanto ao próprio produto, a outros PUV, a biocidas de uso veterinário ou a medicamentos veterinários.
 
-2 - Para que seja atribuída a autorização de venda a um PUV coadjuvante de acções terapêuticas ou profilácticas destinado a animais de exploração, este apenas pode conter substâncias activas que figurem nos anexos i, ii ou iii do Regulamento CEE n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, e respectivas alterações, ou que constem do Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0434" title="Link para Regulamento da Comunidade Europeia">434/97</a>, do Conselho, de 3 de Março.
+2 - Para que seja atribuída a autorização de venda a um PUV coadjuvante de acções terapêuticas ou profilácticas destinado a animais de exploração, este apenas pode conter substâncias activas que figurem nos anexos i, ii ou iii do Regulamento CEE n.º 2377/90, do Conselho, de 26 de Junho, e respectivas alterações, ou que constem do Regulamento (CE) n.º 434/97, do Conselho, de 3 de Março.
 
 3 - Em derrogação do número anterior, pode ser autorizada a venda de um PUV que contenha:
 
-a) Substâncias activas não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, desde que seja destinado a equídeos relativamente aos quais tenha sido declarado, nos termos da legislação vigente relativa à identificação, registo e circulação animal, que os mesmos não se destinam ao consumo humano;
+a) Substâncias activas não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, do Conselho, de 26 de Junho, desde que seja destinado a equídeos relativamente aos quais tenha sido declarado, nos termos da legislação vigente relativa à identificação, registo e circulação animal, que os mesmos não se destinam ao consumo humano;
 
-b) Substâncias activas não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, destinado a espécies animais para as quais não está estabelecido limite máximo de resíduos (LMR), desde que se estabeleçam intervalos de segurança adequados de acordo com as directrizes de extrapolação de LMR em vigor ou, na impossibilidade de extrapolação, sejam fixados intervalos de segurança não inferiores a:
+b) Substâncias activas não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, do Conselho, de 26 de Junho, destinado a espécies animais para as quais não está estabelecido limite máximo de resíduos (LMR), desde que se estabeleçam intervalos de segurança adequados de acordo com as directrizes de extrapolação de LMR em vigor ou, na impossibilidade de extrapolação, sejam fixados intervalos de segurança não inferiores a:
 
 i) 7 dias para os ovos;
 
@@ -696,7 +692,7 @@ e) Se verifique que as indicações fornecidas no processo que acompanha o pedid
 
 f) Não tenham as composições qualitativa e ou quantitativa declaradas;
 
-g) Sempre que, sendo destinado a animais de exploração, contenha substâncias activas ou excipientes incluídos no anexo iv do Regulamento CEE n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, ou em qualquer legislação restritiva de uso dessa substância;
+g) Sempre que, sendo destinado a animais de exploração, contenha substâncias activas ou excipientes incluídos no anexo iv do Regulamento CEE n.º 2377/90, do Conselho, de 26 de Junho, ou em qualquer legislação restritiva de uso dessa substância;
 
 h) Seja apresentado para uma utilização interdita por legislação comunitária ou nacional.
 

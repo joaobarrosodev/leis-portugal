@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/34/2009/p/cons/20100607/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-152942885
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-152942885
-  retrieved_at: '2026-10-22T12:36:38Z'
+  retrieved_at: '2026-12-18T10:19:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: de740c88fdf54dc165123b54c66816518d3eb000f2f5659d84068cb1881939cb
+  source_sha256: 2602c36f4cb227da31110e6159a1866c7bf41f4189804d8a9932cde455095a9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:38Z'
+  generated_at: '2026-12-18T10:19:53Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-34-2009.versoes.json.
 reuse:
   status: permitted
@@ -139,14 +139,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:38Z'
+  checked_at: '2026-12-18T10:19:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 34/2009
-
-Decreto-Lei n.º 34/2009
 
 de 6 de Fevereiro
 
@@ -158,7 +156,7 @@ Concretamente, os Estados membros foram convidados a tomar várias medidas de re
 
 Nessa linha, o Conselho Europeu, reunido em Bruxelas, em 11 e 12 de Dezembro de 2008, aprovou um plano de relançamento da economia europeia que, no que diz respeito às medidas que são da competência da União Europeia, decidiu apoiar, em particular, o recurso, em 2009 e 2010, aos procedimentos acelerados previstos nas directivas relativas aos contratos públicos, para a rápida execução dos projectos públicos de grande envergadura.
 
-Também a Comissão Europeia veio reconhecer que a natureza excepcional da actual situação económica exige que a concretização dos pertinentes investimentos públicos revista um carácter de urgência, sendo, por isso, plenamente justificável a adopção dos procedimentos de contratação pública mais céleres previstos na legislação comunitária, designadamente na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços. A Comissão Europeia considera ainda que a aceleração dos procedimentos de adjudicação permitirá aos Estados membros desenvolver iniciativas de fomento da economia, através da rápida execução de grandes projectos de investimento público.
+Também a Comissão Europeia veio reconhecer que a natureza excepcional da actual situação económica exige que a concretização dos pertinentes investimentos públicos revista um carácter de urgência, sendo, por isso, plenamente justificável a adopção dos procedimentos de contratação pública mais céleres previstos na legislação comunitária, designadamente na Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços. A Comissão Europeia considera ainda que a aceleração dos procedimentos de adjudicação permitirá aos Estados membros desenvolver iniciativas de fomento da economia, através da rápida execução de grandes projectos de investimento público.
 
 Na sequência do Conselho Europeu atrás referido, o Conselho de Ministros de 13 de Dezembro de 2008 aprovou a «Iniciativa para o Investimento e o Emprego» destinada a minimizar os efeitos da crise financeira e económica internacional e a permitir o relançamento da economia portuguesa através de um plano de investimento público integrando um conjunto de medidas especialmente dirigidas às áreas prioritárias para o desenvolvimento do País e com reflexos especialmente positivos na promoção do emprego.
 
@@ -236,9 +234,9 @@ O disposto no artigo anterior aplica-se, com as necessárias adaptações, ao pr
 
 ###### Artigo 5.º — Regime do procedimento de ajuste directo
 
-1 - A escolha do ajuste directo nos termos do n.º 2 do artigo 1.º permite a celebração de contratos de empreitada de obras públicas de valor inferior ao referido na alínea c) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, independentemente da natureza da entidade adjudicante.
+1 - A escolha do ajuste directo nos termos do n.º 2 do artigo 1.º permite a celebração de contratos de empreitada de obras públicas de valor inferior ao referido na alínea c) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, independentemente da natureza da entidade adjudicante.
 
-2 - Sem prejuízo do disposto na alínea a) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, a escolha do ajuste directo nos termos do presente decreto-lei permite a celebração de contratos de locação ou aquisição de bens móveis e de aquisição de serviços de valor inferior ao referido na alínea b) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, incluindo os contratos referidos nas alíneas a) e b) do n.º 2 do artigo 20.º do Código dos Contratos Públicos, independentemente da natureza da entidade adjudicante.
+2 - Sem prejuízo do disposto na alínea a) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, a escolha do ajuste directo nos termos do presente decreto-lei permite a celebração de contratos de locação ou aquisição de bens móveis e de aquisição de serviços de valor inferior ao referido na alínea b) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, incluindo os contratos referidos nas alíneas a) e b) do n.º 2 do artigo 20.º do Código dos Contratos Públicos, independentemente da natureza da entidade adjudicante.
 
 3 - No caso de contratos de empreitada ou de concessão de obras públicas destinados à melhoria da eficiência energética de edifícios públicos, a escolha do ajuste directo só permite a celebração de contratos de valor inferior a (euro) 2 000 000.
 

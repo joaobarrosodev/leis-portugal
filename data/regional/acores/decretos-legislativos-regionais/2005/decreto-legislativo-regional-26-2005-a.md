@@ -83,18 +83,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/26/2005/a/cons/20180103/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2005-164920244
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2005-164920244
-  retrieved_at: '2026-10-22T12:42:28Z'
+  retrieved_at: '2026-12-18T10:01:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 33b37b18721c436d9665ba2ccbe1f1ed97a5cbeaaecbebda6765afa3f404d06a
+  source_sha256: e7e370856af14904d4e586c8af024e34df9e81a7d8e4f17a3cf74a52933a9fe8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:42:28Z'
+  generated_at: '2026-12-18T10:01:54Z'
   notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-26-2005-a.versoes.json.
 reuse:
   status: permitted
@@ -168,14 +168,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:42:28Z'
+  checked_at: '2026-12-18T10:01:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 26/2005/A
-
-Decreto Legislativo Regional n.º 26/2005/A
 
 Estatuto do Ensino Particular, Cooperativo e Solidário
 
@@ -247,7 +245,7 @@ m) «Infantário» o estabelecimento de educação onde funcione, em simultâneo
 
 n) «Jardim-de-infância» o estabelecimento de educação frequentado por crianças com idades compreendidas entre os 3 anos e a idade de ingresso no ensino básico;
 
-o) «Nível de formação profissional» um dos níveis a que se refere o anexo da Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
+o) «Nível de formação profissional» um dos níveis a que se refere o anexo da Decisão n.º 85/368/CEE, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
 
 p) «Valência educativa privada» a valência educativa de qualquer natureza, incluindo as creches, infantários e centros de actividades de tempos livres, pertencente a um estabelecimento de educação ou de ensino dos sectores particular, cooperativo ou solidário.
 

@@ -99,18 +99,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/854/1994/p/cons/20140314/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1994-115596636
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1994-115596636
-  retrieved_at: '2026-10-22T12:20:05Z'
+  retrieved_at: '2026-12-18T10:31:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7129355063a44a32169deb3af33bc9ca396a700e1f97bde074378f85fc3cdd01
+  source_sha256: c8a279271ec8b0d053d0c40b74f74a6c785b84ad99d39abde8133d76350b54a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:20:05Z'
+  generated_at: '2026-12-18T10:31:31Z'
   notes: 4 versão(ões); histórico completo em portaria-854-94.versoes.json.
 reuse:
   status: permitted
@@ -166,18 +166,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:20:05Z'
+  checked_at: '2026-12-18T10:31:31Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 854/94
 
-Portaria n.º 854/94
-
-de 22 de Setembro
-
-Considerando o Decreto-Lei n.º 31/94, de 5 de Fevereiro, que estabelece as condições de aplicação do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2079" title="Link para Regulamento da Comunidade Europeia">2079/92</a>, do Conselho, de 30 de Junho, que institui um regime de ajudas à reforma antecipada na agricultura;
+Considerando o Decreto-Lei n.º 31/94, de 5 de Fevereiro, que estabelece as condições de aplicação do Regulamento (CEE) n.º 2079/92, do Conselho, de 30 de Junho, que institui um regime de ajudas à reforma antecipada na agricultura;
 
 Considerando que o referido regime de ajudas tem por objectivo proporcionar um rendimento adequado aos agricultores idosos que cessem a actividade agrícola e contribuir para a reestruturação das explorações;
 

@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/741/2009/p/cons/20151012/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-67388750
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-67388750
-  retrieved_at: '2026-10-22T12:00:03Z'
+  retrieved_at: '2026-12-18T10:33:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 39c91646e5dbba7f890ae91e440a0c0d171131d709957fef5823999780a342ef
+  source_sha256: c8dea0a347da2b1f04f8bb18945001ab20bc6553065a2ff1562969106648a5a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:03Z'
+  generated_at: '2026-12-18T10:33:09Z'
   notes: 2 versão(ões); histórico completo em portaria-741-2009.versoes.json.
 reuse:
   status: permitted
@@ -122,22 +122,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:03Z'
+  checked_at: '2026-12-18T10:33:09Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 741/2009
 
-Portaria n.º 741/2009
-
 de 10 de Julho
 
-Com a aprovação do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, do Conselho, de 29 de Abril, o sector vitivinícola passa a estar sujeito a uma nova organização comum de mercado (OCM), que pretende garantir uma maior flexibilidade das regras aplicáveis e uma adaptação à nova situação económica, designadamente o equilíbrio entre a oferta e a procura, permitindo uma maior competitividade do sector a longo prazo.
+Com a aprovação do Regulamento (CE) n.º 479/2008, do Conselho, de 29 de Abril, o sector vitivinícola passa a estar sujeito a uma nova organização comum de mercado (OCM), que pretende garantir uma maior flexibilidade das regras aplicáveis e uma adaptação à nova situação económica, designadamente o equilíbrio entre a oferta e a procura, permitindo uma maior competitividade do sector a longo prazo.
 
 Considerando que foram previstas determinadas medidas relativas à gestão do potencial vitícola, em particular as restrições à plantação a médio prazo e a reconversão e reestruturação da vinha, há que promover uma utilização eficaz dos direitos de plantação.
 
-É preocupação do Governo salvaguardar o património vitícola nacional através de uma eficiente gestão do potencial vitícola, devendo, para o efeito, ser criado um regime de reservas, nos termos do artigo 93.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, do Conselho, de 29 de Abril, de modo a permitir uma melhor adaptação dos direitos de plantação às necessidades regionais, contribuindo para atenuar os efeitos das restrições à plantação, manter e valorizar o património vitícola nacional, melhorando a estrutura fundiária e os encepamentos e contribuindo para a melhoria da qualidade dos vinhos.
+É preocupação do Governo salvaguardar o património vitícola nacional através de uma eficiente gestão do potencial vitícola, devendo, para o efeito, ser criado um regime de reservas, nos termos do artigo 93.º do Regulamento (CE) n.º 479/2008, do Conselho, de 29 de Abril, de modo a permitir uma melhor adaptação dos direitos de plantação às necessidades regionais, contribuindo para atenuar os efeitos das restrições à plantação, manter e valorizar o património vitícola nacional, melhorando a estrutura fundiária e os encepamentos e contribuindo para a melhoria da qualidade dos vinhos.
 
 Assim:
 
@@ -145,7 +143,7 @@ Ao abrigo do disposto no artigo 2.º do Decreto-Lei n.º 83/97, de 9 de Abril, a
 
 ###### Artigo 1.º — Objecto
 
-A presente portaria estabelece, para o território do continente e das Regiões Autónomas dos Açores e da Madeira, a constituição das reservas de direitos de plantação, nos termos a que se refere o artigo 93.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, do Conselho, de 29 de Abril.
+A presente portaria estabelece, para o território do continente e das Regiões Autónomas dos Açores e da Madeira, a constituição das reservas de direitos de plantação, nos termos a que se refere o artigo 93.º do Regulamento (CE) n.º 479/2008, do Conselho, de 29 de Abril.
 
 ###### Artigo 2.º — Constituição da reserva
 
@@ -157,7 +155,7 @@ b) Região Autónoma dos Açores;
 
 c) Região Autónoma da Madeira.
 
-2 - Para cada uma das reservas referidas no n.º 1 são integrados os direitos a que se refere o n.º 3 do artigo 93.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, do Conselho, provenientes, respectivamente, de cada uma das Regiões referidas no artigo 1.º
+2 - Para cada uma das reservas referidas no n.º 1 são integrados os direitos a que se refere o n.º 3 do artigo 93.º do Regulamento (CE) n.º 479/2008, do Conselho, provenientes, respectivamente, de cada uma das Regiões referidas no artigo 1.º
 
 3 - Por despacho do membro do Governo que tutela a área da agricultura podem ser autorizadas transferências de direitos de plantação entre reservas.
 
@@ -175,7 +173,7 @@ Compete ao IVV, I. P.:
 
 a) Gerir a reserva de direitos de plantação no território do continente;
 
-b) Integrar na reserva do território do continente os direitos a que se refere o n.º 3 do artigo 93.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0479" title="Link para Regulamento da Comunidade Europeia">479/2008</a>, do Conselho, de 29 de Abril;
+b) Integrar na reserva do território do continente os direitos a que se refere o n.º 3 do artigo 93.º do Regulamento (CE) n.º 479/2008, do Conselho, de 29 de Abril;
 
 c) Prestar à Comissão Europeia as informações relativas ao funcionamento das três reservas.
 
