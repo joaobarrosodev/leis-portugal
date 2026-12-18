@@ -261,6 +261,35 @@ def test_restarted_numbering_without_annex_heading_opens_an_implicit_part():
     assert [article.anchor for article in parse_articles(repeated)] == ["art-1", "art-2", "art-2-2"]
 
 
+def test_article_after_an_annex_table_that_continues_the_numbering_stays_in_the_diploma():
+    # Lei n.º 32-B/2002 (OE 2003): na versão consolidada do DRE, o «QUADRO ANEXO» vem antes dos artigos 75.º e 76.º.
+    text = (
+        "###### Artigo 73.º — Missões humanitárias\n\nA.\n\n###### Artigo 74.º — Fiscalização prévia\n\nB.\n\n"
+        "## QUADRO ANEXO — Fundos e serviços que perdem a autonomia financeira em 2003\n\n(a que se refere o artigo 3.º)\n\n"
+        "###### Artigo 75.º — Transferências do PIDDAC\n\nC.\n\n"
+        "###### Artigo 76.º — Entrada em vigor\n\nA presente lei entra em vigor no dia 1 de Janeiro de 2003.\n\n"
+        "Aprovada em 14 de Novembro de 2002.\n\n## ANEXO\n\n(ver do MAPA I ao MAPA XXI no documento original)\n"
+    )
+    articles = parse_articles(text)
+    assert [article.anchor for article in articles] == ["art-73", "art-74", "art-75", "art-76"]
+    eif = extract(articles, text, publication="2002-12-30")
+    assert (eif.date, eif.method, eif.article) == ("2003-01-01", "clausula", "art-76")
+
+
+def test_annex_with_its_own_numbering_keeps_its_articles():
+    # O anexo que recomeça no 1.º, ou cujo primeiro artigo não é o seguinte ao último do diploma, fica como estava.
+    restarted = "###### Artigo 1.º — A\n\nA.\n\n###### Artigo 2.º — B\n\nB.\n\n## ANEXO — Regulamento\n\n###### Artigo 1.º — C\n\nC.\n"
+    assert [article.anchor for article in parse_articles(restarted)] == ["art-1", "art-2", "anexo-regulamento/art-1"]
+    other = "###### Artigo 1.º — A\n\nA.\n\n###### Artigo 2.º — B\n\nB.\n\n## ANEXO — Regulamento\n\n###### Artigo 5.º — C\n\nC.\n"
+    assert [article.anchor for article in parse_articles(other)] == ["art-1", "art-2", "anexo-regulamento/art-5"]
+    # Depois de o anexo ter um artigo seu, a numeração do diploma já não o tira de lá.
+    own = (
+        "###### Artigo 1.º — A\n\nA.\n\n###### Artigo 2.º — B\n\nB.\n\n## ANEXO — Regulamento\n\n"
+        "###### Artigo 1.º — C\n\nC.\n\n###### Artigo 3.º — D\n\nD.\n"
+    )
+    assert [article.anchor for article in parse_articles(own)] == ["art-1", "art-2", "anexo-regulamento/art-1", "anexo-regulamento/art-3"]
+
+
 # ------------------------------------------------------------- entrada em vigor
 
 

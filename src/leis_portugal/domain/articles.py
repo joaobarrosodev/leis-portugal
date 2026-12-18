@@ -16,7 +16,10 @@ n.º 7/2009, tem o seu próprio artigo 3.º), por isso cada artigo pertence a um
 o diploma (`""`) ou um anexo. Um anexo começa num título de nível 2 que não seja uma
 divisão (`## Anexo — …`, `## ANEXO I`, mas também `## CÓDIGO DO IMPOSTO…`, como no
 Decreto-Lei n.º 198/2001) ou, no texto corrido, numa linha `ANEXO`. Quando a numeração
-recomeça sem nenhum título, abre-se uma parte implícita (`parte-2`).
+recomeça sem nenhum título, abre-se uma parte implícita (`parte-2`). Um quadro anexo a meio
+do articulado não leva os artigos que vêm depois: se o primeiro título de artigo a seguir ao
+título do anexo continua a numeração do diploma (o 75.º depois do 74.º, na Lei n.º 32-B/2002),
+o artigo é do diploma.
 
 O id de um artigo é `<id do registo>#<parte>/<artigo>`, p. ex.
 `pt:dre:602073:por#anexo-codigo-do-trabalho/art-3` ou `pt:dre:602073:por#art-14`.
@@ -183,6 +186,7 @@ class _Builder:
         self.slug = ""
         self.slugs: set[str] = {""}
         self.keys: set[str] = set()
+        self.main_keys = self.keys
         self.implicit = 1
         self.current: Article | None = None
         self.lines: list[str] = []
@@ -201,6 +205,21 @@ class _Builder:
             candidate, counter = f"{base}-{counter}", counter + 1
         self.slugs.add(candidate)
         self.part, self.slug, self.keys = title, candidate, set()
+
+    def resume_main(self, number: str) -> bool:
+        """Volta ao diploma quando o primeiro artigo depois do título de um anexo continua a numeração
+        do diploma: o anexo era um quadro a meio do articulado (o «QUADRO ANEXO» antes dos artigos
+        75.º e 76.º da Lei n.º 32-B/2002)."""
+        if not self.slug or self.current is not None or not self.articles:
+            return False
+        last = self.articles[-1]
+        if last.part_slug != "" or last.kind != "artigo":
+            return False
+        before, new = number_slug(last.number), number_slug(number)
+        if not (before.isdigit() and new.isdigit() and int(new) == int(before) + 1 and int(before) >= 2):
+            return False
+        self.part, self.slug, self.keys = "", "", self.main_keys
+        return True
 
     def open_article(self, kind: str, number: str, heading: str, method: str, *, quoted: bool = False, line: str = "") -> None:
         self.close()
@@ -324,9 +343,12 @@ def _parse_headings(lines: list[str]) -> list[Article]:
                 heading_text = (article.group("heading") or article.group("heading2") or "").strip()
                 # Textos antigos põem o próprio texto no título ("###### ARTIGO 30.º — É facultado…").
                 body_in_heading = len(heading_text) > 200
+                kind, number = _canonical_label(article.group("label")), _clean_number(article.group("number"))
+                if kind == "artigo":
+                    builder.resume_main(number)
                 builder.open_article(
-                    _canonical_label(article.group("label")),
-                    _clean_number(article.group("number")),
+                    kind,
+                    number,
                     "" if body_in_heading else heading_text,
                     "titulo",
                 )
