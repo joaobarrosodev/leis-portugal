@@ -1,0 +1,41 @@
+# Consolidados que a recolha semanal (scripts/consolidados_semanais.sh) põe à frente quando
+# a última recolha tem mais de 7 dias: a Constituição e os códigos medidos contra o DRE
+# (DIPLOMAS em scripts/verificar_texto_dre.py). Um caminho por linha.
+data/portugal/constituicao/1976/decreto-aprovacao-constituicao-1976-04-10-502635.md  # Constituição da República Portuguesa
+data/portugal/decretos-leis/1966/decreto-lei-47344.md  # Código Civil
+data/portugal/leis/2009/lei-7-2009.md  # Código do Trabalho
+data/portugal/leis/2006/lei-6-2006.md  # NRAU
+data/portugal/decretos-leis/1995/decreto-lei-48-95.md  # Código Penal
+data/portugal/decretos-leis/1987/decreto-lei-78-87.md  # Código de Processo Penal
+data/portugal/leis/2013/lei-41-2013.md  # Código de Processo Civil
+data/portugal/decretos-leis/1999/decreto-lei-480-99.md  # Código de Processo do Trabalho
+data/portugal/leis/2009/lei-115-2009.md  # Código da Execução das Penas
+data/portugal/leis/2003/lei-100-2003.md  # Código de Justiça Militar
+data/portugal/leis/2014/lei-82-e-2014.md  # Código do IRS
+data/portugal/leis/2014/lei-2-2014.md  # Código do IRC
+data/portugal/decretos-leis/2008/decreto-lei-102-2008.md  # Código do IVA
+data/portugal/decretos-leis/2003/decreto-lei-287-2003.md  # Códigos do IMI e do IMT
+data/portugal/leis/1999/lei-150-99.md  # Código do Imposto do Selo
+data/portugal/leis/2007/lei-22-a-2007.md  # Códigos do ISV e do IUC
+data/portugal/decretos-leis/2010/decreto-lei-73-2010.md  # Código dos IEC
+data/portugal/decretos-leis/1998/decreto-lei-398-98.md  # Lei Geral Tributária
+data/portugal/decretos-leis/1999/decreto-lei-433-99.md  # Código de Procedimento e de Processo Tributário
+data/portugal/leis/2009/lei-110-2009.md  # Código dos Regimes Contributivos
+data/portugal/decretos-leis/2015/decreto-lei-4-2015.md  # Código do Procedimento Administrativo
+data/portugal/leis/2002/lei-15-2002.md  # Código de Processo nos Tribunais Administrativos
+data/portugal/leis/2014/lei-35-2014.md  # Lei Geral do Trabalho em Funções Públicas
+data/portugal/decretos-leis/2008/decreto-lei-18-2008.md  # Código dos Contratos Públicos
+data/portugal/leis/1999/lei-168-99.md  # Código das Expropriações
+data/portugal/leis/2013/lei-72-2013.md  # Código da Estrada
+data/portugal/decretos-leis/1986/decreto-lei-262-86.md  # Código das Sociedades Comerciais
+data/portugal/decretos-leis/2004/decreto-lei-53-2004.md  # Código da Insolvência
+data/portugal/decretos-leis/1999/decreto-lei-486-99.md  # Código dos Valores Mobiliários
+data/portugal/leis/2015/lei-119-2015.md  # Código Cooperativo
+data/portugal/decretos-leis/1986/decreto-lei-403-86.md  # Código do Registo Comercial
+data/portugal/decretos-leis/1984/decreto-lei-224-84.md  # Código do Registo Predial
+data/portugal/decretos-leis/1995/decreto-lei-131-95.md  # Código do Registo Civil
+data/portugal/decretos-leis/1995/decreto-lei-207-95.md  # Código do Notariado
+data/portugal/decretos-leis/2018/decreto-lei-110-2018.md  # Código da Propriedade Industrial
+data/portugal/decretos-leis/1985/decreto-lei-63-85.md  # Código do Direito de Autor
+data/portugal/decretos-leis/1990/decreto-lei-330-90.md  # Código da Publicidade
+data/portugal/leis/2015/lei-139-2015.md  # Estatuto da Ordem dos Contabilistas Certificados

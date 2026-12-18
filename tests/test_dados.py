@@ -341,3 +341,45 @@ def test_enviar_manda_os_ficheiros_antes_do_manifesto_e_limpa(tmp_path, alojamen
         ("commit", apagados),
         ("squash",),
     ]
+
+
+def test_extras_vao_com_a_publicacao_e_a_app_so_os_descarrega_quando_mudam(tmp_path, alojamento):
+    pub, pedidos = alojamento
+    auditoria = tmp_path / "auditoria"
+    auditoria.mkdir()
+    vigencia = auditoria / "vigencia-revista.jsonl"
+    vigencia.write_text('{"id": "pt:dre:1:por", "marca": "nao_vigora"}\n', encoding="utf-8")
+    manifesto, enviar = _publicar(tmp_path, A, "2026-11-01", extras=[vigencia])
+    assert [f.name for f in enviar] == ["completo-2026-11-01.sqlite.gz", "vigencia-revista.jsonl", "versao.json"]
+    assert [e["nome"] for e in manifesto["extras"]] == ["vigencia-revista.jsonl"]
+    assert "vigencia-revista.jsonl" in dados.nomes_a_manter(manifesto)
+    app = tmp_path / "app"
+    dados.descarregar(app)
+    assert (app / "vigencia-revista.jsonl").read_text(encoding="utf-8") == vigencia.read_text(encoding="utf-8")
+
+    # Sem mudanças: não se volta a descarregar.
+    pedidos.clear()
+    dados.descarregar(app)
+    assert pedidos == [("versao.json", {})] or all(n != "vigencia-revista.jsonl" for n, _ in pedidos)
+
+    # O ficheiro muda num delta: a app descarrega o delta e o extra novo.
+    vigencia.write_text('{"id": "pt:dre:2:por", "marca": "nao_vigora"}\n', encoding="utf-8")
+    manifesto, enviar = _publicar(tmp_path, B, "2026-11-08", limite=10, extras=[vigencia])
+    assert manifesto["deltas"] and [e["nome"] for e in manifesto["extras"]] == ["vigencia-revista.jsonl"]
+    pedidos.clear()
+    dados.descarregar(app)
+    assert "vigencia-revista.jsonl" in [n for n, _ in pedidos]
+    assert "pt:dre:2:por" in (app / "vigencia-revista.jsonl").read_text(encoding="utf-8")
+
+
+def test_extra_com_nome_desconhecido_e_ignorado(tmp_path, alojamento):
+    pub, pedidos = alojamento
+    manifesto, _ = _publicar(tmp_path, A, "2026-11-01")
+    manifesto["extras"] = [{"nome": "../fora.txt", "url": "https://exemplo.pt/d/x", "bytes": 1, "sha256": "0" * 64}]
+    app = tmp_path / "app"
+    dados.descarregar(app, manifesto=manifesto)
+    assert not (tmp_path / "fora.txt").exists()
+    with pytest.raises(RuntimeError, match="não é um extra conhecido"):
+        outro = tmp_path / "outro.jsonl"
+        outro.write_text("{}\n")
+        _publicar(tmp_path, B, "2026-11-08", extras=[outro])

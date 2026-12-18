@@ -1,0 +1,75 @@
+name: Consolidados semanais
+
+# Recolhe a legislação consolidada do DRE: os diplomas que o sitemap dá como mudados e, em
+# rotação, os recolhidos há mais tempo, com a Constituição e os códigos principais à frente
+# (scripts/consolidados_semanais.sh). Valida o acervo e publica as alterações no main.
+on:
+  schedule:
+    # Domingo, 03:41 UTC. A mesma fila da atualização diária: nunca correm as duas ao mesmo tempo.
+    - cron: "41 3 * * 0"
+  workflow_dispatch:
+    inputs:
+      rotacao:
+        description: "Quantos diplomas recolher em rotação (os recolhidos há mais tempo)"
+        required: false
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizacao-diaria
+  cancel-in-progress: false
+
+jobs:
+  recolher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Obter o repositório (só o último commit)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar o leis-portugal
+        run: pip install -e ".[pdf]"
+
+      - name: Recolher, validar e gerar relatórios
+        id: recolha
+        continue-on-error: true
+        env:
+          ROTACAO: ${{ inputs.rotacao || '300' }}
+        run: scripts/consolidados_semanais.sh
+
+      - name: Publicar as alterações
+        if: steps.recolha.outputs.valid == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "Sem alterações no acervo."
+            exit 0
+          fi
+          count=$(git diff --cached --name-only | wc -l | tr -d ' ')
+          git commit -q -m "Consolidados semanais: recolha do DRE de $(date -u +%F)" -m "$count ficheiros alterados pela recolha automática."
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "O main mudou entretanto; a reaplicar o commit sobre a versão remota."
+            git fetch --depth=50 origin main && git rebase origin/main || exit 1
+          done
+          exit 1
+
+      - name: Assinalar falhas da recolha
+        if: steps.recolha.outcome == 'failure'
+        run: |
+          echo "::error::Alguma recolha falhou ou a validação não passou; ver o passo 'Recolher, validar e gerar relatórios'."
+          exit 1

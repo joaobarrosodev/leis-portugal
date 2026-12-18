@@ -104,6 +104,17 @@ def register(commands) -> None:
     consolidated.add_argument("--url", action="append", default=None, help="Ligação de legislação consolidada (repetível); por omissão, todo o sitemap do DRE.")
     consolidated.add_argument("--stale", action="store_true", help="Só os diplomas cuja data de atualização no sitemap mudou.")
     consolidated.add_argument("--limit", type=int, default=None, help="Recolher no máximo N diplomas.")
+    consolidated.add_argument(
+        "--oldest", type=int, default=None, help="Recolher os N diplomas recolhidos há mais tempo (rotação: apanha o que o DRE muda sem mudar o sitemap)."
+    )
+    consolidated.add_argument(
+        "--priority",
+        default=None,
+        help="Com --oldest: ficheiro com caminhos de .md (um por linha, # para comentários) que passam à frente quando a última recolha tem mais de 7 dias.",
+    )
+    consolidated.add_argument(
+        "--max-minutes", type=float, default=None, help="Parar de começar diplomas novos ao fim de M minutos (os que faltam ficam para a corrida seguinte)."
+    )
     consolidated.add_argument("--workers", type=int, default=2, help="Sessões DRE em paralelo (por omissão: 2).")
     consolidated.set_defaults(handler=collect_consolidated)
 
@@ -426,15 +437,29 @@ def consolidated_sitemap() -> list:
 def collect_consolidated(args) -> int:
     repository = acervo(args)
     entries = entries_for_urls(args.url, consolidated_sitemap()) if args.url else None
-    summary = collect_versions(repository, entries=entries, stale_only=args.stale, limit=args.limit, workers=args.workers, progress=progress)
+    priority = frozenset()
+    if args.priority:
+        lines = (repository.root / args.priority).read_text(encoding="utf-8").splitlines()
+        priority = frozenset(line.split("#", 1)[0].strip() for line in lines if line.split("#", 1)[0].strip())
+    summary = collect_versions(
+        repository,
+        entries=entries,
+        stale_only=args.stale,
+        limit=args.limit,
+        oldest=args.oldest,
+        priority=priority,
+        max_minutes=args.max_minutes,
+        workers=args.workers,
+        progress=progress,
+    )
     failures_path = repository.root / "reports" / "dre_consolidated_failures.jsonl"
-    # Uma corrida parcial (--url, --stale, --limit) não apaga as falhas dos diplomas que não pediu.
-    partial = bool(args.url or args.stale or args.limit)
+    # Uma corrida parcial (--url, --stale, --limit, --oldest, --max-minutes) não apaga as falhas dos diplomas que não pediu.
+    partial = bool(args.url or args.stale or args.limit or args.oldest or args.max_minutes)
     previous = read_failures(failures_path) if partial else []
     write_failures(failures_path, merge_failures(previous, summary.failures, summary.urls if partial else None))
     print(
         f"Diplomas: {summary.total}; atualizados: {summary.written}; novos: {summary.created}; "
-        f"inalterados: {summary.unchanged}; falhas: {len(summary.failures)}"
+        f"inalterados: {summary.unchanged}; falhas: {len(summary.failures)}; adiados: {summary.postponed}"
     )
     return 1 if summary.failures and not (summary.written or summary.created or summary.unchanged) else 0
 
