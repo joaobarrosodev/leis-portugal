@@ -378,3 +378,42 @@ def test_due_version_already_shown_only_clears_the_mark(repo_root: Path):
     assert advance_due_versions(acervo, today="2009-06-15") == []
     assert record.read_text(encoding="utf-8") == before
     assert _json.loads(history_file.read_text(encoding="utf-8"))["versions"][0]["future"] is False
+
+
+def _consolidated(repo_root: Path, name: str, frag: str, retrieved: str) -> None:
+    import json
+    folder = repo_root / "data/portugal/decretos-leis/2000"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{name}.versoes.json").write_text(
+        json.dumps({"consolidated_url": f"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-{frag}"}), encoding="utf-8"
+    )
+    (folder / f"{name}.md").write_text(f"---\nid: x\nsource:\n  retrieved_at: '{retrieved}'\n---\n\n# {name}\n", encoding="utf-8")
+
+
+def test_oldest_entries_rotate_with_the_main_codes_first(repo_root: Path):
+    from datetime import datetime, timezone
+
+    from leis_portugal.services.versions import oldest_entries
+    from leis_portugal.sources.dre.consolidated import ConsolidatedEntry
+
+    _consolidated(repo_root, "a", "1", "2026-12-01T00:00:00Z")
+    _consolidated(repo_root, "b", "2", "2026-11-01T00:00:00Z")
+    _consolidated(repo_root, "codigo", "3", "2026-12-10T00:00:00Z")
+    _consolidated(repo_root, "codigo-recente", "4", "2026-12-17T00:00:00Z")
+    entries = [ConsolidatedEntry(url=f"u{n}", tipo="decreto-lei", ano=2000, frag_id=str(n)) for n in (1, 2, 3, 4, 5)]
+    priority = frozenset({"data/portugal/decretos-leis/2000/codigo.md", "data/portugal/decretos-leis/2000/codigo-recente.md"})
+    now = datetime(2026, 12, 18, tzinfo=timezone.utc)
+    chosen = oldest_entries(Acervo(repo_root), entries, 4, priority=priority, now=now)
+    # O código recolhido há mais de 7 dias, o que não está no acervo, e depois os mais antigos.
+    assert [entry.url for entry in chosen] == ["u3", "u5", "u2", "u1"]
+
+
+def test_max_minutes_postpones_the_rest(repo_root: Path):
+    from leis_portugal.services.versions import collect_versions
+    from leis_portugal.sources.dre.consolidated import ConsolidatedEntry
+
+    entries = [ConsolidatedEntry(url=f"u{n}", tipo="decreto-lei", ano=2000, frag_id=str(n)) for n in (1, 2)]
+    summary = collect_versions(Acervo(repo_root), entries=entries, max_minutes=-1, workers=1, client_factory=FakeClient)
+    assert summary.postponed == 2
+    assert summary.urls == []
+    assert summary.failures == []

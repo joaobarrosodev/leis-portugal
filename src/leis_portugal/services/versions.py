@@ -17,10 +17,11 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import time
 from collections import defaultdict
 from collections.abc import Callable
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -334,8 +335,10 @@ class VersionsSummary:
     created: int = 0
     unchanged: int = 0
     failures: list[dict[str, str]] = field(default_factory=list)
-    # As ligações pedidas nesta corrida (depois do --stale e do --limit).
+    # As ligações pedidas nesta corrida (depois do --stale e do --limit), sem as adiadas.
     urls: list[str] = field(default_factory=list)
+    # Adiadas por ter passado o tempo máximo da corrida (ficam para a seguinte).
+    postponed: int = 0
 
 
 @dataclass
@@ -370,6 +373,59 @@ def stale_entries(acervo: Acervo, entries: list[ConsolidatedEntry]) -> list[Cons
     return [entry for entry in entries if entry.frag_id not in stored or not entry.lastmod or stored[entry.frag_id] != entry.lastmod]
 
 
+_RETRIEVED_AT = re.compile(r"^\s*retrieved_at:\s*'?([0-9T:\-+.Z]+)'?\s*$")
+
+
+def retrieved_at(path: Path) -> str:
+    """A data da última recolha (`retrieved_at` do cabeçalho do `.md`); vazia se não houver."""
+    try:
+        with path.open(encoding="utf-8") as handle:
+            if handle.readline().strip() != "---":
+                return ""
+            for line in handle:
+                if line.strip() == "---":
+                    break
+                match = _RETRIEVED_AT.match(line)
+                if match:
+                    return match.group(1)
+    except OSError:
+        pass
+    return ""
+
+
+def oldest_entries(
+    acervo: Acervo,
+    entries: list[ConsolidatedEntry],
+    count: int,
+    *,
+    priority: frozenset[str] = frozenset(),
+    priority_days: int = 7,
+    now: datetime | None = None,
+) -> list[ConsolidatedEntry]:
+    """Os `count` diplomas recolhidos há mais tempo, para uma recolha em rotação: o DRE muda
+    textos consolidados sem mudar a data do sitemap, e o `--stale` não os vê.
+
+    Os de `priority` (caminhos dos `.md` relativos à raiz) vêm primeiro quando a última
+    recolha tem mais de `priority_days` dias; os que não estão no acervo, depois desses."""
+    now = now or datetime.now(timezone.utc)
+    limit = (now - timedelta(days=priority_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    paths: dict[str, Path] = {}
+    for history_file, content in acervo.histories():
+        url = content.get("consolidated_url")
+        if url:
+            paths[url.rsplit("-", 1)[-1]] = history_file.with_name(history_file.name.removesuffix(HISTORY_SUFFIX) + ".md")
+
+    def key(entry: ConsolidatedEntry) -> tuple[int, str]:
+        path = paths.get(entry.frag_id)
+        if path is None:
+            return (1, "")
+        when = retrieved_at(path)
+        urgent = acervo.relative(path) in priority and when < limit
+        return (0 if urgent else 2, when)
+
+    return sorted(entries, key=key)[:count]
+
+
 def merge_failures(previous: list[dict[str, Any]], failures: list[dict[str, Any]], processed: list[str] | None) -> list[dict[str, Any]]:
     """As falhas a gravar depois de uma corrida. Numa corrida parcial (`processed`: as ligações
     pedidas), as falhas anteriores dos outros diplomas ficam; as dos pedidos agora saem ou são
@@ -386,6 +442,9 @@ def collect_versions(
     entries: list[ConsolidatedEntry] | None = None,
     stale_only: bool = False,
     limit: int | None = None,
+    oldest: int | None = None,
+    priority: frozenset[str] = frozenset(),
+    max_minutes: float | None = None,
     workers: int = 2,
     client_factory: Callable[[], DreClient] = DreClient,
     progress: Progress = silent,
@@ -398,16 +457,24 @@ def collect_versions(
         before = len(entries)
         entries = stale_entries(acervo, entries)
         progress(f"{before - len(entries)} sem alterações desde a última recolha; {len(entries)} a atualizar")
+    if oldest:
+        entries = oldest_entries(acervo, entries, oldest, priority=priority)
+        progress(f"{len(entries)} recolhido(s) há mais tempo, em rotação")
     if limit:
         entries = entries[:limit]
     acervo.index()  # uma leitura do índice antes de abrir as threads
     summary = VersionsSummary(total=len(entries), urls=[entry.url for entry in entries])
+    deadline = time.monotonic() + max_minutes * 60 if max_minutes else None
+    postponed: list[str] = []
 
     def context() -> _Context:
         client = client_factory()
         return _Context(client=client, source=DreSource(acervo.types, client))
 
     def work(entry: ConsolidatedEntry, ctx: _Context) -> str:
+        if deadline is not None and time.monotonic() > deadline:
+            postponed.append(entry.url)
+            return f"adiado (passou o tempo máximo): {entry.url}"
         try:
             result = collect_history(entry, ctx.client)
             path, action = apply_history(result, acervo=acervo, dre_source=ctx.source)
@@ -424,4 +491,8 @@ def collect_versions(
         return f"{action}: {acervo.relative(path)} ({len(result.history['versions'])} versões)"
 
     run_parallel(entries, work, context=context, workers=workers, progress=progress)
+    if postponed:
+        summary.postponed = len(postponed)
+        skipped = set(postponed)
+        summary.urls = [url for url in summary.urls if url not in skipped]
     return summary
