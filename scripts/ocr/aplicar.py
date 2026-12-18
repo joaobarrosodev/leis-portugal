@@ -6,6 +6,9 @@ Para cada texto corrigido: lê o registo (pelo `caminho` do manifesto), confirma
 (aviso «o registo liga apenas ao PDF oficial») e escreve o texto com `dre_ocr.apply_text`: nota e aviso
 de OCR, conteúdo-fonte = PDF (URL e SHA-256). Um texto sem corpo, ou com marcas que não são do diploma,
 fica de fora e vai para a lista dos recusados, como os ids de `excluidos.txt`. Com `--ensaio` não escreve nada, só conta.
+
+Com `--so id1,id2,…`, só esses ids, mesmo que estejam em `excluidos.txt` (pedidos um a um: por exemplo, o
+revogador de outro diploma, que é preciso ter texto para provar a revogação). A lista dos recusados não muda.
 """
 
 from __future__ import annotations
@@ -51,16 +54,21 @@ def body_of(markdown: str) -> str | None:
 def main() -> None:
     run, main_checkout = Path(sys.argv[1]), Path(sys.argv[2])
     dry = "--ensaio" in sys.argv
+    only = None
+    if "--so" in sys.argv:
+        only = {item.strip() for item in sys.argv[sys.argv.index("--so") + 1].split(",") if item.strip()}
     acervo = Acervo(main_checkout)
     manifest = {}
     for line in (run / "manifesto.jsonl").open(encoding="utf-8"):
         entry = json.loads(line)
         manifest[entry["id"].replace(":", "_")] = entry
     today = date.today().isoformat()
-    skip = excluded(run)
+    skip = excluded(run) - (only or set())
     written, refused = 0, []
     for path in sorted((run / "corrigido").glob("*.md")):
         entry = manifest.get(path.stem)
+        if only is not None and (entry is None or entry["id"] not in only):
+            continue
         if entry is None:
             refused.append({"ficheiro": path.name, "motivo": "não está no manifesto"})
             continue
@@ -82,7 +90,10 @@ def main() -> None:
                                       extraction="OCR do PDF oficial, corrigido por modelo de visão")
             acervo.write(record, body, record_path)
         written += 1
-    (run / "aplicar-recusados.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in refused), encoding="utf-8")
+    if only is None:
+        (run / "aplicar-recusados.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in refused), encoding="utf-8")
+    elif refused:
+        print("recusados:", json.dumps(refused, ensure_ascii=False))
     print(f"{'(ensaio) ' if dry else ''}escritos {written}, recusados {len(refused)}")
 
 
