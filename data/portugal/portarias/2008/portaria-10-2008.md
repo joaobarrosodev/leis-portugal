@@ -42,7 +42,7 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-08-02'
+  consolidation_date: '2026-12-06'
 version_history:
   file: portaria-10-2008.versoes.json
   count: 7
@@ -226,7 +226,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:50:30Z'
+  checked_at: '2026-12-18T02:15:51Z'
   warnings: []
   errors: []
 ---
@@ -631,15 +631,25 @@ c) Aplica-se o disposto na alínea a) sempre que haja a entrada de um novo proce
 
 5 - (Revogado.)
 
-6 - Nas nomeações isoladas para processos, o valor é determinado no âmbito da Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual, e o pagamento é efetuado quando ocorra o trânsito em julgado do processo, a constituição de mandatário, ou a substituição do profissional forense, sem prejuízo do disposto na alínea b) do n.º 2 do artigo 28.º
+6 - Nas nomeações isoladas para processos, o valor da compensação é determinado nos seguintes moldes:
+
+a) No âmbito da Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual, o pagamento é efetuado quando ocorra o trânsito em julgado do processo, sem prejuízo do disposto na alínea b) do n.º 2 do artigo 28.º;
+
+b) No âmbito do artigo 28.º-A, na constituição de mandatário ou substituição do profissional forense e, com as necessárias adaptações, na declaração de contumácia do arguido;
+
+c) Pagamento do remanescente da compensação devida pelo processo específico, quando ocorra o trânsito em julgado do processo, nos casos previstos na alínea anterior.
 
 7 - No caso previsto na alínea a) do n.º 3, tendo o processo de apoio judiciário por finalidade a propositura de uma acção ou instauração de um processo e vindo a concluir-se pela inexistência de fundamento para a pretensão do beneficiário, é devida apenas ao patrono nomeado uma compensação correspondente ao montante de uma unidade de referência.
 
 8 - (Revogado.)
 
-9 - Sem prejuízo do disposto nos n.os 1, 3 e 6, nos casos em que a nomeação referida nos n.os 1 e 2 do artigo 3.º resulte da não comparência de mandatário constituído, o arguido suporta a quantia prevista para o caso de nomeação para diligência isolada em processo, que entra em regra de custas.
+9 - Sem prejuízo do disposto nos n.ºs 1, 3 e 6, nos casos em que a nomeação referida nos n.ºs 1 e 2 do artigo 3.º resulte da não comparência de mandatário constituído, o arguido suporta a quantia prevista para o caso de nomeação para diligência isolada em processo, que entra em regra de custas.
 
-10 - Sem prejuízo do disposto nos n.os 1, 3 e 6, o disposto no n.º 7 aplica-se aos casos em que o disposto na alínea a) do n.º 5 do artigo 3.º não é aplicável porque o arguido afirmou pretender constituir mandatário para as restantes diligências do processo.
+10 - Sem prejuízo do disposto nos n.ºs 1, 3 e 6, o disposto no n.º 7 aplica-se aos casos em que o disposto na alínea a) do n.º 5 do artigo 3.º não é aplicável porque o arguido afirmou pretender constituir mandatário para as restantes diligências do processo.
+
+> Nota: [Artigo 4.º, Portaria n.º 495/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/495-2026-1192107481) O disposto no n.º 6 do presente artigo, na redação dada pela Portaria n.º 495/2026/1, de 6 de novembro, é ainda aplicável aos processos em curso, nos casos de nomeações aceites antes da entrada em vigor da Portaria n.º 26/2025/1, de 3 de fevereiro, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 495/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/495-2026-1192107481), em vigor a partir de 2026-12-06.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 26/2025/1 - Diário da República n.º 23/2025, Série I de 2025-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/26-2025-905866322), em vigor a partir de 2025-08-02
 
@@ -649,9 +659,11 @@ c) Aplica-se o disposto na alínea a) sempre que haja a entrada de um novo proce
 
 1 - Os valores das compensações devidas aos profissionais forenses pela inscrição em lotes de escalas de prevenção ou pela designação isolada para escalas de prevenção são os estabelecidos na Portaria n.º 1386/2004, de 10 de Novembro.
 
-2 - As compensações das escalas de prevenção previstas no número anterior são devidas após a realização da escala de prevenção com efectiva deslocação ao local da diligência.
+2 - As compensações das escalas de prevenção previstas no número anterior são devidas após a realização da escala de prevenção, nos casos em que o acompanhamento da diligência por profissional forense for obrigatório.
 
 3 - Se o profissional forense for nomeado para as restantes diligências do processo, nos termos do n.º 5 do artigo 3.º, apenas é devida compensação pelo processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 495/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/495-2026-1192107481), em vigor a partir de 2026-12-06.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/210-2008-247429), em vigor a partir de 2008-03-01, produz efeitos a partir de 2008-03-01
 
@@ -663,31 +675,45 @@ Pela realização efetiva de uma consulta jurídica em escritório de advogado, 
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 654/2010 - Diário da República n.º 155/2010, Série I de 2010-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/654-2010-343095), em vigor a partir de 2010-09-01
 
-###### Artigo 28.º — Processamento e meio de pagamento da compensação
+###### Artigo 28.º — Pagamento da compensação
 
-1 - O pagamento da compensação devida aos profissionais forenses deve ser processado pelo IGFEJ, I. P., até ao termo do mês seguinte àquele em que a secretaria do tribunal, ou serviço competente junto do qual corre o processo, confirme, no sistema, a prática dos factos determinantes da compensação descritos nas alíneas a) a d) do número seguinte, ou em que é enviado ao IGFEJ, I. P., o documento indicado nas alíneas e) e f), também do número seguinte.
+1 - O pagamento da compensação devida aos profissionais forenses deve ser processado pelo IGFEJ, I. P., até ao termo do mês seguinte àquele em que a secretaria do tribunal, ou o serviço competente junto do qual corre o processo, confirme, no sistema, a prática dos factos determinantes da compensação descritos nas alíneas a) a c) do número seguinte, ou em que é enviado ao IGFEJ, I. P., o documento indicado nas alíneas d) a g) do mesmo número.
 
 2 - Para efeitos do disposto no número anterior, os factos determinantes da compensação são os seguintes:
 
 a) No caso previsto na alínea a) do n.º 3 do artigo 25.º, a atribuição de um lote de processos;
 
-b) No caso previsto na alínea b) do n.º 3 e no n.º 6 do artigo 25.º, a constituição de mandatário, a substituição do profissional forense, o trânsito em julgado, ou, após este, nos casos previstos na tabela anexa à Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual;
+b) Nos casos previstos na alínea b) do n.º 3 e no n.º 6 do artigo 25.º, a constituição de mandatário, a substituição do profissional forense, a declaração de contumácia do arguido, o trânsito em julgado, ou, após este, nos casos previstos na tabela anexa à Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual;
 
 c) No caso previsto na alínea c) do n.º 3 do artigo 25.º, a entrada de um novo processo no lote;
 
 d) No caso previsto no n.º 1 do artigo 26.º, a realização da escala de prevenção com efectiva deslocação ao local da diligência;
 
-e) Na consulta jurídica realizada em escritório de advogado, a sua realização, confirmada por remessa electrónica, em formato PDF, pelo profissional forense ao IGFIJ, I. P. de declaração assinada pelo beneficiário da consulta jurídica atestando que a mesma lhe foi prestada.
+e) Na consulta jurídica realizada em escritório de advogado, a sua realização, confirmada por remessa electrónica, em formato PDF, pelo profissional forense ao IGFIJ, I. P. de declaração assinada pelo beneficiário da consulta jurídica atestando que a mesma lhe foi prestada;
 
-f) No caso previsto no n.º 6 do artigo 5.º da Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual, a remessa de declaração assinada pelo beneficiário, nos termos aí previstos.
+f) No caso previsto no n.º 6 do artigo 5.º da Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual, a remessa de declaração assinada pelo beneficiário, nos termos aí previstos;
 
-3 - O pagamento é sempre efectuado por via electrónica, tendo em conta a informação remetida pela Ordem dos Advogados ao IGFIJ, I. P., confirmada nos termos dos números anteriores.
+g) No caso previsto no n.º 2 do artigo 4.º, a realização de escala de prevenção presencial com efetiva permanência do profissional forense no local designado, comprovada pela folha de presenças.
 
-4 - Para efeitos de confirmação no sistema a que se refere o n.º 1, o IGFIJ, I. P cria e disponibiliza uma página da internet, de acesso reservado às entidades junto das quais corra processo em que tenha sido concedido apoio judiciário, com os mecanismos para tal necessários.
+3 - Sem prejuízo do disposto nos números anteriores, o profissional forense pode requerer o pagamento da compensação prevista no n.º 1 do artigo 5.º da Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual, sempre que:
 
-5 - As entidades junto das quais corra processo em que tenha sido concedido apoio judiciário devem verificar quinzenalmente a página da internet mencionada no número anterior.
+a) Tenha participado em, pelo menos, 20 intervenções no mesmo processo; ou
 
-6 - Os Serviços do Ministério da Justiça devem realizar auditorias ao sistema de acesso ao direito e aos tribunais, podendo solicitar, a todo o tempo, informação aos tribunais, às entidades referidas no n.º 2 do artigo 3.º, ou a quaisquer entidades junto das quais corram processos em que tenha havido nomeação de patrono.
+b) Tenham decorrido dois anos desde a respetiva nomeação e tenha participado em, pelo menos, 7 intervenções.
+
+4 - Nas ações de especial complexidade, reconhecida por despacho judicial, o profissional forense pode requerer o pagamento da compensação prevista no n.º 1 do artigo 5.º da Portaria n.º 1386/2004, de 10 de novembro, na sua redação atual, desde que, em cada período de 6 meses, tenha participado em, pelo menos, 7 intervenções.
+
+5 - O pagamento é sempre efectuado por via electrónica, tendo em conta a informação remetida pela Ordem dos Advogados ao IGFIJ, I. P., confirmada nos termos dos números anteriores.
+
+6 - Para efeitos de confirmação no sistema a que se refere o n.º 1, o IGFIJ, I. P cria e disponibiliza uma página da internet, de acesso reservado às entidades junto das quais corra processo em que tenha sido concedido apoio judiciário, com os mecanismos para tal necessários.
+
+7 - As entidades junto das quais corra processo em que tenha sido concedido apoio judiciário devem verificar quinzenalmente a página da internet mencionada no número anterior.
+
+8 - Os Serviços do Ministério da Justiça devem realizar auditorias ao sistema de acesso ao direito e aos tribunais, podendo solicitar, a todo o tempo, informação aos tribunais, às entidades referidas no n.º 2 do artigo 3.º, ou a quaisquer entidades junto das quais corram processos em que tenha havido nomeação de patrono.
+
+> Nota: [Artigo 4.º, Portaria n.º 495/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/495-2026-1192107481) O disposto nos n.ºs 3 e 4 do presente artigo, na redação dada pela Portaria n.º 495/2026/1, de 6 de novembro, é ainda aplicável aos processos em curso, nos casos de nomeações aceites antes da entrada em vigor da Portaria n.º 26/2025/1, de 3 de fevereiro, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 495/2026/1 - Diário da República n.º 216/2026, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/495-2026-1192107481), em vigor a partir de 2026-12-06.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 26/2025/1 - Diário da República n.º 23/2025, Série I de 2025-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/26-2025-905866322), em vigor a partir de 2025-08-02
 
