@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/6/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34459875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34459875
-  retrieved_at: '2026-10-22T11:43:09Z'
+  retrieved_at: '2026-12-18T10:17:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f54c23eaf2ae7bea85cb086af5e73676bf765dee46436e284daabdde73e064de
+  source_sha256: ee701023772059fa79a75f784154205eda954bf65c9cfabbccbd05ce577167e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:09Z'
+  generated_at: '2026-12-18T10:17:31Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-6-2007.versoes.json.
 reuse:
   status: permitted
@@ -147,6 +147,18 @@ relationships:
   target: celex:32005R0183
   label: null
   source: http://data.europa.eu/eli/reg/2005/183/oj
+- type: transposes
+  target: celex:31982L0471
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0104
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0116
+  label: null
+  source: null
 article_structure:
   article_count: 20
   section_count: 13
@@ -156,16 +168,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:09Z'
+  checked_at: '2026-12-18T10:17:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 6/2007
-
-Decreto-Lei n.º 6/2007
-
-de 11 de Janeiro
 
 A produção animal ocupa um lugar muito importante na agricultura da Comunidade Europeia e os resultados satisfatórios dependem, em larga medida, da utilização de alimentos dos animais de boa qualidade e adequados.
 
@@ -185,19 +193,19 @@ Para o efeito, é indispensável adoptar o procedimento que contemple as linhas 
 
 Encontra-se também prevista a possibilidade de suspender, temporariamente, a autorização de emprego de um produto ou de modificar as disposições eventualmente fixadas sobre o mesmo, quando a saúde humana ou animal se encontrem ameaçadas.
 
-A presente matéria encontra-se consagrada na Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0471" title="Link para Directiva da Comunidade Europeia">82/471/CEE</a>, do Conselho, de 30 de Junho, relativa a certos produtos utilizados na alimentação dos animais, a qual tem sido objecto de sucessivas alterações.
+A presente matéria encontra-se consagrada na Directiva n.º 82/471/CEE, do Conselho, de 30 de Junho, relativa a certos produtos utilizados na alimentação dos animais, a qual tem sido objecto de sucessivas alterações.
 
 A citada directiva comunitária encontra-se transposta para o ordenamento jurídico nacional através do Decreto-Lei n.º 441/89, de 27 de Dezembro, que aprova o Regulamento da Comercialização e Utilização de Produtos Proteicos Obtidos a partir de Microrganismos, de Compostos Azotados não Proteicos, de Ácidos Aminados e Seus Sais e de Análogos Hidroxilados dos Ácidos Aminados em Alimentação Animal.
 
-Também o Decreto-Lei n.º 15/2005, de 12 de Janeiro, procedeu à transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0104" title="Link para Directiva da Comunidade Europeia">2003/104/CE</a>, da Comissão, de 12 de Novembro, que alterou a Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0471" title="Link para Directiva da Comunidade Europeia">82/471/CEE</a>, aprovando a lista de produtos proteicos obtidos a partir de microrganismos, de compostos azotados não proteicos, de ácidos aminados e seus sais e de análogos hidroxilados dos ácidos aminados autorizados em alimentação animal e respectivas condições de utilização.
+Também o Decreto-Lei n.º 15/2005, de 12 de Janeiro, procedeu à transposição da Directiva n.º 2003/104/CE, da Comissão, de 12 de Novembro, que alterou a Directiva n.º 82/471/CEE, aprovando a lista de produtos proteicos obtidos a partir de microrganismos, de compostos azotados não proteicos, de ácidos aminados e seus sais e de análogos hidroxilados dos ácidos aminados autorizados em alimentação animal e respectivas condições de utilização.
 
-Mais recentemente, a Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0471" title="Link para Directiva da Comunidade Europeia">82/471/CEE</a>, do Conselho, de 30 de Junho, foi alterada pela Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0116" title="Link para Directiva da Comunidade Europeia">2004/116/CE</a>, da Comissão, de 23 de Dezembro, no que diz respeito à inclusão de Candida guilliermondii.
+Mais recentemente, a Directiva n.º 82/471/CEE, do Conselho, de 30 de Junho, foi alterada pela Directiva n.º 2004/116/CE, da Comissão, de 23 de Dezembro, no que diz respeito à inclusão de Candida guilliermondii.
 
-Mediante a transposição da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0116" title="Link para Directiva da Comunidade Europeia">2004/116/CE</a>, aproveita-se para, no presente decreto-lei, consolidar num único diploma todas as alterações introduzidas à Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0471" title="Link para Directiva da Comunidade Europeia">82/471/CEE</a>.
+Mediante a transposição da Directiva n.º 2004/116/CE, aproveita-se para, no presente decreto-lei, consolidar num único diploma todas as alterações introduzidas à Directiva n.º 82/471/CEE.
 
-O presente decreto-lei aproveita ainda para consagrar as linhas directrizes para a avaliação de certos produtos utilizados na alimentação animal, as quais foram fixadas pela Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0228" title="Link para Directiva da Comunidade Europeia">83/228/CEE</a>, do Conselho, de 18 de Abril, que se encontra transposta através da Portaria n.º 1106/89, de 27 de Dezembro.
+O presente decreto-lei aproveita ainda para consagrar as linhas directrizes para a avaliação de certos produtos utilizados na alimentação animal, as quais foram fixadas pela Directiva n.º 83/228/CEE, do Conselho, de 18 de Abril, que se encontra transposta através da Portaria n.º 1106/89, de 27 de Dezembro.
 
-O presente decreto-lei procede, assim, à transposição da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0116" title="Link para Directiva da Comunidade Europeia">2004/116/CE</a>, da Comissão, de 23 de Dezembro, bem como à compilação das normas relativas a certos produtos utilizados em alimentação animal, revogando os Decretos-Leis n.os 441/89 e 15/2005, respectivamente de 27 de Dezembro e de 12 de Janeiro, bem como a Portaria n.º 1106/89, de 27 de Dezembro.
+O presente decreto-lei procede, assim, à transposição da Directiva n.º 2004/116/CE, da Comissão, de 23 de Dezembro, bem como à compilação das normas relativas a certos produtos utilizados em alimentação animal, revogando os Decretos-Leis n.os 441/89 e 15/2005, respectivamente de 27 de Dezembro e de 12 de Janeiro, bem como a Portaria n.º 1106/89, de 27 de Dezembro.
 
 Foi promovida a consulta ao Conselho Nacional do Consumo.
 
@@ -211,9 +219,9 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0116" title="Link para Directiva da Comunidade Europeia">2004/116/CE</a>, da Comissão, de 23 de Dezembro, que altera o anexo da Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0471" title="Link para Directiva da Comunidade Europeia">82/471/CEE</a>, do Conselho, no que diz respeito à inclusão de Candida guilliermondii.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2004/116/CE, da Comissão, de 23 de Dezembro, que altera o anexo da Directiva n.º 82/471/CEE, do Conselho, no que diz respeito à inclusão de Candida guilliermondii.
 
-2 - O presente decreto-lei procede também à consolidação da transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0471" title="Link para Directiva da Comunidade Europeia">82/471/CEE</a> , do Conselho, de 30 de Junho, relativa a certos produtos utilizados na alimentação dos animais, bem como das directivas comunitárias que a alteram.
+2 - O presente decreto-lei procede também à consolidação da transposição para a ordem jurídica interna da Directiva n.º 82/471/CEE , do Conselho, de 30 de Junho, relativa a certos produtos utilizados na alimentação dos animais, bem como das directivas comunitárias que a alteram.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -235,7 +243,7 @@ f) À comercialização dos alimentos para animais com objectivos nutricionais e
 
 g) À circulação e utilização de matérias-primas para alimentação animal.
 
-3 - O presente decreto-lei não se aplica aos produtos que actuem como fontes directas ou indirectas de proteínas abrangidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro, relativo aos géneros alimentícios e alimentos para animais geneticamente modificados.
+3 - O presente decreto-lei não se aplica aos produtos que actuem como fontes directas ou indirectas de proteínas abrangidos pelo Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de Setembro, relativo aos géneros alimentícios e alimentos para animais geneticamente modificados.
 
 ###### Artigo 3.º — Autoridade competente
 
@@ -285,9 +293,9 @@ j) «Ração diária» a quantidade diária total de alimentos, calculada para u
 
 1 - Só podem ser colocados em circulação os alimentos para animais que pertençam ou que contenham produtos de um dos grupos de produtos constantes do anexo I do presente decreto-lei, que dele faz parte integrante, e que respeitem o substrato de cultura, as características de composição do produto, a espécie animal e as disposições particulares nele previstas.
 
-2 - Os produtos referidos no capítulo I do anexo IV do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a>, do Parlamento Europeu e do Conselho, de 12 de Janeiro, que estabelece requisitos de higiene dos alimentos para animais, só podem ser colocados em circulação por estabelecimentos do sector dos alimentos para animais que se encontrem aprovados conforme previsto na alínea a) do n.º 1 do artigo 10.º do mesmo regulamento.
+2 - Os produtos referidos no capítulo I do anexo IV do Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 12 de Janeiro, que estabelece requisitos de higiene dos alimentos para animais, só podem ser colocados em circulação por estabelecimentos do sector dos alimentos para animais que se encontrem aprovados conforme previsto na alínea a) do n.º 1 do artigo 10.º do mesmo regulamento.
 
-3 - O número anterior é aplicável sem prejuízo do disposto no artigo 18.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0183" title="Link para Regulamento da Comunidade Europeia">183/2005</a>.
+3 - O número anterior é aplicável sem prejuízo do disposto no artigo 18.º do Regulamento (CE) n.º 183/2005.
 
 ###### Artigo 6.º — Disposição especial
 

@@ -117,18 +117,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/95/2011/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-57189341
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-57189341
-  retrieved_at: '2026-10-22T13:28:05Z'
+  retrieved_at: '2026-12-18T10:22:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-05T00:00:00Z'
 integrity:
-  source_sha256: 5e1298d5dc5b36db2d4ba0f74a8a7ddc1401cbb67ceb17b507904e64e25e3e34
+  source_sha256: ae9c6a1fc35fbeae8acf5205a935bebae15a7c3ba31330ea569d6499f3d22c38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:05Z'
+  generated_at: '2026-12-18T10:22:36Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-95-2011.versoes.json.
 reuse:
   status: permitted
@@ -214,14 +214,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:05Z'
+  checked_at: '2026-12-18T10:22:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 95/2011
-
-Decreto-Lei n.º 95/2011
 
 de 8 de Agosto
 
@@ -229,7 +227,7 @@ O nemátodo da madeira do pinheiro (NMP) Bursaphelenchus xylophilus (Steiner & B
 
 O género Pinus engloba as espécies com maior expressão territorial na floresta portuguesa, dando suporte a uma fileira importante para a economia nacional, pelo que se torna necessário criar um novo enquadramento legislativo que melhor salvaguarde os interesses nacionais e minimize os impactes sócio-económicos causados pela presença do NMP.
 
-O presente decreto-lei vem implementar o disposto na Decisão n.º <a href="eurlex.asp?ano=2006&id=306D0133" title="Link para Decisão da Comunidade Europeia">2006/133/CE</a>, da Comissão, de 13 de Fevereiro, alterada pela Decisão n.º <a href="eurlex.asp?ano=2009&id=309D0993" title="Link para Decisão da Comunidade Europeia">2009/993/UE</a>, da Comissão, de 17 de Dezembro, que impõe a todos os Estados membros a adopção temporária de medidas suplementares contra a propagação do NMP.
+O presente decreto-lei vem implementar o disposto na Decisão n.º 2006/133/CE, da Comissão, de 13 de Fevereiro, alterada pela Decisão n.º 2009/993/UE, da Comissão, de 17 de Dezembro, que impõe a todos os Estados membros a adopção temporária de medidas suplementares contra a propagação do NMP.
 
 Nesse contexto, destaca-se, em primeiro lugar, a obrigatoriedade de registo de todos os operadores económicos envolvidos na exploração florestal de coníferas, bem como dos operadores económicos que procedem ao fabrico, tratamento e marcação de material de embalagem de madeira e ao tratamento de madeira de coníferas.
 
@@ -1028,6 +1026,8 @@ O Primeiro-Ministro, Pedro Passos Coelho.
 TABELA
 
 (ver documento original)
+
+> Nota: [Declaração de Retificação n.º 38/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2015-70152050) Retifica o presente anexo, nos seguintes termos: na parte em que altera as alíneas da coluna «1 de novembro a 1 de abril» da tabela do anexo I ao Decreto-Lei n.º 95/2011, de 8 de agosto, onde se lê: «h) Queima em local apropriado; ou i) Transformação em estilha num destino» deve ler-se: «h) Queima em local apropriado; ou i) Transformação em estilha num destino registado podendo esta, caso tenha dimensões inferiores ou iguais a 3 cm, permanecer no local de abate; ou j) Transporte para destinos registados que garantam o seu processamento ou destruição.» na parte em que altera as alíneas da coluna «2 de abril a 31 de outubro» da tabela do anexo I ao Decreto-Lei n.º 95/2011, de 8 de agosto, onde se lê: «k) Queima imediata em local apropriado; ou» deve ler-se: «k) Queima imediata em local apropriado; ou l) Transformação imediata em estilha num destino registado podendo esta, caso tenha dimensões inferiores ou iguais a 3 cm, permanecer no local de abate; ou m) Transporte imediato para destinos registados que garantam o seu processamento ou destruição.»
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08
 

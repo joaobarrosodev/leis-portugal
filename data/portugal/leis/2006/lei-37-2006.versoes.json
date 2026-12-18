@@ -130,7 +130,8 @@
     "128865046",
     "128865047",
     "128865048"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -140,7 +141,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 37/2006\n\nde 9 de Agosto\n\nRegula o exercício do direito de livre circulação e residência dos cidadãos da União Europeia e dos membros das suas famílias no território nacional e transpõe para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2004&id=304L0038\" title=\"Link para Directiva da Comunidade Europeia\">2004/38/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": ""
   },
   "128865001": {
    "fragment_id": "128792851",
@@ -156,7 +157,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei transpõe para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2004&id=304L0038\" title=\"Link para Directiva da Comunidade Europeia\">2004/38/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, e estabelece:\n\na) As condições que regem o exercício do direito de livre circulação e residência no território nacional pelos cidadãos da União e seus familiares;\n\nb) O regime jurídico do direito de residência permanente no território nacional dos cidadãos da União e seus familiares;\n\nc) As restrições aos direitos a que se referem as alíneas a) e b), fundadas em razões de ordem pública, de segurança pública ou de saúde pública.\n\n2 - A presente lei estabelece igualmente o regime jurídico de entrada, residência e afastamento dos nacionais dos Estados partes do Espaço Económico Europeu e da Suíça e dos membros da sua família, bem como dos familiares de cidadãos nacionais, independentemente da sua nacionalidade."
+   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei transpõe para a ordem jurídica interna a Directiva n.º 2004/38/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, e estabelece:\n\na) As condições que regem o exercício do direito de livre circulação e residência no território nacional pelos cidadãos da União e seus familiares;\n\nb) O regime jurídico do direito de residência permanente no território nacional dos cidadãos da União e seus familiares;\n\nc) As restrições aos direitos a que se referem as alíneas a) e b), fundadas em razões de ordem pública, de segurança pública ou de saúde pública.\n\n2 - A presente lei estabelece igualmente o regime jurídico de entrada, residência e afastamento dos nacionais dos Estados partes do Espaço Económico Europeu e da Suíça e dos membros da sua família, bem como dos familiares de cidadãos nacionais, independentemente da sua nacionalidade."
   },
   "128865003": {
    "fragment_id": "128792853",

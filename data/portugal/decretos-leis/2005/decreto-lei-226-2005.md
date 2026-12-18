@@ -65,7 +65,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/226/2005/p/cons/20060223/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-157031815
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-157031815
-  retrieved_at: '2026-10-22T12:39:20Z'
+  retrieved_at: '2026-12-18T10:13:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -76,7 +76,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:20Z'
+  generated_at: '2026-12-18T10:13:17Z'
   notes: 1 versão(ões); histórico completo em decreto-lei-226-2005.versoes.json.
 reuse:
   status: permitted
@@ -111,6 +111,14 @@ relationships:
   target: celex:31998L0048
   label: null
   source: http://data.europa.eu/eli/dir/1998/48/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
 article_structure:
   article_count: 6
   section_count: 0
@@ -120,7 +128,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:20Z'
+  checked_at: '2026-12-18T10:13:17Z'
   warnings: []
   errors: []
 ---
@@ -141,7 +149,7 @@ Nesta conformidade, pretende-se que as regras técnicas das instalações eléct
 
 Dada a rápida evolução técnica que se verifica no sector das instalações eléctricas, opta-se agora pela deslegalização das respectivas regras técnicas, cuja aprovação passa a ser da competência do ministro que tutela a área da economia. Isto permite, em futuro próximo, quando ocorrer novo processo de revisão, assegurar-se uma maior operacionalidade no processo da sua actualização.
 
-Foi cumprido o procedimento de informação no domínio das normas e regulamentações técnicas previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, de 22 de Junho, com a última redacção que lhe foi dada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, de 20 de Julho, ambas do Parlamento Europeu e do Conselho.
+Foi cumprido o procedimento de informação no domínio das normas e regulamentações técnicas previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpõe para a ordem jurídica nacional a Directiva n.º 98/34/CE, de 22 de Junho, com a última redacção que lhe foi dada pela Directiva n.º 98/48/CE, de 20 de Julho, ambas do Parlamento Europeu e do Conselho.
 
 Assim:
 

@@ -125,18 +125,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/121/2002/p/cons/20171110/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-817062281
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-817062281
-  retrieved_at: '2026-10-22T13:01:32Z'
+  retrieved_at: '2026-12-18T10:11:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 398b33574284fbf900853f88b2e107acd63e3a32b3976f6f27b3e1cd2a8f3c25
+  source_sha256: 87ceda0d9f95998a3ef041f973fee2178837bcbc875a4cae692ec1b772237717
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:01:32Z'
+  generated_at: '2026-12-18T10:11:05Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-121-2002.versoes.json.
 reuse:
   status: permitted
@@ -206,16 +206,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:01:32Z'
+  checked_at: '2026-12-18T10:11:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 121/2002
-
-Decreto-Lei n.º 121/2002
-
-de 3 de Maio
 
 Os designados produtos biocidas compreendem uma vasta gama de substâncias activas e preparações que as contêm, de características muito diferenciadas do ponto de vista da sua composição, e cobrem um amplo leque de utilizações, já que constituem uma arma muito eficaz no combate aos organismos nocivos, actuando ao nível dos produtos e dos processos com nítido benefício para a protecção da saúde humana e animal e para a salvaguarda do ambiente.
 
@@ -1250,6 +1246,8 @@ b) O regime e regulamentos para a classificação, embalagem, rotulagem e fichas
 4 - O disposto no n.º 1 aplica-se ainda à autorização de colocação no mercado de produtos biocidas que contenham substâncias activas colocadas no mercado até 14 de Maio de 2000 e não incluídas nos anexos i ou i-A, para esse tipo de produto, para fins que não sejam os de investigação e desenvolvimento científicos ou da produção.
 
 5 - Até 16 de Fevereiro de 2008 continua a aplicar-se o disposto na Resolução do Conselho de Ministros n.º 95/95, publicada no Diário da República, 1.ª série-B, n.º 229, de 13 de Outubro, quanto aos produtos abrangidos pelo presente diploma.
+
+> Nota: [Artigo 19.º, Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787) Sem prejuízo da revogação promovida pelo Decreto-Lei n.º 140/2017, de 10 de novembro, o presente artigo mantém-se transitoriamente em vigor, no aplicável às situações previstas nos artigos 86.º, 89.º a 93.º e 95.º do Regulamento, até à conclusão do programa de trabalho relativo à análise sistemática de todas as substâncias ativas existentes, da Comissão Europeia.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2010 - Diário da República n.º 38/2010, Série I de 2010-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2010-609369), em vigor a partir de 2010-02-25
 

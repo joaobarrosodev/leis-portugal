@@ -463,7 +463,8 @@
     "163186938",
     "163186939",
     "163186940"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -473,7 +474,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 28/2003\n\nde 30 de Julho\n\nLei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR)\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "163161052": {
    "fragment_id": "163157882",

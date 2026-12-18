@@ -83,18 +83,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/229-a/2008/p/cons/20121012/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169438940
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169438940
-  retrieved_at: '2026-10-22T13:28:58Z'
+  retrieved_at: '2026-12-18T10:32:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-12T00:00:00Z'
 integrity:
-  source_sha256: 7e76260c95f81fa6922da80359998d7ce68478b589900c3f7efdda918ba15d64
+  source_sha256: fef8b83962f23c4a257af38acbaf68f83fdd1bd1d0645c8995472b260c8e9c8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:58Z'
+  generated_at: '2026-12-18T10:32:34Z'
   notes: 3 versão(ões); histórico completo em portaria-229-a-2008.versoes.json.
 reuse:
   status: permitted
@@ -172,18 +172,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:58Z'
+  checked_at: '2026-12-18T10:32:34Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 229-A/2008
 
-Portaria n.º 229-A/2008
-
 de 6 de Março
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.
+O Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.
 
 O apoio às zonas desfavorecidas, territórios com desvantagens naturais para a produção agrícola, através da Medida «Manutenção da actividade agrícola em zonas desfavorecidas», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, visa contribuir para a utilização continuada das terras agrícolas, a manutenção da paisagem rural e a conservação e a promoção de sistemas de exploração agrícolas sustentáveis nessas zonas, inserindo-se na prossecução desse objectivo.
 
@@ -233,7 +231,7 @@ Artigo 2.º
 
 Área geográfica de aplicação
 
-1 - A acção n.º 2.1.1, designada «Manutenção da actividade agrícola fora da Rede Natura», aplica-se nas zonas desfavorecidas, que incluem as zonas de montanha e restantes zonas desfavorecidas, definidas na Portaria n.º 377/88, de 11 de Junho, com excepção das zonas de protecção especial (ZPE), designadas ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, de 2 de Abril, relativa à conservação das aves selvagens, e dos sítios designados ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, de 21 de Maio, relativa à conservação dos habitats naturais e da flora e fauna selvagens.
+1 - A acção n.º 2.1.1, designada «Manutenção da actividade agrícola fora da Rede Natura», aplica-se nas zonas desfavorecidas, que incluem as zonas de montanha e restantes zonas desfavorecidas, definidas na Portaria n.º 377/88, de 11 de Junho, com excepção das zonas de protecção especial (ZPE), designadas ao abrigo da Directiva n.º 79/409/CEE, de 2 de Abril, relativa à conservação das aves selvagens, e dos sítios designados ao abrigo da Directiva n.º 92/43/CEE, de 21 de Maio, relativa à conservação dos habitats naturais e da flora e fauna selvagens.
 
 2 - A acção n.º 2.1.2, designada «Manutenção da actividade agrícola em Rede Natura», aplica-se nas zonas da Rede Natura 2000 situadas em zona desfavorecida.
 
@@ -251,7 +249,7 @@ b) «Dimensão económica da exploração» o valor da margem bruta total da exp
 
 c) «Exploração agrícola» o conjunto de unidades de produção submetidas a uma gestão única;
 
-d) «Rede Natura» a rede ecológica europeia de zonas especiais de conservação, a Rede Natura 2000, que engloba zonas de protecção especial (ZPE), designadas ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de Abril, e sítios designados ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio, transpostas pelo Decreto-Lei n.º 140/99, de 24 de Abril;
+d) «Rede Natura» a rede ecológica europeia de zonas especiais de conservação, a Rede Natura 2000, que engloba zonas de protecção especial (ZPE), designadas ao abrigo da Directiva n.º 79/409/CEE, do Conselho, de 2 de Abril, e sítios designados ao abrigo da Directiva n.º 92/43/CEE, do Conselho, de 21 de Maio, transpostas pelo Decreto-Lei n.º 140/99, de 24 de Abril;
 
 e) «Superfície agrícola utilizada (SAU)» o conjunto das terras ocupadas com culturas temporárias ou permanentes ou com pastagens permanentes, as terras em pousio, as terras ocupadas com culturas protegidas ou com plantas aromáticas, condimentares e medicinais ou com vime e as terras ocupadas com culturas sob coberto de espaço florestal arborizado;
 

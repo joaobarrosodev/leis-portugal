@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/257/2013/p/cons/20161205/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-67644275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-67644275
-  retrieved_at: '2026-10-22T12:00:27Z'
+  retrieved_at: '2026-12-18T10:33:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 83170fce971588d9364a72409f522e35eaf274965aa71c01ed76e4019e3518e3
+  source_sha256: 2d2ae3c8daaed44f5a2cd8cc3727de580ecab06870f1a44b55cc7bec1ad72796
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:27Z'
+  generated_at: '2026-12-18T10:33:49Z'
   notes: 3 versão(ões); histórico completo em portaria-257-2013.versoes.json.
 reuse:
   status: permitted
@@ -164,18 +164,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:27Z'
+  checked_at: '2026-12-18T10:33:49Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 257/2013
 
-Portaria n.º 257/2013
-
 de 13 de agosto
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de maio, estabelece o novo quadro de apoio comunitário previsto para o período de 2014-2018.
+O Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro, com as alterações introduzidas pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de maio, estabelece o novo quadro de apoio comunitário previsto para o período de 2014-2018.
 
 Considerando que a medida de promoção em mercados de países terceiros contribui decisivamente para a visibilidade e o reconhecimento do carácter diferenciador dos vinhos portugueses naqueles mercados e para o aumento das exportações, importa adequar o programa nacional do apoio ao sector vitivinícola a este novo quadro de programação financeira comunitário.
 
@@ -189,9 +187,11 @@ Manda o Governo, pela Ministra da Agricultura e do Mar, ao abrigo do disposto no
 
 > Nota: [Artigo 24.º, Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327) Os projetos contratualizados até 6 de dezembro de 2016, regem-se pelo disposto na presente Portaria.
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327), em vigor a partir de 2016-12-06
+
 ###### Artigo 1.º — Objeto e âmbito
 
-A presente Portaria estabelece as regras complementares para o apoio comunitário à promoção de vinhos em mercados de países terceiros, no âmbito do programa nacional de apoio ao sector vitivinícola, para o período 2014-2018, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de maio.
+A presente Portaria estabelece as regras complementares para o apoio comunitário à promoção de vinhos em mercados de países terceiros, no âmbito do programa nacional de apoio ao sector vitivinícola, para o período 2014-2018, nos termos do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro, com as alterações introduzidas pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de maio.
 
 > Revogado pelo/a Artigo 23.º do/a [Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327), em vigor a partir de 2016-12-06
 
@@ -485,7 +485,7 @@ g) Assegurar que o seu registo no sistema de identificação de beneficiários, 
 
 1 - Os beneficiários ficam obrigados a apresentar à EG informação periódica relativa à execução do projeto, nos prazos e condições que forem definidos para o efeito nas normas complementares de aplicação, previstas no artigo 3.º.
 
-2 - Os beneficiários devem transmitir à EG, até 15 de junho de cada ano, uma estimativa das despesas a apresentar ao IFAP, I. P., para pagamento de apoio até 15 de outubro seguinte, para efeitos do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho.
+2 - Os beneficiários devem transmitir à EG, até 15 de junho de cada ano, uma estimativa das despesas a apresentar ao IFAP, I. P., para pagamento de apoio até 15 de outubro seguinte, para efeitos do artigo 3.º do Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho.
 
 > Revogado pelo/a Artigo 23.º do/a [Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327), em vigor a partir de 2016-12-06
 
@@ -587,7 +587,7 @@ c) Não apresentação de, pelo menos, 1 pedido de pagamento ou de adiantamento 
 
 ###### Artigo 23.º — Controlo
 
-Os beneficiários são sujeitos aos controlos administrativos e no local que venham a ser determinados pelo IFAP, I. P., que, no exercício de funções de organismo pagador, adota os procedimentos necessários ao cumprimento dos critérios estabelecidos no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0885" title="Link para Regulamento da Comunidade Europeia">885/2006</a>, da Comissão, de 21 de junho, e as disposições previstas no capítulo i do título v do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho.
+Os beneficiários são sujeitos aos controlos administrativos e no local que venham a ser determinados pelo IFAP, I. P., que, no exercício de funções de organismo pagador, adota os procedimentos necessários ao cumprimento dos critérios estabelecidos no anexo i do Regulamento (CE) n.º 885/2006, da Comissão, de 21 de junho, e as disposições previstas no capítulo i do título v do Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho.
 
 > Revogado pelo/a Artigo 23.º do/a [Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327), em vigor a partir de 2016-12-06
 

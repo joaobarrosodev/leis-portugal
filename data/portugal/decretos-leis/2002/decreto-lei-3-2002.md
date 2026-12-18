@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/3/2002/p/cons/20131024/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-167808702
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-167808702
-  retrieved_at: '2026-10-22T12:43:57Z'
+  retrieved_at: '2026-12-18T10:10:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 52564f5b9a27076ef86d103809edc35052394036c908f57b2d6782ccf871656b
+  source_sha256: 3b8f5f736cd991bf7e8b32db115a994a3933006ef00a9182ace41d2f3e792456
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:43:57Z'
+  generated_at: '2026-12-18T10:10:54Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-3-2002.versoes.json.
 reuse:
   status: permitted
@@ -134,6 +134,10 @@ relationships:
   target: celex:32000L0022
   label: null
   source: http://data.europa.eu/eli/dir/2000/22/oj
+- type: transposes
+  target: celex:31999L0086
+  label: null
+  source: null
 article_structure:
   article_count: 25
   section_count: 28
@@ -143,18 +147,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:43:57Z'
+  checked_at: '2026-12-18T10:10:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 3/2002
 
-Decreto-Lei n.º 3/2002
-
-de 4 de Janeiro
-
-Com a publicação do presente diploma pretende transpor-se para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0086" title="Link para Directiva da Comunidade Europeia">1999/86/CE</a>, do Conselho, de 11 de Novembro, que veio actualizar as medidas a tomar relativamente à concepção dos bancos de passageiros, e as Directivas n.os <a href="eurlex.asp?ano=2000&id=300L0019" title="Link para Directiva da Comunidade Europeia">2000/19/CE</a>, da Comissão, de 13 de Abril, e <a href="eurlex.asp?ano=2000&id=300L0022" title="Link para Directiva da Comunidade Europeia">2000/22/CE</a>, de 28 de Abril, relativas aos dispositivos de protecção montados na retaguarda e à frente, em caso de capotagem, dos tractores agrícolas ou florestais de rodas de via estreita.
+Com a publicação do presente diploma pretende transpor-se para o direito interno a Directiva n.º 1999/86/CE, do Conselho, de 11 de Novembro, que veio actualizar as medidas a tomar relativamente à concepção dos bancos de passageiros, e as Directivas n.os 2000/19/CE, da Comissão, de 13 de Abril, e 2000/22/CE, de 28 de Abril, relativas aos dispositivos de protecção montados na retaguarda e à frente, em caso de capotagem, dos tractores agrícolas ou florestais de rodas de via estreita.
 
 Pretende-se com o presente diploma adoptar medidas para melhorar a protecção dos passageiros, evitando que o condutor seja perturbado na condução.
 
@@ -170,7 +170,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Aprovação
 
-1 - O presente diploma transpõe para a ordem jurídica interna as Directivas n.º <a href="eurlex.asp?ano=1999&id=399L0086" title="Link para Directiva da Comunidade Europeia">1999/86/CE</a>, do Conselho, de 11 de Novembro, <a href="eurlex.asp?ano=2000&id=300L0019" title="Link para Directiva da Comunidade Europeia">2000/19/CE</a>, da Comissão, de 13 de Abril, e <a href="eurlex.asp?ano=2000&id=300L0022" title="Link para Directiva da Comunidade Europeia">2000/22/CE</a>, da Comissão, de 28 de Abril, aprovando o Regulamento Respeitante aos Bancos dos Passageiros e à Homologação dos Dispositivos de Protecção, em Caso de Capotagem, Montados na Frente e na Retaguarda dos Tractores Agrícolas ou Florestais de Rodas de Via Estreita, cujo texto se publica em anexo ao presente diploma e dele faz parte integrante.
+1 - O presente diploma transpõe para a ordem jurídica interna as Directivas n.º 1999/86/CE, do Conselho, de 11 de Novembro, 2000/19/CE, da Comissão, de 13 de Abril, e 2000/22/CE, da Comissão, de 28 de Abril, aprovando o Regulamento Respeitante aos Bancos dos Passageiros e à Homologação dos Dispositivos de Protecção, em Caso de Capotagem, Montados na Frente e na Retaguarda dos Tractores Agrícolas ou Florestais de Rodas de Via Estreita, cujo texto se publica em anexo ao presente diploma e dele faz parte integrante.
 
 2 - Os anexos ao Regulamento aprovado nos termos do número anterior fazem dele parte integrante.
 
@@ -642,7 +642,7 @@ Modelo
 
 [Denominação da autoridade administrativa: ...]
 
-Anexo à ficha de homologação CE de um modelo de tractor no que respeita à resistência das estruturas de protecção (arco montado à retaguarda, quadro ou cabina) e da sua fixação ao tractor (n.º 2 do artigo 4.º e artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=1974&id=374L0150" title="Link para Directiva da Comunidade Europeia">74/150/CEE</a>, do Conselho, de 4 de Março, relativa à uniformização da legislação dos Estados-Membros respeitantes à homologação dos tractores agrícolas ou florestais de rodas).
+Anexo à ficha de homologação CE de um modelo de tractor no que respeita à resistência das estruturas de protecção (arco montado à retaguarda, quadro ou cabina) e da sua fixação ao tractor (n.º 2 do artigo 4.º e artigo 10.º da Directiva n.º 74/150/CEE, do Conselho, de 4 de Março, relativa à uniformização da legislação dos Estados-Membros respeitantes à homologação dos tractores agrícolas ou florestais de rodas).
 
 Número de homologação CE: ..., extensão (ver nota 1).
 
@@ -912,7 +912,7 @@ Modelo
 
 [Indicação da administração:...]
 
-Anexo à ficha de homologação CE de um modelo de tractor no que respeita à resistência dos dispositivos de protecção (arco montado à frente) e da sua fixação ao tractor (n.º 2 do artigo 4.º e artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=1974&id=374L0150" title="Link para Directiva da Comunidade Europeia">74/150/CEE</a>, do Conselho, de 4 de Março, relativa à aproximação da legislação dos Estados-Membros respeitantes à homologação dos tractores agrícolas ou florestais de rodas).
+Anexo à ficha de homologação CE de um modelo de tractor no que respeita à resistência dos dispositivos de protecção (arco montado à frente) e da sua fixação ao tractor (n.º 2 do artigo 4.º e artigo 10.º da Directiva n.º 74/150/CEE, do Conselho, de 4 de Março, relativa à aproximação da legislação dos Estados-Membros respeitantes à homologação dos tractores agrícolas ou florestais de rodas).
 
 Número de homologação CE: ..., alargamento (ver nota 1).
 

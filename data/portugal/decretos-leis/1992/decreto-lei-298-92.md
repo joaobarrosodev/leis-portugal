@@ -786,7 +786,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/298/1992/p/cons/20260121/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-70072322
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-70072322
-  retrieved_at: '2026-10-22T12:05:41Z'
+  retrieved_at: '2026-12-18T10:05:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -797,7 +797,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:05:41Z'
+  generated_at: '2026-12-18T10:05:05Z'
   notes: 54 versão(ões); histórico completo em decreto-lei-298-92.versoes.json.
 reuse:
   status: permitted
@@ -1304,16 +1304,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:05:41Z'
+  checked_at: '2026-12-18T10:05:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 298/92
-
-Decreto-Lei n.º 298/92
-
-de 31 de Dezembro
 
 A criação de um espaço integrado de serviços financeiros constitui um marco fundamental no processo de constituição do mercado único da Comunidade Europeia.
 
@@ -1331,11 +1327,11 @@ Com o presente diploma concretizam-se os restantes pilares.
 
 Com efeito, ao proceder-se à reforma da regulamentação geral do sistema financeiro português, com exclusão do sector de seguros e de fundos de pensões, transpõem-se também para a ordem jurídica interna os seguintes actos comunitários:
 
-Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0780" title="Link para Directiva da Comunidade Europeia">77/780/CEE</a> do Conselho, de 12 de Dezembro de 1989, na parte que, a coberto das derrogações acordadas, ainda não fora acolhida na legislação nacional;
+Directiva n.º 77/780/CEE do Conselho, de 12 de Dezembro de 1989, na parte que, a coberto das derrogações acordadas, ainda não fora acolhida na legislação nacional;
 
-Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">897/646/CEE</a> do Conselho, de 15 de Dezembro de 1989 (Segunda Directiva de Coordenação Bancária);
+Directiva n.º 897/646/CEE do Conselho, de 15 de Dezembro de 1989 (Segunda Directiva de Coordenação Bancária);
 
-Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0030" title="Link para Directiva da Comunidade Europeia">92/30/CEE</a> do Conselho, de 6 de Abril de 1992, sobre supervisão das instituições de crédito em base consolidada.
+Directiva n.º 92/30/CEE do Conselho, de 6 de Abril de 1992, sobre supervisão das instituições de crédito em base consolidada.
 
 Indicam-se de seguida algumas das principais soluções acolhidas no diploma.
 
@@ -1359,7 +1355,7 @@ Na linha da orientação que tem vindo a ser seguida entre nós, a supervisão d
 
 Relativamente à supervisão das instituições de crédito estabelecidas no nosso país e em outro ou outros Estados membros da Comunidade Europeia, dá-se corpo ao princípio da supervisão pelas autoridades do Estado de origem.
 
-Nos artigos 130.º e seguintes estabelecem-se as bases necessárias para que seja possível passar a ser feita a supervisão das instituições de crédito em base consolidada de acordo com os princípios da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0030" title="Link para Directiva da Comunidade Europeia">92/30/CEE</a> do Conselho, de 6 de Abril de 1992.
+Nos artigos 130.º e seguintes estabelecem-se as bases necessárias para que seja possível passar a ser feita a supervisão das instituições de crédito em base consolidada de acordo com os princípios da Directiva n.º 92/30/CEE do Conselho, de 6 de Abril de 1992.
 
 É mantida a orientação, tradicional entre nós, no sentido da existência de um regime especial de saneamento das instituições de crédito.
 

@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/216/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-156465109
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-156465109
-  retrieved_at: '2026-10-22T12:38:42Z'
+  retrieved_at: '2026-12-18T10:18:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4164ca38ce0bae87f3530bb19c158f577386d3b313ed488002d20c865706e4ce
+  source_sha256: c1c163d6deb0ca90068ce9f44dbf31c93fd41d22cf221cf124a08a3bf6a95b72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:42Z'
+  generated_at: '2026-12-18T10:18:51Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-216-2008.versoes.json.
 reuse:
   status: permitted
@@ -134,6 +134,14 @@ relationships:
   target: celex:32006L0141
   label: null
   source: http://data.europa.eu/eli/dir/2006/141/oj
+- type: transposes
+  target: celex:31999L0021
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0141
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 1
@@ -143,30 +151,28 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:42Z'
+  checked_at: '2026-12-18T10:18:51Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 216/2008
 
-Decreto-Lei n.º 216/2008
-
 de 11 de Novembro
 
-O Decreto-Lei n.º 212/2000, de 2 de Setembro, estabeleceu o regime específico aplicável a alimentos dietéticos destinados a fins medicinais específicos que como tal são apresentados ao consumidor, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0021" title="Link para Directiva da Comunidade Europeia">1999/21/CE</a> , da Comissão, de 25 de Março.
+O Decreto-Lei n.º 212/2000, de 2 de Setembro, estabeleceu o regime específico aplicável a alimentos dietéticos destinados a fins medicinais específicos que como tal são apresentados ao consumidor, transpondo para a ordem jurídica interna a Directiva n.º 1999/21/CE , da Comissão, de 25 de Março.
 
-A Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0141" title="Link para Directiva da Comunidade Europeia">2006/141/CE</a> , da Comissão, de 22 de Dezembro, regulamentou matérias distintas, por um lado, revogou a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0321" title="Link para Directiva da Comunidade Europeia">91/321/CEE</a> , e suas alterações, relativa às fórmulas para latentes e fórmulas de transição, e, por outro, alterou a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0021" title="Link para Directiva da Comunidade Europeia">1999/21/CE</a> , da Comissão, de 25 de Março, relativa aos alimentos dietéticos destinados a fins medicinais específicos.
+A Directiva n.º 2006/141/CE , da Comissão, de 22 de Dezembro, regulamentou matérias distintas, por um lado, revogou a Directiva n.º 91/321/CEE , e suas alterações, relativa às fórmulas para latentes e fórmulas de transição, e, por outro, alterou a Directiva n.º 1999/21/CE , da Comissão, de 25 de Março, relativa aos alimentos dietéticos destinados a fins medicinais específicos.
 
-As directivas relativas aos alimentos dietéticos destinados a fins medicinais específicos, designadamente a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0141" title="Link para Directiva da Comunidade Europeia">2006/141/CE</a> , da Comissão, de 22 de Dezembro, são directivas específicas, nos termos da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0398" title="Link para Directiva da Comunidade Europeia">89/398/CEE</a>, do Conselho, de 3 de Maio, alterada pela Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0084" title="Link para Directiva da Comunidade Europeia">96/84/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Dezembro, relativa à aproximação das legislações dos Estados membros respeitantes aos géneros alimentícios destinados a uma alimentação especial, transpostas para o direito interno pelo Decreto-Lei n.º 227/99, de 22 de Junho.
+As directivas relativas aos alimentos dietéticos destinados a fins medicinais específicos, designadamente a Directiva n.º 2006/141/CE , da Comissão, de 22 de Dezembro, são directivas específicas, nos termos da Directiva n.º 89/398/CEE, do Conselho, de 3 de Maio, alterada pela Directiva n.º 96/84/CE, do Parlamento Europeu e do Conselho, de 19 de Dezembro, relativa à aproximação das legislações dos Estados membros respeitantes aos géneros alimentícios destinados a uma alimentação especial, transpostas para o direito interno pelo Decreto-Lei n.º 227/99, de 22 de Junho.
 
 Relativamente às fórmulas para latentes e fórmulas de transição, estas têm o seu regime consagrado em diploma próprio, pelo que o presente decreto-lei apenas cuida do regime especial aplicável aos alimentos dietéticos destinados a fins medicinais específicos.
 
 O Decreto-Lei n.º 212/2000, de 2 de Setembro, fixou valores relativos a vitaminas, minerais e oligoelementos em produtos alimentares nutricionalmente completos destinados a lactentes.
 
-Entretanto, foram emitidos novos pareceres científicos sobre o nível mínimo de manganésio nos alimentos para lactentes, tornando-se necessário alterar os níveis de manganésio estabelecidos no referido decreto-lei, de acordo com a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0141" title="Link para Directiva da Comunidade Europeia">2006/141/CE</a> , da Comissão, de 22 de Dezembro.
+Entretanto, foram emitidos novos pareceres científicos sobre o nível mínimo de manganésio nos alimentos para lactentes, tornando-se necessário alterar os níveis de manganésio estabelecidos no referido decreto-lei, de acordo com a Directiva n.º 2006/141/CE , da Comissão, de 22 de Dezembro.
 
-A fim de evitar a dispersão das normas relativas a esta matéria, este decreto-lei consolida a disciplina jurídica relativa a alimentos dietéticos destinados a fins medicinais específicos, transpondo para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0021" title="Link para Directiva da Comunidade Europeia">1999/21/CE</a>, da Comissão, de 25 de Março, relativa aos alimentos dietéticos destinados a fins medicinais específicos, alterada pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0141" title="Link para Directiva da Comunidade Europeia">2006/141/CE</a> , da Comissão, de 22 de Dezembro, e revoga o Decreto-Lei n.º 212/2000, de 2 de Setembro.
+A fim de evitar a dispersão das normas relativas a esta matéria, este decreto-lei consolida a disciplina jurídica relativa a alimentos dietéticos destinados a fins medicinais específicos, transpondo para o direito interno a Directiva n.º 1999/21/CE, da Comissão, de 25 de Março, relativa aos alimentos dietéticos destinados a fins medicinais específicos, alterada pela Directiva n.º 2006/141/CE , da Comissão, de 22 de Dezembro, e revoga o Decreto-Lei n.º 212/2000, de 2 de Setembro.
 
 Finalmente, importa realçar que, na sequência das orientações definidas pelo Programa de Reestruturação da Administração Central do Estado (PRACE), as competências relativas às medidas de política no âmbito da qualidade e segurança alimentar, nomeadamente a regulamentação e coordenação do controlo oficial dos géneros alimentícios, foram atribuídas ao Gabinete de Planeamento e Políticas (GPP) do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas.
 
@@ -178,7 +184,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0021" title="Link para Directiva da Comunidade Europeia">1999/21/CE</a>, da Comissão, de 25 de Março, relativa aos alimentos dietéticos destinados a fins medicinais específicos, alterada pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0141" title="Link para Directiva da Comunidade Europeia">2006/141/CE</a>, da Comissão, de 22 de Dezembro, e estabelece o respectivo regime jurídico.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 1999/21/CE, da Comissão, de 25 de Março, relativa aos alimentos dietéticos destinados a fins medicinais específicos, alterada pela Directiva n.º 2006/141/CE, da Comissão, de 22 de Dezembro, e estabelece o respectivo regime jurídico.
 
 ###### Artigo 2.º — Definições
 
@@ -192,7 +198,7 @@ b) «Alimentos dietéticos destinados a fins medicinais específicos» uma categ
 
 O GPP é a autoridade competente pela execução das medidas de política relativas à qualidade e segurança dos produtos abrangidos pelo presente decreto-lei, competindo-lhe, designadamente:
 
-a) Seleccionar e aplicar as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
+a) Seleccionar e aplicar as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
 b) Recolher as informações e documentos necessários para os efeitos previstos no artigo 9.º e exigir, se necessário, esclarecimentos suplementares aos fabricantes ou importadores;
 

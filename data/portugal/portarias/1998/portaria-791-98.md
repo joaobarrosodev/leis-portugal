@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/791/1998/p/cons/20040210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1998-187529909
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1998-187529909
-  retrieved_at: '2026-10-22T12:52:09Z'
+  retrieved_at: '2026-12-18T10:31:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 64bfd0c391484bb2a9d3a34e0f591cae642676687923d67334b3c00c63113ea8
+  source_sha256: ab1f69a5d8545dd81e7a56ceddfb775210ef3fc885b9c09fdf881beffa012a4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:52:09Z'
+  generated_at: '2026-12-18T10:31:37Z'
   notes: 3 versão(ões); histórico completo em portaria-791-98.versoes.json.
 reuse:
   status: permitted
@@ -138,16 +138,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:52:09Z'
+  checked_at: '2026-12-18T10:31:37Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 791/98
-
-Portaria n.º 791/98
-
-de 22 de Setembro
 
 O Decreto-Lei n.º 241/97, de 18 de Setembro, que regula o exercício de acesso e de actividade de operador de rede de distribuição por cabo, para uso público, no território nacional, prevê, no n.º 2 do seu artigo 3.º, a fixação por portaria das normas técnicas a que devem obedecer a instalação e o funcionamento da rede de distribuição por cabo.
 
@@ -155,9 +151,9 @@ Pretende-se com tal regulamentação estabelecer e aprovar um quadro de procedim
 
 A Portaria n.º 1127/91, de 30 de Outubro, aprovou o quadro de procedimentos relativos ao funcionamento, segurança e condições técnicas dos equipamentos e materiais da rede de distribuição.
 
-Tornando-se necessário adequar o quadro legal nacional à disciplina comunitária no que se refere às características técnicas da rede de distribuição por cabo, nomeadamente no que respeita à obrigação de se processar a retransmissão de sinais televisivos via satélite segundo a norma D2-MAC, foi a citada portaria alterada pela Portaria n.º 79/94, de 4 de Fevereiro, em consonância com o disposto na Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0038" title="Link para Directiva da Comunidade Europeia">92/38/CEE</a>, do Conselho, de 11 de Maio, relativa à adopção de normas respeitantes à radiodifusão de sinais de televisão via satélite.
+Tornando-se necessário adequar o quadro legal nacional à disciplina comunitária no que se refere às características técnicas da rede de distribuição por cabo, nomeadamente no que respeita à obrigação de se processar a retransmissão de sinais televisivos via satélite segundo a norma D2-MAC, foi a citada portaria alterada pela Portaria n.º 79/94, de 4 de Fevereiro, em consonância com o disposto na Directiva n.º 92/38/CEE, do Conselho, de 11 de Maio, relativa à adopção de normas respeitantes à radiodifusão de sinais de televisão via satélite.
 
-Importa agora actualizar, em conformidade com a Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0047" title="Link para Directiva da Comunidade Europeia">95/47/CE</a>, do Parlamento Europeu e do Conselho, de 24 de Outubro, as normas a que deve obedecer a transmissão de sinais de televisão através das redes de distribuição por cabo.
+Importa agora actualizar, em conformidade com a Directiva n.º 95/47/CE, do Parlamento Europeu e do Conselho, de 24 de Outubro, as normas a que deve obedecer a transmissão de sinais de televisão através das redes de distribuição por cabo.
 
 Nestes termos:
 
@@ -202,6 +198,10 @@ c) Normas desenvolvidas por um organismo de normalização europeu reconhecido, 
 9.º Mantém-se em vigor a Portaria n.º 1155/91, de 7 de Novembro, que aprova as normas D2-MAC.
 
 > Nota: [Artigo 127.º, Lei n.º 5/2004 - Diário da República n.º 34/2004, Série I-A de 2004-02-10](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061) mantém em vigor a presente Portaria.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 192/2000 - Diário da República n.º 190/2000, Série I-A de 2000-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2000-324969), em vigor a partir de 2000-08-23
 
 Ministério do Equipamento, do Planeamento e da Administração do Território.
 

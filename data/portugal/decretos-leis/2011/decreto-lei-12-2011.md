@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/12/2011/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157114852
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157114852
-  retrieved_at: '2026-10-22T12:39:24Z'
+  retrieved_at: '2026-12-18T10:22:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a725753d924a5d3d42c6ab70c913ff0fd09df0b54e4340471aea80a768ea7aa2
+  source_sha256: 76c7b6399c6ea78a4878f0eb2e33e7f5cee01cbf0a91f67150b7433fe9a3ee80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:24Z'
+  generated_at: '2026-12-18T10:22:07Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-12-2011.versoes.json.
 reuse:
   status: permitted
@@ -165,6 +165,10 @@ relationships:
   target: celex:32010R0066
   label: null
   source: http://data.europa.eu/eli/reg/2010/66/oj
+- type: transposes
+  target: celex:32009L0125
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 15
@@ -174,14 +178,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:24Z'
+  checked_at: '2026-12-18T10:22:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 12/2011
-
-Decreto-Lei n.º 12/2011
 
 de 24 de Janeiro
 
@@ -203,7 +205,7 @@ Consagra-se ainda que os consumidores devem ser informados pelos fabricantes de 
 
 Esta medida está em linha com a Estratégia Nacional de Desenvolvimento Sustentável e a Estratégia Nacional de Compras Públicas Ecológicas, contribuindo para a concretização dos seus objectivos, designadamente: redução do consumo de matérias-primas e de energia, redução de emissão de gases com efeito de estufa e conservação de recursos naturais.
 
-O presente decreto-lei transpõe a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0125" title="Link para Directiva da Comunidade Europeia">2009/125/CE</a>, de 21 de Outubro, procedendo à revisão do Decreto-Lei n.º 26/2009, de 27 de Janeiro.
+O presente decreto-lei transpõe a Directiva n.º 2009/125/CE, de 21 de Outubro, procedendo à revisão do Decreto-Lei n.º 26/2009, de 27 de Janeiro.
 
 Foi promovida a audição do Conselho Nacional do Consumo.
 
@@ -217,7 +219,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0125" title="Link para Directiva da Comunidade Europeia">2009/125/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos relacionados com o consumo de energia.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2009/125/CE, do Parlamento Europeu e do Conselho, de 21 de Outubro, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos relacionados com o consumo de energia.
 
 2 - Para os efeitos do presente decreto-lei é considerada «concepção ecológica» a integração de aspectos ambientais na concepção de um produto, no intuito de melhorar o seu desempenho ambiental ao longo de todo o seu ciclo de vida, e por «requisito de concepção ecológica» qualquer requisito relativo a um produto, ou à sua concepção, com o fim de melhorar o seu desempenho ambiental, bem como qualquer requisito de informação relativa aos aspectos ambientais de um produto.
 
@@ -241,7 +243,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 a) Represente um volume de vendas e de comércio significativo na União Europeia, de modo indicativo superior a 200 000 unidades por ano, de acordo com os últimos dados disponíveis;
 
-b) Tenha um impacte ambiental significativo na União Europeia, atendendo às quantidades colocadas no mercado ou em serviço, tal como especificado nas prioridades estratégicas definidas na Decisão n.º <a href="eurlex.asp?ano=2002&id=302D1600" title="Link para Decisão da Comunidade Europeia">1600/2002/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Julho, que estabelece o 6.º programa comunitário de acção em matéria de ambiente;
+b) Tenha um impacte ambiental significativo na União Europeia, atendendo às quantidades colocadas no mercado ou em serviço, tal como especificado nas prioridades estratégicas definidas na Decisão n.º 1600/2002/CE, do Parlamento Europeu e do Conselho, de 22 de Julho, que estabelece o 6.º programa comunitário de acção em matéria de ambiente;
 
 c) Apresente um potencial significativo de melhoria em termos de impacte ambiental, sem custos excessivos.
 
@@ -321,7 +323,7 @@ b) A aplicação incorrecta de normas harmonizadas nos termos da alínea c) do n
 
 c) As deficiências em normas harmonizadas nos termos da alínea c) do n.º 2 do artigo 14.º
 
-3 - É considerada «norma harmonizada», para efeitos do presente decreto-lei, a especificação técnica, não obrigatória, adoptada por um organismo de normalização, designadamente o Comité Europeu de Normalização (CEN), o Comité Europeu de Normalização Electrotécnica (CENELEC) ou o Instituto Europeu de Normas de Telecomunicações (ETSI), com base num mandato conferido pela Comissão de acordo com os procedimentos estabelecidos na Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 58/2000, de 18 de Abril, com as alterações de que foi objecto.
+3 - É considerada «norma harmonizada», para efeitos do presente decreto-lei, a especificação técnica, não obrigatória, adoptada por um organismo de normalização, designadamente o Comité Europeu de Normalização (CEN), o Comité Europeu de Normalização Electrotécnica (CENELEC) ou o Instituto Europeu de Normas de Telecomunicações (ETSI), com base num mandato conferido pela Comissão de acordo com os procedimentos estabelecidos na Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 58/2000, de 18 de Abril, com as alterações de que foi objecto.
 
 4 - A decisão que proíba ou restrinja a colocação no mercado ou em serviço de um produto deve ser de imediato notificada à parte interessada, acompanhada de informação sobre as vias de recurso disponíveis e os respectivos prazos, nos termos da legislação em vigor.
 
@@ -331,7 +333,7 @@ c) As deficiências em normas harmonizadas nos termos da alínea c) do n.º 2 do
 
 2 - Os procedimentos de avaliação da conformidade devem ser especificados nas medidas de execução e deixar aos fabricantes a escolha entre o controlo interno da concepção previsto no anexo iv e o sistema de gestão previsto no anexo v do presente decreto-lei, que dele fazem parte integrante.
 
-3 - Se um produto que se encontra abrangido por medidas de execução for concebido por uma organização registada nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1221" title="Link para Regulamento da Comunidade Europeia">1221/2009</a>, do Parlamento Europeu e do Conselho, de 25 de Novembro, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), que revoga o Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0761" title="Link para Regulamento da Comunidade Europeia">761/2001</a> e as Decisões n.os <a href="eurlex.asp?ano=2001&id=301D0681" title="Link para Decisão da Comunidade Europeia">2001/681/CE</a> e <a href="eurlex.asp?ano=2006&id=306D0193" title="Link para Decisão da Comunidade Europeia">2006/193/CE</a>, da Comissão, e a função da concepção estiver incluída no âmbito desse registo, presume-se que o sistema de gestão desta organização está em conformidade com os requisitos do anexo v do presente decreto-lei, do qual faz parte integrante.
+3 - Se um produto que se encontra abrangido por medidas de execução for concebido por uma organização registada nos termos do Regulamento (CE) n.º 1221/2009, do Parlamento Europeu e do Conselho, de 25 de Novembro, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), que revoga o Regulamento (CE) n.º 761/2001 e as Decisões n.os 2001/681/CE e 2006/193/CE, da Comissão, e a função da concepção estiver incluída no âmbito desse registo, presume-se que o sistema de gestão desta organização está em conformidade com os requisitos do anexo v do presente decreto-lei, do qual faz parte integrante.
 
 4 - Se um produto que se encontra abrangido por medidas de execução for concebido por uma organização dotada de um sistema de gestão que inclua a função da concepção do produto, aplicado de acordo com normas harmonizadas, cujos números de referência tenham sido publicados no Jornal Oficial da União Europeia, presume-se que esse sistema de gestão cumpre os requisitos correspondentes do anexo v do presente decreto-lei, do qual faz parte integrante.
 
@@ -349,9 +351,9 @@ c) As deficiências em normas harmonizadas nos termos da alínea c) do n.º 2 do
 
 2 - Presume-se que os produtos a que se aplicaram normas harmonizadas, e cujos números de referência tenham sido publicados no Jornal Oficial da União Europeia, cumprem todos os requisitos pertinentes da medida de execução aplicável a que essas normas se referem.
 
-3 - Considera-se que os produtos a que tenha sido atribuído o rótulo ecológico da União Europeia nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2010&id=310R0066" title="Link para Regulamento da Comunidade Europeia">66/2010</a>, do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, relativo a um sistema de rótulo ecológico da União Europeia, cumprem os requisitos de concepção ecológica da medida de execução aplicável, na medida em que o rótulo ecológico respeite estes requisitos.
+3 - Considera-se que os produtos a que tenha sido atribuído o rótulo ecológico da União Europeia nos termos do Regulamento (CE) n.º 66/2010, do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, relativo a um sistema de rótulo ecológico da União Europeia, cumprem os requisitos de concepção ecológica da medida de execução aplicável, na medida em que o rótulo ecológico respeite estes requisitos.
 
-4 - Considera-se que os produtos aos quais tenham sido atribuídos outros rótulos ecológicos cumprem os requisitos de concepção ecológica da medida de execução aplicável, desde que a Comissão Europeia, deliberando nos termos dos artigos 5.º e 7.º da Decisão do Conselho n.º <a href="eurlex.asp?ano=1999&id=399D0468" title="Link para Decisão da Comunidade Europeia">1999/468/CE</a>, de 28 de Junho, que fixa as regras de exercício das competências de execução atribuídas à Comissão, e tendo em conta o disposto no seu artigo 8.º, tenha decidido que esses outros rótulos ecológicos preenchem condições equivalentes às do rótulo ecológico da União Europeia.
+4 - Considera-se que os produtos aos quais tenham sido atribuídos outros rótulos ecológicos cumprem os requisitos de concepção ecológica da medida de execução aplicável, desde que a Comissão Europeia, deliberando nos termos dos artigos 5.º e 7.º da Decisão do Conselho n.º 1999/468/CE, de 28 de Junho, que fixa as regras de exercício das competências de execução atribuídas à Comissão, e tendo em conta o disposto no seu artigo 8.º, tenha decidido que esses outros rótulos ecológicos preenchem condições equivalentes às do rótulo ecológico da União Europeia.
 
 ### Capítulo III — Acompanhamento e fiscalização
 
@@ -365,7 +367,7 @@ a) Manter a Comissão Europeia e os Estados membros informados das medidas tomad
 
 b) Publicitar a lista dos títulos e referências das normas harmonizadas referidas no n.º 2 do artigo 13.º;
 
-c) Propor ao Instituto Português da Qualidade, I. P. (IPQ), a apresentação ao Comité permanente criado pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, de objecções, devidamente fundamentadas, às normas harmonizadas que considere não satisfazerem inteiramente as disposições pertinentes da medida de execução aplicável.
+c) Propor ao Instituto Português da Qualidade, I. P. (IPQ), a apresentação ao Comité permanente criado pela Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, de objecções, devidamente fundamentadas, às normas harmonizadas que considere não satisfazerem inteiramente as disposições pertinentes da medida de execução aplicável.
 
 ###### Artigo 15.º — Fiscalização
 
@@ -681,7 +683,7 @@ No caso de requisitos específicos de concepção ecológica, os respectivos ní
 
 5) As normas de medição e ou os métodos de medição a utilizar; se estiverem disponíveis, serão utilizadas normas harmonizadas cujos números de referência tenham sido publicados no Jornal Oficial da União Europeia;
 
-6) Os pormenores para a avaliação da conformidade nos termos da Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>:
+6) Os pormenores para a avaliação da conformidade nos termos da Decisão n.º 768/2008/CE:
 
 Quando o ou os módulos a aplicar forem diferentes do módulo A, os factores que conduziram à selecção desse procedimento específico;
 

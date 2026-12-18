@@ -115,18 +115,18 @@ source:
   metadata_url: https://data.dre.pt/eli/decregulreg/7/2013/a/cons/20210723/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2013-166270203
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2013-166270203
-  retrieved_at: '2026-10-22T12:43:12Z'
+  retrieved_at: '2026-12-18T10:26:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6ad2c7cfec1786cfed0a39559db0301c5c68b1c70a67fc91419ad0d533856ca6
+  source_sha256: 5fbe65a170545e3449af9beb39f1d977bab6a93d9dd70fcf3db7edf3ab2fe1ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:43:12Z'
+  generated_at: '2026-12-18T10:26:26Z'
   notes: 3 versão(ões); histórico completo em decreto-regulamentar-regional-7-2013-a.versoes.json.
 reuse:
   status: permitted
@@ -191,14 +191,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:43:12Z'
+  checked_at: '2026-12-18T10:26:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar Regional n.º 7/2013/A
-
-Decreto Regulamentar Regional n.º 7/2013/A
 
 Aprova a orgânica e o quadro do pessoal dirigente, de direção específica e de chefia da Vice-Presidência
 
@@ -211,6 +209,8 @@ Assim, para a prossecução daqueles objetivos estratégicos, o presente diploma
 Deste modo, nos termos do n.º 6 do artigo 231.º da Constituição da República Portuguesa e da alínea a) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional decreta o seguinte:
 
 > Nota: [Artigo 8.º, Decreto Regulamentar Regional n.º 11/2021/A - Diário da República n.º 126/2021, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2021-166153637) As normas contantes das subsecções ii, vii (na parte referente à Direção Regional de Apoio ao Investimento e à Competitividade que transitou para a SRJQPE) e viii da secção i, as subsecções ii e iii da secção ii e a secção iii, todas do capítulo iii do anexo i do do presente diploma, bem como todas as normas deste diploma que sejam referentes às competências da SRJQPE, por força do artigo 17.º do Decreto Regulamentar Regional n.º 28/2020/A, de 10 de dezembro, que estabelece a Orgânica do XIII Governo Regional dos Açores;
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto Regulamentar Regional n.º 11/2021/A - Diário da República n.º 126/2021, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2021-166153637), em vigor a partir de 2021-07-02
 
 ### Capítulo I — Atribuições e competências
 
@@ -3156,7 +3156,7 @@ d) Instaurar e instruir inquéritos relativos às infrações contra a saúde p�
 
 e) Colaborar com as entidades nacionais, comunitárias e internacionais competentes em matéria de segurança alimentar, na avaliação e comunicação dos riscos na cadeia alimentar, e com a autoridade coordenadora do controlo oficial dos géneros alimentícios;
 
-f) Colaborar com as entidades nacionais, comunitárias e internacionais competentes em matéria económica e não alimentar, bem como elaborar, executar e divulgar periodicamente o programa de fiscalização do mercado, nos termos do Regulamento CE n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de julho;
+f) Colaborar com as entidades nacionais, comunitárias e internacionais competentes em matéria económica e não alimentar, bem como elaborar, executar e divulgar periodicamente o programa de fiscalização do mercado, nos termos do Regulamento CE n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de julho;
 
 g) Prosseguir na Região com as competências cometidas à ASAE, exceto as que lhe digam respeito enquanto entidade nacional, e com as competências atribuídas a outros organismos públicos de caráter regional;
 

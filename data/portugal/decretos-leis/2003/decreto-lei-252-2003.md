@@ -137,7 +137,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/252/2003/p/cons/20130510/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34507975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34507975
-  retrieved_at: '2026-10-22T11:47:02Z'
+  retrieved_at: '2026-12-18T10:12:01Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -148,7 +148,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:02Z'
+  generated_at: '2026-12-18T10:12:01Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-252-2003.versoes.json.
 reuse:
   status: permitted
@@ -255,6 +255,14 @@ relationships:
   target: celex:32006L0049
   label: null
   source: null
+- type: transposes
+  target: celex:31985L0611
+  label: null
+  source: null
+- type: transposes
+  target: celex:31993L0022
+  label: null
+  source: null
 article_structure:
   article_count: 113
   section_count: 35
@@ -264,14 +272,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:02Z'
+  checked_at: '2026-12-18T10:12:01Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 252/2003
 
-Com a presente revisão do regime jurídico dos fundos de investimento mobiliário e a consequente aprovação do novo regime jurídico dos organismos de investimento colectivo visou-se efectuar a transposição para o ordenamento jurídico interno das Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0107" title="Link para Directiva da Comunidade Europeia">2001/107/CE</a> e <a href="eurlex.asp?ano=2001&id=301L0108" title="Link para Directiva da Comunidade Europeia">2001/108/CE</a>, do Parlamento Europeu e do Conselho, ambas de 21 de Janeiro de 2002, que, alterando a Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, do Conselho, de 20 de Dezembro, introduziram significativas modificações no quadro comunitário aplicável aos designados «organismos de investimento colectivo em valores mobiliários» (OICVM) e às respectivas entidades gestoras.
+Com a presente revisão do regime jurídico dos fundos de investimento mobiliário e a consequente aprovação do novo regime jurídico dos organismos de investimento colectivo visou-se efectuar a transposição para o ordenamento jurídico interno das Directivas n.os 2001/107/CE e 2001/108/CE, do Parlamento Europeu e do Conselho, ambas de 21 de Janeiro de 2002, que, alterando a Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, introduziram significativas modificações no quadro comunitário aplicável aos designados «organismos de investimento colectivo em valores mobiliários» (OICVM) e às respectivas entidades gestoras.
 
 As alterações que as novas directivas vieram impor podem ser sintetizadas em três grandes áreas:
 
@@ -281,11 +289,11 @@ A do produto, ou seja, o próprio OICVM;
 
 A da informação a prestar aos investidores.
 
-No que respeita às sociedades gestoras, sobre as quais dispõe a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0107" title="Link para Directiva da Comunidade Europeia">2001/107/CE</a>, deve ser dado devido destaque à matéria da autorização daquelas sociedades e ao reconhecimento do mecanismo do passaporte comunitário, matéria que é transposta para a ordem jurídica interna através de alteração ao Regime Geral das Instituições de Crédito e Sociedades Financeiras (RGICSF), nos termos do artigo 3.º do presente diploma.
+No que respeita às sociedades gestoras, sobre as quais dispõe a Directiva n.º 2001/107/CE, deve ser dado devido destaque à matéria da autorização daquelas sociedades e ao reconhecimento do mecanismo do passaporte comunitário, matéria que é transposta para a ordem jurídica interna através de alteração ao Regime Geral das Instituições de Crédito e Sociedades Financeiras (RGICSF), nos termos do artigo 3.º do presente diploma.
 
 No que respeita à matéria da autorização, concluiu-se que as normas do RGICSF que regulam a autorização das sociedades gestoras de fundos de investimento acautelavam já, quase integralmente, os requisitos que a directiva veio agora impor.
 
-No que concerne à matéria do passaporte comunitário, a opção legislativa conforma-se com o procedimento adoptado na transposição da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio, relativa às empresas de investimento, que prevê um regime de passaporte que serviu de fonte inspiradora à solução consagrada para as sociedades gestoras.
+No que concerne à matéria do passaporte comunitário, a opção legislativa conforma-se com o procedimento adoptado na transposição da Directiva n.º 93/22/CEE, do Conselho, de 10 de Maio, relativa às empresas de investimento, que prevê um regime de passaporte que serviu de fonte inspiradora à solução consagrada para as sociedades gestoras.
 
 Não obstante a novidade subjacente ao passaporte comunitário, o principal relevo deve porém ser conferido ao alargamento do objecto social das sociedades gestoras, designadamente a possibilidade de poderem ser autorizadas a exercer também as actividades de gestão discricionária e individualizada de carteiras por conta de outrem, com base em mandato conferido pelos investidores, de consultoria para investimento e de gestão de fundos de investimento imobiliário. Como contrapartida da possibilidade conferida para o exercício da actividade de gestão discricionária e individualizada de carteiras, às sociedades gestoras passa a ser exigida a observância das regras aplicáveis a esta actividade, nomeadamente a sua participação no Sistema de Indemnização aos Investidores, pelo que se promove a respectiva alteração ao diploma que regula esta matéria.
 
@@ -297,7 +305,7 @@ Por último, no que respeita ainda às sociedades gestoras, efectua-se pela prim
 
 Na segunda área, que respeita à matéria da actividade dos OICVM, individualmente considerados, as alterações introduzidas visam essencialmente tornar mais flexível a política de investimentos autorizada.
 
-Com efeito, a inovação que caracteriza os mercados financeiros, associada à constante criação de novos instrumentos financeiros e técnicas de gestão, vinha trazendo como de certa forma datado o regime da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, em matéria dos investimentos admissíveis aos OICVM.
+Com efeito, a inovação que caracteriza os mercados financeiros, associada à constante criação de novos instrumentos financeiros e técnicas de gestão, vinha trazendo como de certa forma datado o regime da Directiva n.º 85/611/CEE, em matéria dos investimentos admissíveis aos OICVM.
 
 Com as alterações ora introduzidas, o elenco dos investimentos tidos como nucleares passa a incluir instrumentos do mercado monetário, unidades de participação em organismos de investimento colectivo, instrumentos financeiros derivados e depósitos.
 
@@ -328,6 +336,8 @@ Foram ouvidos a Comissão do Mercado de Valores Mobiliários, o Banco de Portuga
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 ###### Artigo 45.º-A — Instrumentos financeiros derivados
 
@@ -419,7 +429,7 @@ Para os efeitos deste título, entende-se por:
 
 3.º ...
 
-4.º Sociedade gestora de fundos de investimento mobiliário - qualquer sociedade cuja actividade principal consista na gestão de fundos de investimento mobiliário ou de sociedades de investimento mobiliário que obedeçam aos requisitos da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a> do Conselho, de 20 de Dezembro.
+4.º Sociedade gestora de fundos de investimento mobiliário - qualquer sociedade cuja actividade principal consista na gestão de fundos de investimento mobiliário ou de sociedades de investimento mobiliário que obedeçam aos requisitos da Directiva n.º 85/611/CEE do Conselho, de 20 de Dezembro.
 
 Artigo 199.º-B
 
@@ -467,15 +477,15 @@ ii) Filial de empresa-mãe de sociedade gestora, empresa de investimento, instit
 
 iii) Dominada pelas mesmas pessoas singulares ou colectivas que dominem uma sociedade gestora, empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país;
 
-c) No n.º 6 do artigo 16.º, a referência feita à Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março, é substituída pela referência à Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio;
+c) No n.º 6 do artigo 16.º, a referência feita à Directiva n.º 2000/12/CE, do Parlamento Europeu e do Conselho, de 20 de Março, é substituída pela referência à Directiva n.º 93/22/CEE, do Conselho, de 10 de Maio;
 
 d) O artigo 33.º aplica-se sem prejuízo do disposto em lei especial.
 
 3 - Sem prejuízo do prazo previsto no n.º 3 do artigo 38.º, a fundamentação da decisão de recusa deve ser notificada à instituição interessada no prazo de dois meses.
 
-4 - Nos artigos 39.º e 43.º, a referência às operações constantes da lista anexa à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">89/646/CEE</a>, de 15 de Dezembro, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, tal como modificada pela Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0107" title="Link para Directiva da Comunidade Europeia">2001/107/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Janeiro de 2002.
+4 - Nos artigos 39.º e 43.º, a referência às operações constantes da lista anexa à Directiva n.º 89/646/CEE, de 15 de Dezembro, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º 85/611/CEE, tal como modificada pela Directiva n.º 2001/107/CE, do Parlamento Europeu e do Conselho, de 21 de Janeiro de 2002.
 
-5 - Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">89/646/CEE</a>, do Conselho, de 15 de Dezembro, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, tal como modificada pela Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0107" title="Link para Directiva da Comunidade Europeia">2001/107/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Janeiro de 2002.
+5 - Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º 89/646/CEE, do Conselho, de 15 de Dezembro, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º 85/611/CEE, tal como modificada pela Directiva n.º 2001/107/CE, do Parlamento Europeu e do Conselho, de 21 de Janeiro de 2002.
 
 6 - As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta, as que regem a forma e o conteúdo das acções publicitárias e as que regulam a comercialização de unidades de participação de fundos de investimento mobiliário, bem como as relativas às obrigações de informação, de declaração e de publicação.»
 
@@ -1421,7 +1431,7 @@ b) Valores mobiliários recentemente emitidos, desde que as condições de emiss
 
 c) Unidades de participação:
 
-i) De OICVM autorizados nos termos da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, do Conselho, de 20 de Dezembro;
+i) De OICVM autorizados nos termos da Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro;
 
 ii) De outros OIC, desde que:
 
@@ -1629,7 +1639,7 @@ As entidades gestoras podem contrair empréstimos por conta dos OICVM que gerem,
 
 12 - Os valores a que se refere a alínea b) do n.º 1 do artigo 45.º não podem, em cada momento, exceder 10% do valor líquido global do OICVM, passando, no termo do prazo ali previsto, a ser considerados para os efeitos do limite previsto no n.º 2 daquele artigo.
 
-13 - As sociedades incluídas no mesmo grupo para efeitos de consolidação de contas, na acepção da Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, do Conselho, de 13 de Junho, ou em conformidade com regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos no presente artigo.
+13 - As sociedades incluídas no mesmo grupo para efeitos de consolidação de contas, na acepção da Directiva n.º 83/349/CEE, do Conselho, de 13 de Junho, ou em conformidade com regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos no presente artigo.
 
 14 - Para efeitos do cálculo dos limites previstos no presente artigo consideram-se os activos subjacentes aos instrumentos financeiros derivados em que o OICVM invista.
 
@@ -2141,7 +2151,7 @@ As entidades gestoras comunicam à CMVM e ao mercado a justificação do sentido
 
 ###### Artigo 78.º — Comercialização em Portugal
 
-1 - A comercialização em Portugal de unidades de participação de OICVM domiciliados noutro Estado membro da União Europeia que obedeçam ao disposto na Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, do Conselho, de 20 de Dezembro, é precedida do envio à CMVM dos seguintes elementos:
+1 - A comercialização em Portugal de unidades de participação de OICVM domiciliados noutro Estado membro da União Europeia que obedeçam ao disposto na Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, é precedida do envio à CMVM dos seguintes elementos:
 
 a) Certificado actualizado emitido pela autoridade competente do Estado membro de origem atestando que o OICVM reúne os requisitos daquela directiva;
 

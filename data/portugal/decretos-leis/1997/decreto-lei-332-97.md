@@ -83,7 +83,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/332/1997/p/cons/20190904/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34490775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34490775
-  retrieved_at: '2026-10-22T11:45:24Z'
+  retrieved_at: '2026-12-18T10:06:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -94,7 +94,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:24Z'
+  generated_at: '2026-12-18T10:06:38Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-332-97.versoes.json.
 reuse:
   status: permitted
@@ -128,6 +128,10 @@ relationships:
   target: celex:31992L0100
   label: null
   source: http://data.europa.eu/eli/dir/1992/100/oj
+- type: transposes
+  target: celex:31992L0100
+  label: null
+  source: null
 article_structure:
   article_count: 11
   section_count: 0
@@ -137,14 +141,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:24Z'
+  checked_at: '2026-12-18T10:06:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 332/97
 
-O presente diploma opera a transposição para a ordem portuguesa da Directiva comunitária n.º <a href="eurlex.asp?ano=1992&id=392L0100" title="Link para Directiva da Comunidade Europeia">92/100/CEE</a>, do Conselho, de 19 de Novembro de 1992, relativa ao direito de aluguer, ao direito de comodato e a certos direitos conexos ao direito de autor. No sentido de tornar certo e claro o regime jurídico do direito de autor, optou-se, na medida do possível, por introduzir a matéria da directiva comunitária nos preceitos e lugares próprios do Código do Direito de Autor e dos Direitos Conexos. Evitou-se a introdução de alterações profundas no corpo dos normativos do Código, por se entender que a revisão deste, se bem que necessária, representa um trabalho a realizar num horizonte de tempo mais longo. O presente diploma introduz o direito de comodato aplicável às obras protegidas pelo direito de autor, mas o seu acolhimento na ordem jurídica portuguesa é feito dentro dos limites admitidos na legislação comunitária e no respeito pela específica situação cultural e de desenvolvimento do País e das medidas e orientações de política cultural daí decorrentes.
+O presente diploma opera a transposição para a ordem portuguesa da Directiva comunitária n.º 92/100/CEE, do Conselho, de 19 de Novembro de 1992, relativa ao direito de aluguer, ao direito de comodato e a certos direitos conexos ao direito de autor. No sentido de tornar certo e claro o regime jurídico do direito de autor, optou-se, na medida do possível, por introduzir a matéria da directiva comunitária nos preceitos e lugares próprios do Código do Direito de Autor e dos Direitos Conexos. Evitou-se a introdução de alterações profundas no corpo dos normativos do Código, por se entender que a revisão deste, se bem que necessária, representa um trabalho a realizar num horizonte de tempo mais longo. O presente diploma introduz o direito de comodato aplicável às obras protegidas pelo direito de autor, mas o seu acolhimento na ordem jurídica portuguesa é feito dentro dos limites admitidos na legislação comunitária e no respeito pela específica situação cultural e de desenvolvimento do País e das medidas e orientações de política cultural daí decorrentes.
 
 Assim:
 
@@ -152,7 +156,7 @@ No uso da autorização legislativa concedida pela alínea a) do artigo 2.º da 
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0100" title="Link para Directiva da Comunidade Europeia">92/100/CEE</a>, do Conselho, de 19 de Novembro de 1992, relativa ao direito de aluguer, ao direito de comodato e a certos direitos conexos ao direito de autor em matéria de propriedade intelectual.
+O presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º 92/100/CEE, do Conselho, de 19 de Novembro de 1992, relativa ao direito de aluguer, ao direito de comodato e a certos direitos conexos ao direito de autor em matéria de propriedade intelectual.
 
 ###### Artigo 2.º — Alteração
 

@@ -99,7 +99,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/372/2007/p/cons/20200407/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34558475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34558475
-  retrieved_at: '2026-10-22T11:52:43Z'
+  retrieved_at: '2026-12-18T10:17:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -110,7 +110,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:43Z'
+  generated_at: '2026-12-18T10:17:54Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-372-2007.versoes.json.
 reuse:
   status: permitted
@@ -158,7 +158,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:43Z'
+  checked_at: '2026-12-18T10:17:54Z'
   warnings: []
   errors: []
 ---
@@ -191,7 +191,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 2.º — Definição de pequena e média empresa e de empresa de média capitalização
 
-1 - Para efeitos do presente decreto-lei, a definição de PME, bem como os conceitos e critérios a utilizar para aferir o respectivo estatuto, constam do seu anexo, que dele faz parte integrante, e correspondem aos previstos na Recomendação n.º <a href="eurlex.asp?ano=2003&id=303H0361" title="Link para Recomendação da Comunidade Europeia">2003/361/CE</a>, da Comissão Europeia, de 6 de Maio.
+1 - Para efeitos do presente decreto-lei, a definição de PME, bem como os conceitos e critérios a utilizar para aferir o respectivo estatuto, constam do seu anexo, que dele faz parte integrante, e correspondem aos previstos na Recomendação n.º 2003/361/CE, da Comissão Europeia, de 6 de Maio.
 
 2 - Considera-se como uma empresa de média capitalização (Mid Cap) aquela que, não sendo PME, empregue menos de 3.000 pessoas.
 

@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/208/2008/p/cons/20160628/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-75013104
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-75013104
-  retrieved_at: '2026-10-22T12:07:06Z'
+  retrieved_at: '2026-12-18T10:19:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1bc0eb75ce1187e724cebfd485fc42f99815992dda651573604981de2bc3fb36
+  source_sha256: 930334358c18d412b1acb6ac0197208b2ea4ba0a53f61a6e8ec5e8045c21fc73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:07:06Z'
+  generated_at: '2026-12-18T10:19:40Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-208-2008.versoes.json.
 reuse:
   status: permitted
@@ -131,6 +131,10 @@ relationships:
   target: celex:32006L0118
   label: null
   source: http://data.europa.eu/eli/dir/2006/118/oj
+- type: transposes
+  target: celex:32006L0118
+  label: null
+  source: null
 article_structure:
   article_count: 9
   section_count: 5
@@ -140,18 +144,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:07:06Z'
+  checked_at: '2026-12-18T10:19:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 208/2008
 
-Decreto-Lei n.º 208/2008
-
 de 28 de Outubro
 
-O presente decreto-lei visa transpor para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0118" title="Link para Directiva da Comunidade Europeia">2006/118/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, dando também cumprimento ao disposto no artigo 47.º e no n.º 3 do artigo 102.º da Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), no respeitante à avaliação do estado químico da água subterrânea.
+O presente decreto-lei visa transpor para a ordem jurídica interna a Directiva n.º 2006/118/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, dando também cumprimento ao disposto no artigo 47.º e no n.º 3 do artigo 102.º da Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), no respeitante à avaliação do estado químico da água subterrânea.
 
 A água subterrânea é um recurso natural valioso que, enquanto tal, deve ser protegido da deterioração e da poluição química. Essa protecção é particularmente importante no que respeita aos ecossistemas dependentes da água subterrânea e à utilização desta para o abastecimento de água destinada ao consumo humano. A água subterrânea representa as massas de água doce mais sensíveis e importantes da União Europeia, sendo uma fonte essencial de abastecimento público de água potável em muitas regiões, devendo ser protegida de forma a evitar a deterioração da qualidade, a fim de reduzir o nível do tratamento de purificação necessário à produção de água potável.
 
@@ -159,9 +161,9 @@ Para proteger o ambiente e a saúde humana, é imperativo evitar, prevenir ou re
 
 As disposições em matéria de estado químico da água subterrânea não são aplicáveis a níveis elevados de substâncias ou iões ou seus indicadores que ocorram naturalmente, que se encontrem quer numa massa de água subterrânea quer em massas de água de superfície associadas, devido a condições hidrogeológicas específicas, e que não sejam abrangidos pela definição de poluição. Também não são aplicáveis às alterações, temporárias e em áreas limitadas, da direcção do fluxo e da composição química que não sejam consideradas intrusões.
 
-Importa assegurar a continuidade da protecção da água subterrânea contra a poluição causada por certas substâncias perigosas, através de medidas destinadas a prevenir ou a limitar a introdução, tanto directa como indirecta, de poluentes na água subterrânea, no âmbito da Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0068" title="Link para Directiva da Comunidade Europeia">80/68/CEE</a>, do Conselho, de 17 de Dezembro de 1979, que irá ser revogada com efeitos a partir de 22 de Dezembro de 2013.
+Importa assegurar a continuidade da protecção da água subterrânea contra a poluição causada por certas substâncias perigosas, através de medidas destinadas a prevenir ou a limitar a introdução, tanto directa como indirecta, de poluentes na água subterrânea, no âmbito da Directiva n.º 80/68/CEE, do Conselho, de 17 de Dezembro de 1979, que irá ser revogada com efeitos a partir de 22 de Dezembro de 2013.
 
-No que respeita aos nitratos, produtos fitofarmacêuticos e biocidas, são estabelecidas normas de qualidade, a serem utilizadas como critérios comunitários para a avaliação do estado químico das massas de água subterrânea e assegurar-se-á a congruência com as Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0676" title="Link para Directiva da Comunidade Europeia">91/676/CEE</a>, do Conselho, de 12 de Dezembro, relativa à protecção da água contra a poluição causada por nitratos de origem agrícola, <a href="eurlex.asp?ano=1991&id=391L0414" title="Link para Directiva da Comunidade Europeia">91/414/CEE</a>, do Conselho, de 15 de Julho, relativa à colocação de produtos fitofarmacêuticos no mercado, e <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu, de 16 de Fevereiro, relativa à colocação de produtos biocidas no mercado, respectivamente. No que diz respeito às massas de água subterrânea utilizadas ou destinadas a ser futuramente utilizadas para captação de água para consumo humano, estabelecer-se-ão medidas para garantir que as águas resultantes preencham os requisitos da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, do Conselho, de 3 de Novembro, relativa à qualidade da água destinada ao consumo humano.
+No que respeita aos nitratos, produtos fitofarmacêuticos e biocidas, são estabelecidas normas de qualidade, a serem utilizadas como critérios comunitários para a avaliação do estado químico das massas de água subterrânea e assegurar-se-á a congruência com as Directivas n.os 91/676/CEE, do Conselho, de 12 de Dezembro, relativa à protecção da água contra a poluição causada por nitratos de origem agrícola, 91/414/CEE, do Conselho, de 15 de Julho, relativa à colocação de produtos fitofarmacêuticos no mercado, e 98/8/CE, do Parlamento Europeu, de 16 de Fevereiro, relativa à colocação de produtos biocidas no mercado, respectivamente. No que diz respeito às massas de água subterrânea utilizadas ou destinadas a ser futuramente utilizadas para captação de água para consumo humano, estabelecer-se-ão medidas para garantir que as águas resultantes preencham os requisitos da Directiva n.º 98/83/CE, do Conselho, de 3 de Novembro, relativa à qualidade da água destinada ao consumo humano.
 
 Foi promovida a audição da Assembleia Legislativa Regional dos Açores.
 
@@ -173,7 +175,7 @@ Ao abrigo do disposto no artigo 47.º e no n.º 3 do artigo 102.º da Lei n.º 5
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime de protecção das águas subterrâneas contra a poluição e deterioração, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0118" title="Link para Directiva da Comunidade Europeia">2006/118/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa à protecção da água subterrânea contra a poluição e deterioração, e regulamenta o artigo 47.º da Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), no respeitante à avaliação do estado químico da água subterrânea.
+O presente decreto-lei estabelece o regime de protecção das águas subterrâneas contra a poluição e deterioração, transpondo para a ordem jurídica interna a Directiva n.º 2006/118/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, relativa à protecção da água subterrânea contra a poluição e deterioração, e regulamenta o artigo 47.º da Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), no respeitante à avaliação do estado químico da água subterrânea.
 
 ###### Artigo 2.º — Definições
 
@@ -331,7 +333,7 @@ Normas de qualidade para a água subterrânea
 
 (ver documento original)
 
-2 - Os resultados da aplicação da norma de qualidade aos pesticidas nos moldes especificados para efeitos do presente decreto-lei não prejudicarão os resultados dos procedimentos de avaliação dos riscos exigidos pelas Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0414" title="Link para Directiva da Comunidade Europeia">91/414/CEE</a> (Decreto-Lei n.º 94/98, de 15 de Abril, com a redacção que lhe foi dada pelo Decreto-Lei n.º 22/2001, de 30 de Janeiro) ou <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a> (transposta pelo Decreto-Lei n.º 121/2002, de 3 de Maio).
+2 - Os resultados da aplicação da norma de qualidade aos pesticidas nos moldes especificados para efeitos do presente decreto-lei não prejudicarão os resultados dos procedimentos de avaliação dos riscos exigidos pelas Directivas n.os 91/414/CEE (Decreto-Lei n.º 94/98, de 15 de Abril, com a redacção que lhe foi dada pelo Decreto-Lei n.º 22/2001, de 30 de Janeiro) ou 98/8/CE (transposta pelo Decreto-Lei n.º 121/2002, de 3 de Maio).
 
 3 - Se, para uma dada massa de água subterrânea, se considerar que as normas de qualidade da água subterrânea podem resultar no não cumprimento dos objectivos ambientais para as águas de superfície associadas ou provocar uma diminuição significativa da qualidade ambiental ou química dessas massas, ou eventuais danos significativos aos ecossistemas terrestres directamente dependentes da massa de água subterrânea, serão estabelecidos limiares mais rigorosos em conformidade com o artigo 3.º e com o anexo ii do presente decreto-lei. Os programas e as medidas necessários em relação a esses limiares serão, igualmente, aplicáveis às actividades abrangidas pelo Decreto-Lei n.º 235/97, de 3 de Setembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 68/99, de 11 de Março.
 

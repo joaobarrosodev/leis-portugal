@@ -264,7 +264,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/15/1993/p/cons/20260508/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-58872437
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-58872437
-  retrieved_at: '2026-10-22T11:56:35Z'
+  retrieved_at: '2026-12-18T10:05:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -275,7 +275,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:35Z'
+  generated_at: '2026-12-18T10:05:40Z'
   notes: 29 versão(ões); histórico completo em decreto-lei-15-93.versoes.json.
 reuse:
   status: permitted
@@ -477,16 +477,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:35Z'
+  checked_at: '2026-12-18T10:05:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 15/93
-
-Decreto-Lei n.º 15/93
-
-de 22 de Janeiro
 
 A aprovação da Convenção das Nações Unidas contra o Tráfico Ilícito de Estupefacientes e de Substâncias Psicotrópicas de 1988, oportunamente assinada por Portugal e ora ratificada - Resolução da Assembleia da República n.º 29/91 e Decreto do Presidente da República n.º 45/91, publicados no Diário da República, de 6 de Setembro de 1991- é a razão determinante do presente diploma.
 
@@ -570,7 +566,7 @@ Esta postura vem merecendo a crítica de laxismo, desde logo nos próprios país
 
 Pode, porém, dizer-se que a generalidade dos países representados nas Nações Unidas receia que o invocado pragmatismo do tipo holandês abra brechas num combate cuja amplitude de danos na saúde, especialmente das camadas jovens, se perfila de uma gravidade tal, na conjuntura hoje vivida, que não haveria diques bastante para o travar, conhecida que é a capacidade dos traficantes para explorar novas situações e mercados.
 
-Neste sentido também caminha o Conselho da Europa - cf. pontos 9, 10 e 17 da Recomendação n.º <a href="eurlex.asp?ano=1991&id=391H1141" title="Link para Recomendação da Comunidade Europeia">1141</a> (1991), adoptada em 31 de Janeiro de 1991 pela Assembleia Parlamentar.
+Neste sentido também caminha o Conselho da Europa - cf. pontos 9, 10 e 17 da Recomendação n.º 1141 (1991), adoptada em 31 de Janeiro de 1991 pela Assembleia Parlamentar.
 
 Sendo certo, por outro lado, que não podendo, embora, descurar-se a forte componente economicista do fenómeno, aparece como muito arriscada uma transição de estratégia que assente fundamentalmente nas regras de oferta/procura e suas consequências nos preços, ainda que mesclada de ingredientes que pudessem assegurar o controlo essencial do «mercado» por órgãos públicos. Principalmente se essa transição se desse por forma brusca.
 

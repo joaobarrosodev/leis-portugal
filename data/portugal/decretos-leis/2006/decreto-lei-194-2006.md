@@ -117,18 +117,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/194/2006/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-144127318
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-144127318
-  retrieved_at: '2026-10-22T12:34:54Z'
+  retrieved_at: '2026-12-18T10:14:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 77dbf409a7b03bf8d9107578436e97fea4c9b89fa90c24e3afe03cd3b0f2bbf8
+  source_sha256: d0afa1ad1755bdf8d76b13b3745dddaa24ae5e1183901eddff4b43d10019c0e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:34:54Z'
+  generated_at: '2026-12-18T10:14:14Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-194-2006.versoes.json.
 reuse:
   status: permitted
@@ -211,6 +211,14 @@ relationships:
   target: celex:32031R2016
   label: null
   source: null
+- type: transposes
+  target: celex:31968L0193
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0043
+  label: null
+  source: null
 article_structure:
   article_count: 54
   section_count: 26
@@ -220,26 +228,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:34:54Z'
+  checked_at: '2026-12-18T10:14:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 194/2006
 
-Decreto-Lei n.º 194/2006
-
-de 27 de Setembro
-
-A matéria respeitante aos materiais de propagação vegetativa da videira rege-se, no âmbito do direito comunitário, pelo disposto na Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0193" title="Link para Directiva da Comunidade Europeia">68/193/CEE</a>, do Conselho, de 9 de Abril, relativa à comercialização de materiais de propagação vegetativa da videira, e suas alterações, e na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0029" title="Link para Directiva da Comunidade Europeia">2004/29/CE</a>, da Comissão, de 4 de Março, relativa à fixação de caracteres e das condições mínimas para o exame de variedades de videira.
+A matéria respeitante aos materiais de propagação vegetativa da videira rege-se, no âmbito do direito comunitário, pelo disposto na Directiva n.º 68/193/CEE, do Conselho, de 9 de Abril, relativa à comercialização de materiais de propagação vegetativa da videira, e suas alterações, e na Directiva n.º 2004/29/CE, da Comissão, de 4 de Março, relativa à fixação de caracteres e das condições mínimas para o exame de variedades de videira.
 
 A nível nacional, esta matéria insere-se no âmbito do Decreto-Lei n.º 277/91, de 8 de Agosto, que estabelece as normas gerais aplicáveis à produção e comercialização de materiais de viveiro, alterado pelos Decretos-Leis n.os 33/93, de 12 de Fevereiro, 237/2000, de 29 de Setembro, 205/2003, de 12 de Setembro, e 21/2004, de 22 de Janeiro.
 
-Ao abrigo do Decreto-Lei n.º 277/91, de 8 de Agosto, o acervo legislativo constante da Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0193" title="Link para Directiva da Comunidade Europeia">68/193/CEE</a>, do Conselho, de 9 de Abril, e suas alterações, e da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0029" title="Link para Directiva da Comunidade Europeia">2004/29/CE</a>, da Comissão, de 4 de Março, esta codificadora de duas directivas transpostas, foi harmonizado no direito nacional pela Portaria n.º 1137/91, de 5 de Novembro, que aprovou o Regulamento da Produção, Certificação e Comercialização de Materiais de Viveiro Vitícolas, na redacção que lhe foi dada pelas Portarias n.os 607/96, de 25 de Outubro, e 68/2002, de 18 de Janeiro, e pelo Decreto-Lei n.º 266/2003, de 25 de Outubro.
+Ao abrigo do Decreto-Lei n.º 277/91, de 8 de Agosto, o acervo legislativo constante da Directiva n.º 68/193/CEE, do Conselho, de 9 de Abril, e suas alterações, e da Directiva n.º 2004/29/CE, da Comissão, de 4 de Março, esta codificadora de duas directivas transpostas, foi harmonizado no direito nacional pela Portaria n.º 1137/91, de 5 de Novembro, que aprovou o Regulamento da Produção, Certificação e Comercialização de Materiais de Viveiro Vitícolas, na redacção que lhe foi dada pelas Portarias n.os 607/96, de 25 de Outubro, e 68/2002, de 18 de Janeiro, e pelo Decreto-Lei n.º 266/2003, de 25 de Outubro.
 
 Esta harmonização foi, também, complementada pelo Despacho Normativo n.º 38/96, de 1 de Outubro, que aprovou normas técnicas necessárias à boa execução do citado Regulamento.
 
-Foi, entretanto, aprovada a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0043" title="Link para Directiva da Comunidade Europeia">2005/43/CE</a>, da Comissão, de 23 de Junho, relativa à comercialização dos materiais de propagação vegetativa da videira, que alterou integralmente os anexos da Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0193" title="Link para Directiva da Comunidade Europeia">68/193/CEE</a>, do Conselho, de 9 de Abril. O disposto na directiva agora publicada veio culminar um primeiro processo de revisão da legislação comunitária no âmbito daqueles materiais de propagação, estabelecendo novas regras no que respeita às condições a preencher quanto à cultura, aos materiais de propagação, seu acondicionamento e etiquetagem.
+Foi, entretanto, aprovada a Directiva n.º 2005/43/CE, da Comissão, de 23 de Junho, relativa à comercialização dos materiais de propagação vegetativa da videira, que alterou integralmente os anexos da Directiva n.º 68/193/CEE, do Conselho, de 9 de Abril. O disposto na directiva agora publicada veio culminar um primeiro processo de revisão da legislação comunitária no âmbito daqueles materiais de propagação, estabelecendo novas regras no que respeita às condições a preencher quanto à cultura, aos materiais de propagação, seu acondicionamento e etiquetagem.
 
 Perante a relevância que os materiais de propagação vegetativa da videira assumem na agricultura do País, aliada à obrigação de proceder à transposição para o direito nacional da directiva e, por outro lado, tendo presente que a legislação interna sobre a matéria foi publicada no início da década de 90, reconhece-se a necessidade de proceder à sua adequada actualização.
 
@@ -253,7 +257,7 @@ Realce, também, para outros aspectos inovadores, tais como, por um lado, a incl
 
 Consolidam-se e actualizam-se, deste modo, as disposições legais relativas aos materiais de propagação vegetativa da videira, retirando-os da sujeição ao regime genérico do referido Decreto-Lei n.º 277/91, de 8 de Agosto, o qual, por razões que respeitam à abrangência da sua aplicação, importa manter em vigor, deixando, no entanto, de ser aplicável aos materiais vitícolas. Assim, o referido diploma mantém a sua vigência apenas para os restantes materiais de propagação vegetativa, designadamente de fruteiras, de morangueiro, citrícolas e jovens plantas hortícolas.
 
-Pelo exposto, o presente decreto-lei vem simplificar os procedimentos de certificação dos materiais vitícolas, procede à transposição da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0043" title="Link para Directiva da Comunidade Europeia">2005/43/CE</a>, da Comissão, de 23 de Junho, e simultaneamente, na prossecução de uma política de simplificação legislativa, consolida num único diploma toda a matéria em apreço.
+Pelo exposto, o presente decreto-lei vem simplificar os procedimentos de certificação dos materiais vitícolas, procede à transposição da Directiva n.º 2005/43/CE, da Comissão, de 23 de Junho, e simultaneamente, na prossecução de uma política de simplificação legislativa, consolida num único diploma toda a matéria em apreço.
 
 Em consequência, procede-se à revogação da legislação que actualmente regula a produção e comercialização dos materiais de propagação vegetativa da videira.
 
@@ -283,13 +287,13 @@ b) Aos materiais vitícolas de variedades geneticamente modificadas, sem prejuí
 
 ###### Artigo 2.º — Transposição de directivas
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0043" title="Link para Directiva da Comunidade Europeia">2005/43/CE</a>, da Comissão, de 23 de Junho, que altera os anexos da Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0193" title="Link para Directiva da Comunidade Europeia">68/193/CEE</a>, do Conselho, de 9 de Abril.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2005/43/CE, da Comissão, de 23 de Junho, que altera os anexos da Directiva n.º 68/193/CEE, do Conselho, de 9 de Abril.
 
 2 - O presente decreto-lei procede simultaneamente à consolidação na ordem jurídica interna da transposição das seguintes directivas comunitárias:
 
-a) Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0193" title="Link para Directiva da Comunidade Europeia">68/193/CEE</a>, do Conselho, de 9 de Abril, relativa à comercialização dos materiais de propagação vegetativa da videira, e respectivas alterações;
+a) Directiva n.º 68/193/CEE, do Conselho, de 9 de Abril, relativa à comercialização dos materiais de propagação vegetativa da videira, e respectivas alterações;
 
-b) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0029" title="Link para Directiva da Comunidade Europeia">2004/29/CE</a>, da Comissão, de 4 de Março, relativa à fixação de caracteres e das condições mínimas para o exame de variedades de videira.
+b) Directiva n.º 2004/29/CE, da Comissão, de 4 de Março, relativa à fixação de caracteres e das condições mínimas para o exame de variedades de videira.
 
 ###### Artigo 3.º — Definições
 
@@ -463,9 +467,9 @@ f) Sendo geneticamente modificados, na aceção do disposto na alínea b) do art
 
 i) Estarem autorizados para comercialização, incluindo o cultivo;
 
-ii) No caso de material proveniente de uma variedade, que se destine a ser utilizado em géneros alimentícios abrangidos pelo artigo 3.º, ou como alimentos para animais ou em alimentos para animais abrangidos pelo artigo 15.º, ambos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro, relativo a géneros alimentícios e alimentos para animais geneticamente modificados, essa variedade tenha sido aprovada em conformidade com o disposto no referido Regulamento;
+ii) No caso de material proveniente de uma variedade, que se destine a ser utilizado em géneros alimentícios abrangidos pelo artigo 3.º, ou como alimentos para animais ou em alimentos para animais abrangidos pelo artigo 15.º, ambos do Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de Setembro, relativo a géneros alimentícios e alimentos para animais geneticamente modificados, essa variedade tenha sido aprovada em conformidade com o disposto no referido Regulamento;
 
-iii) No caso de material proveniente de uma variedade, do qual tenham sido derivados produtos destinados a ser utilizados em géneros alimentícios ou em alimentos para animais, tal como definidos nos artigos 2.º e 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos alimentos, essa variedade tenha sido autorizada ao abrigo da legislação pertinente.
+iii) No caso de material proveniente de uma variedade, do qual tenham sido derivados produtos destinados a ser utilizados em géneros alimentícios ou em alimentos para animais, tal como definidos nos artigos 2.º e 3.º do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos alimentos, essa variedade tenha sido autorizada ao abrigo da legislação pertinente.
 
 2 - Para a inscrição de variedades no CNVV, são realizados exames oficiais para avaliar as variedades de acordo com o disposto no anexo i e com o procedimento previsto no artigo 7.º-A e a avaliação prevista no artigo 8.º
 

@@ -142,7 +142,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/301/2000/p/cons/20250506/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-137784327
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-137784327
-  retrieved_at: '2026-11-20T13:49:22Z'
+  retrieved_at: '2026-12-18T10:09:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-29T00:00:00Z'
@@ -153,7 +153,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:49:22Z'
+  generated_at: '2026-12-18T10:09:15Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-301-2000.versoes.json.
 reuse:
   status: permitted
@@ -264,6 +264,18 @@ relationships:
   target: celex:32024L0869
   label: null
   source: null
+- type: transposes
+  target: celex:31978L0610
+  label: null
+  source: null
+- type: transposes
+  target: celex:31990L0394
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0038
+  label: null
+  source: null
 article_structure:
   article_count: 28
   section_count: 7
@@ -273,28 +285,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:49:22Z'
+  checked_at: '2026-12-18T10:09:15Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 301/2000
 
-Decreto-Lei n.º 301/2000
+1 - O Decreto-Lei n.º 390/93, de 20 de Novembro, transpôs para a ordem jurídica interna a Directiva n.º 90/394/CEE, do Conselho, de 28 de Junho, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos durante o trabalho.
 
-de 18 de Novembro
+Entretanto, as Directivas n.os 97/42/CE, do Conselho, de 27 de Junho, e 1999/38/CE, do Conselho, de 29 de Abril, alteraram a referida regulamentação comunitária. As alterações mais significativas consistiram na extensão aos agentes mutagénicos, na adopção de valores limite de exposição profissional ao benzeno e ao pó de madeira de folhosas, no alargamento do conceito de agente cancerígeno através de novas frases na classificação das substâncias e das preparações perigosas susceptíveis de provocar situações de perigo para a saúde dos trabalhadores em resultado de exposições prolongadas. A avaliação do risco passou a ter em consideração todas as formas e vias de exposição, nomeadamente a absorção pela pele ou através dela. Foi, ainda, alterada a disposição referente aos hidrocarbonetos policílicos aromáticos, cuja redacção inicial deficiente causou dificuldades de aplicação em diversos Estados membros.
 
-1 - O Decreto-Lei n.º 390/93, de 20 de Novembro, transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0394" title="Link para Directiva da Comunidade Europeia">90/394/CEE</a>, do Conselho, de 28 de Junho, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos durante o trabalho.
+A protecção dos trabalhadores contra o risco de exposição ao cloreto de vinilo monómero foi regulada pela Directiva n.º 78/610/CEE, do Conselho, de 29 de Junho, transposta para a ordem jurídica interna através de legislação específica. O cloreto de vinilo monómero é classificado como agente cancerígeno da categoria 1, estando por isso abrangido pela regulamentação comunitária sobre a protecção dos trabalhadores contra o risco de exposição a agentes cancerígenos, que impõe um valor limite de exposição ao referido agente mais exigente. Por esse motivo e para assegurar a coerência e a unificação da regulamentação comunitária, a Directiva n.º 78/610/CEE foi revogada, com efeitos a partir de 29 de Abril de 2003.
 
-Entretanto, as Directivas n.os <a href="eurlex.asp?ano=1997&id=397L0042" title="Link para Directiva da Comunidade Europeia">97/42/CE</a>, do Conselho, de 27 de Junho, e <a href="eurlex.asp?ano=1999&id=399L0038" title="Link para Directiva da Comunidade Europeia">1999/38/CE</a>, do Conselho, de 29 de Abril, alteraram a referida regulamentação comunitária. As alterações mais significativas consistiram na extensão aos agentes mutagénicos, na adopção de valores limite de exposição profissional ao benzeno e ao pó de madeira de folhosas, no alargamento do conceito de agente cancerígeno através de novas frases na classificação das substâncias e das preparações perigosas susceptíveis de provocar situações de perigo para a saúde dos trabalhadores em resultado de exposições prolongadas. A avaliação do risco passou a ter em consideração todas as formas e vias de exposição, nomeadamente a absorção pela pele ou através dela. Foi, ainda, alterada a disposição referente aos hidrocarbonetos policílicos aromáticos, cuja redacção inicial deficiente causou dificuldades de aplicação em diversos Estados membros.
-
-A protecção dos trabalhadores contra o risco de exposição ao cloreto de vinilo monómero foi regulada pela Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0610" title="Link para Directiva da Comunidade Europeia">78/610/CEE</a>, do Conselho, de 29 de Junho, transposta para a ordem jurídica interna através de legislação específica. O cloreto de vinilo monómero é classificado como agente cancerígeno da categoria 1, estando por isso abrangido pela regulamentação comunitária sobre a protecção dos trabalhadores contra o risco de exposição a agentes cancerígenos, que impõe um valor limite de exposição ao referido agente mais exigente. Por esse motivo e para assegurar a coerência e a unificação da regulamentação comunitária, a Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0610" title="Link para Directiva da Comunidade Europeia">78/610/CEE</a> foi revogada, com efeitos a partir de 29 de Abril de 2003.
-
-Acompanhando a unificação da regulamentação comunitária, o presente diploma é igualmente aplicável à exposição profissional ao cloreto de vinilo monómero, sendo ao mesmo tempo revogada a legislação específica de transposição da Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0610" title="Link para Directiva da Comunidade Europeia">78/610/CEE</a>, com efeito a partir da data de revogação desta directiva.
+Acompanhando a unificação da regulamentação comunitária, o presente diploma é igualmente aplicável à exposição profissional ao cloreto de vinilo monómero, sendo ao mesmo tempo revogada a legislação específica de transposição da Directiva n.º 78/610/CEE, com efeito a partir da data de revogação desta directiva.
 
 2 - Nestas circunstâncias, é necessário transpor para a ordem jurídica interna a nova regulamentação comunitária, alterando em conformidade e extensamente o actual regime de protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos. A amplitude das alterações justifica a adopção de um novo diploma.
 
-3 - O projecto relativo ao presente diploma foi submetido a apreciação pública, através de publicação na separata n.º 5 do Boletim do Trabalho e Emprego, de 29 de Setembro de 1999. Na sequência dos pareceres de diversas associações sindicais e patronais, foram alterados alguns aspectos do diploma, nomeadamente a prestação de determinadas informações sobre a prevenção dos riscos às autoridades públicas, a realização em qualquer caso de exames de saúde antes da exposição dos trabalhadores aos riscos identificados, o conteúdo dos registos e arquivos que devem ser conservados durante, pelo menos, 40 anos após terminar a exposição dos trabalhadores, a informação e consulta dos trabalhadores e dos seus representantes e o diferimento da entrada em vigor do diploma para o termo do prazo de transposição da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0038" title="Link para Directiva da Comunidade Europeia">1999/38/CE</a>, do Conselho, de 29 de Abril, em relação aos trabalhos susceptíveis de provocar a exposição ao pó de madeira de folhosas e às substâncias ou preparações que neles se libertem, além do valor limite de exposição profissional ao referido pó.
+3 - O projecto relativo ao presente diploma foi submetido a apreciação pública, através de publicação na separata n.º 5 do Boletim do Trabalho e Emprego, de 29 de Setembro de 1999. Na sequência dos pareceres de diversas associações sindicais e patronais, foram alterados alguns aspectos do diploma, nomeadamente a prestação de determinadas informações sobre a prevenção dos riscos às autoridades públicas, a realização em qualquer caso de exames de saúde antes da exposição dos trabalhadores aos riscos identificados, o conteúdo dos registos e arquivos que devem ser conservados durante, pelo menos, 40 anos após terminar a exposição dos trabalhadores, a informação e consulta dos trabalhadores e dos seus representantes e o diferimento da entrada em vigor do diploma para o termo do prazo de transposição da Directiva n.º 1999/38/CE, do Conselho, de 29 de Abril, em relação aos trabalhos susceptíveis de provocar a exposição ao pó de madeira de folhosas e às substâncias ou preparações que neles se libertem, além do valor limite de exposição profissional ao referido pó.
 
 Foram ouvidos os órgãos de governo próprios das Regiões Autónomas.
 
@@ -310,19 +318,19 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei estabelece as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde decorrentes da exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho.
 
-2 - O presente decreto-lei assegura o cumprimento da <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a>, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da <a href="https://data.europa.eu/eli/dir/1990/394/oj?locale=pt"><u>Diretiva 90/394/CEE</u></a> do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
+2 - O presente decreto-lei assegura o cumprimento da [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da [Diretiva 90/394/CEE](https://data.europa.eu/eli/dir/1990/394/oj?locale=pt) do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
 
-a) <a href="https://data.europa.eu/eli/dir/2014/27/oj?locale=pt"><u>Diretiva 2014/27/UE</u></a> do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas <a href="https://data.europa.eu/eli/dir/1992/58/oj?locale=pt"><u>92/58/CEE</u></a>, <a href="https://data.europa.eu/eli/dir/1992/85/oj?locale=pt"><u>92/85/CEE</u></a>, <a href="https://data.europa.eu/eli/dir/1994/33/oj?locale=pt"><u>94/33/CE</u></a> e <a href="https://data.europa.eu/eli/dir/1998/24/oj?locale=pt"><u>98/24/CE</u></a> do Conselho e a <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a> do Parlamento Europeu e do Conselho, a fim de as adaptar ao <a href="https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt"><u>Regulamento (CE) n.º 1272/2008</u></a> relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+a) [Diretiva 2014/27/UE](https://data.europa.eu/eli/dir/2014/27/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas [92/58/CEE](https://data.europa.eu/eli/dir/1992/58/oj?locale=pt), [92/85/CEE](https://data.europa.eu/eli/dir/1992/85/oj?locale=pt), [94/33/CE](https://data.europa.eu/eli/dir/1994/33/oj?locale=pt) e [98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho, a fim de as adaptar ao [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) relativo à classificação, rotulagem e embalagem de substâncias e misturas;
 
-b) <a href="https://data.europa.eu/eli/dir/2017/2398/oj?locale=pt"><u>Diretiva (UE) 2017/2398</u></a> do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a> relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+b) [Diretiva (UE) 2017/2398](https://data.europa.eu/eli/dir/2017/2398/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-c) <a href="https://data.europa.eu/eli/dir/2019/130/oj?locale=pt"><u>Diretiva (UE) 2019/130</u></a> do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a> relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+c) [Diretiva (UE) 2019/130](https://data.europa.eu/eli/dir/2019/130/oj?locale=pt) do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-d) <a href="https://data.europa.eu/eli/dir/2019/983/oj?locale=pt"><u>Diretiva (UE) 2019/983</u></a> do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a>, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+d) [Diretiva (UE) 2019/983](https://data.europa.eu/eli/dir/2019/983/oj?locale=pt) do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-e) <a href="https://data.europa.eu/eli/dir/2022/431/oj?locale=pt"><u>Diretiva (UE) 2022/431</u></a> do Parlamento Europeu e do Conselho, de 9 de março de 2022, que altera a <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a> relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+e) [Diretiva (UE) 2022/431](https://data.europa.eu/eli/dir/2022/431/oj?locale=pt) do Parlamento Europeu e do Conselho, de 9 de março de 2022, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-f) <a href="https://data.europa.eu/eli/dir/2024/869/oj?locale=pt"><u>Diretiva (UE) 2024/869</u></a> do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a <a href="https://data.europa.eu/eli/dir/2004/37/oj?locale=pt"><u>Diretiva 2004/37/CE</u></a> do Parlamento Europeu e do Conselho e a <a href="https://data.europa.eu/eli/dir/1998/24/oj?locale=pt"><u>Diretiva 98/24/CE</u></a> do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+f) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 
@@ -338,7 +346,7 @@ f) <a href="https://data.europa.eu/eli/dir/2024/869/oj?locale=pt"><u>Diretiva (U
 
 5 - O disposto pelo n.º 1 inclui os trabalhos suscetíveis de provocar exposição a qualquer substância ou mistura que preencha os requisitos de classificação referidos nas alíneas a) a c) do n.º 1 do artigo 3.º, e que integre a composição dos medicamentos.
 
-6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690"><u>Decreto-Lei n.º 24/2012</u></a>, de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
+6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.
 

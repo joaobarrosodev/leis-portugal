@@ -34,6 +34,38 @@
     "47613775",
     "47613875"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "47611775",
+    "47611875",
+    "47611975",
+    "47612075",
+    "47612175",
+    "47614075",
+    "47612275",
+    "47612375",
+    "47612475",
+    "47612575",
+    "47612675",
+    "47612775",
+    "924028970",
+    "47612975",
+    "47613075",
+    "47613175",
+    "47613275",
+    "47613375",
+    "47613475",
+    "47613575",
+    "47613675",
+    "47613775",
+    "47613875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -43,7 +75,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "O Decreto-Lei n.º 138/90, de 26 Abril, regula a forma e a obrigatoriedade de indicação de preços dos bens e serviços colocados à disposição do consumidor no mercado.\n\nO regime vigente, resultante de directivas comunitárias, vinha-se revelando, contudo, de aplicação complexa, nomeadamente no que se refere à ligação entre a indicação do preço por unidade de medida dos produtos e a sua pré-embalagem em quantidades ou capacidades preestabelecidas correspondentes aos valores das gamas.\n\nA nova Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0006\" title=\"Link para Directiva da Comunidade Europeia\">98/6/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à defesa dos consumidores em matéria de indicação dos preços dos produtos oferecidos aos consumidores, ao abandonar tal ligação em favor de um mecanismo mais simplificado no interesse do consumidor, implica que agora venham a introduzir-se as indispensáveis alterações ao mencionado diploma, tendo em vista não só a harmonização da legislação nacional às regras comunitárias mas também um mais transparente funcionamento do mercado, já que apenas o acesso a uma informação correcta por parte do consumidor possibilita a este uma livre escolha, a qual, por sua vez, terá de estar sempre presente para que se possa falar de uma concorrência sã entre as empresas e os produtos.\n\nAssim, introduz-se uma nova excepção à obrigatoriedade de indicação do preço por unidade de medida, sendo abolidas outras que, estando relacionadas com o conteúdo de anteriores directivas, deixaram de ter razão de ser. No que respeita às formas de indicação dos preços dos produtos, clarifica-se a obrigatoriedade de indicação do preço a pronto pagamento nas vendas a prestações. Sempre que a publicidade mencione os preços de bens ou serviços, deve indicar o preço expresso em moeda com curso legal em Portugal, incluindo impostos e taxas. Relativamente à indicação do preço dos serviços, exige-se que estes, ao serem indicados, se refiram ao preço total expresso em moeda portuguesa, devendo também incluir taxas e impostos. Deixa de estar dependente de portaria a obrigatoriedade de indicação dos preços dos serviços, podendo, contudo, o Governo fixar os termos em que essa obrigação deve ser cumprida.\n\nPassados 15 anos sobre o Decreto-Lei n.º 28/84, de 20 de Janeiro, para o qual o Decreto-Lei n.º 138/90 remetia, torna-se imperioso também proceder ao aumento do montante das coimas correspondentes aos ilícitos que prevêem e punem as condutas violadoras das obrigações impostas pelo presente diploma.\n\nForam ouvidas as associações de comércio e serviços e de consumidores.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
+   "markdown": "O Decreto-Lei n.º 138/90, de 26 Abril, regula a forma e a obrigatoriedade de indicação de preços dos bens e serviços colocados à disposição do consumidor no mercado.\n\nO regime vigente, resultante de directivas comunitárias, vinha-se revelando, contudo, de aplicação complexa, nomeadamente no que se refere à ligação entre a indicação do preço por unidade de medida dos produtos e a sua pré-embalagem em quantidades ou capacidades preestabelecidas correspondentes aos valores das gamas.\n\nA nova Directiva n.º 98/6/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à defesa dos consumidores em matéria de indicação dos preços dos produtos oferecidos aos consumidores, ao abandonar tal ligação em favor de um mecanismo mais simplificado no interesse do consumidor, implica que agora venham a introduzir-se as indispensáveis alterações ao mencionado diploma, tendo em vista não só a harmonização da legislação nacional às regras comunitárias mas também um mais transparente funcionamento do mercado, já que apenas o acesso a uma informação correcta por parte do consumidor possibilita a este uma livre escolha, a qual, por sua vez, terá de estar sempre presente para que se possa falar de uma concorrência sã entre as empresas e os produtos.\n\nAssim, introduz-se uma nova excepção à obrigatoriedade de indicação do preço por unidade de medida, sendo abolidas outras que, estando relacionadas com o conteúdo de anteriores directivas, deixaram de ter razão de ser. No que respeita às formas de indicação dos preços dos produtos, clarifica-se a obrigatoriedade de indicação do preço a pronto pagamento nas vendas a prestações. Sempre que a publicidade mencione os preços de bens ou serviços, deve indicar o preço expresso em moeda com curso legal em Portugal, incluindo impostos e taxas. Relativamente à indicação do preço dos serviços, exige-se que estes, ao serem indicados, se refiram ao preço total expresso em moeda portuguesa, devendo também incluir taxas e impostos. Deixa de estar dependente de portaria a obrigatoriedade de indicação dos preços dos serviços, podendo, contudo, o Governo fixar os termos em que essa obrigação deve ser cumprida.\n\nPassados 15 anos sobre o Decreto-Lei n.º 28/84, de 20 de Janeiro, para o qual o Decreto-Lei n.º 138/90 remetia, torna-se imperioso também proceder ao aumento do montante das coimas correspondentes aos ilícitos que prevêem e punem as condutas violadoras das obrigações impostas pelo presente diploma.\n\nForam ouvidas as associações de comércio e serviços e de consumidores.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
   },
   "47611875": {
    "fragment_id": "35621575",
@@ -212,6 +244,24 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "###### Artigo 16.º — Entrada em vigor\n\nO presente diploma entra em vigor no dia 1 de Janeiro de 1991."
+  },
+  "47614075": {
+   "fragment_id": "35622075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 11 de Março de 1999. - António Manuel de Oliveira Guterres - António Luciano Pacheco de Sousa Franco - Joaquim Augusto Nunes de Pina Moura - José Sócrates Carvalho Pinto de Sousa.\n\nPromulgado em 29 de Abril de 1999.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendado em 4 de Maio de 1999.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres."
+  },
+  "924028970": {
+   "fragment_id": "37019775",
+   "type": 11,
+   "heading": "Artigo 6.º — Publicidade",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Rectificação n.º 10-AF/99 - Diário da República n.º 126/1999, 2º Suplemento, Série I-A de 1999-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-af-1999-692257), produz efeitos a partir de 1999-05-18"
+   ],
+   "markdown": "###### Artigo 6.º — Publicidade\n\n1 - A publicidade, sempre que mencione preços de bens ou serviços, deve respeitar as regras referidas no presente diploma e indicar de forma clara e perfeitamente visível o preço total expresso em moeda com curso legal em Portugal, incluindo taxas e impostos.\n\n2 - A publicidade escrita ou impressa e os catálogos, quando mencionem o preço de venda dos géneros alimentares e produtos não alimentares referidos no n.º 1 do artigo 1.º, devem igualmente conter, nos mesmos termos do número anterior, a indicação do preço da unidade de medida, excepto se, por força do presente diploma, o género ou produto publicitado ou constante de catálogo estiver dispensado dessa informação.\n\n3 - Para os efeitos do n.º 1, sempre que se justifique, pode o Governo, através de portaria, regulamentar a publicitação dos preços dos bens e serviços.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 10-AF/99 - Diário da República n.º 126/1999, 2º Suplemento, Série I-A de 1999-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-af-1999-692257), produz efeitos a partir de 1999-05-18"
   }
  }
 }

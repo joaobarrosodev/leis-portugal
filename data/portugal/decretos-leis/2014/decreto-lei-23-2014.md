@@ -99,7 +99,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/23/2014/p/cons/20260305/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-122960410
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-122960410
-  retrieved_at: '2026-10-22T13:28:41Z'
+  retrieved_at: '2026-12-18T10:25:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-11T00:00:00Z'
@@ -110,7 +110,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:41Z'
+  generated_at: '2026-12-18T10:25:27Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-23-2014.versoes.json.
 reuse:
   status: permitted
@@ -181,6 +181,10 @@ relationships:
   target: pt:dre:334094:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/92/2010/07/26/p/dre
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 52
   section_count: 10
@@ -190,14 +194,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:41Z'
+  checked_at: '2026-12-18T10:25:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 23/2014
-
-Decreto-Lei n.º 23/2014
 
 de 14 de fevereiro
 
@@ -209,7 +211,7 @@ Posteriormente, o Decreto-Lei n.º 309/2002, de 16 de dezembro, que regula a ins
 
 Considera-se, assim, necessário atualizar o quadro legal que norteia a realização de espetáculos de natureza artística e introduzir mecanismos mais simplificados, sem contudo descurar a defesa e proteção dos direitos do consumidor, a segurança de pessoas e bens e a salvaguarda do direito de autor e dos direitos conexos, procedendo-se, deste modo, à revisão integral do Decreto-Lei n.º 315/95, de 28 de novembro.
 
-Na concretização desse desiderato, aproveita-se para conformar o novo regime ao disposto na Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Diretiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro, relativa aos serviços no mercado interno, que estabelece os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de atividades de serviços na União Europeia, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de julho.
+Na concretização desse desiderato, aproveita-se para conformar o novo regime ao disposto na Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro, relativa aos serviços no mercado interno, que estabelece os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de atividades de serviços na União Europeia, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de julho.
 
 O presente decreto-lei torna os referidos regimes jurídicos mais claros e coerentes, através da definição e organização de conceitos numa perspetiva integrada. Atende-se, assim, ao conceito de espetáculos de natureza artística constante da legislação mais recente sobre esta matéria, designadamente, a que se refere aos profissionais dos espetáculos, aprovada pela Lei n.º 4/2008, de 7 de fevereiro, alterada pelas Leis n.os 105/2009, de 14 de setembro, e 28/2011, de 16 de junho, e introduzem-se os conceitos de recintos fixos de espetáculos de natureza artística e o de promotor de espetáculo de natureza artística.
 
@@ -249,7 +251,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente decreto-lei define o regime de funcionamento dos espetáculos de natureza artística e de instalação e fiscalização dos recintos fixos destinados à sua realização, conformando-o com o Decreto-Lei n.º 92/2010, de 26 de julho, que transpôs a Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Diretiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno.
+1 - O presente decreto-lei define o regime de funcionamento dos espetáculos de natureza artística e de instalação e fiscalização dos recintos fixos destinados à sua realização, conformando-o com o Decreto-Lei n.º 92/2010, de 26 de julho, que transpôs a Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno.
 
 2 - O presente decreto-lei estabelece, ainda, o regime de classificação de espetáculos de natureza artística e de divertimentos públicos.
 

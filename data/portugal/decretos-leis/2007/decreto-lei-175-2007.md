@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/175/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-158213671
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-158213671
-  retrieved_at: '2026-10-22T12:39:48Z'
+  retrieved_at: '2026-12-18T10:17:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3fddd109756853a34277651125b3266cde020b114110be04c390292f60832214
+  source_sha256: 4f6cfd62b32682215f9335dc144edf55e408714c4cfdcc0bac66e9912cee61c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:48Z'
+  generated_at: '2026-12-18T10:17:02Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-175-2007.versoes.json.
 reuse:
   status: permitted
@@ -142,24 +142,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:48Z'
+  checked_at: '2026-12-18T10:17:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 175/2007
 
-Decreto-Lei n.º 175/2007
-
-de 8 de Maio
-
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1935" title="Link para Regulamento da Comunidade Europeia">1935/2004</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos, revogou as Directivas n.os <a href="eurlex.asp?ano=1980&id=380L0590" title="Link para Directiva da Comunidade Europeia">80/590/CEE</a>, da Comissão, de 9 de Junho, e <a href="eurlex.asp?ano=1989&id=389L0109" title="Link para Directiva da Comunidade Europeia">89/109/CEE</a>, do Conselho, de 21 de Dezembro de 1988, transpostas para a ordem jurídica interna pelo Decreto-Lei n.º 193/88, de 30 de Maio.
+O Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de Outubro, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos, revogou as Directivas n.os 80/590/CEE, da Comissão, de 9 de Junho, e 89/109/CEE, do Conselho, de 21 de Dezembro de 1988, transpostas para a ordem jurídica interna pelo Decreto-Lei n.º 193/88, de 30 de Maio.
 
 Aquele diploma estabelece os princípios gerais a que devem obedecer os materiais e objectos destinados a entrar em contacto com os alimentos, nomeadamente no que respeita às suas características, restrições e condições de utilização, substâncias utilizadas no seu fabrico, bem como as normas relativas à rotulagem e rastreabilidade daquele.
 
 Em virtude da evolução tecnológica o referido regulamento contempla também as normas aplicáveis aos materiais e objectos activos e inteligentes que entram em contacto com os alimentos.
 
-Não obstante a aplicabilidade directa do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1935" title="Link para Regulamento da Comunidade Europeia">1935/2004</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, em todos os Estados membros, torna-se necessário tipificar as infracções e respectivas sanções, que devem ser efectivas, proporcionadas e dissuasivas, em caso de violação das normas do referido regulamento comunitário.
+Não obstante a aplicabilidade directa do Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de Outubro, em todos os Estados membros, torna-se necessário tipificar as infracções e respectivas sanções, que devem ser efectivas, proporcionadas e dissuasivas, em caso de violação das normas do referido regulamento comunitário.
 
 Assim, e em cumprimento do disposto no Regulamento n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de Outubro, o presente decreto-lei estabelece quais os organismos com competência para fiscalizar o cumprimento das normas daquele, bem como o regime sancionatório aplicável em caso de infracção às mesmas.
 
@@ -173,7 +169,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei visa assegurar a execução e garantir o cumprimento, no ordenamento jurídico interno, das obrigações decorrentes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1935" title="Link para Regulamento da Comunidade Europeia">1935/2004</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos, adiante designado por Regulamento.
+O presente decreto-lei visa assegurar a execução e garantir o cumprimento, no ordenamento jurídico interno, das obrigações decorrentes do Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de Outubro, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos, adiante designado por Regulamento.
 
 ###### Artigo 2.º — Autoridades competentes
 

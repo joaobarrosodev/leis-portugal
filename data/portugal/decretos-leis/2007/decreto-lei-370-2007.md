@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/370/2007/p/cons/20201015/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-116993890
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-116993890
-  retrieved_at: '2026-10-22T12:22:20Z'
+  retrieved_at: '2026-12-18T10:16:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a84a5ca8c5af9d00d47b451889a8a5a08b144004e1438b365b711622e1bcea26
+  source_sha256: ac95531a9877512f8d44dbc5d81ef922c73f8a7ef5903b803f1b21fb790ce6a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:22:20Z'
+  generated_at: '2026-12-18T10:16:27Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-370-2007.versoes.json.
 reuse:
   status: permitted
@@ -122,14 +122,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:22:20Z'
+  checked_at: '2026-12-18T10:16:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 370/2007
-
-Decreto-Lei n.º 370/2007
 
 de 6 de Novembro
 
@@ -143,7 +141,7 @@ Subsistindo, porém, actos e procedimentos de acesso, estadia e largada de navio
 
 Permitir-se-á, igualmente, com esta medida legislativa, uma actualização do perfil de intervenção das capitanias dos portos em relação aos actos que se desenvolvem no seu quadro de competências, propiciando maior agilidade nos procedimentos de cariz técnico-administrativo, mantendo-se, necessariamente, os mecanismos de controlo público que a Autoridade Marítima exerce perante as actividades comerciais inerentes à actividade marítima e portuária.
 
-Por último, sublinha-se que a Convenção FAL OMI, sobre Facilitação do Tráfego Marítimo Internacional, definiu as formalidades de declaração harmonizadas exigidas aos navios à chegada e ou à partida de um porto, sendo que a introdução dos correspondentes formulários nos portos europeus foi operada pela Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0006" title="Link para Directiva da Comunidade Europeia">2002/6/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Fevereiro, transposta para o direito interno através do Decreto-Lei n.º 73/2004, de 25 de Março. Este decreto-lei estabeleceu, nos seus artigos 9.º e 10.º, a necessidade de articulação e cooperação das várias entidades públicas nos portos, com o consequente desenvolvimento de formatos electrónicos das declarações harmonizadas, no pressuposto de criação de um sistema centralizador de tipo «janela única portuária», localizado nas administrações portuárias, mas com ligações funcionais e céleres às outras autoridades com intervenção na matéria, em âmbito portuário.
+Por último, sublinha-se que a Convenção FAL OMI, sobre Facilitação do Tráfego Marítimo Internacional, definiu as formalidades de declaração harmonizadas exigidas aos navios à chegada e ou à partida de um porto, sendo que a introdução dos correspondentes formulários nos portos europeus foi operada pela Directiva n.º 2002/6/CE, do Parlamento Europeu e do Conselho, de 18 de Fevereiro, transposta para o direito interno através do Decreto-Lei n.º 73/2004, de 25 de Março. Este decreto-lei estabeleceu, nos seus artigos 9.º e 10.º, a necessidade de articulação e cooperação das várias entidades públicas nos portos, com o consequente desenvolvimento de formatos electrónicos das declarações harmonizadas, no pressuposto de criação de um sistema centralizador de tipo «janela única portuária», localizado nas administrações portuárias, mas com ligações funcionais e céleres às outras autoridades com intervenção na matéria, em âmbito portuário.
 
 Neste quadro, a implementação prática do «balcão único» prevista no Programa Simplex constitui uma medida em concretização nos portos portugueses através do projecto Pcom - Plataforma Comum Portuária, que disponibilizará uma plataforma tecnológica de suporte ao funcionamento da «janela única portuária» e através do projecto PIPe - Procedimentos e Informação Portuária electrónica, que definirá e implementará o modelo nacional harmonizado e simplificado de relacionamento electrónico entre as autoridades públicas e os agentes económicos.
 

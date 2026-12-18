@@ -149,18 +149,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/141/2010/p/cons/20221209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-114337061
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-114337061
-  retrieved_at: '2026-10-22T12:16:01Z'
+  retrieved_at: '2026-12-18T10:21:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 21f46dce2bca8ca5ac0b38c3b4e1fcd45f6631bf041e4bdcbc0a41ff43d9468e
+  source_sha256: d0521b2aaa97e3dd6974d3e7f4b93fd16d3521863f9465342cb2d1cc15b5861f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:16:01Z'
+  generated_at: '2026-12-18T10:21:04Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-141-2010.versoes.json.
 reuse:
   status: permitted
@@ -250,6 +250,14 @@ relationships:
   target: celex:32018L2001
   label: null
   source: null
+- type: transposes
+  target: celex:32001L0077
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0028
+  label: null
+  source: null
 article_structure:
   article_count: 36
   section_count: 10
@@ -259,14 +267,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:16:01Z'
+  checked_at: '2026-12-18T10:21:04Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 141/2010
-
-Decreto-Lei n.º 141/2010
 
 de 31 de Dezembro
 
@@ -284,7 +290,7 @@ Finalmente, para criar riqueza e consolidar um cluster energético no sector das
 
 Em segundo lugar, cria-se um mecanismo de emissão de garantias de origem para a electricidade a partir de fontes de energia renovável. Trata-se de um instrumento para comprovar ao consumidor final a quota ou quantidade de energia proveniente de fontes renováveis presente no cabaz energético de um determinado fornecedor. Os consumidores podem escolher um fornecedor de energia com mais informação e optar pelo fornecedor que produza com um maior recurso a energias renováveis, enquanto os agentes do mercado podem promover com mais facilidade os seus produtos.
 
-O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0028" title="Link para Directiva da Comunidade Europeia">2009/28/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril, relativa à promoção da utilização de energia proveniente de fontes renováveis que altera e subsequentemente revoga a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0077" title="Link para Directiva da Comunidade Europeia">2001/77/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Setembro, relativa à promoção da electricidade produzida a partir de fontes de energia renováveis no mercado interno da electricidade, e a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0030" title="Link para Directiva da Comunidade Europeia">2003/30/CE</a>, do Parlamento Europeu e do Conselho, de 8 de Maio, relativa à promoção da utilização de biocombustíveis ou de outros combustíveis renováveis nos transportes.
+O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º 2009/28/CE, do Parlamento Europeu e do Conselho, de 23 de Abril, relativa à promoção da utilização de energia proveniente de fontes renováveis que altera e subsequentemente revoga a Directiva n.º 2001/77/CE, do Parlamento Europeu e do Conselho, de 27 de Setembro, relativa à promoção da electricidade produzida a partir de fontes de energia renováveis no mercado interno da electricidade, e a Directiva n.º 2003/30/CE, do Parlamento Europeu e do Conselho, de 8 de Maio, relativa à promoção da utilização de biocombustíveis ou de outros combustíveis renováveis nos transportes.
 
 Assim:
 
@@ -298,7 +304,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 O presente decreto-lei tem o seguinte objecto:
 
-a) Transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0028" title="Link para Directiva da Comunidade Europeia">2009/28/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril, relativa à promoção da utilização de energia proveniente de fontes renováveis, que altera e subsequentemente revoga as Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0077" title="Link para Directiva da Comunidade Europeia">2001/77/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Setembro, e <a href="eurlex.asp?ano=2003&id=303L0030" title="Link para Directiva da Comunidade Europeia">2003/30/CE</a>, do Parlamento Europeu e do Conselho, de 8 de Maio;
+a) Transpõe parcialmente para a ordem jurídica interna a Directiva n.º 2009/28/CE, do Parlamento Europeu e do Conselho, de 23 de Abril, relativa à promoção da utilização de energia proveniente de fontes renováveis, que altera e subsequentemente revoga as Directivas n.os 2001/77/CE, do Parlamento Europeu e do Conselho, de 27 de Setembro, e 2003/30/CE, do Parlamento Europeu e do Conselho, de 8 de Maio;
 
 b) Estabelece as metas nacionais de utilização de energia renovável no consumo final bruto de energia e para a quota de energia proveniente de fontes renováveis consumida pelos transportes;
 
@@ -402,7 +408,7 @@ c) Do consumo final de energia proveniente de fontes renováveis pelos transport
 
 5 - No cálculo do consumo final bruto de energia para efeitos de avaliação do cumprimento das metas fixadas no artigo anterior, a quantidade de energia consumida pela aviação é considerada como não excedendo 6,18 % do consumo final bruto nacional.
 
-6 - A metodologia e as definições utilizadas no cálculo da quota de energia proveniente de fontes renováveis são as estabelecidas no Regulamento (CE) n.º<a href="eurlex.asp?ano=2008&id=308R1099" title="Link para Regulamento da Comunidade Europeia">1099/2008</a>, do Parlamento Europeu e do Conselho, de 22 de Outubro, relativo às estatísticas da energia.
+6 - A metodologia e as definições utilizadas no cálculo da quota de energia proveniente de fontes renováveis são as estabelecidas no Regulamento (CE) n.º1099/2008, do Parlamento Europeu e do Conselho, de 22 de Outubro, relativo às estatísticas da energia.
 
 > Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
 

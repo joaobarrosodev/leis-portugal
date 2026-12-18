@@ -117,18 +117,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/126/2009/p/cons/20201209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-150902855
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-150902855
-  retrieved_at: '2026-10-22T12:36:03Z'
+  retrieved_at: '2026-12-18T10:19:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6a4e91a79fb6d957df5806d3c47234adbb68490860b57b0eb183d681be0ebb5a
+  source_sha256: 415d072019590e8285272a2d2096e582383dbe313573d6c2c362da878fed0328
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:03Z'
+  generated_at: '2026-12-18T10:19:46Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-126-2009.versoes.json.
 reuse:
   status: permitted
@@ -207,6 +207,18 @@ relationships:
   target: pt:dre:453989:por
   label: null
   source: http://data.dre.pt/eli/lei/55/2008/09/04/p/dre
+- type: transposes
+  target: celex:32003L0059
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0066
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0103
+  label: null
+  source: null
 article_structure:
   article_count: 45
   section_count: 10
@@ -216,26 +228,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:03Z'
+  checked_at: '2026-12-18T10:19:46Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 126/2009
 
-Decreto-Lei n.º 126/2009
-
 de 27 de Maio
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0059" title="Link para Directiva da Comunidade Europeia">2003/59/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Julho, alterada pela Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0066" title="Link para Directiva da Comunidade Europeia">2004/66/CE</a>, do Conselho, de 26 de Abril, e pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0103" title="Link para Directiva da Comunidade Europeia">2006/103/CE</a>, do Conselho, de 20 de Novembro, relativa à qualificação inicial e à formação contínua dos motoristas de determinados veículos rodoviários afectos ao transporte de mercadorias e de passageiros.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2003/59/CE, do Parlamento Europeu e do Conselho, de 15 de Julho, alterada pela Directiva n.º 2004/66/CE, do Conselho, de 26 de Abril, e pela Directiva n.º 2006/103/CE, do Conselho, de 20 de Novembro, relativa à qualificação inicial e à formação contínua dos motoristas de determinados veículos rodoviários afectos ao transporte de mercadorias e de passageiros.
 
-Como é sabido, a referida Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0059" title="Link para Directiva da Comunidade Europeia">2003/59/CE</a> é aplicável aos motoristas por conta própria e por conta de outrem e visa assegurar a qualificação dos motoristas, tanto no acesso à actividade de condução, como durante o respectivo exercício, ao longo da sua vida activa.
+Como é sabido, a referida Directiva n.º 2003/59/CE é aplicável aos motoristas por conta própria e por conta de outrem e visa assegurar a qualificação dos motoristas, tanto no acesso à actividade de condução, como durante o respectivo exercício, ao longo da sua vida activa.
 
 Trata-se de uma qualificação mais vasta do que aquela que é proporcionada pelo ensino para a obtenção da carta de condução, na medida em que contempla um amplo conjunto de especificidades da condução dos motoristas abrangidos, versando ainda sobre especificidades dos sectores do transporte rodoviário em que esses motoristas desenvolvem a sua actividade.
 
 Em termos globais, este novo sistema de qualificação visa melhorar as condições de segurança numa dupla perspectiva, incidindo quer sobre a segurança rodoviária, quer sobre a segurança dos próprios motoristas.
 
-Ponderada a conjugação do objectivo de melhoria das condições de segurança com a realidade nacional, optou-se por restringir o leque de isenções estabelecido pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0059" title="Link para Directiva da Comunidade Europeia">2003/59/CE</a>.
+Ponderada a conjugação do objectivo de melhoria das condições de segurança com a realidade nacional, optou-se por restringir o leque de isenções estabelecido pela Directiva n.º 2003/59/CE.
 
 Assim, quanto aos motoristas de veículos pesados de passageiros, ficam isentos do regime do presente decreto-lei os que conduzem veículos com lotação até 14 lugares, incluindo o condutor, desde que utilizados no transporte não comercial para fins privados.
 
@@ -265,7 +275,7 @@ No uso da autorização legislativa concedida pela Lei n.º 55/2008, de 4 de Set
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0059" title="Link para Directiva da Comunidade Europeia">2003/59/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Julho, alterada pela Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0066" title="Link para Directiva da Comunidade Europeia">2004/66/CE</a>, do Conselho, de 26 de Abril, e pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0103" title="Link para Directiva da Comunidade Europeia">2006/103/CE</a>, do Conselho, de 20 de Novembro, relativa à qualificação inicial e à formação contínua dos condutores de determinados veículos rodoviários de mercadorias e de passageiros, fixando o correspondente regime aplicável.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2003/59/CE, do Parlamento Europeu e do Conselho, de 15 de Julho, alterada pela Directiva n.º 2004/66/CE, do Conselho, de 26 de Abril, e pela Directiva n.º 2006/103/CE, do Conselho, de 20 de Novembro, relativa à qualificação inicial e à formação contínua dos condutores de determinados veículos rodoviários de mercadorias e de passageiros, fixando o correspondente regime aplicável.
 
 ###### Artigo 2.º — Âmbito
 

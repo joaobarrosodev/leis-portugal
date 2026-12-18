@@ -491,7 +491,8 @@
     "70173635",
     "838642816",
     "70173637"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -501,7 +502,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 123/2015\n\nde 2 de setembro\n\nPrimeira alteração ao Estatuto da Ordem dos Engenheiros, aprovado pelo Decreto-Lei n.º 119/92, de 30 de junho, em conformidade com a Lei n.º 2/2013, de 10 de janeiro, que estabelece o regime jurídico de criação, organização e funcionamento das associações públicas profissionais.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "70173259": {
    "fragment_id": "70173343",

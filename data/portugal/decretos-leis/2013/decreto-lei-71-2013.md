@@ -83,7 +83,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/71/2013/p/cons/20250324/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-56895610
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-56895610
-  retrieved_at: '2026-10-22T13:14:54Z'
+  retrieved_at: '2026-12-18T10:24:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-09T00:00:00Z'
@@ -94,7 +94,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:14:54Z'
+  generated_at: '2026-12-18T10:24:57Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-71-2013.versoes.json.
 reuse:
   status: permitted
@@ -148,7 +148,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:14:54Z'
+  checked_at: '2026-12-18T10:24:57Z'
   warnings: []
   errors: []
 ---
@@ -163,7 +163,7 @@ Em cumprimento do programa de Governo, e de forma a promover a melhoria das cond
 
 Nos termos da autorização legislativa contida na Lei n.º 66-B/2012, de 31 de dezembro (Lei do Orçamento do Estado para 2013), a exigibilidade do IVA devido nas operações ativas efetuadas no âmbito deste regime apenas ocorrerá no momento do recebimento do seu pagamento pelos clientes. Este regime tem, desta forma, em vista, promover a melhoria da situação financeira das empresas abrangidas, por via da diminuição da pressão de tesouraria e dos custos financeiros associados à entrega do IVA ao Estado antes do respetivo recebimento.
 
-Em complemento, a dedução do imposto suportado nas aquisições de bens e serviços destinadas à atividade do sujeito passivo apenas será possível no momento do respetivo pagamento aos seus fornecedores, observando as regras previstas na Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0112" title="Link para Directiva da Comunidade Europeia">2006/112/CE</a> do Conselho, de 28 de novembro, relativa ao sistema comum do imposto sobre o valor acrescentado.
+Em complemento, a dedução do imposto suportado nas aquisições de bens e serviços destinadas à atividade do sujeito passivo apenas será possível no momento do respetivo pagamento aos seus fornecedores, observando as regras previstas na Diretiva n.º 2006/112/CE do Conselho, de 28 de novembro, relativa ao sistema comum do imposto sobre o valor acrescentado.
 
 Atendendo ao seu caráter inovador, o Governo optou por introduzir esta medida de forma gradual, pelo que o regime abrangerá, nesta fase, apenas os sujeitos passivos de IVA com um volume de negócios anual até 500 000,00 EUR, e que não beneficiem de isenção do imposto. Este limiar, no entanto, corresponde ao limite máximo que os Estados-membros, à luz das regras comunitárias, podem adotar unilateralmente, sem intervenção da União Europeia.
 

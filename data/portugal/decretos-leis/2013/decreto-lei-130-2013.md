@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/130/2013/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-156104158
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-156104158
-  retrieved_at: '2026-10-22T12:37:58Z'
+  retrieved_at: '2026-12-18T10:24:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b676a57f12d14e875328e323e28d9154b68efeecbf33ee67b22ee7aa1f4026a5
+  source_sha256: d1dd78d0aa58077a742405a712f2e9426d3886bb4c491ac9260a1e9de043f221
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:58Z'
+  generated_at: '2026-12-18T10:24:38Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-130-2013.versoes.json.
 reuse:
   status: permitted
@@ -150,20 +150,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:58Z'
+  checked_at: '2026-12-18T10:24:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 130/2013
 
-Decreto-Lei n.º 130/2013
-
 de 10 de setembro
 
-O Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R0305" title="Link para Regulamento da Comunidade Europeia">305/2011</a> do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a> do Conselho, de 21 de dezembro de 1988, visa garantir que a colocação no mercado de produtos de construção obedece a regras harmonizadas para a expressão do desempenho dos produtos correspondente às suas características essenciais, de acordo com especificações técnicas harmonizadas elaboradas em função dos requisitos básicos das obras de construção, estabelecidas no referido regulamento e que substitui a legislação vigente nesta matéria.
+O Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção e que revoga a Diretiva n.º 89/106/CEE do Conselho, de 21 de dezembro de 1988, visa garantir que a colocação no mercado de produtos de construção obedece a regras harmonizadas para a expressão do desempenho dos produtos correspondente às suas características essenciais, de acordo com especificações técnicas harmonizadas elaboradas em função dos requisitos básicos das obras de construção, estabelecidas no referido regulamento e que substitui a legislação vigente nesta matéria.
 
-Além disso, o mencionado regulamento define as condições necessárias para a aposição da marcação CE nos produtos de construção em conformidade com os princípios gerais definidos na legislação da União Europeia, nomeadamente o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a> do Parlamento Europeu e do Conselho, de 9 de julho de 2008, cuja execução na ordem jurídica interna é assegurada pelo Decreto-Lei n.º 23/2011, de 11 de fevereiro, e a Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a> do Parlamento Europeu e do Conselho, de 9 de julho de 2008.
+Além disso, o mencionado regulamento define as condições necessárias para a aposição da marcação CE nos produtos de construção em conformidade com os princípios gerais definidos na legislação da União Europeia, nomeadamente o Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, cuja execução na ordem jurídica interna é assegurada pelo Decreto-Lei n.º 23/2011, de 11 de fevereiro, e a Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008.
 
 A marcação CE significa a conformidade do produto de construção com o desempenho declarado pelo fabricante, criando as condições para a livre circulação desses produtos em todo o Espaço Económico Europeu e na Turquia.
 
@@ -171,7 +169,7 @@ Ainda que o regulamento comunitário seja obrigatório e diretamente aplicável,
 
 Este decreto-lei define, nomeadamente, a forma de representação no Comité Permanente da Construção, os mecanismos de avaliação dos organismos de avaliação técnica e dos organismos notificados e a entidade competente para a sua designação e notificação, a entidade constituída como Ponto de Contacto para produtos do setor da construção, bem como as sanções aplicáveis ao incumprimento das disposições previstas no regulamento.
 
-Não obstante tratar-se de produtos cobertos por legislação de harmonização da União Europeia, a designação de Pontos de Contacto para produtos do setor da construção é necessária para a prestação de informações sobre as disposições aplicáveis no território de cada Estado-Membro, com vista ao cumprimento dos requisitos básicos das obras de construção aplicáveis à utilização prevista do produto de construção. A fim de evitar a proliferação de Pontos de Contacto, o Ponto de Contacto a designar para os produtos do setor da construção no âmbito da legislação harmonizada presta também as informações necessárias à aplicação do artigo 10.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0764" title="Link para Regulamento da Comunidade Europeia">764/2008</a> do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece procedimentos em matéria de aplicação de certas regras técnicas nacionais a produtos legalmente comercializados noutro Estado-Membro.
+Não obstante tratar-se de produtos cobertos por legislação de harmonização da União Europeia, a designação de Pontos de Contacto para produtos do setor da construção é necessária para a prestação de informações sobre as disposições aplicáveis no território de cada Estado-Membro, com vista ao cumprimento dos requisitos básicos das obras de construção aplicáveis à utilização prevista do produto de construção. A fim de evitar a proliferação de Pontos de Contacto, o Ponto de Contacto a designar para os produtos do setor da construção no âmbito da legislação harmonizada presta também as informações necessárias à aplicação do artigo 10.º do Regulamento (CE) n.º 764/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece procedimentos em matéria de aplicação de certas regras técnicas nacionais a produtos legalmente comercializados noutro Estado-Membro.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -181,7 +179,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei executa na ordem jurídica interna o disposto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R0305" title="Link para Regulamento da Comunidade Europeia">305/2011</a> do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a> do Conselho, de 21 de dezembro de 1988, adiante designado por Regulamento.
+O presente decreto-lei executa na ordem jurídica interna o disposto no Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção e que revoga a Diretiva n.º 89/106/CEE do Conselho, de 21 de dezembro de 1988, adiante designado por Regulamento.
 
 ###### Artigo 2.º — Representação no Comité Permanente da Construção
 

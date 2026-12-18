@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/22/2013/p/cons/20201231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-152639842
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-152639842
-  retrieved_at: '2026-10-22T12:36:31Z'
+  retrieved_at: '2026-12-18T10:24:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c50143c3fd2f82764a8ef13e6e840dcfd212b5d6e4553031379801af7fe3ef39
+  source_sha256: 4d12e512a1c04e701ecd5d1a21e413ded086c5b875f382fd2c2fd8d6665fcd4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:31Z'
+  generated_at: '2026-12-18T10:24:28Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-22-2013.versoes.json.
 reuse:
   status: permitted
@@ -140,20 +140,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:31Z'
+  checked_at: '2026-12-18T10:24:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 22/2013
 
-Decreto-Lei n.º 22/2013
-
 de 15 de fevereiro
 
 O financiamento europeu do âmbito da política agrícola comum, nomeadamente, pelo Fundo Europeu Agrícola de Garantia e pelo Fundo Europeu Agrícola de Desenvolvimento Rural, comporta uma série de medidas e o exercício de um conjunto de funções por parte dos vários organismos dos Estados-membros envolvidos no processo de atribuição das ajudas e de apoios financeiros.
 
-Neste contexto, o organismo pagador, cuja acreditação depende da verificação de critérios mínimos, estabelecidos ao nível europeu pelos Regulamentos (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1290" title="Link para Regulamento da Comunidade Europeia">1290/2005</a> do Conselho, de 21 de junho de 2005, e n.º <a href="eurlex.asp?ano=2006&id=306R0885" title="Link para Regulamento da Comunidade Europeia">885/2006</a> da Comissão, de 21 de junho de 2006, está incumbido de tarefas muito específicas inerentes ao processo de pagamento, como seja a receção de pedidos de ajuda, o controlo da sua elegibilidade e conformidade com o quadro legal aplicável e a contabilização exata e integral dos pagamentos efetuados.
+Neste contexto, o organismo pagador, cuja acreditação depende da verificação de critérios mínimos, estabelecidos ao nível europeu pelos Regulamentos (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, e n.º 885/2006 da Comissão, de 21 de junho de 2006, está incumbido de tarefas muito específicas inerentes ao processo de pagamento, como seja a receção de pedidos de ajuda, o controlo da sua elegibilidade e conformidade com o quadro legal aplicável e a contabilização exata e integral dos pagamentos efetuados.
 
 A mesma regulamentação europeia permite ao organismo pagador delegar tais tarefas, com exceção do pagamento das ajudas, noutras entidades, desde que para tanto assegure que essas entidades dispõem de sistemas eficazes que garantam o cumprimento das suas responsabilidades de modo adequado, e exerça sobre as mesmas ações de supervisão e de acompanhamento que permitam confirmar que as tarefas são desempenhadas de modo rigoroso e em conformidade com as normas europeias.
 
@@ -175,7 +173,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei estabelece as regras e os procedimentos a adotar pelo Instituto de Financiamento da Agricultura e Pescas, I.P., (IFAP, I.P.) no processo de delegação de tarefas e competências necessárias à execução da função de pagamento das ajudas e dos apoios financeiros, definidos a nível europeu e nacional, no âmbito da agricultura, do desenvolvimento rural, pescas e sectores conexos que lhe está cometida, designadamente enquanto organismo pagador das despesas financiadas pelo Fundo Europeu Agrícola de Garantia (FEAGA), pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), na aceção do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1290" title="Link para Regulamento da Comunidade Europeia">1290/2005</a> do Conselho, de 21 de junho de 2005, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0885" title="Link para Regulamento da Comunidade Europeia">885/2006</a> da Comissão, de 21 de junho de 2006.
+O presente decreto-lei estabelece as regras e os procedimentos a adotar pelo Instituto de Financiamento da Agricultura e Pescas, I.P., (IFAP, I.P.) no processo de delegação de tarefas e competências necessárias à execução da função de pagamento das ajudas e dos apoios financeiros, definidos a nível europeu e nacional, no âmbito da agricultura, do desenvolvimento rural, pescas e sectores conexos que lhe está cometida, designadamente enquanto organismo pagador das despesas financiadas pelo Fundo Europeu Agrícola de Garantia (FEAGA), pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), na aceção do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, e do Regulamento (CE) n.º 885/2006 da Comissão, de 21 de junho de 2006.
 
 ###### Artigo 2.º — Tarefas e competências a delegar
 
@@ -235,7 +233,7 @@ Para efeitos do disposto no artigo anterior, as tarefas e as competências podem
 
 ###### Artigo 8.º — Supervisão e acompanhamento das tarefas delegadas
 
-1 - O IFAP, I.P., procede à supervisão e ao acompanhamento das tarefas delegadas, e do cumprimento do protocolo e avaliação do seu desempenho de acordo com o regime previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0885" title="Link para Regulamento da Comunidade Europeia">885/2006</a>, da Comissão, de 21 de junho de 2006, devendo, designadamente, assegurar que as entidades delegadas dispõem de sistemas eficazes que garantam o cumprimento das suas responsabilidades a nível de recursos humanos, meios técnicos e sistemas de informação e gestão, e que as tarefas são executadas em conformidade com os protocolos celebrados e com a legislação nacional e europeia aplicável.
+1 - O IFAP, I.P., procede à supervisão e ao acompanhamento das tarefas delegadas, e do cumprimento do protocolo e avaliação do seu desempenho de acordo com o regime previsto no Regulamento (CE) n.º 885/2006, da Comissão, de 21 de junho de 2006, devendo, designadamente, assegurar que as entidades delegadas dispõem de sistemas eficazes que garantam o cumprimento das suas responsabilidades a nível de recursos humanos, meios técnicos e sistemas de informação e gestão, e que as tarefas são executadas em conformidade com os protocolos celebrados e com a legislação nacional e europeia aplicável.
 
 2 - No âmbito da supervisão e do acompanhamento previsto no número anterior, o IFAP, I.P., realiza, de forma sistemática e abrangente, auditorias e ações de controlo às entidades delegadas.
 

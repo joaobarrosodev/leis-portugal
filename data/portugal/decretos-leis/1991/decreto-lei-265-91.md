@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/265/1991/p/cons/20210518/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-164586345
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-164586345
-  retrieved_at: '2026-10-22T13:31:15Z'
+  retrieved_at: '2026-12-18T10:03:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-30T00:00:00Z'
 integrity:
-  source_sha256: 30e619231be2c7f2775aee8b33aa235070abd447285573f23faa3ca09dc01a6b
+  source_sha256: 6d6772db63e70bdf388223864f4aac57ff4fcde7160ef31d690949d884bc679f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:31:15Z'
+  generated_at: '2026-12-18T10:03:41Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-265-91.versoes.json.
 reuse:
   status: permitted
@@ -124,6 +124,14 @@ relationships:
   target: celex:31989L0604
   label: null
   source: http://data.europa.eu/eli/dir/1989/604/oj
+- type: transposes
+  target: celex:31983L0183
+  label: null
+  source: null
+- type: transposes
+  target: celex:31989L0604
+  label: null
+  source: null
 article_structure:
   article_count: 4
   section_count: 3
@@ -133,26 +141,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:31:15Z'
+  checked_at: '2026-12-18T10:03:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 265/91
 
-Decreto-Lei n.º 265/91
-
-de 30 de Julho
-
-A Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0604" title="Link para Directiva da Comunidade Europeia">89/604/CEE</a>, do Conselho, de 23 de Novembro de 1989, veio introduzir alterações na Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0183" title="Link para Directiva da Comunidade Europeia">83/183/CEE</a>, do Conselho, de 28 de Março de 1983, relativa às isenções fiscais aplicáveis às importações definitivas de bens pessoais de particulares provenientes de um Estado membro das Comunidades Europeias. Com o presente diploma procede-se à transposição para a ordem jurídica nacional do conteúdo daquela directiva, o que é feito através de alterações ao Decreto-Lei n.º 467/88, de 16 de Dezembro, que introduziu no direito interno o regime estabelecido pela citada Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0183" title="Link para Directiva da Comunidade Europeia">83/183/CEE</a>.
+A Directiva n.º 89/604/CEE, do Conselho, de 23 de Novembro de 1989, veio introduzir alterações na Directiva n.º 83/183/CEE, do Conselho, de 28 de Março de 1983, relativa às isenções fiscais aplicáveis às importações definitivas de bens pessoais de particulares provenientes de um Estado membro das Comunidades Europeias. Com o presente diploma procede-se à transposição para a ordem jurídica nacional do conteúdo daquela directiva, o que é feito através de alterações ao Decreto-Lei n.º 467/88, de 16 de Dezembro, que introduziu no direito interno o regime estabelecido pela citada Directiva n.º 83/183/CEE.
 
 Assim:
 
 No uso da autorização legislativa concedida pela alínea b) do n.º 1 do artigo 40.º da Lei n.º 65/90, de 28 de Dezembro, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 ###### Artigo 1.º
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0604" title="Link para Directiva da Comunidade Europeia">89/604/CEE</a>, de 23 de Novembro de 1989, que introduziu alterações na Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0183" title="Link para Directiva da Comunidade Europeia">83/183/CEE</a>, de 28 de Março de 1983, relativa às isenções fiscais aplicáveis às importações definitivas de bens pessoais de particulares provenientes de um Estado membro das Comunidades Europeias.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 89/604/CEE, de 23 de Novembro de 1989, que introduziu alterações na Directiva n.º 83/183/CEE, de 28 de Março de 1983, relativa às isenções fiscais aplicáveis às importações definitivas de bens pessoais de particulares provenientes de um Estado membro das Comunidades Europeias.
 
 > Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
 

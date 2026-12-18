@@ -87,18 +87,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/10/2009/m/cons/20211230/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2009-176886770
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2009-176886770
-  retrieved_at: '2026-10-22T12:48:10Z'
+  retrieved_at: '2026-12-18T10:02:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8e8a001620478b1bb1947cf161b63c1a0d18d48ee51e365d18970be2bd7efa76
+  source_sha256: 7087fb9111dbc5545bbc80dab4cfc8a771fa02371946010d7e9cbb537e0ab731
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:48:10Z'
+  generated_at: '2026-12-18T10:02:10Z'
   notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-10-2009-m.versoes.json.
 reuse:
   status: permitted
@@ -165,16 +165,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:48:10Z'
+  checked_at: '2026-12-18T10:02:10Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 10/2009/M
-
-Decreto Legislativo Regional n.º 10/2009/M
-
-Estabelece o regime jurídico regional da actividade de transporte rodoviário de mercadorias
 
 O Decreto-Lei n.º 257/2007, de 16 de Julho, veio estabelecer o novo regime jurídico do transporte rodoviário de mercadorias efectuadas por meio de veículos automóveis ou conjuntos de veículos de mercadorias com peso bruto igual ou superior a 2500 kg, regime que não se adequa, em muitas das suas normas, às características específicas do mercado regional deste sector.
 
@@ -446,9 +442,9 @@ c) Polícia de Segurança Pública.
 
 2 - A realização de transporte rodoviário de mercadorias por conta de outrem, por meio de veículo automóvel com peso bruto igual ou superior a 2500 kg, por entidade titular de alvará de acesso à actividade caducado há menos de três meses, é punível com coima de (euro) 500 a (euro) 2500.
 
-3 - A realização de transporte por conta de outrem internacional ou de cabotagem a que se refere os Regulamentos CEE n.os <a href="eurlex.asp?ano=1992&id=392R0881" title="Link para Regulamento da Comunidade Europeia">881/92</a>, do Parlamento Europeu e do Conselho, de 26 de Março, e <a href="eurlex.asp?ano=1993&id=393R3118" title="Link para Regulamento da Comunidade Europeia">3118/93</a>, do Conselho, de 25 de Outubro, com passagem no território da Região Autónoma da Madeira, quando efectuado sem a cópia certificada da licença comunitária, é punível com coima de (euro) 1250 a (euro) 3740 ou de (euro) 5000 a (euro) 15 000, consoante se trate de pessoa singular ou colectiva.
+3 - A realização de transporte por conta de outrem internacional ou de cabotagem a que se refere os Regulamentos CEE n.os 881/92, do Parlamento Europeu e do Conselho, de 26 de Março, e 3118/93, do Conselho, de 25 de Outubro, com passagem no território da Região Autónoma da Madeira, quando efectuado sem a cópia certificada da licença comunitária, é punível com coima de (euro) 1250 a (euro) 3740 ou de (euro) 5000 a (euro) 15 000, consoante se trate de pessoa singular ou colectiva.
 
-4 - A realização de transporte internacional a coberto de uma licença comunitária, em que o veículo, de passagem no território da Região Autónoma da Madeira, seja conduzido por motorista nacional de um país terceiro, sem o certificado exigido pelo artigo 3.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0881" title="Link para Regulamento da Comunidade Europeia">881/92</a>, do Parlamento Europeu e do Conselho, de 26 de Março, com a redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0484" title="Link para Regulamento da Comunidade Europeia">484/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Março, é punível com coima de (euro) 750 a (euro) 2250.
+4 - A realização de transporte internacional a coberto de uma licença comunitária, em que o veículo, de passagem no território da Região Autónoma da Madeira, seja conduzido por motorista nacional de um país terceiro, sem o certificado exigido pelo artigo 3.º do Regulamento (CEE) n.º 881/92, do Parlamento Europeu e do Conselho, de 26 de Março, com a redacção que lhe foi dada pelo Regulamento (CE) n.º 484/2002, do Parlamento Europeu e do Conselho, de 19 de Março, é punível com coima de (euro) 750 a (euro) 2250.
 
 5 - A realização, com passagem pela Região Autónoma da Madeira, de transporte internacional ou transporte de cabotagem por transportador não residente sediado fora do território da União Europeia sem autorização é punível com coima de (euro) 1000 a (euro) 3000.
 

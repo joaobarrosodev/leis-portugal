@@ -144,18 +144,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/65/2014/p/cons/20241206/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-115164575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-115164575
-  retrieved_at: '2026-10-22T12:18:30Z'
+  retrieved_at: '2026-12-18T10:34:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 14603c8a959a1559f40fb48ee9bc41651c865f2b542355918dfec2e34d3833a2
+  source_sha256: cffc9dc50a98928449d95315456afcc39b4327c4d4971038918f6c39b3ed87f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:18:30Z'
+  generated_at: '2026-12-18T10:34:16Z'
   notes: 7 versão(ões); histórico completo em portaria-65-2014.versoes.json.
 reuse:
   status: permitted
@@ -229,24 +229,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:18:30Z'
+  checked_at: '2026-12-18T10:34:16Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 65/2014
 
-Portaria n.º 65/2014
-
 de 12 de março
 
-A reforma do Sistema Integrado de Proteção contra as Aleatoriedades Climáticas (SIPAC), aprovado pelo Decreto-Lei n.º 20/96, de 19 de março, na redação dada pelo Decreto-Lei n.º 23/2000, de 2 de março, visa reforçar o seguro de colheitas, enquanto instrumento de interesse e de auxílio efetivo para o rendimento dos agricultores, bem como integrar os apoios concedidos pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), pela introdução de novas regras no modelo do seguro de colheitas, compatíveis com os requisitos previstos no Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1305" title="Link para Regulamento da Comunidade Europeia">1305/2013</a> do Parlamento Europeu e do Conselho de 17 de dezembro de 2013, para a concessão do apoio ao prémio de seguro.
+A reforma do Sistema Integrado de Proteção contra as Aleatoriedades Climáticas (SIPAC), aprovado pelo Decreto-Lei n.º 20/96, de 19 de março, na redação dada pelo Decreto-Lei n.º 23/2000, de 2 de março, visa reforçar o seguro de colheitas, enquanto instrumento de interesse e de auxílio efetivo para o rendimento dos agricultores, bem como integrar os apoios concedidos pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), pela introdução de novas regras no modelo do seguro de colheitas, compatíveis com os requisitos previstos no Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho de 17 de dezembro de 2013, para a concessão do apoio ao prémio de seguro.
 
 Neste novo modelo, procura-se que o seguro de colheitas chegue a todas as produções existentes no território continental, assegurando-se, simultaneamente, a sua sustentabilidade financeira. Efetivamente, a vocação universal do seguro de colheitas e o seu ajustamento às reais necessidades dos agricultores obtêm-se pela disponibilização de dois tipos de produtos: um seguro horizontal que abrange todas as culturas no território continental, e seguros especiais dirigidos especificamente a determinadas produções e regiões que sejam mais vulneráveis a fenómenos climáticos adversos, sendo ainda facultadas coberturas alternativas, podendo os produtores optar entre a contratação isolada de riscos ou a adesão a um conjunto de riscos, ajustados às suas reais necessidades.
 
 As regras e os níveis de atribuição do apoio ao seguro de colheitas foram ajustados, de modo a incentivar não só a contratação coletiva e a celebração de contratos de seguros pelos jovens agricultores em 1.ª instalação, mas também a permanência no sistema de seguros de colheitas.
 
-Por outro lado, e por imposição do Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1305" title="Link para Regulamento da Comunidade Europeia">1305/2013</a> do Parlamento Europeu e do Conselho de 17 de dezembro de 2013, o pagamento das indemnizações pelas seguradoras passou a restringir-se às situações em que as quebras de produção do agricultor excedem 30 % dos valores de produção históricos.
+Por outro lado, e por imposição do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho de 17 de dezembro de 2013, o pagamento das indemnizações pelas seguradoras passou a restringir-se às situações em que as quebras de produção do agricultor excedem 30 % dos valores de produção históricos.
 
 Quanto à compensação por excesso de sinistralidade, que constitui outra componente do SIPAC, foram agora introduzidas novas condições relativas a este mecanismo, com vista à sua melhor operacionalização e eficiência.
 
@@ -974,13 +972,13 @@ b) Para os restantes riscos, o montante da indemnização é equivalente a 80 % 
 
 a) As empresas de seguros tenham aderido ao mecanismo de compensação de sinistralidade para ambos os regimes;
 
-b) Os contratos celebrados ao abrigo do Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1308" title="Link para Regulamento da Comunidade Europeia">1308/2013</a>, do Parlamento Europeu e do Conselho, de 17 de dezembro, cumpram os requisitos estabelecidos para os contratos celebrados ao abrigo do presente Regulamento, designadamente no que se refere à cobertura de riscos e franquias.
+b) Os contratos celebrados ao abrigo do Regulamento (UE) n.º 1308/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, cumpram os requisitos estabelecidos para os contratos celebrados ao abrigo do presente Regulamento, designadamente no que se refere à cobertura de riscos e franquias.
 
 3 - O apuramento dos valores da compensação de sinistralidade é efetuado por empresa de seguros.
 
 4 - Para efeitos do disposto no n.º 1, são considerados:
 
-a) Os prémios totais, incluindo as bonificações, líquidos de estornos e anulações, e deduzidos de impostos, de taxas, do custo da apólice, das indemnizações pagas e das despesas com peritagens e regularização de sinistros, até ao limite máximo de 10 % dos prémios, relativos aos contratos celebrados ao abrigo do seguro de colheitas e do Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1308" title="Link para Regulamento da Comunidade Europeia">1308/2013</a>, do Parlamento Europeu e do Conselho, de 17 de dezembro;
+a) Os prémios totais, incluindo as bonificações, líquidos de estornos e anulações, e deduzidos de impostos, de taxas, do custo da apólice, das indemnizações pagas e das despesas com peritagens e regularização de sinistros, até ao limite máximo de 10 % dos prémios, relativos aos contratos celebrados ao abrigo do seguro de colheitas e do Regulamento (UE) n.º 1308/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro;
 
 b) As indemnizações de sinistros ocorridos nesse ano e pagas entre 1 de janeiro desse ano e 31 de março do ano seguinte.
 

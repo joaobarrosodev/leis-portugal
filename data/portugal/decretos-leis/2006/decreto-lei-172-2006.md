@@ -177,7 +177,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/172/2006/p/cons/20220114/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530875
-  retrieved_at: '2026-10-22T11:50:17Z'
+  retrieved_at: '2026-12-18T10:15:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -188,7 +188,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:17Z'
+  generated_at: '2026-12-18T10:15:37Z'
   notes: 12 versão(ões); histórico completo em decreto-lei-172-2006.versoes.json.
 reuse:
   status: permitted
@@ -348,6 +348,10 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/29/2006/02/15/p/dre
 - type: transposes
+  target: celex:32003L0054
+  label: null
+  source: null
+- type: transposes
   target: celex:32006L0123
   label: null
   source: null
@@ -368,7 +372,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:17Z'
+  checked_at: '2026-12-18T10:15:37Z'
   warnings: []
   errors: []
 ---
@@ -391,9 +395,9 @@ No âmbito da mudança de comercializador, estabelece-se o regime do exercício 
 
 São também definidas disposições gerais que fixam o objecto, o sentido e o alcance de um conjunto de regulamentos essenciais para o exercício das actividades compreendidas no Sistema Eléctrico Nacional, bem como a repartição entre a DGEG e a ERSE das competências para a sua aprovação e aplicação.
 
-As disposições aplicáveis ao exercício das actividades contempladas neste decreto-lei e aos procedimentos nele previstos enquadram-se no âmbito do processo de liberalização do sector, resultante da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, que estabelece regras comuns para o mercado interno da electricidade e que revoga a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0092" title="Link para Directiva da Comunidade Europeia">96/92/CE</a>, e no funcionamento do mercado ibérico de electricidade, resultante do acordo celebrado entre Portugal e Espanha em 1 de Outubro de 2004, relativo à constituição de um mercado ibérico da energia eléctrica.
+As disposições aplicáveis ao exercício das actividades contempladas neste decreto-lei e aos procedimentos nele previstos enquadram-se no âmbito do processo de liberalização do sector, resultante da Directiva n.º 2003/54/CE, do Parlamento Europeu e do Conselho, de 26 de Junho, que estabelece regras comuns para o mercado interno da electricidade e que revoga a Directiva n.º 96/92/CE, e no funcionamento do mercado ibérico de electricidade, resultante do acordo celebrado entre Portugal e Espanha em 1 de Outubro de 2004, relativo à constituição de um mercado ibérico da energia eléctrica.
 
-Este decreto-lei, no desenvolvimento dos princípios gerais aplicáveis à organização e ao funcionamento do sector de electricidade, finaliza a transposição integral da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho.
+Este decreto-lei, no desenvolvimento dos princípios gerais aplicáveis à organização e ao funcionamento do sector de electricidade, finaliza a transposição integral da Directiva n.º 2003/54/CE, do Parlamento Europeu e do Conselho, de 26 de Junho.
 
 Foi promovida a audição da Comissão Nacional de Protecção de Dados e do Conselho Nacional do Consumo.
 
@@ -406,6 +410,20 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861) As referências feitas no Decreto-Lei n.º 172/2006, de 23 de agosto, a «Direção-Geral de Geologia e Energia», a «DGGE», a «diretor-geral de geologia e energia», a «portaria conjunta», a «ministro responsável por», a «Ministro da Economia e da Inovação» e a «rescisão» são substituídas, respetivamente, por «Direção-Geral de Energia e Geologia», por «DGEG», por «diretor-geral de energia e eologia», por «portaria», por «membro do Governo responsável pela área», por «membro do Governo responsável pela área da energia» e por «resolução».
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 104/2010 - Diário da República n.º 190/2010, Série I de 2010-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644), em vigor a partir de 2010-09-30
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2009 - Diário da República n.º 13/2009, Série I de 2009-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2009-602570), em vigor a partir de 2009-01-21
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 264/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2007-636739), em vigor a partir de 2007-07-25
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 199/2007 - Diário da República n.º 96/2007, Série I de 2007-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2007-520784), em vigor a partir de 2007-05-19
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 237-B/2006 - Diário da República n.º 241/2006, Suplemento n.º 1, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-b-2006-499179), em vigor a partir de 2006-12-19
 
 ### Capítulo I — Disposições gerais
 

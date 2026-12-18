@@ -98,18 +98,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/136/2003/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-67572458
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-67572458
-  retrieved_at: '2026-10-22T12:00:22Z'
+  retrieved_at: '2026-12-18T10:12:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e39d689e877f67e7bdcaf2cff66ffcf59559a60db00eb512ec20f5964222c45b
+  source_sha256: c52da3e8339c55d8afd2d8e1a2038104cc2c24020dbf53864124c1829ce0013e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:22Z'
+  generated_at: '2026-12-18T10:12:16Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-136-2003.versoes.json.
 reuse:
   status: permitted
@@ -179,16 +179,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:22Z'
+  checked_at: '2026-12-18T10:12:16Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 136/2003
-
-Decreto-Lei n.º 136/2003
-
-de 28 de Junho
 
 Um regime alimentar adequado e variado, em circunstâncias normais, fornece a um ser humano todas as substâncias nutrientes necessárias nas quantidades estabelecidas e recomendadas por dados científicos ao seu bom desenvolvimento e à sua manutenção num bom estado de saúde.
 
@@ -206,7 +202,7 @@ A ingestão excessiva de vitaminas e de minerais pode provocar efeitos adversos,
 
 Para garantir que os suplementos alimentares são um complemento do regime alimentar, devem as vitaminas e os minerais declarados no rótulo dos mesmos estar presentes no produto em quantidades significativas.
 
-As normas relativas ao fabrico e comercialização dos suplementos alimentares encontram-se fixadas na Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0046" title="Link para Directiva da Comunidade Europeia">2002/46/CE</a>, do Parlamento Europeu e do Conselho, de 10 de Junho, a qual importa agora transpor para a ordem jurídica nacional.
+As normas relativas ao fabrico e comercialização dos suplementos alimentares encontram-se fixadas na Directiva n.º 2002/46/CE, do Parlamento Europeu e do Conselho, de 10 de Junho, a qual importa agora transpor para a ordem jurídica nacional.
 
 Assim:
 

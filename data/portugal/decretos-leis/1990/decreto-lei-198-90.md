@@ -122,18 +122,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/198/1990/p/cons/20190215/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-119668551
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-119668551
-  retrieved_at: '2026-10-22T12:24:45Z'
+  retrieved_at: '2026-12-18T10:03:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 814f07925d252ca707c7120c74a4595de6cecdbd92f2ce7598dd96cf012145ee
+  source_sha256: 945885beb27f1ec6a5825739577ee925812153eef2d24cab82ed729b333c17fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:24:45Z'
+  generated_at: '2026-12-18T10:03:25Z'
   notes: 12 versão(ões); histórico completo em decreto-lei-198-90.versoes.json.
 reuse:
   status: permitted
@@ -220,6 +220,10 @@ relationships:
   label: Revoga Artigo 5.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094
   date: '2019-02-15'
+- type: cites
+  target: celex:31977L0388
+  label: null
+  source: null
 article_structure:
   article_count: 7
   section_count: 0
@@ -229,20 +233,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:24:45Z'
+  checked_at: '2026-12-18T10:03:25Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 198/90
 
-Decreto-Lei n.º 198/90
-
-de 19 de Junho
-
 De acordo com a autorização legislativa concedida pelo artigo 29.º da Lei n.º 101/89, de 29 de Dezembro, publica-se o presente diploma, que introduz algumas modificações em matéria de imposto sobre o valor acrescentado (IVA), através de alterações do respectivo Código e legislação complementar.
 
-Tais alterações visam, antes de mais, completar a harmonização do imposto com as normas dos Códigos do IRS e do IRC, bem como com a Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0388" title="Link para Directiva da Comunidade Europeia">77/388/CEE</a> (6.ª Directiva), do Conselho, de 17 de Maio.
+Tais alterações visam, antes de mais, completar a harmonização do imposto com as normas dos Códigos do IRS e do IRC, bem como com a Directiva n.º 77/388/CEE (6.ª Directiva), do Conselho, de 17 de Maio.
 
 Para além disso, são introduzidas outras modificações que visam aumentar a justiça e a eficácia da tributação e melhorar a gestão e administração do imposto. A título de exemplo, são introduzidos ajustamentos na tributação das existências e bens do activo imobilizado na transição do regime normal para os regimes especiais (isenção e pequenos retalhistas).
 

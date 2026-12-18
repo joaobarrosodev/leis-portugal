@@ -101,18 +101,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/24/2007/a/cons/20220719/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2007-186307917
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2007-186307917
-  retrieved_at: '2026-10-22T12:51:34Z'
+  retrieved_at: '2026-12-18T10:02:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0e326a0f22e133112062e89f95767be693aec1bc00e0333f9d6ff8d7a5bf348c
+  source_sha256: 362025283b8ea229d5fa92b8fea38162d157ab4769cd7454afdda2386d19bca0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:51:34Z'
+  generated_at: '2026-12-18T10:02:04Z'
   notes: 2 versão(ões); histórico completo em decreto-legislativo-regional-24-2007-a.versoes.json.
 reuse:
   status: permitted
@@ -181,14 +181,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:51:34Z'
+  checked_at: '2026-12-18T10:02:04Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 24/2007/A
-
-Decreto Legislativo Regional n.º 24/2007/A
 
 Regime jurídico da actividade apícola e da produção, transformação e comercialização de mel na Região Autónoma dos Açores
 
@@ -198,7 +196,7 @@ Considerando que cada vez mais se impõe a necessidade de diversificação da pr
 
 Considerando a necessidade de incentivar a prática desta actividade e, paralelamente, estabelecer um quadro jurídico que regulamente o seu exercício, tendo em conta as especificidades que a caracterizam;
 
-Considerando ainda que a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0110" title="Link para Directiva da Comunidade Europeia">2001/110/CE</a>, do Conselho, de 20 de Dezembro, estabelece um conjunto de normas referentes à produção, transformação e comercialização do mel, que é importante transpor para a ordem jurídica regional:
+Considerando ainda que a Directiva n.º 2001/110/CE, do Conselho, de 20 de Dezembro, estabelece um conjunto de normas referentes à produção, transformação e comercialização do mel, que é importante transpor para a ordem jurídica regional:
 
 Assim, a Assembleia Legislativa da Região Autónoma dos Açores decreta, nos termos da alínea a) do n.º 1 do artigo 227.º da Constituição da República e da alínea c) do n.º 1 do artigo 31.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
 
@@ -206,7 +204,7 @@ Assim, a Assembleia Legislativa da Região Autónoma dos Açores decreta, nos te
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma estabelece o regime jurídico da atividade apícola, as normas sanitárias de defesa contra as doenças das abelhas, bem como as normas a que obedecem a produção, transformação e comercialização de mel na Região Autónoma dos Açores, transpondo para a ordem jurídica regional a Directiva n.º <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02001L0110-20140623">2001/110/CE</a>, do Conselho, de 20 de Dezembro, alterada pela Diretiva n.º 2014/63/UE, do Parlamento Europeu e do Conselho, de 15 de maio.
+O presente diploma estabelece o regime jurídico da atividade apícola, as normas sanitárias de defesa contra as doenças das abelhas, bem como as normas a que obedecem a produção, transformação e comercialização de mel na Região Autónoma dos Açores, transpondo para a ordem jurídica regional a Directiva n.º [2001/110/CE](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02001L0110-20140623), do Conselho, de 20 de Dezembro, alterada pela Diretiva n.º 2014/63/UE, do Parlamento Europeu e do Conselho, de 15 de maio.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 17/2022/A - Diário da República n.º 138/2022, Série I de 2022-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2022-186307881), em vigor a partir de 2022-08-18
 

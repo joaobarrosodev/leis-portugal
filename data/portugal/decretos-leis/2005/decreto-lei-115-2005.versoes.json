@@ -54,7 +54,8 @@
     "43576875",
     "43576975",
     "43577075"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -88,7 +89,7 @@
    "heading": "Artigo 3.º — Caracterização das unidades de dimensão europeia",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 3.º — Caracterização das unidades de dimensão europeia\n\n1 - As UDE, referidas no artigo anterior, são unidades que permitem, nos termos da Decisão da Comissão n.º <a href=\"eurlex.asp?ano=1985&id=385D0377\" title=\"Link para Decisão da Comunidade Europeia\">85/377/CEE</a>, de 7 de Junho, determinar, em cada ano, o valor monetário da produção agrícola bruta, deduzida de certos custos específicos a ela inerentes, correspondendo 1 UDE a (euro) 1200.\n\n2 - Para cálculo das UDE são utilizadas as margens brutas padrão de referência divulgadas pelo Gabinete de Planeamento e Política Agro-Alimentar."
+   "markdown": "###### Artigo 3.º — Caracterização das unidades de dimensão europeia\n\n1 - As UDE, referidas no artigo anterior, são unidades que permitem, nos termos da Decisão da Comissão n.º 85/377/CEE, de 7 de Junho, determinar, em cada ano, o valor monetário da produção agrícola bruta, deduzida de certos custos específicos a ela inerentes, correspondendo 1 UDE a (euro) 1200.\n\n2 - Para cálculo das UDE são utilizadas as margens brutas padrão de referência divulgadas pelo Gabinete de Planeamento e Política Agro-Alimentar."
   },
   "43576275": {
    "fragment_id": "35223075",

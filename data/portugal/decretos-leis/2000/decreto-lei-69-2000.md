@@ -126,7 +126,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/69/2000/p/cons/20131031/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-34464675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-34464675
-  retrieved_at: '2026-10-22T11:43:23Z'
+  retrieved_at: '2026-12-18T10:09:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -137,7 +137,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:23Z'
+  generated_at: '2026-12-18T10:09:33Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-69-2000.versoes.json.
 reuse:
   status: permitted
@@ -230,7 +230,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:23Z'
+  checked_at: '2026-12-18T10:09:33Z'
   warnings: []
   errors: []
 ---
@@ -241,7 +241,7 @@ A avaliação de impacte ambiental é um instrumento preventivo fundamental da p
 
 Trata-se, ainda, de um processo de elevada complexidade e grande impacte social, envolvendo directamente a vertente económica, pela grandeza da repercussão dos seus efeitos nos projectos públicos e privados de maior dimensão.
 
-Decorrida uma década sobre a realização de estudos de impacte ambiental, à luz do Decreto-Lei n.º 186/90, de 6 de Junho, e à luz da experiência entretanto adquirida, importa rever, em consonância com os compromissos assumidos pelo Governo, o regime jurídico da avaliação de impacte ambiental, no quadro da recente aprovação, pelo Decreto n.º 59/99, de 17 de Dezembro, da Convenção sobre a Avaliação dos Impactes Ambientais Num Contexto Transfronteiras (Convenção de Espoo) e, sobretudo, da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0011" title="Link para Directiva da Comunidade Europeia">97/11/CE</a>, do Conselho, de 3 de Março de 1997, que veio alterar a Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0337" title="Link para Directiva da Comunidade Europeia">85/337/CEE</a>, versada nesta matéria.
+Decorrida uma década sobre a realização de estudos de impacte ambiental, à luz do Decreto-Lei n.º 186/90, de 6 de Junho, e à luz da experiência entretanto adquirida, importa rever, em consonância com os compromissos assumidos pelo Governo, o regime jurídico da avaliação de impacte ambiental, no quadro da recente aprovação, pelo Decreto n.º 59/99, de 17 de Dezembro, da Convenção sobre a Avaliação dos Impactes Ambientais Num Contexto Transfronteiras (Convenção de Espoo) e, sobretudo, da Directiva n.º 97/11/CE, do Conselho, de 3 de Março de 1997, que veio alterar a Directiva n.º 85/337/CEE, versada nesta matéria.
 
 Com o presente diploma, e em execução do disposto nos artigos 30.º e 31.º da Lei de Bases do Ambiente, no âmbito do novo procedimento de avaliação de impacte ambiental, estabelece-se o carácter vinculativo da decisão ou, como é designada no diploma, da «Declaração de Impacte Ambiental» (DIA), do Ministro do Ambiente e do Ordenamento do Território, salvaguardando o primado dos valores ambientais.
 
@@ -258,6 +258,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associ
 Assim:
 
 Nos termos das alíneas a) e c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
 
 ### Capítulo I — Disposições gerais
 
@@ -295,7 +297,7 @@ b) «Áreas sensíveis»:
 
 i) Áreas protegidas, classificadas ao abrigo do Decreto-Lei n.º 19/93, de 23 de Janeiro, com as alterações introduzidas pelo Decreto-Lei n.º 227/98, de 17 de Julho;
 
-ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de protecção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de Abril, no âmbito das Directivas n.os <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a> e <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>;
+ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de protecção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de Abril, no âmbito das Directivas n.os 79/409/CEE e 92/43/CEE;
 
 iii) Áreas de protecção dos monumentos nacionais e dos imóveis de interesse público definidas nos termos da Lei n.º 13/85, de 6 de Julho;
 

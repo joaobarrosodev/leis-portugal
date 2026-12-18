@@ -100,18 +100,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/186/2007/p/cons/20230731/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-216443456
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-216443456
-  retrieved_at: '2026-10-22T12:58:29Z'
+  retrieved_at: '2026-12-18T10:17:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: af15f356b8fe19f37bb85768a7cc739b12de65518ad82517f97df193897526f9
+  source_sha256: 2db8010595f2e62bea41819735ecaf3b61c90b5daa02bb9c9a705a57e8c75f9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:58:29Z'
+  generated_at: '2026-12-18T10:17:25Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-186-2007.versoes.json.
 reuse:
   status: permitted
@@ -165,16 +165,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:58:29Z'
+  checked_at: '2026-12-18T10:17:25Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 186/2007
-
-Decreto-Lei n.º 186/2007
-
-de 10 de Maio
 
 O desenvolvimento da aviação civil nos últimos anos determinou a proliferação por todo o País das mais diversas infra-estruturas aeroportuárias, construídas e operadas, sem que para tanto o ordenamento jurídico nacional estivesse dotado dos adequados meios regulamentadores e disciplinadores.
 
@@ -512,7 +508,7 @@ d) Confirmação, após a vistoria final a efectuar pelo INAC e pela autoridade 
 
 e) Existência de procedimentos operacionais do aeródromo que garantam a segurança das aeronaves;
 
-f) Existência de programa de segurança do aeródromo aprovado, nos termos do n.º 3 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, contendo toda a informação relativa à organização de segurança aeroportuária, medidas e procedimentos, por forma a prevenir a ocorrência de actos de interferência ilícita;
+f) Existência de programa de segurança do aeródromo aprovado, nos termos do n.º 3 do artigo 5.º do Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, contendo toda a informação relativa à organização de segurança aeroportuária, medidas e procedimentos, por forma a prevenir a ocorrência de actos de interferência ilícita;
 
 g) Seguro obrigatório de responsabilidade civil.
 
@@ -652,7 +648,7 @@ a) Existência de um director de aeródromo conforme o disposto no artigo 25.º;
 
 b) Existência de registos e dados estatísticos de tráfego devidamente organizados.
 
-3 - Os aeródromos classificados em classe II devem ainda obedecer aos requisitos e procedimentos de segurança previstos no n.º 2 do anexo ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+3 - Os aeródromos classificados em classe II devem ainda obedecer aos requisitos e procedimentos de segurança previstos no n.º 2 do anexo ao Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 4 - Os aeródromos classificados em classe II devem obedecer ainda aos seguintes requisitos de facilitação:
 
@@ -670,11 +666,11 @@ c) Realização de voos Schengen, desde que previamente autorizados pelo INAC e 
 
 d) Operações de transporte aéreo limitadas a uma média anual não superior a dois voos comerciais diários em aeronaves com peso máximo à descolagem inferior a 10 t ou com menos de 19 lugares.
 
-6 - Os requisitos e procedimentos previstos no n.º 3 podem ser objecto de derrogação nos termos dos n.os 3 e 4 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+6 - Os requisitos e procedimentos previstos no n.º 3 podem ser objecto de derrogação nos termos dos n.os 3 e 4 do artigo 4.º do Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 7 - A derrogação prevista no número anterior é requerida ao INAC pelo operador de aeródromo, devendo o mesmo comprovar estarem reunidas as condições objectivas de apreciação ali previstas.
 
-8 - A derrogação é concedida pelo conselho directivo do INAC, no âmbito do procedimento de certificação do aeródromo, nas condições que vierem a ser determinadas e após submissão do respectivo pedido à Autoridade Nacional de Segurança da Aviação Civil, que, para o efeito, ouvirá a Comissão Europeia, nos termos do n.º 4 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+8 - A derrogação é concedida pelo conselho directivo do INAC, no âmbito do procedimento de certificação do aeródromo, nas condições que vierem a ser determinadas e após submissão do respectivo pedido à Autoridade Nacional de Segurança da Aviação Civil, que, para o efeito, ouvirá a Comissão Europeia, nos termos do n.º 4 do artigo 4.º do Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01
 
@@ -714,7 +710,7 @@ a) Existência de um director de aeródromo conforme ao disposto no artigo 25.º
 
 b) Existência de serviços administrativos e de contabilidade devidamente organizados de modo a permitir o acompanhamento da actividade aeroportuária pelo INAC e outras entidades.
 
-3 - Os aeródromos classificados em classe III devem ainda obedecer aos requisitos de segurança previstos no n.º 2 do anexo ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+3 - Os aeródromos classificados em classe III devem ainda obedecer aos requisitos de segurança previstos no n.º 2 do anexo ao Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 4 - Os aeródromos classificados em classe III devem obedecer aos seguintes requisitos de facilitação:
 
@@ -770,7 +766,7 @@ a) Existência de um director de aeródromo conforme o disposto no artigo 25.º;
 
 b) Existência de serviços administrativos e de contabilidade devidamente organizados de modo a permitir o acompanhamento da actividade aeroportuária pelo INAC e outras entidades.
 
-3 - Os aeródromos classificados em classe IV devem ainda em termos de segurança obedecer aos requisitos e procedimentos de segurança previstos no n.º 2 do anexo ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+3 - Os aeródromos classificados em classe IV devem ainda em termos de segurança obedecer aos requisitos e procedimentos de segurança previstos no n.º 2 do anexo ao Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 4 - Os aeródromos classificados em classe IV devem obedecer aos seguintes requisitos de facilitação:
 

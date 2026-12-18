@@ -297,6 +297,69 @@
     "67136113",
     "67194468"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "67105663",
+    "67105664",
+    "67105665",
+    "67105666",
+    "67194416",
+    "67105668",
+    "67194418",
+    "67105670",
+    "67105671",
+    "124667552",
+    "67194423",
+    "67194424",
+    "67136075",
+    "67194425",
+    "67194426",
+    "220943349",
+    "67136078",
+    "67136079",
+    "220943354",
+    "124667554",
+    "67194410",
+    "124667555",
+    "67194412",
+    "67136084",
+    "67136085",
+    "67136086",
+    "220943350",
+    "220943351",
+    "67136089",
+    "67136090",
+    "67136091",
+    "67136092",
+    "67136093",
+    "67136094",
+    "67136095",
+    "220943352",
+    "67136097",
+    "67136098",
+    "67194465",
+    "221741040",
+    "67136101",
+    "67136102",
+    "67136103",
+    "67136104",
+    "67136105",
+    "67136106",
+    "67136107",
+    "67136108",
+    "67136109",
+    "67194466",
+    "67136111",
+    "67136112",
+    "67136113",
+    "67194468"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -306,7 +369,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 65/2003\n\nde 23 de Agosto\n\nAprova o regime jurídico do mandado de detenção europeu (em cumprimento da Decisão Quadro n.º <a href=\"eurlex.asp?ano=2002&id=32002F0584\" title=\"Link para Decisão da Comunidade Europeia\">2002/584/JAI</a>, do Conselho, de 13 de Junho).\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "Aprova o regime jurídico do mandado de detenção europeu (em cumprimento da Decisão Quadro n.º 2002/584/JAI, do Conselho, de 13 de Junho).\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "67105664": {
    "fragment_id": "67135977",
@@ -330,7 +393,7 @@
    "heading": "Artigo 1.º — Noção e efeitos",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Noção e efeitos\n\n1 - O mandado de detenção europeu é uma decisão judiciária emitida por um Estado membro com vista à detenção e entrega por outro Estado membro de uma pessoa procurada para efeitos de procedimento criminal ou para cumprimento de uma pena ou medida de segurança privativas da liberdade.\n\n2 - O mandado de detenção europeu é executado com base no princípio do reconhecimento mútuo e em conformidade com o disposto na presente lei e na Decisão Quadro n.º <a href=\"eurlex.asp?ano=2002&id=32002F0584\" title=\"Link para Decisão da Comunidade Europeia\">2002/584/JAI</a>, do Conselho, de 13 de Junho."
+   "markdown": "###### Artigo 1.º — Noção e efeitos\n\n1 - O mandado de detenção europeu é uma decisão judiciária emitida por um Estado membro com vista à detenção e entrega por outro Estado membro de uma pessoa procurada para efeitos de procedimento criminal ou para cumprimento de uma pena ou medida de segurança privativas da liberdade.\n\n2 - O mandado de detenção europeu é executado com base no princípio do reconhecimento mútuo e em conformidade com o disposto na presente lei e na Decisão Quadro n.º 2002/584/JAI, do Conselho, de 13 de Junho."
   },
   "67105667": {
    "fragment_id": "67135980",
@@ -980,6 +1043,17 @@
     "Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29"
    ],
    "markdown": "###### Artigo 30.º — Prazos de duração máxima da detenção\n\n1 - A detenção da pessoa procurada cessa quando, desde o seu início, tiverem decorrido 60 dias sem que seja proferida pelo tribunal da relação decisão sobre a execução do mandado de detenção europeu, podendo ser substituída por medida de coacção prevista no Código de Processo Penal.\n\n2 - O prazo previsto no número anterior é elevado para 90 dias se for interposto recurso da decisão sobre a execução do mandado de detenção europeu proferida pelo tribunal da relação.\n\n3 - Os prazos previstos nos números anteriores são elevados para 150 dias se for interposto recurso para o Tribunal Constitucional.\n\n5 - A detenção da pessoa procurada cessa ainda quando tiverem decorrido os prazos referidos nos n.os 2, 3 e 5 do artigo anterior.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29"
+  },
+  "221741040": {
+   "fragment_id": "67136013",
+   "type": 11,
+   "heading": "Artigo 30.º — Prazos de duração máxima da detenção",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 21/2023 - Diário da República n.º 182/2023, Série I de 2023-09-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2023-221797719), produz efeitos a partir de 2023-08-29",
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29"
+   ],
+   "markdown": "###### Artigo 30.º — Prazos de duração máxima da detenção\n\n1 - A detenção da pessoa procurada cessa quando, desde o seu início, tiverem decorrido 60 dias sem que seja proferida pelo tribunal da relação decisão sobre a execução do mandado de detenção europeu, podendo ser substituída por medida de coacção prevista no Código de Processo Penal.\n\n2 - O prazo previsto no número anterior é elevado para 90 dias se for interposto recurso da decisão sobre a execução do mandado de detenção europeu proferida pelo tribunal da relação.\n\n3 - Os prazos previstos nos números anteriores são elevados para 150 dias se for interposto recurso para o Tribunal Constitucional.\n\n4 - A detenção da pessoa procurada cessa ainda quando tiverem decorrido os prazos referidos nos n.os 2, 3 e 5 do artigo anterior.\n\n> Retificado pelo/a [Declaração de Retificação n.º 21/2023 - Diário da República n.º 182/2023, Série I de 2023-09-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2023-221797719), produz efeitos a partir de 2023-08-29\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29"
   }
  }
 }

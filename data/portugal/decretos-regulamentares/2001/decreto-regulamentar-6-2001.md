@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/6/2001/p/cons/20070717/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2001-223267475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2001-223267475
-  retrieved_at: '2026-10-22T13:00:01Z'
+  retrieved_at: '2026-12-18T10:26:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6d4068cbc5f51cdfbee6e32b4272103f97782d3f57f605ac416c3884dcf695e0
+  source_sha256: d21c283e9433a339e397154572bba8af3b79528d273cec8ed41007cf6b02ec3e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:00:01Z'
+  generated_at: '2026-12-18T10:26:31Z'
   notes: 2 versão(ões); histórico completo em decreto-regulamentar-6-2001.versoes.json.
 reuse:
   status: permitted
@@ -113,20 +113,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:00:01Z'
+  checked_at: '2026-12-18T10:26:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 6/2001
 
-Decreto Regulamentar n.º 6/2001
-
-de 5 de Maio
-
 A lista das doenças profissionais, anexa ao Decreto Regulamentar n.º 12/80, de 8 de Maio, foi revista pelo Despacho Normativo n.º 253/82, de 22 de Novembro, com vista à sua compatibilização «com a lista anexa à Convenção n.º 121 da OIT, com as alterações que lhe foram introduzidas em Junho de 1980», prevendo-se já então a sua compatibilização com o Código Europeu de Segurança Social (revisto).
 
-A Recomendação da Comissão n.º <a href="eurlex.asp?ano=1990&id=390H0326" title="Link para Recomendação da Comunidade Europeia">90/326/CEE</a>, de 22 de Maio, relativa à adopção da lista europeia de doenças profissionais, constituiu novo impulso no sentido da actualização da lista nacional de doenças profissionais.
+A Recomendação da Comissão n.º 90/326/CEE, de 22 de Maio, relativa à adopção da lista europeia de doenças profissionais, constituiu novo impulso no sentido da actualização da lista nacional de doenças profissionais.
 
 O Decreto Regulamentar n.º 33/93, de 15 de Outubro, que reformulou a constituição e competência da Comissão Nacional da Revisão da Lista das Doenças Profissionais, limitou-se a manter em vigor a lista e o respectivo índice codificado.
 

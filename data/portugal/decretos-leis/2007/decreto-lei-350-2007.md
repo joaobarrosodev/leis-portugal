@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/350/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156249819
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156249819
-  retrieved_at: '2026-10-22T12:38:19Z'
+  retrieved_at: '2026-12-18T10:16:56Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8f48455092ff0faca53d653e0eaa2a923ac08cb4a457966f29f9e2aa5f765dff
+  source_sha256: 95c267478caab56e25c03654b3657a8091ca277b17326b8fed1d5373e280d142
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:19Z'
+  generated_at: '2026-12-18T10:16:56Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-350-2007.versoes.json.
 reuse:
   status: permitted
@@ -116,6 +116,14 @@ relationships:
   target: celex:31998L0048
   label: null
   source: http://data.europa.eu/eli/dir/1998/48/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 0
@@ -125,14 +133,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:19Z'
+  checked_at: '2026-12-18T10:16:56Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 350/2007
-
-Decreto-Lei n.º 350/2007
 
 de 19 de Outubro
 
@@ -142,7 +148,7 @@ Por outro lado, impõe-se reconhecer que o nosso país possui excelentes condiç
 
 Neste contexto, considera-se imperativo criar um novo quadro legal relativo à produção e comercialização do sal destinado a fins alimentares, remetendo para portaria a respectiva regulamentação dos aspectos técnicos, sem prejuízo do cumprimento das normas gerais em matéria de higiene, rastreabilidade e de rotulagem, a que estão sujeitos os géneros alimentícios.
 
-Foi observado o procedimento de informação no domínio das normas e regras técnicas previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpõe a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.
+Foi observado o procedimento de informação no domínio das normas e regras técnicas previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpõe a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho.
 
 Foram ouvidos os órgãos de governo próprios das Regiões Autónomas.
 
@@ -258,7 +264,7 @@ As normas técnicas, as características e as condições a observar na produç�
 
 ###### Artigo 14.º — Reconhecimento mútuo
 
-O disposto no presente decreto-lei e respectiva regulamentação aplica-se, sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados-membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo EEE - Acordo sobre o Espaço Económico Europeu, incluindo os produtos legalmente fabricados ou comercializados na Turquia, na medida em que tais produtos não acarretem um risco para a saúde ou a vida das pessoas, nos termos do artigo 30.º do <a href="eurlex/ec_cons_treaty_pt.asp">Tratado CE</a> e do artigo 13.º do Acordo EEE.
+O disposto no presente decreto-lei e respectiva regulamentação aplica-se, sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados-membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo EEE - Acordo sobre o Espaço Económico Europeu, incluindo os produtos legalmente fabricados ou comercializados na Turquia, na medida em que tais produtos não acarretem um risco para a saúde ou a vida das pessoas, nos termos do artigo 30.º do Tratado CE e do artigo 13.º do Acordo EEE.
 
 ###### Artigo 15.º — Norma revogatória
 

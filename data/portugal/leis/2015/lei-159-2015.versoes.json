@@ -634,7 +634,8 @@
     "808124889",
     "808124890",
     "808124891"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -644,7 +645,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 159/2015\n\nde 18 de setembro\n\nPrimeira alteração ao Estatuto da Ordem dos Biólogos, aprovado pelo Decreto-Lei n.º 183/98, de 4 de julho, conformando-o com a Lei n.º 2/2013, de 10 de janeiro, que estabelece o regime jurídico de criação, organização e funcionamento das associações públicas profissionais.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "808124224": {
    "fragment_id": "808124323",

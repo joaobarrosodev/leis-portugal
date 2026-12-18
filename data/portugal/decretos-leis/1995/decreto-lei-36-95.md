@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/36/1995/p/cons/20170818/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-108025332
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-108025332
-  retrieved_at: '2026-10-22T12:13:59Z'
+  retrieved_at: '2026-12-18T10:05:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f6076632d72df1137d0f2b42bfe59c1c2c79ea837c23e30383c7b294fdf39d25
+  source_sha256: c8938b1a564aa719cf4cd83070b8838b5c4c26d2bfbebf16e55d27e98ac7dcbf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:13:59Z'
+  generated_at: '2026-12-18T10:05:38Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-36-95.versoes.json.
 reuse:
   status: permitted
@@ -132,6 +132,10 @@ relationships:
   target: celex:31989L0618
   label: null
   source: http://data.europa.eu/eli/dir/1989/618/oj
+- type: transposes
+  target: celex:31989L0618
+  label: null
+  source: null
 article_structure:
   article_count: 7
   section_count: 2
@@ -141,20 +145,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:13:59Z'
+  checked_at: '2026-12-18T10:05:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 36/95
 
-Decreto-Lei n.º 36/95
+O Decreto Regulamentar n.º 9/90, de 19 de Abril, que se destina a dar execução ao Decreto-Lei n.º 348/89, de 12 de Outubro, estabelece as normas de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes, transpondo para o direito interno as Directivas n.os 80/836/EURATOM, 84/467/EURATOM e 84/466/EURATOM, do Conselho, de 15 de Julho, 3 de Setembro e 3 de Setembro, respectivamente.
 
-de 14 de Fevereiro
-
-O Decreto Regulamentar n.º 9/90, de 19 de Abril, que se destina a dar execução ao Decreto-Lei n.º 348/89, de 12 de Outubro, estabelece as normas de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes, transpondo para o direito interno as Directivas n.os <a href="eurlex.asp?ano=1980&id=380L0836" title="Link para Directiva da Comunidade Europeia">80/836/EURATOM</a>, <a href="eurlex.asp?ano=1984&id=384L0467" title="Link para Directiva da Comunidade Europeia">84/467/EURATOM</a> e <a href="eurlex.asp?ano=1984&id=384L0466" title="Link para Directiva da Comunidade Europeia">84/466/EURATOM</a>, do Conselho, de 15 de Julho, 3 de Setembro e 3 de Setembro, respectivamente.
-
-Face à conveniência em estabelecer princípios comuns e disposições específicas em matéria de informação dos grupos populacionais susceptíveis de serem afectados por emergências radiológicas, nomeadamente as medidas sanitárias previstas e o comportamento a adoptar, o Conselho da Comunidade Europeia aprovou a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0618" title="Link para Directiva da Comunidade Europeia">89/618/EURATOM</a>, de 27 de Novembro (NUMDOC. 389L 618), publicada no Jornal Oficial das Comunidades Europeias, série L, n.º 357, de 7 de Dezembro de 1989, que agora se transpõe para o direito interno.
+Face à conveniência em estabelecer princípios comuns e disposições específicas em matéria de informação dos grupos populacionais susceptíveis de serem afectados por emergências radiológicas, nomeadamente as medidas sanitárias previstas e o comportamento a adoptar, o Conselho da Comunidade Europeia aprovou a Directiva n.º 89/618/EURATOM, de 27 de Novembro (NUMDOC. 389L 618), publicada no Jornal Oficial das Comunidades Europeias, série L, n.º 357, de 7 de Dezembro de 1989, que agora se transpõe para o direito interno.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açores e da Madeira.
 
@@ -162,9 +162,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0618" title="Link para Directiva da Comunidade Europeia">89/618/EURATOM</a>, do Conselho, de 27 de Novembro, relativa à informação da população sobre as medidas de protecção sanitária aplicáveis e sobre o comportamento a adoptar em caso de emergência radiológica.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 89/618/EURATOM, do Conselho, de 27 de Novembro, relativa à informação da população sobre as medidas de protecção sanitária aplicáveis e sobre o comportamento a adoptar em caso de emergência radiológica.
 
 > Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
@@ -204,7 +206,7 @@ O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a 
 
 ###### Artigo 5.º — Processo de aplicação
 
-1 - Os planos de emergência das instalações ou actividades susceptíveis de libertação significativa de materiais radioactivos, nos termos definidos na Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0618" title="Link para Directiva da Comunidade Europeia">89/618/EURATOM</a>, do Conselho, de 27 de Novembro, desde que desenvolvidas em território nacional, deverão definir os processos a utilizar para informação nos termos dos artigos 2.º, 3.º e 4.º, bem como identificar os seus destinatários.
+1 - Os planos de emergência das instalações ou actividades susceptíveis de libertação significativa de materiais radioactivos, nos termos definidos na Directiva n.º 89/618/EURATOM, do Conselho, de 27 de Novembro, desde que desenvolvidas em território nacional, deverão definir os processos a utilizar para informação nos termos dos artigos 2.º, 3.º e 4.º, bem como identificar os seus destinatários.
 
 2 - Os serviços municipais, delegações distritais, serviços regionais e serviço nacional de protecção civil, coadjuvados pela Direcção-Geral da Saúde, assegurarão as acções de informação da população susceptível de ser afectada em caso de emergência radiológica, de acordo com as directivas emanadas do Conselho para acidentes nucleares e emergências radiológicas.
 

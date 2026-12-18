@@ -100,18 +100,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/27/2011/p/cons/20201020/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-58788755
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-58788755
-  retrieved_at: '2026-10-22T11:55:56Z'
+  retrieved_at: '2026-12-18T10:22:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 83fbd9060ff105d44c2575faddb247817b102ab4ece73330c2b7747869c2f703
+  source_sha256: 67e3b77d94291fdcb7069fe24e62f0c9a095d81dc95e6da1ea79c1ed3b766ab0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:56Z'
+  generated_at: '2026-12-18T10:22:42Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-27-2011.versoes.json.
 reuse:
   status: permitted
@@ -225,18 +225,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:56Z'
+  checked_at: '2026-12-18T10:22:42Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 27/2011
 
-Decreto-Lei n.º 27/2011
-
 de 17 de Fevereiro
 
-O presente decreto-lei fixa as condições técnicas e procedimentais relativas à segurança da circulação de comboios, contribuindo para o bom nível de desempenho e qualidade do sistema ferroviário convencional e de alta velocidade e transpõe as Directivas n.os <a href="eurlex.asp?ano=2008&id=308L0057" title="Link para Directiva da Comunidade Europeia">2008/57/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Junho, <a href="eurlex.asp?ano=2008&id=308L0110" title="Link para Directiva da Comunidade Europeia">2008/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, <a href="eurlex.asp?ano=2009&id=309L0131" title="Link para Directiva da Comunidade Europeia">2009/131/CE</a>, da Comissão, de 16 de Outubro.
+O presente decreto-lei fixa as condições técnicas e procedimentais relativas à segurança da circulação de comboios, contribuindo para o bom nível de desempenho e qualidade do sistema ferroviário convencional e de alta velocidade e transpõe as Directivas n.os 2008/57/CE, do Parlamento Europeu e do Conselho, de 17 de Junho, 2008/110/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, 2009/131/CE, da Comissão, de 16 de Outubro.
 
 As condições técnicas e procedimentais referidas dizem respeito, nomeadamente, à concepção, construção, colocação em serviço, readaptação, renovação, operação e manutenção dos elementos que constituem o sistema ferroviário, tais como as infra-estruturas, energia, sinalização, gestão do tráfego e manutenção, bem como às qualificações profissionais e condições de saúde e segurança do pessoal que participa na sua operação e manutenção.
 
@@ -258,13 +256,15 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece as condições a cumprir para realizar a interoperabilidade e garantir a segurança do sistema ferroviário comunitário e transpõe as Directivas n.os <a href="eurlex.asp?ano=2008&id=308L0057" title="Link para Directiva da Comunidade Europeia">2008/57/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Junho, <a href="eurlex.asp?ano=2008&id=308L0110" title="Link para Directiva da Comunidade Europeia">2008/110/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, e <a href="eurlex.asp?ano=2009&id=309L0131" title="Link para Directiva da Comunidade Europeia">2009/131/CE</a>, da Comissão, de 16 de Outubro.
+1 - O presente decreto-lei estabelece as condições a cumprir para realizar a interoperabilidade e garantir a segurança do sistema ferroviário comunitário e transpõe as Directivas n.os 2008/57/CE, do Parlamento Europeu e do Conselho, de 17 de Junho, 2008/110/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, e 2009/131/CE, da Comissão, de 16 de Outubro.
 
 2 - O presente decreto-lei altera o Decreto-Lei n.º 270/2003, de 28 de Outubro, alterado pelos Decretos-Leis n.os 231/2007, de 14 de Junho, e 62/2010, de 9 de Junho.
 
@@ -272,7 +272,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - O presente decreto-lei aplica-se à rede do sistema ferroviário convencional e de alta velocidade nacional, incluindo a respectiva rede transeuropeia identificada na Decisão n.º <a href="eurlex.asp?ano=1996&id=396D1692" title="Link para Decisão da Comunidade Europeia">1692/96/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Julho.
+1 - O presente decreto-lei aplica-se à rede do sistema ferroviário convencional e de alta velocidade nacional, incluindo a respectiva rede transeuropeia identificada na Decisão n.º 1692/96/CE, do Parlamento Europeu e do Conselho, de 23 de Julho.
 
 2 - O presente decreto-lei abrange as disposições relativas, para cada subsistema, aos componentes de interoperabilidade, às interfaces e aos procedimentos, bem como as condições de compatibilidade geral do sistema ferroviário necessárias para realizar a sua interoperabilidade.
 
@@ -332,7 +332,7 @@ d) As infra-estruturas e veículos reservados a uma utilização estritamente lo
 
 3 - As ETI fixam todas as condições que devem ser respeitadas por um componente de interoperabilidade, bem como o procedimento a seguir na avaliação da conformidade, especificando que qualquer componente deve ser sujeito ao processo de avaliação da conformidade e da capacidade de utilização indicado nas ETI e ser acompanhado do correspondente certificado.
 
-4 - A decisão de desenvolver ou de rever uma ETI, bem como a escolha do respectivo âmbito de aplicação técnica e geográfica, cabe à Agência Ferroviária Europeia, criada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0881" title="Link para Regulamento da Comunidade Europeia">881/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+4 - A decisão de desenvolver ou de rever uma ETI, bem como a escolha do respectivo âmbito de aplicação técnica e geográfica, cabe à Agência Ferroviária Europeia, criada pelo Regulamento (CE) n.º 881/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 5 - Os subsistemas devem ser conformes com as ETI em vigor a partir da respectiva entrada em serviço, renovação ou readaptação, devendo essa conformidade ser mantida enquanto o subsistema estiver em utilização.
 
@@ -358,7 +358,7 @@ c) Definir as especificações funcionais e técnicas que devem ser cumpridas pe
 
 d) Determinar os componentes de interoperabilidade e as interfaces que devem ser objecto de especificações europeias, incluindo as normas europeias, necessários para concretizar a interoperabilidade do sistema ferroviário;
 
-e) Indicar, em cada caso, quais os procedimentos que devem ser utilizados para avaliar a conformidade ou a adequação para utilização dos componentes de interoperabilidade e proceder à verificação CE dos subsistemas, baseando-se estes procedimentos nos módulos definidos na Decisão n.º <a href="eurlex.asp?ano=1993&id=393D0465" title="Link para Decisão da Comunidade Europeia">93/465/CEE</a>, do Conselho, de 22 de Julho;
+e) Indicar, em cada caso, quais os procedimentos que devem ser utilizados para avaliar a conformidade ou a adequação para utilização dos componentes de interoperabilidade e proceder à verificação CE dos subsistemas, baseando-se estes procedimentos nos módulos definidos na Decisão n.º 93/465/CEE, do Conselho, de 22 de Julho;
 
 f) Indicar a estratégia da sua execução, especificando-se, nomeadamente, as fases a cumprir para passar gradualmente da situação existente à situação final em que se generalizará o cumprimento da ETI;
 
@@ -640,7 +640,7 @@ c) Os organismos responsáveis pela aplicação, no caso dessas características
 
 4 - Os veículos conformes com um tipo autorizado são autorizados nos termos do artigo 27.º
 
-5 - O tipo de um veículo consiste nas características básicas do projecto do veículo abrangidas por um certificado único de exame de tipo descrito no módulo B da Decisão n.º <a href="eurlex.asp?ano=1993&id=393D0465" title="Link para Decisão da Comunidade Europeia">93/465/CEE</a>, do Conselho, de 22 de Julho.
+5 - O tipo de um veículo consiste nas características básicas do projecto do veículo abrangidas por um certificado único de exame de tipo descrito no módulo B da Decisão n.º 93/465/CEE, do Conselho, de 22 de Julho.
 
 > Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
@@ -736,7 +736,7 @@ a) Compatibilidade técnica entre o veículo e a rede em causa, incluindo as reg
 
 b) Regras nacionais aplicáveis aos casos específicos devidamente identificados nas ETI relevantes.
 
-2 - O IMTT, I. P., pode solicitar informações complementares, análises de risco, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0352" title="Link para Regulamento da Comunidade Europeia">352/2009</a>, de 24 de Abril, ou ensaios na rede para verificar os critérios referidos no número anterior.
+2 - O IMTT, I. P., pode solicitar informações complementares, análises de risco, de acordo com o Regulamento (CE) n.º 352/2009, de 24 de Abril, ou ensaios na rede para verificar os critérios referidos no número anterior.
 
 3 - Após a aprovação do documento de referência previsto no artigo 28.º, o IMTT, I. P., só pode efectuar essa verificação com base nas regras nacionais relativas aos grupos B ou C que constem desse documento.
 
@@ -786,7 +786,7 @@ d) As características técnicas e operacionais que provem que o veículo é com
 
 3 - A veracidade ou sustentação das informações referidas nas alíneas a) e b) do número anterior não podem ser postas em causa pelo IMTT, I. P., salvo se este puder demonstrar, sem prejuízo do artigo 14.º, que existe risco substancial para a segurança, não podendo o IMTT, I. P., após a aprovação do documento de referência previsto no artigo 28.º, invocar a este respeito nenhuma norma relativa ao grupo A que conste desse documento.
 
-4 - O IMTT, I. P., pode solicitar informações complementares, análises de risco de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0352" title="Link para Regulamento da Comunidade Europeia">352/2009</a>, de 24 de Abril, ou ensaios na rede para verificar a conformidade dos elementos referidos nas alíneas c) e d) do n.º 2 do presente artigo com as normas nacionais em vigor, notificadas à Comissão Europeia nos termos da legislação em vigor.
+4 - O IMTT, I. P., pode solicitar informações complementares, análises de risco de acordo com o Regulamento (CE) n.º 352/2009, de 24 de Abril, ou ensaios na rede para verificar a conformidade dos elementos referidos nas alíneas c) e d) do n.º 2 do presente artigo com as normas nacionais em vigor, notificadas à Comissão Europeia nos termos da legislação em vigor.
 
 5 - O disposto nos n.os 3 a 5 do artigo 24.º aplica-se ao procedimento de autorizações complementares de entrada em serviço, previsto no presente artigo.
 
@@ -1234,7 +1234,7 @@ O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
 1 - Sistema ferroviário transeuropeu convencional:
 
-1.1 - Rede. - A rede do sistema ferroviário transeuropeu convencional corresponde às linhas convencionais da rede transeuropeia de transportes identificadas na Decisão n.º <a href="eurlex.asp?ano=1996&id=396D1692" title="Link para Decisão da Comunidade Europeia">1692/96/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Julho de 1996.
+1.1 - Rede. - A rede do sistema ferroviário transeuropeu convencional corresponde às linhas convencionais da rede transeuropeia de transportes identificadas na Decisão n.º 1692/96/CE, do Parlamento Europeu e do Conselho, de 23 de Julho de 1996.
 
 Para efeitos do presente decreto-lei, esta rede pode subdividir-se nas seguintes categorias:
 
@@ -1272,7 +1272,7 @@ b) Veículos destinados a utilização nacional.
 
 2 - Sistema ferroviário transeuropeu de alta velocidade:
 
-2.1 - Rede. - A rede do sistema ferroviário transeuropeu de alta velocidade é a das linhas de alta velocidade da rede transeuropeia de transportes identificadas na Decisão n.º <a href="eurlex.asp?ano=1996&id=396D1692" title="Link para Decisão da Comunidade Europeia">1692/96/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Julho.
+2.1 - Rede. - A rede do sistema ferroviário transeuropeu de alta velocidade é a das linhas de alta velocidade da rede transeuropeia de transportes identificadas na Decisão n.º 1692/96/CE, do Parlamento Europeu e do Conselho, de 23 de Julho.
 
 As linhas de alta velocidade compreendem:
 
@@ -1560,7 +1560,7 @@ a) A avaliação, por um ou mais organismos notificados, da conformidade intrín
 
 b) A avaliação/apreciação, por um ou mais organismos notificados, da aptidão para utilização de um componente de interoperabilidade, considerado no respectivo contexto ferroviário e, nomeadamente nos casos em que estejam em causa interfaces, à luz das especificações técnicas, nomeadamente de carácter funcional, que devem ser respeitadas.
 
-Os processos de avaliação aplicados pelos organismos notificados nas fases de projecto e de produção devem utilizar os módulos definidos na Decisão n.º <a href="eurlex.asp?ano=1993&id=393D0465" title="Link para Decisão da Comunidade Europeia">93/465/CEE</a>, do Conselho, de 22 de Julho, de acordo com as regras definidas nas ETI.
+Os processos de avaliação aplicados pelos organismos notificados nas fases de projecto e de produção devem utilizar os módulos definidos na Decisão n.º 93/465/CEE, do Conselho, de 22 de Julho, de acordo com as regras definidas nas ETI.
 
 3 - Conteúdo da declaração CE. - A declaração CE de conformidade ou de aptidão para utilização, bem como os documentos que a acompanham, devem ser datados e assinados.
 
@@ -1914,7 +1914,7 @@ Critérios mínimos que devem ser tidos em consideração para a notificação d
 
 2 - O organismo e o pessoal encarregado das verificações devem executar as operações de verificação com a maior integridade profissional e a maior competência técnica e não devem estar sujeitos a quaisquer pressões e incitamentos, nomeadamente de ordem financeira, que possam influenciar a sua apreciação ou os resultados da inspecção, em especial por parte de pessoas ou grupos de pessoas interessados nos resultados das verificações.
 
-Nomeadamente, o organismo e o pessoal responsável pelas verificações devem ser funcionalmente independentes das autoridades designadas para a emissão das autorizações de entrada em serviço ao abrigo do presente decreto-lei, das licenças ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0018" title="Link para Directiva da Comunidade Europeia">95/18/CE</a>, do Conselho, de 19 de Junho, e dos certificados de segurança ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, bem como dos organismos responsáveis pelos inquéritos em caso de acidente.
+Nomeadamente, o organismo e o pessoal responsável pelas verificações devem ser funcionalmente independentes das autoridades designadas para a emissão das autorizações de entrada em serviço ao abrigo do presente decreto-lei, das licenças ao abrigo da Directiva n.º 95/18/CE, do Conselho, de 19 de Junho, e dos certificados de segurança ao abrigo da Directiva n.º 2004/49/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, bem como dos organismos responsáveis pelos inquéritos em caso de acidente.
 
 3 - O organismo deve dispor de pessoal e possuir os meios necessários para cumprir de modo adequado as tarefas técnicas e administrativas ligadas à execução das verificações; deve igualmente ter acesso ao material necessário para as verificações excepcionais.
 

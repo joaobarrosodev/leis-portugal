@@ -43,16 +43,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2007-06-15'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-232-2007.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '2007-06-15'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/232/2007/p/cons/20110504/pt/html
@@ -67,19 +72,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/232/2007/p/cons/20110504/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-74098085
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-74098085
-  retrieved_at: '2026-10-22T12:06:13Z'
+  retrieved_at: '2026-12-18T10:18:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2b502b6db478b060fdd17e415a1d75950e837cad72cc2f61f478cf63946a46be
+  source_sha256: eae47706a0df3f21571c00a8b84631e54150d79ba58c3ee3b58986f79cd27479
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:06:13Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-232-2007.versoes.json.
+  generated_at: '2026-12-18T10:18:19Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-232-2007.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -114,6 +119,10 @@ relationships:
   target: celex:32006R1989
   label: null
   source: http://data.europa.eu/eli/reg/2006/1989/oj
+- type: transposes
+  target: celex:32003L0035
+  label: null
+  source: null
 article_structure:
   article_count: 14
   section_count: 1
@@ -123,34 +132,30 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:06:13Z'
+  checked_at: '2026-12-18T10:18:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 232/2007
 
-Decreto-Lei n.º 232/2007
-
-de 15 de Junho
-
 Está consagrada no ordenamento jurídico nacional a necessidade de submeter a realização de um conjunto de projectos a uma prévia avaliação do seu impacte ambiental, nos termos definidos no Decreto-Lei n.º 69/2000, de 3 de Maio, com a redacção que lhe foi dada pelo Decreto-Lei n.º 74/2001, de 26 de Fevereiro, pelo Decreto-Lei n.º 69/2003, de 10 de Abril, pela Lei n.º 12/2004, de 30 de Março, e pelo Decreto-Lei n.º 197/2005, de 8 de Novembro.
 
 Todavia, desde cedo a experiência nacional - bem como a resultante de outros ordenamentos jurídicos próximos do nosso, que dispõem de um instrumento análogo de avaliação de impactes ambientais de projectos - revelou que essa avaliação tem lugar num momento em que as possibilidades de tomar diferentes opções e de apostar em diferentes alternativas de desenvolvimento são muito restritas. De facto, não é raro verificar que a decisão acerca das características de um determinado projecto se encontra já previamente condicionada por planos ou programas nos quais o projecto se enquadra, esvaziando de utilidade e alcance a própria avaliação de impacte ambiental a realizar.
 
-Foi para fazer face a esta realidade que se celebrou o Protocolo de Kiev, relativo à avaliação ambiental estratégica num contexto transfronteiriço, o qual afirmou a sua importância na elaboração e aprovação de planos, programas e políticas como forma de reforçar a análise sistemática dos seus efeitos ambientais significativos. Entretanto, foi aprovada a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0042" title="Link para Directiva da Comunidade Europeia">2001/42/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Junho, que prevê a avaliação dos efeitos de determinados planos e programas no ambiente, a qual é transposta para a ordem jurídica interna por meio do presente decreto-lei. O propósito da referida directiva é o de assegurar que, através da adopção de um modelo procedimental e da participação do público e de entidades com responsabilidades em matérias ambientais, as consequências ambientais de um determinado plano ou programa produzido ou adoptado por uma entidade no uso de poderes públicos são previamente identificadas e avaliadas durante a fase da sua elaboração e antes da sua adopção.
+Foi para fazer face a esta realidade que se celebrou o Protocolo de Kiev, relativo à avaliação ambiental estratégica num contexto transfronteiriço, o qual afirmou a sua importância na elaboração e aprovação de planos, programas e políticas como forma de reforçar a análise sistemática dos seus efeitos ambientais significativos. Entretanto, foi aprovada a Directiva n.º 2001/42/CE, do Parlamento Europeu e do Conselho, de 27 de Junho, que prevê a avaliação dos efeitos de determinados planos e programas no ambiente, a qual é transposta para a ordem jurídica interna por meio do presente decreto-lei. O propósito da referida directiva é o de assegurar que, através da adopção de um modelo procedimental e da participação do público e de entidades com responsabilidades em matérias ambientais, as consequências ambientais de um determinado plano ou programa produzido ou adoptado por uma entidade no uso de poderes públicos são previamente identificadas e avaliadas durante a fase da sua elaboração e antes da sua adopção.
 
 Assim, a avaliação ambiental de planos e programas pode ser entendida como um processo integrado no procedimento de tomada de decisão, que se destina a incorporar uma série de valores ambientais nessa mesma decisão. Mais precisamente, a avaliação ambiental de planos e programas constitui um processo contínuo e sistemático, que tem lugar a partir de um momento inicial do processo decisório público, de avaliação da qualidade ambiental de visões alternativas e perspectivas de desenvolvimento incorporadas num planeamento ou numa programação que vão servir de enquadramento a futuros projectos, assegurando a integração global das considerações biofísicas, económicas, sociais e políticas relevantes que possam estar em causa. A realização de uma avaliação ambiental ao nível do planeamento e da programação garante que os efeitos ambientais são tomados em consideração durante a elaboração de um plano ou programa e antes da sua aprovação, contribuindo, assim, para a adopção de soluções inovadoras mais eficazes e sustentáveis e de medidas de controlo que evitem ou reduzam efeitos negativos significativos no ambiente decorrentes da execução do plano ou programa. Por outras palavras, os eventuais efeitos ambientais negativos de uma determinada opção de desenvolvimento passam a ser sopesados numa fase que precede a avaliação de impacte ambiental de projectos já em vigor no nosso ordenamento.
 
 Assume particular destaque, neste contexto, a elaboração de um relatório ambiental por parte da entidade responsável pela elaboração do plano ou programa, o qual não deve constituir uma descrição final da situação ambiental, mas sim uma análise inicial de base a todo esse procedimento de elaboração e cujo conteúdo deve ser tido em consideração na redacção da versão final desse plano ou programa.
 
-É ainda assegurada a aplicação da Convenção de Aahrus, de 25 de Junho de 1998, aprovada para ratificação pela Resolução da Assembleia da República n.º 11/2003, de 25 de Fevereiro, e ratificada pelo Decreto do Presidente da República n.º 9/2003, de 25 de Fevereiro, e transposta para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0035" title="Link para Directiva da Comunidade Europeia">2003/35/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Maio, que estabelece a participação do público na elaboração de certos planos e programas relativos ao ambiente. Para esse efeito, prevê-se a participação do público no procedimento de avaliação ambiental antes da decisão de aprovação dos planos e programas, tendo em vista a sensibilização do público para as questões ambientais no exercício do seu direito de cidadania, bem como a elaboração de uma declaração final, de conteúdo igualmente público, que relata o modo como as considerações finais foram espelhadas no plano ou programa objecto de aprovação.
+É ainda assegurada a aplicação da Convenção de Aahrus, de 25 de Junho de 1998, aprovada para ratificação pela Resolução da Assembleia da República n.º 11/2003, de 25 de Fevereiro, e ratificada pelo Decreto do Presidente da República n.º 9/2003, de 25 de Fevereiro, e transposta para a ordem jurídica interna a Directiva n.º 2003/35/CE, do Parlamento Europeu e do Conselho, de 26 de Maio, que estabelece a participação do público na elaboração de certos planos e programas relativos ao ambiente. Para esse efeito, prevê-se a participação do público no procedimento de avaliação ambiental antes da decisão de aprovação dos planos e programas, tendo em vista a sensibilização do público para as questões ambientais no exercício do seu direito de cidadania, bem como a elaboração de uma declaração final, de conteúdo igualmente público, que relata o modo como as considerações finais foram espelhadas no plano ou programa objecto de aprovação.
 
 Opta-se também por realizar a necessária articulação com o regime jurídico da avaliação de impacte ambiental (AIA) dos projectos públicos e privados susceptíveis de produzirem efeitos significativos no ambiente, articulação que visa conferir coerência e racionalidade ao sistema de avaliação da dimensão ambiental dos projectos, procurando evitar a desarmonia de avaliações.
 
 Sendo certo que a avaliação de planos e programas e a avaliação de impacte ambiental de projectos têm funções diferentes - a primeira uma função estratégica, de análise das grandes opções, a segunda uma função de avaliação do impacte dos projectos tal como são executados em concreto - pode acontecer que, no âmbito da avaliação de planos e programas, sejam produzidos elementos que possam ser aproveitados no âmbito da avaliação ambiental de projectos que se insiram nesses mesmos planos ou programas. Em face do exposto, consagra-se o dever de ponderar o resultado da avaliação ambiental de um plano ou programa na decisão final de um procedimento de AIA relativo a um projecto que concretize opções tomadas em sede do referido plano ou programa. Como se compreende, a avaliação ambiental dos planos e programas não pode ser vinculativa da ponderação a fazer em sede de AIA, mas a administração deve justificar uma eventual divergência entre essa avaliação ambiental e a decisão do procedimento de AIA.
 
-Resta assinalar que a regulamentação da avaliação ambiental dos instrumentos de gestão territorial, que igualmente recaem no âmbito de aplicação da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0042" title="Link para Directiva da Comunidade Europeia">2001/42/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Junho, deve ter lugar no âmbito do Decreto-Lei n.º 380/99, de 22 de Setembro, na redacção conferida pelo Decreto-Lei n.º 310/2003, de 10 de Dezembro, diploma que desenvolve as bases da política de ordenamento do território e de urbanismo previstas na Lei n.º 48/98, de 11 de Agosto, e define o regime de elaboração, aprovação, execução e avaliação dos instrumentos de gestão territorial. Desse modo melhor se logrará incorporar os procedimentos de avaliação ambiental nos procedimentos de elaboração, acompanhamento, participação e aprovação destes planos, prosseguindo, assim, objectivos de simplificação procedimental e de maior eficiência da acção administrativa.
+Resta assinalar que a regulamentação da avaliação ambiental dos instrumentos de gestão territorial, que igualmente recaem no âmbito de aplicação da Directiva n.º 2001/42/CE, do Parlamento Europeu e do Conselho, de 27 de Junho, deve ter lugar no âmbito do Decreto-Lei n.º 380/99, de 22 de Setembro, na redacção conferida pelo Decreto-Lei n.º 310/2003, de 10 de Dezembro, diploma que desenvolve as bases da política de ordenamento do território e de urbanismo previstas na Lei n.º 48/98, de 11 de Agosto, e define o regime de elaboração, aprovação, execução e avaliação dos instrumentos de gestão territorial. Desse modo melhor se logrará incorporar os procedimentos de avaliação ambiental nos procedimentos de elaboração, acompanhamento, participação e aprovação destes planos, prosseguindo, assim, objectivos de simplificação procedimental e de maior eficiência da acção administrativa.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.
 
@@ -160,7 +165,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece o regime a que fica sujeita a avaliação dos efeitos de determinados planos e programas no ambiente, transpondo para a ordem jurídica interna as Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0042" title="Link para Directiva da Comunidade Europeia">2001/42/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Junho, e <a href="eurlex.asp?ano=2003&id=303L0035" title="Link para Directiva da Comunidade Europeia">2003/35/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Maio.
+1 - O presente decreto-lei estabelece o regime a que fica sujeita a avaliação dos efeitos de determinados planos e programas no ambiente, transpondo para a ordem jurídica interna as Directivas n.os 2001/42/CE, do Parlamento Europeu e do Conselho, de 27 de Junho, e 2003/35/CE, do Parlamento Europeu e do Conselho, de 26 de Maio.
 
 2 - A realização da avaliação ambiental prevista no presente decreto-lei não prejudica a aplicação do regime de avaliação de impacte ambiental de projectos públicos e privados, nos termos do Decreto-Lei n.º 69/2000, de 3 de Maio, na redacção conferida pelo Decreto-Lei n.º 197/2005, de 8 de Novembro, sem prejuízo do disposto no artigo 13.º do presente decreto-lei.
 
@@ -174,7 +179,7 @@ b) «Planos e programas» os planos e programas, incluindo os co-financiados pel
 
 i) Cuja elaboração, alteração ou revisão por autoridades nacionais, regionais ou locais ou outras entidades que exerçam poderes públicos, ou aprovação em procedimento legislativo, resulte de exigência legal, regulamentar ou administrativa; e
 
-ii) Que não respeitem unicamente à defesa nacional ou à protecção civil, não revistam natureza financeira ou orçamental ou não sejam financiados ao abrigo dos períodos de programação abrangidos pelos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2006&id=306R1989" title="Link para Regulamento da Comunidade Europeia">1989/2006</a>, de 21 de Dezembro, e <a href="eurlex.asp?ano=1999&id=399R1257" title="Link para Regulamento da Comunidade Europeia">1257/99</a>, do Conselho.
+ii) Que não respeitem unicamente à defesa nacional ou à protecção civil, não revistam natureza financeira ou orçamental ou não sejam financiados ao abrigo dos períodos de programação abrangidos pelos Regulamentos (CE) n.os 1989/2006, de 21 de Dezembro, e 1257/99, do Conselho.
 
 ###### Artigo 3.º — Âmbito de aplicação
 
@@ -196,11 +201,13 @@ c) Os planos e programas que, não sendo abrangidos pelas alíneas anteriores, c
 
 6 - A qualificação de um plano ou programa como susceptível de ter efeitos significativos no ambiente, para os efeitos previstos na alínea c) do n.º 1, é realizada por despacho conjunto do membro do Governo responsável pela área do ambiente e do membro do Governo competente em razão da matéria, de acordo com os critérios constantes do anexo ao presente decreto-lei, do qual faz parte integrante, após consulta das entidades às quais, em virtude das suas responsabilidades ambientais específicas, possam interessar os efeitos ambientais resultantes da aplicação do plano ou programa.
 
-7 - A decisão de qualificação ou de não qualificação a que se refere o número anterior deve ser disponibilizada ao público pela entidade responsável pela elaboração do plano ou programa através da sua colocação na respectiva página da Internet.
+7 - A decisão de qualificação ou de não qualificação a que se refere o número anterior, incluindo a respectiva fundamentação, deve ser disponibilizada ao público pela entidade responsável pela elaboração do plano ou programa através da sua colocação na respectiva página da Internet.
 
 8 - Sempre que a um dos planos ou programas referidos no n.º 1 do presente artigo seja simultaneamente exigida a realização de um procedimento de avaliação ambiental nos termos de legislação específica, realiza-se unicamente o procedimento previsto no presente decreto-lei, sendo nele incorporadas as obrigações decorrentes dessa legislação.
 
 9 - A avaliação ambiental de planos relativamente aos quais seja exigível a avaliação de incidências ambientais nos termos do artigo 10.º do Decreto-Lei n.º 140/99, de 24 de Abril, na redacção conferida pelo Decreto-Lei n.º 49/2005, de 24 de Fevereiro, compreende as informações necessárias à verificação dos seus efeitos nos objectivos de conservação de um sítio da lista nacional de sítios, de um sítio de interesse comunitário, de uma zona especial de conservação ou de uma zona de protecção especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 58/2011 - Diário da República n.º 86/2011, Série I de 2011-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2011-287088)
 
 ###### Artigo 4.º — Isenções
 
@@ -302,6 +309,16 @@ v) As medidas de controlo previstas em conformidade com o disposto no artigo 11.
 
 2 - A informação referida no número anterior é disponibilizada ao público pela entidade responsável pela elaboração do plano ou programa, através da respectiva página da Internet, podendo ser igualmente disponibilizada na página da Internet da Agência Portuguesa do Ambiente.
 
+3 - A informação referida no n.º 1 é, ainda, disponibilizada às entidades referidas no n.º 1 do artigo 7.º e aos Estados membros consultados nos termos do artigo 8.º
+
+4 - Para efeitos do disposto no número anterior, a informação é enviada:
+
+a) Pela entidade responsável pela elaboração do plano ou programa às entidades referidas no n.º 1 do artigo 7.º;
+
+b) Pelos serviços competentes do Ministério dos Negócios Estrangeiros às autoridades do Estado membro em causa
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 58/2011 - Diário da República n.º 86/2011, Série I de 2011-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2011-287088)
+
 ###### Artigo 11.º — Avaliação e controlo
 
 1 - As entidades responsáveis pela elaboração dos planos e programas avaliam e controlam os efeitos significativos no ambiente decorrentes da respectiva aplicação e execução, verificando a adopção das medidas previstas na declaração ambiental, a fim de identificar atempadamente e corrigir os efeitos negativos imprevistos.
@@ -329,6 +346,18 @@ v) As medidas de controlo previstas em conformidade com o disposto no artigo 11.
 ###### Artigo 14.º — Regiões Autónomas
 
 O presente decreto-lei aplica-se às Regiões Autónomas dos Açores e da Madeira, sem prejuízo das adaptações decorrentes da estrutura da administração regional autónoma.
+
+Visto e aprovado em Conselho de Ministros de 8 de Março de 2007. - José Sócrates Carvalho Pinto de Sousa - Eduardo Arménio do Nascimento Cabrita - Luís Filipe Marques Amado - Fernando Teixeira dos Santos - Humberto Delgado Ubach Chaves Rosa.
+
+Promulgado em 30 de Maio de 2007.
+
+Publique-se.
+
+O Presidente da República, ANÍBAL CAVACO SILVA.
+
+Referendado em 1 de Junho de 2007.
+
+O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
 ## Anexo — (a que se refere o n.º 6 do artigo 3.º)
 

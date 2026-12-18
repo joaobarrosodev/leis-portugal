@@ -147,18 +147,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/6/2009/p/cons/20171211/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-70095759
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-70095759
-  retrieved_at: '2026-10-22T13:30:46Z'
+  retrieved_at: '2026-12-18T10:20:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-25T00:00:00Z'
 integrity:
-  source_sha256: 696fd04c0edf569586832c44a5d56ff1d99f0bb1b80da5a55bcd5193ca65a9df
+  source_sha256: fc9322890e10ae5310fdb235f33a7d8cac3f820ba5ea2477fbf726c842f580fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:30:46Z'
+  generated_at: '2026-12-18T10:20:51Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-6-2009.versoes.json.
 reuse:
   status: permitted
@@ -247,6 +247,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31998L0101
+  label: null
+  source: null
+- type: transposes
   target: celex:32006L0066
   label: null
   source: null
@@ -259,22 +263,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:30:46Z'
+  checked_at: '2026-12-18T10:20:51Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 6/2009
 
-Decreto-Lei n.º 6/2009
-
 de 6 de Janeiro
 
-O Decreto-Lei n.º 62/2001, de 19 de Fevereiro, transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0101" title="Link para Directiva da Comunidade Europeia">98/101/CE</a>, da Comissão, de 22 de Dezembro, que adaptou ao progresso técnico a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0157" title="Link para Directiva da Comunidade Europeia">91/157/CEE</a>, do Conselho, de 18 de Março, relativa a pilhas e acumuladores contendo determinadas substâncias perigosas. Neste enquadramento, o referido decreto-lei remeteu a gestão deste fluxo de resíduos para dois programas de acção relativos a acumuladores de veículos industriais e similares e a pilhas e outros acumuladores, consubstanciados na Portaria n.º 572/2001, de 6 de Junho. Remeteu ainda a definição das regras relativas ao sistema integrado de pilhas e outros acumuladores para a Portaria n.º 571/2001, de 6 de Junho.
+O Decreto-Lei n.º 62/2001, de 19 de Fevereiro, transpôs para a ordem jurídica interna a Directiva n.º 98/101/CE, da Comissão, de 22 de Dezembro, que adaptou ao progresso técnico a Directiva n.º 91/157/CEE, do Conselho, de 18 de Março, relativa a pilhas e acumuladores contendo determinadas substâncias perigosas. Neste enquadramento, o referido decreto-lei remeteu a gestão deste fluxo de resíduos para dois programas de acção relativos a acumuladores de veículos industriais e similares e a pilhas e outros acumuladores, consubstanciados na Portaria n.º 572/2001, de 6 de Junho. Remeteu ainda a definição das regras relativas ao sistema integrado de pilhas e outros acumuladores para a Portaria n.º 571/2001, de 6 de Junho.
 
-A Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0066" title="Link para Directiva da Comunidade Europeia">2006/66/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Setembro, relativa a pilhas e acumuladores e respectivos resíduos, alterada pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0012" title="Link para Directiva da Comunidade Europeia">2008/12/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Março, veio entretanto revogar a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0157" title="Link para Directiva da Comunidade Europeia">91/157/CEE</a>, do Conselho, de 18 de Março.
+A Directiva n.º 2006/66/CE, do Parlamento Europeu e do Conselho, de 6 de Setembro, relativa a pilhas e acumuladores e respectivos resíduos, alterada pela Directiva n.º 2008/12/CE, do Parlamento Europeu e do Conselho, de 11 de Março, veio entretanto revogar a Directiva n.º 91/157/CEE, do Conselho, de 18 de Março.
 
-Em consonância com a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0066" title="Link para Directiva da Comunidade Europeia">2006/66/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Setembro, o presente decreto-lei dá particular enfoque à necessidade de redução da quantidade de substâncias perigosas incorporadas nas pilhas e acumuladores, em especial o mercúrio, o cádmio e o chumbo. Neste contexto, preconiza um desempenho ambiental tendencialmente mais elevado por parte dos agentes económicos que intervêm no ciclo de vida das pilhas e acumuladores, desde os fabricantes destes produtos aos operadores de gestão dos resíduos resultantes e proíbe a comercialização de pilhas e acumuladores contendo mercúrio ou cádmio acima de determinados valores de concentração.
+Em consonância com a Directiva n.º 2006/66/CE, do Parlamento Europeu e do Conselho, de 6 de Setembro, o presente decreto-lei dá particular enfoque à necessidade de redução da quantidade de substâncias perigosas incorporadas nas pilhas e acumuladores, em especial o mercúrio, o cádmio e o chumbo. Neste contexto, preconiza um desempenho ambiental tendencialmente mais elevado por parte dos agentes económicos que intervêm no ciclo de vida das pilhas e acumuladores, desde os fabricantes destes produtos aos operadores de gestão dos resíduos resultantes e proíbe a comercialização de pilhas e acumuladores contendo mercúrio ou cádmio acima de determinados valores de concentração.
 
 O presente decreto-lei prevê, ainda, o reforço da recolha selectiva através da fixação de taxas mínimas de recolha de resíduos de pilhas e acumuladores portáteis, bem como o aumento da reciclagem, estabelecendo rendimentos mínimos para esta operação de gestão.
 
@@ -282,7 +284,7 @@ Preconiza também a adopção dos princípios da auto-suficiência, da prevenç�
 
 O presente decreto-lei não deixou de ter em consideração outros regimes de gestão de fluxos específicos em vigor, designadamente os consagrados no Decreto-Lei n.º 196/2003, de 23 de Agosto, com a redacção que lhe foi dada pelos Decretos-Leis n.os 178/2006, de 5 de Setembro, e 64/2008, de 8 de Abril, sobre veículos em fim de vida, e no Decreto-Lei n.º 230/2004, de 10 de Dezembro, com a redacção que lhe foi dada pelos Decretos-Leis n.os 174/2005, de 25 de Outubro, e 178/2006, de 5 de Setembro, sobre resíduos de equipamentos eléctricos e electrónicos. Procurou-se, neste contexto, uma abordagem comum, baseada na aplicação de princípios de gestão idênticos, permitindo uma boa articulação entre as entidades gestoras daqueles fluxos, obviando duplas tributações e optimizando sinergias.
 
-Nestes termos, o presente decreto-lei procede à transposição para direito interno da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0066" title="Link para Directiva da Comunidade Europeia">2006/66/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Setembro, relativa a pilhas e acumuladores e respectivos resíduos, revogando o Decreto-Lei n.º 62/2001, de 19 de Fevereiro, e as Portarias n.os 571/2001 e 572/2001, de 6 de Junho.
+Nestes termos, o presente decreto-lei procede à transposição para direito interno da Directiva n.º 2006/66/CE, do Parlamento Europeu e do Conselho, de 6 de Setembro, relativa a pilhas e acumuladores e respectivos resíduos, revogando o Decreto-Lei n.º 62/2001, de 19 de Fevereiro, e as Portarias n.os 571/2001 e 572/2001, de 6 de Junho.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -430,7 +432,7 @@ a) Ter por referência o ano civil completo de 2011;
 
 b) Obedecer ao sistema de controlo do cumprimento das metas previsto no anexo i ao presente decreto-lei, do qual faz parte integrante;
 
-c) Adoptar a metodologia comum prevista na Decisão da Comissão Europeia n.º <a href="eurlex.asp?ano=2008&id=308D0763" title="Link para Decisão da Comunidade Europeia">2008/763/CE</a>, de 29 de Setembro, para o cálculo das vendas anuais de pilhas e acumuladores portáteis aos utilizadores finais.
+c) Adoptar a metodologia comum prevista na Decisão da Comissão Europeia n.º 2008/763/CE, de 29 de Setembro, para o cálculo das vendas anuais de pilhas e acumuladores portáteis aos utilizadores finais.
 
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 

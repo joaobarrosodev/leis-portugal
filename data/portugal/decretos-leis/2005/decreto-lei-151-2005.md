@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/151/2005/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34453475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34453475
-  retrieved_at: '2026-10-22T11:42:49Z'
+  retrieved_at: '2026-12-18T10:13:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 219bc814ffe752d95ac0f7aa3eef8281adbf10d80b8a9be7504df7c46f57ddd2
+  source_sha256: 502b6980871a6db6344cc92fddee3d6db9681a9580aef99876c3a35c7b91526a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:49Z'
+  generated_at: '2026-12-18T10:13:34Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-151-2005.versoes.json.
 reuse:
   status: permitted
@@ -154,16 +154,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:49Z'
+  checked_at: '2026-12-18T10:13:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 151/2005
-
-Decreto-Lei n.º 151/2005
-
-de 30 de Agosto
 
 A produção animal constitui parte importante da economia agrícola, tendo os alimentos medicamentosos um considerável relevo no seu desenvolvimento.
 
@@ -179,13 +175,15 @@ A fim de assegurar quer a protecção da saúde pública contra os perigos event
 
 A cedência, a qualquer título, de alimentos medicamentosos ao detentor de animais só pode ocorrer mediante receita de alimento medicamentoso para animais, que, por seu lado, deve obedecer às disposições previstas no presente diploma.
 
-A revogação da Portaria n.º 327/90, de 28 de Abril, não só é necessária por forma a adaptar cabalmente as normas constantes da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0167" title="Link para Directiva da Comunidade Europeia">90/167/CEE</a>, do Conselho, de 26 de Março, que estabelece as condições de preparação, colocação no mercado e utilização dos alimentos medicamentosos para animais na Comunidade, como também pela necessidade de consagrar plenamente na legislação nacional os princípios técnico-científicos actuais respeitantes àqueles alimentos.
+A revogação da Portaria n.º 327/90, de 28 de Abril, não só é necessária por forma a adaptar cabalmente as normas constantes da Directiva n.º 90/167/CEE, do Conselho, de 26 de Março, que estabelece as condições de preparação, colocação no mercado e utilização dos alimentos medicamentosos para animais na Comunidade, como também pela necessidade de consagrar plenamente na legislação nacional os princípios técnico-científicos actuais respeitantes àqueles alimentos.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 132.º do/a [Decreto-Lei n.º 148/2008 - Diário da República n.º 145/2008, Série I de 2008-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810), em vigor a partir de 2008-09-27
 
 ### Capítulo I — Disposições gerais
 
@@ -219,7 +217,7 @@ i) «Colocação no mercado» a detenção com vista à venda ou outras formas d
 
 j) «Distribuidor» o agente económico cuja actividade comercial, a título principal ou acessório, consiste no abastecimento, detenção ou fornecimento de alimentos medicamentosos directamente ao detentor dos animais;
 
-l) «Intervalo de segurança» o período de tempo entre a última administração de um alimento medicamentoso a um animal, nas condições normais de utilização, e a obtenção de géneros alimentícios provenientes desse animal, para garantir que os mesmos não contêm resíduos em teor superior aos limites máximos de resíduos estabelecidos em conformidade com o Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, e posteriores alterações;
+l) «Intervalo de segurança» o período de tempo entre a última administração de um alimento medicamentoso a um animal, nas condições normais de utilização, e a obtenção de géneros alimentícios provenientes desse animal, para garantir que os mesmos não contêm resíduos em teor superior aos limites máximos de resíduos estabelecidos em conformidade com o Regulamento (CEE) n.º 2377/90, do Conselho, de 26 de Junho, e posteriores alterações;
 
 m) «Laboratório autorizado» um laboratório credenciado pela autoridade competente, após parecer do laboratório de referência, para proceder à análise de uma amostra oficial;
 

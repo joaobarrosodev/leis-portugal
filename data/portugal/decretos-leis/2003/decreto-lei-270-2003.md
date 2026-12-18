@@ -266,7 +266,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/270/2003/p/cons/20201013/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-58605750
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-58605750
-  retrieved_at: '2026-10-22T11:56:00Z'
+  retrieved_at: '2026-12-18T10:12:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -277,7 +277,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:00Z'
+  generated_at: '2026-12-18T10:12:20Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-270-2003.versoes.json.
 reuse:
   status: permitted
@@ -410,18 +410,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:00Z'
+  checked_at: '2026-12-18T10:12:20Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 270/2003
 
-Decreto-Lei n.º 270/2003
-
-de 28 de Outubro
-
-1 - As Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>, <a href="eurlex.asp?ano=2001&id=301L0013" title="Link para Directiva da Comunidade Europeia">2001/13/CE</a> e <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a>, todas do Parlamento Europeu e do Conselho, de 26 de Fevereiro, conjunto a que é comum atribuir a designação «pacote ferroviário I», cuja aprovação representou um marco no desenvolvimento da política comunitária para o sector ferroviário e a que o presente decreto-lei vem dar transposição, orientam-se no sentido de introduzir mecanismos de mercado no tradicionalmente fechado sector do transporte ferroviário.
+1 - As Directivas n.os 2001/12/CE, 2001/13/CE e 2001/14/CE, todas do Parlamento Europeu e do Conselho, de 26 de Fevereiro, conjunto a que é comum atribuir a designação «pacote ferroviário I», cuja aprovação representou um marco no desenvolvimento da política comunitária para o sector ferroviário e a que o presente decreto-lei vem dar transposição, orientam-se no sentido de introduzir mecanismos de mercado no tradicionalmente fechado sector do transporte ferroviário.
 
 As soluções que aquelas directivas prevêem consagram a separação vertical entre as actividades de gestão da infra-estrutura ferroviária e de operação de transporte ferroviário, com ênfase para a necessidade de assegurar o equilíbrio financeiro do gestor da infra-estrutura; a concessão às empresas de transporte ferroviário europeias de direitos de acesso às redes dos vários Estados membros em casos específicos; a adopção de critérios gerais comuns no licenciamento do acesso à actividade de transporte ferroviário, acompanhada da criação de um modelo uniforme de licença europeia, com vista ao mútuo reconhecimento das empresas de transporte ferroviário, e a publicitação junto dos operadores, pelos gestores da infra-estrutura, das características da mesma, nomeadamente da capacidade oferecida, bem como das condições da mesma e do seu preço.
 
@@ -451,9 +447,9 @@ No caso presente, todos os pontos tratados cumprem um mesmo objectivo sectorial 
 
 Para além disso, a condensação num diploma único facilita muito a cognoscibilidade, da parte dos operadores do sector (em sentido lato), do conjunto das obrigações a que estão sujeitos e dos direitos que lhes são atribuídos, além de lhes possibilitar uma visão daquela articulação de todo o complexo normativo.
 
-Isto justificou a opção. Todos os pontos que, sendo directamente transposição das obrigações que as Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>, <a href="eurlex.asp?ano=2001&id=301L0013" title="Link para Directiva da Comunidade Europeia">2001/13/CE</a> e <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a> ou que, aproveitando o ensejo e a filosofia, reclamariam que a intervenção normativa se desse com força de lei constam do presente decreto-lei, por isso, para lá desse texto, caberá apenas a produção regulamentar da entidade reguladora do sector ferroviário nacional, que vai especificamente prevista e se destina à concretização de certos pontos para os quais se julgou adequada essa forma de produção de normas.
+Isto justificou a opção. Todos os pontos que, sendo directamente transposição das obrigações que as Directivas n.os 2001/12/CE, 2001/13/CE e 2001/14/CE ou que, aproveitando o ensejo e a filosofia, reclamariam que a intervenção normativa se desse com força de lei constam do presente decreto-lei, por isso, para lá desse texto, caberá apenas a produção regulamentar da entidade reguladora do sector ferroviário nacional, que vai especificamente prevista e se destina à concretização de certos pontos para os quais se julgou adequada essa forma de produção de normas.
 
-Face, aliás, às matérias agora integradas no presente decreto-lei, impôs-se a revogação do Decreto-Lei n.º 60/2000, de 19 de Abril, e do Regulamento n.º 19/2000, do INTF, uma vez que haveria com esses diplomas uma total sobreposição de âmbito de disciplina normativa, perdendo os mesmos acuidade autónoma, assim como se afiguram desajustados às novas soluções introduzidas pelas Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>, <a href="eurlex.asp?ano=2001&id=301L0013" title="Link para Directiva da Comunidade Europeia">2001/13/CE</a> e <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a>, a que agora se dá transposição.
+Face, aliás, às matérias agora integradas no presente decreto-lei, impôs-se a revogação do Decreto-Lei n.º 60/2000, de 19 de Abril, e do Regulamento n.º 19/2000, do INTF, uma vez que haveria com esses diplomas uma total sobreposição de âmbito de disciplina normativa, perdendo os mesmos acuidade autónoma, assim como se afiguram desajustados às novas soluções introduzidas pelas Directivas n.os 2001/12/CE, 2001/13/CE e 2001/14/CE, a que agora se dá transposição.
 
 Foi realizada consulta pública nos termos do Decreto-Lei n.º 185/94, de 5 de Julho.
 
@@ -969,7 +965,7 @@ b) Quando ocorra alteração relevante da situação jurídica de uma empresa ti
 
 1 - O gestor da infra-estrutura deve cooperar com outros gestores de infra-estrutura envolvidos no sentido de viabilizar o funcionamento eficiente dos serviços ferroviários que utilizem mais de uma rede de infra-estrutura.
 
-2 - O gestor da infra-estrutura deve, em especial, procurar garantir a maior competitividade possível do transporte ferroviário internacional de mercadorias e assegurar uma utilização eficaz da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0440" title="Link para Directiva da Comunidade Europeia">91/440/CE</a>, com a redacção da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>.
+2 - O gestor da infra-estrutura deve, em especial, procurar garantir a maior competitividade possível do transporte ferroviário internacional de mercadorias e assegurar uma utilização eficaz da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º 91/440/CE, com a redacção da Directiva n.º 2001/12/CE.
 
 3 - Para esse efeito, o gestor da infra-estrutura pode participar em organizações conjuntas com outros gestores de infra-estruturas ferroviárias ou estabelecer outros meios adequados de cooperação e coordenação.
 
@@ -1221,7 +1217,7 @@ b) «Canal horário» a capacidade da infra-estrutura necessária para a circula
 
 c) «Canais horários incompatíveis» a situação verificada quando a circulação simultânea de dois comboios se torne impossível, segundo o sistema de comando e controlo da circulação existente, podendo a incompatibilidade dever-se ao espaçamento insuficiente entre comboios no mesmo sentido, a comboios que circulem em sentidos opostos ou à necessidade de atravessamentos de vias que estejam sendo utilizadas por outras circulações;
 
-d) «Candidato» uma empresa de transporte ferroviário detentora de licença ou um agrupamento internacional de empresas de transporte ferroviário e outras pessoas singulares ou colectivas com um interesse de serviço público ou comercial na aquisição de capacidade de infra-estrutura, tais como autoridades públicas ao abrigo do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1969&id=369R1191" title="Link para Regulamento da Comunidade Europeia">1191/69</a>, do Conselho, bem como carregadores marítimos, transitários e operadores de transportes combinados, para exploração de um serviço ferroviário nos respectivos territórios;
+d) «Candidato» uma empresa de transporte ferroviário detentora de licença ou um agrupamento internacional de empresas de transporte ferroviário e outras pessoas singulares ou colectivas com um interesse de serviço público ou comercial na aquisição de capacidade de infra-estrutura, tais como autoridades públicas ao abrigo do Regulamento (CEE) n.º 1191/69, do Conselho, bem como carregadores marítimos, transitários e operadores de transportes combinados, para exploração de um serviço ferroviário nos respectivos territórios;
 
 e) «Capacidade da infra-estrutura» a possibilidade de programação de canais horários num determinado elemento da infra-estrutura, por unidade de tempo;
 
@@ -1323,7 +1319,7 @@ c) As margens.
 
 ###### Artigo 39.º — Canais horários internacionais
 
-1 - Antes de iniciar o processo de audição sobre o projecto de horário de serviço, previsto no artigo 42.º, e o mais tardar 11 meses antes da entrada em vigor do horário técnico, o gestor da infra-estrutura assegurará o estabelecimento de canais horários internacionais a incluir no horário técnico, em cooperação com outros organismos de repartição competentes, nomeadamente no quadro da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0440" title="Link para Directiva da Comunidade Europeia">91/440/CE</a>, com a redacção da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0012" title="Link para Directiva da Comunidade Europeia">2001/12/CE</a>.
+1 - Antes de iniciar o processo de audição sobre o projecto de horário de serviço, previsto no artigo 42.º, e o mais tardar 11 meses antes da entrada em vigor do horário técnico, o gestor da infra-estrutura assegurará o estabelecimento de canais horários internacionais a incluir no horário técnico, em cooperação com outros organismos de repartição competentes, nomeadamente no quadro da rede transeuropeia de transporte ferroviário de mercadorias, definida no artigo 10.º-A da Directiva n.º 91/440/CE, com a redacção da Directiva n.º 2001/12/CE.
 
 2 - O gestor da infra-estrutura criará, em colaboração com outros organismos de repartição competentes, os mecanismos necessários para efeitos do previsto no número anterior.
 
@@ -1639,7 +1635,7 @@ c) Serão calculadas por forma a não absorverem os aumentos de produtividade da
 
 ###### Artigo 58.º — Tarifa para recuperação de investimento
 
-1 - Nos casos em que o gestor da infra-estrutura venha a suportar os custos a longo prazo decorrentes de projectos específicos de investimento por si decididos ou suportados, executados até 15 anos antes da data de entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0014" title="Link para Directiva da Comunidade Europeia">2001/14/CE</a>, ou que venham a ser objecto de planos de investimento específico, as tarifas aplicáveis a esses troços podem reflectir os custos dos investimentos, não se considerando como tal os custos financeiros, desde que se verifique, cumulativamente:
+1 - Nos casos em que o gestor da infra-estrutura venha a suportar os custos a longo prazo decorrentes de projectos específicos de investimento por si decididos ou suportados, executados até 15 anos antes da data de entrada em vigor da Directiva n.º 2001/14/CE, ou que venham a ser objecto de planos de investimento específico, as tarifas aplicáveis a esses troços podem reflectir os custos dos investimentos, não se considerando como tal os custos financeiros, desde que se verifique, cumulativamente:
 
 a) Que os referidos projectos aumentam a eficácia ou a relação custo-eficácia da exploração ferroviária;
 

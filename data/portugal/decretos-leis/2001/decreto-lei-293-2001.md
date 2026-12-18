@@ -115,18 +115,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/293/2001/p/cons/20201103/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-108323928
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-108323928
-  retrieved_at: '2026-10-22T12:15:15Z'
+  retrieved_at: '2026-12-18T10:09:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: fd7447b1580a16476e2a860b6d07008724979c03dab9f057c01c4f545943678a
+  source_sha256: 04d506802aee6323e42bf2e78f270edf96b2a3acc9f74889364a2716421f140f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:15Z'
+  generated_at: '2026-12-18T10:09:44Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-293-2001.versoes.json.
 reuse:
   status: permitted
@@ -203,6 +203,10 @@ relationships:
   target: celex:32009L0015
   label: null
   source: null
+- type: transposes
+  target: celex:31998L0018
+  label: null
+  source: null
 article_structure:
   article_count: 24
   section_count: 1
@@ -212,22 +216,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:15Z'
+  checked_at: '2026-12-18T10:09:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 293/2001
 
-Decreto-Lei n.º 293/2001
-
-de 20 de Novembro
-
 Os acidentes marítimos que têm envolvido navios de passageiros e causado enormes perdas de vidas humanas levaram a Comunidade Europeia a adoptar, no quadro da política comum dos transportes, novas medidas visando reforçar a segurança neste sector.
 
 Para isso, a Comunidade Europeia tem orientado a sua actuação no sentido de harmonizar as regras aplicáveis à segurança da navegação e à prevenção da poluição do meio marinho, dos Estados-Membros, alinhando-as com as da comunidade internacional, fazendo aplicar, sobretudo através de directivas, com as necessárias adaptações, as regras das convenções internacionais elaboradas no seio da Organização Marítima Internacional (OMI) a um universo mais vasto de embarcações.
 
-A Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0018" title="Link para Directiva da Comunidade Europeia">98/18/CE</a>, do Conselho, de 17 de Março de 1998, relativa às regras e normas de segurança para os navios de passageiros, que por este diploma se transpõe para a ordem jurídica nacional, indo ao encontro das regras constantes na Convenção para a Salvaguarda da Vida Humana no Mar SOLAS 74, sobre a construção e os equipamentos dos navios de passageiros que efectuam viagens internacionais, visa assegurar que os navios de passageiros, que operam nas águas dos Estados-Membros, apresentem um nível de segurança que, embora adequado às viagens domésticas que efectuam, garanta aos passageiros o cumprimento de padrões similares aos praticados internacionalmente.
+A Directiva n.º 98/18/CE, do Conselho, de 17 de Março de 1998, relativa às regras e normas de segurança para os navios de passageiros, que por este diploma se transpõe para a ordem jurídica nacional, indo ao encontro das regras constantes na Convenção para a Salvaguarda da Vida Humana no Mar SOLAS 74, sobre a construção e os equipamentos dos navios de passageiros que efectuam viagens internacionais, visa assegurar que os navios de passageiros, que operam nas águas dos Estados-Membros, apresentem um nível de segurança que, embora adequado às viagens domésticas que efectuam, garanta aos passageiros o cumprimento de padrões similares aos praticados internacionalmente.
 
 Por outro lado, a entrada no mercado de novos tipos de navios mais velozes e tecnicamente mais avançados leva a que se criem regras claras e actualizadas visando acautelar a segurança do transporte e ainda contribuir para a transparência do mercado de construção e exploração de novos navios que pretendam operar nos Estados da Comunidade Europeia.
 
@@ -241,9 +241,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 ###### Artigo 1.º — Objecto
 
-O presente diploma visa transpor para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0018" title="Link para Directiva da Comunidade Europeia">98/18/CE</a>, do Conselho, de 17 de Março de 1998, estabelecendo um conjunto de regras sobre a construção e os equipamentos dos navios de passageiros e das embarcações de passageiros de alta velocidade.
+O presente diploma visa transpor para o ordenamento jurídico interno a Directiva n.º 98/18/CE, do Conselho, de 17 de Março de 1998, estabelecendo um conjunto de regras sobre a construção e os equipamentos dos navios de passageiros e das embarcações de passageiros de alta velocidade.
 
 > Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
 

@@ -110,18 +110,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/88/2006/p/cons/20220531/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-65824902
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-65824902
-  retrieved_at: '2026-10-22T11:57:17Z'
+  retrieved_at: '2026-12-18T10:15:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d5592f98bb38c08fc1571f433551008c2e21629950c8d714a26541a12b994010
+  source_sha256: 84bcc96634f3c515277d9a23476860bad03af4c4954bf1849e7558f76025d474
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:17Z'
+  generated_at: '2026-12-18T10:15:49Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-88-2006.versoes.json.
 reuse:
   status: permitted
@@ -164,16 +164,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:17Z'
+  checked_at: '2026-12-18T10:15:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 88/2006
-
-Decreto-Lei n.º 88/2006
-
-de 23 de Maio
 
 O Programa do Governo elegeu como um dos seus objectivos fundamentais o de fomentar a competitividade do País com coesão social, o que exige a qualificação do capital humano, uma vez que este é, de facto, o factor determinante do progresso, sobretudo no quadro das sociedades da informação e do conhecimento ao longo da vida.
 
@@ -193,7 +189,7 @@ Aliam-se, assim, as componentes de formação e de aprendizagem - nas áreas té
 
 A concretização destas medidas passa pela promoção de parcerias quer entre estabelecimentos de ensino e de formação, designadamente entre escolas secundárias, profissionais, centros de formação profissional, escolas tecnológicas e instituições do ensino superior, quer com a envolvente empresarial e os operadores no mercado de trabalho, visando direccionar a aprendizagem para uma efectiva inserção profissional e assegurar também o reconhecimento dessas aprendizagens para efeitos de prosseguimento de estudos no ensino superior.
 
-Os cursos de especialização tecnológica são cursos pós-secundários não superiores que visam a aquisição do nível 4 de formação profissional, tal como definido pela Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, do Conselho, de 16 de Julho, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985.
+Os cursos de especialização tecnológica são cursos pós-secundários não superiores que visam a aquisição do nível 4 de formação profissional, tal como definido pela Decisão n.º 85/368/CEE, do Conselho, de 16 de Julho, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985.
 
 O nível 4 de formação profissional obtém-se através da conjugação de uma formação secundária, geral ou profissional, com uma formação técnica pós-secundária e caracteriza-se por:
 
@@ -263,7 +259,7 @@ d) «Horas de contacto» o tempo em horas utilizado em sessões de ensino de nat
 
 e) «Instituição de formação» a entidade autorizada, nos termos do presente diploma, a ministrar cursos de especialização tecnológica;
 
-f) «Níveis de qualificação profissional» os níveis de formação a que se refere o anexo à Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985;
+f) «Níveis de qualificação profissional» os níveis de formação a que se refere o anexo à Decisão n.º 85/368/CEE, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985;
 
 g) «Unidade de formação» a unidade de ensino, do plano de formação de um curso de especialização tecnológica, com objectivos próprios e que é objecto de avaliação traduzida numa classificação final.
 
@@ -919,7 +915,7 @@ Diploma de especialização tecnológica
 
 A criação do curso foi objecto do despacho n.º ... (ver nota j), de ... (ver nota l).
 
-O diploma certifica qualificação profissional do nível 4 da tabela de níveis de formação aprovada pela Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985.
+O diploma certifica qualificação profissional do nível 4 da tabela de níveis de formação aprovada pela Decisão n.º 85/368/CEE, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985.
 
 Em ... (ver nota m).
 
@@ -963,7 +959,7 @@ Diploma de especialização tecnológica
 
 A criação do curso de especialização tecnológica correspondente foi objecto do despacho n.º ... (ver nota j), de ... (ver nota l).
 
-O diploma certifica qualificação profissional do nível 4 da tabela de níveis de formação aprovada pela Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985.
+O diploma certifica qualificação profissional do nível 4 da tabela de níveis de formação aprovada pela Decisão n.º 85/368/CEE, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985.
 
 Em ... (ver nota m).
 

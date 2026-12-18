@@ -128,7 +128,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/140/2006/p/cons/20200828/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529675
-  retrieved_at: '2026-10-22T11:49:47Z'
+  retrieved_at: '2026-12-18T10:14:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -139,7 +139,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:47Z'
+  generated_at: '2026-12-18T10:14:57Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-140-2006.versoes.json.
 reuse:
   status: permitted
@@ -237,6 +237,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32004L0067
+  label: null
+  source: null
+- type: transposes
   target: celex:32006L0123
   label: null
   source: null
@@ -253,14 +257,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:47Z'
+  checked_at: '2026-12-18T10:14:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 140/2006
 
-Na sequência da Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, que aprovou a estratégia nacional para a energia, o Decreto-Lei n.º 30/2006, de 15 de Fevereiro, veio estabelecer as bases gerais da organização e funcionamento do Sistema Nacional de Gás Natural (SNGN) em Portugal, bem como as bases gerais aplicáveis ao exercício das actividades de recepção, armazenamento e regaseificação de gás natural liquefeito (GNL), de armazenamento subterrâneo, transporte, distribuição e comercialização de gás natural, incluindo a comercialização de último recurso, e à organização dos mercados de gás natural, transpondo, assim, para a ordem jurídica nacional os princípios da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho.
+Na sequência da Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, que aprovou a estratégia nacional para a energia, o Decreto-Lei n.º 30/2006, de 15 de Fevereiro, veio estabelecer as bases gerais da organização e funcionamento do Sistema Nacional de Gás Natural (SNGN) em Portugal, bem como as bases gerais aplicáveis ao exercício das actividades de recepção, armazenamento e regaseificação de gás natural liquefeito (GNL), de armazenamento subterrâneo, transporte, distribuição e comercialização de gás natural, incluindo a comercialização de último recurso, e à organização dos mercados de gás natural, transpondo, assim, para a ordem jurídica nacional os princípios da Directiva n.º 2003/55/CE, do Parlamento Europeu e do Conselho, de 26 de Junho.
 
 De acordo com o Decreto-Lei n.º 30/2006, de 15 de Fevereiro, compete ao Governo promover a legislação complementar relativa ao exercício das actividades abrangidas pelo referido decreto-lei, nomeadamente os regimes jurídicos das actividades nele previstas, incluindo as respectivas bases de concessão e procedimentos para atribuição das concessões e licenças. Compete, igualmente, ao Governo garantir a segurança do abastecimento do SNGN.
 
@@ -268,7 +272,7 @@ Deste modo, são estabelecidos no presente decreto-lei os regimes jurídicos apl
 
 Pela importância que assumem no SNGN, este decreto-lei estabelece as regras relativas à segurança do abastecimento e sua monitorização, bem como à constituição e manutenção de reservas de segurança de gás natural.
 
-Nas matérias que constituem o seu objecto, o presente decreto-lei completa a transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, iniciada com o Decreto-Lei n.º 30/2006, de 15 de Fevereiro, e procede ainda à transposição da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0067" title="Link para Directiva da Comunidade Europeia">2004/67/CE</a>, do Conselho, de 26 de Abril.
+Nas matérias que constituem o seu objecto, o presente decreto-lei completa a transposição da Directiva n.º 2003/55/CE, do Parlamento Europeu e do Conselho, de 26 de Junho, iniciada com o Decreto-Lei n.º 30/2006, de 15 de Fevereiro, e procede ainda à transposição da Directiva n.º 2004/67/CE, do Conselho, de 26 de Abril.
 
 Prevê-se, ainda, neste decreto-lei a atribuição da concessão da rede nacional de transporte de gás natural em alta pressão, de uma concessão de armazenamento subterrâneo de gás natural no sítio da Guarda Norte, Carriço, no concelho de Pombal, e da concessão da exploração do terminal de GNL de Sines, por ajuste directo, a três sociedades em relação de domínio total inicial com a REN - Rede Eléctrica Nacional, S. A., na sequência da separação dos respectivos activos e actividades e da transmissão dos mesmos às referidas sociedades pela TRANSGÁS - Sociedade Portuguesa de Gás Natural, S. A. Consequentemente, e em conformidade com o disposto no artigo 65.º do Decreto-Lei n.º 30/2006, de 15 de Fevereiro, definem-se os termos em que é modificado o actual contrato de concessão do serviço público de importação de gás natural e do seu transporte e fornecimento através da rede de alta pressão, celebrado entre o Estado e esta última sociedade, mantendo-se numa sociedade em regime de domínio total pela TRANSGÁS a concessão de armazenamento subterrâneo de gás natural, ainda que alterada em conformidade com este decreto-lei.
 
@@ -281,6 +285,12 @@ Foram ouvidas a Comissão Nacional de Protecção de Dados e a Associação Naci
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 66/2010 - Diário da República n.º 112/2010, Série I de 2010-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2010-335465), em vigor a partir de 2010-06-12
 
 ### Capítulo I — Disposições gerais
 
@@ -2182,7 +2192,7 @@ e) Os direitos, obrigações e responsabilidades associados aos referidos bens e
 
 10 - Mantêm-se na titularidade da TRANSGÁS os contratos de fornecimento em vigor com os produtores de electricidade em regime ordinário.
 
-11 - Mantêm-se na titularidade da TRANSGÁS os contratos de aprovisionamento de gás natural de longo prazo e em regime de take or pay, celebrados antes da entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento e do Conselho, de 26 de Junho, que são destinados, prioritariamente, à satisfação das necessidades dos comercializadores de último recurso e dos contratos referidos nos n.os 9 e 10.
+11 - Mantêm-se na titularidade da TRANSGÁS os contratos de aprovisionamento de gás natural de longo prazo e em regime de take or pay, celebrados antes da entrada em vigor da Directiva n.º 2003/55/CE, do Parlamento e do Conselho, de 26 de Junho, que são destinados, prioritariamente, à satisfação das necessidades dos comercializadores de último recurso e dos contratos referidos nos n.os 9 e 10.
 
 12 - A partir de 1 de Janeiro de 2007, a TRANSGÁS passa a exercer, em regime de licença, a actividade de comercialização de gás natural em regime de mercado livre.
 
@@ -2336,7 +2346,7 @@ d) Que a derrogação não prejudica a concorrência nem o bom funcionamento do 
 
 ###### Artigo 73.º — Derrogação relacionada com compromissos assumidos no âmbito de contratos de take or pay
 
-1 - Se uma empresa de gás natural se deparar, ou considerar que vem a deparar-se, com graves dificuldades económicas e financeiras devido aos compromissos inerentes a contratos de aquisição de gás em regime take or pay, celebrados antes da entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento e do Conselho, de 26 de Junho, essa sociedade pode requerer ao ministro responsável pela área da energia a derrogação do acesso de terceiros, nos termos previstos no artigo 27.º da mesma directiva.
+1 - Se uma empresa de gás natural se deparar, ou considerar que vem a deparar-se, com graves dificuldades económicas e financeiras devido aos compromissos inerentes a contratos de aquisição de gás em regime take or pay, celebrados antes da entrada em vigor da Directiva n.º 2003/55/CE, do Parlamento e do Conselho, de 26 de Junho, essa sociedade pode requerer ao ministro responsável pela área da energia a derrogação do acesso de terceiros, nos termos previstos no artigo 27.º da mesma directiva.
 
 2 - A derrogação solicitada nos termos do número anterior carece de parecer prévio da DGGE e da ERSE.
 

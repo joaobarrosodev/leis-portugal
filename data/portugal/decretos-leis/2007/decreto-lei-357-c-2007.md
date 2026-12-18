@@ -166,7 +166,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/357-c/2007/p/cons/20251223/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34451175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34451175
-  retrieved_at: '2026-10-22T11:42:44Z'
+  retrieved_at: '2026-12-18T10:17:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -177,7 +177,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:44Z'
+  generated_at: '2026-12-18T10:17:38Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-357-c-2007.versoes.json.
 reuse:
   status: permitted
@@ -291,6 +291,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32004L0039
+  label: null
+  source: null
+- type: transposes
   target: celex:32011L0061
   label: null
   source: null
@@ -307,7 +311,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:44Z'
+  checked_at: '2026-12-18T10:17:38Z'
   warnings: []
   errors: []
 ---
@@ -316,7 +320,7 @@ validation:
 
 Decorridos cerca de sete anos sobre o processo de transformação das entidades gestoras de mercados e sistemas de associações mutualistas em sociedades anónimas de fins lucrativos, cujo enquadramento jurídico lhe foi dado pelo Decreto-Lei n.º 394/99, de 13 de Outubro, afigura-se agora necessário proceder a uma revisão deste regime no sentido de adequá-lo às alterações que, desde a última revisão introduzida pelo Decreto-Lei n.º 8-D/2002, de 15 de Janeiro, ocorreram nas estruturas de gestão de mercados e sistemas.
 
-Uma parte destas alterações insere-se no âmbito da reforma em curso do mercado de capitais fruto da transposição da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, mas o presente decreto-lei transcende em ampla medida esta finalidade, procurando reformar o quadro jurídico da constituição e o funcionamento das entidades gestoras de mercados e sistemas.
+Uma parte destas alterações insere-se no âmbito da reforma em curso do mercado de capitais fruto da transposição da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, mas o presente decreto-lei transcende em ampla medida esta finalidade, procurando reformar o quadro jurídico da constituição e o funcionamento das entidades gestoras de mercados e sistemas.
 
 Desde logo, o âmbito de aplicação do presente decreto-lei vem estender-se às novas sociedades constituídas para a gestão exclusiva de sistemas de negociação multilateral, bem assim como às sociedades que, na sequência da alteração ao artigo 268.º do Código dos Valores Mobiliários, passam a poder prosseguir autonomamente a actividade de gestão de câmara de compensação e a assunção de responsabilidades de contraparte central.
 
@@ -335,6 +339,12 @@ Finalmente, importa enfatizar a criação de um tipo legal vocacionado especific
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 ## Título I — Disposições gerais
 

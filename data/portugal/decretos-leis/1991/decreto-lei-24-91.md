@@ -198,7 +198,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/24/1991/p/cons/20090616/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34578175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34578175
-  retrieved_at: '2026-10-22T11:54:09Z'
+  retrieved_at: '2026-12-18T10:03:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -209,7 +209,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:09Z'
+  generated_at: '2026-12-18T10:03:57Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-24-91.versoes.json.
 reuse:
   status: permitted
@@ -276,7 +276,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:09Z'
+  checked_at: '2026-12-18T10:03:57Z'
   warnings: []
   errors: []
 ---
@@ -293,7 +293,7 @@ Representando estas modificações a adopção de concepções e métodos cuja b
 
 3. A especificidade das referidas cooperativas, tendo em conta a sua estrutura financeira e grau de organização, a sua multiplicidade e dimensão heterogénea, o modo de cobertura territorial e a especialidade do seu objecto, aconselha a adopção de um modelo organizativo assente na particular ponderação do conjunto formado pela Caixa Central de Crédito Agrícola Mútuo e pelas suas associadas.
 
-Aliás, neste mesmo sentido aponta o Acto de Adesão de Portugal à CEE, cujo anexo XXXII prevê que as caixas de crédito agrícola mútuo possam ficar isentas do cumprimento de determinados preceitos do regime geral estabelecido na Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0780" title="Link para Directiva da Comunidade Europeia">77/780/CEE</a>, de 12 de Dezembro de 1977, do Conselho das Comunidades, no caso de serem introduzidas no ordenamento jurídico português as alterações contempladas neste diploma.
+Aliás, neste mesmo sentido aponta o Acto de Adesão de Portugal à CEE, cujo anexo XXXII prevê que as caixas de crédito agrícola mútuo possam ficar isentas do cumprimento de determinados preceitos do regime geral estabelecido na Directiva n.º 77/780/CEE, de 12 de Dezembro de 1977, do Conselho das Comunidades, no caso de serem introduzidas no ordenamento jurídico português as alterações contempladas neste diploma.
 
 4. Esta solução organizativa vem desenvolvida no capítulo IV deste diploma, convindo realçar o seguinte:
 
@@ -342,6 +342,18 @@ Entretanto, a comissão encarregada de acompanhar a aplicação deste diploma, j
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+> Alterado pelo/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
+
+> Alterado pelo/a [Decreto-Lei n.º 102/99 - Diário da República n.º 76/1999, Série I-A de 1999-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1999-138778), em vigor a partir de 1999-04-05
+
+> Alterado pelo/a [Decreto-Lei n.º 320/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1997-406567), em vigor a partir de 1997-11-30
+
+> Alterado pelo/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17
 
 ###### Artigo 1.º
 

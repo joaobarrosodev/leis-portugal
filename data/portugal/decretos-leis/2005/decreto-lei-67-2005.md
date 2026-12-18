@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/67/2005/03/15/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-182018432
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-182018432
-  retrieved_at: '2026-10-22T12:50:05Z'
+  retrieved_at: '2026-12-18T10:13:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5d101b7801315219000940d74839851e11f998e8dce6ea9315418e9d62c2c852
+  source_sha256: 9d527c13404b8608f1ee7e6d9cbba40175634ba8e8f63388122b55c96fc8f001
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:50:05Z'
+  generated_at: '2026-12-18T10:13:23Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-67-2005.versoes.json.
 reuse:
   status: permitted
@@ -118,18 +118,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:50:05Z'
+  checked_at: '2026-12-18T10:13:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 67/2005
 
-Decreto-Lei n.º 67/2005
-
-de 15 de Março
-
-Através da Decisão n.º <a href="eurlex.asp?ano=2003&id=303D2317" title="Link para Decisão da Comunidade Europeia">2317/2003/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Dezembro (Jornal Oficial da União Europeia, n.º L 345, de 31 de Dezembro de 2003), foi criado o programa «Erasmus Mundus».
+Através da Decisão n.º 2317/2003/CE, do Parlamento Europeu e do Conselho, de 5 de Dezembro (Jornal Oficial da União Europeia, n.º L 345, de 31 de Dezembro de 2003), foi criado o programa «Erasmus Mundus».
 
 Entre outros objectivos, o programa visa promover uma oferta de qualidade em matéria de ensino superior, com um claro valor acrescentado europeu, aliciante tanto a nível da União Europeia como além-fronteiras.
 
@@ -165,7 +161,7 @@ b) A titulação desses graus.
 
 ###### Artigo 2.º — Curso de mestrado «Erasmus Mundus»
 
-Para os fins deste diploma, designa-se «curso de mestrado 'Erasmus Mundus'» um curso realizado no âmbito da acção I do programa «Erasmus Mundus» [Decisão n.º <a href="eurlex.asp?ano=2003&id=303D2317" title="Link para Decisão da Comunidade Europeia">2317/2003/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Dezembro (Jornal Oficial da União Europeia, n.º L 345, de 31 de Dezembro de 2003)] em cuja organização e ministração seja parceiro um estabelecimento de ensino superior português através de um curso conducente ao grau de mestre cujas criação e autorização de funcionamento tenham sido realizadas nos termos da lei portuguesa.
+Para os fins deste diploma, designa-se «curso de mestrado 'Erasmus Mundus'» um curso realizado no âmbito da acção I do programa «Erasmus Mundus» [Decisão n.º 2317/2003/CE, do Parlamento Europeu e do Conselho, de 5 de Dezembro (Jornal Oficial da União Europeia, n.º L 345, de 31 de Dezembro de 2003)] em cuja organização e ministração seja parceiro um estabelecimento de ensino superior português através de um curso conducente ao grau de mestre cujas criação e autorização de funcionamento tenham sido realizadas nos termos da lei portuguesa.
 
 ###### Artigo 3.º — Grau de mestre
 

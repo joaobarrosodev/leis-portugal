@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/133/2006/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156105161
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156105161
-  retrieved_at: '2026-10-22T13:35:20Z'
+  retrieved_at: '2026-12-18T10:14:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-10-17T00:00:00Z'
 integrity:
-  source_sha256: 77bda3a7a474f611e47da70361f156524dd3c97390ee5dd1325a9dbafa252f8b
+  source_sha256: 6ec693d829d05deb227d071f22ea6396c3daaa67e8bd01ea2e80455adedc9928
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:35:20Z'
+  generated_at: '2026-12-18T10:14:28Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-133-2006.versoes.json.
 reuse:
   status: permitted
@@ -117,6 +117,14 @@ relationships:
   target: celex:31998L0048
   label: null
   source: http://data.europa.eu/eli/dir/1998/48/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
 article_structure:
   article_count: 12
   section_count: 1
@@ -126,16 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:35:20Z'
+  checked_at: '2026-12-18T10:14:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 133/2006
-
-Decreto-Lei n.º 133/2006
-
-de 12 de Julho
 
 A entrada no mercado português de objectos designados de estanho, em que este elemento não é o seu constituinte principal, é cada vez mais crescente.
 
@@ -151,7 +155,7 @@ Criou-se ainda um regime sancionatório do ponto de vista da prevenção e da pu
 
 O decreto-lei tem como fundamento habilitante a norma europeia EN 611, parte 1, que especifica os requisitos do estanho e ligas de estanho a utilizar na fabricação de objectos em estanho, e parte 2, que especifica os requisitos para a fabricação de objectos em estanho.
 
-Foi observado o procedimento de notificação à Comissão Europeia previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.
+Foi observado o procedimento de notificação à Comissão Europeia previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs para a ordem jurídica nacional a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho.
 
 Foram ouvidas, a título facultativo, as associações representativas do sector.
 

@@ -171,18 +171,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/142/2006/p/cons/20170323/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-73711494
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-73711494
-  retrieved_at: '2026-10-22T12:05:54Z'
+  retrieved_at: '2026-12-18T10:16:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b28d203476bcbd1d32faad31ce97f14ce6403b1f6e0a90deb3350ccc37098b07
+  source_sha256: 914f1facf5a282330c6c7fc8d16589fe86ab0475aab951d53d4d236dc9cf442d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:05:54Z'
+  generated_at: '2026-12-18T10:16:07Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-142-2006.versoes.json.
 reuse:
   status: permitted
@@ -304,22 +304,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:05:54Z'
+  checked_at: '2026-12-18T10:16:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 142/2006
 
-Decreto-Lei n.º 142/2006
-
-de 27 de Julho
-
 O Decreto-Lei n.º 338/99, de 24 de Agosto, com as alterações que lhe foram introduzidas pelos Decretos-Leis n.os 24/2001, de 30 de Janeiro, 203/2001, de 13 de Julho, e 99/2002, de 12 de Abril, aprovou o Regulamento de Identificação, Registo e Circulação de Animais.
 
 Aquele diploma criou uma base de dados informatizada para controlo da movimentação dos bovinos que, por exigência comunitária, tem de ser extensiva aos animais de outras espécies, o que implicaria a alteração do Decreto-Lei n.º 338/99, de 24 de Agosto, por forma a criar um sistema informativo no qual serão coligidas as diferentes bases de dados a criar e as já existentes, bem como toda a informação relativa à movimentação dos animais e a regulação da comunicação de tal informação pelos seus detentores.
 
-Entendeu-se também ser adequado estabelecer novos prazos para cumprimento das obrigações de comunicação às bases de dados, nomeadamente no caso de mortes de animais na exploração cujos cadáveres, por razões ambientais, de saúde pública e animal, estabelecidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, de 3 de Outubro, terão necessariamente de ser recolhidos e adequadamente eliminados.
+Entendeu-se também ser adequado estabelecer novos prazos para cumprimento das obrigações de comunicação às bases de dados, nomeadamente no caso de mortes de animais na exploração cujos cadáveres, por razões ambientais, de saúde pública e animal, estabelecidas no Regulamento (CE) n.º 1774/2002, de 3 de Outubro, terão necessariamente de ser recolhidos e adequadamente eliminados.
 
 Por outro lado, dada a adequada dotação de meios técnicos e humanos na gestão das bases de dados informatizadas e a responsabilidade pelos controlos de campo no âmbito das suas competências, aproveita-se para atribuir ao Instituto Nacional de Intervenção e Garantia Agrícola a competência para proceder à gestão da base de dados de informação relativa aos animais das espécies bovina, ovina, caprina e suína, bem como os referidos controlos de campo no âmbito da identificação e registo por forma a racionalizar os meios de que o Governo dispõe para assegurar a boa execução das normas comunitárias nestes domínios.
 
@@ -501,7 +497,7 @@ A cada instalação, efetivo ou grupo de animais que constitua um núcleo de pro
 
 1 - O abate de animais das espécies a que se refere o presente decreto-lei, para consumo humano, só pode ser realizado em estabelecimentos aprovados para o efeito.
 
-2 - Em derrogação ao disposto no número anterior, o abate para autoconsumo fora dos estabelecimentos aprovados pode ser excepcionalmente autorizado pela autoridade competente desde que sejam cumpridas as normas a estabelecer pelo director-geral de Veterinária, designadamente as relativas à protecção dos animais no abate estabelecidas no Decreto-Lei n.º 28/96, de 2 de Abril, bem como as disposições do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0999" title="Link para Regulamento da Comunidade Europeia">999/2001</a>, do Parlamento Europeu e do Conselho, de 22 de Maio, que estabelece as regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis, nomeadamente as relativas à adequada eliminação de determinadas matérias de risco especificado.
+2 - Em derrogação ao disposto no número anterior, o abate para autoconsumo fora dos estabelecimentos aprovados pode ser excepcionalmente autorizado pela autoridade competente desde que sejam cumpridas as normas a estabelecer pelo director-geral de Veterinária, designadamente as relativas à protecção dos animais no abate estabelecidas no Decreto-Lei n.º 28/96, de 2 de Abril, bem como as disposições do Regulamento (CE) n.º 999/2001, do Parlamento Europeu e do Conselho, de 22 de Maio, que estabelece as regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis, nomeadamente as relativas à adequada eliminação de determinadas matérias de risco especificado.
 
 ###### Artigo 7.º — Bases de dados
 

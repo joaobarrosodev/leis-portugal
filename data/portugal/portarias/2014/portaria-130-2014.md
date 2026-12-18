@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/130/2014/p/cons/20180905/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-116330721
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-116330721
-  retrieved_at: '2026-10-22T12:21:18Z'
+  retrieved_at: '2026-12-18T10:34:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 213e5cf7026910dfffb1e0ba367dadac6dd74283efb41491bbbf2cef26244952
+  source_sha256: 333f05632421bde770997776734813756ae7c1a7d03110d82a1288eced9abf49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:21:18Z'
+  generated_at: '2026-12-18T10:34:18Z'
   notes: 2 versão(ões); histórico completo em portaria-130-2014.versoes.json.
 reuse:
   status: permitted
@@ -134,14 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:21:18Z'
+  checked_at: '2026-12-18T10:34:18Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 130/2014
-
-Portaria n.º 130/2014
 
 de 25 de junho
 
@@ -149,9 +147,9 @@ O Decreto-Lei n.º 212/2004, de 23 de agosto, estabeleceu a organização instit
 
 Por sua vez, a Portaria nº 426/2009, de 23 de abril, com as alterações introduzidas pela Portaria nº 1393/2009, de 27 de novembro, reconheceu como IG a designação «Lisboa», conferindo aos vinhos produzidos nesta região a possibilidade de usarem a menção «vinho regional» seguida daquela indicação geográfica, reconhecendo dessa forma as suas aptidões para a produção de vinhos de qualidade e tipicidade próprias, salientando a importância e o valor económico gerado pelos produtos vitivinícolas da região.
 
-Face ao atual enquadramento jurídico do Regulamento (UE) nº <a href="eurlex.asp?ano=2013&id=313R1308" title="Link para Regulamento da Comunidade Europeia">1308/2013</a>, de 17 de dezembro, torna-se necessário rever a mencionada portaria, designadamente fixando-se o rendimento máximo por hectare e a inclusão de novas categorias de produtos do sector vitivinícola com direito ao uso da IG «Lisboa», mantendo a qualidade e as práticas tradicionais que caracterizam os produtos vitivinícolas da região, reconhecendo a qualidade, importância e o valor económico gerado pelos mesmos.
+Face ao atual enquadramento jurídico do Regulamento (UE) nº 1308/2013, de 17 de dezembro, torna-se necessário rever a mencionada portaria, designadamente fixando-se o rendimento máximo por hectare e a inclusão de novas categorias de produtos do sector vitivinícola com direito ao uso da IG «Lisboa», mantendo a qualidade e as práticas tradicionais que caracterizam os produtos vitivinícolas da região, reconhecendo a qualidade, importância e o valor económico gerado pelos mesmos.
 
-Da mesma forma, cumpre proceder à atualização das castas aptas à produção de vinho e respetiva nomenclatura, face às alterações introduzidas através da Portaria n.º 380/2012, de 22 de novembro a qual, apesar de anterior ao Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1308" title="Link para Regulamento da Comunidade Europeia">1308/2013</a>, se mantém atual face à nova organização comum do mercado dos produtos agrícolas, nele estabelecida.
+Da mesma forma, cumpre proceder à atualização das castas aptas à produção de vinho e respetiva nomenclatura, face às alterações introduzidas através da Portaria n.º 380/2012, de 22 de novembro a qual, apesar de anterior ao Regulamento (UE) n.º 1308/2013, se mantém atual face à nova organização comum do mercado dos produtos agrícolas, nele estabelecida.
 
 Assim:
 

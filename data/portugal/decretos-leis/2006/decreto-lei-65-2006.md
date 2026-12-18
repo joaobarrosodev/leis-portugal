@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/65/2006/p/cons/20221031/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156105111
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156105111
-  retrieved_at: '2026-10-22T12:38:03Z'
+  retrieved_at: '2026-12-18T10:14:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d7a7042d7118f67731ce1c0dc6fc7e45619ddaa7d1ac5981a08a9fcd415d4692
+  source_sha256: cf033e924a194b89d03ef52eeb8f2c6f27bdab4a80ea2995b7a9a2b9415e6644
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:03Z'
+  generated_at: '2026-12-18T10:14:21Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-65-2006.versoes.json.
 reuse:
   status: permitted
@@ -137,32 +137,30 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:03Z'
+  checked_at: '2026-12-18T10:14:21Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 65/2006
 
-Decreto-Lei n.º 65/2006
-
-de 22 de Março
-
 A libertação de poluentes orgânicos persistentes e os efeitos na saúde humana e no ambiente provocados por estas substâncias químicas constituem preocupação do Governo português, consentânea, aliás, com as prioridades definidas pela política comunitária nesta matéria.
 
 Nesse sentido, a Convenção sobre Poluentes Orgânicos Persistentes, adoptada em 22 de Maio de 2001, em Estocolmo, foi acolhida pelo Estado Português pelo Decreto n.º 15/2004, de 3 de Junho.
 
-A União Europeia adoptou o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0850" title="Link para Regulamento da Comunidade Europeia">850/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo a poluentes orgânicos persistentes, o qual alterou a Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0117" title="Link para Directiva da Comunidade Europeia">79/117/CEE</a>, do Conselho, de 21 de Dezembro de 1978, com o objectivo de proteger a saúde humana e o ambiente dos poluentes orgânicos persistentes. Este regulamento adopta um quadro jurídico comum em matéria de poluentes orgânicos persistentes, garantindo a aplicação coerente e efectiva das obrigações comunitárias decorrentes do Protocolo à Convenção de 1979 sobre Poluição Atmosférica Transfronteiriça a Longa Distância Relativo a Poluentes Orgânicos Persistentes e da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes.
+A União Europeia adoptou o Regulamento (CE) n.º 850/2004, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo a poluentes orgânicos persistentes, o qual alterou a Directiva n.º 79/117/CEE, do Conselho, de 21 de Dezembro de 1978, com o objectivo de proteger a saúde humana e o ambiente dos poluentes orgânicos persistentes. Este regulamento adopta um quadro jurídico comum em matéria de poluentes orgânicos persistentes, garantindo a aplicação coerente e efectiva das obrigações comunitárias decorrentes do Protocolo à Convenção de 1979 sobre Poluição Atmosférica Transfronteiriça a Longa Distância Relativo a Poluentes Orgânicos Persistentes e da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes.
 
-Não obstante o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0850" title="Link para Regulamento da Comunidade Europeia">850/2004</a>, do Parlamento Europeu e do Conselho, ser directamente aplicável em todos os Estados membros, os seus artigos 13.º e 15.º carecem de instrumento jurídico nacional que estabeleça o respectivo regime sancionatório e designe a autoridade competente para efeitos de aplicação das disposições do referido regulamento. São essas as necessidades que importa agora suprir.
+Não obstante o Regulamento (CE) n.º 850/2004, do Parlamento Europeu e do Conselho, ser directamente aplicável em todos os Estados membros, os seus artigos 13.º e 15.º carecem de instrumento jurídico nacional que estabeleça o respectivo regime sancionatório e designe a autoridade competente para efeitos de aplicação das disposições do referido regulamento. São essas as necessidades que importa agora suprir.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 75/2022 - Diário da República n.º 210/2022, Série I de 2022-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2022-202849025), em vigor a partir de 2022-11-01
+
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei designa a autoridade competente para desempenhar as funções administrativas estabelecidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0850" title="Link para Regulamento da Comunidade Europeia">850/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo a poluentes orgânicos persistentes, que alterou a Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0117" title="Link para Directiva da Comunidade Europeia">79/117/CEE</a>, do Conselho, de 21 de Dezembro de 1978, adiante designado por regulamento, e estabelece o regime sancionatório relativo ao incumprimento do disposto nesse mesmo regulamento.
+O presente decreto-lei designa a autoridade competente para desempenhar as funções administrativas estabelecidas no Regulamento (CE) n.º 850/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo a poluentes orgânicos persistentes, que alterou a Directiva n.º 79/117/CEE, do Conselho, de 21 de Dezembro de 1978, adiante designado por regulamento, e estabelece o regime sancionatório relativo ao incumprimento do disposto nesse mesmo regulamento.
 
 > Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 75/2022 - Diário da República n.º 210/2022, Série I de 2022-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2022-202849025), em vigor a partir de 2022-11-01
 

@@ -68,18 +68,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/14/2002/a/cons/20251013/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2002-176496660
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2002-176496660
-  retrieved_at: '2026-10-22T12:47:49Z'
+  retrieved_at: '2026-12-18T10:01:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0c3a465dc89bf95a7b11c95c3620961eafa2288d04dfe9c0750bdf438861051a
+  source_sha256: 8d1ec3a270758c3d9c183263fd9f9785d1fe983b041c6d57036ed89157eb9485
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:47:49Z'
+  generated_at: '2026-12-18T10:01:41Z'
   notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-14-2002-a.versoes.json.
 reuse:
   status: permitted
@@ -125,14 +125,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:47:49Z'
+  checked_at: '2026-12-18T10:01:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 14/2002/A
-
-Decreto Legislativo Regional n.º 14/2002/A
 
 Regulamento do Sistema Tarifário dos Portos da Região Autónoma dos Açores
 
@@ -226,11 +224,11 @@ h) «Cais» as infra-estruturas e estruturas destinadas à atracação de navios
 
 i) «Carga ou mercadoria em trânsito internacional» toda a carga ou mercadoria procedente do e com destino ao exterior, seja qual for a via de entrada ou de saída, desde que nos documentos que legalmente as devam acompanhar conste expressamente que se destinam a trânsito e que seja descarregada e carregada num porto nacional;
 
-j) «Carga unitizada» a designação conjunta de unidades de carga acondicionada em contentores, unidades roll-on/roll-off e veículos utilizados no tráfego roll-on/roll-off, incluindo taras, definidas em conformidade com o n.º 2 do anexo I à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0064" title="Link para Directiva da Comunidade Europeia">95/64/CE</a>, do Conselho, de 8 de Dezembro, relativa ao levantamento estatístico dos transportes marítimos de mercadorias e de passageiros;
+j) «Carga unitizada» a designação conjunta de unidades de carga acondicionada em contentores, unidades roll-on/roll-off e veículos utilizados no tráfego roll-on/roll-off, incluindo taras, definidas em conformidade com o n.º 2 do anexo I à Directiva n.º 95/64/CE, do Conselho, de 8 de Dezembro, relativa ao levantamento estatístico dos transportes marítimos de mercadorias e de passageiros;
 
 k) «Carregador» o proprietário ou o expedidor da carga que é parte num contrato de transporte;
 
-l) «Classificação de cargas» a classificação por categorias de carga, nos termos do anexo II à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0064" title="Link para Directiva da Comunidade Europeia">95/64/CE</a>, do Conselho, de 8 de Dezembro, a saber: granel líquido, granel sólido, contentores, ro-ro (com autopropulsão), ro-ro (sem autopropulsão) e carga geral (incluindo pequenos contentores);
+l) «Classificação de cargas» a classificação por categorias de carga, nos termos do anexo II à Directiva n.º 95/64/CE, do Conselho, de 8 de Dezembro, a saber: granel líquido, granel sólido, contentores, ro-ro (com autopropulsão), ro-ro (sem autopropulsão) e carga geral (incluindo pequenos contentores);
 
 m) «Custos totais» a soma dos custos fixos e dos custos variáveis imputados a um fornecimento ou serviço prestado ou a uma unidade operacional;
 
@@ -606,7 +604,7 @@ l) Os navios que operem em condições excepcionais de prestação de serviço p
 
 1 - A componente da taxa de uso do porto respeitante aos serviços prestados à carga pelos sistemas referidos no artigo 13.º é calculada, nos casos em que se aplique, em proporção à quantidade de carga movimentada, medida em toneladas métricas ou unidades de carga, caso esta esteja unitizada, tendo em consideração o objectivo de progressiva integração na componente da tarifa de uso do porto aplicável aos navios e embarcações e nas contrapartidas de outras tarifas e actividades concessionadas e licenciadas.
 
-2 - O valor das taxas unitárias referidas no número anterior será fixado por modo de acondicionamento, em correspondência com as categorias de carga, tal como são definidas no anexo II à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0064" title="Link para Directiva da Comunidade Europeia">95/64/CE</a>, do Conselho, de 8 de Dezembro.
+2 - O valor das taxas unitárias referidas no número anterior será fixado por modo de acondicionamento, em correspondência com as categorias de carga, tal como são definidas no anexo II à Directiva n.º 95/64/CE, do Conselho, de 8 de Dezembro.
 
 3 - As autoridades portuárias poderão propor a fixação do valor das taxas unitárias referidas no número anterior, em casos devidamente fundamentados, ao nível de cada um dos 23 tipos de carga referidos no mesmo anexo II.
 
@@ -868,7 +866,7 @@ c) Sejam usadas instalações portuárias nas operações de movimentação e ve
 
 1 - As taxas de movimentação de cargas e tráfego de passageiros são calculadas da forma seguinte:
 
-a) No caso da movimentação de cargas, o respectivo cálculo tem por base o modo de condicionamento, em correspondência com as categorias de carga, tal como são definidas no anexo II à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0064" title="Link para Directiva da Comunidade Europeia">95/64/CE</a>, do Conselho, de 8 de Dezembro, sendo as taxas proporcionais ao número de toneladas métricas ou de unidades de carga, se esta estiver unitizada;
+a) No caso da movimentação de cargas, o respectivo cálculo tem por base o modo de condicionamento, em correspondência com as categorias de carga, tal como são definidas no anexo II à Directiva n.º 95/64/CE, do Conselho, de 8 de Dezembro, sendo as taxas proporcionais ao número de toneladas métricas ou de unidades de carga, se esta estiver unitizada;
 
 b) As autoridades portuárias poderão ainda, para efeitos de fixação das taxas unitárias referidas na alínea anterior, diferenciar a situação de embarque ou desembarque;
 
@@ -916,7 +914,7 @@ c) Sistemas de armazenagem de carga, protegida contra avaria, perda e roubo ou o
 
 1 - Os valores das taxas aplicáveis à carga armazenada são fixados em função das seguintes unidades de medida e condições:
 
-a) Por categorias de carga, tal como são definidas no anexo II à Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0064" title="Link para Directiva da Comunidade Europeia">95/64/CE</a>, do Conselho, de 8 de Dezembro, ou, se disso for caso e em situações devidamente fundamentadas, desagregadas ao nível dos 23 tipos de carga referidos no mesmo anexo II;
+a) Por categorias de carga, tal como são definidas no anexo II à Directiva n.º 95/64/CE, do Conselho, de 8 de Dezembro, ou, se disso for caso e em situações devidamente fundamentadas, desagregadas ao nível dos 23 tipos de carga referidos no mesmo anexo II;
 
 b) Metro quadrado, metro cúbico, tonelada métrica e unidade de carga;
 

@@ -70,7 +70,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/88/2011/07/20/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-115785148
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-115785148
-  retrieved_at: '2026-11-23T15:35:32Z'
+  retrieved_at: '2026-12-18T10:21:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-09-16T00:00:00Z'
@@ -81,7 +81,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:35:32Z'
+  generated_at: '2026-12-18T10:21:54Z'
   notes: 1 versão(ões); histórico completo em decreto-lei-88-2011.versoes.json.
 reuse:
   status: permitted
@@ -145,6 +145,10 @@ relationships:
   target: pt:dre:520195:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/103/2007/04/03/p/dre
+- type: transposes
+  target: celex:32010L0076
+  label: null
+  source: null
 article_structure:
   article_count: 9
   section_count: 1
@@ -154,7 +158,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:35:32Z'
+  checked_at: '2026-12-18T10:21:54Z'
   warnings: []
   errors: []
 ---
@@ -165,7 +169,7 @@ de 20 de Julho
 
 A existência de instituições financeiras fortes, estáveis e eficientes é essencial para satisfazer as necessidades de financiamento dos agentes económicos e para impulsionar o crescimento. No contexto da recente crise financeira internacional, foram detectadas insuficiências regulatórias que contribuíram para a turbulência nos mercados financeiros. Torna-se, assim, fundamental corrigir essas insuficiências fomentando a solidez das instituições financeiras para garantir um maior grau de resiliência a eventuais crises e promover o reforço dos instrumentos de intervenção ao dispor das autoridades de supervisão.
 
-Neste sentido, o presente decreto-lei visa transpor a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0076" title="Link para Directiva da Comunidade Europeia">2010/76/UE</a>, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, e <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão. Prosseguem-se, essencialmente, três objectivos: i) impor às instituições de crédito e empresas de investimento a obrigação de adoptarem políticas e práticas de remuneração que promovam uma gestão sólida e eficaz dos riscos, no que diz respeito aos colaboradores cuja actividade tenha um impacto significativo no perfil de risco da instituição; ii) submeter as mencionadas políticas de remuneração à análise do Banco de Portugal, e iii) implementar a alteração de determinados requisitos de capital das instituições financeiras.
+Neste sentido, o presente decreto-lei visa transpor a Directiva n.º 2010/76/UE, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, e 2006/49/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão. Prosseguem-se, essencialmente, três objectivos: i) impor às instituições de crédito e empresas de investimento a obrigação de adoptarem políticas e práticas de remuneração que promovam uma gestão sólida e eficaz dos riscos, no que diz respeito aos colaboradores cuja actividade tenha um impacto significativo no perfil de risco da instituição; ii) submeter as mencionadas políticas de remuneração à análise do Banco de Portugal, e iii) implementar a alteração de determinados requisitos de capital das instituições financeiras.
 
 Tendo em vista a prossecução de tais objectivos, o presente decreto-lei visa, em primeiro lugar, impor novos requisitos às instituições de crédito e às empresas de investimento, no sentido de exigir a adopção de políticas e práticas de remuneração consentâneas com uma gestão de riscos sã e prudente.
 
@@ -175,7 +179,7 @@ Ainda no âmbito da especificação dos princípios de remuneração, a fim de m
 
 Adicionalmente, no sentido de assegurar uma adequada transparência das estruturas de remuneração e do risco associado, determina-se ainda que as instituições de crédito e as empresas de investimento devem divulgar informações pormenorizadas sobre as suas políticas e práticas de remuneração.
 
-Em segundo lugar, o presente decreto-lei introduz, nos termos da sobredita Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0076" title="Link para Directiva da Comunidade Europeia">2010/76/UE</a>, do Parlamento Europeu e do Conselho, de 24 de Novembro, alterações a disposições técnicas que vêm, nomeadamente, definir requisitos mais exigentes em matéria de fundos próprios para operações de retitularização. Tornando-se, por conseguinte, necessário proceder ao ajustamento das disposições em vigor no nosso ordenamento jurídico, constantes em decreto-lei e em normas regulamentares aprovadas pelo Banco de Portugal.
+Em segundo lugar, o presente decreto-lei introduz, nos termos da sobredita Directiva n.º 2010/76/UE, do Parlamento Europeu e do Conselho, de 24 de Novembro, alterações a disposições técnicas que vêm, nomeadamente, definir requisitos mais exigentes em matéria de fundos próprios para operações de retitularização. Tornando-se, por conseguinte, necessário proceder ao ajustamento das disposições em vigor no nosso ordenamento jurídico, constantes em decreto-lei e em normas regulamentares aprovadas pelo Banco de Portugal.
 
 Com efeito, as retitularizações são titularizações com posições de titularização subjacentes, normalmente projectadas para reestruturar posições titularizadas de risco médio, com vista a criar novos valores mobiliários. Tais retitularizações têm sido consideradas como tendo um baixo risco de crédito pelas agências de notação e pelos intervenientes no mercado, contudo, dada a sua complexidade e sensibilidade face a perdas correlacionadas, as mencionadas retitularizações implicam, na realidade, riscos mais elevados do que as titularizações tradicionais. Neste contexto, o presente decreto-lei vem prever um conjunto de requisitos de fundos próprios mais exigentes do que os aplicáveis a posições de titularização tradicionais com a mesma notação.
 
@@ -187,7 +191,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0076" title="Link para Directiva da Comunidade Europeia">2010/76/UE</a>, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a> e <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, ambas do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão.
+O presente decreto-lei transpõe a Directiva n.º 2010/76/UE, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os 2006/48/CE e 2006/49/CE, ambas do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão.
 
 ###### Artigo 2.º — Alteração ao Regime Geral das Instituições de Crédito e Sociedades Financeiras
 
@@ -551,7 +555,7 @@ c) ...
 
 ###### Artigo 7.º — Actualização de regulamentação pelo Banco de Portugal
 
-O Banco de Portugal, no uso da competência que lhe é conferida pelo artigo 17.º da sua Lei Orgânica, pelo artigo 99.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelos Decretos-Leis n.os 298/92, de 31 de Dezembro, 104/2007, de 3 de Abril, e 103/2007, de 3 de Abril, deve proceder, por aviso, à actualização do enquadramento regulamentar relativo às disposições técnicas decorrentes da Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0076" title="Link para Directiva da Comunidade Europeia">2010/76/UE</a>, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, e <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para as retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão.
+O Banco de Portugal, no uso da competência que lhe é conferida pelo artigo 17.º da sua Lei Orgânica, pelo artigo 99.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelos Decretos-Leis n.os 298/92, de 31 de Dezembro, 104/2007, de 3 de Abril, e 103/2007, de 3 de Abril, deve proceder, por aviso, à actualização do enquadramento regulamentar relativo às disposições técnicas decorrentes da Directiva n.º 2010/76/UE, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, e 2006/49/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para as retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão.
 
 ###### Artigo 8.º — Aplicação no tempo
 

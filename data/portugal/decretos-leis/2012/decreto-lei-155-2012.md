@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/155/2012/p/cons/20191212/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-127145565
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-127145565
-  retrieved_at: '2026-10-22T12:29:59Z'
+  retrieved_at: '2026-12-18T10:23:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7b57cc9875b1ac063e7987c9b373a82af592bed204a868a98b4f19e335046507
+  source_sha256: 871ea70ffbf3427d8fce87f5e62bb9091e6d53cb90ad260b49e9bc0cb0a9db8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:29:59Z'
+  generated_at: '2026-12-18T10:23:31Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-155-2012.versoes.json.
 reuse:
   status: permitted
@@ -149,6 +149,10 @@ relationships:
   target: celex:32017R1001
   label: null
   source: null
+- type: transposes
+  target: celex:32004L0048
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 0
@@ -158,14 +162,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:29:59Z'
+  checked_at: '2026-12-18T10:23:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 155/2012
-
-Decreto-Lei n.º 155/2012
 
 de 18 de julho
 
@@ -173,7 +175,7 @@ Através de um despacho do então Ministro da Educação Nacional, de 7 de dezem
 
 Perante a necessidade de clarificar alguns aspetos desse diploma e prever as infrações - e respetiva sanção - cometidas contra o direito reconhecido ao Comité Olímpico de Portugal, foi publicado o Decreto-Lei n.º 1/82, de 4 de janeiro. Pretendeu-se com esse diploma dar eficácia à proibição de utilizações indevidas dos símbolos olímpicos, contribuindo para o prestígio do movimento olímpico e para evitar a deturpação da mensagem de fraternidade humana que esses símbolos encerram.
 
-Todavia, 30 anos decorridos, impõe-se explicitar e atualizar o conteúdo desse direito, bem como das sanções correspondentes às infrações que sejam contra ele cometidas, tendo em conta a diluição da capacidade distintiva dos símbolos olímpicos e as alterações legislativas entretanto verificadas, das quais se destacam o novo regime jurídico introduzido em matéria de propriedade industrial pelo respetivo Código, aprovado pelo Decreto-Lei n.º 36/2003, de 5 de março, alterado pelos Decretos-Leis n.os 318/2007, de 26 de setembro, e 360/2007, de 2 de novembro, pela Lei n.º 16/2008, de 1 de abril, pelo Decreto-Lei n.º 143/2008, de 25 de julho, e pelas Leis n.os 52/2008, de 28 de agosto, e 46/2011, de 24 de junho, e a transposição para a ordem jurídica interna de instrumentos de direito internacional e comunitário, em especial as regras decorrentes do Acordo sobre Aspectos dos Direitos de Propriedade Industrial Relacionados com o Comércio (ADPIC), celebrado no âmbito da Organização Mundial do Comércio, da qual Portugal é Estado membro, de pleno direito, desde janeiro de 1996, e, bem assim, a transposição para a ordem jurídica interna da Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0048" title="Link para Directiva da Comunidade Europeia">2004/48/CE</a>, do Parlamento Europeu e do Conselho, de 29 de abril, relativa ao respeito dos direitos de propriedade intelectual, operada através da alteração ao Código da Propriedade Industrial introduzida pela Lei n.º 16/2008, de 1 de abril.
+Todavia, 30 anos decorridos, impõe-se explicitar e atualizar o conteúdo desse direito, bem como das sanções correspondentes às infrações que sejam contra ele cometidas, tendo em conta a diluição da capacidade distintiva dos símbolos olímpicos e as alterações legislativas entretanto verificadas, das quais se destacam o novo regime jurídico introduzido em matéria de propriedade industrial pelo respetivo Código, aprovado pelo Decreto-Lei n.º 36/2003, de 5 de março, alterado pelos Decretos-Leis n.os 318/2007, de 26 de setembro, e 360/2007, de 2 de novembro, pela Lei n.º 16/2008, de 1 de abril, pelo Decreto-Lei n.º 143/2008, de 25 de julho, e pelas Leis n.os 52/2008, de 28 de agosto, e 46/2011, de 24 de junho, e a transposição para a ordem jurídica interna de instrumentos de direito internacional e comunitário, em especial as regras decorrentes do Acordo sobre Aspectos dos Direitos de Propriedade Industrial Relacionados com o Comércio (ADPIC), celebrado no âmbito da Organização Mundial do Comércio, da qual Portugal é Estado membro, de pleno direito, desde janeiro de 1996, e, bem assim, a transposição para a ordem jurídica interna da Diretiva n.º 2004/48/CE, do Parlamento Europeu e do Conselho, de 29 de abril, relativa ao respeito dos direitos de propriedade intelectual, operada através da alteração ao Código da Propriedade Industrial introduzida pela Lei n.º 16/2008, de 1 de abril.
 
 Aproveita-se a iniciativa legislativa para harmonizar os termos constantes do presente regime jurídico com a Carta Olímpica, documento fundamental do Olimpismo.
 

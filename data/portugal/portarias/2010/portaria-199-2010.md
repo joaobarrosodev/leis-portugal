@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/199/2010/p/cons/20151001/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-70888894
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-70888894
-  retrieved_at: '2026-10-22T12:03:45Z'
+  retrieved_at: '2026-12-18T10:33:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: af8ad42f19c9cf952e0a548671f3a66ccb3d537a2e51c8646d9f8c1f93383f9f
+  source_sha256: 65bfe252dcb17e9b6096a6f7a11835c16bd8b3e9c20fd77bedb2a1fc30952d3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:03:45Z'
+  generated_at: '2026-12-18T10:33:20Z'
   notes: 2 versão(ões); histórico completo em portaria-199-2010.versoes.json.
 reuse:
   status: permitted
@@ -135,32 +135,30 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:03:45Z'
+  checked_at: '2026-12-18T10:33:20Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 199/2010
 
-Portaria n.º 199/2010
-
 de 14 de Abril
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de Maio, estabelece a organização comum do mercado vitivinícola e prevê, nomeadamente no artigo 118.º-Z, que algumas indicações de carácter facultativo, tais como o ano de colheita e a indicação das castas de uvas, possam ser admitidas na rotulagem de produtos do sector vitivinícola sem denominação de origem ou indicação geográfica.
+O Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de Maio, estabelece a organização comum do mercado vitivinícola e prevê, nomeadamente no artigo 118.º-Z, que algumas indicações de carácter facultativo, tais como o ano de colheita e a indicação das castas de uvas, possam ser admitidas na rotulagem de produtos do sector vitivinícola sem denominação de origem ou indicação geográfica.
 
 A rotulagem dos produtos do sector vitivinícola constitui uma importante fonte de informação aos consumidores, fornecendo elementos que contribuem para a selecção entre os vários produtos colocados no mercado.
 
 Esta informação pode proporcionar aos operadores um maior leque de opções para a colocação de produtos no mercado, quer através de indicações obrigatórias previstas na regulamentação quer através de indicações facultativas, como o ano de colheita e as castas de uvas, contribuindo assim para um melhor conhecimento sobre os produtos por parte dos consumidores.
 
-Pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0607" title="Link para Regulamento da Comunidade Europeia">607/2009</a>, da Comissão, de 14 de Julho, foram adoptadas disposições comuns relativas à aprovação e controlo daquelas indicações, aplicáveis aos produtos produzidos a partir da campanha de 2009-2010.
+Pelo Regulamento (CE) n.º 607/2009, da Comissão, de 14 de Julho, foram adoptadas disposições comuns relativas à aprovação e controlo daquelas indicações, aplicáveis aos produtos produzidos a partir da campanha de 2009-2010.
 
-Neste contexto e de forma a assegurar a veracidade daquelas indicações, bem como evitar o risco de confusão dos consumidores, importa estabelecer as normas complementares relativas à indicação do ano de colheita, das castas de uvas, ou ambas, na rotulagem dos produtos vitivinícolas, a utilizar, de forma homogénea, ao nível do território nacional continental, devendo, para o efeito, nos termos da alínea a) do n.º 2 do artigo 118.º-Z do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de Maio, o Estado membro introduzir as disposições legislativas, regulamentares ou administrativas.
+Neste contexto e de forma a assegurar a veracidade daquelas indicações, bem como evitar o risco de confusão dos consumidores, importa estabelecer as normas complementares relativas à indicação do ano de colheita, das castas de uvas, ou ambas, na rotulagem dos produtos vitivinícolas, a utilizar, de forma homogénea, ao nível do território nacional continental, devendo, para o efeito, nos termos da alínea a) do n.º 2 do artigo 118.º-Z do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de Maio, o Estado membro introduzir as disposições legislativas, regulamentares ou administrativas.
 
 De forma a assegurar a aplicação de um modelo de rastreabilidade dos produtos, a informação correspondente deve ser centralizada numa plataforma informática integrada no Sistema de Informação da Vinha e do Vinho.
 
 Assim:
 
-Ao abrigo do disposto na alínea a) do n.º 2 do artigo 118.º-Z do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de Maio, na alínea b) do artigo 2.º do Decreto-Lei n.º 209/2006, de 27 de Outubro, e no artigo 18.º do Decreto-Lei n.º 311/2009, de 11 de Dezembro:
+Ao abrigo do disposto na alínea a) do n.º 2 do artigo 118.º-Z do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de Maio, na alínea b) do artigo 2.º do Decreto-Lei n.º 209/2006, de 27 de Outubro, e no artigo 18.º do Decreto-Lei n.º 311/2009, de 11 de Dezembro:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
@@ -270,9 +268,9 @@ b) Os organismos a que se refere o artigo 11.º
 
 1 - As competências de aprovação do lotes e controlo físico são conferidas:
 
-a) Ao Instituto dos Vinhos do Douro e do Porto, I. P. (IVDP, I. P.), nos termos da alínea a) do n.º 2 do artigo 63.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0607" title="Link para Regulamento da Comunidade Europeia">607/2009</a>, da Comissão, de 14 de Julho; e
+a) Ao Instituto dos Vinhos do Douro e do Porto, I. P. (IVDP, I. P.), nos termos da alínea a) do n.º 2 do artigo 63.º do Regulamento (CE) n.º 607/2009, da Comissão, de 14 de Julho; e
 
-b) Às entidades certificadoras designadas ao abrigo do n.º 1 do artigo 10.º do Decreto-Lei n.º 212/2004, de 23 de Agosto, nos termos da alínea b) do n.º 2 do artigo 63.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0607" title="Link para Regulamento da Comunidade Europeia">607/2009</a>, da Comissão, de 14 de Julho, que demonstrem possuir um certificado de acreditação no âmbito da norma NP EN 45011 emitido pelo Instituto Português de Acreditação, I. P., ou, em alternativa e durante o prazo de um ano a contar da data de entrada em vigor da presente portaria, que possuam um comprovativo, emitido por aquele Instituto, de terem apresentado uma candidatura completa e adequada no âmbito da norma NP EN 45011, com vista ao cumprimento do manual a que se refere o artigo 9.º
+b) Às entidades certificadoras designadas ao abrigo do n.º 1 do artigo 10.º do Decreto-Lei n.º 212/2004, de 23 de Agosto, nos termos da alínea b) do n.º 2 do artigo 63.º do Regulamento (CE) n.º 607/2009, da Comissão, de 14 de Julho, que demonstrem possuir um certificado de acreditação no âmbito da norma NP EN 45011 emitido pelo Instituto Português de Acreditação, I. P., ou, em alternativa e durante o prazo de um ano a contar da data de entrada em vigor da presente portaria, que possuam um comprovativo, emitido por aquele Instituto, de terem apresentado uma candidatura completa e adequada no âmbito da norma NP EN 45011, com vista ao cumprimento do manual a que se refere o artigo 9.º
 
 2 - Por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas podem ser designados outros organismos que evidenciem o cumprimento do requisito constante na alínea b) do número anterior.
 
@@ -280,7 +278,7 @@ b) Às entidades certificadoras designadas ao abrigo do n.º 1 do artigo 10.º d
 
 Compete ao IVV, I. P.:
 
-a) Exercer as funções de autoridade competente central, nos termos e para efeitos do disposto no artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+a) Exercer as funções de autoridade competente central, nos termos e para efeitos do disposto no artigo 4.º do Regulamento (CE) n.º 882/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
 b) Divulgar através da página electrónica com o endereço www.ivv.min-agricultura.pt o manual a que se refere o artigo 9.º, a lista actualizada dos organismos de controlo a que se refere o artigo 11.º e os custos de aprovação por eles praticados, bem como a lista dos operadores aprovados de acordo com o n.º 1 do artigo 6.º;
 
@@ -364,7 +362,7 @@ Volumes e indicação do ano de colheita e ou das castas de uvas que o operador 
 
 2.1 - A cada lote constituído e registado pelo operador económico deve ser atribuído, pelo IVV, I. P., um número sequencial destinado a identificar o lote em causa.
 
-2.2 - O acondicionamento e rotulagem de produtos com indicação do ano de colheita e ou das castas de uvas deve ser igualmente registado, sendo identificado através do número do lote de engarrafamento atribuído pelo operador económico, no âmbito do n.º 1 do artigo 50.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0607" title="Link para Regulamento da Comunidade Europeia">607/2009</a>, da Comissão, de 14 de Julho.
+2.2 - O acondicionamento e rotulagem de produtos com indicação do ano de colheita e ou das castas de uvas deve ser igualmente registado, sendo identificado através do número do lote de engarrafamento atribuído pelo operador económico, no âmbito do n.º 1 do artigo 50.º do Regulamento (CE) n.º 607/2009, da Comissão, de 14 de Julho.
 
 3 - Para aplicação dos procedimentos e especificações da aprovação de lotes e controlo físico, os organismos de controlo devem assegurar, nomeadamente, que:
 

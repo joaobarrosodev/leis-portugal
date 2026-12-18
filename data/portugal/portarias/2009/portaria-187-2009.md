@@ -109,18 +109,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/187/2009/p/cons/20230711/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-215459626
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-215459626
-  retrieved_at: '2026-10-22T12:58:04Z'
+  retrieved_at: '2026-12-18T10:33:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 82d985fc930e42daac62e054b64d2566b289665296461e1cc6f4bb996458f151
+  source_sha256: 36533b8f3ba8582f5bf4f4ea071096cceb54294a9163f36e2526c9b73ea28584
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:58:04Z'
+  generated_at: '2026-12-18T10:33:08Z'
   notes: 7 versão(ões); histórico completo em portaria-187-2009.versoes.json.
 reuse:
   status: permitted
@@ -188,14 +188,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:58:04Z'
+  checked_at: '2026-12-18T10:33:08Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 187/2009
-
-Portaria n.º 187/2009
 
 de 20 de Fevereiro
 
@@ -210,6 +208,8 @@ Assim:
 Nos termos do disposto no n.º 1 e na alínea g) do n.º 2 do artigo 4.º do Decreto-Lei n.º 278/87, de 7 de Julho, na redacção dada pelo Decreto-Lei n.º 383/98, de 27 de Novembro:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
 
 ###### Artigo 1.º — Repartição e gestão da quota
 
@@ -381,7 +381,7 @@ Sem prejuízo de outras obrigações constantes do presente diploma ou de outra 
 
 1 - As quotas atribuídas nos termos da presente portaria não constituem direitos adquiridos, podendo ser, a todo o tempo, retiradas ou diminuídas em resultado de decisões nacionais ou comunitárias no âmbito da conservação e gestão de recursos.
 
-2 - As embarcações que substituam outras constantes da lista prevista no n.º 2 do artigo 1.º mantêm as quotas das embarcações substituídas, ficando sujeitas ao cumprimento das condições decorrentes do regulamento anual de TAC e quotas e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R2166" title="Link para Regulamento da Comunidade Europeia">2166/2005</a>, do Conselho, de 20 de Dezembro.
+2 - As embarcações que substituam outras constantes da lista prevista no n.º 2 do artigo 1.º mantêm as quotas das embarcações substituídas, ficando sujeitas ao cumprimento das condições decorrentes do regulamento anual de TAC e quotas e do Regulamento (CE) n.º 2166/2005, do Conselho, de 20 de Dezembro.
 
 > Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
 

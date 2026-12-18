@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/103/2010/p/cons/20151007/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-70686155
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-70686155
-  retrieved_at: '2026-10-22T12:02:54Z'
+  retrieved_at: '2026-12-18T10:21:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ceb90a6314870e77cf5938adc6d88ff2acc2aeeec68d66c439ea50faf7d522d0
+  source_sha256: 1e704e74c459278049a213b167471db1bd44e07c1a76d3099afb762f5ec98a37
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:02:54Z'
+  generated_at: '2026-12-18T10:21:48Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-103-2010.versoes.json.
 reuse:
   status: permitted
@@ -189,6 +189,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32009L0090
+  label: null
+  source: null
+- type: transposes
   target: celex:32013L0039
   label: null
   source: null
@@ -201,14 +205,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:02:54Z'
+  checked_at: '2026-12-18T10:21:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 103/2010
-
-Decreto-Lei n.º 103/2010
 
 de 24 de Setembro
 
@@ -216,21 +218,21 @@ O Programa do XVIII Governo Constitucional prevê como um domínio de intervenç
 
 A poluição das águas superficiais constitui uma ameaça para o ambiente, para a saúde humana e para a qualidade de vida das pessoas.
 
-O presente decreto-lei procede à transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0105" title="Link para Directiva da Comunidade Europeia">2008/105/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa a normas de qualidade ambiental no domínio da política da água.
+O presente decreto-lei procede à transposição para a ordem jurídica interna da Directiva n.º 2008/105/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa a normas de qualidade ambiental no domínio da política da água.
 
 As normas de qualidade ambiental (NQA) têm como objectivo o controlo da poluição, estabelecendo níveis máximos de concentração de determinadas substâncias na água, nos sedimentos e no biota, que não devem ser ultrapassados para protecção da saúde humana e do ambiente.
 
 Assim, em primeiro lugar, através do presente decreto-lei, estabelecem-se NQA para determinados poluentes classificados como substâncias prioritárias às quais foi atribuída prioridade de acção, bem como para outras substâncias designadas «outros poluentes».
 
-Em segundo lugar, são ainda estabelecidas especificações técnicas para a análise e monitorização químicas do estado da água, no que respeita às substâncias acima referidas, a observar pelos laboratórios, transpondo parcialmente a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0090" title="Link para Directiva da Comunidade Europeia">2009/90/CE</a>, da Comissão, de 31 de Julho, que estabelece as especificações técnicas para a análise e monitorização químicas do estado da água, e procedendo à regulamentação parcial do n.º 6 do artigo 54.º da Lei n.º 58/2005, de 29 de Dezembro (Lei da Água).
+Em segundo lugar, são ainda estabelecidas especificações técnicas para a análise e monitorização químicas do estado da água, no que respeita às substâncias acima referidas, a observar pelos laboratórios, transpondo parcialmente a Directiva n.º 2009/90/CE, da Comissão, de 31 de Julho, que estabelece as especificações técnicas para a análise e monitorização químicas do estado da água, e procedendo à regulamentação parcial do n.º 6 do artigo 54.º da Lei n.º 58/2005, de 29 de Dezembro (Lei da Água).
 
-A Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro, que estabeleceu as bases e o quadro institucional para a gestão sustentável das águas, tem entre os seus objectivos a redução gradual da poluição provocada por substâncias prioritárias e a supressão das emissões, descargas e perdas de substâncias perigosas prioritárias.
+A Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, de 23 de Outubro, que estabeleceu as bases e o quadro institucional para a gestão sustentável das águas, tem entre os seus objectivos a redução gradual da poluição provocada por substâncias prioritárias e a supressão das emissões, descargas e perdas de substâncias perigosas prioritárias.
 
-A primeira lista de substâncias prioritárias, referidas no anexo x da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, foi estabelecida através da Decisão n.º <a href="eurlex.asp?ano=2001&id=301D2455" title="Link para Decisão da Comunidade Europeia">2455/2001/CE</a>, do Parlamento Europeu e d Conselho, de 20 de Novembro, a qual veio classificar como prioritárias 33 substâncias.
+A primeira lista de substâncias prioritárias, referidas no anexo x da Directiva n.º 2000/60/CE, foi estabelecida através da Decisão n.º 2455/2001/CE, do Parlamento Europeu e d Conselho, de 20 de Novembro, a qual veio classificar como prioritárias 33 substâncias.
 
-A referida Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a> foi transposta para o ordenamento jurídico nacional pela Lei da Água e pelo Decreto-Lei n.º 77/2006, de 30 de Março, o qual adoptou a lista de substâncias prioritárias mencionada.
+A referida Directiva n.º 2000/60/CE foi transposta para o ordenamento jurídico nacional pela Lei da Água e pelo Decreto-Lei n.º 77/2006, de 30 de Março, o qual adoptou a lista de substâncias prioritárias mencionada.
 
-A Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0105" title="Link para Directiva da Comunidade Europeia">2008/105/CE</a>, que ora se transpõe, estabelece as NQA que devem ser respeitadas nas águas superficiais para as 33 substâncias prioritárias referidas, bem como para as 8 outras substâncias designadas «outros poluentes», substituindo as NQA estabelecidas pelas Directivas n.os <a href="eurlex.asp?ano=1982&id=382L0176" title="Link para Directiva da Comunidade Europeia">82/176/CEE</a>, <a href="eurlex.asp?ano=1983&id=383L0513" title="Link para Directiva da Comunidade Europeia">83/513/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0156" title="Link para Directiva da Comunidade Europeia">84/156/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0491" title="Link para Directiva da Comunidade Europeia">84/491/CEE</a> e <a href="eurlex.asp?ano=1986&id=386L0280" title="Link para Directiva da Comunidade Europeia">86/280/CEE</a>. O nosso ordenamento jurídico passa, assim, a dispor de NQA relativas às águas superficiais para 33 substâncias prioritárias e para 8 substâncias designadas «outros poluentes», estabelecidas à luz dos mais recentes conhecimentos científicos.
+A Directiva n.º 2008/105/CE, que ora se transpõe, estabelece as NQA que devem ser respeitadas nas águas superficiais para as 33 substâncias prioritárias referidas, bem como para as 8 outras substâncias designadas «outros poluentes», substituindo as NQA estabelecidas pelas Directivas n.os 82/176/CEE, 83/513/CEE, 84/156/CEE, 84/491/CEE e 86/280/CEE. O nosso ordenamento jurídico passa, assim, a dispor de NQA relativas às águas superficiais para 33 substâncias prioritárias e para 8 substâncias designadas «outros poluentes», estabelecidas à luz dos mais recentes conhecimentos científicos.
 
 Em terceiro lugar, o presente decreto-lei estabelece, também, a obrigatoriedade de elaboração de um inventário de emissões para as águas superficiais, assegurando a articulação com o Decreto-Lei n.º 127/2008, de 21 de Julho, relativo ao Registo Europeu das Emissões e Transferência de Poluentes (PRTR), e com o Decreto-Lei n.º 94/98, de 15 de Abril, relativo à colocação de produtos fitofarmacêuticos no mercado.
 

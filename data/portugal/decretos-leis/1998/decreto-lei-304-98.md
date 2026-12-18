@@ -95,18 +95,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/304/1998/p/cons/20250606/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-114200748
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-114200748
-  retrieved_at: '2026-10-22T12:15:38Z'
+  retrieved_at: '2026-12-18T10:07:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0ba93e9b025998584f2bd973a5d3007c8a350de9578f2492918f56beff54c411
+  source_sha256: 064e18c0b0059217d4d352153dd234e0246ae3075598d64b326bb938689a036f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:38Z'
+  generated_at: '2026-12-18T10:07:10Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-304-98.versoes.json.
 reuse:
   status: permitted
@@ -181,6 +181,10 @@ relationships:
   target: celex:32008R1333
   label: null
   source: null
+- type: transposes
+  target: celex:31997L0060
+  label: null
+  source: null
 article_structure:
   article_count: 13
   section_count: 5
@@ -190,24 +194,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:38Z'
+  checked_at: '2026-12-18T10:07:10Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 304/98
 
-Decreto-Lei n.º 304/98
+O Decreto-Lei n.º 82/92, de 7 de Maio, e a Portaria n.º 1034/92, de 5 de Novembro, ao transporem para o direito nacional a Directiva do Conselho n.º 88/344/CEE, de 13 de Junho de 1988, fixaram uma lista única de solventes de extracção para a preparação de géneros alimentícios ou outros ingredientes alimentares, especificaram os critérios gerais de pureza dos solventes de extracção e estabeleceram as condições de utilização de determinados solventes e os resíduos permitidos nos géneros alimentícios e seus ingredientes.
 
-de 7 de Outubro
+O conhecimento científico e o progresso técnico levaram à criação de novas substâncias, às quais o Comité Científico da Alimentação Humana (CCAH) deu parecer favorável, determinando a adopção das Directivas n.os 92/115/CEE, do Conselho, de 17 de Dezembro de 1992, e 94/52/CE, do Parlamento Europeu e do Conselho, de 7 de Dezembro de 1994, transpostas para o direito nacional pelas Portarias n.os 263/94, de 30 de Abril, e 712/96, de 9 de Dezembro, respectivamente.
 
-O Decreto-Lei n.º 82/92, de 7 de Maio, e a Portaria n.º 1034/92, de 5 de Novembro, ao transporem para o direito nacional a Directiva do Conselho n.º <a href="eurlex.asp?ano=1988&id=388L0344" title="Link para Directiva da Comunidade Europeia">88/344/CEE</a>, de 13 de Junho de 1988, fixaram uma lista única de solventes de extracção para a preparação de géneros alimentícios ou outros ingredientes alimentares, especificaram os critérios gerais de pureza dos solventes de extracção e estabeleceram as condições de utilização de determinados solventes e os resíduos permitidos nos géneros alimentícios e seus ingredientes.
+A evolução técnica no domínio dos solventes de extracção tem prosseguido e disso é reflexo a Directiva n.º 97/60/CE, do Parlamento Europeu e do Conselho, de 27 de Outubro de 1997, que, pela terceira vez, altera a Directiva do Conselho n.º 88/344/CEE, de 13 de Junho de 1988, relativa à aproximação das legislações dos Estados membros sobre os solventes de extracção utilizados no fabrico de géneros alimentícios e dos respectivos ingredientes.
 
-O conhecimento científico e o progresso técnico levaram à criação de novas substâncias, às quais o Comité Científico da Alimentação Humana (CCAH) deu parecer favorável, determinando a adopção das Directivas n.os <a href="eurlex.asp?ano=1992&id=392L0115" title="Link para Directiva da Comunidade Europeia">92/115/CEE</a>, do Conselho, de 17 de Dezembro de 1992, e <a href="eurlex.asp?ano=1994&id=394L0052" title="Link para Directiva da Comunidade Europeia">94/52/CE</a>, do Parlamento Europeu e do Conselho, de 7 de Dezembro de 1994, transpostas para o direito nacional pelas Portarias n.os 263/94, de 30 de Abril, e 712/96, de 9 de Dezembro, respectivamente.
-
-A evolução técnica no domínio dos solventes de extracção tem prosseguido e disso é reflexo a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0060" title="Link para Directiva da Comunidade Europeia">97/60/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro de 1997, que, pela terceira vez, altera a Directiva do Conselho n.º <a href="eurlex.asp?ano=1988&id=388L0344" title="Link para Directiva da Comunidade Europeia">88/344/CEE</a>, de 13 de Junho de 1988, relativa à aproximação das legislações dos Estados membros sobre os solventes de extracção utilizados no fabrico de géneros alimentícios e dos respectivos ingredientes.
-
-Aproveita-se a necessidade de transpor para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0060" title="Link para Directiva da Comunidade Europeia">97/60/CE</a>, em conformidade com o disposto no n.º 9 do artigo 112.º da Constituição, para reunir num único diploma legal a disciplina dos solventes de extracção.
+Aproveita-se a necessidade de transpor para a ordem jurídica nacional a Directiva n.º 97/60/CE, em conformidade com o disposto no n.º 9 do artigo 112.º da Constituição, para reunir num único diploma legal a disciplina dos solventes de extracção.
 
 Assim:
 
@@ -433,26 +433,7 @@ Protóxido de azoto.
 | Éter dimetílico | Preparação de produtos à base de proteínas animais desengorduradas, incluindo gelatina (3). | 0,009 mg/kg nos produtos à base de proteínas animais desengorduradas, incluindo gelatina. |
 |  | Preparação de colagénio (4) e seus derivados, exceto gelatina. | 3 mg/kg de colagénio e seus derivados, exceto gelatina. |
 
-(
-
-1
-
-) Hexano: produto comercial composto essencialmente de hidrocarbonetos acíclicos saturados contendo 6 átomos de carbono e que destila entre os 64°C e os 70°C. É proibida a utilização combinada do Hexano e da Etilmetilcetona.
-(
-
-2
-
-) O teor de n-hexano neste solvente não pode exceder 50 mg/kg. É proibida a utilização combinada do Hexano e da Etilmetilcetona.
-(
-
-3
-
-) Gelatina proteínas naturais solúveis, coaguladas ou não, obtidas pela hidrólise parcial do colagénio produzido a partir de ossos, couros, peles, tendões e nervos de animais, em conformidade com os requisitos pertinentes do Regulamento (CE) n.º 853/2004.
-(
-
-4
-
-) Colagénio o produto à base de proteínas produzido a partir de ossos, couros e peles e tendões de animais e fabricado em conformidade com os requisitos pertinentes do Regulamento (CE) n.º 853/2004.
+(1) Hexano: produto comercial composto essencialmente de hidrocarbonetos acíclicos saturados contendo 6 átomos de carbono e que destila entre os 64°C e os 70°C. É proibida a utilização combinada do Hexano e da Etilmetilcetona. (2) O teor de n-hexano neste solvente não pode exceder 50 mg/kg. É proibida a utilização combinada do Hexano e da Etilmetilcetona. (3) Gelatina proteínas naturais solúveis, coaguladas ou não, obtidas pela hidrólise parcial do colagénio produzido a partir de ossos, couros, peles, tendões e nervos de animais, em conformidade com os requisitos pertinentes do Regulamento (CE) n.º 853/2004. (4) Colagénio o produto à base de proteínas produzido a partir de ossos, couros e peles e tendões de animais e fabricado em conformidade com os requisitos pertinentes do Regulamento (CE) n.º 853/2004.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 83/2025 - Diário da República n.º 109/2025, Série I de 2025-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2025-920796196), em vigor a partir de 2025-06-07
 
@@ -478,11 +459,7 @@ Protóxido de azoto.
 | Metanol | 1,5 mg/kg |
 | Propan-2-ol | 1 mg/kg |
 
-(
-
-1
-
-) É proibida a utilização combinada de Hexano e da Etilmetilcetona.
+(1) É proibida a utilização combinada de Hexano e da Etilmetilcetona.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 83/2025 - Diário da República n.º 109/2025, Série I de 2025-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2025-920796196), em vigor a partir de 2025-06-07
 

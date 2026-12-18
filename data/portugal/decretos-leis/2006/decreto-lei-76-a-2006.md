@@ -127,7 +127,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/76-a/2006/p/cons/20121123/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34553775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34553775
-  retrieved_at: '2026-10-22T11:52:17Z'
+  retrieved_at: '2026-12-18T10:15:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -138,7 +138,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:17Z'
+  generated_at: '2026-12-18T10:15:32Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-76-a-2006.versoes.json.
 reuse:
   status: permitted
@@ -260,7 +260,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:17Z'
+  checked_at: '2026-12-18T10:15:32Z'
   warnings: []
   errors: []
 ---
@@ -398,6 +398,8 @@ Foram ouvidos o Conselho Superior da Magistratura, o Conselho Superior dos Tribu
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 95.º da Lei n.º 60-A/2005, de 30 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30
 
 ### Capítulo I — Disposição geral
 
@@ -4697,7 +4699,7 @@ Artigo 36.º-A
 
 Certificados relativos às sociedades anónimas europeias
 
-1 - Os certificados a que se referem o n.º 8 do artigo 8.º e o n.º 2 do artigo 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, devem, em especial, fazer referência à verificação do cumprimento de cada um dos actos e formalidades prévios, respectivamente, à transferência da sede de sociedade anónima europeia para outro Estado membro da União Europeia ou à constituição de sociedade anónima europeia por fusão, exigidos por aquele regulamento, pela legislação nacional adoptada em sua execução ou ainda pela legislação nacional aplicável às sociedades anónimas de direito interno, identificando os documentos que comprovem tal verificação.
+1 - Os certificados a que se referem o n.º 8 do artigo 8.º e o n.º 2 do artigo 25.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, devem, em especial, fazer referência à verificação do cumprimento de cada um dos actos e formalidades prévios, respectivamente, à transferência da sede de sociedade anónima europeia para outro Estado membro da União Europeia ou à constituição de sociedade anónima europeia por fusão, exigidos por aquele regulamento, pela legislação nacional adoptada em sua execução ou ainda pela legislação nacional aplicável às sociedades anónimas de direito interno, identificando os documentos que comprovem tal verificação.
 
 2 - Nos casos em que a mesma conservatória seja competente para controlar a legalidade do cumprimento, pelas sociedades portuguesas participantes, dos actos e formalidades prévias à fusão e para o controlo da legalidade do processo na parte que respeita à fusão e à constituição da sociedade anónima europeia com sede em Portugal, ambos os controlos podem ser efectuados aquando do registo daquela constituição.
 
@@ -4705,7 +4707,7 @@ Artigo 36.º-B
 
 Transferência de sede de sociedade anónima europeia
 
-1 - Nos casos em que, para efeitos de emissão do certificado previsto no n.º 8 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, a sociedade solicite à conservatória a notificação do sócio exonerando para a celebração de contrato de aquisição da sua participação social, aplicam-se ao procedimento de notificação as disposições constantes dos números seguintes.
+1 - Nos casos em que, para efeitos de emissão do certificado previsto no n.º 8 do artigo 8.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, a sociedade solicite à conservatória a notificação do sócio exonerando para a celebração de contrato de aquisição da sua participação social, aplicam-se ao procedimento de notificação as disposições constantes dos números seguintes.
 
 2 - A solicitação referida no número anterior pode ser formulada através de requerimento escrito ou verbal da sociedade, sendo neste último caso reduzido a auto, do qual deve, em especial, constar:
 
@@ -6273,7 +6275,7 @@ Os artigos 2.º, 4.º, 5.º, 6.º, 7.º, 10.º, 13.º e 14.º do regime jurídic
 
 [...]
 
-1 - As autoridades competentes para a prática dos actos referidos no n.º 8 do artigo 8.º, no n.º 2 do artigo 25.º e no artigo 26.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, são as conservatórias do registo comercial ou os notários.
+1 - As autoridades competentes para a prática dos actos referidos no n.º 8 do artigo 8.º, no n.º 2 do artigo 25.º e no artigo 26.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, são as conservatórias do registo comercial ou os notários.
 
 2 - ...
 
@@ -6285,7 +6287,7 @@ Artigo 4.º
 
 [...]
 
-1 - A constituição de uma sociedade anónima europeia com sede em Portugal, em qualquer das modalidades previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, bem como a alteração dos estatutos decorrente da transferência de sede daquela sociedade para Portugal, está sujeita às exigências de forma, assim como ao registo e publicação previstos na legislação aplicável às sociedades anónimas.
+1 - A constituição de uma sociedade anónima europeia com sede em Portugal, em qualquer das modalidades previstas no Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, bem como a alteração dos estatutos decorrente da transferência de sede daquela sociedade para Portugal, está sujeita às exigências de forma, assim como ao registo e publicação previstos na legislação aplicável às sociedades anónimas.
 
 2 - ...
 
@@ -6293,7 +6295,7 @@ Artigo 5.º
 
 [...]
 
-Sem prejuízo de outras publicações a que deva haver lugar por aplicação de lei especial, nomeadamente por virtude da qualidade de sociedade aberta de que se revistam as sociedades a fundir, as publicações previstas no artigo 21.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, devem ser feitas nos termos do n.º 1 do artigo 167.º do Código das Sociedades Comerciais.
+Sem prejuízo de outras publicações a que deva haver lugar por aplicação de lei especial, nomeadamente por virtude da qualidade de sociedade aberta de que se revistam as sociedades a fundir, as publicações previstas no artigo 21.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, devem ser feitas nos termos do n.º 1 do artigo 167.º do Código das Sociedades Comerciais.
 
 Artigo 6.º
 
@@ -6325,7 +6327,7 @@ Artigo 10.º
 
 [...]
 
-As entidades referidas no artigo 8.º devem, no prazo de 10 dias contado da apresentação do pedido que lhes seja dirigido pelas sociedades interessadas, emitir documento comprovativo da não oposição à fusão, de cuja apresentação depende a emissão do certificado referido no n.º 2 do artigo 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro.
+As entidades referidas no artigo 8.º devem, no prazo de 10 dias contado da apresentação do pedido que lhes seja dirigido pelas sociedades interessadas, emitir documento comprovativo da não oposição à fusão, de cuja apresentação depende a emissão do certificado referido no n.º 2 do artigo 25.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro.
 
 Artigo 13.º
 
@@ -13631,13 +13633,13 @@ São admitidas declarações complementares dos títulos nos casos previstos na 
 
 ###### Artigo 36.º-A — Certificados relativos às sociedades anónimas europeias
 
-1 - Os certificados a que se referem o n.º 8 do artigo 8.º e o n.º 2 do artigo 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, devem, em especial, fazer referência à verificação do cumprimento de cada um dos actos e formalidades prévios, respectivamente, à transferência da sede de sociedade anónima europeia para outro Estado membro da União Europeia ou à constituição de sociedade anónima europeia por fusão, exigidos por aquele regulamento, pela legislação nacional adoptada em sua execução ou ainda pela legislação nacional aplicável às sociedades anónimas de direito interno, identificando os documentos que comprovem tal verificação.
+1 - Os certificados a que se referem o n.º 8 do artigo 8.º e o n.º 2 do artigo 25.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, devem, em especial, fazer referência à verificação do cumprimento de cada um dos actos e formalidades prévios, respectivamente, à transferência da sede de sociedade anónima europeia para outro Estado membro da União Europeia ou à constituição de sociedade anónima europeia por fusão, exigidos por aquele regulamento, pela legislação nacional adoptada em sua execução ou ainda pela legislação nacional aplicável às sociedades anónimas de direito interno, identificando os documentos que comprovem tal verificação.
 
 2 - Nos casos em que a mesma conservatória seja competente para controlar a legalidade do cumprimento, pelas sociedades portuguesas participantes, dos actos e formalidades prévias à fusão e para o controlo da legalidade do processo na parte que respeita à fusão e à constituição da sociedade anónima europeia com sede em Portugal, ambos os controlos podem ser efectuados aquando do registo daquela constituição.
 
 ###### Artigo 36.º-B — Transferência de sede de sociedade anónima europeia
 
-1 - Nos casos em que, para efeitos de emissão do certificado previsto no n.º 8 do artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, a sociedade solicite à conservatória a notificação do sócio exonerando para a celebração de contrato de aquisição da sua participação social, aplicam-se ao procedimento de notificação as disposições constantes dos números seguintes.
+1 - Nos casos em que, para efeitos de emissão do certificado previsto no n.º 8 do artigo 8.º do Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, a sociedade solicite à conservatória a notificação do sócio exonerando para a celebração de contrato de aquisição da sua participação social, aplicam-se ao procedimento de notificação as disposições constantes dos números seguintes.
 
 2 - A solicitação referida no número anterior pode ser formulada através de requerimento escrito ou verbal da sociedade, sendo neste último caso reduzido a auto, do qual deve, em especial, constar:
 

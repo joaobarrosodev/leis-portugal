@@ -75,7 +75,7 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/38/2012/p/cons/20260731/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2012-175865875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2012-175865875
-  retrieved_at: '2026-10-22T13:47:41Z'
+  retrieved_at: '2026-12-18T10:26:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-07-31T00:00:00Z'
@@ -86,7 +86,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:47:41Z'
+  generated_at: '2026-12-18T10:26:42Z'
   notes: 3 versão(ões); histórico completo em decreto-regulamentar-38-2012.versoes.json.
 reuse:
   status: permitted
@@ -131,7 +131,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:47:41Z'
+  checked_at: '2026-12-18T10:26:42Z'
   warnings: []
   errors: []
 ---
@@ -210,7 +210,7 @@ s) Propor ao Governo medidas necessárias à prevenção e à proteção contra 
 
 3 - A DGC assegura o funcionamento do Centro Europeu do Consumidor em Portugal.
 
-4 - A DGC é o serviço de ligação único, para efeitos de aplicação em Portugal do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2006" title="Link para Regulamento da Comunidade Europeia">2006/2004</a>, do Parlamento Europeu e do Conselho, de 27 de outubro, na sua redação atual, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação europeia de defesa do consumidor.
+4 - A DGC é o serviço de ligação único, para efeitos de aplicação em Portugal do Regulamento (CE) n.º 2006/2004, do Parlamento Europeu e do Conselho, de 27 de outubro, na sua redação atual, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação europeia de defesa do consumidor.
 
 5 - A DGC é o ponto de contacto nacional do Sistema RAPEX - Sistema Comunitário de Troca Rápida de Informações para os produtos perigosos não alimentares e é responsável pela gestão da rede RAPEX em Portugal, onde estão integradas as entidades nacionais de controlo de mercado.
 

@@ -70,7 +70,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/72-a/2010/p/cons/20101207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34538475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34538475
-  retrieved_at: '2026-10-22T11:50:38Z'
+  retrieved_at: '2026-12-18T10:21:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -81,7 +81,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:38Z'
+  generated_at: '2026-12-18T10:21:28Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-72-a-2010.versoes.json.
 reuse:
   status: permitted
@@ -278,7 +278,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:38Z'
+  checked_at: '2026-12-18T10:21:28Z'
   warnings: []
   errors: []
 ---
@@ -971,7 +971,7 @@ a) O relatório da execução orçamental, elaborado pelo competente órgão fis
 
 b) A previsão da execução orçamental para o conjunto do ano, incluindo a previsão de despesas de anos anteriores a suportar;
 
-c) A situação da dívida e dos activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3605" title="Link para Regulamento da Comunidade Europeia">3605/93</a>, do Conselho, de 22 de Novembro.
+c) A situação da dívida e dos activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de Novembro.
 
 5 - Até 15 de Fevereiro e até 15 de Agosto, a receita arrecadada no ano e o saldo de gerência anterior, com origem em fundos comunitários, bem como a despesa paga com aquele financiamento.
 
@@ -999,7 +999,7 @@ c) Na data a indicar na circular de preparação do Orçamento do Estado, a demo
 
 d) Até 28 de Fevereiro do ano seguinte àquele a que os documentos se reportam, a estimativa do balanço e da demonstração de resultados;
 
-e) Até ao dia 30 do mês seguinte ao fim do trimestre, a dívida e os activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3605" title="Link para Regulamento da Comunidade Europeia">3605/93</a>, do Conselho, de 22 de Novembro, trimestralmente.
+e) Até ao dia 30 do mês seguinte ao fim do trimestre, a dívida e os activos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de Novembro, trimestralmente.
 
 2 - Para além dos documentos mencionados nos números anteriores, a DGO pode ainda solicitar qualquer outra informação de carácter financeiro necessária à análise do impacte das contas destas entidades no saldo orçamental.
 
@@ -1063,9 +1063,9 @@ c) Até ao final do mês seguinte ao fim do trimestre, a previsão da execução
 
 d) Na data a indicar na circular da DGO relativa à preparação do Orçamento do Estado, a previsão da execução orçamental anual e o orçamento para o ano seguinte;
 
-e) Até 31 de Janeiro e 31 de Julho, os dados referentes à situação da dívida e dos activos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3605" title="Link para Regulamento da Comunidade Europeia">3605/93</a>, do Conselho, de 22 de Novembro;
+e) Até 31 de Janeiro e 31 de Julho, os dados referentes à situação da dívida e dos activos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de Novembro;
 
-f) Até ao final do mês seguinte ao fim do trimestre, a dívida contraída e os activos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1222" title="Link para Regulamento da Comunidade Europeia">1222/2004</a>, do Conselho, de 28 de Junho.
+f) Até ao final do mês seguinte ao fim do trimestre, a dívida contraída e os activos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º 1222/2004, do Conselho, de 28 de Junho.
 
 ###### Artigo 66.º — Alterações orçamentais
 

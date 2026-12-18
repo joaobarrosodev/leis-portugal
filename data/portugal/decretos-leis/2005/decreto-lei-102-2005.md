@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/102/2005/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-156697051
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-156697051
-  retrieved_at: '2026-10-22T12:39:02Z'
+  retrieved_at: '2026-12-18T10:13:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 63c7c507351100bad2ff9a8e778bbe6ab4bf35278d56bf79c42dc274b8905701
+  source_sha256: 3b8c16b5fb1bab4c0474f7fda6796d7d54fb22a7f467516c3096282e15a132b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:02Z'
+  generated_at: '2026-12-18T10:13:09Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-102-2005.versoes.json.
 reuse:
   status: permitted
@@ -123,24 +123,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:02Z'
+  checked_at: '2026-12-18T10:13:09Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 102/2005
 
-Decreto-Lei n.º 102/2005
-
-de 23 de Junho
-
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro, relativo a géneros alimentícios e alimentos geneticamente modificados para animais (OGM), tem por objectivo garantir um elevado nível de protecção da vida e da saúde humanas, da saúde e do bem-estar dos animais, do ambiente e dos interesses dos consumidores, assegurando simultaneamente o funcionamento eficaz do mercado interno.
+O Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de Setembro, relativo a géneros alimentícios e alimentos geneticamente modificados para animais (OGM), tem por objectivo garantir um elevado nível de protecção da vida e da saúde humanas, da saúde e do bem-estar dos animais, do ambiente e dos interesses dos consumidores, assegurando simultaneamente o funcionamento eficaz do mercado interno.
 
 Nele se estabelecem os procedimentos comunitários para a autorização e supervisão dos géneros alimentícios e alimentos geneticamente modificados para animais, fixando igualmente as disposições sobre a respectiva rotulagem, determinando que os Estados membros tomem as medidas necessárias para garantir a sua aplicação.
 
-Assim, não obstante a obrigatoriedade da aplicabilidade directa do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a> em todos os Estados membros, torna-se necessário tipificar as infracções e respectivas sanções, que devem ser efectivas, proporcionadas e dissuasivas, em caso de violação do referido regulamento comunitário.
+Assim, não obstante a obrigatoriedade da aplicabilidade directa do Regulamento (CE) n.º 1829/2003 em todos os Estados membros, torna-se necessário tipificar as infracções e respectivas sanções, que devem ser efectivas, proporcionadas e dissuasivas, em caso de violação do referido regulamento comunitário.
 
-Cumprindo a exigência do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro, este diploma designa as autoridades nacionais às quais deverão ser dirigidos os pedidos de autorização de colocação no mercado de organismos geneticamente modificados (OGM) destinados à alimentação humana e à alimentação animal, de géneros alimentícios e de alimentos para animais que contenham ou sejam constituídos por OGM, assim como de géneros alimentícios e de alimentos para animais produzidos a partir de ou que contenham ingredientes produzidos a partir de OGM.
+Cumprindo a exigência do Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de Setembro, este diploma designa as autoridades nacionais às quais deverão ser dirigidos os pedidos de autorização de colocação no mercado de organismos geneticamente modificados (OGM) destinados à alimentação humana e à alimentação animal, de géneros alimentícios e de alimentos para animais que contenham ou sejam constituídos por OGM, assim como de géneros alimentícios e de alimentos para animais produzidos a partir de ou que contenham ingredientes produzidos a partir de OGM.
 
 Este diploma atribui ainda poderes à Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar e à Direcção-Geral de Veterinária para, de acordo com as suas atribuições, fiscalizarem o cumprimento do regulamento comunitário e prevê os factos ilícitos e censuráveis que podem constituir contra-ordenações, sem prejuízo das competências de avaliação e comunicação dos riscos legalmente atribuídas à entidade nacional competente no domínio da segurança alimentar.
 
@@ -152,7 +148,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma visa assegurar a execução e garantir o cumprimento, no ordenamento jurídico nacional, das obrigações decorrentes para o Estado Português do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1829" title="Link para Regulamento da Comunidade Europeia">1829/2003</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro (regulamento), relativo a géneros alimentícios e alimentos geneticamente modificados para animais (OGM).
+O presente diploma visa assegurar a execução e garantir o cumprimento, no ordenamento jurídico nacional, das obrigações decorrentes para o Estado Português do Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de Setembro (regulamento), relativo a géneros alimentícios e alimentos geneticamente modificados para animais (OGM).
 
 ###### Artigo 2.º — Pedido de autorização
 

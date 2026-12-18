@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/312/2001/p/cons/20121008/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-211717136
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-211717136
-  retrieved_at: '2026-10-22T13:15:15Z'
+  retrieved_at: '2026-12-18T10:10:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-11T00:00:00Z'
 integrity:
-  source_sha256: ca2a50b25e340ef6524b1c6cffa08469699ef88191439645e528ccc21cd76cfe
+  source_sha256: d66e14cd973868860dd44b7faaaeca60f984bcb2b7a3d0f5ace42cf6e6ee4154
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:15:15Z'
+  generated_at: '2026-12-18T10:10:00Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-312-2001.versoes.json.
 reuse:
   status: permitted
@@ -139,20 +139,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:15:15Z'
+  checked_at: '2026-12-18T10:10:00Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 312/2001
 
-Decreto-Lei n.º 312/2001
-
-de 10 de Dezembro
-
 A organização do Sistema Eléctrico Nacional (SEN) assenta na coexistência de um Sistema Eléctrico de Serviço Público (SEP) e de um Sistema Eléctrico Independente (SEI) e no princípio da partilha dos benefícios que podem ser extraídos da exploração técnica conjunta dos dois sistemas.
 
-O Decreto-Lei n.º 182/95, de 27 de Julho, que estabeleceu as bases do exercício da actividade de produção, transporte e distribuição de energia eléctrica do SEN, contemplou, no seu artigo 2.º, os princípios da utilização racional dos recursos naturais, da sua preservação e da manutenção do equilíbrio ecológico, bem como a igualdade de tratamento e de oportunidades de todos os interessados. Aliás, já a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0092" title="Link para Directiva da Comunidade Europeia">96/92/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Dezembro, que estabeleceu as regras comuns relativas à produção, transporte e distribuição de energia eléctrica, apontava para a prevalência da mobilização das instalações de produção utilizadoras de fontes endógenas de energia primária, especialmente de fontes de energia renováveis ou resíduos e através do processo de co-geração.
+O Decreto-Lei n.º 182/95, de 27 de Julho, que estabeleceu as bases do exercício da actividade de produção, transporte e distribuição de energia eléctrica do SEN, contemplou, no seu artigo 2.º, os princípios da utilização racional dos recursos naturais, da sua preservação e da manutenção do equilíbrio ecológico, bem como a igualdade de tratamento e de oportunidades de todos os interessados. Aliás, já a Directiva n.º 96/92/CE, do Parlamento Europeu e do Conselho, de 19 de Dezembro, que estabeleceu as regras comuns relativas à produção, transporte e distribuição de energia eléctrica, apontava para a prevalência da mobilização das instalações de produção utilizadoras de fontes endógenas de energia primária, especialmente de fontes de energia renováveis ou resíduos e através do processo de co-geração.
 
 O enquadramento legal da produção de energia eléctrica a partir de energias renováveis e por processos de co-geração está presentemente vertido no Decreto-Lei n.º 189/88, de 18 de Maio, com a redacção dada pelo Decreto-Lei n.º 168/99, de 18 de Maio, e pelo Decreto-Lei n.º 538/99, de 13 de Dezembro.
 
@@ -199,6 +195,8 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Artigo 15.º, Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861) Os procedimentos concursais lançados ao abrigo do disposto no artigo 14.º do Decreto-Lei n.º 312/2001, de 10 de dezembro, alterado pelos Decretos-Leis n.os 33-A/2005, de 16 de fevereiro, 172/2006, de 23 de agosto, 118-A/2010, de 25 de outubro, e 25/2012, de 6 de fevereiro, no Decreto-Lei n.º 126/2010, de 23 de novembro, e no Decreto-Lei n.º 132-A/2010, de 21 de dezembro, incluindo os direitos dos adjudicatários deles resultantes, mantém-se em vigor, devendo a atribuição das respetivas condições de ligação à rede, pontos de receção, autorizações de instalação ou licenças de estabelecimento, licenças de exploração e condições remuneratórias continuar a reger-se pela legislação prevista nas alíneas a) a d) do número anterior, pelos regulamentos dos procedimentos, bem como pelos contratos celebrados entre os referidos promotores e a DGEG.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
 ###### Artigo 1.º — Objecto
 

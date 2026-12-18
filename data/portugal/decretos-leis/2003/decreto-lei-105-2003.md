@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/105/2003/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156296273
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156296273
-  retrieved_at: '2026-10-22T12:38:34Z'
+  retrieved_at: '2026-12-18T10:11:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 64d94e7fdf8f34e65118b6bcb76f3452752d4017db5820cc1af66075eba4cd0b
+  source_sha256: f2e6970ac0628bd1b7275eaa70a3eb9f0f8e95e6942991250a144ec11a08b159
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:34Z'
+  generated_at: '2026-12-18T10:11:28Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-105-2003.versoes.json.
 reuse:
   status: permitted
@@ -126,6 +126,14 @@ relationships:
   target: celex:32002L0002
   label: null
   source: http://data.europa.eu/eli/dir/2002/2/oj
+- type: transposes
+  target: celex:32000L0016
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0002
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 6
@@ -135,16 +143,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:34Z'
+  checked_at: '2026-12-18T10:11:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 105/2003
-
-Decreto-Lei n.º 105/2003
-
-de 30 de Maio
 
 A necessidade de uma regulamentação eficaz em matéria de alimentos compostos para animais, acompanhada de um adequado controlo enquanto factor essencial para o incremento da produtividade nas diferentes explorações animais, bem como o respeito pelas condições fixadas para a comercialização de alimentos compostos para animais, exige um controlo adequado em qualquer ponto do circuito comercial, garante da exactidão das declarações fornecidas.
 
@@ -160,7 +164,7 @@ Haverá ainda a considerar a necessidade de prever categorias que permitam reagr
 
 O fabricante de alimentos compostos poderá fornecer ao criador informações complementares, diferentes das expressamente previstas no presente diploma, como indicações obrigatórias ou facultativas, informações essas que devem respeitar determinadas condições ou restrições de forma a assegurar a concorrência leal entre os fabricantes e garantir uma informação objectiva ao criador.
 
-Por fim, é necessário precisar as diferentes formas de acondicionamento de alimentos compostos para animais e de garantir as indicações previstas nas disposições de rotulagem, tendo em conta as novas Directivas n.os <a href="eurlex.asp?ano=2000&id=300L0016" title="Link para Directiva da Comunidade Europeia">2000/16/CE</a> e <a href="eurlex.asp?ano=2002&id=302L0002" title="Link para Directiva da Comunidade Europeia">2002/2/CE</a>, que se torna necessário transpor para o direito nacional, no âmbito do presente diploma.
+Por fim, é necessário precisar as diferentes formas de acondicionamento de alimentos compostos para animais e de garantir as indicações previstas nas disposições de rotulagem, tendo em conta as novas Directivas n.os 2000/16/CE e 2002/2/CE, que se torna necessário transpor para o direito nacional, no âmbito do presente diploma.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açores e da Madeira.
 
@@ -172,7 +176,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0016" title="Link para Directiva da Comunidade Europeia">2000/16/CE</a>, do Parlamento Europeu e do Conselho, de 10 de Abril, que altera as Directivas n.os <a href="eurlex.asp?ano=1979&id=379L0373" title="Link para Directiva da Comunidade Europeia">79/373/CEE</a>, do Conselho, de 2 de Abril, relativa à comercialização de alimentos compostos para animais, e <a href="eurlex.asp?ano=1996&id=396L0025" title="Link para Directiva da Comunidade Europeia">96/25/CE</a>, do Conselho, de 29 de Abril, relativa à circulação de matérias-primas para alimentação animal, e a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0002" title="Link para Directiva da Comunidade Europeia">2002/2/CE</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que altera a citada Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0373" title="Link para Directiva da Comunidade Europeia">79/373/CEE</a> e revoga a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0357" title="Link para Directiva da Comunidade Europeia">91/357/CEE</a>, da Comissão, de 13 de Junho, que fixa as categorias de matérias-primas que podem ser utilizadas na rotulagem dos alimentos compostos destinados a animais, com excepção dos animais de companhia.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 2000/16/CE, do Parlamento Europeu e do Conselho, de 10 de Abril, que altera as Directivas n.os 79/373/CEE, do Conselho, de 2 de Abril, relativa à comercialização de alimentos compostos para animais, e 96/25/CE, do Conselho, de 29 de Abril, relativa à circulação de matérias-primas para alimentação animal, e a Directiva n.º 2002/2/CE, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que altera a citada Directiva n.º 79/373/CEE e revoga a Directiva n.º 91/357/CEE, da Comissão, de 13 de Junho, que fixa as categorias de matérias-primas que podem ser utilizadas na rotulagem dos alimentos compostos destinados a animais, com excepção dos animais de companhia.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

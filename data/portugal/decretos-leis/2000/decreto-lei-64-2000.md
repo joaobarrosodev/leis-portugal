@@ -92,18 +92,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/64/2000/p/cons/20250814/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-176750066
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-176750066
-  retrieved_at: '2026-10-22T13:28:29Z'
+  retrieved_at: '2026-12-18T10:09:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-09T00:00:00Z'
 integrity:
-  source_sha256: 91b5f145d2a3c3c9aa544f2540f3d59ecc54d3dce4d919833d783cce48143c3f
+  source_sha256: adb39473f022f75b414bb2e8378022a30e659a67353b4366e1c1d02a595d1916
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:28:29Z'
+  generated_at: '2026-12-18T10:09:25Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-64-2000.versoes.json.
 reuse:
   status: permitted
@@ -148,6 +148,10 @@ relationships:
   target: celex:31998L0058
   label: null
   source: http://data.europa.eu/eli/dir/1998/58/oj
+- type: transposes
+  target: celex:31998L0058
+  label: null
+  source: null
 article_structure:
   article_count: 12
   section_count: 5
@@ -157,24 +161,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:28:29Z'
+  checked_at: '2026-12-18T10:09:25Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 64/2000
 
-Decreto-Lei n.º 64/2000
-
-de 22 de Abril
-
-Com a assinatura e ratificação da Convenção Europeia Relativa à Protecção dos Animais nos Locais de Criação por parte dos Estados membros da União Europeia e a sua aprovação pela Decisão n.º <a href="eurlex.asp?ano=1978&id=378D0923" title="Link para Decisão da Comunidade Europeia">78/923/CEE</a>, ficaram os Estados membros, incluindo Portugal, vinculados ao respeito pelos princípios ali estabelecidos.
+Com a assinatura e ratificação da Convenção Europeia Relativa à Protecção dos Animais nos Locais de Criação por parte dos Estados membros da União Europeia e a sua aprovação pela Decisão n.º 78/923/CEE, ficaram os Estados membros, incluindo Portugal, vinculados ao respeito pelos princípios ali estabelecidos.
 
 Tais princípios incidem no alojamento, alimentação e cuidados apropriados às necessidades fisiológicas e etológicas dos animais de interesse pecuário, de acordo com a experiência prática e os conhecimentos científicos.
 
 Atendendo à necessidade de se estabelecerem normas mínimas comuns relativas à protecção dos animais nas explorações pecuárias, de modo a não falsear as condições de concorrência, a permitir um desenvolvimento racional da produção e a facilitar a organização do comércio de animais, tendo em conta, nomeadamente, as disposições em matéria de bem-estar já existentes na regulamentação nacional;
 
-Havendo, ainda, necessidade de transpor para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0058" title="Link para Directiva da Comunidade Europeia">98/58/CE</a>, do Conselho, de 20 de Julho, relativa à protecção dos animais nas explorações pecuárias;
+Havendo, ainda, necessidade de transpor para a ordem jurídica nacional a Directiva n.º 98/58/CE, do Conselho, de 20 de Julho, relativa à protecção dos animais nas explorações pecuárias;
 
 Ouvidos os órgãos de governo próprios das Regiões Autónomas dos Açores e da Madeira;
 
@@ -186,7 +186,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0058" title="Link para Directiva da Comunidade Europeia">98/58/CE</a>, do Conselho, de 20 de Julho, estabelecendo as normas mínimas de protecção dos animais nas explorações pecuárias.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 98/58/CE, do Conselho, de 20 de Julho, estabelecendo as normas mínimas de protecção dos animais nas explorações pecuárias.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

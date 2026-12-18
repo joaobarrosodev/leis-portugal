@@ -44,16 +44,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1999-05-13'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-162-99.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2025-07-08'
   versions:
   - date: '1999-05-13'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/162/1999/p/cons/19990531/pt/html
@@ -68,19 +73,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/162/1999/p/cons/19990531/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34473875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34473875
-  retrieved_at: '2026-10-22T13:31:42Z'
+  retrieved_at: '2026-12-18T10:08:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-07-08T00:00:00Z'
 integrity:
-  source_sha256: 4186e93eda1a69feefe0097a3a682f0ae53eca1ab45f8247089f576d8ed76c88
+  source_sha256: 9816420c8126f05ebcb3eb0134ff942cd36c926e6e9461697aee47bd8836f338
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:31:42Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-162-99.versoes.json.
+  generated_at: '2026-12-18T10:08:23Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-162-99.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -116,7 +121,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:31:42Z'
+  checked_at: '2026-12-18T10:08:23Z'
   warnings: []
   errors: []
 ---
@@ -127,7 +132,7 @@ O Decreto-Lei n.º 138/90, de 26 Abril, regula a forma e a obrigatoriedade de in
 
 O regime vigente, resultante de directivas comunitárias, vinha-se revelando, contudo, de aplicação complexa, nomeadamente no que se refere à ligação entre a indicação do preço por unidade de medida dos produtos e a sua pré-embalagem em quantidades ou capacidades preestabelecidas correspondentes aos valores das gamas.
 
-A nova Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0006" title="Link para Directiva da Comunidade Europeia">98/6/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à defesa dos consumidores em matéria de indicação dos preços dos produtos oferecidos aos consumidores, ao abandonar tal ligação em favor de um mecanismo mais simplificado no interesse do consumidor, implica que agora venham a introduzir-se as indispensáveis alterações ao mencionado diploma, tendo em vista não só a harmonização da legislação nacional às regras comunitárias mas também um mais transparente funcionamento do mercado, já que apenas o acesso a uma informação correcta por parte do consumidor possibilita a este uma livre escolha, a qual, por sua vez, terá de estar sempre presente para que se possa falar de uma concorrência sã entre as empresas e os produtos.
+A nova Directiva n.º 98/6/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à defesa dos consumidores em matéria de indicação dos preços dos produtos oferecidos aos consumidores, ao abandonar tal ligação em favor de um mecanismo mais simplificado no interesse do consumidor, implica que agora venham a introduzir-se as indispensáveis alterações ao mencionado diploma, tendo em vista não só a harmonização da legislação nacional às regras comunitárias mas também um mais transparente funcionamento do mercado, já que apenas o acesso a uma informação correcta por parte do consumidor possibilita a este uma livre escolha, a qual, por sua vez, terá de estar sempre presente para que se possa falar de uma concorrência sã entre as empresas e os produtos.
 
 Assim, introduz-se uma nova excepção à obrigatoriedade de indicação do preço por unidade de medida, sendo abolidas outras que, estando relacionadas com o conteúdo de anteriores directivas, deixaram de ter razão de ser. No que respeita às formas de indicação dos preços dos produtos, clarifica-se a obrigatoriedade de indicação do preço a pronto pagamento nas vendas a prestações. Sempre que a publicidade mencione os preços de bens ou serviços, deve indicar o preço expresso em moeda com curso legal em Portugal, incluindo impostos e taxas. Relativamente à indicação do preço dos serviços, exige-se que estes, ao serem indicados, se refiram ao preço total expresso em moeda portuguesa, devendo também incluir taxas e impostos. Deixa de estar dependente de portaria a obrigatoriedade de indicação dos preços dos serviços, podendo, contudo, o Governo fixar os termos em que essa obrigação deve ser cumprida.
 
@@ -317,6 +322,18 @@ Mantêm-se em vigor as portarias publicadas ao abrigo do preceituado no n.º 4 d
 
 O Decreto-Lei n.º 138/90, de 26 de Abril, com as alterações introduzidas pelo presente diploma, é republicado em anexo.
 
+Visto e aprovado em Conselho de Ministros de 11 de Março de 1999. - António Manuel de Oliveira Guterres - António Luciano Pacheco de Sousa Franco - Joaquim Augusto Nunes de Pina Moura - José Sócrates Carvalho Pinto de Sousa.
+
+Promulgado em 29 de Abril de 1999.
+
+Publique-se.
+
+O Presidente da República, JORGE SAMPAIO.
+
+Referendado em 4 de Maio de 1999.
+
+O Primeiro-Ministro, António Manuel de Oliveira Guterres.
+
 ## Anexo
 
 ###### Artigo 1.º — Indicação de preços
@@ -427,11 +444,13 @@ c) «Lista» todo o suporte onde sejam indicados os preços de vários bens ou s
 
 ###### Artigo 6.º — Publicidade
 
-1 - A publicidade, sempre que mencione preços de bens ou serviços, deve respeitar as regras referidas no presente diploma e indicar de forma clara e perfeitamente visível o preço expresso em moeda com curso legal em Portugal, incluindo taxas e impostos.
+1 - A publicidade, sempre que mencione preços de bens ou serviços, deve respeitar as regras referidas no presente diploma e indicar de forma clara e perfeitamente visível o preço total expresso em moeda com curso legal em Portugal, incluindo taxas e impostos.
 
 2 - A publicidade escrita ou impressa e os catálogos, quando mencionem o preço de venda dos géneros alimentares e produtos não alimentares referidos no n.º 1 do artigo 1.º, devem igualmente conter, nos mesmos termos do número anterior, a indicação do preço da unidade de medida, excepto se, por força do presente diploma, o género ou produto publicitado ou constante de catálogo estiver dispensado dessa informação.
 
 3 - Para os efeitos do n.º 1, sempre que se justifique, pode o Governo, através de portaria, regulamentar a publicitação dos preços dos bens e serviços.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 10-AF/99 - Diário da República n.º 126/1999, 2º Suplemento, Série I-A de 1999-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-af-1999-692257), produz efeitos a partir de 1999-05-18
 
 ###### Artigo 7.º — Venda em conjunto e por lotes
 

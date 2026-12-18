@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/269/2002/p/cons/20051104/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-169352997
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-169352997
-  retrieved_at: '2026-10-22T12:44:47Z'
+  retrieved_at: '2026-12-18T10:10:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: fcfa62ba76e520d7411767f61110fd95dab7133f1db83df7258ce98dff041e98
+  source_sha256: e1c2928bef007afb8f0f6338235c020f5e6681e4db70c1250e41fe8f4dd33d52
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:44:47Z'
+  generated_at: '2026-12-18T10:10:55Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-269-2002.versoes.json.
 reuse:
   status: permitted
@@ -136,6 +136,10 @@ relationships:
   target: celex:32001R0466
   label: null
   source: http://data.europa.eu/eli/reg/2001/466/oj
+- type: transposes
+  target: celex:32001L0022
+  label: null
+  source: null
 article_structure:
   article_count: 4
   section_count: 2
@@ -145,26 +149,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:44:47Z'
+  checked_at: '2026-12-18T10:10:55Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 269/2002
 
-Decreto-Lei n.º 269/2002
+O Decreto-Lei n.º 132/2000, de 13 de Julho, ao transpor para o direito nacional as Directivas n.os 85/591/CEE, 89/397/CEE e 93/99/CEE, do Conselho, respectivamente de 20 de Dezembro, de 14 de Junho e de 29 de Outubro, estabeleceu as regras aplicáveis ao exercício do controlo oficial dos géneros alimentícios e criou o sistema de normas de qualidade para os laboratórios nacionais acreditados e avaliados efectuarem as análises no âmbito do referido controlo, tendo ainda fixado os critérios a que deve obedecer a validação dos métodos de análise a utilizar no controlo oficial.
 
-de 27 de Novembro
+O Regulamento (CEE) n.º 315/93, do Conselho, de 8 de Fevereiro, estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios e prevê que, a fim de proteger a saúde pública, devam ser fixados teores máximos para certos contaminantes presentes nos géneros alimentícios.
 
-O Decreto-Lei n.º 132/2000, de 13 de Julho, ao transpor para o direito nacional as Directivas n.os <a href="eurlex.asp?ano=1985&id=385L0591" title="Link para Directiva da Comunidade Europeia">85/591/CEE</a>, <a href="eurlex.asp?ano=1989&id=389L0397" title="Link para Directiva da Comunidade Europeia">89/397/CEE</a> e <a href="eurlex.asp?ano=1993&id=393L0099" title="Link para Directiva da Comunidade Europeia">93/99/CEE</a>, do Conselho, respectivamente de 20 de Dezembro, de 14 de Junho e de 29 de Outubro, estabeleceu as regras aplicáveis ao exercício do controlo oficial dos géneros alimentícios e criou o sistema de normas de qualidade para os laboratórios nacionais acreditados e avaliados efectuarem as análises no âmbito do referido controlo, tendo ainda fixado os critérios a que deve obedecer a validação dos métodos de análise a utilizar no controlo oficial.
-
-O Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0315" title="Link para Regulamento da Comunidade Europeia">315/93</a>, do Conselho, de 8 de Fevereiro, estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios e prevê que, a fim de proteger a saúde pública, devam ser fixados teores máximos para certos contaminantes presentes nos géneros alimentícios.
-
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0466" title="Link para Regulamento da Comunidade Europeia">466/2001</a>, da Comissão, de 8 de Março, fixa os teores máximos para certos contaminantes presentes nos géneros alimentícios, nomeadamente para o chumbo, cádmio, mercúrio e 3-monocloropropano-1,2-diol (3-MCPD).
+O Regulamento (CE) n.º 466/2001, da Comissão, de 8 de Março, fixa os teores máximos para certos contaminantes presentes nos géneros alimentícios, nomeadamente para o chumbo, cádmio, mercúrio e 3-monocloropropano-1,2-diol (3-MCPD).
 
 A colheita de amostras desempenha, no entanto, um papel muito importante na obtenção de resultados representativos para a determinação dos teores de contaminantes que se podem apresentar distribuídos de forma muito heterogénea nos lotes e, por isso, devem fixar-se critérios específicos de amostra e análise a fim de assegurar que os laboratórios encarregues do controlo utilizem métodos de análise com um nível de eficácia comparável.
 
-A Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0022" title="Link para Directiva da Comunidade Europeia">2001/22/CE</a>, de 8 de Março, que ora importa transpor para a ordem jurídica nacional, estabelece os métodos de colheita de amostras e de análise para o controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-monocloropropano-1,2-diol (3-MCPD) presentes nos géneros alimentícios.
+A Directiva n.º 2001/22/CE, de 8 de Março, que ora importa transpor para a ordem jurídica nacional, estabelece os métodos de colheita de amostras e de análise para o controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-monocloropropano-1,2-diol (3-MCPD) presentes nos géneros alimentícios.
 
 Assim:
 
@@ -172,7 +172,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0022" title="Link para Directiva da Comunidade Europeia">2001/22/CE</a>, da Comissão, de 8 de Março, que estabelece os métodos de colheita de amostras e de análise para o controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-MCPD presentes nos géneros alimentícios.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2001/22/CE, da Comissão, de 8 de Março, que estabelece os métodos de colheita de amostras e de análise para o controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-MCPD presentes nos géneros alimentícios.
 
 ###### Artigo 2.º — Métodos de colheita de amostras
 
@@ -204,7 +204,7 @@ O Primeiro-Ministro, José Manuel Durão Barroso.
 
 Métodos de colheita de amostras para o controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-MCPD em determinados géneros alimentícios.
 
-1 - Objectivo e âmbito de aplicação. - As amostras destinadas ao controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-MCPD em géneros alimentícios devem ser colhidas em conformidade com os métodos a seguir indicados. As amostras globais assim obtidas devem ser consideradas representativas dos lotes ou dos sublotes de onde provêm. A observância dos teores máximos estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0466" title="Link para Regulamento da Comunidade Europeia">466/2001</a> será fixada com base nos teores determinados nas amostras de laboratório.
+1 - Objectivo e âmbito de aplicação. - As amostras destinadas ao controlo oficial dos teores de chumbo, cádmio, mercúrio e 3-MCPD em géneros alimentícios devem ser colhidas em conformidade com os métodos a seguir indicados. As amostras globais assim obtidas devem ser consideradas representativas dos lotes ou dos sublotes de onde provêm. A observância dos teores máximos estabelecidos no Regulamento (CE) n.º 466/2001 será fixada com base nos teores determinados nas amostras de laboratório.
 
 2 - Definições:
 
@@ -272,7 +272,7 @@ Qualquer que seja o procedimento utilizado, devem ter-se em conta os seguintes p
 
 Moluscos bivalves, crustáceos e pequenos peixes: quando estes são normalmente comidos inteiros, as vísceras devem ser incluídas no material a analisar;
 
-Produtos hortícolas: só se deve analisar a parte comestível, tendo em conta as exigências do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0466" title="Link para Regulamento da Comunidade Europeia">466/2001</a>.
+Produtos hortícolas: só se deve analisar a parte comestível, tendo em conta as exigências do Regulamento (CE) n.º 466/2001.
 
 3 - Método de análise a utilizar pelo laboratório e requisitos de controlo do laboratório:
 
@@ -296,7 +296,7 @@ HORRAT(índice R) = o valor observado de RSD(índice R) dividido pelo valor de R
 
 3.2 - Requisitos gerais. - Os métodos de análise utilizados para o controlo dos géneros alimentícios devem cumprir, na medida do possível, o disposto nos n.os 1 e 2 do artigo 18.º do Decreto-Lei n.º 132/2000, de 13 de Julho.
 
-No que respeita à análise do chumbo no vinho, o método encontra-se descrito no capítulo 35 do anexo do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2676" title="Link para Regulamento da Comunidade Europeia">2676/90</a>, da Comissão, que determina os métodos de análise comunitários aplicáveis no sector do vinho.
+No que respeita à análise do chumbo no vinho, o método encontra-se descrito no capítulo 35 do anexo do Regulamento (CEE) n.º 2676/90, da Comissão, que determina os métodos de análise comunitários aplicáveis no sector do vinho.
 
 3.3 - Requisitos específicos:
 
@@ -348,7 +348,7 @@ O resultado analítico é registado, corrigido ou não. O modo de registo e a ta
 
 3.5 - Normas de qualidade aplicáveis aos laboratórios. - Os laboratórios devem cumprir o disposto no Decreto-Lei n.º 132/2000, de 13 de Julho.
 
-3.6 - Expressão dos resultados. - Os resultados devem ser expressos nas mesmas unidades que os teores máximos estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0466" title="Link para Regulamento da Comunidade Europeia">466/2001</a>.
+3.6 - Expressão dos resultados. - Os resultados devem ser expressos nas mesmas unidades que os teores máximos estabelecidos no Regulamento (CE) n.º 466/2001.
 
 Referências
 

@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/353-a/2013/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-105774326
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-105774326
-  retrieved_at: '2026-10-22T12:09:57Z'
+  retrieved_at: '2026-12-18T10:33:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2d93a32120b4dc4db97968b2fcb6922e728b7acd93666a9c8c57ead8be0f564a
+  source_sha256: 0c68be97a8ce938e83779b96857c9ee79e1c5c1e868b249cd8ce4e4ed6810d2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:09:57Z'
+  generated_at: '2026-12-18T10:33:38Z'
   notes: 3 versão(ões); histórico completo em portaria-353-a-2013.versoes.json.
 reuse:
   status: permitted
@@ -123,6 +123,10 @@ relationships:
   target: celex:32010L0031
   label: null
   source: http://data.europa.eu/eli/dir/2010/31/oj
+- type: transposes
+  target: celex:32010L0031
+  label: null
+  source: null
 article_structure:
   article_count: 2
   section_count: 1
@@ -132,18 +136,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:09:57Z'
+  checked_at: '2026-12-18T10:33:38Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 353-A/2013
 
-Portaria n.º 353-A/2013
-
 de 4 de dezembro
 
-O Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0031" title="Link para Directiva da Comunidade Europeia">2010/31/UE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.
+O Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º 2010/31/UE, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.
 
 Importa agora, no desenvolvimento daquele decreto-lei, determinar os valores mínimos de caudal de ar novo por espaço, bem como os limiares de proteção e as condições de referência para os poluentes do ar interior dos edifícios de comércio e serviços novos, sujeitos a grande intervenção e existentes e a respetiva metodologia de avaliação.
 
@@ -508,5 +510,7 @@ Tabela I.12 - Condições específicas para verificação da conformidade de fun
 1 - A análise dos poluentes físico-químicos constantes das tabelas I.08 e I.10 e I.11, deve ser efetuada recorrendo a sistemas de medição que respeitem as normas CEN, ou na sua ausência, normas ISO, normas nacionais ou internacionais.
 
 2 - As análises microbiológicas (fungos, bactérias e legionella) devem ser realizadas por laboratórios acreditados ou por quaisquer laboratórios que participem anualmente em Ensaios de Comparação Interlaboratorial (ECI) organizados pelas entidades nacionais reconhecidas para o efeito.
+
+> Nota: [Artigo 45.º, Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704) A presente Portaria encontra-se revogada, na sua redação atual, salvo o disposto no n.º 1 do ponto 4.1., do n.º 1 do ponto 4.2. e no n.º 2 do ponto 4.3. do presente anexo, no respeitante a Legionella;
 
 > Retificado pelo/a [Declaração de Retificação n.º 2/2014 - Diário da República n.º 22/2014, Série I de 2014-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2014-570721), em vigor a partir de 2014-02-05

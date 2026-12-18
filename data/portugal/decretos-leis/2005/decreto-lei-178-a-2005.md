@@ -96,7 +96,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/178-a/2005/p/cons/20250325/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34490175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34490175
-  retrieved_at: '2026-10-22T11:45:20Z'
+  retrieved_at: '2026-12-18T10:13:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -107,7 +107,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:20Z'
+  generated_at: '2026-12-18T10:13:44Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-178-a-2005.versoes.json.
 reuse:
   status: permitted
@@ -193,6 +193,14 @@ relationships:
   target: celex:32020R0683
   label: null
   source: null
+- type: transposes
+  target: celex:31999L0037
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0127
+  label: null
+  source: null
 article_structure:
   article_count: 28
   section_count: 6
@@ -202,7 +210,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:20Z'
+  checked_at: '2026-12-18T10:13:44Z'
   warnings: []
   errors: []
 ---
@@ -225,7 +233,7 @@ Aproveitou-se ainda o presente decreto-lei para simplificar procedimentos relati
 
 Assim, por um lado, elimina-se a competência territorial das conservatórias de registo automóvel. O cidadão passa agora a poder requerer junto de qualquer uma delas a prática de actos de registo de veículos, quando antes a conservatória escolhida para o primeiro acto de registo era a competente para os actos de registo posteriores referentes ao mesmo veículo, podendo as restantes servir de intermediárias no envio dos pedidos, solução que gerava frequentes delongas na emissão do título de registo de propriedade. Por outro, alarga-se o conjunto de actos que pode ser praticado pelos ajudantes e escriturários das conservatórias no registo automóvel, desconcentrando assim competências até então cometidas ao conservador e permitindo que a resposta aos pedidos do interessado possa ser o mais imediata possível. Além disso, acolhe-se a possibilidade de entrega de pedidos de registo que abranjam mais de um veículo e, por fim, adoptam-se várias disposições destinadas a permitir, no futuro, a apresentação de pedido de registo on-line e a sua tramitação por via electrónica na conservatória.
 
-Com a aprovação do projecto «Documento único automóvel» procede-se à transposição da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0037" title="Link para Directiva da Comunidade Europeia">1999/37/CE</a>, do Conselho, de 29 de Abril, com a redacção dada pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0127" title="Link para Directiva da Comunidade Europeia">2003/127/CE</a>, da Comissão, de 23 de Dezembro, relativa aos documentos de matrícula dos veículos.
+Com a aprovação do projecto «Documento único automóvel» procede-se à transposição da Directiva n.º 1999/37/CE, do Conselho, de 29 de Abril, com a redacção dada pela Directiva n.º 2003/127/CE, da Comissão, de 23 de Dezembro, relativa aos documentos de matrícula dos veículos.
 
 Assim:
 
@@ -235,7 +243,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei aprova o projecto «Documento único automóvel», criando o certificado de matrícula e transpondo para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0037" title="Link para Directiva da Comunidade Europeia">1999/37/CE</a>, do Conselho, de 29 de Abril, com a redacção dada pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0127" title="Link para Directiva da Comunidade Europeia">2003/127/CE</a>, da Comissão, de 23 de Dezembro, relativa aos documentos de matrícula dos veículos.
+O presente decreto-lei aprova o projecto «Documento único automóvel», criando o certificado de matrícula e transpondo para a ordem jurídica nacional a Directiva n.º 1999/37/CE, do Conselho, de 29 de Abril, com a redacção dada pela Directiva n.º 2003/127/CE, da Comissão, de 23 de Dezembro, relativa aos documentos de matrícula dos veículos.
 
 ###### Artigo 2.º — Âmbito
 
@@ -1191,7 +1199,7 @@ Versão (se disponível);
 
 (V.8) Consumo de combustível em ciclo combinado (em l/100 km);
 
-(V.9) Indicação da classe ambiental de homologação CE; referência da versão aplicável por força da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0220" title="Link para Directiva da Comunidade Europeia">70/220/CEE</a> ou da Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0077" title="Link para Directiva da Comunidade Europeia">88/77/CEE</a>;
+(V.9) Indicação da classe ambiental de homologação CE; referência da versão aplicável por força da Directiva n.º 70/220/CEE ou da Directiva n.º 88/77/CEE;
 
 (V.10) Classe de emissões de CO2 de veículos pesados determinada no momento da primeira matrícula, nos termos do artigo 7.º-GA, n.º 2, da Diretiva 1999/62/CE, do Parlamento Europeu e do Conselho, relativa à aplicação de imposições aos veículos pesados de mercadorias pela utilização de certas infraestruturas.
 
@@ -1455,7 +1463,7 @@ Erro de estado VPP - bloco-S: não utilizado.
 
 3.8.1 - Se for utilizado em conformidade com as especificações ambientais e eléctricas, o cartão deve funcionar correctamente durante um período de 10 anos, pelo que os materiais utilizados no cartão devem ser seleccionados de forma a garantir esse período de vida.
 
-3.9 - Características eléctricas. - Durante o seu funcionamento, os cartões devem cumprir o disposto na Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0054" title="Link para Directiva da Comunidade Europeia">95/54/CE</a>, da Comissão, relativa à compatibilidade electromagnética e estar protegidos contra as descargas electrostáticas.
+3.9 - Características eléctricas. - Durante o seu funcionamento, os cartões devem cumprir o disposto na Directiva n.º 95/54/CE, da Comissão, relativa à compatibilidade electromagnética e estar protegidos contra as descargas electrostáticas.
 
 3.10 - Estrutura do ficheiro:
 

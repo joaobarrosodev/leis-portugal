@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/220/2012/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-155903178
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-155903178
-  retrieved_at: '2026-10-22T12:37:34Z'
+  retrieved_at: '2026-12-18T10:23:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6ed8affcac7de02d0f11143111d41c11cb06b9d222eeb36f157e5c5fdd77bd74
+  source_sha256: 22f6c65459a3b7a54d004fa80b89585b9167f5e2e0af8ddd3e81cfca85daa38c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:34Z'
+  generated_at: '2026-12-18T10:23:37Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-220-2012.versoes.json.
 reuse:
   status: permitted
@@ -145,18 +145,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:34Z'
+  checked_at: '2026-12-18T10:23:37Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 220/2012
 
-Decreto-Lei n.º 220/2012
-
 de 10 de outubro
 
-O presente decreto-lei estabelece as disposições necessárias à aplicação na ordem jurídica nacional do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas (Regulamento CLP), que altera e revoga as Diretivas n.os <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de junho, e <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de maio, e altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>, do Parlamento Europeu e do Conselho, de 18 de dezembro.
+O presente decreto-lei estabelece as disposições necessárias à aplicação na ordem jurídica nacional do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas (Regulamento CLP), que altera e revoga as Diretivas n.os 67/548/CEE, do Conselho, de 27 de junho, e 1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de maio, e altera o Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro.
 
 O Regulamento CLP harmoniza as disposições e os critérios relativos à classificação e rotulagem de substâncias, misturas e determinados artigos específicos na União Europeia, tendo em conta os critérios de classificação e as regras de rotulagem do Sistema Mundial Harmonizado de Classificação e Rotulagem de Produtos Químicos, bem como a experiência acumulada da aplicação da legislação comunitária sobre substâncias químicas, com o objetivo de assegurar, por um lado, um elevado nível de proteção da saúde humana e do ambiente e, por outro lado, a livre circulação de substâncias e misturas químicas e de determinados artigos específicos, de modo a reforçar simultaneamente a competitividade e a inovação.
 
@@ -166,9 +164,9 @@ Deste modo, o presente decreto-lei dá cumprimento ao artigo 43.º do Regulament
 
 Para além disso, define-se o organismo responsável pela receção das informações relativas à resposta de emergência na área da saúde e estabelece-se que, nos termos dos artigos 44.º e 45.º do Regulamento CLP, o serviço nacional de assistência, previsto no Decreto-Lei n.º 293/2009, de 13 de outubro, procede ao aconselhamento de todas as partes interessadas sobre as respetivas responsabilidades e obrigações.
 
-O Regulamento CLP substitui toda a legislação em vigor, em matéria de classificação, embalagem e rotulagem de substâncias perigosas (respeitante à Diretiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>) e de preparações perigosas (respeitante à Diretiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>), prevendo uma implementação faseada: aplica-se desde 1 de dezembro de 2010 às substâncias e a partir de 1 de junho de 2015 às misturas, anteriormente designadas por preparações.
+O Regulamento CLP substitui toda a legislação em vigor, em matéria de classificação, embalagem e rotulagem de substâncias perigosas (respeitante à Diretiva n.º 67/548/CEE) e de preparações perigosas (respeitante à Diretiva n.º 1999/45/CE), prevendo uma implementação faseada: aplica-se desde 1 de dezembro de 2010 às substâncias e a partir de 1 de junho de 2015 às misturas, anteriormente designadas por preparações.
 
-Nos termos do artigo 60.º do Regulamento CLP, a efetiva revogação da Diretiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a> e da Diretiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a> apenas terá efeito a partir de 1 de junho de 2015, pelo que é adotada no presente decreto-lei uma norma de direito transitório, que articula a produção dos seus efeitos com o regime de implementação faseada consagrado no Regulamento CLP.
+Nos termos do artigo 60.º do Regulamento CLP, a efetiva revogação da Diretiva n.º 67/548/CEE e da Diretiva n.º 1999/45/CE apenas terá efeito a partir de 1 de junho de 2015, pelo que é adotada no presente decreto-lei uma norma de direito transitório, que articula a produção dos seus efeitos com o regime de implementação faseada consagrado no Regulamento CLP.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -178,7 +176,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei assegura a execução na ordem jurídica interna das obrigações decorrentes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas, adiante designado por Regulamento CLP, que altera e revoga as Diretivas n.os <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a> e <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a> e altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>, adiante designado por Regulamento REACH.
+O presente decreto-lei assegura a execução na ordem jurídica interna das obrigações decorrentes do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas, adiante designado por Regulamento CLP, que altera e revoga as Diretivas n.os 67/548/CEE e 1999/45/CE e altera o Regulamento (CE) n.º 1907/2006, adiante designado por Regulamento REACH.
 
 ###### Artigo 2.º — Autoridades competentes
 

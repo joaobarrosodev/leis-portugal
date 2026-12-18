@@ -90,7 +90,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/35/2005/p/cons/20090713/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34548975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34548975
-  retrieved_at: '2026-10-22T11:51:59Z'
+  retrieved_at: '2026-12-18T10:13:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -101,7 +101,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:51:59Z'
+  generated_at: '2026-12-18T10:13:59Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-35-2005.versoes.json.
 reuse:
   status: permitted
@@ -179,6 +179,14 @@ relationships:
   target: celex:32003L0051
   label: null
   source: http://data.europa.eu/eli/dir/2003/51/oj
+- type: transposes
+  target: celex:32001L0065
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0051
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 1
@@ -188,18 +196,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:51:59Z'
+  checked_at: '2026-12-18T10:13:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 35/2005
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0051" title="Link para Directiva da Comunidade Europeia">2003/51/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que altera as Directivas n.os <a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a>, <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, <a href="eurlex.asp?ano=1986&id=386L0635" title="Link para Directiva da Comunidade Europeia">86/635/CEE</a> e <a href="eurlex.asp?ano=1991&id=391L0674" title="Link para Directiva da Comunidade Europeia">91/674/CEE</a>, do Conselho, relativas às contas anuais e às contas consolidadas de certas formas de sociedades, bancos e outras instituições financeiras e empresas de seguros, e visa assegurar a coerência entre a legislação contabilística comunitária e as Normas Internacionais de Contabilidade (NIC), em vigor desde 1 de Maio de 2002.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2003/51/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, que altera as Directivas n.os 78/660/CEE, 83/349/CEE, 86/635/CEE e 91/674/CEE, do Conselho, relativas às contas anuais e às contas consolidadas de certas formas de sociedades, bancos e outras instituições financeiras e empresas de seguros, e visa assegurar a coerência entre a legislação contabilística comunitária e as Normas Internacionais de Contabilidade (NIC), em vigor desde 1 de Maio de 2002.
 
 Com o objectivo de criar um quadro jurídico integrado no novo regime contabilístico de origem comunitária, estabelece-se ainda a possibilidade, prevista no Regulamento n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, relativa à aplicação das NIC às entidades sujeitas ao Plano Oficial de Contabilidade (POC) e às entidades que, nas restantes situações, tenham contas consolidadas, bem como, no que se refere às contas individuais, quando as entidades estejam incluídas no âmbito de sociedades que já elaborem as suas contas consolidadas de acordo com as NIC.
 
-Quanto à Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0051" title="Link para Directiva da Comunidade Europeia">2003/51/CE</a>, também designada por Directiva da Modernização Contabilística, encontra-se no seguimento da estratégia gizada no mencionado Regulamento n.º 1606/2002.
+Quanto à Directiva n.º 2003/51/CE, também designada por Directiva da Modernização Contabilística, encontra-se no seguimento da estratégia gizada no mencionado Regulamento n.º 1606/2002.
 
 Tendo em conta que as contas anuais e consolidadas das sociedades não abrangidas pelas NIC continuarão a basear-se no direito nacional resultante da transposição das directivas comunitárias, enquanto fonte primária dos requisitos contabilísticos a respeitar, é importante assegurar a igualdade das condições de concorrência relativamente às sociedades que apliquem as NIC.
 
@@ -209,11 +217,11 @@ Nestes termos, há que exigir que estes apresentem uma exposição fiel da evolu
 
 Adicionalmente, pretende-se assegurar uma maior coerência na elaboração e apresentação do documento de certificação legal das contas, introduzindo, no respectivo formato e conteúdo, alterações consentâneas com as melhores práticas actuais a nível internacional.
 
-Com a transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0051" title="Link para Directiva da Comunidade Europeia">2003/51/CE</a> são alterados os Decretos-Leis n.os 238/91, de 2 de Julho, 36/92, de 28 de Março, e 147/94, de 25 de Maio, relativos à obrigatoriedade de consolidação de contas para, respectivamente, as entidades que adoptem o POC, as instituições sujeitas à supervisão do Banco de Portugal e as sociedades sujeitas à supervisão do Instituto de Seguros de Portugal.
+Com a transposição da Directiva n.º 2003/51/CE são alterados os Decretos-Leis n.os 238/91, de 2 de Julho, 36/92, de 28 de Março, e 147/94, de 25 de Maio, relativos à obrigatoriedade de consolidação de contas para, respectivamente, as entidades que adoptem o POC, as instituições sujeitas à supervisão do Banco de Portugal e as sociedades sujeitas à supervisão do Instituto de Seguros de Portugal.
 
 Nesse contexto, aproveitou-se a oportunidade para introduzir outras alterações no Decreto-Lei n.º 36/92, de 28 de Março. Em primeiro lugar, procede-se à harmonização da tipologia constante do n.º 1 do artigo 2.º com a nova tipologia constante do artigo 3.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras (RGICSF), aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro; em segundo lugar, procede-se à inclusão da Caixa Económica Montepio Geral no elenco das empresas que são obrigadas a elaborar contas consolidadas.
 
-O presente diploma altera ainda o regime contabilístico aplicável às sociedades sujeitas à supervisão do Instituto de Seguros de Portugal, em consonância com o regime já previsto no Decreto-Lei n.º 88/2004, de 20 de Abril, que transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0065" title="Link para Directiva da Comunidade Europeia">2001/65/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Setembro, que veio permitir às sociedades sujeitas à supervisão do Banco de Portugal e às que adoptem o POC a valorização pelo justo valor dos instrumentos financeiros por elas detidos.
+O presente diploma altera ainda o regime contabilístico aplicável às sociedades sujeitas à supervisão do Instituto de Seguros de Portugal, em consonância com o regime já previsto no Decreto-Lei n.º 88/2004, de 20 de Abril, que transpôs para a ordem jurídica interna a Directiva n.º 2001/65/CE, do Parlamento Europeu e do Conselho, de 27 de Setembro, que veio permitir às sociedades sujeitas à supervisão do Banco de Portugal e às que adoptem o POC a valorização pelo justo valor dos instrumentos financeiros por elas detidos.
 
 Tendo em vista a necessidade de acautelar os eventuais impactes em termos de receita fiscal decorrentes da adopção das NIC, o presente diploma prevê, relativamente às contas individuais, a obrigatoriedade de manter a contabilidade organizada de acordo com as normas contabilísticas nacionais e demais disposições legais em vigor para o respectivo sector de actividade.
 
@@ -227,7 +235,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0051" title="Link para Directiva da Comunidade Europeia">2003/51/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que altera as Directivas n.os <a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a>, <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, <a href="eurlex.asp?ano=1986&id=386L0635" title="Link para Directiva da Comunidade Europeia">83/635/CEE</a> e <a href="eurlex.asp?ano=1991&id=391L0674" title="Link para Directiva da Comunidade Europeia">91/674/CEE</a>, do Conselho, relativas às contas anuais e às contas consolidadas de certas formas de sociedades, bancos e outras instituições financeiras e empresas de seguros, e visa assegurar a coerência entre a legislação contabilística comunitária e as Normas Internacionais de Contabilidade, em vigor desde 1 de Maio de 2002.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2003/51/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, que altera as Directivas n.os 78/660/CEE, 83/349/CEE, 83/635/CEE e 91/674/CEE, do Conselho, relativas às contas anuais e às contas consolidadas de certas formas de sociedades, bancos e outras instituições financeiras e empresas de seguros, e visa assegurar a coerência entre a legislação contabilística comunitária e as Normas Internacionais de Contabilidade, em vigor desde 1 de Maio de 2002.
 
 ###### Artigo 2.º — Provisões
 
@@ -375,7 +383,7 @@ Artigo 4.º
 
 3 - ...
 
-4 - O presente artigo não é aplicável a sociedades cujos valores mobiliários sejam admitidos, ou estejam em processo de vir a ser admitidos, à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>.
+4 - O presente artigo não é aplicável a sociedades cujos valores mobiliários sejam admitidos, ou estejam em processo de vir a ser admitidos, à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º 93/22/CEE.
 
 Artigo 5.º
 
@@ -429,7 +437,7 @@ Artigo 4.º
 
 3 - ...
 
-4 - O presente artigo não é aplicável a sociedades cujos valores mobiliários sejam admitidos, ou estejam em processo de vir a ser admitidos, à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>.
+4 - O presente artigo não é aplicável a sociedades cujos valores mobiliários sejam admitidos, ou estejam em processo de vir a ser admitidos, à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º 93/22/CEE.
 
 Artigo 5.º
 
@@ -481,7 +489,7 @@ Artigo 6.º
 
 5 - ...
 
-6 - O disposto no n.º 1 não se aplica às sociedades cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>.»
+6 - O disposto no n.º 1 não se aplica às sociedades cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º 93/22/CEE.»
 
 > Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 158/2009 - Diário da República n.º 133/2009, Série I de 2009-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2009-492428), em vigor a partir de 2010-01-01
 
@@ -629,7 +637,7 @@ b) À rubrica «Ajustamentos de justo valor» corresponde uma rubrica de reserva
 
 ###### Artigo 11.º — Contas consolidadas de entidades com valores mobiliários admitidos à negociação
 
-1 - As entidades cujos valores mobiliários estejam admitidos à negociação num mercado regulamentado devem, nos termos do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, elaborar as suas contas consolidadas em conformidade com as Normas Internacionais de Contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, a partir do exercício que se inicie em 2005.
+1 - As entidades cujos valores mobiliários estejam admitidos à negociação num mercado regulamentado devem, nos termos do artigo 4.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, elaborar as suas contas consolidadas em conformidade com as Normas Internacionais de Contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, a partir do exercício que se inicie em 2005.
 
 2 - Em consequência da aplicação do disposto no número anterior, as entidades aí referidas ficam dispensadas da elaboração de contas consolidadas nos termos constantes do Plano Oficial de Contabilidade e demais regulamentação nacional aplicável.
 
@@ -637,9 +645,9 @@ b) À rubrica «Ajustamentos de justo valor» corresponde uma rubrica de reserva
 
 ###### Artigo 12.º — Extensão a outras entidades
 
-1 - As entidades obrigadas a aplicar o Plano Oficial de Contabilidade que não sejam abrangidas pelo disposto no artigo 11.º podem optar por elaborar as respectivas contas consolidadas em conformidade com as Normas Internacionais de Contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, a partir do exercício que se inicie em 2005, desde que as suas demonstrações financeiras sejam objecto de certificação legal de contas.
+1 - As entidades obrigadas a aplicar o Plano Oficial de Contabilidade que não sejam abrangidas pelo disposto no artigo 11.º podem optar por elaborar as respectivas contas consolidadas em conformidade com as Normas Internacionais de Contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, a partir do exercício que se inicie em 2005, desde que as suas demonstrações financeiras sejam objecto de certificação legal de contas.
 
-2 - As entidades obrigadas a aplicar o Plano Oficial de Contabilidade incluídas no âmbito da consolidação, quer as entidades abrangidas pelo artigo 11.º quer as que exerçam a opção prevista no número anterior, podem optar por elaborar as respectivas contas individuais em conformidade com as Normas Internacionais de Contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1606" title="Link para Regulamento da Comunidade Europeia">1606/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Julho, desde que as suas demonstrações financeiras sejam objecto de certificação legal de contas.
+2 - As entidades obrigadas a aplicar o Plano Oficial de Contabilidade incluídas no âmbito da consolidação, quer as entidades abrangidas pelo artigo 11.º quer as que exerçam a opção prevista no número anterior, podem optar por elaborar as respectivas contas individuais em conformidade com as Normas Internacionais de Contabilidade adoptadas nos termos do artigo 3.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, desde que as suas demonstrações financeiras sejam objecto de certificação legal de contas.
 
 3 - As opções referidas nos números anteriores têm carácter integral e definitivo.
 

@@ -158,18 +158,18 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/61/1994/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/1994-117822535
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/1994-117822535
-  retrieved_at: '2026-10-22T12:23:49Z'
+  retrieved_at: '2026-12-18T10:26:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 01fbd336a8620a96a73344688b6500f4d663128d4774685a8ac21c13b063ddf4
+  source_sha256: eace09c5d191f0061b58a7444fcdccf35ce0b25e51fc52c543aa3125e2010f61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:23:49Z'
+  generated_at: '2026-12-18T10:26:35Z'
   notes: 7 versão(ões); histórico completo em decreto-regulamentar-61-94.versoes.json.
 reuse:
   status: permitted
@@ -298,16 +298,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:23:49Z'
+  checked_at: '2026-12-18T10:26:35Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 61/94
-
-Decreto Regulamentar n.º 61/94
-
-de 12 de Outubro
 
 Na sequência da publicação do Decreto-Lei n.º 15/93, de 22 de Janeiro, que reviu a legislação do combate à droga, importa, tal como nesse diploma se prevê, proceder à regulamentação do disposto nos seus artigos 2.º, n.os 4 e 5, 4.º a 20.º e 65.º a 68.º
 
@@ -317,9 +313,9 @@ Tal controlo, a pôr em execução por observância não só da Convenção das 
 
 De facto, se no tocante aos estupefacientes e às substâncias psicotrópicas - constantes das tabelas I a IV anexas àquele decreto-lei - a legislação em vigor apenas carece de simples adaptações, determinadas essencialmente pela experiência do Decreto Regulamentar n.º 71/84, de 7 de Setembro, e pelo desejo de maior eficácia das medidas de controlo, já quanto aos precursores e outras substâncias utilizáveis no fabrico de droga há que prever novas regras, tendo presente o direito internacional pactício e o direito comunitário.
 
-Aproveita-se, assim, a oportunidade para transpor para o direito interno a Directiva do Conselho n.º <a href="eurlex.asp?ano=1992&id=392L0109" title="Link para Directiva da Comunidade Europeia">92/109/CEE</a>, de 14 de Dezembro, relativa à produção e colocação no mercado de certas substâncias utilizadas na produção ilegal de estupefacientes e psicotrópicos, alterada pela Directiva da Comissão n.º <a href="eurlex.asp?ano=1993&id=393L0046" title="Link para Directiva da Comunidade Europeia">93/46/CEE</a>, de 22 de Junho.
+Aproveita-se, assim, a oportunidade para transpor para o direito interno a Directiva do Conselho n.º 92/109/CEE, de 14 de Dezembro, relativa à produção e colocação no mercado de certas substâncias utilizadas na produção ilegal de estupefacientes e psicotrópicos, alterada pela Directiva da Comissão n.º 93/46/CEE, de 22 de Junho.
 
-Ao mesmo tempo, entra-se em linha de conta com a regulamentação comunitária relativa ao controlo de tais substâncias no comércio entre a Comunidade e países terceiros, nomeadamente o Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R3677" title="Link para Regulamento da Comunidade Europeia">3677/90</a>, do Conselho, de 13 de Dezembro, alterado pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0900" title="Link para Regulamento da Comunidade Europeia">900/92</a>, do Conselho, de 31 de Março, e do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R3769" title="Link para Regulamento da Comunidade Europeia">3769/92</a>, da Comissão, de 21 de Dezembro, de carácter executivo daquele.
+Ao mesmo tempo, entra-se em linha de conta com a regulamentação comunitária relativa ao controlo de tais substâncias no comércio entre a Comunidade e países terceiros, nomeadamente o Regulamento (CEE) n.º 3677/90, do Conselho, de 13 de Dezembro, alterado pelo Regulamento (CEE) n.º 900/92, do Conselho, de 31 de Março, e do Regulamento (CEE) n.º 3769/92, da Comissão, de 21 de Dezembro, de carácter executivo daquele.
 
 Sabido que as exigências internacionais e comunitárias, designadamente neste domínio do controlo do mercado lícito de droga, são cada vez mais importantes e prementes, o presente decreto regulamentar concretiza para cada organismo público a colaboração parcelar que lhe é pedida, consoante a sua especialidade, sem prejuízo da necessária coordenação global.
 
@@ -1137,7 +1133,7 @@ Compete à DGC emitir a declaração de importação e a autorização de export
 
 ###### Artigo 57.º — Utilização de autorização geral individual
 
-1 - O exportador, titular de uma autorização geral individual, emitida nos termos do artigo 5.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R3677" title="Link para Regulamento da Comunidade Europeia">3677/90</a>, do Conselho, de 13 de Novembro, alterado pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0900" title="Link para Regulamento da Comunidade Europeia">900/92</a>, do Conselho, de 31 de Março, comunica à DGC no final de cada trimestre, os elementos respeitantes ao número de operações efectuadas, país de destino, nome e endereço do importador, quantidade e valor de cada substância e outros elementos pertinentes do despacho aduaneiro.
+1 - O exportador, titular de uma autorização geral individual, emitida nos termos do artigo 5.º do Regulamento (CEE) n.º 3677/90, do Conselho, de 13 de Novembro, alterado pelo Regulamento (CEE) n.º 900/92, do Conselho, de 31 de Março, comunica à DGC no final de cada trimestre, os elementos respeitantes ao número de operações efectuadas, país de destino, nome e endereço do importador, quantidade e valor de cada substância e outros elementos pertinentes do despacho aduaneiro.
 
 2 - A não utilização da autorização a que se refere o número anterior deve ainda ser comunicada à DGC com a mesma periodicidade.
 
@@ -1431,11 +1427,11 @@ A publicidade respeitante a substâncias e preparações compreendidas nas tabel
 
 ###### Artigo 82.º — Obrigações para com a DGC
 
-1 - A falta de comunicação dos elementos a que se referem os artigos 53.º, n.º 2, 55.º, n.º 2, 57.º e 58.º, n.º 5, do presente decreto regulamentar, bem como o artigo 2.º-A, n.º 2, do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R3677" title="Link para Regulamento da Comunidade Europeia">3677/90</a>, do Conselho, de 13 de Dezembro, na redacção que lhe foi dada pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0900" title="Link para Regulamento da Comunidade Europeia">900/92</a>, do Conselho, de 31 de Março, disposição relativa a endereços das instalações em que os operadores comercializam substâncias incluídas na tabela VI, constitui contra-ordenação punível, cada uma, com coima de 50000$00 a 500000$00.
+1 - A falta de comunicação dos elementos a que se referem os artigos 53.º, n.º 2, 55.º, n.º 2, 57.º e 58.º, n.º 5, do presente decreto regulamentar, bem como o artigo 2.º-A, n.º 2, do Regulamento (CEE) n.º 3677/90, do Conselho, de 13 de Dezembro, na redacção que lhe foi dada pelo Regulamento (CEE) n.º 900/92, do Conselho, de 31 de Março, disposição relativa a endereços das instalações em que os operadores comercializam substâncias incluídas na tabela VI, constitui contra-ordenação punível, cada uma, com coima de 50000$00 a 500000$00.
 
-2 - A ausência da documentação das operações a que se refere o n.º 1 do artigo 58.º do presente decreto regulamentar, bem como o n.º 1 do artigo 2.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R3677" title="Link para Regulamento da Comunidade Europeia">3677/90</a>, do Conselho, de 13 de Dezembro, na redacção que lhe foi dada pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0900" title="Link para Regulamento da Comunidade Europeia">900/92</a>, do Conselho, de 31 de Março, ou o seu preenchimento incorrecto, a falta de registos pormenorizados a que alude o n.º 2 do mesmo artigo 58.º, assim como o n.º 3 do artigo 2.º daquele Regulamento, ou a não conservação de documentos e registos pelo prazo referido no n.º 3 do artigo 58.º, ou no n.º 4 do artigo 2.º do já referido Regulamento, constitui contra-ordenação punível, cada uma, com a coima de 50000$00 a 500000$00.
+2 - A ausência da documentação das operações a que se refere o n.º 1 do artigo 58.º do presente decreto regulamentar, bem como o n.º 1 do artigo 2.º do Regulamento (CEE) n.º 3677/90, do Conselho, de 13 de Dezembro, na redacção que lhe foi dada pelo Regulamento (CEE) n.º 900/92, do Conselho, de 31 de Março, ou o seu preenchimento incorrecto, a falta de registos pormenorizados a que alude o n.º 2 do mesmo artigo 58.º, assim como o n.º 3 do artigo 2.º daquele Regulamento, ou a não conservação de documentos e registos pelo prazo referido no n.º 3 do artigo 58.º, ou no n.º 4 do artigo 2.º do já referido Regulamento, constitui contra-ordenação punível, cada uma, com a coima de 50000$00 a 500000$00.
 
-3 - O operador que não observar as regras de rotulagem impostas pelo n.º 4 do artigo 58.º, bem como pelo n.º 2 do artigo 2.º, do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R3677" title="Link para Regulamento da Comunidade Europeia">3677/90</a> é punido, por contra-ordenação, com a coima de 50000$00 a 500000$00.
+3 - O operador que não observar as regras de rotulagem impostas pelo n.º 4 do artigo 58.º, bem como pelo n.º 2 do artigo 2.º, do Regulamento (CEE) n.º 3677/90 é punido, por contra-ordenação, com a coima de 50000$00 a 500000$00.
 
 > Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11
 

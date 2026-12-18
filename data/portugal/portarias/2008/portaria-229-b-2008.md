@@ -152,18 +152,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/229-b/2008/p/cons/20140129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169421470
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169421470
-  retrieved_at: '2026-10-22T13:29:35Z'
+  retrieved_at: '2026-12-18T10:32:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-17T00:00:00Z'
 integrity:
-  source_sha256: e257b35fcd018bae4e8890660bd0321a589064fd8c5293657c693fd1200d5070
+  source_sha256: dd7bcee45211926e1abc4d0d6e8e87f226ffc9251fe15497136b041261ab957c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:29:35Z'
+  generated_at: '2026-12-18T10:32:30Z'
   notes: 6 versão(ões); histórico completo em portaria-229-b-2008.versoes.json.
 reuse:
   status: permitted
@@ -267,18 +267,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:29:35Z'
+  checked_at: '2026-12-18T10:32:30Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 229-B/2008
 
-Portaria n.º 229-B/2008
-
 de 6 de Março
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.
+O Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.
 
 A medida n.º 2.2, «Valorização de modos de produção», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, que visa promover a adopção de formas de exploração das terras agrícolas com benefícios ambientais ao nível da água, do solo e do ar e a utilização sustentada dos recursos genéticos autóctones, insere-se neste objectivo.
 
@@ -396,7 +394,7 @@ s) «Superfície forrageira» a terra própria ou de baldio que é utilizada dir
 
 t) «Unidade de produção» o conjunto de parcelas agrícolas, agro-florestais ou florestais, contínuas ou não, que constituem uma unidade técnico-económica, caracterizada pela utilização em comum da mão-de-obra e dos meios de produção, submetida a uma gestão única, independentemente do título de posse, do regime jurídico e da área ou localização;
 
-u) «Zona de montanha» as regiões definidas na Portaria n.º 377/88, de 11 de Junho, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0268" title="Link para Directiva da Comunidade Europeia">75/268/CEE</a>, do Conselho, de 28 de Abril.
+u) «Zona de montanha» as regiões definidas na Portaria n.º 377/88, de 11 de Junho, de acordo com a Directiva n.º 75/268/CEE, do Conselho, de 28 de Abril.
 
 v) «Requisitos mínimos relativos à utilização de adubos e produtos fitossanitários» as condições base exigidas para o acesso e atribuição dos apoios agro-ambientais, relativas à utilização dos adubos e produtos fitossanitários e em zonas classificadas como protecção às captações de água para abastecimento público, complementares às normas obrigatórias estabelecidas nos termos dos artigos 5.º e 6.º e os anexos ii e iii do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de Janeiro.
 
@@ -850,7 +848,7 @@ b) Acção «Alteração de modos de produção agrícola», pela seguinte ordem
 
 i) Primeira - unidades de produção com mais de 50 % da área candidata localizada em zona de intervenção territorial integrada ou Rede Natura 2000;
 
-ii) Segunda - unidades de produção com mais de 50 % da área candidata localizada em zona vulnerável, delimitada ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0676" title="Link para Directiva da Comunidade Europeia">91/676/CEE</a>, do Conselho, de 12 de Setembro, e correspondente legislação nacional;
+ii) Segunda - unidades de produção com mais de 50 % da área candidata localizada em zona vulnerável, delimitada ao abrigo da Directiva n.º 91/676/CEE, do Conselho, de 12 de Setembro, e correspondente legislação nacional;
 
 iii) Terceira - unidades de produção que apresentaram novo pedido de apoio resultante de aumento de área, ao abrigo do n.º 9 do artigo 22.º
 
@@ -882,7 +880,7 @@ ii) Segunda - outras unidades de produção.
 
 1 - Compete ao IFAP, I. P., proceder ao pagamento anual dos apoios, devendo, para o efeito, o beneficiário apresentar o respectivo pedido de pagamento.
 
-2 - O pagamento é efectuado após conclusão dos controlos administrativos e in loco, podendo ser paga uma parte do apoio após a conclusão dos controlos administrativos, nos termos do artigo 9.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1975" title="Link para Regulamento da Comunidade Europeia">1975/2006</a>, da Comissão, de 7 de Dezembro.
+2 - O pagamento é efectuado após conclusão dos controlos administrativos e in loco, podendo ser paga uma parte do apoio após a conclusão dos controlos administrativos, nos termos do artigo 9.º do Regulamento (CE) n.º 1975/2006, da Comissão, de 7 de Dezembro.
 
 3 - A não apresentação do pedido de pagamento referido no n.º 1 do presente artigo determina o não pagamento do apoio no ano em causa, sem prejuízo da obrigatoriedade de manutenção dos critérios de elegibilidade e dos compromissos assumidos.
 
@@ -948,7 +946,7 @@ e) Roubo ou outras razões imputáveis a circunstâncias naturais da vida da man
 
 1 - Os compromissos assumidos extinguem-se, sem devolução dos apoios, nos casos de sujeição da unidade de produção a emparcelamento, ou intervenção pública de ordenamento fundiário similar, nos termos dos Decretos-Leis n.os 384/88, de 25 de Outubro, e 103/90, de 22 de Março, desde que não seja possível a alteração do pedido de apoio nos termos da alínea a) do n.º 5 do artigo anterior.
 
-2 - No caso de alteração das normas ou regras obrigatórias, nos termos do artigo 46.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1974" title="Link para Regulamento da Comunidade Europeia">1974/2006</a>, da Comissão, de 15 de Dezembro, o beneficiário pode não aceitar a correspondente adaptação dos compromissos assumidos, cessando estes sem ser exigida devolução relativamente ao período em que os compromissos tenham sido cumpridos.
+2 - No caso de alteração das normas ou regras obrigatórias, nos termos do artigo 46.º do Regulamento (CE) n.º 1974/2006, da Comissão, de 15 de Dezembro, o beneficiário pode não aceitar a correspondente adaptação dos compromissos assumidos, cessando estes sem ser exigida devolução relativamente ao período em que os compromissos tenham sido cumpridos.
 
 3 - Sem prejuízo dos casos referidos nos números anteriores, os beneficiários ficam desvinculados dos compromissos, sem devolução dos apoios, nomeadamente, nas seguintes situações de força maior:
 

@@ -93,18 +93,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/15/1988/p/cons/20231012/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-223031784
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-223031784
-  retrieved_at: '2026-10-22T12:59:48Z'
+  retrieved_at: '2026-12-18T10:03:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e7ddc41352cde42835338fb92746f9515299aff72836cac8bea53043923624f1
+  source_sha256: 2a4cd01ceba9899e1b9d53b434eaf8d0d9635a4c4717337729ed795f16ec966b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:59:48Z'
+  generated_at: '2026-12-18T10:03:05Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-15-88.versoes.json.
 reuse:
   status: permitted
@@ -150,20 +150,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:59:48Z'
+  checked_at: '2026-12-18T10:03:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 15/88
 
-Decreto-Lei n.º 15/88
-
-de 16 de Janeiro
-
 A actividade de aluguer de veículos automóveis de mercadorias sem condutor ainda não se encontra regulamentada no nosso país, ao contrário do que se verifica na generalidade dos países da Comunidade Económica Europeia.
 
-A Directiva Comunitária n.º <a href="eurlex.asp?ano=1984&id=384L0647" title="Link para Directiva da Comunidade Europeia">84/647/CEE</a>, de 19 de Dezembro de 1984, preconiza um conjunto de medidas a adoptar pelos Estados membros, objectivando o incremento daquela actividade no espaço comunitário.
+A Directiva Comunitária n.º 84/647/CEE, de 19 de Dezembro de 1984, preconiza um conjunto de medidas a adoptar pelos Estados membros, objectivando o incremento daquela actividade no espaço comunitário.
 
 Assim, o presente diploma vem colmatar tal ausência normativa, seguindo, no essencial, a estrutura do Decreto-Lei n.º 354/86, de 23 de Outubro, o qual regula o exercício da indústria de aluguer de veículos automóveis de passageiros sem condutor.
 
@@ -178,6 +174,8 @@ Introduz-se um regime punitivo de contra-ordenações, com coimas actualizadas e
 Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
 
 ### Capítulo I — Do exercício da indústria de aluguer de veículos automóveis de mercadorias sem condutor
 

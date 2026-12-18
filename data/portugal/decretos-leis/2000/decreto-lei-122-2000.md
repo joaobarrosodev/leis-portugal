@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/122/2000/p/cons/20230619/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-124444219
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-124444219
-  retrieved_at: '2026-10-22T12:28:33Z'
+  retrieved_at: '2026-12-18T10:09:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 35c41cea1b810f060571b82b1d8eb25a0ee73be878181a4492b57fc39fcd9cc7
+  source_sha256: 79d829fe271cc18442409f3019475e6fe2d7777a695c87a06d8cacd13ce5cc76
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:28:33Z'
+  generated_at: '2026-12-18T10:09:05Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-122-2000.versoes.json.
 reuse:
   status: permitted
@@ -120,6 +120,10 @@ relationships:
   target: celex:31996L0009
   label: null
   source: http://data.europa.eu/eli/dir/1996/9/oj
+- type: transposes
+  target: celex:31996L0009
+  label: null
+  source: null
 article_structure:
   article_count: 22
   section_count: 5
@@ -129,18 +133,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:28:33Z'
+  checked_at: '2026-12-18T10:09:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 122/2000
 
-Decreto-Lei n.º 122/2000
-
-de 4 de Julho
-
-O presente diploma transpõe para a ordem jurídica interna a Directiva do Parlamento Europeu e do Conselho n.º <a href="eurlex.asp?ano=1996&id=396L0009" title="Link para Directiva da Comunidade Europeia">96/9/CE</a>, de 11 de Março, relativa à protecção jurídica das bases de dados.
+O presente diploma transpõe para a ordem jurídica interna a Directiva do Parlamento Europeu e do Conselho n.º 96/9/CE, de 11 de Março, relativa à protecção jurídica das bases de dados.
 
 Na verdade, a harmonização da protecção jurídica das bases de dados traduz-se num mecanismo de desenvolvimento de um mercado da informação no seio da Comunidade Europeia, ao mesmo tempo que contribui para a eliminação de obstáculos à livre circulação de bens e de serviços.
 
@@ -156,7 +156,7 @@ No uso da autorização legislativa concedida pela Lei n.º 1/2000, de 16 de Mar
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0009" title="Link para Directiva da Comunidade Europeia">96/9/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Março, relativa à protecção jurídica das bases de dados.
+1 - O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 96/9/CE, do Parlamento Europeu e do Conselho, de 11 de Março, relativa à protecção jurídica das bases de dados.
 
 2 - Para efeito do disposto no presente diploma, entende-se por «base de dados» a colectânea de obras, dados ou outros elementos independentes, dispostos de modo sistemático ou metódico e susceptíveis de acesso individual por meios electrónicos ou outros.
 

@@ -100,18 +100,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/61/2011/p/cons/20180308/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-74862864
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-74862864
-  retrieved_at: '2026-10-22T12:06:45Z'
+  retrieved_at: '2026-12-18T10:22:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f631d10ac9d65881e66796e5df8825d038915bcdfce0cb033b8c6741a6d3f56a
+  source_sha256: 2dbed2a5848a118e641a85d725a3cfc90f1f64c698b73365b9b069bcb1ea0c3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:06:45Z'
+  generated_at: '2026-12-18T10:22:59Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-61-2011.versoes.json.
 reuse:
   status: permitted
@@ -175,6 +175,10 @@ relationships:
   target: celex:32006L0123
   label: null
   source: http://data.europa.eu/eli/dir/2006/123/oj
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 49
   section_count: 13
@@ -184,18 +188,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:06:45Z'
+  checked_at: '2026-12-18T10:22:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 61/2011
 
-Decreto-Lei n.º 61/2011
-
 de 6 de Maio
 
-A Directiva n.º  <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços na União Europeia, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
+A Directiva n.º  2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços na União Europeia, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de Julho.
 
 Menos burocracia, procedimentos mais rápidos e desmaterializados, o deferimento tácito, o acesso mais fácil ao exercício da actividade e uma maior responsabilização dos agentes económicos pela actividade que desenvolvem tornam o mercado de serviços mais competitivo, contribuindo para o crescimento económico e para a criação de emprego. Complementarmente, são intensificados os instrumentos de fiscalização e garante-se aos consumidores uma maior transparência e mais informação.
 
@@ -235,6 +237,8 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
@@ -243,7 +247,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei estabelece o regime de acesso e de exercício da actividade das agências de viagens e turismo.
 
-2 - O presente decreto-lei procede ainda à adaptação do presente regime jurídico ao Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs para a ordem jurídica interna a Directiva n.º  <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, que estabelece os princípios e as regras necessárias para simplificar o acesso e exercício das actividades de serviços.
+2 - O presente decreto-lei procede ainda à adaptação do presente regime jurídico ao Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs para a ordem jurídica interna a Directiva n.º  2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, que estabelece os princípios e as regras necessárias para simplificar o acesso e exercício das actividades de serviços.
 
 3 - São agências de viagens e turismo as pessoas singulares ou colectivas cuja actividade consiste no exercício das actividades referidas no n.º 1 do artigo 3.º
 

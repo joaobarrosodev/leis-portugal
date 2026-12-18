@@ -86,18 +86,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/307/2003/p/cons/20171009/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-107538603
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-107538603
-  retrieved_at: '2026-10-22T12:11:46Z'
+  retrieved_at: '2026-12-18T10:11:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bbe9771c81e7e854cccb82f5a1b34850ed650b7335d76e5268a67adb9a40b91d
+  source_sha256: 7d88e3d5146aaf24fd048b613ef7bdb51e3e3a4630bf9f37ffe5d3d11cfb7b4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:11:46Z'
+  generated_at: '2026-12-18T10:11:02Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-307-2003.versoes.json.
 reuse:
   status: permitted
@@ -145,16 +145,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:11:46Z'
+  checked_at: '2026-12-18T10:11:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 307/2003
-
-Decreto-Lei n.º 307/2003
-
-de 10 de Dezembro
 
 O transporte particular é para muitas pessoas com deficiência condicionadas na sua mobilidade o único meio de se deslocarem autonomamente, tendo em vista a sua integração profissional e social.
 
@@ -162,11 +158,11 @@ Para facilitar a deslocação das pessoas de mobilidade reduzida, foi aprovado o
 
 A Conferência Europeia dos Ministros dos Transportes aprovou, em 22 de Abril de 1997, uma resolução destinada a incentivar a emissão e o reconhecimento mútuo dos cartões de estacionamento para pessoas com deficiência.
 
-A União Europeia recomendou aos Estados membros que instituíssem um cartão de estacionamento para pessoas com deficiência segundo o modelo comunitário uniforme, nos termos da Recomendação do Conselho n.º <a href="eurlex.asp?ano=1998&id=398H0376" title="Link para Recomendação da Comunidade Europeia">98/376/CE</a>, de 4 de Junho, relativa a um cartão de estacionamento para pessoas com deficiência.
+A União Europeia recomendou aos Estados membros que instituíssem um cartão de estacionamento para pessoas com deficiência segundo o modelo comunitário uniforme, nos termos da Recomendação do Conselho n.º 98/376/CE, de 4 de Junho, relativa a um cartão de estacionamento para pessoas com deficiência.
 
 Assim, por forma que o titular do cartão possa beneficiar em todos os países da Comunidade das facilidades autorizadas para o cartão de estacionamento para pessoas com deficiência, procede-se à uniformização gráfica dos cartões.
 
-Esta iniciativa, no Ano Europeu das Pessoas com Deficiência - 2003, assim designado pela Decisão n.º <a href="eurlex.asp?ano=2001&id=301D0903" title="Link para Decisão da Comunidade Europeia">2001/903/CE</a>, do Conselho da União Europeia, de 3 de Dezembro, contribui para a melhoria da qualidade de vida das pessoas com deficiência, condicionadas na sua mobilidade, garantindo a sua maior participação na vida social, económica e cultural.
+Esta iniciativa, no Ano Europeu das Pessoas com Deficiência - 2003, assim designado pela Decisão n.º 2001/903/CE, do Conselho da União Europeia, de 3 de Dezembro, contribui para a melhoria da qualidade de vida das pessoas com deficiência, condicionadas na sua mobilidade, garantindo a sua maior participação na vida social, económica e cultural.
 
 Assim:
 
@@ -240,7 +236,7 @@ c) A pessoa com deficiência visual, com uma alteração permanente no domínio 
 
 ###### Artigo 8.º — Reconhecimento
 
-1 - Os cartões de estacionamento para pessoas com deficiência, emitidos pelas autoridades dos restantes Estados membros da União Europeia que aderirem à Recomendação do Conselho n.º <a href="eurlex.asp?ano=1998&id=398H0376" title="Link para Recomendação da Comunidade Europeia">98/376/CE</a>, de 4 de Junho, são reconhecidos em Portugal.
+1 - Os cartões de estacionamento para pessoas com deficiência, emitidos pelas autoridades dos restantes Estados membros da União Europeia que aderirem à Recomendação do Conselho n.º 98/376/CE, de 4 de Junho, são reconhecidos em Portugal.
 
 2 - São igualmente reconhecidos em Portugal os cartões de estacionamento para pessoas com deficiência emitidos pelas autoridades dos países da Conferência Europeia dos Ministros dos Transportes e seus associados, de acordo com a Resolução CEMT n.º 97/4, aprovada em 22 de Abril.
 

@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/277/1999/p/cons/20070327/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-164798863
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-164798863
-  retrieved_at: '2026-10-22T13:29:58Z'
+  retrieved_at: '2026-12-18T10:08:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-18T00:00:00Z'
 integrity:
-  source_sha256: 3363a93ec2ddf3ac9c75af1d98adb190ceb6ca3202c9819fbb4fe17927ac775c
+  source_sha256: 1c274129b6beab85c02121847076e540738962fa3b42a9d93c538a5f82285c7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:29:58Z'
+  generated_at: '2026-12-18T10:08:14Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-277-99.versoes.json.
 reuse:
   status: permitted
@@ -130,6 +130,10 @@ relationships:
   target: celex:31996L0059
   label: null
   source: http://data.europa.eu/eli/dir/1996/59/oj
+- type: transposes
+  target: celex:31996L0059
+  label: null
+  source: null
 article_structure:
   article_count: 17
   section_count: 5
@@ -139,16 +143,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:29:58Z'
+  checked_at: '2026-12-18T10:08:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 277/99
-
-Decreto-Lei n.º 277/99
-
-de 23 de Julho
 
 Os bifenilos policlorados e os terfenilos policlorados, conhecidos internacionalmente pela designação de PCB e PCT, respectivamente, constituem um grupo de produtos químicos cuja utilização industrial se desenvolveu e diversificou extraordinariamente, devido sobretudo à sua estabilidade química, baixa volatilidade, elevada constante dieléctrica e propriedades plastificantes.
 
@@ -156,7 +156,7 @@ As investigações desenvolvidas, porém, mostram que os PCB devem ser considera
 
 O Decreto-Lei n.º 221/88, de 28 de Junho, consagrou uma estratégia relativa à eliminação dos PCB e inseriu-se no processo de harmonização da legislação comunitária.
 
-Durante os 10 anos de aplicação do referido diploma, muitos equipamentos contendo PCB foram exportados para eliminação, os conhecimentos técnicos evoluíram e nova directiva sobre este assunto, a n.º <a href="eurlex.asp?ano=1996&id=396L0059" title="Link para Directiva da Comunidade Europeia">96/59/CE</a>, de 16 Setembro, foi aprovada. Assim, torna-se necessário proceder à revisão do Decreto-Lei n.º 221/88, de 28 de Junho, e à transposição para o direito interno do estipulado na referida directiva.
+Durante os 10 anos de aplicação do referido diploma, muitos equipamentos contendo PCB foram exportados para eliminação, os conhecimentos técnicos evoluíram e nova directiva sobre este assunto, a n.º 96/59/CE, de 16 Setembro, foi aprovada. Assim, torna-se necessário proceder à revisão do Decreto-Lei n.º 221/88, de 28 de Junho, e à transposição para o direito interno do estipulado na referida directiva.
 
 Considerando que a Portaria n.º 240/92, de 25 de Março, relativa à eliminação dos óleos usados, fixa em 50 ppm o limite máximo de teor de PCB nos óleos usados regenerados ou utilizados como combustível;
 
@@ -178,7 +178,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0059" title="Link para Directiva da Comunidade Europeia">96/59/CE</a>, do Conselho, de 16 de Setembro, e estabelece as regras a que ficam sujeitas a eliminação dos PCB, a descontaminação ou a eliminação de equipamentos que contenham PCB e a eliminação de PCB usados, tendo em vista a destruição total destes.
+O presente diploma transpõe para o direito interno a Directiva n.º 96/59/CE, do Conselho, de 16 de Setembro, e estabelece as regras a que ficam sujeitas a eliminação dos PCB, a descontaminação ou a eliminação de equipamentos que contenham PCB e a eliminação de PCB usados, tendo em vista a destruição total destes.
 
 ###### Artigo 2.º — Definições
 
@@ -206,7 +206,7 @@ d) Detentor: qualquer pessoa singular ou colectiva que possua PCB, PCB usados e 
 
 e) Descontaminação: o conjunto das operações que tornam reutilizáveis ou recicláveis os equipamentos, objectos, materiais ou fluidos contaminados por PCB ou que permitem a sua eliminação em condições de segurança, e que podem incluir a sua substituição, ou seja, o conjunto de operações que consistem em substituir os PCB por um fluido adequado que não contenha PCB;
 
-f) Eliminação: as operações D8, D9, D10, D12 (somente em condições de armazenamento subterrâneo seguro e profundo em formação rochosa seca e apenas para equipamentos que contenham PCB ou PCB usados que não possam ser descontaminados) e D15, previstas na Decisão n.º <a href="eurlex.asp?ano=1996&id=396D0350" title="Link para Decisão da Comunidade Europeia">96/350/CE</a>, de 24 de Maio.
+f) Eliminação: as operações D8, D9, D10, D12 (somente em condições de armazenamento subterrâneo seguro e profundo em formação rochosa seca e apenas para equipamentos que contenham PCB ou PCB usados que não possam ser descontaminados) e D15, previstas na Decisão n.º 96/350/CE, de 24 de Maio.
 
 ###### Artigo 3.º — Disposições iniciais
 

@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/60/2010/p/cons/20250325/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-58600711
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-58600711
-  retrieved_at: '2026-10-22T11:55:47Z'
+  retrieved_at: '2026-12-18T10:21:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f434af977fe71ff492b3da5d01014fd0adca065a1aa59e81d1ebbdf26f21e573
+  source_sha256: eb010902a372566177980dfb1b38eed3b55609cd37f89189cef4fbc05794a26b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:47Z'
+  generated_at: '2026-12-18T10:21:35Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-60-2010.versoes.json.
 reuse:
   status: permitted
@@ -170,20 +170,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:47Z'
+  checked_at: '2026-12-18T10:21:35Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 60/2010
 
-Decreto-Lei n.º 60/2010
-
 de 8 de Junho
 
-O Parlamento Europeu e o Conselho da União Europeia têm vindo a aprovar um conjunto de medidas legislativas destinadas a promover a harmonização das condições de concorrência entre os operadores de transporte de mercadorias dos Estados membros, bem como a estimular a adopção de práticas que contribuam para o desenvolvimento sustentável no sector dos transportes e a evitar as distorções existentes a nível do mercado interno. Essas medidas constam, designadamente, da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0062" title="Link para Directiva da Comunidade Europeia">1999/62/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Junho, relativa à aplicação de imposições aos veículos pesados de mercadorias pela utilização de certas infra-estruturas, alterada pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0038" title="Link para Directiva da Comunidade Europeia">2006/38/CE</a> do Parlamento Europeu e do Conselho, de 17 de Maio, cuja transposição se torna necessária.
+O Parlamento Europeu e o Conselho da União Europeia têm vindo a aprovar um conjunto de medidas legislativas destinadas a promover a harmonização das condições de concorrência entre os operadores de transporte de mercadorias dos Estados membros, bem como a estimular a adopção de práticas que contribuam para o desenvolvimento sustentável no sector dos transportes e a evitar as distorções existentes a nível do mercado interno. Essas medidas constam, designadamente, da Directiva n.º 1999/62/CE, do Parlamento Europeu e do Conselho, de 20 de Junho, relativa à aplicação de imposições aos veículos pesados de mercadorias pela utilização de certas infra-estruturas, alterada pela Directiva n.º 2006/38/CE do Parlamento Europeu e do Conselho, de 17 de Maio, cuja transposição se torna necessária.
 
-Assim, o presente decreto-lei visa transpor para a ordem jurídica nacional o disposto na Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0038" title="Link para Directiva da Comunidade Europeia">2006/38/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Maio, nas matérias relativas aos sistemas de portagens, correspondendo à necessidade de adaptação dos princípios e regras das disposições comunitárias à realidade nacional, sempre no respeito das regras próprias da transposição de tais normas.
+Assim, o presente decreto-lei visa transpor para a ordem jurídica nacional o disposto na Directiva n.º 2006/38/CE, do Parlamento Europeu e do Conselho, de 17 de Maio, nas matérias relativas aos sistemas de portagens, correspondendo à necessidade de adaptação dos princípios e regras das disposições comunitárias à realidade nacional, sempre no respeito das regras próprias da transposição de tais normas.
 
 Neste particular aspecto, não pode ser ignorada a realidade de que a totalidade das vias integrantes da rede rodoviária transeuropeia é objecto de contratos de concessão ou subconcessão, celebrados com entidades privadas antes de Junho de 2008. Tendo em consideração esta realidade, importa realçar que a configuração das regras destas directivas visam assegurar condições de igualdade concorrencial entre operadores europeus de mercadorias, sem distinção de origem ou nacionalidade.
 
@@ -206,6 +204,8 @@ Inserida na política comercial dos concessionários da rede de infra-estruturas
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 38/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2025-912256340), em vigor a partir de 2025-03-30
 
 ###### Artigo 1.º — Objeto e âmbito
 
@@ -301,7 +301,7 @@ d) Os descontos não excedam 13 % da portagem paga por veículos equivalentes n�
 
 2 - Podem ainda ser estabelecidas reduções ou isenções nas taxas de portagem, designadamente, para:
 
-a) Veículos isentos da obrigação de instalação e utilização de um aparelho de controlo a bordo, nos termos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1985&id=385R3821" title="Link para Regulamento da Comunidade Europeia">3821/85</a>, do Conselho, de 20 de Dezembro, relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários;
+a) Veículos isentos da obrigação de instalação e utilização de um aparelho de controlo a bordo, nos termos do Regulamento (CEE) n.º 3821/85, do Conselho, de 20 de Dezembro, relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários;
 
 b) Veículos afectos à defesa nacional, protecção civil, serviços de combate a incêndios e outros serviços de socorro e emergência, forças de segurança, veículos de manutenção das estradas e veículos afectos a demais entidades ou organismos cuja isenção se encontre legalmente prevista.
 

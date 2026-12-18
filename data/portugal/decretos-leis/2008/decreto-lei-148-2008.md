@@ -120,18 +120,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/148/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34503175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34503175
-  retrieved_at: '2026-10-22T11:46:30Z'
+  retrieved_at: '2026-12-18T10:19:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 983e4b12a782bcf250c82c875d56e3c399f5c200544b6d0875e1636beb5a0b86
+  source_sha256: b38bf20a908efe5b6103863aaeb1632e33ea30492dff6be7fbc25820e653cc1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:46:30Z'
+  generated_at: '2026-12-18T10:19:26Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-148-2008.versoes.json.
 reuse:
   status: permitted
@@ -235,6 +235,18 @@ relationships:
   target: celex:32008R1234
   label: null
   source: null
+- type: transposes
+  target: celex:31991L0412
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0082
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0130
+  label: null
+  source: null
 article_structure:
   article_count: 135
   section_count: 42
@@ -244,14 +256,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:46:30Z'
+  checked_at: '2026-12-18T10:19:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 148/2008
-
-Decreto-Lei n.º 148/2008
 
 de 29 de Julho
 
@@ -291,15 +301,15 @@ Com este diploma consolida-se um conjunto diverso de matérias até agora disper
 
 A defesa da saúde, do bem-estar e das produções animais e bem assim a salvaguarda da saúde pública e os interesses dos agentes económicos e do País em geral justificam as medidas constantes do presente diploma. Neste sentido, é também prevista a aplicação de um plano nacional de controlo de utilização de medicamentos destinados a animais de exploração, o qual, em articulação com o plano nacional de controlo de resíduos e com o plano nacional de controlo de alimentos compostos para animais, garante a verificação das condições de utilização dos medicamentos e o tratamento indevido ou ilegal de animais.
 
-Acolhem-se, neste diploma, as normas da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0028" title="Link para Directiva da Comunidade Europeia">2004/28/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, que altera a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0082" title="Link para Directiva da Comunidade Europeia">2001/82/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, que estabelece um código comunitário relativo aos medicamentos veterinários.
+Acolhem-se, neste diploma, as normas da Directiva n.º 2004/28/CE, do Parlamento Europeu e do Conselho, de 31 de Março, que altera a Directiva n.º 2001/82/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, que estabelece um código comunitário relativo aos medicamentos veterinários.
 
-O presente diploma contempla também as normas da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0412" title="Link para Directiva da Comunidade Europeia">91/412/CE</a>, da Comissão, de 23 de Julho, que estabelece os princípios e as directrizes das boas práticas de fabrico de medicamentos veterinários.
+O presente diploma contempla também as normas da Directiva n.º 91/412/CE, da Comissão, de 23 de Julho, que estabelece os princípios e as directrizes das boas práticas de fabrico de medicamentos veterinários.
 
 Em consequência, os Decretos-Leis n.os 184/97, de 26 de Julho, e 245/2000, de 29 de Setembro, que aprovam, respectivamente, o regime jurídico da introdução no mercado, do fabrico, da comercialização e da utilização dos medicamentos veterinários farmacológicos e imunológicos, bem como as respectivas disposições regulamentares, são revogados pelo presente diploma.
 
-Mais compreende o presente diploma a transposição da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0130" title="Link para Directiva da Comunidade Europeia">2006/130/CE</a>, da Comissão, de 11 de Dezembro, que aplica a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0082" title="Link para Directiva da Comunidade Europeia">2001/82/CE</a> no que respeita ao estabelecimento de critérios de isenção de receita veterinária para determinados medicamentos veterinários para animais produtores de alimentos.
+Mais compreende o presente diploma a transposição da Directiva n.º 2006/130/CE, da Comissão, de 11 de Dezembro, que aplica a Directiva n.º 2001/82/CE no que respeita ao estabelecimento de critérios de isenção de receita veterinária para determinados medicamentos veterinários para animais produtores de alimentos.
 
-Por outro lado, incluem-se as normas respeitantes à alteração das autorizações de introdução no mercado de medicamentos veterinários, aprovadas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1084" title="Link para Regulamento da Comunidade Europeia">1084/2003</a>, da Comissão, de 3 de Junho.
+Por outro lado, incluem-se as normas respeitantes à alteração das autorizações de introdução no mercado de medicamentos veterinários, aprovadas pelo Regulamento (CE) n.º 1084/2003, da Comissão, de 3 de Junho.
 
 Não obstante a obrigatoriedade da aplicabilidade directa dos regulamentos comunitários em todos os Estados membros, torna-se necessário e adequado aprovar as normas de execução daquele, no território nacional, aproveitando-se o presente diploma para o efeito.
 
@@ -317,11 +327,11 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe, parcialmente, para a ordem jurídica interna as Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0082" title="Link para Directiva da Comunidade Europeia">2001/82/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, que estabelece um código comunitário relativo aos medicamentos veterinários, <a href="eurlex.asp?ano=2004&id=304L0028" title="Link para Directiva da Comunidade Europeia">2004/28/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, que altera a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0082" title="Link para Directiva da Comunidade Europeia">2001/82/CE</a>, que estabelece um código comunitário relativo aos medicamentos veterinários, e <a href="eurlex.asp?ano=2006&id=306L0130" title="Link para Directiva da Comunidade Europeia">2006/130/CE</a>, da Comissão, de 11 de Dezembro, que determina os critérios de isenção da receita médico-veterinária para determinados medicamentos veterinários aplicáveis a animais produtores de alimentos para consumo humano.
+1 - O presente decreto-lei transpõe, parcialmente, para a ordem jurídica interna as Directivas n.os 2001/82/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, que estabelece um código comunitário relativo aos medicamentos veterinários, 2004/28/CE, do Parlamento Europeu e do Conselho, de 31 de Março, que altera a Directiva n.º 2001/82/CE, que estabelece um código comunitário relativo aos medicamentos veterinários, e 2006/130/CE, da Comissão, de 11 de Dezembro, que determina os critérios de isenção da receita médico-veterinária para determinados medicamentos veterinários aplicáveis a animais produtores de alimentos para consumo humano.
 
-2 - O presente decreto-lei transpõe, igualmente, a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0412" title="Link para Directiva da Comunidade Europeia">91/412/CEE</a>, da Comissão, de 23 de Julho, que estabelece princípios e directrizes de boas práticas de fabrico.
+2 - O presente decreto-lei transpõe, igualmente, a Directiva n.º 91/412/CEE, da Comissão, de 23 de Julho, que estabelece princípios e directrizes de boas práticas de fabrico.
 
-3 - O presente decreto-lei visa igualmente assegurar a execução e garantir o cumprimento, no ordenamento jurídico nacional, das obrigações decorrentes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1084" title="Link para Regulamento da Comunidade Europeia">1084/2003</a>, da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos para uso humano e medicamentos veterinários, concedidas pelas autoridades competentes dos Estados membros, na parte relativa aos medicamentos veterinários.
+3 - O presente decreto-lei visa igualmente assegurar a execução e garantir o cumprimento, no ordenamento jurídico nacional, das obrigações decorrentes do Regulamento (CE) n.º 1084/2003, da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos para uso humano e medicamentos veterinários, concedidas pelas autoridades competentes dos Estados membros, na parte relativa aos medicamentos veterinários.
 
 ###### Artigo 2.º — Âmbito
 
@@ -335,7 +345,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 5 - São excluídos do âmbito de aplicação do presente decreto-lei:
 
-a) Os aditivos destinados à alimentação animal, previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1831" title="Link para Regulamento da Comunidade Europeia">1831/2003</a>, do Parlamento e do Conselho, de 22 de Setembro;
+a) Os aditivos destinados à alimentação animal, previstos no Regulamento (CE) n.º 1831/2003, do Parlamento e do Conselho, de 22 de Setembro;
 
 b) Os alimentos medicamentosos referidos no Decreto-Lei n.º 151/2005, de 30 de Agosto;
 
@@ -567,13 +577,13 @@ da) 'Vinheta' o selo identificativo do médico veterinário destinado a validar 
 
 2 - As alterações ou extensões da AIM, designadamente as relativas às espécies, dosagens, formas farmacêuticas, vias de administração e apresentações adicionais, carecem igualmente da autorização do director-geral de Veterinária e fazem parte da mesma autorização inicial.
 
-3 - Os medicamentos veterinários para utilização em animais produtores de alimentos para consumo humano apenas podem conter substâncias farmacologicamente activas que constem dos anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho.
+3 - Os medicamentos veterinários para utilização em animais produtores de alimentos para consumo humano apenas podem conter substâncias farmacologicamente activas que constem dos anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, do Conselho, de 26 de Junho.
 
-4 - No caso de medicamentos veterinários destinados a animais produtores alimentos para consumo humano cuja substância ou substâncias farmacologicamente activas ainda não se encontrem autorizadas para utilização na espécie ou espécies consideradas, de acordo com os anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, o pedido de AIM apenas pode ser apresentado desde que tenham decorrido, no mínimo, seis meses sobre a entrega de um pedido válido relativo ao estabelecimento de limites máximos de resíduos, de acordo com as disposições daquele regulamento.
+4 - No caso de medicamentos veterinários destinados a animais produtores alimentos para consumo humano cuja substância ou substâncias farmacologicamente activas ainda não se encontrem autorizadas para utilização na espécie ou espécies consideradas, de acordo com os anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, o pedido de AIM apenas pode ser apresentado desde que tenham decorrido, no mínimo, seis meses sobre a entrega de um pedido válido relativo ao estabelecimento de limites máximos de resíduos, de acordo com as disposições daquele regulamento.
 
-5 - Sem prejuízo de derrogações que sejam fixadas pela União Europeia, pode ser autorizada a introdução no mercado de um medicamento veterinário que contenha substâncias farmacologicamente activas não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, consideradas essenciais ao tratamento de certos animais pertencentes à família dos equídeos, desde que relativamente a estes tenha sido declarado, nos termos da legislação vigente relativa à identificação, registo e circulação animal, que os mesmos não se destinam ao consumo humano, devendo ser aplicado um intervalo de segurança de seis meses.
+5 - Sem prejuízo de derrogações que sejam fixadas pela União Europeia, pode ser autorizada a introdução no mercado de um medicamento veterinário que contenha substâncias farmacologicamente activas não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, consideradas essenciais ao tratamento de certos animais pertencentes à família dos equídeos, desde que relativamente a estes tenha sido declarado, nos termos da legislação vigente relativa à identificação, registo e circulação animal, que os mesmos não se destinam ao consumo humano, devendo ser aplicado um intervalo de segurança de seis meses.
 
-6 - Os medicamentos a que se refere o número anterior não podem incluir nenhuma das substâncias activas constantes do anexo iv do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a> nem ser destinados ao tratamento de doenças mencionadas no RCMV aprovado desde que exista um medicamento veterinário autorizado para a família dos equídeos.
+6 - Os medicamentos a que se refere o número anterior não podem incluir nenhuma das substâncias activas constantes do anexo iv do Regulamento (CEE) n.º 2377/90 nem ser destinados ao tratamento de doenças mencionadas no RCMV aprovado desde que exista um medicamento veterinário autorizado para a família dos equídeos.
 
 7 - A AIM de medicamentos veterinários só pode ser concedida aos requerentes estabelecidos no espaço económico europeu (EEE).
 
@@ -637,7 +647,7 @@ p) Projectos de rotulagem dos acondicionamentos primário e secundário e do fol
 
 q) Cópia da autorização de fabrico válida em Portugal e, caso o medicamento veterinário não seja fabricado em Portugal, certidão comprovativa de que o fabricante está autorizado a produzir o medicamento veterinário no seu próprio país, de acordo com os princípios e directrizes de boas práticas de fabrico da União Europeia ou equiparadas;
 
-r) No caso dos medicamentos veterinários destinados a uma ou mais espécies de animais produtoras de alimentos para consumo humano que contenham substâncias farmacologicamente activas ainda não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, para utilização na espécie ou espécies considerad deve constar um documento que comprove a apresentação de um pedido válido relativo ao estabelecimento de limites máximos de resíduos junto da Agência, em conformidade com o referido regulamento;
+r) No caso dos medicamentos veterinários destinados a uma ou mais espécies de animais produtoras de alimentos para consumo humano que contenham substâncias farmacologicamente activas ainda não incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, do Conselho, de 26 de Junho, para utilização na espécie ou espécies considerad deve constar um documento que comprove a apresentação de um pedido válido relativo ao estabelecimento de limites máximos de resíduos junto da Agência, em conformidade com o referido regulamento;
 
 s) Cópia das AIM do medicamento veterinário, com o mesmo ou outro nome, noutros Estados membros e em países terceiros;
 
@@ -727,13 +737,13 @@ c) O requerente pode ser dispensado de apresentar estudos de biodisponibilidade 
 
 4 - O titular de uma AIM pode consentir que a sua documentação farmacêutica e a relativa à segurança, aos estudos de resíduos e aos ensaios pré-clínicos e clínicos que consta do processo do medicamento veterinário seja utilizada na avaliação de um pedido subsequente, respeitante a um medicamento veterinário que tenha a mesma composição qualitativa e quantitativa em substâncias activas e a mesma forma farmacêutica.
 
-5 - O relatório de avaliação elaborado pela Agência, em resposta a um pedido de avaliação de limites máximos de resíduos, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, pode ser incluído na bibliografia científica, nomeadamente para os ensaios de segurança.
+5 - O relatório de avaliação elaborado pela Agência, em resposta a um pedido de avaliação de limites máximos de resíduos, nos termos do Regulamento (CE) n.º 2377/90, pode ser incluído na bibliografia científica, nomeadamente para os ensaios de segurança.
 
 6 - Sempre que um medicamento veterinário contenha substâncias activas presentes na composição de outros medicamentos veterinários já autorizados, mas que ainda não tenham sido associadas para fins terapêuticos, o requerente deve fornecer os resultados dos ensaios de segurança e dos estudos de resíduos bem como dos novos ensaios pré-clínicos e clínicos relativos à associação, encontrando-se apenas dispensado de fornecer as referências científicas de cada uma das substâncias activas.
 
 7 - Quando um medicamento veterinário não estiver abrangido pela definição de medicamento veterinário genérico, ou em que a bioequivalência não possa ser demonstrada através de estudos de biodisponibilidade, ou ainda no caso de o medicamento apresentar em relação ao medicamento veterinário de referência alterações da ou das substâncias activas, das indicações terapêuticas, da dosagem, da forma farmacêutica ou da via de administração, devem ser apresentados os resultados dos ensaios de segurança, dos estudos de resíduos e dos ensaios pré-clínicos e clínicos adequados.
 
-8 - No caso de um requerente recorrer à bibliografia científica com o objectivo de obter uma autorização para uma espécie animal destinada à produção de alimentos para consumo humano e apresentar para o mesmo medicamento veterinário, com o objectivo de obter uma autorização para outra espécie destinada à produção de géneros alimentícios, novos estudos de resíduos nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal, bem como novos ensaios clínicos, não é permitido a terceiros a utilização, para efeitos do n.º 1, desses estudos e ensaios durante um período de três anos após a concessão da autorização para o qual os mesmos foram efectuados.
+8 - No caso de um requerente recorrer à bibliografia científica com o objectivo de obter uma autorização para uma espécie animal destinada à produção de alimentos para consumo humano e apresentar para o mesmo medicamento veterinário, com o objectivo de obter uma autorização para outra espécie destinada à produção de géneros alimentícios, novos estudos de resíduos nos termos do Regulamento (CE) n.º 2377/90, de 26 de Junho, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal, bem como novos ensaios clínicos, não é permitido a terceiros a utilização, para efeitos do n.º 1, desses estudos e ensaios durante um período de três anos após a concessão da autorização para o qual os mesmos foram efectuados.
 
 9 - Caso um medicamento veterinário biológico que seja similar a um medicamento veterinário biológico de referência não satisfaça as condições da definição de medicamento veterinário genérico devido, em especial, a diferenças relacionadas com as matérias-primas utilizadas ou com os processos de fabrico, devem ser apresentados os resultados dos ensaios pré-clínicos e clínicos adequados e relacionados com essas condições e ter em conta o disposto no número seguinte.
 
@@ -859,7 +869,7 @@ d) Em circunstâncias excepcionais e após consulta ao requerente, sujeição a 
 
 1 - A AIM tem a validade de cinco anos e pode ser renovada nos termos do artigo seguinte.
 
-2 - Quando os medicamentos veterinários contenham substâncias activas constantes do anexo iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho, apenas podem ser autorizados para o período para o qual foi fixado o LMR provisório, podendo, esta autorização, ser alargada em caso de renovação deste limite provisório.
+2 - Quando os medicamentos veterinários contenham substâncias activas constantes do anexo iii do Regulamento (CEE) n.º 2377/90, de 26 de Junho, apenas podem ser autorizados para o período para o qual foi fixado o LMR provisório, podendo, esta autorização, ser alargada em caso de renovação deste limite provisório.
 
 3 - Salvo o disposto nos números seguintes, a autorização caduca sempre que:
 
@@ -909,7 +919,7 @@ a) Solicitar autorização para proceder a quaisquer alterações consideradas n
 
 b) Fornecer imediatamente quaisquer novas informações ou propostas que possam implicar a alteração das informações ou dos documentos referidos nos artigos 5.º a 8.º;
 
-c) Solicitar, sempre que tal se justifique, a alteração dos termos da AIM, designadamente, no prazo de 60 dias, após a publicação no Jornal Oficial da União Europeia de uma modificação dos anexos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, do Conselho, de 26 de Junho, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal;
+c) Solicitar, sempre que tal se justifique, a alteração dos termos da AIM, designadamente, no prazo de 60 dias, após a publicação no Jornal Oficial da União Europeia de uma modificação dos anexos do Regulamento (CEE) n.º 2377/90, do Conselho, de 26 de Junho, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal;
 
 d) Comunicar imediatamente à DGV quaisquer proibições ou restrições, e os respectivos motivos, impostas pelas autoridades competentes de qualquer país em que o medicamento veterinário seja comercializado e quaisquer novas informações que possam influenciar a avaliação do benefício-risco dos medicamentos veterinários em questão;
 
@@ -2219,7 +2229,7 @@ c) Caso não exista nenhum dos medicamentos referidos na alínea b), pode ser ut
 
 3 - Sempre que não existam medicamentos veterinários autorizados para uma doença que afecte uma espécie animal produtora de géneros alimentícios, o médico veterinário pode directamente ou sob a sua responsabilidade, nomeadamente para evitar um sofrimento inaceitável, tratar os animais em causa de uma determinada exploração pecuária com:
 
-a) Um medicamento veterinário autorizado nos termos do presente decreto-lei ou do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de Março, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma agência europeia de medicamentos para utilização noutras espécies animais ou para outras doenças na mesma espécie;
+a) Um medicamento veterinário autorizado nos termos do presente decreto-lei ou do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de Março, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma agência europeia de medicamentos para utilização noutras espécies animais ou para outras doenças na mesma espécie;
 
 b) Se não existir o medicamento veterinário referido na alínea anterior, utilizar:
 
@@ -2229,7 +2239,7 @@ ii) Um medicamento veterinário autorizado noutro Estado membro, para utilizaç�
 
 c) Se não existirem os medicamentos referidos nas alíneas anteriores, é admitida a utilização, mediante receita médico-veterinária normalizada, de uma preparação medicamentosa, magistral ou oficinal.
 
-4 - O disposto no número anterior aplica-se desde que as substâncias farmacologicamente activas dos medicamentos ou medicamentos veterinários estejam incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal, na sua redacção actual, e o médico veterinário estabeleça um intervalo de segurança adequado, nos termos do número seguinte.
+4 - O disposto no número anterior aplica-se desde que as substâncias farmacologicamente activas dos medicamentos ou medicamentos veterinários estejam incluídas nos anexos i, ii ou iii do Regulamento (CEE) n.º 2377/90, de 26 de Junho, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal, na sua redacção actual, e o médico veterinário estabeleça um intervalo de segurança adequado, nos termos do número seguinte.
 
 5 - Caso o medicamento veterinário utilizado não indique um intervalo de segurança para as espécies animais em causa, o intervalo de segurança a aplicar não pode ser inferior a:
 
@@ -2241,9 +2251,9 @@ c) 28 dias para a carne de aves de capoeira e de mamíferos, incluindo gorduras 
 
 d) 500 graus-dia para o peixe.
 
-6 - O intervalo de segurança é nulo para os medicamentos veterinários homeopáticos cujas substâncias activas constem do anexo ii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho.
+6 - O intervalo de segurança é nulo para os medicamentos veterinários homeopáticos cujas substâncias activas constem do anexo ii do Regulamento (CEE) n.º 2377/90, de 26 de Junho.
 
-7 - Os medicamentos veterinários homeopáticos podem ser administrados aos animais produtores de géneros alimentícios, sob a responsabilidade de um médico veterinário, desde que as substâncias activas constem do anexo ii do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho.
+7 - Os medicamentos veterinários homeopáticos podem ser administrados aos animais produtores de géneros alimentícios, sob a responsabilidade de um médico veterinário, desde que as substâncias activas constem do anexo ii do Regulamento (CEE) n.º 2377/90, de 26 de Junho.
 
 8 - Quando se verifique a utilização especial de medicamentos e medicamentos veterinários, o médico veterinário deve assegurar o registo nos termos do artigo 82.º
 
@@ -2791,7 +2801,7 @@ d) À adequação do protocolo aos objectivos do ensaio.
 
 a) Pelo menos o mencionado no n.º 5 do artigo 78.º, eventualmente acompanhado de um factor de segurança que tenha em conta a natureza do medicamento e ou da(s) substância(s) sujeita(s) a ensaio, ou conforme o disposto na alínea seguinte;
 
-b) O necessário para assegurar que o limite máximo não seja excedido nos géneros alimentícios, caso tenham sido estabelecidos limites máximos de resíduos nos termos do disposto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho.
+b) O necessário para assegurar que o limite máximo não seja excedido nos géneros alimentícios, caso tenham sido estabelecidos limites máximos de resíduos nos termos do disposto no Regulamento (CEE) n.º 2377/90, de 26 de Junho.
 
 ### Capítulo IX — Publicidade
 

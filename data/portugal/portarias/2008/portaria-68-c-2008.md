@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/68-c/2008/p/cons/20130419/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-214846056
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-214846056
-  retrieved_at: '2026-10-22T12:57:29Z'
+  retrieved_at: '2026-12-18T10:32:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5b286c91feb4aaa78754d55b8eb0f9211c25d55aa0208db2ae5d03a6e626359d
+  source_sha256: 7883fb5ac0400771b089d71ec1a98dd73bdc4e1e934e89d0dd35af8baf3365af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:57:29Z'
+  generated_at: '2026-12-18T10:32:53Z'
   notes: 3 versão(ões); histórico completo em portaria-68-c-2008.versoes.json.
 reuse:
   status: permitted
@@ -138,14 +138,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:57:29Z'
+  checked_at: '2026-12-18T10:32:53Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 68-C/2008
-
-Portaria n.º 68-C/2008
 
 de 22 de Janeiro
 
@@ -153,7 +151,7 @@ O XVII Governo Constitucional tem vindo a conferir um forte impulso ao desenvolv
 
 Assim, foi aprovado o quadro legislativo relativo à mediação penal, que agora se regulamenta, foi criado um sistema de mediação laboral mediante um acordo celebrado entre o Ministério da Justiça e todos os parceiros sociais, têm vindo a ser criados novos julgados de paz, nos termos de um plano científico para o desenvolvimento da respectiva rede e procedeu-se à reformulação e alargamento do Sistema de Mediação Familiar. Igualmente, foram introduzidos mecanismos de incentivos à utilização destas estruturas de resolução alternativa de litígios. Por um lado, adoptaram-se incentivos à sua utilização em matéria de custas judiciais. Por outro lado, tem vindo a permitir-se que, aquando da constituição de sociedades através dos procedimentos «Empresa na hora» e «Empresa online» e aquando da celebração de negócios de transmissão e oneração de imóveis seguindo o procedimento «Casa pronta», os intervenientes possam optar por aderir à jurisdição de centros de arbitragem apoiados pelo Ministério da Justiça para dirimir litígios futuros que venham a ocorrer devido a esses negócios.
 
-No desenvolvimento desta política, a Lei n.º 21/2007, de 12 de Junho, procedeu à criação de um regime de mediação penal, em execução do artigo 10.º da Decisão Quadro n.º <a href="eurlex.asp?ano=2001&id=32001F0220" title="Link para Decisão da Comunidade Europeia">2001/220/JAI</a>, do Conselho, de 15 de Março, relativa ao estatuto da vítima em processo penal.
+No desenvolvimento desta política, a Lei n.º 21/2007, de 12 de Junho, procedeu à criação de um regime de mediação penal, em execução do artigo 10.º da Decisão Quadro n.º 2001/220/JAI, do Conselho, de 15 de Março, relativa ao estatuto da vítima em processo penal.
 
 A mediação penal é um processo informal e flexível em que um terceiro imparcial e especificamente formado para o efeito - o mediador - auxilia as partes na tentativa de obter um acordo que permita pôr termo ao litígio e restaurar a paz social.
 
@@ -170,6 +168,8 @@ Importa, pois, regulamentar os termos da prestação deste serviço de mediaçã
 Assim:
 
 Ao abrigo do artigo 14.º da Lei n.º 21/2007, de 12 de Junho, manda o Governo, pelo Ministro da Justiça, o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2008 - Diário da República n.º 57/2008, Série I de 2008-03-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2008-246822), em vigor a partir de 2008-01-23
 
 ###### Artigo 1.º — Objecto
 

@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/90/2014/p/cons/20231115/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-105323810
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-105323810
-  retrieved_at: '2026-10-22T12:09:12Z'
+  retrieved_at: '2026-12-18T10:34:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 75456d960744c65231ab142d8332e0b01e0bbdd71f8ee64ef64c3778c3d74393
+  source_sha256: b217909715ba7619277af90d65d5ef9167d801bcf88835fb8d8c2496b2c6b991
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:09:12Z'
+  generated_at: '2026-12-18T10:34:13Z'
   notes: 4 versão(ões); histórico completo em portaria-90-2014.versoes.json.
 reuse:
   status: permitted
@@ -159,14 +159,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:09:12Z'
+  checked_at: '2026-12-18T10:34:13Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 90/2014
-
-Portaria n.º 90/2014
 
 de 22 de abril
 
@@ -179,6 +177,8 @@ A presente portaria define as regras de aplicação do regime de apoio para o an
 Assim:
 
 Manda o Governo, pelo Secretário de Estado da Agricultura, ao abrigo do disposto nas alíneas e) e f) do n.º 1 do artigo 22.º do Decreto-Lei n.º 94/2012, de 20 de abril, e no uso das competências delegadas através do Despacho n.º 3209/2014, de 26 de fevereiro, o seguinte:
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 375/2023 - Diário da República n.º 221/2023, Série I de 2023-11-15](https://diariodarepublica.pt/dr/detalhe/portaria/375-2023-224268569), em vigor a partir de 2023-11-16
 
 ###### Artigo 1.º — Objeto
 
@@ -502,8 +502,8 @@ Mérito do programa no âmbito do Eixo 2
 
 Medidas de apoio financiadas com recursos financeiros da taxa de promoção
 
-- Promoção de vinho, enquadrada no programa de apoio nacional previsto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2013&id=313R1308" title="Link para Regulamento da Comunidade Europeia">1308/2013</a>, de 17 de dezembro;
+- Promoção de vinho, enquadrada no programa de apoio nacional previsto no Regulamento (UE) n.º 1308/2013, de 17 de dezembro;
 
-- Programas de promoção relativos ao sector vitivinícola, no âmbito do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0003" title="Link para Regulamento da Comunidade Europeia">3/2008</a>, do Conselho, de 17 de dezembro de 2007.
+- Programas de promoção relativos ao sector vitivinícola, no âmbito do Regulamento (CE) n.º 3/2008, do Conselho, de 17 de dezembro de 2007.
 
 > Revogado pelo/a Artigo 26.º do/a [Portaria n.º 375/2023 - Diário da República n.º 221/2023, Série I de 2023-11-15](https://diariodarepublica.pt/dr/detalhe/portaria/375-2023-224268569), em vigor a partir de 2023-11-16

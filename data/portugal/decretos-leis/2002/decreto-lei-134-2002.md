@@ -86,18 +86,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/134/2002/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-156255773
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-156255773
-  retrieved_at: '2026-10-22T12:38:26Z'
+  retrieved_at: '2026-12-18T10:10:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 45f55414345698a51b40ddc40f27962afa4bef30acc28cd590d38d3e6562811c
+  source_sha256: 37c1b99d84d7d0cdc63dbac031bfce6591f93d85566c626e19faf87572b28a20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:26Z'
+  generated_at: '2026-12-18T10:10:47Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-134-2002.versoes.json.
 reuse:
   status: permitted
@@ -155,26 +155,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:26Z'
+  checked_at: '2026-12-18T10:10:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 134/2002
 
-Decreto-Lei n.º 134/2002
+O Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura, sujeita a venda a retalho de alguns desses produtos a um certo número de condições cujo objectivo primordial é informar o consumidor.
 
-de 14 de Maio
+Efectivamente, o n.º 1 do artigo 4.º do Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999, determina que os produtos referidos nas alíneas a) a c) do seu artigo 1.º só podem ser vendidos a retalho ao consumidor final, independentemente do método de comercialização, se uma marcação ou rotulagem adequada indicar a denominação comercial da espécie, o método de produção (captura no mar ou em águas interiores ou piscicultura) e a zona de captura.
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura, sujeita a venda a retalho de alguns desses produtos a um certo número de condições cujo objectivo primordial é informar o consumidor.
+Entretanto, pelo Regulamento (CE) n.º 2065/2001, da Comissão, de 22 de Outubro, foram estabelecidas as regras de execução do Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999, donde consta, designadamente, a necessidade de os Estados-Membros criarem um regime de controlo de aplicação do seu artigo 8.º, que terá de ser notificado até 31 de Março de 2002, no qual se levem em conta não só as normas aplicáveis aos produtos da pesca e da aquicultura objecto dessa regulamentação, nos termos da Directiva n.º 2000/13/CE, do Parlamento Europeu e do Conselho, de 20 de Março, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios, mas também o estabelecimento de um sistema de rastreabilidade desses mesmos produtos.
 
-Efectivamente, o n.º 1 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999, determina que os produtos referidos nas alíneas a) a c) do seu artigo 1.º só podem ser vendidos a retalho ao consumidor final, independentemente do método de comercialização, se uma marcação ou rotulagem adequada indicar a denominação comercial da espécie, o método de produção (captura no mar ou em águas interiores ou piscicultura) e a zona de captura.
+Com a publicação da Portaria n.º 1378/2001, de 6 de Dezembro, foi aprovada a lista das denominações comerciais autorizadas em Portugal, a vigorar a partir de 1 de Janeiro de 2002, dando-se, assim, o primeiro passo no âmbito do cumprimento da atrás referida regulamentação, designadamente no que diz respeito ao n.º 2 do artigo 4.º do Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999.
 
-Entretanto, pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2065" title="Link para Regulamento da Comunidade Europeia">2065/2001</a>, da Comissão, de 22 de Outubro, foram estabelecidas as regras de execução do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999, donde consta, designadamente, a necessidade de os Estados-Membros criarem um regime de controlo de aplicação do seu artigo 8.º, que terá de ser notificado até 31 de Março de 2002, no qual se levem em conta não só as normas aplicáveis aos produtos da pesca e da aquicultura objecto dessa regulamentação, nos termos da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0013" title="Link para Directiva da Comunidade Europeia">2000/13/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios, mas também o estabelecimento de um sistema de rastreabilidade desses mesmos produtos.
-
-Com a publicação da Portaria n.º 1378/2001, de 6 de Dezembro, foi aprovada a lista das denominações comerciais autorizadas em Portugal, a vigorar a partir de 1 de Janeiro de 2002, dando-se, assim, o primeiro passo no âmbito do cumprimento da atrás referida regulamentação, designadamente no que diz respeito ao n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999.
-
-Importa, agora, regular e estabelecer o regime das exigências de informação ao consumidor, nos termos do previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999, assegurando o respectivo controlo, rastreabilidade e fiscalização.
+Importa, agora, regular e estabelecer o regime das exigências de informação ao consumidor, nos termos do previsto no Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999, assegurando o respectivo controlo, rastreabilidade e fiscalização.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -184,7 +180,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma estabelece o regime de rastreabilidade e de controlo das exigências de informação ao consumidor a que está sujeita a venda a retalho dos produtos da pesca e da aquicultura, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2065" title="Link para Regulamento da Comunidade Europeia">2065/2001</a>, da Comissão, de 22 de Outubro.
+O presente diploma estabelece o regime de rastreabilidade e de controlo das exigências de informação ao consumidor a que está sujeita a venda a retalho dos produtos da pesca e da aquicultura, nos termos do Regulamento (CE) n.º 2065/2001, da Comissão, de 22 de Outubro.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -272,7 +268,7 @@ Os operadores que procedem à introdução dos produtos no mercado nacional são
 
 ###### Artigo 6.º — Autoridade competente
 
-A autoridade competente para efeitos da aplicação do Regulamento n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999, e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2065" title="Link para Regulamento da Comunidade Europeia">2065/2001</a>, da Comissão, de 22 de Outubro, é a Direcção-Geral das Pescas e Aquicultura (DGPA).
+A autoridade competente para efeitos da aplicação do Regulamento n.º 104/2000, do Conselho, de 17 de Dezembro de 1999, e do Regulamento (CE) n.º 2065/2001, da Comissão, de 22 de Outubro, é a Direcção-Geral das Pescas e Aquicultura (DGPA).
 
 ###### Artigo 7.º — Fiscalização
 
@@ -334,7 +330,7 @@ e) Suspensão de autorizações, licenças e alvarás.
 
 ###### Artigo 11.º — Regulamentação
 
-A lista das espécies para as quais é permitida a omissão do método de produção, na venda ao consumidor final, nos termos do disposto no n.º 2 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2065" title="Link para Regulamento da Comunidade Europeia">2065/2001</a>, da Comissão, de 22 de Outubro de 2001, é objecto de portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+A lista das espécies para as quais é permitida a omissão do método de produção, na venda ao consumidor final, nos termos do disposto no n.º 2 do artigo 4.º do Regulamento (CE) n.º 2065/2001, da Comissão, de 22 de Outubro de 2001, é objecto de portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 ###### Artigo 12.º — Regiões Autónomas
 
@@ -366,4 +362,4 @@ O Primeiro-Ministro, José Manuel Durão Barroso.
 
 (ver tabela no documento original)
 
-Alíneas a), b) e c) do artigo 1.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0104" title="Link para Regulamento da Comunidade Europeia">104/2000</a>, do Conselho, de 17 de Dezembro de 1999.
+Alíneas a), b) e c) do artigo 1.º do Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999.

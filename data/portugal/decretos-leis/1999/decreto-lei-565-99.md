@@ -81,7 +81,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/565/1999/p/cons/20190710/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34569675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34569675
-  retrieved_at: '2026-10-22T11:53:24Z'
+  retrieved_at: '2026-12-18T10:08:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -92,7 +92,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:24Z'
+  generated_at: '2026-12-18T10:08:49Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-565-99.versoes.json.
 reuse:
   status: permitted
@@ -151,7 +151,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:24Z'
+  checked_at: '2026-12-18T10:08:49Z'
   warnings: []
   errors: []
 ---
@@ -173,6 +173,12 @@ Esta regulamentação vem atender às obrigações internacionalmente assumidas 
 Ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açores e da Madeira:
 
 Nos termos do n.º 6 do artigo 15.º e do n.º 3 do artigo 16.º da Lei n.º 11/87, de 7 de Abril, e da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
+
+> Alterado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 205/2003 - Diário da República n.º 211/2003, Série I-A de 2003-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), em vigor a partir de 2003-10-12
+
+> Alterado pelo/a Assinatura do/a [Declaração de Rectificação n.º 4-E/2000 - Diário da República n.º 25/2000, Suplemento n.º 1, Série I-A de 2000-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-2000-596727), em vigor a partir de 1999-12-26
 
 ### Capítulo I — Disposições introdutórias
 
@@ -382,7 +388,7 @@ d) Comunicar ao ICN, logo que detectada, a evasão ou disseminação acidental d
 
 ###### Artigo 14.º — Espécies protegidas
 
-A necessidade de licenças e autorizações para a detenção de espécimes de espécies não indígenas, referidas nos artigos 9.º e 12.º, não se aplica aos espécimes de espécies incluídas nos anexos ao Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0338" title="Link para Regulamento da Comunidade Europeia">338/97</a>, do Conselho, de 9 de Dezembro de 1996, objecto de lei especial.
+A necessidade de licenças e autorizações para a detenção de espécimes de espécies não indígenas, referidas nos artigos 9.º e 12.º, não se aplica aos espécimes de espécies incluídas nos anexos ao Regulamento (CE) n.º 338/97, do Conselho, de 9 de Dezembro de 1996, objecto de lei especial.
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
 

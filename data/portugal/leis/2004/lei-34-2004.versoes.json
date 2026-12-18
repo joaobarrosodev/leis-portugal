@@ -548,6 +548,84 @@
     "53129575",
     "66524275"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "53123175",
+    "53123275",
+    "53123375",
+    "53123475",
+    "66524303",
+    "53123675",
+    "66524304",
+    "66524339",
+    "53123975",
+    "53124075",
+    "53124175",
+    "66524305",
+    "1082598575",
+    "1082598775",
+    "1082598975",
+    "223417643",
+    "223417638",
+    "223417639",
+    "223417640",
+    "223417641",
+    "223417642",
+    "53124975",
+    "66524311",
+    "66524312",
+    "53125275",
+    "66524313",
+    "66524315",
+    "66524314",
+    "53125675",
+    "53125775",
+    "117509155",
+    "66524340",
+    "117509156",
+    "66524317",
+    "66524318",
+    "66524319",
+    "66524346",
+    "66524320",
+    "66524321",
+    "66524322",
+    "66524323",
+    "66524325",
+    "66524327",
+    "66524328",
+    "66524329",
+    "66524330",
+    "66524299",
+    "115960780",
+    "66524301",
+    "66524302",
+    "53127775",
+    "66524332",
+    "66524341",
+    "66524333",
+    "66524335",
+    "66524336",
+    "66524337",
+    "53128475",
+    "66524338",
+    "66524342",
+    "66524343",
+    "66524344",
+    "53128975",
+    "53129075",
+    "53129175",
+    "53129275",
+    "53129375",
+    "53129575",
+    "1082599175"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -557,7 +635,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 34/2004\n\nde 29 de Julho\n\nAltera o regime de acesso ao direito e aos tribunais e transpõe para a ordem jurídica nacional a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0008\" title=\"Link para Directiva da Comunidade Europeia\">2003/8/CE</a>, do Conselho, de 27 de Janeiro, relativa à melhoria do acesso à justiça nos litígios transfronteiriços através do estabelecimento de regras mínimas comuns relativas ao apoio judiciário no âmbito desses litígios.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "Altera o regime de acesso ao direito e aos tribunais e transpõe para a ordem jurídica nacional a Directiva n.º 2003/8/CE, do Conselho, de 27 de Janeiro, relativa à melhoria do acesso à justiça nos litígios transfronteiriços através do estabelecimento de regras mínimas comuns relativas ao apoio judiciário no âmbito desses litígios.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "53123275": {
    "fragment_id": "36269975",
@@ -1045,7 +1123,7 @@
    "heading": "Artigo 52.º — Transposição",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 52.º — Transposição\n\nA presente lei efectua a transposição parcial da Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0008\" title=\"Link para Directiva da Comunidade Europeia\">2003/8/CE</a>, do Conselho, de 27 de Janeiro, relativa à melhoria do acesso à justiça nos litígios transfronteiriços, através do estabelecimento de regras mínimas comuns relativas ao apoio judiciário no âmbito desses litígios."
+   "markdown": "###### Artigo 52.º — Transposição\n\nA presente lei efectua a transposição parcial da Directiva n.º 2003/8/CE, do Conselho, de 27 de Janeiro, relativa à melhoria do acesso à justiça nos litígios transfronteiriços, através do estabelecimento de regras mínimas comuns relativas ao apoio judiciário no âmbito desses litígios."
   },
   "53129375": {
    "fragment_id": "37818575",
@@ -1101,7 +1179,7 @@
    "changed_by": [
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
    ],
-   "markdown": "###### Artigo 7.º — Ambito pessoal\n\n1 - Têm direito a protecção jurídica, nos termos da presente lei, os cidadãos nacionais e da União Europeia, bem como os estrangeiros e os apátridas com título de residência válido num Estado membro da União Europeia, que demonstrem estar em situação de insuficiência económica.\n\n2 - Aos estrangeiros sem título de residência válido num Estado membro da União Europeia é reconhecido o direito a protecção jurídica, na medida em que ele seja atribuído aos Portugueses pelas leis dos respectivos Estados.\n\n3 - As pessoas colectivas com fins lucrativos e os estabelecimentos individuais de responsabilidade limitada não têm direito a protecção jurídica.\n\n4 - As pessoas colectivas sem fins lucrativos têm apenas direito à protecção jurídica na modalidade de apoio judiciário devendo, para tal, fazer a prova a que alude o n.º 1.\n\n5 - A protecção jurídica não pode ser concedida às pessoas que alienaram ou oneraram todos ou parte dos seus bens para se colocarem em condições de o obter, nem, tratando-se de apoio judiciário, aos cessionários do direito ou objecto controvertido, quando a cessão tenha sido realizada com o propósito de obter aquele benefício.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   "markdown": "###### Artigo 7.º — Ambito pessoal\n\n1 - Têm direito a protecção jurídica, nos termos da presente lei, os cidadãos nacionais e da União Europeia, bem como os estrangeiros e os apátridas com título de residência válido num Estado membro da União Europeia, que demonstrem estar em situação de insuficiência económica.\n\n2 - Aos estrangeiros sem título de residência válido num Estado membro da União Europeia é reconhecido o direito a protecção jurídica, na medida em que ele seja atribuído aos Portugueses pelas leis dos respectivos Estados.\n\n3 - As pessoas colectivas com fins lucrativos e os estabelecimentos individuais de responsabilidade limitada não têm direito a protecção jurídica.\n\n4 - As pessoas colectivas sem fins lucrativos têm apenas direito à protecção jurídica na modalidade de apoio judiciário devendo, para tal, fazer a prova a que alude o n.º 1.\n\n5 - A protecção jurídica não pode ser concedida às pessoas que alienaram ou oneraram todos ou parte dos seus bens para se colocarem em condições de o obter, nem, tratando-se de apoio judiciário, aos cessionários do direito ou objecto controvertido, quando a cessão tenha sido realizada com o propósito de obter aquele benefício.\n\n> Nota: [Acórdão do Tribunal Constitucional n.º 242/2018 - Diário da República n.º 109/2018, Série I de 2018-06-07](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/242-2018-115460929) Declara a inconstitucionalidade, com força obrigatória geral, da norma do artigo 7.º, n.º 3, Lei n.º 34/2004, de 29 de julho, na parte em que recusa proteção jurídica a pessoas coletivas com fins lucrativos, sem consideração pela concreta situação económica das mesmas, por violação do artigo 20.º, n.º 1, da Constituição da República Portuguesa\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
   },
   "66524306": {
    "fragment_id": "39437975",
@@ -1277,7 +1355,7 @@
    "changed_by": [
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
    ],
-   "markdown": "###### Artigo 24.º — Autonomia do procedimento\n\n1 - O procedimento de protecção jurídica na modalidade de apoio judiciário é autónomo relativamente à causa a que respeite, não tendo qualquer repercussão sobre o andamento desta, com excepção do previsto nos números seguintes.\n\n2 - Nos casos previstos no n.º 4 do artigo 467.º do Código de Processo Civil e, bem assim, naqueles em que, independentemente das circunstâncias aí referidas, esteja pendente impugnação da decisão relativa à concessão de apoio judiciário, o autor que pretenda beneficiar deste para dispensa ou pagamento faseado da taxa de justiça deve juntar à petição inicial documento comprovativo da apresentação do respectivo pedido.\n\n3 - Nos casos previstos no número anterior, o autor deve efectuar o pagamento da taxa de justiça ou da primeira prestação, quando lhe seja concedido apoio judiciário na modalidade de pagamento faseado de taxa de justiça, no prazo de 10 dias a contar da data da notificação da decisão que indefira, em definitivo, o seu pedido, sob a cominação prevista no n.º 5 do artigo 467.º do Código de Processo Civil.\n\n4 - Quando o pedido de apoio judiciário é apresentado na pendência de acção judicial e o requerente pretende a nomeação de patrono, o prazo que estiver em curso interrompe-se com a junção aos autos do documento comprovativo da apresentação do requerimento com que é promovido o procedimento administrativo.\n\n5 - O prazo interrompido por aplicação do disposto no número anterior inicia-se, conforme os casos:\n\na) A partir da notificação ao patrono nomeado da sua designação;\n\nb) A partir da notificação ao requerente da decisão de indeferimento do pedido de nomeação de patrono.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   "markdown": "###### Artigo 24.º — Autonomia do procedimento\n\n1 - O procedimento de protecção jurídica na modalidade de apoio judiciário é autónomo relativamente à causa a que respeite, não tendo qualquer repercussão sobre o andamento desta, com excepção do previsto nos números seguintes.\n\n2 - Nos casos previstos no n.º 4 do artigo 467.º do Código de Processo Civil e, bem assim, naqueles em que, independentemente das circunstâncias aí referidas, esteja pendente impugnação da decisão relativa à concessão de apoio judiciário, o autor que pretenda beneficiar deste para dispensa ou pagamento faseado da taxa de justiça deve juntar à petição inicial documento comprovativo da apresentação do respectivo pedido.\n\n3 - Nos casos previstos no número anterior, o autor deve efectuar o pagamento da taxa de justiça ou da primeira prestação, quando lhe seja concedido apoio judiciário na modalidade de pagamento faseado de taxa de justiça, no prazo de 10 dias a contar da data da notificação da decisão que indefira, em definitivo, o seu pedido, sob a cominação prevista no n.º 5 do artigo 467.º do Código de Processo Civil.\n\n4 - Quando o pedido de apoio judiciário é apresentado na pendência de acção judicial e o requerente pretende a nomeação de patrono, o prazo que estiver em curso interrompe-se com a junção aos autos do documento comprovativo da apresentação do requerimento com que é promovido o procedimento administrativo.\n\n5 - O prazo interrompido por aplicação do disposto no número anterior inicia-se, conforme os casos:\n\na) A partir da notificação ao patrono nomeado da sua designação;\n\nb) A partir da notificação ao requerente da decisão de indeferimento do pedido de nomeação de patrono.\n\n> Nota: [Acórdão do Tribunal Constitucional n.º 515/2020 - Diário da República n.º 225/2020, Série I de 2020-11-18](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/515-2020-148853507) Declara, com força obrigatória geral, a inconstitucionalidade da norma da al. a) do n.º 5 do presente artigo, por violação dos n.ºs 1 e 4 do art. 20.º da Constituição da República Portuguesa.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
   },
   "66524319": {
    "fragment_id": "39439675",
@@ -1317,7 +1395,7 @@
    "changed_by": [
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
    ],
-   "markdown": "###### Artigo 28.º — Tribunal competente\n\n1 - É competente para conhecer e decidir a impugnação o tribunal da comarca em que está sedeado o serviço de segurança social que apreciou o pedido de protecção jurídica ou, caso o pedido tenha sido formulado na pendência da acção, o tribunal em que esta se encontra pendente.\n\n2 - No caso de existirem tribunais de competência especializada ou de competência específica, a impugnação deve respeitar as respectivas regras de competência.\n\n3 - Se o tribunal se considerar incompetente, remete para aquele que deva conhecer da impugnação e notifica o interessado.\n\n4 - Recebida a impugnação, esta é distribuída, quando for caso disso, e imediatamente conclusa ao juiz, que, por meio de despacho concisamente fundamentado, decide, concedendo ou recusando o provimento, por extemporaneidade ou manifesta inviabilidade.\n\n5 - A decisão proferida nos termos do número anterior é irrecorrível.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   "markdown": "###### Artigo 28.º — Tribunal competente\n\n1 - É competente para conhecer e decidir a impugnação o tribunal da comarca em que está sedeado o serviço de segurança social que apreciou o pedido de protecção jurídica ou, caso o pedido tenha sido formulado na pendência da acção, o tribunal em que esta se encontra pendente.\n\n2 - No caso de existirem tribunais de competência especializada ou de competência específica, a impugnação deve respeitar as respectivas regras de competência.\n\n3 - Se o tribunal se considerar incompetente, remete para aquele que deva conhecer da impugnação e notifica o interessado.\n\n4 - Recebida a impugnação, esta é distribuída, quando for caso disso, e imediatamente conclusa ao juiz, que, por meio de despacho concisamente fundamentado, decide, concedendo ou recusando o provimento, por extemporaneidade ou manifesta inviabilidade.\n\n5 - A decisão proferida nos termos do número anterior é irrecorrível.\n\n> Nota: [Acórdão do Tribunal Constitucional n.º 637/2013 - Diário da República n.º 203/2013, Série I de 2013-10-21](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/637-2013-503057) Declara, com força obrigatória geral, a inconstitucionalidade da norma constante do n.º 4 do artigo 28.º da Lei n.º 34/2004, de 29 de julho, na interpretação segundo a qual o juiz pode conceder provimento à impugnação apresentada pela parte contrária, nos termos do n.º 5 do artigo 26.º, do mesmo diploma, sem que ao beneficiário do apoio judiciário seja dado conhecimento da impugnação e sem que lhe seja dada possibilidade de a contraditar.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
   },
   "66524322": {
    "fragment_id": "39440075",
@@ -1664,6 +1742,52 @@
     "Aditado pelo/a Artigo 389.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01"
    ],
    "markdown": "###### Artigo 8.º-C — Vítimas de violência doméstica e vítimas de crimes contra a liberdade e autodeterminação sexual\n\n1 - No caso de atribuição do estatuto de vítima do crime de violência doméstica previsto no artigo 152.º do Código Penal, nos termos da Lei n.º 112/2009, de 16 de setembro, e no caso de vítimas de crimes contra a liberdade e autodeterminação sexual presume-se, até prova em contrário, que a vítima se encontra em situação de insuficiência económica.\n\n2 - Nos casos previstos no número anterior, é garantida à vítima a célere e sequente concessão de apoio judiciário, com natureza urgente, assegurando-se de imediato o acesso a aconselhamento jurídico.\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 45/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/lei/45-2023-219991255), em vigor a partir de 2023-10-01\n\n> Aditado pelo/a Artigo 389.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01"
+  },
+  "1082598575": {
+   "fragment_id": "39437975",
+   "type": 11,
+   "heading": "Artigo 8.º — Insuficiência económica",
+   "in_force_from": null,
+   "changed_by": [
+    "Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).",
+    "Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), em vigor a partir de 2018-12-28",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   ],
+   "markdown": "###### Artigo 8.º — Insuficiência económica\n\n1 - Encontra-se em situação de insuficiência económica aquele que não tem condições objetivas para suportar pontualmente os custos de um processo, nos termos definidos no artigo seguinte.\n\n2 - O disposto no número anterior aplica-se, com as necessárias adaptações, às pessoas colectivas sem fins lucrativos.\n\n3 - (Revogado).\n\n4 - (Revogado).\n\n5 - (Revogado) .\n\n> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647) É declarado inconstitucional, com força obrigatória geral, o presente artigo interpretado no sentido segundo o qual a insuficiência económica demonstrada pelo requerente do benefício do apoio judiciário não lhe permite obter o benefício da dispensa de pagamento da taxa de justiça e demais encargos com o processo, mas apenas o respetivo pagamento faseado, quando o rendimento mensal disponível é substancialmente equivalente ao valor da taxa de justiça inicial a suportar no processo e o valor da prestação mensal a suportar na modalidade de pagamento faseado tem como consequência uma diminuição do rendimento mensal líquido do beneficiário para um valor inferior ao da remuneração mínima mensal garantida.\n\n> Nota: [Artigo 21.º, Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936) A alteração introduzida ao presente artigo produz efeitos a partir da data da entrada em vigor do decreto regulamentar nele previsto.\n\n> Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).\n\n> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), em vigor a partir de 2018-12-28\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+  },
+  "1082598775": {
+   "fragment_id": "66507602",
+   "type": 11,
+   "heading": "Artigo 8-A — Apreciação da insuficiência económica",
+   "in_force_from": null,
+   "changed_by": [
+    "Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).",
+    "Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), em vigor a partir de 2018-12-28",
+    "Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   ],
+   "markdown": "###### Artigo 8-A — Apreciação da insuficiência económica\n\n1 - A apreciação da insuficiência económica das pessoas singulares, para os efeitos da presente lei, é efetuada considerando o rendimento médio mensal do agregado familiar do respetivo requerente, com vista à determinação sobre se este:\n\na) Não tem condições objetivas para suportar qualquer quantia relacionada com os custos de um processo, caso em que beneficia igualmente de atribuição de agente de execução e de consulta jurídica gratuita;\n\nb) Tem condições objetivas para suportar os custos de uma consulta jurídica sujeita ao pagamento prévio de uma taxa, mas não tem condições objetivas para suportar pontualmente os custos de um processo e, por esse motivo, beneficia de apoio judiciário nas modalidades de pagamento faseado e de atribuição de agente de execução;\n\nc) Não se encontra em situação de insuficiência económica.\n\n2 - As condições objetivas, a que se reportam as alíneas a) a c) do número anterior, são aferidas tendo por referência o indexante dos apoios sociais (IAS), em função de limiares a definir por decreto regulamentar.\n\n3 - O rendimento médio mensal do agregado familiar é apurado nos termos do decreto-lei que estabelece as regras uniformes para a determinação da situação de insuficiência económica a ter em conta no reconhecimento do direito à atribuição e manutenção dos apoios sociais ou subsídios sujeitos a condição de recursos.\n\n4 - O conceito e a composição do agregado familiar do requerente de proteção jurídica são os definidos no decreto-lei referido no número anterior.\n\n5 - O valor da taxa devida pela prestação da consulta jurídica a que se refere a alínea b) do n.º 1 é fixado por portaria do membro do Governo responsável pela área da justiça.\n\n6 - Se o valor dos créditos depositados em contas bancárias e o montante de valores mobiliários admitidos à negociação em mercado regulamentado de que o requerente ou qualquer membro do seu agregado familiar sejam titulares forem superiores a 24 vezes o valor do indexante de apoios sociais, considera-se que o requerente de protecção jurídica não se encontra em situação de insuficiência económica, independentemente do valor do rendimento relevante para efeitos de protecção jurídica do agregado familiar.\n\n7 - Excecionalmente e por motivo justificado, bem como em caso de litígio com um ou mais elementos do agregado familiar, a apreciação da situação de insuficiência económica do requerente tem em conta apenas o rendimento médio mensal do requerente ou dele e de alguns elementos do seu agregado familiar, desde que ele o solicite.\n\n8 - Se, perante um caso concreto, o dirigente máximo dos serviços de segurança social competente para a decisão sobre a concessão de protecção jurídica entender que a aplicação dos critérios previstos nos números anteriores conduz a uma manifesta negação do acesso ao direito e aos tribunais pode, por despacho especialmente fundamentado e sem possibilidade de delegação, decidir de forma diversa daquela que resulta da aplicação dos referidos critérios.\n\n> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647) É declarado inconstitucional, com força obrigatória geral, o presente artigo interpretado no sentido segundo o qual a insuficiência económica demonstrada pelo requerente do benefício do apoio judiciário não lhe permite obter o benefício da dispensa de pagamento da taxa de justiça e demais encargos com o processo, mas apenas o respetivo pagamento faseado, quando o rendimento mensal disponível é substancialmente equivalente ao valor da taxa de justiça inicial a suportar no processo e o valor da prestação mensal a suportar na modalidade de pagamento faseado tem como consequência uma diminuição do rendimento mensal líquido do beneficiário para um valor inferior ao da remuneração mínima mensal garantida.\n\n> Nota: [Artigo 21.º, Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936) A alteração introduzida ao presente artigo produz efeitos a partir da data da entrada em vigor do decreto regulamentar nele previsto.\n\n> Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).\n\n> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), em vigor a partir de 2018-12-28\n\n> Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+  },
+  "1082598975": {
+   "fragment_id": "66507603",
+   "type": 11,
+   "heading": "Artigo 8-B — Prova da insuficiência económica",
+   "in_force_from": null,
+   "changed_by": [
+    "Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).",
+    "Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   ],
+   "markdown": "###### Artigo 8-B — Prova da insuficiência económica\n\n1 - A prova da insuficiência económica é feita nos termos a definir por portaria conjunta dos ministros responsáveis pelas áreas da justiça e da segurança social.\n\n2 - Em caso de dúvida sobre a verificação de uma situação de insuficiência económica, pode ser solicitado pelo dirigente máximo do serviço de segurança social que aprecia o pedido que o requerente autorize, por escrito, o acesso a informações e documentos bancários e que estes sejam exibidos perante esse serviço e, quando tal se justifique, perante a administração tributária.\n\n3 - Se todos os elementos necessários à prova da insuficiência económica não forem entregues com o requerimento de protecção jurídica, os serviços da segurança social notificam o interessado, com referência expressa à cominação prevista no número seguinte, para que este os apresente no prazo de 10 dias, suspendendo-se o prazo para a formação de acto tácito.\n\n4 - No termo do prazo referido no número anterior, se o interessado não tiver procedido à apresentação de todos os elementos de prova necessários, o requerimento é indeferido, sem necessidade de proceder a nova notificação ao requerente.\n\n> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647) É declarado inconstitucional, com força obrigatória geral, o presente artigo interpretado no sentido segundo o qual a insuficiência económica demonstrada pelo requerente do benefício do apoio judiciário não lhe permite obter o benefício da dispensa de pagamento da taxa de justiça e demais encargos com o processo, mas apenas o respetivo pagamento faseado, quando o rendimento mensal disponível é substancialmente equivalente ao valor da taxa de justiça inicial a suportar no processo e o valor da prestação mensal a suportar na modalidade de pagamento faseado tem como consequência uma diminuição do rendimento mensal líquido do beneficiário para um valor inferior ao da remuneração mínima mensal garantida.\n\n> Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).\n\n> Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+  },
+  "1082599175": {
+   "fragment_id": "36270475",
+   "type": 14,
+   "heading": "Anexo — Cálculo do rendimento relevante para efeitos de protecção jurídica",
+   "in_force_from": null,
+   "changed_by": [
+    "Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).",
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
+   ],
+   "markdown": "## Anexo — Cálculo do rendimento relevante para efeitos de protecção jurídica\n\nI - Rendimento relevante para efeitos de protecção jurídica\n\n1 - O rendimento relevante para efeitos de protecção jurídica (Y(índice AP)) é o montante que resulta da diferença entre o valor do rendimento líquido completo do agregado familiar (Y(índice C)) e o valor da dedução relevante para efeitos de protecção jurídica (A), ou seja, Y(índice AP) = Y(índice C) - A.\n\n2 - O rendimento relevante para efeitos de protecção jurídica (Y(índice AP)) é expresso em múltiplos do indexante de apoios sociais.\n\nII - Rendimento líquido completo do agregado familiar\n\n1 - O valor do rendimento líquido completo do agregado familiar (Y(índice C)) resulta da soma do valor da receita líquida do agregado familiar (Y) com o montante da renda financeira implícita calculada com base nos activos patrimoniais do agregado familiar (Y(índice R)), ou seja, Y(índice C) = Y + Y(índice R).\n\n2 - Por receita líquida do agregado familiar (Y) entende-se o rendimento depois da dedução do imposto sobre o rendimento e das contribuições obrigatórias para regimes de protecção social.\n\n3 - O cálculo da renda financeira implícita é efectuado nos termos previstos no n.º v.\n\nIII - Dedução relevante para efeitos de protecção jurídica\n\n1 - O valor da dedução relevante para efeitos de protecção jurídica (A) resulta da soma do valor da dedução de encargos com necessidades básicas do agregado familiar (D) com o montante da dedução de encargos com a habitação do agregado familiar (H), ou seja, A = D + H.\n\n2 - O valor da dedução de encargos com necessidades básicas do agregado familiar (D) resulta da aplicação da seguinte fórmula:\n\n(ver documento original)\n\nem que n é o número de elementos do agregado familiar e d é o coeficiente de dedução de despesas com necessidades básicas do agregado familiar, determinado em função dos diversos escalões de rendimento, de acordo com o previsto na tabela do n.º vi.\n\n3 - O montante da dedução de encargos com a habitação do agregado familiar (H) resulta da aplicação do coeficiente (h) ao valor do rendimento líquido completo do agregado familiar (Y(índice C)),\n\nou seja, H = h + Y(índice C), em que h é determinado em função dos diversos escalões de rendimento, de acordo com o previsto na tabela do n.º vii.\n\nIV - Fórmula de cálculo do valor do rendimento relevante para efeitos de protecção jurídica\n\nO valor do rendimento relevante para efeitos de protecção jurídica, especificado nos n.os i a iii, é calculado através da seguinte fórmula:\n\n(ver documento original)\n\nA fórmula de cálculo resulta das seguintes identidades algébricas:\n\n(ver documento original)\n\nPortanto, por operações aritméticas elementares:\n\n(ver documento original)\n\nV - Cálculo da renda financeira implícita\n\n1 - O montante da renda financeira implícita a que se refere o n.º 1 do n.º ii é calculado mediante a aplicação de uma taxa de juro de referência ao valor dos activos patrimoniais do agregado familiar.\n\n2 - A taxa de juro de referência é a taxa EURIBOR a seis meses correspondente ao valor médio verificado nos meses de Dezembro ou de Junho últimos, consoante o requerimento de protecção jurídica seja apresentado, respectivamente, no 1.º ou no 2.º semestres do ano civil em curso.\n\n3 - Entende-se por valor dos bens imóveis aquele que for mais elevado entre o declarado pelo requerente no pedido de protecção jurídica, o inscrito na matriz predial e o constante do documento que haja titulado a respectiva aquisição.\n\n4 - Quando se trate da casa de morada de família, no cálculo referido no n.º 1 apenas se contabiliza o valor daquela se for superior a (euro) 100 000 e na estrita medida desse excesso.\n\n5 - O valor das participações sociais e dos valores mobiliários é aquele que resultar da cotação observada em bolsa no dia anterior ao da apresentação do requerimento de protecção jurídica ou, na falta deste, o seu valor nominal.\n\n6 - Entende-se por valor dos bens móveis sujeitos a registo o respectivo valor de mercado.\n\nVI - Tabela a que se refere o n.º 2 do n.º iii\n\n(ver documento original)\n\nVII - Tabela a que se refere o n.º 3 do n.º iii\n\n(ver documento original)\n\n> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647) É declarado inconstitucional, com força obrigatória geral, o presente anexo interpretado no sentido segundo o qual a insuficiência económica demonstrada pelo requerente do benefício do apoio judiciário não lhe permite obter o benefício da dispensa de pagamento da taxa de justiça e demais encargos com o processo, mas apenas o respetivo pagamento faseado, quando o rendimento mensal disponível é substancialmente equivalente ao valor da taxa de justiça inicial a suportar no processo e o valor da prestação mensal a suportar na modalidade de pagamento faseado tem como consequência uma diminuição do rendimento mensal líquido do beneficiário para um valor inferior ao da remuneração mínima mensal garantida.\n\n> Declarada Inconstitucionalidade pelo/a Artigo III - Decisão do/a [Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647).\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01"
   }
  }
 }

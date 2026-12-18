@@ -116,18 +116,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/146/2006/p/cons/20230405/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-124539959
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-124539959
-  retrieved_at: '2026-10-22T13:26:06Z'
+  retrieved_at: '2026-12-18T10:14:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-05-07T00:00:00Z'
 integrity:
-  source_sha256: 4d5df597208ff45408895b27978efecf88c47cc1eeed07ace660c4ab735fd49b
+  source_sha256: c42fd2d274421a328478db3104136b9e3e994753a7dcd968cb6fa1a9a5ab9b08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:26:06Z'
+  generated_at: '2026-12-18T10:14:15Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-146-2006.versoes.json.
 reuse:
   status: permitted
@@ -202,18 +202,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:26:06Z'
+  checked_at: '2026-12-18T10:14:15Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 146/2006
 
-Decreto-Lei n.º 146/2006
-
-de 31 de Julho
-
-A prevenção e o controlo da poluição sonora constituem objectivos fundamentais para a salvaguarda da saúde e do ambiente. Nessa perspectiva, a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0049" title="Link para Directiva da Comunidade Europeia">2002/49/CE</a>, do Parlamento Europeu e do Conselho, de 25 de Junho, que tem como objectivo prevenir e reduzir os efeitos prejudiciais da exposição ao ruído ambiente, veio estabelecer a obrigatoriedade de efectuar a recolha de dados acústicos nos vários Estados membros e de elaborar relatórios sobre o ambiente acústico ao nível comunitário de forma a criar uma base para a definição de uma futura política comunitária neste domínio e a garantir uma informação mais ampla ao público.
+A prevenção e o controlo da poluição sonora constituem objectivos fundamentais para a salvaguarda da saúde e do ambiente. Nessa perspectiva, a Directiva n.º 2002/49/CE, do Parlamento Europeu e do Conselho, de 25 de Junho, que tem como objectivo prevenir e reduzir os efeitos prejudiciais da exposição ao ruído ambiente, veio estabelecer a obrigatoriedade de efectuar a recolha de dados acústicos nos vários Estados membros e de elaborar relatórios sobre o ambiente acústico ao nível comunitário de forma a criar uma base para a definição de uma futura política comunitária neste domínio e a garantir uma informação mais ampla ao público.
 
 Assinale-se que esta matéria havia sido já abordada no Regulamento Geral do Ruído, aprovado pelo Decreto-Lei n.º 292/2000, de 14 de Novembro, com as alterações introduzidas pelos Decretos-Leis n.os 76/2002, de 26 de Março, 259/2002, de 23 de Novembro, e 293/2003, de 19 de Novembro. No entanto, transpondo a referida directiva para a ordem jurídica interna, estabelece-se agora um regime especial para a elaboração de mapas estratégicos de ruído, impondo a obrigação de recolha e de disponibilização de informação ao público relativa aos níveis de ruído ambiente sob a forma de mapas estratégicos de ruído, de acordo com critérios definidos ao nível comunitário, e a utilização de indicadores e métodos de avaliação harmonizados, bem como para os planos de acção.
 
@@ -233,7 +229,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0049" title="Link para Directiva da Comunidade Europeia">2002/49/CE</a>, do Parlamento Europeu e do Conselho, de 25 de Junho, relativa à avaliação e gestão do ruído ambiente, determinando:
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2002/49/CE, do Parlamento Europeu e do Conselho, de 25 de Junho, relativa à avaliação e gestão do ruído ambiente, determinando:
 
 a) A elaboração de mapas estratégicos de ruído que determinem a exposição ao ruído ambiente exterior, com base em métodos de avaliação harmonizados ao nível da União Europeia;
 

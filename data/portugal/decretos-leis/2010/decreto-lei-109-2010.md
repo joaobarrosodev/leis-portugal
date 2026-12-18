@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/109/2010/p/cons/20150116/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-66414721
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-66414721
-  retrieved_at: '2026-10-22T11:57:50Z'
+  retrieved_at: '2026-12-18T10:21:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 52bb1290aef2aa6e4e5986ad0c20e18c731540d98d80aaa802deb6590a219b58
+  source_sha256: 75da74798ff2977d24ca95103ff49cb3abfe09fa2940f33a805e391eeea90d59
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:50Z'
+  generated_at: '2026-12-18T10:21:41Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-109-2010.versoes.json.
 reuse:
   status: permitted
@@ -150,6 +150,10 @@ relationships:
   target: pt:dre:372853:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/206/2001/07/27/p/dre
+- type: transposes
+  target: celex:32006L0123
+  label: null
+  source: null
 article_structure:
   article_count: 30
   section_count: 8
@@ -159,18 +163,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:50Z'
+  checked_at: '2026-12-18T10:21:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 109/2010
 
-Decreto-Lei n.º 109/2010
-
 de 14 de Outubro
 
-Os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços estão estabelecidos no Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro.
+Os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de actividades de serviços estão estabelecidos no Decreto-Lei n.º 92/2010, de 26 de Julho, que transpôs a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro.
 
 Menos burocracia, procedimentos mais rápidos e acesso mais fácil ao exercício de actividades tornam o mercado de serviços mais competitivo, contribuindo para o crescimento económico e para a criação de emprego. Por outro lado, para além da competitividade do mercado dos serviços, garante-se ainda aos consumidores uma maior transparência e informação, proporcionando-lhes uma oferta mais ampla, diversificada e de qualidade superior.
 
@@ -204,7 +206,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei estabelece o regime jurídico de acesso e de exercício à actividade funerária.
 
-2 - O presente decreto-lei transpõe ainda para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro.
+2 - O presente decreto-lei transpõe ainda para a ordem jurídica interna a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro.
 
 3 - Sem prejuízo do disposto no presente decreto-lei, ao exercício da actividade funerária é ainda aplicável o regime jurídico da remoção, transporte, inumação, exumação e trasladação de cadáveres, ossadas, cinzas, fetos mortos e peças anatómicas, estabelecido pelo Decreto-Lei n.º 411/98, de 30 de Dezembro, alterado pelos Decretos-Leis n.os 5/2000, de 29 de Janeiro, e 138/2000, de 13 de Julho, e pela Lei n.º 30/2006, de 11 de Julho, e respectiva legislação complementar, bem como o regime previsto em convenções internacionais quanto ao transporte transfronteiras.
 

@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/333/1997/p/cons/20230619/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-214476760
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-214476760
-  retrieved_at: '2026-10-22T12:57:23Z'
+  retrieved_at: '2026-12-18T10:06:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 55a72a4a0c24a0214915e79d7768cac09d4ac07648227a464c3b84fce7cfe75a
+  source_sha256: d7e6be6127c05863477586a21407eedc376b07dd8697e8e41529b6d9a2c9ab90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:57:23Z'
+  generated_at: '2026-12-18T10:06:31Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-333-97.versoes.json.
 reuse:
   status: permitted
@@ -115,6 +115,14 @@ relationships:
   target: celex:31993L0083
   label: null
   source: http://data.europa.eu/eli/dir/1993/83/oj
+- type: transposes
+  target: celex:31992L0100
+  label: null
+  source: null
+- type: transposes
+  target: celex:31993L0083
+  label: null
+  source: null
 article_structure:
   article_count: 11
   section_count: 0
@@ -124,18 +132,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:57:23Z'
+  checked_at: '2026-12-18T10:06:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 333/97
 
-Decreto-Lei n.º 333/97
-
-de 27 de Novembro
-
-O presente decreto-lei visa transpor para a ordem jurídica portuguesa a Directiva comunitária n.º <a href="eurlex.asp?ano=1993&id=393L0083" title="Link para Directiva da Comunidade Europeia">93/83/CEE</a>, de 27 de Setembro de 1993, do Conselho, que implica alterações ao Código do Direito de Autor e dos Direitos Conexos em matéria respeitante a determinadas disposições aplicáveis à radiodifusão por satélite e à retransmissão por cabo.
+O presente decreto-lei visa transpor para a ordem jurídica portuguesa a Directiva comunitária n.º 93/83/CEE, de 27 de Setembro de 1993, do Conselho, que implica alterações ao Código do Direito de Autor e dos Direitos Conexos em matéria respeitante a determinadas disposições aplicáveis à radiodifusão por satélite e à retransmissão por cabo.
 
 Assim:
 
@@ -143,7 +147,7 @@ No uso da autorização legislativa concedida pela alínea b) do artigo 2.º da 
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0083" title="Link para Directiva da Comunidade Europeia">93/83/CEE</a>, do Conselho, de 27 de Setembro de 1993, relativa à coordenação de determinadas disposições em matéria de direito de autor e direitos conexos aplicáveis à radiodifusão por satélite e à retransmissão por cabo.
+O presente diploma transpõe para a ordem jurídica interna o disposto na Directiva n.º 93/83/CEE, do Conselho, de 27 de Setembro de 1993, relativa à coordenação de determinadas disposições em matéria de direito de autor e direitos conexos aplicáveis à radiodifusão por satélite e à retransmissão por cabo.
 
 ###### Artigo 2.º — Regime aplicável
 
@@ -219,7 +223,7 @@ Aplicam-se aos artistas ou executantes, produtores de fonogramas e videogramas e
 
 2 - Nos contratos internacionais de co-produção celebrados antes do dia 1 de Janeiro de 1995 em que intervenha um produtor submetido à lei portuguesa e estiver estabelecida uma repartição entre co-produtores relativamente aos direitos de exploração por áreas geográficas para todos os meios de comunicação ao público, sem especializar o regime de radiodifusão por satélite, a autorização da comunicação ao público por satélite fica subordinada ao consentimento do co-produtor que tiver direito à exclusividade, nomeadamente linguística, num determinado território, se esta puder ficar prejudicada.
 
-3 - Para efeitos da comunicação ao público por satélite, os direitos dos artistas intérpretes ou executantes, dos produtores de fonogramas e dos organismos de radiodifusão, para além do contemplado no Código do Direito de Autor e dos Direitos Conexos, são regulados pelas disposições do Decreto-Lei n.º 332/97, de 27 de Novembro, que procedeu à transposição para a ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0100" title="Link para Directiva da Comunidade Europeia">92/100/CEE</a>, do Conselho, de 19 de Novembro de 1992.
+3 - Para efeitos da comunicação ao público por satélite, os direitos dos artistas intérpretes ou executantes, dos produtores de fonogramas e dos organismos de radiodifusão, para além do contemplado no Código do Direito de Autor e dos Direitos Conexos, são regulados pelas disposições do Decreto-Lei n.º 332/97, de 27 de Novembro, que procedeu à transposição para a ordem jurídica interna da Directiva n.º 92/100/CEE, do Conselho, de 19 de Novembro de 1992.
 
 ###### Artigo 11.º — Produção de efeitos
 

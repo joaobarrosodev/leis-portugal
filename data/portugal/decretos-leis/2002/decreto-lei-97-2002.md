@@ -184,7 +184,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/97/2002/p/cons/20190603/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-122476958
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-122476958
-  retrieved_at: '2026-10-22T12:26:32Z'
+  retrieved_at: '2026-12-18T10:10:29Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -195,7 +195,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:26:32Z'
+  generated_at: '2026-12-18T10:10:29Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-97-2002.versoes.json.
 reuse:
   status: permitted
@@ -262,6 +262,10 @@ relationships:
   target: celex:31998L0030
   label: null
   source: http://data.europa.eu/eli/dir/1998/30/oj
+- type: transposes
+  target: celex:31998L0030
+  label: null
+  source: null
 article_structure:
   article_count: 79
   section_count: 19
@@ -271,18 +275,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:26:32Z'
+  checked_at: '2026-12-18T10:10:29Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 97/2002
 
-Decreto-Lei n.º 97/2002
-
-de 12 de Abril
-
-A Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0092" title="Link para Directiva da Comunidade Europeia">96/92/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Dezembro, e a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0030" title="Link para Directiva da Comunidade Europeia">98/30/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, que estabeleceram, respectivamente, as regras comuns relativas aos mercados internos da electricidade e do gás natural - baseados na abertura progressiva à concorrência, sem prejuízo das obrigações de serviço público e no direito de acesso de produtores e de consumidores às redes de transporte e distribuição -, conferiram às autoridades reguladoras um papel de crucial importância na garantia das obrigações de serviço público e na implementação dos mecanismos tendentes a assegurar a igualdade de tratamento, a transparência e a não discriminação no acesso às redes e no relacionamento entre os diversos operadores, no respeito pelas regras da concorrência consagradas no Tratado da União Europeia.
+A Directiva n.º 96/92/CE, do Parlamento Europeu e do Conselho, de 19 de Dezembro, e a Directiva n.º 98/30/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, que estabeleceram, respectivamente, as regras comuns relativas aos mercados internos da electricidade e do gás natural - baseados na abertura progressiva à concorrência, sem prejuízo das obrigações de serviço público e no direito de acesso de produtores e de consumidores às redes de transporte e distribuição -, conferiram às autoridades reguladoras um papel de crucial importância na garantia das obrigações de serviço público e na implementação dos mecanismos tendentes a assegurar a igualdade de tratamento, a transparência e a não discriminação no acesso às redes e no relacionamento entre os diversos operadores, no respeito pelas regras da concorrência consagradas no Tratado da União Europeia.
 
 Na maior parte dos países, esses objectivos têm sido prosseguidos por meio da criação de entidades reguladoras sectoriais, destacadas da administração directa do Estado e dotadas de maior ou menor independência, tanto orgânica como funcional.
 
@@ -292,7 +292,7 @@ Ao abrigo dessa filosofia e no que respeita ao sector eléctrico, o Decreto-Lei 
 
 A ERSE entrou em funcionamento no início de 1997, tendo vindo a exercer as suas funções de regulação no quadro das competências que lhe foram conferidas pela legislação do sector eléctrico, particularmente pelo Decreto-Lei n.º 187/95, de 27 de Julho, e pelos seus Estatutos aprovados pelo Decreto-Lei n.º 44/97, de 20 de Fevereiro.
 
-Entretanto, no que respeita ao sector do gás natural, o Decreto-Lei n.º 14/2001, de 27 de Janeiro, que procedeu à transposição da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0030" title="Link para Directiva da Comunidade Europeia">98/30/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, estabelecendo as regras comuns para a concretização de um mercado concorrencial de gás natural, prevê que a aplicação dos mecanismos regulatórios para a boa execução dos seus princípios, mormente no que respeita à garantia do cumprimento do adequado funcionamento do mercado do gás natural, seja atribuída a uma entidade reguladora independente.
+Entretanto, no que respeita ao sector do gás natural, o Decreto-Lei n.º 14/2001, de 27 de Janeiro, que procedeu à transposição da Directiva n.º 98/30/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, estabelecendo as regras comuns para a concretização de um mercado concorrencial de gás natural, prevê que a aplicação dos mecanismos regulatórios para a boa execução dos seus princípios, mormente no que respeita à garantia do cumprimento do adequado funcionamento do mercado do gás natural, seja atribuída a uma entidade reguladora independente.
 
 Com efeito, a natureza de serviço público que a actividade do gás natural reveste no nosso país, prestado actualmente quase exclusivamente sob a forma de concessão, em regime de exclusivo (sendo que o actual quadro legislativo já prevê, em determinadas condições, a atribuição de licenças de distribuição de gás natural através de redes locais autónomas), a par da necessidade da sua evolução para a integração no mercado interno de energia, requer um sistema regulatório adequado. Este sistema, não podendo deixar de ter em conta a natureza e a especificidade do sector do gás natural em Portugal, ilustradas no seu estatuto de «mercado emergente», deverá assumir-se como um instrumento idóneo para compatibilizar o desenvolvimento sustentado de um sector de interesse estratégico para o País com a garantia das regras do serviço público e o equilíbrio entre os interesses dos operadores e os interesses dos consumidores.
 
@@ -364,7 +364,7 @@ São aprovados os novos Estatutos da ERSE, anexos ao presente diploma, que dele 
 
 ###### Artigo 6.º — Disposições transitórias
 
-As competências relativas a tarifas de fornecimento de gás natural mantêm-se atribuídas ao Governo ou à Direcção-Geral da Energia, nos termos dos respectivos contratos de concessão, até ao término do estatuto de mercado emergente, estabelecido nos termos da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0030" title="Link para Directiva da Comunidade Europeia">98/30/CE</a>, de 22 de Junho.
+As competências relativas a tarifas de fornecimento de gás natural mantêm-se atribuídas ao Governo ou à Direcção-Geral da Energia, nos termos dos respectivos contratos de concessão, até ao término do estatuto de mercado emergente, estabelecido nos termos da Directiva n.º 98/30/CE, de 22 de Junho.
 
 ###### Artigo 7.º — Revogação de legislação
 

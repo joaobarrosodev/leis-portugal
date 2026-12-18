@@ -107,7 +107,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/97/2008/p/cons/20251230/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-106966722
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-106966722
-  retrieved_at: '2026-10-22T12:11:09Z'
+  retrieved_at: '2026-12-18T10:18:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -118,7 +118,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:11:09Z'
+  generated_at: '2026-12-18T10:18:30Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-97-2008.versoes.json.
 reuse:
   status: permitted
@@ -177,6 +177,10 @@ relationships:
   target: celex:32000L0060
   label: null
   source: http://data.europa.eu/eli/dir/2000/60/oj
+- type: transposes
+  target: celex:32000L0060
+  label: null
+  source: null
 article_structure:
   article_count: 40
   section_count: 6
@@ -186,7 +190,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:11:09Z'
+  checked_at: '2026-12-18T10:18:30Z'
   warnings: []
   errors: []
 ---
@@ -197,7 +201,7 @@ Decreto-Lei n.º 97/2008
 
 de 11 de Junho
 
-1 - A Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), veio proceder à transposição da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro, para o direito interno português, revendo assim o regime legal nacional de gestão da água em vigor.
+1 - A Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), veio proceder à transposição da Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, de 23 de Outubro, para o direito interno português, revendo assim o regime legal nacional de gestão da água em vigor.
 
 Entre os princípios que agora norteiam a gestão dos recursos hídricos nacionais contam-se o princípio do valor social da água, pelo qual se reconhece que ela constitui um bem de consumo ao qual todos devem ter acesso para satisfação das suas necessidades elementares, o princípio da dimensão ambiental da água, pelo qual se reconhece que esta constitui um activo ambiental que exige a protecção capaz de lhe garantir um aproveitamento sustentável, e o princípio do valor económico da água, pelo qual se reconhece que a água, constituindo um recurso escasso, deve ter uma utilização eficiente, confrontando-se o utilizador da água com os custos e benefícios que lhe são inerentes.
 
@@ -205,13 +209,13 @@ A revisão do regime nacional de gestão da água exige a edição de diplomas v
 
 O regime económico e financeiro dos recursos hídricos que se aprova por meio deste diploma constitui um instrumento da maior importância na concretização dos princípios que dominam a Lei da Água, muito em particular dos apontados princípios do valor social, da dimensão ambiental e do valor económico da água.
 
-A Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro, bem como as ciências do ambiente recomendam o emprego de instrumentos económicos e financeiros na racionalização do aproveitamento dos recursos hídricos. O aproveitamento de águas do domínio público hídrico, a descarga de efluentes, a extracção de inertes, a ocupação do domínio público hídrico ou a utilização de águas cujo planeamento e monitorização são assegurados pelo Estado são actividades às quais estão associados custos públicos e benefícios particulares muito significativos, e que mais significativos se vão tornando à medida que se agrava a escassez dos recursos hídricos e se intensifica a actividade de planeamento, gestão e protecção destes recursos a que as autoridades públicas estão obrigadas.
+A Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, de 23 de Outubro, bem como as ciências do ambiente recomendam o emprego de instrumentos económicos e financeiros na racionalização do aproveitamento dos recursos hídricos. O aproveitamento de águas do domínio público hídrico, a descarga de efluentes, a extracção de inertes, a ocupação do domínio público hídrico ou a utilização de águas cujo planeamento e monitorização são assegurados pelo Estado são actividades às quais estão associados custos públicos e benefícios particulares muito significativos, e que mais significativos se vão tornando à medida que se agrava a escassez dos recursos hídricos e se intensifica a actividade de planeamento, gestão e protecção destes recursos a que as autoridades públicas estão obrigadas.
 
 A compensação desses custos e benefícios constitui, portanto, uma exigência essencial da gestão sustentável da água, pois só quando o utilizador interiorize os custos e benefícios que projecta sobre a comunidade se pode esperar dele um aproveitamento racional dos recursos hídricos escassos de que a comunidade dispõe. Mais do que isso, a compensação dos custos e benefícios associados à utilização dos recursos hídricos constitui uma exigência elementar de igualdade tributária, pois quando não se exige o custo ou o benefício do utilizador, permite-se, afinal, que ele provoque custos que o todo da comunidade acaba por suportar ou que se aproprie gratuitamente de recursos hídricos que são úteis ao todo da comunidade.
 
 2 - A taxa de recursos hídricos constitui um dos três instrumentos essenciais deste diploma e uma das mais importantes inovações de que ele é portador. Nas diversas componentes que a integram, a taxa de recursos hídricos assenta num princípio de equivalência, nessa ideia fundamental de que o utilizador dos recursos hídricos deve contribuir na medida do custo que imputa à comunidade ou na medida do benefício que a comunidade lhe proporciona, uma concretização da igualdade tributária que as ciências do ambiente traduzem geralmente pelas noções do utilizador-pagador e do poluidor-pagador.
 
-Sem dúvida que a criação da taxa de recursos hídricos tem como motivação próxima a aprovação recente da Lei da Água e o esforço de adaptação do direito nacional ao direito comunitário agora em curso, muito concretamente à Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro, no contexto da qual as noções do utilizador-pagador e do poluidor-pagador ocupam lugar de destaque. Podendo dizer-se por isso que a tributação dos recursos hídricos constitui, hoje em dia, uma exigência do direito comunitário, é verdade que a taxa que agora se introduz resulta também da evolução autónoma do direito tributário nacional, que progressivamente se tem vindo a alargar dos aproveitamentos mais tradicionais dos recursos hídricos, ligados à utilização do domínio público e às infra-estruturas hidráulicas, já presentes na legislação anterior sobre a matéria, a aproveitamentos diferentes, associados agora a preocupações mais recentes de natureza ambiental.
+Sem dúvida que a criação da taxa de recursos hídricos tem como motivação próxima a aprovação recente da Lei da Água e o esforço de adaptação do direito nacional ao direito comunitário agora em curso, muito concretamente à Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, de 23 de Outubro, no contexto da qual as noções do utilizador-pagador e do poluidor-pagador ocupam lugar de destaque. Podendo dizer-se por isso que a tributação dos recursos hídricos constitui, hoje em dia, uma exigência do direito comunitário, é verdade que a taxa que agora se introduz resulta também da evolução autónoma do direito tributário nacional, que progressivamente se tem vindo a alargar dos aproveitamentos mais tradicionais dos recursos hídricos, ligados à utilização do domínio público e às infra-estruturas hidráulicas, já presentes na legislação anterior sobre a matéria, a aproveitamentos diferentes, associados agora a preocupações mais recentes de natureza ambiental.
 
 É a soma de todas estas preocupações, já visível no âmbito da legislação editada ao longo dos anos noventa, que serve à estruturação da nova taxa de recursos hídricos, procurando-se agora, naturalmente, aproveitar os ensinamentos trazidos pela experiência da aplicação que aquela legislação teve.
 
@@ -500,8 +504,6 @@ b) A utilização de águas fundamentada em razões de segurança de abastecimen
 1 - A componente S corresponde à utilização privativa de águas, qualquer que seja a sua natureza ou regime legal, calculando-se pela aplicação de um valor de base ao volume de água captado ou utilizado para os sistemas de água de abastecimento público, expresso em metro cúbico (m3).
 
 2 - O valor de base da componente S para os sistemas de água de abastecimento público é de (euro) 0,004 por m3 de água captada ou utilizada.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2017-106960762), em vigor a partir de 2017-05-04
 
 ###### Artigo 12.º — Determinação directa da matéria tributável
 

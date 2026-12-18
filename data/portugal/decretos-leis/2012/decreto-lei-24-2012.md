@@ -102,7 +102,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/24/2012/p/cons/20210106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-115495237
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-115495237
-  retrieved_at: '2026-11-20T13:48:44Z'
+  retrieved_at: '2026-12-18T10:23:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-22T00:00:00Z'
@@ -113,7 +113,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:48:44Z'
+  generated_at: '2026-12-18T10:23:31Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-24-2012.versoes.json.
 reuse:
   status: permitted
@@ -231,30 +231,28 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:48:44Z'
+  checked_at: '2026-12-18T10:23:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 24/2012
 
-Decreto-Lei n.º 24/2012
-
 de 6 de fevereiro
 
 A legislação sobre a protecção dos trabalhadores contra os riscos de exposição a agentes químicos decorre essencialmente da transposição de directivas comunitárias e encontra-se dispersa por vários diplomas.
 
-Neste âmbito, a transposição para o ordenamento jurídico nacional das Directivas n.os <a href="eurlex.asp?ano=1982&id=382L0605" title="Link para Directiva da Comunidade Europeia">82/605/CEE</a>, do Conselho, de 28 de Junho de 1982, e <a href="eurlex.asp?ano=1988&id=388L0364" title="Link para Directiva da Comunidade Europeia">88/364/CEE</a>, do Conselho, de 9 de Junho de 1988, foi efectuada, respectivamente, pelo Decreto-Lei n.º 274/89, de 21 de Agosto, relativo à protecção dos trabalhadores contra os riscos resultantes da exposição ao chumbo e seus compostos iónicos no local de trabalho, e pelo Decreto-Lei n.º 275/91, de 7 de Agosto, sobre a protecção dos trabalhadores contra os riscos de exposição a algumas outras substâncias químicas, ambos alterados pela Lei n.º 113/99, de 3 de Agosto.
+Neste âmbito, a transposição para o ordenamento jurídico nacional das Directivas n.os 82/605/CEE, do Conselho, de 28 de Junho de 1982, e 88/364/CEE, do Conselho, de 9 de Junho de 1988, foi efectuada, respectivamente, pelo Decreto-Lei n.º 274/89, de 21 de Agosto, relativo à protecção dos trabalhadores contra os riscos resultantes da exposição ao chumbo e seus compostos iónicos no local de trabalho, e pelo Decreto-Lei n.º 275/91, de 7 de Agosto, sobre a protecção dos trabalhadores contra os riscos de exposição a algumas outras substâncias químicas, ambos alterados pela Lei n.º 113/99, de 3 de Agosto.
 
-Essas duas directivas foram revogadas pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998, relativa à protecção da segurança e saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho, a qual foi transposta pelo Decreto-Lei n.º 290/2001, de 16 de Novembro, alterado pelo Decreto-Lei n.º 305/2007, de 24 de Agosto.
+Essas duas directivas foram revogadas pela Directiva n.º 98/24/CE, do Conselho, de 7 de Abril de 1998, relativa à protecção da segurança e saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho, a qual foi transposta pelo Decreto-Lei n.º 290/2001, de 16 de Novembro, alterado pelo Decreto-Lei n.º 305/2007, de 24 de Agosto.
 
-O Decreto-Lei n.º 274/89, de 21 de Agosto, alterado pela Lei n.º 113/99, de 3 de Agosto, veio regular, entre outros aspectos, matéria de natureza técnica que, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998, é objecto de directrizes práticas de carácter não obrigatório, adoptadas pela Comissão Europeia, e que os Estados membros devem, tanto quanto possível, ter em conta na elaboração das respectivas políticas nacionais de protecção da segurança e da saúde dos trabalhadores. Estas directrizes, além de aspectos relativos ao chumbo, abrangem matéria de natureza técnica relacionada, nomeadamente, com os métodos de medição e de avaliação das concentrações no ar do local de trabalho e com a determinação, a avaliação e a prevenção de riscos.
+O Decreto-Lei n.º 274/89, de 21 de Agosto, alterado pela Lei n.º 113/99, de 3 de Agosto, veio regular, entre outros aspectos, matéria de natureza técnica que, de acordo com a Directiva n.º 98/24/CE, do Conselho, de 7 de Abril de 1998, é objecto de directrizes práticas de carácter não obrigatório, adoptadas pela Comissão Europeia, e que os Estados membros devem, tanto quanto possível, ter em conta na elaboração das respectivas políticas nacionais de protecção da segurança e da saúde dos trabalhadores. Estas directrizes, além de aspectos relativos ao chumbo, abrangem matéria de natureza técnica relacionada, nomeadamente, com os métodos de medição e de avaliação das concentrações no ar do local de trabalho e com a determinação, a avaliação e a prevenção de riscos.
 
-A Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0161" title="Link para Directiva da Comunidade Europeia">2009/161/UE</a>, da Comissão, de 17 de Dezembro de 2009, estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0024" title="Link para Directiva da Comunidade Europeia">98/24/CE</a>, do Conselho, de 7 de Abril de 1998, e altera a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0039" title="Link para Directiva da Comunidade Europeia">2000/39/CE</a>, da Comissão, de 8 de Junho de 2000.
+A Directiva n.º 2009/161/UE, da Comissão, de 17 de Dezembro de 2009, estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Directiva n.º 98/24/CE, do Conselho, de 7 de Abril de 1998, e altera a Directiva n.º 2000/39/CE, da Comissão, de 8 de Junho de 2000.
 
-Tornando-se necessário transpor para o ordenamento jurídico nacional a referida Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0161" title="Link para Directiva da Comunidade Europeia">2009/161/UE</a>, aproveita-se para simplificar e consolidar num só decreto-lei os diplomas que transpuseram as anteriores directivas, excepto a Lei n.º 102/2009, de 10 de Setembro, relativa ao regime jurídico da promoção da segurança e saúde no trabalho, que regula alguns aspectos sobre a protecção dos trabalhadores contra os riscos de exposição a agentes químicos.
+Tornando-se necessário transpor para o ordenamento jurídico nacional a referida Directiva n.º 2009/161/UE, aproveita-se para simplificar e consolidar num só decreto-lei os diplomas que transpuseram as anteriores directivas, excepto a Lei n.º 102/2009, de 10 de Setembro, relativa ao regime jurídico da promoção da segurança e saúde no trabalho, que regula alguns aspectos sobre a protecção dos trabalhadores contra os riscos de exposição a agentes químicos.
 
-Assim, o presente diploma respeita a transposição de directivas já transpostas, mantendo a generalidade das matérias previstas no Decreto-Lei n.º 274/89, de 21 de Agosto, na medida em que não contrariam as directrizes práticas entretanto adoptadas pela Comissão Europeia, e transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0161" title="Link para Directiva da Comunidade Europeia">2009/161/UE</a>, a qual estabelece, para 19 substâncias, valores limite de exposição profissional indicativos, facto que constitui um passo concreto no sentido da consolidação da dimensão social do mercado interno.
+Assim, o presente diploma respeita a transposição de directivas já transpostas, mantendo a generalidade das matérias previstas no Decreto-Lei n.º 274/89, de 21 de Agosto, na medida em que não contrariam as directrizes práticas entretanto adoptadas pela Comissão Europeia, e transpõe para a ordem jurídica interna a Directiva n.º 2009/161/UE, a qual estabelece, para 19 substâncias, valores limite de exposição profissional indicativos, facto que constitui um passo concreto no sentido da consolidação da dimensão social do mercado interno.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -266,65 +264,17 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma consolida as prescrições mínimas em matéria de protecção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho e transpõe para a ordem interna a Directiva n.º
-
-2009/161/UE
-
-, da Comissão, de 17 de Dezembro de 2009, que estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Directiva n.º
-
-98/24/CE
-
-, do Conselho, de 7 de Abril de 1998, e altera a Directiva n.º
-
-2000/39/CE
-
-, de 8 de Junho de 2000.
+1 - O presente diploma consolida as prescrições mínimas em matéria de protecção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho e transpõe para a ordem interna a Directiva n.º [2009/161/UE](https://diariodarepublica.pt/eurlex.asp?ano=2009&id=309L0161), da Comissão, de 17 de Dezembro de 2009, que estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Directiva n.º [98/24/CE](https://diariodarepublica.pt/eurlex.asp?ano=1998&id=398L0024), do Conselho, de 7 de Abril de 1998, e altera a Directiva n.º [2000/39/CE](https://diariodarepublica.pt/eurlex.asp?ano=2000&id=300L0039), de 8 de Junho de 2000.
 
 2 - O presente diploma respeita a transposição já efectuada das seguintes directivas:
 
-a) Directiva n.º
+a) Directiva n.º [91/322/CEE](https://diariodarepublica.pt/eurlex.asp?ano=1991&id=391L0322), da Comissão, de 29 de Maio de 1991, relativa ao estabelecimento de valores limite com carácter indicativo por meio da aplicação da Directiva n.º [80/1107/CEE](https://diariodarepublica.pt/eurlex.asp?ano=1980&id=380L1107), do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho;
 
-91/322/CEE
+b) Directiva n.º [98/24/CE](https://diariodarepublica.pt/eurlex.asp?ano=1998&id=398L0024), do Conselho, de 7 de Abril de 1998, relativa à protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
 
-, da Comissão, de 29 de Maio de 1991, relativa ao estabelecimento de valores limite com carácter indicativo por meio da aplicação da Directiva n.º
+c) Directiva n.º [2000/39/CE](https://diariodarepublica.pt/eurlex.asp?ano=2000&id=300L0039), da Comissão, de 8 de Junho de 2000, relativa ao estabelecimento de uma primeira lista de valores limite de exposição profissional indicativos para execução da Directiva n.º [98/24/CE](https://diariodarepublica.pt/eurlex.asp?ano=1998&id=398L0024), do Conselho, de 7 de Abril de 1998;
 
-80/1107/CEE
-
-, do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho;
-
-b) Directiva n.º
-
-98/24/CE
-
-, do Conselho, de 7 de Abril de 1998, relativa à protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
-
-c) Directiva n.º
-
-2000/39/CE
-
-, da Comissão, de 8 de Junho de 2000, relativa ao estabelecimento de uma primeira lista de valores limite de exposição profissional indicativos para execução da Directiva n.º
-
-98/24/CE
-
-, do Conselho, de 7 de Abril de 1998;
-
-d) Directiva n.º
-
-2006/15/CE
-
-, da Comissão, de 7 de Fevereiro de 2006, que estabelece uma segunda lista de valores limite de exposição profissional indicativos para execução da Directiva
-
-98/24/CE
-
-, do Conselho, de 7 de Abril de 1998, e altera as Directivas n.os
-
-91/322/CEE
-
-, da Comissão, de 29 de Maio de 1991, e
-
-2000/39/CE
-
-, da Comissão, de 8 de Junho de 2000.
+d) Directiva n.º [2006/15/CE](https://diariodarepublica.pt/eurlex.asp?ano=2006&id=306L0015), da Comissão, de 7 de Fevereiro de 2006, que estabelece uma segunda lista de valores limite de exposição profissional indicativos para execução da Directiva [98/24/CE](https://diariodarepublica.pt/eurlex.asp?ano=1998&id=398L0024), do Conselho, de 7 de Abril de 1998, e altera as Directivas n.os [91/322/CEE](https://diariodarepublica.pt/eurlex.asp?ano=1991&id=391L0322), da Comissão, de 29 de Maio de 1991, e [2000/39/CE](https://diariodarepublica.pt/eurlex.asp?ano=2000&id=300L0039), da Comissão, de 8 de Junho de 2000.
 
 3 - O presente diploma integra, ainda, total ou parcialmente, as alterações legislativas que resultam da transposição das seguintes diretivas:
 
@@ -812,11 +762,7 @@ O Primeiro-Ministro, Pedro Passos Coelho.
 | μg/m3 (5) | Ppm (6) | f/ml (7) | μg/m3 (5) | Ppm (6) | f/ml (7) |  |  |  |  |  |
 | CO (10) |  |  | 6 |  |  | 12 |  |  | Pele (8) Sensibilização cutânea e respiratória (9) | O valor-limite de 10 μg NCO/m3 em relação a um período de referência de oito horas e o valor-limite de exposição de curta duração de 20μgNCO/m3 são aplicáveis até 31 de dezembro de 2028. |
 
-(1) N.º CE, ou seja, EINECS, ELINCS ou NLP (ex-polímero): número oficial da substância na União Europeia, tal como definido no anexo vi, parte 1, ponto 1.1.1.2, do
-
-Regulamento (CE) n.º 1272/2008
-
-.
+(1) N.º CE, ou seja, EINECS, ELINCS ou NLP (ex-polímero): número oficial da substância na União Europeia, tal como definido no anexo vi, parte 1, ponto 1.1.1.2, do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt).
 
 (2) N.º CAS: número de registo no «Chemical Abstracts Service».
 
@@ -858,6 +804,6 @@ O valor limite biológico obrigatório do Chumbo e respectivos compostos iónico
 
 ## Anexo IV — Proibições
 
-(a que se refere os n.os 1 e 2 do artigo 5.º)
+(a que se refere os n.ºs 1 e 2 do artigo 5.º)
 
 (ver documento original)

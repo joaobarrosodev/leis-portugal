@@ -85,7 +85,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/282/1977/p/cons/19940820/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1977-34458275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1977-34458275
-  retrieved_at: '2026-10-22T11:43:12Z'
+  retrieved_at: '2026-12-18T10:02:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -96,7 +96,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:12Z'
+  generated_at: '2026-12-18T10:02:42Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-282-77.versoes.json.
 reuse:
   status: permitted
@@ -142,7 +142,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:12Z'
+  checked_at: '2026-12-18T10:02:42Z'
   warnings: []
   errors: []
 ---
@@ -170,6 +170,14 @@ Exigindo que a Ordem dos Médicos, agora renovada, exerça a sua actividade com 
 8. Não pode deixar de caber ao Governo, no uso dos poderes legislativos que lhe são próprios, a aprovação do Estatuto da Ordem dos Médicos, dados os importantes fins públicos que esta prossegue, a necessidade de ser conferida à inscrição na Ordem carácter obrigatório, a atribuição de funções deontológicas e de poder disciplinar. De resto, a revogação do anterior estatuto, aprovado por decreto-lei, teria sempre de ser feita por via legislativa.
 
 Assim, o Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 217/94 - Diário da República n.º 192/1994, Série I-A de 1994-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-1994-218349), em vigor a partir de 1994-08-25
+
+> Alterado pelo/a [Declaração - Diário da República n.º 221/1977, Série I de 1977-09-23](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-278539), em vigor a partir de 1977-09-23
+
+> Alterado pelo/a [Declaração - Diário da República n.º 211/1977, Série I de 1977-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970), em vigor a partir de 1977-09-12
+
+> Alterado pelo/a [Declaração - Diário da República n.º 174/1977, Série I de 1977-07-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-251407), em vigor a partir de 1977-07-29
 
 ###### Artigo 1.º
 

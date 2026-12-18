@@ -91,18 +91,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/116/1997/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-150661817
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-150661817
-  retrieved_at: '2026-10-22T12:36:01Z'
+  retrieved_at: '2026-12-18T10:06:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3620d646586ec0419117504b5b3b5b160c82cc28d64e47ff97b74f77cb648b8c
+  source_sha256: af7b5c077753327f98c333505a57d01965f209c9ceeb759df97fb59d3688b447
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:01Z'
+  generated_at: '2026-12-18T10:06:19Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-116-97.versoes.json.
 reuse:
   status: permitted
@@ -160,6 +160,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31993L0103
+  label: null
+  source: null
+- type: transposes
   target: celex:32002L0044
   label: null
   source: null
@@ -176,20 +180,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:01Z'
+  checked_at: '2026-12-18T10:06:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 116/97
 
-Decreto-Lei n.º 116/97
-
-de 12 de Maio
-
 Os princípios gerais de promoção da segurança, higiene e saúde no trabalho adoptados pelo Decreto-Lei n.º 441/91, de 14 de Novembro, são desenvolvidos através de legislação complementar aplicável em diversos sectores de actividade económica e resultante, designadamente, da transposição para o direito interno de directivas comunitárias.
 
-Nesse sentido, o presente diploma visa o estabelecimento de prescrições mínimas de segurança e de saúde no trabalho a bordo dos navios de pesca, transpondo para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0103" title="Link para Directiva da Comunidade Europeia">93/103/CE</a>, do Conselho, de 23 de Novembro de 1993.
+Nesse sentido, o presente diploma visa o estabelecimento de prescrições mínimas de segurança e de saúde no trabalho a bordo dos navios de pesca, transpondo para o direito interno a Directiva n.º 93/103/CE, do Conselho, de 23 de Novembro de 1993.
 
 As condições de trabalho e de vida a bordo dos navios de pesca reflectem os efeitos da exiguidade do espaço nos locais de trabalho, da duração e do ritmo do trabalho, da diversidade das tarefas realizadas pelos trabalhadores, do nível do ruído, das condições climatéricas e do isolamento dos navios, que limitam as possibilidades de intervenção e podem agravar as consequências de acidentes a bordo. Estes factores concorrem para que a frequência dos acidentes mortais que atingem os trabalhadores marítimos seja superior à que se verifica noutras profissões de risco.
 

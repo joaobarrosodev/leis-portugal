@@ -104,7 +104,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/221/2000/p/cons/20251219/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-204991910
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-204991910
-  retrieved_at: '2026-10-22T12:54:08Z'
+  retrieved_at: '2026-12-18T10:09:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -115,7 +115,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:54:08Z'
+  generated_at: '2026-12-18T10:09:33Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-221-2000.versoes.json.
 reuse:
   status: permitted
@@ -167,6 +167,10 @@ relationships:
   target: celex:32012R0648
   label: null
   source: null
+- type: transposes
+  target: celex:31998L0026
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 0
@@ -176,7 +180,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:54:08Z'
+  checked_at: '2026-12-18T10:09:33Z'
   warnings: []
   errors: []
 ---
@@ -187,7 +191,7 @@ Decreto-Lei n.º 221/2000
 
 de 9 de Setembro
 
-O presente diploma transpõe para a ordem jurídica interna, apenas no que aos sistemas de pagamentos diz respeito, a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, porquanto no que respeita ao carácter definitivo da liquidação de valores mobiliários, a transposição da citada directiva foi efectuada através do Decreto-Lei n.º 486/99, de 13 de Novembro, que aprovou o Código dos Valores Mobiliários.
+O presente diploma transpõe para a ordem jurídica interna, apenas no que aos sistemas de pagamentos diz respeito, a Directiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, porquanto no que respeita ao carácter definitivo da liquidação de valores mobiliários, a transposição da citada directiva foi efectuada através do Decreto-Lei n.º 486/99, de 13 de Novembro, que aprovou o Código dos Valores Mobiliários.
 
 Os sistemas de pagamentos, principalmente devido aos montantes elevados que processam diariamente, à sua interdependência nacional e internacional e à velocidade a que as operações ocorrem, comportam elevados riscos, nomeadamente o chamado «risco sistémico», que consiste na possibilidade de um incumprimento gerar, sucessivamente, muitos outros. Com efeito, sendo impossível a um participante liquidar uma dívida no quadro dos referidos sistemas - no caso mais grave, devido a falência -, isto pode facilmente gerar uma incontrolável série de incumprimentos ou mesmo de falências em cadeia.
 

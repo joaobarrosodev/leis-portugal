@@ -110,7 +110,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/145/2006/p/cons/20211210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-66773651
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-66773651
-  retrieved_at: '2026-10-22T13:58:42Z'
+  retrieved_at: '2026-12-18T10:15:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-06T00:00:00Z'
@@ -121,7 +121,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:58:42Z'
+  generated_at: '2026-12-18T10:15:57Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-145-2006.versoes.json.
 reuse:
   status: permitted
@@ -241,6 +241,14 @@ relationships:
   target: celex:32023R2859
   label: null
   source: null
+- type: transposes
+  target: celex:32002L0087
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0001
+  label: null
+  source: null
 article_structure:
   article_count: 39
   section_count: 14
@@ -250,16 +258,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:58:42Z'
+  checked_at: '2026-12-18T10:15:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 145/2006
-
-Decreto-Lei n.º 145/2006
-
-de 31 de Julho
 
 A recente evolução dos mercados financeiros tem conduzido à criação de grupos que fornecem serviços e produtos em diferentes sectores, denominados «conglomerados financeiros». Alguns destes conglomerados encontram-se entre os maiores grupos financeiros prestadores de serviços ao nível mundial. Se as instituições de crédito, empresas de seguros e empresas de investimento que pertencem a estes conglomerados forem confrontadas com dificuldades financeiras, estas podem desestabilizar seriamente o sistema financeiro e afectar os depositantes, os tomadores de seguros e os investidores.
 
@@ -267,7 +271,7 @@ Até agora a legislação comunitária apenas previa um conjunto global de regra
 
 O plano de acção para os serviços financeiros elaborado pela Comissão Europeia identifica um conjunto de acções para assegurar a realização do mercado único dos serviços financeiros e anuncia a elaboração de legislação complementar sobre os conglomerados financeiros susceptível de colmatar as lacunas na regulamentação sectorial actual. Outros fóruns internacionais identificaram, igualmente, a necessidade de desenvolver conceitos adequados neste âmbito. Em Portugal, o reconhecimento da importância da actividade prosseguida pelos conglomerados financeiros e da oportunidade de as diversas autoridades de supervisão estreitarem a respectiva cooperação, criarem canais eficientes de comunicação de informações relevantes e coordenarem a sua actuação conduziu à instituição do Conselho Nacional dos Supervisores Financeiros, pelo Decreto-Lei n.º 228/2000, de 23 de Setembro.
 
-Considerando que um objectivo tão ambicioso só se alcançaria por etapas e que a introdução de uma supervisão complementar das instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro consubstanciasse uma dessas etapas, o Parlamento Europeu e o Conselho da União Europeia adoptaram, em finais de 2002, a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro.
+Considerando que um objectivo tão ambicioso só se alcançaria por etapas e que a introdução de uma supervisão complementar das instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro consubstanciasse uma dessas etapas, o Parlamento Europeu e o Conselho da União Europeia adoptaram, em finais de 2002, a Directiva n.º 2002/87/CE, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro.
 
 Para ser eficaz, a supervisão complementar deve abranger todos os conglomerados com actividades financeiras intersectoriais significativas, daí que a regulamentação estabeleça limiares para a sua aplicação aos grupos financeiros, independentemente da forma como os mesmos se encontrem estruturados.
 
@@ -281,7 +285,7 @@ Relativamente às instituições de crédito, às empresas de seguros e às empr
 
 Para evitar discrepâncias entre as regras sectoriais e as regras relativas aos conglomerados financeiros, as primeiras devem ser minimamente complementadas.
 
-Aproveita-se o ensejo para, no que respeita ao regime do co-seguro, introduzir regras relativas à assinatura da apólice consentâneas com os novos sistemas de contratação entre as co-seguradoras e com a manutenção da protecção dos interesses dos tomadores. Finalmente, utiliza-se ainda esta oportunidade para transpor a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0001" title="Link para Directiva da Comunidade Europeia">2005/1/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Março, que estabelece uma nova estrutura orgânica para os comités no domínio dos serviços financeiros, por forma a evitar modificações legislativas sucessivas nos regimes sectoriais.
+Aproveita-se o ensejo para, no que respeita ao regime do co-seguro, introduzir regras relativas à assinatura da apólice consentâneas com os novos sistemas de contratação entre as co-seguradoras e com a manutenção da protecção dos interesses dos tomadores. Finalmente, utiliza-se ainda esta oportunidade para transpor a Directiva n.º 2005/1/CE, do Parlamento Europeu e do Conselho, de 9 de Março, que estabelece uma nova estrutura orgânica para os comités no domínio dos serviços financeiros, por forma a evitar modificações legislativas sucessivas nos regimes sectoriais.
 
 Assim, vem prever-se que a comunicação do Banco de Portugal e do Instituto de Seguros de Portugal à Comissão Europeia sobre certas ocorrências registadas relativamente ao acesso aos mercados nacionais, respectivamente bancário e financeiro e segurador, por empresas de países terceiros passa a ser efectuada, também respectivamente, às autoridades de supervisão bancárias e de sociedades financeiras e às autoridades de supervisão de seguros dos demais Estados membros.
 
@@ -295,7 +299,7 @@ No uso da autorização legislativa concedida pela Lei n.º 10/2006, de 4 de Abr
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro e que altera as Directivas n.os <a href="eurlex.asp?ano=1973&id=373L0239" title="Link para Directiva da Comunidade Europeia">73/239/CEE</a>, <a href="eurlex.asp?ano=1979&id=379L0267" title="Link para Directiva da Comunidade Europeia">79/267/CEE</a>, <a href="eurlex.asp?ano=1992&id=392L0049" title="Link para Directiva da Comunidade Europeia">92/49/CEE</a>, <a href="eurlex.asp?ano=1992&id=392L0096" title="Link para Directiva da Comunidade Europeia">92/96/CEE</a>, <a href="eurlex.asp?ano=1993&id=393L0006" title="Link para Directiva da Comunidade Europeia">93/6/CEE</a> e <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, todas do Conselho, e as Directivas n.os <a href="eurlex.asp?ano=1998&id=398L0078" title="Link para Directiva da Comunidade Europeia">98/78/CE</a> e <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, do Parlamento Europeu e do Conselho, bem como a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0001" title="Link para Directiva da Comunidade Europeia">2005/1/CE</a>, do Parlamento e do Conselho, de 9 de Março, que altera as Directivas n.os <a href="eurlex.asp?ano=1973&id=373L0239" title="Link para Directiva da Comunidade Europeia">73/239/CEE</a>, <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, <a href="eurlex.asp?ano=1991&id=391L0675" title="Link para Directiva da Comunidade Europeia">91/675/CEE</a>, <a href="eurlex.asp?ano=1992&id=392L0049" title="Link para Directiva da Comunidade Europeia">92/49/CEE</a> e <a href="eurlex.asp?ano=1993&id=393L0006" title="Link para Directiva da Comunidade Europeia">93/6/CEE</a>, todas do Conselho, e as Directivas n.os <a href="eurlex.asp?ano=1994&id=394L0019" title="Link para Directiva da Comunidade Europeia">94/19/CE</a>, <a href="eurlex.asp?ano=1998&id=398L0078" title="Link para Directiva da Comunidade Europeia">98/78/CE</a>, <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, <a href="eurlex.asp?ano=2001&id=301L0034" title="Link para Directiva da Comunidade Europeia">2001/34/CE</a>, <a href="eurlex.asp?ano=2002&id=302L0083" title="Link para Directiva da Comunidade Europeia">2002/83/CE</a> e <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, com vista a estabelecer uma nova estrutura orgânica para os comités no domínio dos serviços financeiros.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro e que altera as Directivas n.os 73/239/CEE, 79/267/CEE, 92/49/CEE, 92/96/CEE, 93/6/CEE e 93/22/CEE, todas do Conselho, e as Directivas n.os 98/78/CE e 2000/12/CE, do Parlamento Europeu e do Conselho, bem como a Directiva n.º 2005/1/CE, do Parlamento e do Conselho, de 9 de Março, que altera as Directivas n.os 73/239/CEE, 85/611/CEE, 91/675/CEE, 92/49/CEE e 93/6/CEE, todas do Conselho, e as Directivas n.os 94/19/CE, 98/78/CE, 2000/12/CE, 2001/34/CE, 2002/83/CE e 2002/87/CE, com vista a estabelecer uma nova estrutura orgânica para os comités no domínio dos serviços financeiros.
 
 ###### Artigo 2.º — Definições
 
@@ -999,7 +1003,7 @@ g) [Anterior alínea d).]
 
 5 - Sempre que haja detenção temporária de acções de uma outra instituição de crédito, empresa de investimento, sociedade financeira, instituição financeira, empresa de seguros ou de resseguros ou sociedade gestora de participações no sector dos seguros para efeitos de uma operação de assistência financeira destinada a sanear e recuperar essa entidade, o Instituto de Seguros de Portugal pode autorizar derrogações às disposições em matéria de dedução a que se referem as alíneas d) a f) do número anterior.
 
-6 - Em alternativa à dedução dos elementos previstos nas alíneas d) a f) do n.º 4, o Instituto de Seguros de Portugal pode autorizar que a empresa de seguros efectue, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro.
+6 - Em alternativa à dedução dos elementos previstos nas alíneas d) a f) do n.º 4, o Instituto de Seguros de Portugal pode autorizar que a empresa de seguros efectue, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro.
 
 7 - A opção prevista no número anterior, assim como a forma de cálculo da adequação de fundos próprios, deve ser aplicada de modo consistente ao longo do tempo.
 
@@ -1049,7 +1053,7 @@ g) [Anterior alínea d).]
 
 5 - Sempre que haja detenção temporária de acções de uma outra instituição de crédito, empresa de investimento, sociedade financeira, instituição financeira, empresa de seguros ou de resseguros ou sociedade gestora de participações no sector dos seguros para efeitos de uma operação de assistência financeira destinada a sanear e recuperar essa entidade, o Instituto de Seguros de Portugal pode autorizar derrogações às disposições em matéria de dedução a que se referem as alíneas d) a f) do número anterior.
 
-6 - Em alternativa à dedução dos elementos previstos nas alíneas d) a f) do n.º 4, o Instituto de Seguros de Portugal pode autorizar que a empresa de seguros efectue, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+6 - Em alternativa à dedução dos elementos previstos nas alíneas d) a f) do n.º 4, o Instituto de Seguros de Portugal pode autorizar que a empresa de seguros efectue, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 7 - A opção prevista no número anterior, assim como a forma de cálculo da adequação de fundos próprios, deve ser aplicada de modo consistente ao longo do tempo.
 
@@ -1129,13 +1133,13 @@ e) ...
 
 f) ...
 
-g) 'Empresa participante' uma empresa-mãe, uma empresa que detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
+g) 'Empresa participante' uma empresa-mãe, uma empresa que detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-h) 'Empresa participada' uma empresa que seja uma filial, qualquer outra empresa na qual se detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
+h) 'Empresa participada' uma empresa que seja uma filial, qualquer outra empresa na qual se detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-i) 'Sociedade gestora de participações no sector dos seguros' uma empresa-mãe cuja actividade principal consista na aquisição e na detenção de participações em empresas filiais quando essas empresas sejam exclusiva ou principalmente empresas de seguros, empresas de resseguros ou empresas de seguros de um país terceiro, sendo pelo menos uma destas filiais uma empresa de seguros e que não seja uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
+i) 'Sociedade gestora de participações no sector dos seguros' uma empresa-mãe cuja actividade principal consista na aquisição e na detenção de participações em empresas filiais quando essas empresas sejam exclusiva ou principalmente empresas de seguros, empresas de resseguros ou empresas de seguros de um país terceiro, sendo pelo menos uma destas filiais uma empresa de seguros e que não seja uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-j) 'Sociedade gestora de participações mistas de seguros' uma empresa-mãe que não seja uma empresa de seguros, uma empresa de seguros de um país terceiro, uma empresa de resseguros ou uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, sendo pelo menos uma das suas filiais uma empresa de seguros.
+j) 'Sociedade gestora de participações mistas de seguros' uma empresa-mãe que não seja uma empresa de seguros, uma empresa de seguros de um país terceiro, uma empresa de resseguros ou uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, sendo pelo menos uma das suas filiais uma empresa de seguros.
 
 Artigo 172.º-E
 
@@ -1291,9 +1295,9 @@ Artigo 130.º
 
 a) ...
 
-b) Companhia financeira: alguma das entidades equiparadas a instituições de crédito, cujas filiais sejam exclusiva ou principalmente instituições de crédito ou entidades equiparadas, sendo pelo menos uma destas filiais uma instituição de crédito, e que não seja uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro;
+b) Companhia financeira: alguma das entidades equiparadas a instituições de crédito, cujas filiais sejam exclusiva ou principalmente instituições de crédito ou entidades equiparadas, sendo pelo menos uma destas filiais uma instituição de crédito, e que não seja uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro;
 
-c) Companhia mista: qualquer empresa-mãe que não seja uma companhia financeira ou uma instituição de crédito ou uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, em cujas filiais se inclua, pelo menos, uma instituição de crédito;
+c) Companhia mista: qualquer empresa-mãe que não seja uma companhia financeira ou uma instituição de crédito ou uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, em cujas filiais se inclua, pelo menos, uma instituição de crédito;
 
 d) Participação: os direitos no capital de outras empresas desde que criem ligações duradouras com estas e se destinem a contribuir para a actividade da empresa, sendo sempre considerada uma participação a detenção, directa ou indirecta, de pelo menos 20% ou dos direitos de voto ou do capital de uma empresa;
 
@@ -1383,7 +1387,7 @@ iii) Sociedades gestora de participações no sector dos seguros;
 
 b) Os instrumentos enquadráveis no n.º 2 do artigo 96.º e no n.º 2 do artigo 98.º do Decreto-Lei n.º 94-B/98, de 17 de Abril, republicado pelo Decreto-Lei n.º 251/2003, de 14 de Outubro, que as instituições detenham relativamente às entidades definidas na alínea anterior em que participem.
 
-3 - Em alternativa à dedução prevista no número anterior, as instituições podem ser autorizadas a aplicar, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0087" title="Link para Directiva da Comunidade Europeia">2002/87/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+3 - Em alternativa à dedução prevista no número anterior, as instituições podem ser autorizadas a aplicar, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 4 - A opção prevista no número anterior deve ser aplicada de modo consistente ao longo do tempo.
 

@@ -63,18 +63,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/6/2008/a/cons/20230320/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-164926321
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-164926321
-  retrieved_at: '2026-10-22T12:42:29Z'
+  retrieved_at: '2026-12-18T10:02:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 43f3aa83b735d40d35a571d7018535e35041bfd9d7b88ba6ea47f7cb9d1f1bed
+  source_sha256: 8ca0ed5aa3c20d712bac41a9a71e304f631777edb377cb251e4ca929a2bf38b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:42:29Z'
+  generated_at: '2026-12-18T10:02:04Z'
   notes: 2 versão(ões); histórico completo em decreto-legislativo-regional-6-2008-a.versoes.json.
 reuse:
   status: permitted
@@ -114,14 +114,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:42:29Z'
+  checked_at: '2026-12-18T10:02:04Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 6/2008/A
-
-Decreto Legislativo Regional n.º 6/2008/A
 
 Reestrutura a Escola Profissional de Capelas, alterando o Decreto Legislativo Regional n.º 26/2005/A, de 4 de Novembro
 
@@ -273,7 +271,7 @@ m) «Infantário» o estabelecimento de educação onde funcionem, em simultâne
 
 n) «Jardim-de-infância» o estabelecimento de educação frequentado por crianças com idades compreendidas entre os 3 anos e a idade de ingresso no ensino básico;
 
-o) «Nível de formação profissional» um dos níveis a que se refere o anexo da Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
+o) «Nível de formação profissional» um dos níveis a que se refere o anexo da Decisão n.º 85/368/CEE, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
 
 p) «Valência educativa privada» a valência educativa de qualquer natureza, incluindo as creches, infantários e centros de actividades de tempos livres, pertencente a um estabelecimento de educação ou de ensino dos sectores particular, cooperativo ou solidário.
 

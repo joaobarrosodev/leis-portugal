@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2009-04-29'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-99-a-2009.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2025-02-03'
   versions:
   - date: '2009-04-29'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/99-a/2009/p/cons/20090626/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/99-a/2009/p/cons/20090626/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-167902774
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-167902774
-  retrieved_at: '2026-10-22T13:22:34Z'
+  retrieved_at: '2026-12-18T10:20:01Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-02-03T00:00:00Z'
 integrity:
-  source_sha256: 897f039a01b364e5db7dd730f4ceec764bab0918f10bf47eab79ac767600429a
+  source_sha256: ebb690258fe45a1e9b7932e338ab0d9af085122bc9100b9807ab073ed0c87f47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:22:34Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-99-a-2009.versoes.json.
+  generated_at: '2026-12-18T10:20:01Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-99-a-2009.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -98,22 +103,20 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1992/43/oj
 article_structure:
-  article_count: 27
-  section_count: 0
+  article_count: 35
+  section_count: 3
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:22:34Z'
+  checked_at: '2026-12-18T10:20:01Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 99-A/2009
-
-Decreto-Lei n.º 99-A/2009
 
 de 29 de Abril
 
@@ -121,7 +124,7 @@ O Parque Natural da Ria Formosa, com uma área aproximada de 18 000 ha e cujo te
 
 Posteriormente à criação legal da referida área protegida e à sua consequente integração na Rede Nacional de Áreas Protegidas, uma parte do território do Parque Natural da Ria Formosa passou igualmente a estar classificada no âmbito da Rede Natura 2000.
 
-Com efeito, a Resolução do Conselho de Ministros n.º 142/97, de 28 de Agosto, que aprovou a lista nacional de sítios (1.ª fase), integrava, entre outros, o sítio PTCON0013 - Ria Formosa/Castro Marim, tendo em conta as espécies da fauna e da flora que aí ocorrem, para além de alguns habitats naturais constantes do anexo i da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio (vulgarmente designada por directiva habitats), enquanto que, através do Decreto-Lei n.º 384-B/99, de 23 de Setembro, foi criada a zona de protecção especial da ria Formosa (PTZPE0017), para a conservação das aves e dos seus habitats.
+Com efeito, a Resolução do Conselho de Ministros n.º 142/97, de 28 de Agosto, que aprovou a lista nacional de sítios (1.ª fase), integrava, entre outros, o sítio PTCON0013 - Ria Formosa/Castro Marim, tendo em conta as espécies da fauna e da flora que aí ocorrem, para além de alguns habitats naturais constantes do anexo i da Directiva n.º 92/43/CEE, do Conselho, de 21 de Maio (vulgarmente designada por directiva habitats), enquanto que, através do Decreto-Lei n.º 384-B/99, de 23 de Setembro, foi criada a zona de protecção especial da ria Formosa (PTZPE0017), para a conservação das aves e dos seus habitats.
 
 Considerando que os trabalhos de elaboração do Plano Sectorial da Rede Natura 2000, aprovado pela Resolução do Conselho de Ministros n.º 115-A/2008, de 21 de Julho, assim como os estudos científicos de caracterização efectuados no âmbito do processo de revisão do Plano de Ordenamento do Parque Natural da Ria Formosa, determinada pela Resolução do Conselho de Ministros n.º 37/2001, de 3 de Abril, revelaram a ocorrência de valores naturais relevantes na área terrestre envolvente do sistema lagunar da ria Formosa, tais como o habitat prioritário 3170* charcos temporários mediterrânicos, as espécies florísticas Tuberaria major e Thymus lotocephalus e ainda as espécies faunísticas Emys orbicularis, Mauremys leprosa e Chalcides bedriagai, incluídos nos anexos i, ii e iv da directiva habitats, verifica-se a necessidade de garantir um estatuto de protecção adequado à manutenção do seu estado de conservação favorável.
 
@@ -240,6 +243,88 @@ Os recursos financeiros, materiais e humanos para a gestão do Parque são asseg
 ###### Artigo 5.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+Visto e aprovado em Conselho de Ministros de 9 de Abril de 2009. - José Sócrates Carvalho Pinto de Sousa - Francisco Carlos da Graça Nunes Correia.
+
+Promulgado em 28 de Abril de 2009.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 29 de Abril de 2009.
+
+O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+## Anexo I — Limites do Parque Natural da Ria Formosa
+
+A área do Parque Natural da Ria Formosa (PNRF) é definida pelos seguintes limites:
+
+O limite do PNRF tem início, num vértice imaginário, localizado a sudoeste, na praia do Garrão, concelho de Loulé, onde segue por caminho no sentido sul-norte, passando pelas Dunas Douradas, até ao cruzamento deste com a estrada que liga Vale de Lobo à Quinta do Lago. Do referido cruzamento, inflecte para nascente, até à Quinta do Lago. Daqui segue para norte pela Rua de Van Zanten, à Urbanização de Valverde, continuando no mesmo sentido por caminho carreteiro, cruzando o Corgo da Gondra e, antes das Areias de Almancil, toma outro caminho, na direcção poente-nascente, cruza com a ribeira de São Lourenço e com a estrada municipal n.º 540, até ao cruzamento com o caminho de acesso à Torre. Deste cruzamento segue por caminho carreteiro no mesmo sentido (poente-nascente), inflectindo depois para sudeste até próximo do limite entre os concelhos de Loulé e de Faro, onde, entrando no território deste último concelho (Faro) retoma o sentido poente-nascente, até ao caminho-de-ferro. Prossegue pelo caminho-de-ferro, para sudeste, até ao caminho de acesso a Biogal. Deste ponto, prossegue pelo caminho de acesso a Biogal, para sul, passando por Egipto e Gambelas, ladeando a norte e a poente a Urbanização de Monte Branco, até ao cruzamento com a estrada municipal n.º 527-1.
+
+Deste cruzamento segue pela estrada municipal n.º 527, para sudeste, até ao cruzamento com a estrada municipal n.º 527-1. Deste cruzamento segue pela estrada municipal n.º 527-1, para sudoeste, até Carga Palha, seguindo pela vedação da parte sul do aeroporto de Faro no sentido poente-nascente.
+
+Daqui, prossegue pelo terminal nascente do Aeroporto de Faro, no sentido sul-norte e inflecte pelo caminho carreteiro, para norte, que circunda o Parchal dos Azeites, até ao cruzamento com a estrada municipal n.º 527. Daqui segue pela estrada municipal n.º 527, até à passagem de nível do caminho-de-ferro, passando por Faro até Olhão até à intersecção com o caminho da Horta do Refúgio, seguindo para norte até à estrada nacional n.º 125.
+
+Segue pela estrada nacional n.º 125 até ao quilómetro 108, donde segue para norte, por caminho, até aos Virgílios, inflectindo de seguida para nascente até à Cova da Onça. Da Cova da Onça, prossegue por linha recta imaginária até Bela Mandil. De Bela Mandil, segue por caminho, para sudeste, até à estrada nacional n.º 125, ao quilómetro 112. Daqui prossegue pela estrada nacional n.º 125, em direcção a Faro, até ao caminho de Belmonte de Baixo, por onde segue para sudeste até cruzar com a linha do caminho-de-ferro, seguindo por esta até ao viaduto da Avenida de 5 de Outubro e a nascente das salinas do Afincão, o limite inflecte para sul e contorna a zona húmida, a sul da cidade. Deixando a zona urbana, passa junto às salinas do Coquenão e, junto à Quinta de Marim, continuando pelo caminho dos Pinheiros de Marim, para norte, cruzando o caminho-de-ferro até à estrada nacional n.º 125. Daqui prossegue pela estrada nacional n.º 125, para nascente, até ao caminho de acesso à Aldeia de Marim. Prossegue pelo caminho de acesso à Aldeia de Marim, para sul, inflectindo depois para nascente, até ao ponto de encontro com a estrada municipal n.º 1328, donde segue para nascente por linha recta imaginária até ao caminho das Fontes Santas. Pelo caminho das Fontes Santas e para nascente, cruzando a ribeira das Fontes Santas, inflectindo depois para norte até Bias do Sul. De Bias do Sul por caminho de asfalto em direcção à Fuseta até à passagem de nível do caminho-de-ferro. Pelo caminho-de-ferro em direcção a Olhão, até à antiga passagem de nível com o prolongamento da Rua de Nossa Senhora do Carmo, na área conhecida por Arte Nova, ladeando a sul e a nascente a zona urbana da Fuzeta, seguindo de novo o caminho-de-ferro até ao cruzamento do caminho municipal n.º 1344 e daí segue até ao Pocinho.
+
+Do Pocinho, segue por caminho, para nascente, até à Senhora do Livramento, continuando até ao cruzamento da linha do caminho-de-ferro com a ribeira dos Mosqueteiros e daí, segue para nascente, passando pelo sítio do Rato até ao quilómetro 366 do caminho-de-ferro, seguindo-o na direcção de Tavira até ao caminho que delimita as freguesias de Santiago e de São Pedro. Por esse caminho, prossegue para sul, inflectindo para nascente por caminho que liga as Pedras de EI-Rei a Tavira, cruzando a estrada municipal n.º 515, seguindo depois para nascente junto à Horta Caiada, onde toma a direcção das salinas, contornando a cidade de Tavira, a nascente, e cruzando o rio Gilão. Contorna as salinas até ao cruzamento do caminho do Arraial Ferreira Neto com o caminho dos Fradinhos, seguindo este caminho para norte até à antiga estrada nacional n.º 125, seguindo-a em direcção à passagem de nível de Vale Caranguejo, por onde passa até ao cruzamento com a nova estrada nacional n.º 125. Segue pela nova estrada nacional n.º 125, cruzando a ribeira de Almargem e desviando-se para sudeste pelo caminho para Canada até ao caminho-de-ferro. Pelo caminho-de-ferro, para nascente, até ao cruzamento com a estrada nacional n.º 125. Pela estrada nacional n.º 125 e ainda para nascente, desviando-se para sul no cruzamento com a estrada n.º 509, com passagem por Manta Rota até à praia do mesmo nome, onde termina no vértice imaginário localizado a sudeste.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2009 - Diário da República n.º 122/2009, Série I de 2009-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2009-491953), produz efeitos a partir de 2009-04-30
+
+## Anexo II — Mapa dos limites do Parque Natural da Ria Formosa
+
+(ver documento original)
+
+## Anexo III — Republicação do Decreto-Lei n.º 373/87, de 9 de Dezembro
+
+###### Artigo 1.º — Criação do Parque e estatuto legal
+
+1 - É criado o Parque Natural da Ria Formosa, adiante abreviadamente designado por Parque.
+
+2 - O Parque rege-se pelas disposições do presente decreto-lei, pelo respectivo Plano de Ordenamento e, subsidiariamente, pelo regime jurídico da conservação da natureza e da biodiversidade e demais legislação aplicável em razão da matéria.
+
+###### Artigo 2.º — Fins do Parque
+
+A criação do Parque tem por fim:
+
+a) A preservação, conservação e defesa do sistema lagunar da ria Formosa e da área terrestre envolvente que contém valores naturais e paisagísticos relevantes ou excepcionais;
+
+b) A protecção da fauna e flora específicas da região e das espécies migratórias e dos habitats respectivos de uma e outra;
+
+c) A promoção de um uso ordenado do território e dos seus recursos naturais de forma a assegurar a continuidade dos processos evolutivos;
+
+d) A promoção do desenvolvimento económico, social e cultural da população residente, de forma que não prejudique os valores naturais e culturais da região;
+
+e) O ordenamento e a disciplina das actividades recreativas na região, nomeadamente no litoral, de forma a evitar a degradação dos elementos naturais, seminaturais e paisagísticos, estéticos e culturais da região.
+
+###### Artigo 3.º — Limites
+
+1 - A descrição e a cartografia dos limites do Parque constam, respectivamente, dos anexos i e ii ao presente decreto-lei, do qual fazem parte integrante.
+
+2 - Os limites do Parque junto ao mar vão até à linha de costa, ficando contidas na sua área as barreiras arenosas, com as respectivas dunas e praias, áreas intertidais, incluindo as permanentemente emersas devido às acções de drenagem e áreas aquáticas e ribeirinhas dos cursos de água que desaguam na ria.
+
+3 - O original da carta mencionada no número anterior, à escala de 1:25 000, fica arquivado no Instituto da Conservação da Natureza e da Biodiversidade, I. P. (ICNB, I. P.).
+
+###### Artigo 3.º-A — Gestão
+
+O Parque é gerido pelo ICNB, I. P.
+
+###### Artigo 3.º-B — Plano de gestão
+
+O ICNB, I. P., pode adoptar um plano de gestão para o Parque ou planos específicos de acção para a conservação e recuperação de espécies e habitats, nos termos do n.º 2 do artigo 9.º do regime jurídico da conservação da natureza e da biodiversidade.
+
+###### Artigo 3.º-C — Recursos financeiros, materiais e humanos
+
+Os recursos financeiros, materiais e humanos para a gestão do Parque são assegurados pelo ICNB, I. P.
+
+###### Artigo 4.º — Limites da área do Parque
+
+(Revogado pelo Decreto-Lei n.º 99-A/2009, de 29 de Abril.)
+
+###### Artigo 5.º — Limites da zona de protecção
+
+(Revogado pelo Decreto-Lei n.º 99-A/2009, de 29 de Abril.)
 
 ###### Artigo 6.º — Mapas
 

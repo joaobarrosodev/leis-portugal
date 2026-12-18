@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/139/2004/p/cons/20220315/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-180477634
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-180477634
-  retrieved_at: '2026-10-22T12:49:52Z'
+  retrieved_at: '2026-12-18T10:12:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 196a67dfe22b71dc08f3adf50ac2ce0bd38f666569f6a21d620300b18ceb8fcf
+  source_sha256: 4a82d311ffa40f23cb3799ee2bec29b5cc5e995e9a7a83a5a678a4813eb8ace1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:49:52Z'
+  generated_at: '2026-12-18T10:12:43Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-139-2004.versoes.json.
 reuse:
   status: permitted
@@ -138,6 +138,10 @@ relationships:
   target: celex:32000L0079
   label: null
   source: http://data.europa.eu/eli/dir/2000/79/oj
+- type: transposes
+  target: celex:32000L0079
+  label: null
+  source: null
 article_structure:
   article_count: 23
   section_count: 7
@@ -147,18 +151,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:49:52Z'
+  checked_at: '2026-12-18T10:12:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 139/2004
 
-Decreto-Lei n.º 139/2004
-
-de 5 de Junho
-
-Relativamente à organização do tempo de trabalho do pessoal móvel da aviação civil, a Comunidade Europeia adoptou a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0079" title="Link para Directiva da Comunidade Europeia">2000/79/CE</a>, do Conselho, de 27 de Novembro, com o objectivo de dar aplicação ao Acordo Europeu sobre a Organização do Tempo de Trabalho do Pessoal Móvel da Aviação Civil, celebrado em 22 de Março de 2000 entre as organizações patronais e sindicais do sector da aviação civil, ou seja, a Associação das Companhias Aéreas Europeias (AEA), a Federação Europeia dos Trabalhadores dos Transportes (ETF), a Associação Europeia do Pessoal Navegante (ECA), a Associação das Companhias Aéreas das Regiões da Europa (ERA) e a Associação Internacional de Chárteres Aéreos (AICA).
+Relativamente à organização do tempo de trabalho do pessoal móvel da aviação civil, a Comunidade Europeia adoptou a Directiva n.º 2000/79/CE, do Conselho, de 27 de Novembro, com o objectivo de dar aplicação ao Acordo Europeu sobre a Organização do Tempo de Trabalho do Pessoal Móvel da Aviação Civil, celebrado em 22 de Março de 2000 entre as organizações patronais e sindicais do sector da aviação civil, ou seja, a Associação das Companhias Aéreas Europeias (AEA), a Federação Europeia dos Trabalhadores dos Transportes (ETF), a Associação Europeia do Pessoal Navegante (ECA), a Associação das Companhias Aéreas das Regiões da Europa (ERA) e a Associação Internacional de Chárteres Aéreos (AICA).
 
 Urge, pois, transpor para a ordem jurídica interna a referida directiva, que visa o estabelecimento de normas mínimas de protecção da saúde e da segurança dos trabalhadores, com vista a garantir a própria segurança de voo. A limitação do tempo de voo e do período de serviço de voo estabelecida no presente diploma visa, assim, assegurar aos tripulantes, no início e durante cada período de serviço de voo, o domínio e a utilização de todas as suas capacidades físicas e psíquicas.
 
@@ -176,7 +176,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto e âmbito de aplicação
 
-1 - O presente diploma transpõe a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0079" title="Link para Directiva da Comunidade Europeia">2000/79/CE</a>, do Conselho, de 27 de Novembro, e define e regula o tempo de trabalho do pessoal móvel da aviação civil, designadamente no que respeita aos limites dos tempos de serviço de voo e de repouso.
+1 - O presente diploma transpõe a Directiva n.º 2000/79/CE, do Conselho, de 27 de Novembro, e define e regula o tempo de trabalho do pessoal móvel da aviação civil, designadamente no que respeita aos limites dos tempos de serviço de voo e de repouso.
 
 2 - As disposições contidas no presente diploma são aplicáveis a todos os tripulantes de aeronaves na execução de quaisquer operações de transporte aéreo de passageiros, carga ou correio por operadores nacionais.
 

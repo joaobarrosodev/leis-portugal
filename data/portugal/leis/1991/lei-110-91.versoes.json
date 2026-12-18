@@ -671,7 +671,8 @@
     "126852512",
     "126852513",
     "126852514"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -681,7 +682,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 110/91\n\nde 29 de Agosto\n\nAssociação Profissional dos Médicos Dentistas\n\nA Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 168.º, n.º 1, alínea u), e 169.º, n.º 3, da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 168.º, n.º 1, alínea u), e 169.º, n.º 3, da Constituição, o seguinte:"
   },
   "70176058": {
    "fragment_id": "70181565",
@@ -1273,7 +1274,7 @@
    "heading": "Artigo 57.º — Competência disciplinar",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 57.º — Competência disciplinar\n\n1 - O conselho deontológico e de disciplina exerce o poder disciplinar relativamente a todos os médicos dentistas inscritos na APMD.\n\n2 - Tratando-se de processo disciplinar relativo a um dos membros deste conselho, os demais membros designarão, de entre os médicos dentistas elegíveis para este órgão e que não exerçam outras funções de gestão na APMD, um substituto com poderes limitados a esse processo.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 57.º — Competência disciplinar\n\n1 - O conselho deontológico e de disciplina exerce o poder disciplinar relativamente a todos os médicos dentistas inscritos na APMD.\n\n2 - Tratando-se de processo disciplinar relativo a um dos membros deste conselho, os demais membros designarão, de entre os médicos dentistas elegíveis para este órgão e que não exerçam outras funções de gestão na APMD, um substituto com poderes limitados a esse processo."
   },
   "70183732": {
    "fragment_id": "70183639",
@@ -1289,7 +1290,7 @@
    "heading": "Artigo 59.º — Legitimidade",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 59.º — Legitimidade\n\n1 - Para efeitos de legitimidade no processo disciplinar, entende-se por interessado aquele que fez a participação nos termos do artigo anterior ou o órgão da APMD que requereu a sua instauração, de acordo com o n.º 3 do mesmo artigo.\n\n2 - Independentemente do previsto no número anterior, qualquer pessoa com interesse directo relativamente aos factos participados pode intervir no processo, requerendo e alegando o que tiver por conveniente.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 59.º — Legitimidade\n\n1 - Para efeitos de legitimidade no processo disciplinar, entende-se por interessado aquele que fez a participação nos termos do artigo anterior ou o órgão da APMD que requereu a sua instauração, de acordo com o n.º 3 do mesmo artigo.\n\n2 - Independentemente do previsto no número anterior, qualquer pessoa com interesse directo relativamente aos factos participados pode intervir no processo, requerendo e alegando o que tiver por conveniente."
   },
   "70183734": {
    "fragment_id": "70183641",
@@ -1321,7 +1322,7 @@
    "heading": "Artigo 63.º — Efeitos do cancelamento ou suspensão da inscrição",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 63.º — Efeitos do cancelamento ou suspensão da inscrição\n\n1 - O pedido de cancelamento ou suspensão da inscrição não faz cessar a responsabilidade disciplinar por infracções anteriormente praticadas.\n\n2 - Durante o tempo de suspensão da inscrição, o médico dentista continua sujeito à jurisdição disciplinar da APMD, mas não após o seu cancelamento.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 63.º — Efeitos do cancelamento ou suspensão da inscrição\n\n1 - O pedido de cancelamento ou suspensão da inscrição não faz cessar a responsabilidade disciplinar por infracções anteriormente praticadas.\n\n2 - Durante o tempo de suspensão da inscrição, o médico dentista continua sujeito à jurisdição disciplinar da APMD, mas não após o seu cancelamento."
   },
   "70183738": {
    "fragment_id": "70183645",
@@ -1329,7 +1330,7 @@
    "heading": "Artigo 64.º — Desistência",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 64.º — Desistência\n\nA desistência do procedimento disciplinar pelo interessado extingue a responsabilidade disciplinar, salvo se a falta imputada afectar o prestígio da APMD ou da profissão, ou a dignidade do médico dentista visado e este requerer a sua continuação.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 64.º — Desistência\n\nA desistência do procedimento disciplinar pelo interessado extingue a responsabilidade disciplinar, salvo se a falta imputada afectar o prestígio da APMD ou da profissão, ou a dignidade do médico dentista visado e este requerer a sua continuação."
   },
   "70183739": {
    "fragment_id": "70183646",
@@ -1425,7 +1426,7 @@
    "heading": "Artigo 75.º — Meios de prova",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 75.º — Meios de prova\n\n1 - São admitidos todos os meios de prova permitidos em direito.\n\n2 - Tanto o arguido como o interessado podem requerer, por escrito, ao relator, as diligências que considerem convenientes, indicando o local e o prazo para o seu cumprimento e a matéria sobre que deverão incidir.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 75.º — Meios de prova\n\n1 - São admitidos todos os meios de prova permitidos em direito.\n\n2 - Tanto o arguido como o interessado podem requerer, por escrito, ao relator, as diligências que considerem convenientes, indicando o local e o prazo para o seu cumprimento e a matéria sobre que deverão incidir."
   },
   "70183751": {
    "fragment_id": "70183658",
@@ -1433,7 +1434,7 @@
    "heading": "Artigo 76.º — Termo da instrução",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 76.º — Termo da instrução\n\n1 - A instrução não pode durar mais de dois meses.\n\n2 - A instrução termina quando o relator se pronuncie com:\n\na) Despacho de acusação;\n\nb) Despacho de arquivamento;\n\nc) Despacho de suspensão, aguardando a produção de melhor prova.\n\n3 - A suspensão referida no n.º 2, alínea c), não poderá exceder um ano, findo o qual o relator proferirá despacho de acusação ou de arquivamento.\n\n4 - Dos despachos referidos nos n.os 2 e 3 não é admissível recurso.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 76.º — Termo da instrução\n\n1 - A instrução não pode durar mais de dois meses.\n\n2 - A instrução termina quando o relator se pronuncie com:\n\na) Despacho de acusação;\n\nb) Despacho de arquivamento;\n\nc) Despacho de suspensão, aguardando a produção de melhor prova.\n\n3 - A suspensão referida no n.º 2, alínea c), não poderá exceder um ano, findo o qual o relator proferirá despacho de acusação ou de arquivamento.\n\n4 - Dos despachos referidos nos n.os 2 e 3 não é admissível recurso."
   },
   "70183752": {
    "fragment_id": "70183659",
@@ -1465,7 +1466,7 @@
    "heading": "Artigo 79.º — Notificação da acusação",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 79.º — Notificação da acusação\n\n1 - O relator é obrigado a notificar o arguido para apresentar a sua defesa, querendo, sobre a matéria de acusação.\n\n2 - A notificação far-se-á nos termos, no prazo e sob a cominação previstos no artigo 72.º\n\n3 - Para efeitos do início da contagem do prazo ter-se-á em conta a data do respectivo despacho de acusação.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 79.º — Notificação da acusação\n\n1 - O relator é obrigado a notificar o arguido para apresentar a sua defesa, querendo, sobre a matéria de acusação.\n\n2 - A notificação far-se-á nos termos, no prazo e sob a cominação previstos no artigo 72.º\n\n3 - Para efeitos do início da contagem do prazo ter-se-á em conta a data do respectivo despacho de acusação."
   },
   "70183756": {
    "fragment_id": "70183663",
@@ -1473,7 +1474,7 @@
    "heading": "Artigo 80.º — Prazo para a defesa",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 80.º — Prazo para a defesa\n\n1 - O prazo para a apresentação da defesa é de 20 dias.\n\n2 - Se o arguido for notificado no estrangeiro ou por edital, o prazo para a defesa não pode ser inferior a 30 nem superior a 60 dias.\n\n3 - No caso de justo impedimento, é permitido ao relator aceitar a defesa apresentada extemporaneamente.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 80.º — Prazo para a defesa\n\n1 - O prazo para a apresentação da defesa é de 20 dias.\n\n2 - Se o arguido for notificado no estrangeiro ou por edital, o prazo para a defesa não pode ser inferior a 30 nem superior a 60 dias.\n\n3 - No caso de justo impedimento, é permitido ao relator aceitar a defesa apresentada extemporaneamente."
   },
   "70183757": {
    "fragment_id": "70183664",
@@ -1489,7 +1490,7 @@
    "heading": "Artigo 82.º — Apresentação da defesa",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 82.º — Apresentação da defesa\n\n1 - A defesa deve ser apresentada ao relator, por escrito, e expor clara e concisamente os factos e as razões que a fundamentam.\n\n2 - Com a defesa deve o arguido apresentar o rol de testemunhas, juntar documentos e requerer quaisquer diligências.\n\n3 - As diligências requeridas nos termos do número anterior podem ser recusadas pelo relator quando se mostrem manifestamente impertinentes ou desnecessárias para o apuramento da verdade.\n\n4 - Não podem ser indicadas mais de três testemunhas por cada facto e o seu total não pode exceder o número de 20, sem prejuízo do disposto no artigo seguinte.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 82.º — Apresentação da defesa\n\n1 - A defesa deve ser apresentada ao relator, por escrito, e expor clara e concisamente os factos e as razões que a fundamentam.\n\n2 - Com a defesa deve o arguido apresentar o rol de testemunhas, juntar documentos e requerer quaisquer diligências.\n\n3 - As diligências requeridas nos termos do número anterior podem ser recusadas pelo relator quando se mostrem manifestamente impertinentes ou desnecessárias para o apuramento da verdade.\n\n4 - Não podem ser indicadas mais de três testemunhas por cada facto e o seu total não pode exceder o número de 20, sem prejuízo do disposto no artigo seguinte."
   },
   "70183759": {
    "fragment_id": "70183666",
@@ -1513,7 +1514,7 @@
    "heading": "Artigo 85.º — Prazo para as alegações",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 85.º — Prazo para as alegações\n\n1 - O prazo para as alegações é de 20 dias.\n\n2 - No caso de justo impedimento, é lícito ao relator aceitar as alegações apresentadas extemporaneamente.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 85.º — Prazo para as alegações\n\n1 - O prazo para as alegações é de 20 dias.\n\n2 - No caso de justo impedimento, é lícito ao relator aceitar as alegações apresentadas extemporaneamente."
   },
   "70183762": {
    "fragment_id": "70183669",
@@ -1553,7 +1554,7 @@
    "heading": "Artigo 89.º — Notificação",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 89.º — Notificação\n\n1 - Os acórdãos finais são notificados aos interessados, ao arguido, ao presidente da APMD e ao conselho directivo.\n\n2 - A notificação faz-se nos termos, no prazo e sob a cominação previstos no artigo 72.º.\n\n3 - Para efeitos do início de contagem do prazo ter-se-á em conta a data do respectivo acórdão.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 89.º — Notificação\n\n1 - Os acórdãos finais são notificados aos interessados, ao arguido, ao presidente da APMD e ao conselho directivo.\n\n2 - A notificação faz-se nos termos, no prazo e sob a cominação previstos no artigo 72.º.\n\n3 - Para efeitos do início de contagem do prazo ter-se-á em conta a data do respectivo acórdão."
   },
   "70183767": {
    "fragment_id": "70183674",
@@ -1585,7 +1586,7 @@
    "heading": "Artigo 92.º — Penas disciplinares",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 92.º — Penas disciplinares\n\n1 - As penas disciplinares são as seguintes:\n\na) Advertência;\n\nb) Censura;\n\nc) Suspensão;\n\nd) Expulsão.\n\n2 - A suspensão não pode exceder cinco anos.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente."
+   "markdown": "###### Artigo 92.º — Penas disciplinares\n\n1 - As penas disciplinares são as seguintes:\n\na) Advertência;\n\nb) Censura;\n\nc) Suspensão;\n\nd) Expulsão.\n\n2 - A suspensão não pode exceder cinco anos."
   },
   "70183771": {
    "fragment_id": "70183778",
@@ -1625,7 +1626,7 @@
    "heading": "Artigo 96.º — Despesas",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 96.º — Despesas\n\nSão despesas da APMD as de instalação, de pessoal, de manutenção, de funcionamento e as demais necessárias à prossecução de todos os seus objectivos.\n\n> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas ao artigo 96.º entram em vigor na data referida no n.º 1, mesmo para débitos vencidos antes dessa data"
+   "markdown": "###### Artigo 96.º — Despesas\n\nSão despesas da APMD as de instalação, de pessoal, de manutenção, de funcionamento e as demais necessárias à prossecução de todos os seus objectivos."
   },
   "70183876": {
    "fragment_id": "70183783",

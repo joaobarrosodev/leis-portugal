@@ -109,18 +109,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/109/2008/p/cons/20200303/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-117093993
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-117093993
-  retrieved_at: '2026-10-22T12:22:22Z'
+  retrieved_at: '2026-12-18T10:18:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 47dee48c52d62470677ed8db267c45bdb26c86dc03da627975daebec96f35c1a
+  source_sha256: 6a84f8878395201daf0b7a6c515ff28b412c38809e61c8e2e6be40298a0f0fc1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:22:22Z'
+  generated_at: '2026-12-18T10:18:36Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-109-2008.versoes.json.
 reuse:
   status: permitted
@@ -195,30 +195,28 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:22:22Z'
+  checked_at: '2026-12-18T10:18:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 109/2008
 
-Decreto-Lei n.º 109/2008
-
 de 26 de Junho
 
-O Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, aprovado em 18 de Janeiro de 1993, estabeleceu as principais normas comuns a aplicar à atribuição de faixas horárias nos aeroportos comunitários, tendo por base o desequilíbrio crescente entre a expansão do sistema de transportes aéreos e a disponibilidade de infra-estruturas adequadas a fazer face à crescente procura, havendo, assim, um número crescente de aeroportos congestionados.
+O Regulamento (CEE) n.º 95/93, do Conselho, aprovado em 18 de Janeiro de 1993, estabeleceu as principais normas comuns a aplicar à atribuição de faixas horárias nos aeroportos comunitários, tendo por base o desequilíbrio crescente entre a expansão do sistema de transportes aéreos e a disponibilidade de infra-estruturas adequadas a fazer face à crescente procura, havendo, assim, um número crescente de aeroportos congestionados.
 
 Nos termos do mencionado regulamento, cabe ao Estado, após ter procedido à análise exaustiva da capacidade dos aeroportos nacionais e ponderadas as possibilidades de adequação das respectivas capacidades à procura, proceder à designação dos aeroportos como inteiramente coordenados, impedindo, assim, que nestes uma aeronave possa aterrar ou descolar sem que previamente tenha sido atribuída uma faixa horária à transportadora aérea.
 
 Neste pressuposto, o Decreto-Lei n.º 52/2003, de 25 de Março procedeu à designação dos aeroportos inteiramente coordenados, actualmente designados aeroportos coordenados, dentro do território português.
 
-Entretanto, os Regulamentos (CE), do Parlamento Europeu e do Conselho, n.os <a href="eurlex.asp?ano=2003&id=303R1554" title="Link para Regulamento da Comunidade Europeia">1554/2003</a> e <a href="eurlex.asp?ano=2004&id=304R0793" title="Link para Regulamento da Comunidade Europeia">793/2004</a>, publicados, respectivamente, em 22 de Julho e em 21 de Abril, vieram alterar o Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho. O primeiro, atendendo ao circunstancialismo da guerra do Iraque e às suas consequências nas operações de transporte aéreo; o segundo surgiu no sentido de reforçar o disposto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, garantindo uma utilização mais completa e mais flexível das capacidades limitadas nos aeroportos congestionados e ainda com o intuito de ser adoptada terminologia internacional para a designação dos mencionados aeroportos.
+Entretanto, os Regulamentos (CE), do Parlamento Europeu e do Conselho, n.os 1554/2003 e 793/2004, publicados, respectivamente, em 22 de Julho e em 21 de Abril, vieram alterar o Regulamento (CEE) n.º 95/93, do Conselho. O primeiro, atendendo ao circunstancialismo da guerra do Iraque e às suas consequências nas operações de transporte aéreo; o segundo surgiu no sentido de reforçar o disposto no Regulamento (CEE) n.º 95/93, do Conselho, garantindo uma utilização mais completa e mais flexível das capacidades limitadas nos aeroportos congestionados e ainda com o intuito de ser adoptada terminologia internacional para a designação dos mencionados aeroportos.
 
 De entre essas alterações, destaca-se, a título de exemplo, a alteração da designação dos aeroportos inteiramente coordenados para aeroportos coordenados, bem como a alteração da designação de aeroportos coordenados para aeroportos com horários facilitados.
 
 Decorridos que são quase quatro anos desde a entrada em vigor do Decreto-Lei n.º 52/2003, de 25 de Março, e perante a evolução quer legislativa, quer conjuntural na matéria em causa, tornou-se necessária uma alteração do referido diploma legal.
 
-Além disso, e tendo em conta que desde a data da publicação do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, o Estado Português não havia nomeado, por via legislativa, um coordenador responsável pela gestão do processo de atribuição de faixas horárias, conforme imposição daquele diploma comunitário, encontrando-se a coordenação a ser feita de facto pela ANA, Aeroportos de Portugal, S. A., para o que dispõe esta empresa de uma estrutura autónoma, urge proceder à nomeação desta entidade como coordenador de jure.
+Além disso, e tendo em conta que desde a data da publicação do Regulamento (CEE) n.º 95/93, do Conselho, o Estado Português não havia nomeado, por via legislativa, um coordenador responsável pela gestão do processo de atribuição de faixas horárias, conforme imposição daquele diploma comunitário, encontrando-se a coordenação a ser feita de facto pela ANA, Aeroportos de Portugal, S. A., para o que dispõe esta empresa de uma estrutura autónoma, urge proceder à nomeação desta entidade como coordenador de jure.
 
 Desta forma, procede-se à nomeação da ANA, Aeroportos de Portugal, S. A., como entidade coordenadora nacional do processo de atribuição de faixas horárias e como entidade facilitadora.
 
@@ -228,7 +226,7 @@ A prestação do serviço de coordenação de faixas horárias passa a ser supor
 
 Procede-se, também, à revisão da designação dos aeroportos coordenados e dos aeroportos com horários facilitados, passando o Aeroporto de Ponta Delgada e fazer parte destes últimos.
 
-Institui-se, ainda, o Comité de Coordenação, que deverá coadjuvar, como órgão consultivo, o coordenador, nos aeroportos coordenados, nos termos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, de 18 de Janeiro, alterado pelo Regulamentos (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0793" title="Link para Regulamento da Comunidade Europeia">793/2004</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, e aprovam-se os respectivos estatutos de funcionamento.
+Institui-se, ainda, o Comité de Coordenação, que deverá coadjuvar, como órgão consultivo, o coordenador, nos aeroportos coordenados, nos termos do Regulamento (CEE) n.º 95/93, do Conselho, de 18 de Janeiro, alterado pelo Regulamentos (CE) n.º 793/2004, do Parlamento Europeu e do Conselho, de 21 de Abril, e aprovam-se os respectivos estatutos de funcionamento.
 
 Por fim, e atentas as dificuldades decorrentes da aplicação do Decreto-Lei n.º 52/2003, de 25 de Março, em matéria de contra-ordenações, procede-se à alteração do regime sancionatório previsto naquele diploma, já, por sua vez, alterado pelo Decreto-Lei n.º 208/2004, de 19 de Agosto.
 
@@ -274,7 +272,7 @@ f) «Período IATA de Verão», período de tempo decorrido entre o último domi
 
 ###### Artigo 3.º — Aeroportos coordenados e aeroportos com horários facilitados
 
-1 - Para efeitos de aplicação do disposto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, de 18 de Janeiro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0793" title="Link para Regulamento da Comunidade Europeia">793/2004</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, são designados como coordenados os Aeroportos de Lisboa, Porto e Madeira.
+1 - Para efeitos de aplicação do disposto no Regulamento (CEE) n.º 95/93, do Conselho, de 18 de Janeiro, alterado pelo Regulamento (CE) n.º 793/2004, do Parlamento Europeu e do Conselho, de 21 de Abril, são designados como coordenados os Aeroportos de Lisboa, Porto e Madeira.
 
 2 - O Aeroporto de Faro é designado como coordenado no período IATA de Verão e como aeroporto com horários facilitados no período IATA de Inverno.
 
@@ -464,7 +462,7 @@ e) Outras receitas que lhe sejam atribuídas por lei, por contrato ou por outro 
 
 ###### Artigo 7.º — Criação
 
-1 - É criado o Comité Nacional de Coordenação dos aeroportos portugueses coordenados, que se rege pelos respectivos estatutos, aprovados pelo presente decreto-lei e em anexo ao mesmo, dele fazendo parte integrante, e ainda pelo disposto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, de 18 de Janeiro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0793" title="Link para Regulamento da Comunidade Europeia">793/2004</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, e demais disposições legais e regulamentares aplicáveis.
+1 - É criado o Comité Nacional de Coordenação dos aeroportos portugueses coordenados, que se rege pelos respectivos estatutos, aprovados pelo presente decreto-lei e em anexo ao mesmo, dele fazendo parte integrante, e ainda pelo disposto no Regulamento (CEE) n.º 95/93, do Conselho, de 18 de Janeiro, alterado pelo Regulamento (CE) n.º 793/2004, do Parlamento Europeu e do Conselho, de 21 de Abril, e demais disposições legais e regulamentares aplicáveis.
 
 2 - O Comité Nacional de Coordenação desempenha funções consultivas e de mediação no que respeita à atribuição de faixas horárias nos aeroportos coordenados e presta assessoria ao coordenador nacional.
 

@@ -91,7 +91,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/214/2003/p/cons/20251224/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-153181190
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-153181190
-  retrieved_at: '2026-10-22T12:36:48Z'
+  retrieved_at: '2026-12-18T10:11:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -102,7 +102,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:48Z'
+  generated_at: '2026-12-18T10:11:18Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-214-2003.versoes.json.
 reuse:
   status: permitted
@@ -176,7 +176,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:48Z'
+  checked_at: '2026-12-18T10:11:18Z'
   warnings: []
   errors: []
 ---
@@ -187,13 +187,13 @@ Decreto-Lei n.º 214/2003
 
 de 18 de Setembro
 
-O Decreto-Lei n.º 131/85, de 29 de Abril, estabelece as definições, a classificação e as características do mel, bem como as regras relativas ao seu acondicionamento e rotulagem, adoptando as disposições da Directiva n.º <a href="eurlex.asp?ano=1974&id=374L0409" title="Link para Directiva da Comunidade Europeia">74/409/CEE</a>, do Conselho, de 22 de Julho, relativa à aproximação das legislações dos Estados membros respeitantes ao mel.
+O Decreto-Lei n.º 131/85, de 29 de Abril, estabelece as definições, a classificação e as características do mel, bem como as regras relativas ao seu acondicionamento e rotulagem, adoptando as disposições da Directiva n.º 74/409/CEE, do Conselho, de 22 de Julho, relativa à aproximação das legislações dos Estados membros respeitantes ao mel.
 
-A Directiva n.º <a href="eurlex.asp?ano=1974&id=374L0409" title="Link para Directiva da Comunidade Europeia">74/409/CEE</a>, do Conselho, de 22 de Julho, pôs fim às divergências existentes nas legislações nacionais no que respeita à definição de mel, aos vários tipos de mel e às características exigidas, garantindo, desta forma, a sua livre circulação, bem como a criação de condições de concorrência leal para os vários Estados membros.
+A Directiva n.º 74/409/CEE, do Conselho, de 22 de Julho, pôs fim às divergências existentes nas legislações nacionais no que respeita à definição de mel, aos vários tipos de mel e às características exigidas, garantindo, desta forma, a sua livre circulação, bem como a criação de condições de concorrência leal para os vários Estados membros.
 
-A Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0110" title="Link para Directiva da Comunidade Europeia">2001/110/CE</a>, do Conselho, de 20 de Dezembro, relativa ao mel, veio reformular a Directiva n.º <a href="eurlex.asp?ano=1974&id=374L0409" title="Link para Directiva da Comunidade Europeia">74/409/CEE</a>, do Conselho, de 22 de Julho, tornando mais acessíveis as regras relativas às condições de produção e comercialização do mel, adaptando-as à legislação comunitária geral aplicável aos géneros alimentícios, especialmente a relativa à rotulagem, contaminantes e métodos de análise.
+A Directiva n.º 2001/110/CE, do Conselho, de 20 de Dezembro, relativa ao mel, veio reformular a Directiva n.º 74/409/CEE, do Conselho, de 22 de Julho, tornando mais acessíveis as regras relativas às condições de produção e comercialização do mel, adaptando-as à legislação comunitária geral aplicável aos géneros alimentícios, especialmente a relativa à rotulagem, contaminantes e métodos de análise.
 
-Dando cumprimento ao artigo 9.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0110" title="Link para Directiva da Comunidade Europeia">2001/110/CE</a>, do Conselho, de 20 de Dezembro, este diploma adopta, na ordem jurídica interna, as novas disposições comunitárias relativas às definições e características do mel e às regras a que deve obedecer a sua produção e comercialização, ficando revogado o Decreto-Lei n.º 131/85, de 29 de Abril, por não corresponder aos objectivos comunitários.
+Dando cumprimento ao artigo 9.º da Directiva n.º 2001/110/CE, do Conselho, de 20 de Dezembro, este diploma adopta, na ordem jurídica interna, as novas disposições comunitárias relativas às definições e características do mel e às regras a que deve obedecer a sua produção e comercialização, ficando revogado o Decreto-Lei n.º 131/85, de 29 de Abril, por não corresponder aos objectivos comunitários.
 
 Assim:
 

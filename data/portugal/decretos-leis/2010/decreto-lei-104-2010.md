@@ -92,7 +92,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/104/2010/p/cons/20220114/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34479875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34479875
-  retrieved_at: '2026-10-22T13:14:55Z'
+  retrieved_at: '2026-12-18T10:21:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-09T00:00:00Z'
@@ -103,7 +103,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:14:55Z'
+  generated_at: '2026-12-18T10:21:28Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-104-2010.versoes.json.
 reuse:
   status: permitted
@@ -177,7 +177,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:14:55Z'
+  checked_at: '2026-12-18T10:21:28Z'
   warnings: []
   errors: []
 ---
@@ -192,11 +192,11 @@ A ENE 2020 realça a importância da promoção da concorrência nos mercados at
 
 A reorganização do sector eléctrico manteve a obrigação da Entidade Reguladora dos Serviços Energéticos (ERSE) aprovar um regulamento tarifário e fixar os preços e as tarifas de acesso às redes e de venda de electricidade por parte dos comercializadores de último recurso, segundo os princípios tarifários estabelecidos no Decreto-Lei n.º 29/2006, de 15 de Fevereiro.
 
-Contudo, no quadro da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, do Parlamento e do Conselho, de 26 de Junho, relativa às regras comuns para o mercado de electricidade, e no espírito que subjaz ao Decreto-Lei n.º 29/2006, de 15 de Fevereiro, tanto a figura do comercializador de último recurso como a fixação de tarifas reguladas de venda de electricidade assumem um carácter restrito e provisório, sendo fundamentalmente consagradas a favor dos consumidores domésticos e de pequenas empresas, e ainda assim apenas no período em que o mercado não assegure em termos competitivos e socialmente razoáveis o fornecimento de electricidade.
+Contudo, no quadro da Directiva n.º 2003/54/CE, do Parlamento e do Conselho, de 26 de Junho, relativa às regras comuns para o mercado de electricidade, e no espírito que subjaz ao Decreto-Lei n.º 29/2006, de 15 de Fevereiro, tanto a figura do comercializador de último recurso como a fixação de tarifas reguladas de venda de electricidade assumem um carácter restrito e provisório, sendo fundamentalmente consagradas a favor dos consumidores domésticos e de pequenas empresas, e ainda assim apenas no período em que o mercado não assegure em termos competitivos e socialmente razoáveis o fornecimento de electricidade.
 
 Desde a reorganização ocorrida em 2006 o sector eléctrico tem sofrido uma grande evolução, influenciada pelas condições criadas no quadro normativo estabelecido e pela dinâmica provocada pela entrada em funcionamento do MIBEL ocorrida a partir do referido ano, permitindo o aparecimento de novos comercializadores e a consequente disponibilidade de ofertas de fornecimento de electricidade em termos competitivos e mais favoráveis para os consumidores.
 
-O desenvolvimento entretanto verificado no mercado da electricidade, a que acresce a necessidade de conformação do conceito de comercializador de último recurso de acordo com as exigências da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, bem como o cumprimento do artigo 9.º do Acordo entre a República Portuguesa e o Reino de Espanha para a Constituição de Um Mercado Ibérico da Energia Eléctrica, assinado em Santiago de Compostela em 1 de Outubro de 2004, aprovado pela Resolução da Assembleia da República n.º 23/2006, de 23 de Março, na redacção que lhe foi introduzida pelo Acordo Que Revê o Acordo entre a República Portuguesa e o Reino de Espanha Relativo à Constituição de Um Mercado Ibérico da Energia Eléctrica, assinado em Braga em 18 de Janeiro de 2008, aprovado pela Resolução da Assembleia da República n.º 17/2009, de 23 de Março, prevendo um calendário de extinção de tarifas reguladas de venda a clientes finais com consumos de um determinado nível de tensão, justificam a extinção das tarifas reguladas de venda a clientes finais de electricidade com consumos em muita alta tensão (MAT), alta tensão (AT), média tensão (MT) e baixa tensão especial (BTE).
+O desenvolvimento entretanto verificado no mercado da electricidade, a que acresce a necessidade de conformação do conceito de comercializador de último recurso de acordo com as exigências da Directiva n.º 2003/54/CE, bem como o cumprimento do artigo 9.º do Acordo entre a República Portuguesa e o Reino de Espanha para a Constituição de Um Mercado Ibérico da Energia Eléctrica, assinado em Santiago de Compostela em 1 de Outubro de 2004, aprovado pela Resolução da Assembleia da República n.º 23/2006, de 23 de Março, na redacção que lhe foi introduzida pelo Acordo Que Revê o Acordo entre a República Portuguesa e o Reino de Espanha Relativo à Constituição de Um Mercado Ibérico da Energia Eléctrica, assinado em Braga em 18 de Janeiro de 2008, aprovado pela Resolução da Assembleia da República n.º 17/2009, de 23 de Março, prevendo um calendário de extinção de tarifas reguladas de venda a clientes finais com consumos de um determinado nível de tensão, justificam a extinção das tarifas reguladas de venda a clientes finais de electricidade com consumos em muita alta tensão (MAT), alta tensão (AT), média tensão (MT) e baixa tensão especial (BTE).
 
 Deste modo, a extinção destas tarifas reguladas, a partir do dia 1 de Janeiro de 2011, afigura-se simultaneamente favorável para os consumidores e para o desenvolvimento do mercado, tornando-o mais aberto e competitivo.
 
@@ -207,6 +207,8 @@ Foi promovida a audição ao Conselho Nacional do Consumo.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 ###### Artigo 1.º — Objecto e âmbito de aplicação
 

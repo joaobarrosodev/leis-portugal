@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/167/2004/p/cons/20100528/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-106654277
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-106654277
-  retrieved_at: '2026-10-22T12:10:44Z'
+  retrieved_at: '2026-12-18T10:12:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0b7fd896e417ae8fa6f5f8f44491b493032558b5ac99570e353fce060df0be96
+  source_sha256: afcadf510672948e937586342880fa51d5d4e1fd12f0b380a80fc65a3c2db49a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:10:44Z'
+  generated_at: '2026-12-18T10:12:32Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-167-2004.versoes.json.
 reuse:
   status: permitted
@@ -151,16 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:10:44Z'
+  checked_at: '2026-12-18T10:12:32Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 167/2004
-
-Decreto-Lei n.º 167/2004
-
-de 7 de Julho
 
 Existe um interesse crescente do consumidor pela correlação entre alimentação e saúde, bem como pela escolha de uma alimentação adequada correspondente às necessidades individuais.
 
@@ -170,13 +166,13 @@ O conhecimento dos princípios básicos de nutrição e a rotulagem nutricional 
 
 A falta de apresentação da rotulagem nutricional, por seu lado, não pode constituir um impedimento à comercialização dos géneros alimentícios.
 
-As normas relativas à rotulagem nutricional dos géneros alimentícios foram aprovadas pela Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0496" title="Link para Directiva da Comunidade Europeia">90/496/CEE</a>, do Conselho, de 24 de Setembro, a qual se encontra transposta para a ordem jurídica interna através da Portaria n.º 751/93, de 23 de Agosto.
+As normas relativas à rotulagem nutricional dos géneros alimentícios foram aprovadas pela Directiva n.º 90/496/CEE, do Conselho, de 24 de Setembro, a qual se encontra transposta para a ordem jurídica interna através da Portaria n.º 751/93, de 23 de Agosto.
 
 Porém, este último diploma contém algumas incorrecções, nomeadamente no que respeita à dose diária recomendada (DDR) de vitaminas e minerais, que inviabilizam a aplicação do mesmo.
 
 Tendo em conta o tempo decorrido desde a publicação da Portaria n.º 751/93, de 23 de Agosto, pretende-se, através do presente diploma, eliminar as incorrecções constantes da mesma.
 
-Aproveita-se, também, para transpor a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0120" title="Link para Directiva da Comunidade Europeia">2003/120/CE</a>, da Comissão, de 5 de Dezembro, que alterou a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0496" title="Link para Directiva da Comunidade Europeia">90/496/CEE</a>.
+Aproveita-se, também, para transpor a Directiva n.º 2003/120/CE, da Comissão, de 5 de Dezembro, que alterou a Directiva n.º 90/496/CEE.
 
 Assim:
 

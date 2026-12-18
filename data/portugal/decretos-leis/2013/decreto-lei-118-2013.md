@@ -156,18 +156,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/118/2013/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70852579
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70852579
-  retrieved_at: '2026-10-22T12:03:31Z'
+  retrieved_at: '2026-12-18T10:25:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: aada636789c8cf589687110469c52e52d3a91315583c7a22af3bc241f5d95a7e
+  source_sha256: 02c459d669d191202777ebe75691f6d476472f1c01437e15ed77fcb0e91b949c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:03:31Z'
+  generated_at: '2026-12-18T10:25:17Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-118-2013.versoes.json.
 reuse:
   status: permitted
@@ -261,6 +261,10 @@ relationships:
   target: celex:32010L0031
   label: null
   source: http://data.europa.eu/eli/dir/2010/31/oj
+- type: transposes
+  target: celex:32010L0031
+  label: null
+  source: null
 article_structure:
   article_count: 57
   section_count: 24
@@ -270,26 +274,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:03:31Z'
+  checked_at: '2026-12-18T10:25:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 118/2013
 
-Decreto-Lei n.º 118/2013
-
 de 20 de agosto
 
-A Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0091" title="Link para Directiva da Comunidade Europeia">2002/91/CE</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002, relativa ao desempenho energético dos edifícios, foi transposta para o ordenamento jurídico nacional através do Decreto-Lei n.º 78/2006, de 4 de abril, que aprovou o Sistema Nacional de Certificação Energética e da Qualidade do Ar Interior nos Edifícios, do Decreto-Lei n.º 79/2006, de 4 de abril, que aprovou o Regulamento dos Sistemas Energéticos de Climatização em Edifícios, e do Decreto-Lei n.º 80/2006, de 4 de abril, que aprovou o Regulamento das Caraterísticas de Comportamento Térmico dos Edifícios.
+A Diretiva n.º 2002/91/CE, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002, relativa ao desempenho energético dos edifícios, foi transposta para o ordenamento jurídico nacional através do Decreto-Lei n.º 78/2006, de 4 de abril, que aprovou o Sistema Nacional de Certificação Energética e da Qualidade do Ar Interior nos Edifícios, do Decreto-Lei n.º 79/2006, de 4 de abril, que aprovou o Regulamento dos Sistemas Energéticos de Climatização em Edifícios, e do Decreto-Lei n.º 80/2006, de 4 de abril, que aprovou o Regulamento das Caraterísticas de Comportamento Térmico dos Edifícios.
 
 Neste contexto, o Estado promoveu, com forte dinamismo, a eficiência energética dos edifícios e, por essa via, adquiriu uma experiência relevante, que se traduziu não só na eficácia do sistema de certificação energética, mas também no diagnóstico dos aspetos cuja aplicação prática se revelou passível de melhoria.
 
 A criação e operacionalização do referido sistema, a par dos esforços empregados na aplicação daqueles regulamentos, contribuíram também, nos últimos anos, para o destaque crescente dos temas relacionados com a eficiência energética e utilização de energia renovável nos edifícios, e para uma maior proximidade entre as políticas de eficiência energética, os cidadãos e os agentes de mercado.
 
-Com a publicação da Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0031" title="Link para Directiva da Comunidade Europeia">2010/31/UE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios, foi reformulado o regime estabelecido pela Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0091" title="Link para Directiva da Comunidade Europeia">2002/91/CE</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002. Aquela diretiva vem clarificar alguns dos princípios do texto inicial e introduzir novas disposições que visam o reforço do quadro de promoção do desempenho energético nos edifícios, à luz das metas e dos desafios acordados pelos Estados-Membros para 2020.
+Com a publicação da Diretiva n.º 2010/31/UE, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios, foi reformulado o regime estabelecido pela Diretiva n.º 2002/91/CE, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002. Aquela diretiva vem clarificar alguns dos princípios do texto inicial e introduzir novas disposições que visam o reforço do quadro de promoção do desempenho energético nos edifícios, à luz das metas e dos desafios acordados pelos Estados-Membros para 2020.
 
-A transposição para o direito nacional da Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0031" title="Link para Directiva da Comunidade Europeia">2010/31/UE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, gerou a oportunidade de melhorar a sistematização e o âmbito de aplicação do sistema de certificação energética e respetivos regulamentos, bem como de alinhar os requisitos nacionais às imposições explicitamente decorrentes da mesma. Assim, o presente diploma assegura não só a transposição da diretiva em referência, mas também uma revisão da legislação nacional, que se consubstancia em melhorias ao nível da sistematização e âmbito de aplicação ao incluir, num único diploma, o Sistema de Certificação Energética dos Edifícios (SCE), o Regulamento de Desempenho Energético dos Edifícios de Habitação (REH) e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços (RECS), atendendo, simultaneamente, aos interesses inerentes à aplicabilidade integral e utilidade deste quadro legislativo, e aos interesses de simplificação e clareza na produção legislativa de caráter predominantemente técnico.
+A transposição para o direito nacional da Diretiva n.º 2010/31/UE, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, gerou a oportunidade de melhorar a sistematização e o âmbito de aplicação do sistema de certificação energética e respetivos regulamentos, bem como de alinhar os requisitos nacionais às imposições explicitamente decorrentes da mesma. Assim, o presente diploma assegura não só a transposição da diretiva em referência, mas também uma revisão da legislação nacional, que se consubstancia em melhorias ao nível da sistematização e âmbito de aplicação ao incluir, num único diploma, o Sistema de Certificação Energética dos Edifícios (SCE), o Regulamento de Desempenho Energético dos Edifícios de Habitação (REH) e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços (RECS), atendendo, simultaneamente, aos interesses inerentes à aplicabilidade integral e utilidade deste quadro legislativo, e aos interesses de simplificação e clareza na produção legislativa de caráter predominantemente técnico.
 
 A atualização da legislação nacional existente envolve alterações a vários níveis, com destaque, em primeiro lugar, para as modificações estruturais e de sistematização, pela aglutinação, num só diploma, de uma matéria anteriormente regulada em três diplomas distintos, procedendo-se, assim, a uma reorganização significativa que visa promover a harmonização concetual e terminológica e a facilidade de interpretação por parte dos destinatários das normas. Em segundo lugar, a separação clara do âmbito de aplicação do REH e do RECS, passando aquele a incidir, exclusivamente, sobre os edifícios de habitação e este último sobre os de comércio e serviços, facilita o tratamento técnico e a gestão administrativa dos processos, ao mesmo tempo que reconhece as especificidades técnicas de cada tipo de edifício naquilo que é mais relevante para a caracterização e melhoria do desempenho energético.
 
@@ -321,6 +323,8 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
@@ -329,7 +333,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente diploma visa assegurar e promover a melhoria do desempenho energético dos edifícios através do Sistema Certificação Energética dos Edifícios (SCE), que integra o Regulamento de Desempenho Energético dos Edifícios de Habitação (REH), e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços (RECS).
 
-2 - O presente diploma transpõe para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0031" title="Link para Directiva da Comunidade Europeia">2010/31/UE</a> do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.
+2 - O presente diploma transpõe para a ordem jurídica nacional a Diretiva n.º 2010/31/UE do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.
 
 > Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 

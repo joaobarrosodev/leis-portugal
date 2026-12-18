@@ -80,7 +80,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/237/2005/p/cons/20070730/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34507575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34507575
-  retrieved_at: '2026-10-22T13:35:31Z'
+  retrieved_at: '2026-12-18T10:13:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-10-24T00:00:00Z'
@@ -91,7 +91,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:35:31Z'
+  generated_at: '2026-12-18T10:13:49Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-237-2005.versoes.json.
 reuse:
   status: permitted
@@ -167,7 +167,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:35:31Z'
+  checked_at: '2026-12-18T10:13:49Z'
   warnings: []
   errors: []
 ---
@@ -180,7 +180,7 @@ Para alcançar aquele objectivo há que assegurar uma actuação credível ao n�
 
 A experiência veio demonstrar que a existência de cerca de quatro dezenas de serviços e organismos públicos, a maioria dos quais integrados no Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, com atribuições e competências na área do controlo oficial dos géneros alimentícios, inviabiliza a eficácia desejável na actuação da prevenção e da repressão de comportamentos que ponham em risco a cadeia alimentar.
 
-Entende-se, pois, que, a fim de aumentar a confiança dos consumidores, deve estabelecer-se um modelo que congregue num único organismo a quase totalidade dos serviços relacionados com a fiscalização e com a avaliação e comunicação dos riscos na cadeia alimentar por forma a reforçar a relação entre avaliadores e gestores dos riscos, sem que a vertente de avaliação e comunicação perca o seu carácter independente, assegurando a cooperação com a Autoridade Europeia para a Segurança dos Alimentos, no âmbito das suas atribuições, conforme se dispõe no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro.
+Entende-se, pois, que, a fim de aumentar a confiança dos consumidores, deve estabelecer-se um modelo que congregue num único organismo a quase totalidade dos serviços relacionados com a fiscalização e com a avaliação e comunicação dos riscos na cadeia alimentar por forma a reforçar a relação entre avaliadores e gestores dos riscos, sem que a vertente de avaliação e comunicação perca o seu carácter independente, assegurando a cooperação com a Autoridade Europeia para a Segurança dos Alimentos, no âmbito das suas atribuições, conforme se dispõe no Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro.
 
 Aproveita-se ainda a oportunidade para integrar no novo organismo as atribuições e competências actualmente detidas pela Inspecção-Geral das Actividades Económicas (IGAE) em matéria de controlo oficial dos géneros alimentícios, como em matéria de fiscalização do sector não alimentar, por forma que a articulação junto dos agentes económicos, que actuam cada vez em maior número simultaneamente nas duas áreas, garanta uma maior rentabilização dos recursos humanos e materiais envolvidos e permita uma melhor imagem da gestão de controlos junto do mesmo operador, evitando sobreposições em matéria de fiscalização de um mesmo estabelecimento, nas diferentes componentes do exercício da sua actividade.
 

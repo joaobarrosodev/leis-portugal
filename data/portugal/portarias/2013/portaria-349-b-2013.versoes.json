@@ -128,7 +128,8 @@
     "150661636",
     "150661637",
     "150661638"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -137,8 +138,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2020-12-08",
-   "changed_by": [],
-   "markdown": "Portaria n.º 349-B/2013\n\nde 29 de novembro\n\nO Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º <a href=\"eurlex.asp?ano=2010&id=310L0031\" title=\"Link para Directiva da Comunidade Europeia\">2010/31/UE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.\n\nImporta agora, no desenvolvimento daquele decreto-lei, definir a metodologia de determinação da classe de desempenho energético para a tipologia de pré-certificados e certificados do Sistema de Certificação Energética dos Edifícios (SCE), bem como os requisitos de comportamento técnico e de eficiência dos sistemas técnicos dos edifícios novos e edifícios sujeitos a grande intervenção.\n\nAssim:\n\nAo abrigo do disposto no Regulamento de Desempenho Energético dos Edifícios de Habitação (REH), publicado pelo Decreto-Lei n.º 118/2013, de 20 de agosto, manda o Governo, pelo Secretário de Estado da Energia, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08, produz efeitos a partir de 2021-07-01"
+   ],
+   "markdown": "de 29 de novembro\n\nO Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º 2010/31/UE, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.\n\nImporta agora, no desenvolvimento daquele decreto-lei, definir a metodologia de determinação da classe de desempenho energético para a tipologia de pré-certificados e certificados do Sistema de Certificação Energética dos Edifícios (SCE), bem como os requisitos de comportamento técnico e de eficiência dos sistemas técnicos dos edifícios novos e edifícios sujeitos a grande intervenção.\n\nAssim:\n\nAo abrigo do disposto no Regulamento de Desempenho Energético dos Edifícios de Habitação (REH), publicado pelo Decreto-Lei n.º 118/2013, de 20 de agosto, manda o Governo, pelo Secretário de Estado da Energia, o seguinte:\n\n> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08, produz efeitos a partir de 2021-07-01"
   },
   "105362542": {
    "fragment_id": "105367434",
@@ -162,7 +165,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 349-B/2013\n\nde 29 de novembro\n\nO Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º <a href=\"eurlex.asp?ano=2010&id=310L0031\" title=\"Link para Directiva da Comunidade Europeia\">2010/31/UE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.\n\nImporta agora, no desenvolvimento daquele decreto-lei, definir a metodologia de determinação da classe de desempenho energético para a tipologia de pré-certificados e certificados do Sistema de Certificação Energética dos Edifícios (SCE), bem como os requisitos de comportamento técnico e de eficiência dos sistemas técnicos dos edifícios novos e edifícios sujeitos a grande intervenção.\n\nAssim:\n\nAo abrigo do disposto no Regulamento de Desempenho Energético dos Edifícios de Habitação (REH), publicado pelo Decreto-Lei n.º 118/2013, de 20 de agosto, manda o Governo, pelo Secretário de Estado da Energia, o seguinte:"
+   "markdown": "de 29 de novembro\n\nO Decreto-Lei n.º 118/2013, de 20 de agosto, aprovou o Sistema de Certificação Energética dos Edifícios, o Regulamento de Desempenho Energético dos Edifícios de Habitação e o Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços, transpondo ainda a Diretiva n.º 2010/31/UE, do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios.\n\nImporta agora, no desenvolvimento daquele decreto-lei, definir a metodologia de determinação da classe de desempenho energético para a tipologia de pré-certificados e certificados do Sistema de Certificação Energética dos Edifícios (SCE), bem como os requisitos de comportamento técnico e de eficiência dos sistemas técnicos dos edifícios novos e edifícios sujeitos a grande intervenção.\n\nAssim:\n\nAo abrigo do disposto no Regulamento de Desempenho Energético dos Edifícios de Habitação (REH), publicado pelo Decreto-Lei n.º 118/2013, de 20 de agosto, manda o Governo, pelo Secretário de Estado da Energia, o seguinte:"
   },
   "105771781": {
    "fragment_id": "105367434",

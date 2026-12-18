@@ -68,18 +68,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/35/2002/a/cons/20211223/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2002-176496928
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2002-176496928
-  retrieved_at: '2026-10-22T12:47:49Z'
+  retrieved_at: '2026-12-18T10:01:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0d18793b088d9a1dafb7c812f0f6bcbfaf0adf91b2ac514a66b73e0303cdd76f
+  source_sha256: ec0f3ed00f677a13b6471f4f453b30f91949201c96f12a2cbbb832f2ce86e608
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:47:49Z'
+  generated_at: '2026-12-18T10:01:46Z'
   notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-35-2002-a.versoes.json.
 reuse:
   status: permitted
@@ -109,6 +109,10 @@ relationships:
   target: celex:31996L0067
   label: null
   source: http://data.europa.eu/eli/dir/1996/67/oj
+- type: transposes
+  target: celex:31996L0067
+  label: null
+  source: null
 article_structure:
   article_count: 33
   section_count: 5
@@ -118,18 +122,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:47:49Z'
+  checked_at: '2026-12-18T10:01:46Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 35/2002/A
 
-Decreto Legislativo Regional n.º 35/2002/A
-
 Utilização do domínio público aeroportuário
 
-Com a publicação do Decreto-Lei n.º 275/99, de 23 de Julho, pelo qual se efectuou a transposição da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0067" title="Link para Directiva da Comunidade Europeia">96/67/CE</a>, do Conselho, de 15 de Outubro de 1996, respeitante à liberalização da actividade de assistência em escala, foi readaptada a estrutura do sistema de taxas a cobrar como contrapartida pela utilização do domínio público aeroportuário, constante do Decreto-Lei n.º 102/90 e do Decreto Regulamentar n.º 38/91, de 29 de Julho, através da publicação do Decreto-Lei n.º 280/99, de 26 de Julho, e do Decreto Regulamentar n.º 12/99, de 30 de Julho.
+Com a publicação do Decreto-Lei n.º 275/99, de 23 de Julho, pelo qual se efectuou a transposição da Directiva n.º 96/67/CE, do Conselho, de 15 de Outubro de 1996, respeitante à liberalização da actividade de assistência em escala, foi readaptada a estrutura do sistema de taxas a cobrar como contrapartida pela utilização do domínio público aeroportuário, constante do Decreto-Lei n.º 102/90 e do Decreto Regulamentar n.º 38/91, de 29 de Julho, através da publicação do Decreto-Lei n.º 280/99, de 26 de Julho, e do Decreto Regulamentar n.º 12/99, de 30 de Julho.
 
 O regime de licenciamento constante do Decreto-Lei n.º 102/90, alterado pelo Decreto-Lei n.º 280/99, pelo n.º 1 do seu artigo 31.º, não se aplica aos aeroportos ou aeródromos situados na Região Autónoma dos Açores cuja exploração não pertença à ANA - Aeroportos de Portugal, S. A., pelo que os aeródromos de São Jorge, Pico, Graciosa e Corvo e as aerogares das Lajes da Terceira e das Flores não se encontram abrangidos por aquela legislação.
 

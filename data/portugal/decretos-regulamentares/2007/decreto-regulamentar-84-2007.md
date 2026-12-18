@@ -272,7 +272,7 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/84/2007/p/cons/20240117/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592
-  retrieved_at: '2026-10-22T12:21:31Z'
+  retrieved_at: '2026-12-18T10:26:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -283,7 +283,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:21:31Z'
+  generated_at: '2026-12-18T10:26:49Z'
   notes: 8 versão(ões); histórico completo em decreto-regulamentar-84-2007.versoes.json.
 reuse:
   status: permitted
@@ -383,6 +383,14 @@ relationships:
   target: pt:dre:635814:por
   label: null
   source: http://data.dre.pt/eli/lei/23/2007/07/04/p/dre
+- type: transposes
+  target: celex:32001L0040
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0086
+  label: null
+  source: null
 article_structure:
   article_count: 151
   section_count: 22
@@ -392,14 +400,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:21:31Z'
+  checked_at: '2026-12-18T10:26:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 84/2007
-
-Decreto Regulamentar n.º 84/2007
 
 de 5 de Novembro
 
@@ -429,7 +435,7 @@ Regulamenta-se, igualmente, o novo regime de concessão de autorização de resi
 
 O processo de concessão do visto de residência para o exercício de trabalho subordinado é devidamente enquadrado pela fixação anual, e mediante parecer da Comissão Permanente de Concertação Social, de um contingente global de oportunidades de emprego não preenchidas por cidadãos nacionais, cidadãos comunitários ou estrangeiros residentes em Portugal, visando ajustar as ofertas de emprego não preenchidas com o potencial de mão-de-obra estrangeira com a qualificação profissional adequada, tendo em consideração a importância de uma estreita cooperação com os países de origem de fluxos migratórios para a sua gestão. O regime proposto é aplicável sem prejuízo de regimes especiais ao abrigo de convenções internacionais.
 
-No que concerne ao reagrupamento familiar, além de se proceder à transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0086" title="Link para Directiva da Comunidade Europeia">2003/86/CE</a>, do Conselho, de 22 de Setembro, em consequência da unificação dos estatutos jurídicos dos estrangeiros a residir legalmente em Portugal, precisam-se os termos em que é alargado o âmbito de aplicação pessoal do direito ao reagrupamento familiar a estrangeiros que dele estão excluídos à luz do regime anterior, em especial, os titulares de vistos de trabalho e os titulares de autorizações de permanência, através da concessão imediata de títulos de residência e, em consequência, do direito de reagruparem de imediato com os seus familiares. Regulamenta-se, igualmente, o reagrupamento com o parceiro de facto. Os pedidos de reagrupamento familiar passam a poder ser tratados de forma conjunta e o seu deferimento implica a concessão automática de visto aos membros da família que se encontrem no estrangeiro.
+No que concerne ao reagrupamento familiar, além de se proceder à transposição da Directiva n.º 2003/86/CE, do Conselho, de 22 de Setembro, em consequência da unificação dos estatutos jurídicos dos estrangeiros a residir legalmente em Portugal, precisam-se os termos em que é alargado o âmbito de aplicação pessoal do direito ao reagrupamento familiar a estrangeiros que dele estão excluídos à luz do regime anterior, em especial, os titulares de vistos de trabalho e os titulares de autorizações de permanência, através da concessão imediata de títulos de residência e, em consequência, do direito de reagruparem de imediato com os seus familiares. Regulamenta-se, igualmente, o reagrupamento com o parceiro de facto. Os pedidos de reagrupamento familiar passam a poder ser tratados de forma conjunta e o seu deferimento implica a concessão automática de visto aos membros da família que se encontrem no estrangeiro.
 
 Regulamenta-se o estatuto de residente de longa duração, concedido a todos aqueles que residem legalmente há cinco anos, que implica além de um significativo conjunto de direitos, o direito específico de circularem no espaço europeu e de aí se fixarem. Mantém-se igualmente a possibilidade de obtenção de uma autorização de residência permanente, acessível para todos os estrangeiros que residam legalmente por um período de cinco anos.
 
@@ -3149,7 +3155,7 @@ e) O pedido de reembolso não ter sido apresentado por escrito ou não ter sido 
 
 ###### Artigo 88.º — Despesas elegíveis
 
-1 - O pedido de reembolso pelas despesas decorrentes da execução de uma medida de afastamento reconhecida nos termos das disposições nacionais de transposição da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0040" title="Link para Directiva da Comunidade Europeia">2001/40/CE</a>, do Conselho, de 28 de Maio, pode englobar os custos seguintes:
+1 - O pedido de reembolso pelas despesas decorrentes da execução de uma medida de afastamento reconhecida nos termos das disposições nacionais de transposição da Directiva n.º 2001/40/CE, do Conselho, de 28 de Maio, pode englobar os custos seguintes:
 
 a) Custos de transporte, do expulsando e da escolta, relativos aos custos reais dos bilhetes de avião até ao montante da tarifa oficial IATA para o voo em causa no momento da execução ou aos custos reais de transporte terrestre, por via rodoviária ou ferroviária, ou marítimo, com base na tarifa de um bilhete de barco ou de comboio em 2.ª classe para a distância em causa no momento da execução;
 

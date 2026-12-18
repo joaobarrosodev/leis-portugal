@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/131/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-158210693
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-158210693
-  retrieved_at: '2026-10-22T12:39:47Z'
+  retrieved_at: '2026-12-18T10:18:52Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7dd72b53495adebc154de6bf2da883917d9411edc570e19c16bb994a5a216267
+  source_sha256: 4e93b68bc6913e8900f4675c7818f8ef2ad9714ea3d6b8cbac24f43f542a0783
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:47Z'
+  generated_at: '2026-12-18T10:18:52Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-131-2008.versoes.json.
 reuse:
   status: permitted
@@ -147,6 +147,14 @@ relationships:
   target: celex:32007L0010
   label: null
   source: http://data.europa.eu/eli/dir/2007/10/oj
+- type: transposes
+  target: celex:31992L0119
+  label: null
+  source: null
+- type: transposes
+  target: celex:32007L0010
+  label: null
+  source: null
 article_structure:
   article_count: 30
   section_count: 4
@@ -156,14 +164,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:47Z'
+  checked_at: '2026-12-18T10:18:52Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 131/2008
-
-Decreto-Lei n.º 131/2008
 
 de 21 de Julho
 
@@ -177,11 +183,11 @@ Essas medidas consistem, entre outros, em pôr em prática medidas de combate à
 
 A prevenção das doenças na Comunidade deve basear-se, em princípio, numa política de não vacinação embora esta possa ser prevista sempre que a gravidade da situação o exija.
 
-Tendo em vista a manutenção de um nível de saúde animal uniforme na Comunidade, a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0119" title="Link para Directiva da Comunidade Europeia">92/119/CEE</a>, do Conselho, de 17 de Dezembro, fixou as medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno, tendo sido alterada pela Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0060" title="Link para Directiva da Comunidade Europeia">2002/60/CE</a>, do Conselho, de 27 de Junho.
+Tendo em vista a manutenção de um nível de saúde animal uniforme na Comunidade, a Directiva n.º 92/119/CEE, do Conselho, de 17 de Dezembro, fixou as medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno, tendo sido alterada pela Directiva n.º 2002/60/CE, do Conselho, de 27 de Junho.
 
 Estes diplomas comunitários encontram-se transpostos para a ordem jurídica nacional através do Decreto-Lei n.º 22/95, de 8 de Fevereiro, bem como do Decreto-Lei n.º 267/2003, de 25 de Outubro.
 
-Agora, a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0119" title="Link para Directiva da Comunidade Europeia">92/119/CEE</a>, do Conselho, de 17 de Dezembro, foi novamente alterada pela Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0010" title="Link para Directiva da Comunidade Europeia">2007/10/CE</a>, da Comissão, de 21 de Fevereiro, que altera o anexo ii da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0119" title="Link para Directiva da Comunidade Europeia">92/119/CEE</a>, do Conselho, no que se refere às medidas a tomar respeitantes a uma zona de protecção na sequência de um surto da doença vesiculosa do suíno, a qual importa transpor para o ordenamento jurídico interno.
+Agora, a Directiva n.º 92/119/CEE, do Conselho, de 17 de Dezembro, foi novamente alterada pela Directiva n.º 2007/10/CE, da Comissão, de 21 de Fevereiro, que altera o anexo ii da Directiva n.º 92/119/CEE, do Conselho, no que se refere às medidas a tomar respeitantes a uma zona de protecção na sequência de um surto da doença vesiculosa do suíno, a qual importa transpor para o ordenamento jurídico interno.
 
 Aproveita-se este decreto-lei para reunir num único diploma as normas relativas às medidas gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno, revogando o Decreto-Lei n.º 22/95, de 8 de Fevereiro, bem como a Portaria n.º 577/95, de 16 de Junho, e alterando o Decreto-Lei n.º 267/2003, de 25 de Outubro.
 
@@ -193,7 +199,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0010" title="Link para Directiva da Comunidade Europeia">2007/10/CE</a>, da Comissão, de 21 de Fevereiro, que altera o anexo ii da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0119" title="Link para Directiva da Comunidade Europeia">92/119/CEE</a>, do Conselho, de 17 de Dezembro, que estabelece medidas gerais de luta contra certas doenças dos animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2007/10/CE, da Comissão, de 21 de Fevereiro, que altera o anexo ii da Directiva n.º 92/119/CEE, do Conselho, de 17 de Dezembro, que estabelece medidas gerais de luta contra certas doenças dos animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -637,7 +643,7 @@ ii) Deve ser legível e indelével, os caracteres devem ser facilmente legíveis
 
 (ver documento original)
 
-XY significando o código nacional português, previsto no n.º 6 da parte B da secção i do anexo ii do Regulamento CE n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>.
+XY significando o código nacional português, previsto no n.º 6 da parte B da secção i do anexo ii do Regulamento CE n.º 853/2004.
 
 3 - A aplicação das medidas na zona de protecção será mantida pelo menos até que:
 

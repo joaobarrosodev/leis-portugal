@@ -85,7 +85,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/287/2007/p/cons/20141009/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34561975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34561975
-  retrieved_at: '2026-10-22T11:52:55Z'
+  retrieved_at: '2026-12-18T10:18:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -96,7 +96,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:55Z'
+  generated_at: '2026-12-18T10:18:04Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-287-2007.versoes.json.
 reuse:
   status: permitted
@@ -146,7 +146,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:55Z'
+  checked_at: '2026-12-18T10:18:04Z'
   warnings: []
   errors: []
 ---
@@ -184,6 +184,10 @@ h) Estabelece as linhas de orientação para a definição das responsabilidades
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 33/2009 - Diário da República n.º 96/2009, Série I de 2009-05-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/33-2009-608880), em vigor a partir de 2007-08-18
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 65/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2009-605542), em vigor a partir de 2009-03-21
 
 ###### Artigo 1.º — Objecto
 
@@ -225,7 +229,7 @@ m) «Investigação e desenvolvimento (I&D)» todo o trabalho criativo realizado
 
 n) «Melhoria significativa da produção actual» o produto (bem ou serviço) melhorado com base num já existente, cujo desempenho foi significativamente alargado ou desenvolvido; um produto simples pode ser melhorado (em termos de melhor desempenho ou menor custo) através da utilização de componentes ou materiais de características técnicas mais avançadas; um produto complexo, composto por um conjunto integrado de subsistemas técnicos, pode ser melhorado através de mudanças parciais em um ou mais dos subsistemas;
 
-o) «PME» a pequena e média empresa na acepção da Recomendação n.º <a href="eurlex.asp?ano=2003&id=303H0361" title="Link para Recomendação da Comunidade Europeia">2003/361/CE</a>, da Comissão, de 6 de Maio, relativa à definição de micro, pequenas e médias empresas;
+o) «PME» a pequena e média empresa na acepção da Recomendação n.º 2003/361/CE, da Comissão, de 6 de Maio, relativa à definição de micro, pequenas e médias empresas;
 
 p) «Procuras internacionais dinâmicas» os bens ou serviços ou grupos homogéneos dos mesmos, com excepção dos produtos energéticos, cujas exportações mundiais tenham crescido, nos últimos três anos, a uma taxa superior à taxa de crescimento do total das exportações mundiais de bens e serviços, ou, em alternativa, com previsões de crescimento potencial de intensidade ou dimensão semelhantes;
 

@@ -63,7 +63,8 @@
     "156251690",
     "156251691",
     "156251692"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -73,7 +74,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 350/2007\n\nde 19 de Outubro\n\nO quadro legal em vigor relativo à produção e comercialização de sal, para além de desactualizado, encontra-se disperso, não respondendo às preocupações que vêm sendo manifestadas pelos agentes económicos interessados ou, tão pouco, indo ao encontro das necessidades dos consumidores.\n\nPor outro lado, impõe-se reconhecer que o nosso país possui excelentes condições naturais e ambientais, nalgumas das zonas, para a produção de sal de elevada qualidade e que se pretende venha a ser valorizado.\n\nNeste contexto, considera-se imperativo criar um novo quadro legal relativo à produção e comercialização do sal destinado a fins alimentares, remetendo para portaria a respectiva regulamentação dos aspectos técnicos, sem prejuízo do cumprimento das normas gerais em matéria de higiene, rastreabilidade e de rotulagem, a que estão sujeitos os géneros alimentícios.\n\nFoi observado o procedimento de informação no domínio das normas e regras técnicas previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpõe a Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0034\" title=\"Link para Directiva da Comunidade Europeia\">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href=\"eurlex.asp?ano=1998&id=398L0048\" title=\"Link para Directiva da Comunidade Europeia\">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.\n\nForam ouvidos os órgãos de governo próprios das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "de 19 de Outubro\n\nO quadro legal em vigor relativo à produção e comercialização de sal, para além de desactualizado, encontra-se disperso, não respondendo às preocupações que vêm sendo manifestadas pelos agentes económicos interessados ou, tão pouco, indo ao encontro das necessidades dos consumidores.\n\nPor outro lado, impõe-se reconhecer que o nosso país possui excelentes condições naturais e ambientais, nalgumas das zonas, para a produção de sal de elevada qualidade e que se pretende venha a ser valorizado.\n\nNeste contexto, considera-se imperativo criar um novo quadro legal relativo à produção e comercialização do sal destinado a fins alimentares, remetendo para portaria a respectiva regulamentação dos aspectos técnicos, sem prejuízo do cumprimento das normas gerais em matéria de higiene, rastreabilidade e de rotulagem, a que estão sujeitos os géneros alimentícios.\n\nFoi observado o procedimento de informação no domínio das normas e regras técnicas previsto no Decreto-Lei n.º 58/2000, de 18 de Abril, que transpõe a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho.\n\nForam ouvidos os órgãos de governo próprios das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "156251677": {
    "fragment_id": "156249821",
@@ -185,7 +186,7 @@
    "heading": "Artigo 14.º — Reconhecimento mútuo",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 14.º — Reconhecimento mútuo\n\nO disposto no presente decreto-lei e respectiva regulamentação aplica-se, sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados-membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo EEE - Acordo sobre o Espaço Económico Europeu, incluindo os produtos legalmente fabricados ou comercializados na Turquia, na medida em que tais produtos não acarretem um risco para a saúde ou a vida das pessoas, nos termos do artigo 30.º do <a href=\"eurlex/ec_cons_treaty_pt.asp\">Tratado CE</a> e do artigo 13.º do Acordo EEE."
+   "markdown": "###### Artigo 14.º — Reconhecimento mútuo\n\nO disposto no presente decreto-lei e respectiva regulamentação aplica-se, sem prejuízo da livre circulação dos produtos que sejam legalmente produzidos ou comercializados nos outros Estados-membros da União Europeia ou que sejam originários dos países da EFTA, que são partes contratantes do Acordo EEE - Acordo sobre o Espaço Económico Europeu, incluindo os produtos legalmente fabricados ou comercializados na Turquia, na medida em que tais produtos não acarretem um risco para a saúde ou a vida das pessoas, nos termos do artigo 30.º do Tratado CE e do artigo 13.º do Acordo EEE."
   },
   "156251691": {
    "fragment_id": "156249835",

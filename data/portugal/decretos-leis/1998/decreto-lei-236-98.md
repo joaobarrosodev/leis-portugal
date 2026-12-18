@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/236/1998/p/cons/20190821/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-75031534
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-75031534
-  retrieved_at: '2026-10-22T12:07:14Z'
+  retrieved_at: '2026-12-18T10:08:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 9cdd2f603d0b8e021ae85d8b27cd16c34815a61ff23a6f9af84b2ca4b5e9a204
+  source_sha256: 53ced48a81fa80093f207fa3715b0b15957664b8beff00523150e0ccd658b76b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:07:14Z'
+  generated_at: '2026-12-18T10:08:02Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-236-98.versoes.json.
 reuse:
   status: permitted
@@ -215,6 +215,18 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1980/778/oj
 - type: cites
+  target: celex:31984L0491
+  label: null
+  source: null
+- type: cites
+  target: celex:31986L0280
+  label: null
+  source: null
+- type: cites
+  target: celex:31988L0347
+  label: null
+  source: null
+- type: cites
   target: celex:31990L0219
   label: null
   source: http://data.europa.eu/eli/dir/1990/219/oj
@@ -230,6 +242,14 @@ relationships:
   target: eli:http://data.europa.eu/eli/di
   label: null
   source: http://data.europa.eu/eli/di
+- type: transposes
+  target: celex:31976L0464
+  label: null
+  source: null
+- type: transposes
+  target: celex:31980L0068
+  label: null
+  source: null
 article_structure:
   article_count: 82
   section_count: 20
@@ -239,16 +259,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:07:14Z'
+  checked_at: '2026-12-18T10:08:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 236/98
-
-Decreto-Lei n.º 236/98
-
-de 1 de Agosto
 
 Após oito anos de experiência na aplicação do Decreto-Lei n.º 74/90, de 7 de Março, considera-se oportuno proceder a uma revisão do seu regime jurídico no sentido de reforçar a operacionalidade dos objectivos visados com este diploma e resolver o contencioso resultante da incompleta e, por vezes, incorrecta transposição das várias directivas comunitárias relativas à qualidade da água.
 
@@ -440,7 +456,7 @@ Para os efeitos do presente diploma entende-se por:
 
 55) «Sistema de abastecimento público» - sistema de abastecimento que funciona permanentemente sob a responsabilidade de uma ou mais entidades gestoras;
 
-56) «Substância» - qualquer elemento químico ou seus compostos, com excepção de substâncias radioactivas, na acepção da Directiva n.º 80836/Euratom, de 15 de Julho, e dos organismos geneticamente modificados, na acepção das Directivas n.os <a href="eurlex.asp?ano=1990&id=390L0219" title="Link para Directiva da Comunidade Europeia">90/219/CEE</a> e <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, do Conselho, de 23 de Abril;
+56) «Substância» - qualquer elemento químico ou seus compostos, com excepção de substâncias radioactivas, na acepção da Directiva n.º 80836/Euratom, de 15 de Julho, e dos organismos geneticamente modificados, na acepção das Directivas n.os 90/219/CEE e 90/220/CEE, do Conselho, de 23 de Abril;
 
 57) «Substância perigosa» - substância que pertence às famílias e grupos de substâncias constantes das listas I e II do anexo XIX;
 
@@ -466,7 +482,7 @@ Para acompanhar a execução do estabelecido no presente diploma, nomeadamente n
 
 ###### Artigo 5.º — Objectivo e âmbito
 
-1 - As disposições da presente secção transpõem para o direito nacional a Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0440" title="Link para Directiva da Comunidade Europeia">75/440/CEE</a>, do Conselho, de 16 de Junho, relativa à qualidade das águas doces superficiais destinadas à produção de água para consumo humano, e a Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0869" title="Link para Directiva da Comunidade Europeia">79/869/CEE</a>, do Conselho, de 9 de Outubro, relativa aos métodos analíticos e à frequência das amostragens e da análise das águas superficiais destinadas à produção de água para consumo humano.
+1 - As disposições da presente secção transpõem para o direito nacional a Directiva n.º 75/440/CEE, do Conselho, de 16 de Junho, relativa à qualidade das águas doces superficiais destinadas à produção de água para consumo humano, e a Directiva n.º 79/869/CEE, do Conselho, de 9 de Outubro, relativa aos métodos analíticos e à frequência das amostragens e da análise das águas superficiais destinadas à produção de água para consumo humano.
 
 2 - As disposições da presente secção visam a protecção e a melhoria da qualidade das águas doces superficiais que sejam utilizadas ou estejam destinadas a serem utilizadas, após tratamento adequado, para a produção de água para consumo humano, também denominadas simplesmente «águas superficiais» no presente capítulo.
 
@@ -558,7 +574,7 @@ d) Estejam em causa águas superficiais de lagos de pouca profundidade e de águ
 
 1 - O INAG, em colaboração com as DRA, elaborará um relatório técnico anual de aplicação do disposto no presente diploma relativo à qualidade das águas superficiais destinadas à produção de água para consumo humano, e dele dará conhecimento à DGS, à DGA e às entidades gestoras. O relatório será disponibilizado ao público.
 
-2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0692" title="Link para Directiva da Comunidade Europeia">91/692/CEE</a>, do Conselho, de 23 de Dezembro, no prazo de nove meses posterior ao período a que diz respeito.
+2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º 91/692/CEE, do Conselho, de 23 de Dezembro, no prazo de nove meses posterior ao período a que diz respeito.
 
 ###### Artigo 12.º — Comunicação à CE
 
@@ -650,7 +666,7 @@ O INAG, em colaboração com as DRA, elaborará um relatório técnico anual da 
 
 ###### Artigo 20.º — Objectivo e âmbito
 
-1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0778" title="Link para Directiva da Comunidade Europeia">80/778/CEE</a>, do Conselho, de 15 de Julho, relativa à qualidade das águas destinadas ao consumo humano.
+1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º 80/778/CEE, do Conselho, de 15 de Julho, relativa à qualidade das águas destinadas ao consumo humano.
 
 2 - Consideram-se como águas de abastecimento para consumo humano todas as águas utilizadas para esse fim no seu estado original ou após tratamento, qualquer que seja a sua origem, abrangendo:
 
@@ -800,7 +816,7 @@ e) Duração prevista para a derrogação.
 
 1 - A DGA, em colaboração com a DGS e as entidades gestoras, elaborará um relatório técnico anual de aplicação do disposto no presente diploma referente à qualidade da água para consumo humano, que disponibilizará ao público.
 
-2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0692" title="Link para Directiva da Comunidade Europeia">91/692/CEE</a>, do Conselho, no prazo de nove meses posterior ao período a que diz respeito.
+2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º 91/692/CEE, do Conselho, no prazo de nove meses posterior ao período a que diz respeito.
 
 ###### Artigo 31.º — Comunicação à CE
 
@@ -820,7 +836,7 @@ d) O relatório técnico anual de aplicação do disposto no presente diploma a 
 
 ###### Artigo 32.º — Objectivo e âmbito
 
-1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0659" title="Link para Directiva da Comunidade Europeia">78/659/CEE</a>, do Conselho, de 18 de Julho, relativa à qualidade das águas doces superficiais para fins aquícolas - águas piscícolas, e aplicam-se às águas que venham a ser classificadas como necessitando de ser protegidas ou melhoradas a fim de estarem aptas para a vida dos peixes.
+1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º 78/659/CEE, do Conselho, de 18 de Julho, relativa à qualidade das águas doces superficiais para fins aquícolas - águas piscícolas, e aplicam-se às águas que venham a ser classificadas como necessitando de ser protegidas ou melhoradas a fim de estarem aptas para a vida dos peixes.
 
 2 - As normas de qualidade das águas doces superficiais, lóticas e lênticas, para fins aquícolas - águas piscícolas, a seguir designadas «águas piscícolas», visam proteger e melhorar as águas onde vivem ou poderão viver peixes pertencentes a espécies:
 
@@ -900,7 +916,7 @@ b) As águas estejam sujeitas a um enriquecimento natural em certas substâncias
 
 1 - A DGF, em colaboração com as DRA e o ICN, elaborará um relatório técnico anual de aplicação do disposto no presente diploma referente à qualidade dessas águas, a enviar à DGS e ao INAG que o disponibilizará ao público.
 
-2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0692" title="Link para Directiva da Comunidade Europeia">91/692/CEE</a> no prazo de nove meses posterior ao período a que disser respeito.
+2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º 91/692/CEE no prazo de nove meses posterior ao período a que disser respeito.
 
 ###### Artigo 39.º — Comunicação à CE
 
@@ -916,7 +932,7 @@ c) O relatório técnico anual de aplicação a que se refere o artigo 38.º
 
 ###### Artigo 40.º — Objectivo e âmbito
 
-1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0923" title="Link para Directiva da Comunidade Europeia">79/923/CEE</a>, do Conselho, de 30 de Outubro, relativa à qualidade das águas do litoral e salobras para fins aquícolas - águas conquícolas.
+1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º 79/923/CEE, do Conselho, de 30 de Outubro, relativa à qualidade das águas do litoral e salobras para fins aquícolas - águas conquícolas.
 
 2 - As normas de qualidade das águas do litoral e salobras para fins aquícolas - águas conquícolas, a seguir designadas «águas conquícolas», têm por finalidade proteger e melhorar a qualidade dessas águas a fim de permitir a vida e o crescimento de moluscos (bivalves e gastrópodes) equinodermes, tunicados e crustáceos, contribuindo para a boa qualidade dos produtos conquícolas passíveis de consumo pelo homem.
 
@@ -976,7 +992,7 @@ c) Para 75% das amostras, no que se refere aos restantes parâmetros que figuram
 
 1 - O IPIMAR, em colaboração com as DRA, elaborará um relatório técnico anual de aplicação do disposto no presente diploma relativo à qualidade das águas conquícolas a enviar à DGPA, à DGS e ao INAG, que o disponibilizará ao público.
 
-2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0692" title="Link para Directiva da Comunidade Europeia">91/692/CEE</a>, do Conselho, no prazo de nove meses posterior ao período de tempo a que disser respeito.
+2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º 91/692/CEE, do Conselho, no prazo de nove meses posterior ao período de tempo a que disser respeito.
 
 ###### Artigo 47.º — Comunicação à CE
 
@@ -1006,7 +1022,7 @@ e) O relatório técnico anual de aplicação a que se refere o artigo 46.º
 
 ###### Artigo 49.º — Objectivo e âmbito
 
-1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0160" title="Link para Directiva da Comunidade Europeia">76/160/CEE</a>, do Conselho, de 8 de Dezembro, relativa à qualidade das águas balneares.
+1 - As disposições da presente secção transpõem para o direito interno a Directiva n.º 76/160/CEE, do Conselho, de 8 de Dezembro, relativa à qualidade das águas balneares.
 
 2 - As normas de qualidade das águas balneares têm por finalidade preservar estas águas da poluição e proteger o ambiente e a saúde pública.
 
@@ -1110,7 +1126,7 @@ b) Quando as águas balneares se encontrem sujeitas a um enriquecimento natural 
 
 1 - O INAG, em colaboração com as DRA, a DGA e a DGS, elaborará um relatório técnico anual de aplicação do disposto no presente diploma relativamente à qualidade das águas balneares, que será enviado à DGA e disponibilizado ao público.
 
-2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0692" title="Link para Directiva da Comunidade Europeia">91/692/CEE</a>, do Conselho, no prazo de nove meses posterior ao período a que disser respeito, e dele deverá constar uma descrição sucinta dos programas de melhoramento destinados às zonas balneares que não respeitem os valores especificados na coluna «VMA» do anexo XV, incluindo o calendário dos trabalhos e os investimentos necessários.
+2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º 91/692/CEE, do Conselho, no prazo de nove meses posterior ao período a que disser respeito, e dele deverá constar uma descrição sucinta dos programas de melhoramento destinados às zonas balneares que não respeitem os valores especificados na coluna «VMA» do anexo XV, incluindo o calendário dos trabalhos e os investimentos necessários.
 
 > Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 135/2009 - Diário da República n.º 107/2009, Série I de 2009-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253), em vigor a partir de 2009-11-01
 
@@ -1176,7 +1192,7 @@ c) O relatório técnico anual de aplicação a que se refere o artigo 56.º
 
 ###### Artigo 63.º — Objectivo e âmbito
 
-1 - As disposições do presente capítulo destinam-se a reduzir ou eliminar a poluição causada pela descarga de águas residuais no meio aquático e no solo, transpondo para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0464" title="Link para Directiva da Comunidade Europeia">76/464/CEE</a>, do Conselho, de 4 de Maio, relativa à poluição causada por determinadas substâncias perigosas lançadas no meio aquático, assim como a Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0068" title="Link para Directiva da Comunidade Europeia">80/68/CEE</a>, do Conselho, de 17 de Dezembro, relativa à protecção das águas subterrâneas contra a poluição provocada por certas substâncias perigosas.
+1 - As disposições do presente capítulo destinam-se a reduzir ou eliminar a poluição causada pela descarga de águas residuais no meio aquático e no solo, transpondo para o direito interno a Directiva n.º 76/464/CEE, do Conselho, de 4 de Maio, relativa à poluição causada por determinadas substâncias perigosas lançadas no meio aquático, assim como a Directiva n.º 80/68/CEE, do Conselho, de 17 de Dezembro, relativa à protecção das águas subterrâneas contra a poluição provocada por certas substâncias perigosas.
 
 2 - As disposições do presente capítulo aplicam-se à descarga de águas residuais em águas superficiais e do litoral, em águas territoriais, em águas subterrâneas e no solo, assim como à descarga em colectores, quando tal seja expressamente referido.
 
@@ -1372,7 +1388,7 @@ b) O valor máximo observado durante o mês de laboração para cada uma das sub
 
 1 - O INAG, em colaboração com as DRA, a IGA e a DGA, elaborará um relatório técnico anual de aplicação do disposto no presente capítulo, nomeadamente no que se refere às descargas de substâncias perigosas no meio aquático, que tornará público.
 
-2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0692" title="Link para Directiva da Comunidade Europeia">91/692/CEE</a>, do Conselho, no prazo de nove meses posterior ao período a que diz respeito, e dele deverá constar uma descrição sucinta dos programas de redução das emissões de substâncias da lista II, incluindo os trabalhos e os investimentos realizados.
+2 - O relatório referido no número anterior será elaborado de acordo com a Directiva n.º 91/692/CEE, do Conselho, no prazo de nove meses posterior ao período a que diz respeito, e dele deverá constar uma descrição sucinta dos programas de redução das emissões de substâncias da lista II, incluindo os trabalhos e os investimentos realizados.
 
 ###### Artigo 72.º — Comunicação à CE
 
@@ -1538,7 +1554,7 @@ Lista II de famílias de grupos de substâncias
 
 A lista II inclui:
 
-- As substâncias que fazem parte das famílias e grupos de substâncias constantes da lista I e para as quais os valores limite referidos no artigo 6.º da Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0464" title="Link para Directiva da Comunidade Europeia">76/464/CEE</a>, de 4 de Maio, não foram fixados;
+- As substâncias que fazem parte das famílias e grupos de substâncias constantes da lista I e para as quais os valores limite referidos no artigo 6.º da Directiva n.º 76/464/CEE, de 4 de Maio, não foram fixados;
 
 - Determinadas substâncias individuais e determinadas categorias de substâncias que fazem parte das famílias e grupos de substâncias a seguir enumeradas;
 
@@ -1604,7 +1620,7 @@ Famílias e grupos de substâncias referidos no segundo travessão:
 
 ## Anexo XX — Disposições específicas relativas a pesticidas e a compostos organoclorados
 
-De acordo com o disposto na Directiva n.º <a href="eurlex.asp?ano=1984&id=384L0491" title="Link para Directiva da Comunidade Europeia">84/491/CEE</a>, de 9 de Outubro, relativa aos valores limites e aos objectivos de qualidade para a descarga de hexaclorociclo-hexano, na Directiva n.º <a href="eurlex.asp?ano=1986&id=386L0280" title="Link para Directiva da Comunidade Europeia">86/280/CEE</a>, de 12 de Junho, relativa aos valores limites e aos objectivos de qualidade para a descarga de tetracloreto de carbono, DDT e pentaclorofenol, e na Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0347" title="Link para Directiva da Comunidade Europeia">88/347/CEE</a>, de 16 de Junho, relativa aos valores limites e aos objectivos de qualidade para a descarga de substâncias perigosas - aldrina, dialdrina, endrina, isodrina, hexaclorobenzeno, hexaclorobutadieno e clorofórmio -, são indicadas no quadro as normas de qualidade a cumprir nas diversas categorias de água e os respectivos métodos analíticos de referência:
+De acordo com o disposto na Directiva n.º 84/491/CEE, de 9 de Outubro, relativa aos valores limites e aos objectivos de qualidade para a descarga de hexaclorociclo-hexano, na Directiva n.º 86/280/CEE, de 12 de Junho, relativa aos valores limites e aos objectivos de qualidade para a descarga de tetracloreto de carbono, DDT e pentaclorofenol, e na Directiva n.º 88/347/CEE, de 16 de Junho, relativa aos valores limites e aos objectivos de qualidade para a descarga de substâncias perigosas - aldrina, dialdrina, endrina, isodrina, hexaclorobenzeno, hexaclorobutadieno e clorofórmio -, são indicadas no quadro as normas de qualidade a cumprir nas diversas categorias de água e os respectivos métodos analíticos de referência:
 
 (ver quadro no documento original)
 

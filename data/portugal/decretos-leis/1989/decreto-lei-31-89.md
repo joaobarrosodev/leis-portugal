@@ -99,7 +99,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/31/1989/p/cons/20200824/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-34551075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-34551075
-  retrieved_at: '2026-10-22T11:52:10Z'
+  retrieved_at: '2026-12-18T10:03:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -110,7 +110,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:10Z'
+  generated_at: '2026-12-18T10:03:19Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-31-89.versoes.json.
 reuse:
   status: permitted
@@ -161,6 +161,26 @@ relationships:
   label: Revoga Título III
   source: https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562
   date: '2020-08-24'
+- type: cites
+  target: celex:31983R0918
+  label: null
+  source: null
+- type: cites
+  target: celex:31983R2288
+  label: null
+  source: null
+- type: transposes
+  target: celex:31968L0297
+  label: null
+  source: null
+- type: transposes
+  target: celex:31983L0018
+  label: null
+  source: null
+- type: transposes
+  target: celex:31983L0181
+  label: null
+  source: null
 article_structure:
   article_count: 93
   section_count: 38
@@ -170,18 +190,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:10Z'
+  checked_at: '2026-12-18T10:03:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 31/89
 
-Tendo em conta o tratado que instituiu a Comunidade Económica Europeia e o artigo 2.º do Acto de Adesão de Portugal às Comunidades Europeias, o presente diploma transpõe para o direito interno o regime relativo à isenção de imposto sobre o valor acrescentado na importação definitiva de bens, consignado na Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0181" title="Link para Directiva da Comunidade Europeia">83/18/CEE</a>, do Conselho, de 28 de Março de 1983.
+Tendo em conta o tratado que instituiu a Comunidade Económica Europeia e o artigo 2.º do Acto de Adesão de Portugal às Comunidades Europeias, o presente diploma transpõe para o direito interno o regime relativo à isenção de imposto sobre o valor acrescentado na importação definitiva de bens, consignado na Directiva n.º 83/18/CEE, do Conselho, de 28 de Março de 1983.
 
-Trata-se de uma matéria que, embora se encontre já em vigor no ordenamento jurídico interno, por força do disposto nas alíneas m) e n) do n.º 1, na alínea b) do n.º 2 e, no n.º 8 do artigo 13.º do Código do IVA, se considerou oportuno autonomizar em diploma próprio, tendo em atenção que nem sempre são perfeitamente coincidentes as disposições constantes da Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0181" title="Link para Directiva da Comunidade Europeia">83/18/CEE</a> com os correspondentes artigos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1983&id=383R0918" title="Link para Regulamento da Comunidade Europeia">918/83</a>, do Conselho, de 28 de Março de 1983.
+Trata-se de uma matéria que, embora se encontre já em vigor no ordenamento jurídico interno, por força do disposto nas alíneas m) e n) do n.º 1, na alínea b) do n.º 2 e, no n.º 8 do artigo 13.º do Código do IVA, se considerou oportuno autonomizar em diploma próprio, tendo em atenção que nem sempre são perfeitamente coincidentes as disposições constantes da Directiva n.º 83/18/CEE com os correspondentes artigos do Regulamento (CEE) n.º 918/83, do Conselho, de 28 de Março de 1983.
 
-Inclui-se também no presente diploma a transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0297" title="Link para Directiva da Comunidade Europeia">68/297/CEE</a>, do Conselho, de 19 de Junho de 1968, com as alterações que lhe foram introduzidas posteriormente, relativa às isenções fiscais aplicáveis à importação de combustível contido nos reservatórios dos veículos comerciais, dado tratar-se de matéria que tem uma ligação directa com os artigos 82.º a 86.º da Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0181" title="Link para Directiva da Comunidade Europeia">83/181/CEE</a>.
+Inclui-se também no presente diploma a transposição para o direito interno da Directiva n.º 68/297/CEE, do Conselho, de 19 de Junho de 1968, com as alterações que lhe foram introduzidas posteriormente, relativa às isenções fiscais aplicáveis à importação de combustível contido nos reservatórios dos veículos comerciais, dado tratar-se de matéria que tem uma ligação directa com os artigos 82.º a 86.º da Directiva n.º 83/181/CEE.
 
 Assim:
 
@@ -531,7 +551,7 @@ b) As substâncias biológicas ou químicas:
 
 i) (Revogada);
 
-ii) Importadas de países situados fora da Comunidade, de que não exista produção equivalente no território aduaneiro da Comunidade e que sejam importadas exclusivamente para fins não comerciais, desde que constem da lista anexa ao Regulamento (CEE) n.º <a href="eurlex.asp?ano=1983&id=383R2288" title="Link para Regulamento da Comunidade Europeia">2288/83</a>, da Comissão, de 29 de Julho de 1983.
+ii) Importadas de países situados fora da Comunidade, de que não exista produção equivalente no território aduaneiro da Comunidade e que sejam importadas exclusivamente para fins não comerciais, desde que constem da lista anexa ao Regulamento (CEE) n.º 2288/83, da Comissão, de 29 de Julho de 1983.
 
 2 - A isenção prevista no número anterior limita-se aos animais e substâncias biológicas ou químicas que se destinem:
 
@@ -981,7 +1001,7 @@ o) Os impressos oficiais emanados de autoridades nacionais ou internacionais e o
 
 p) As fotografias, dispositivos e cartões para matrizes de fotografias, com ou sem legendas, enviados a agências de notícias, editores de jornais ou de publicações periódicas;
 
-q) Os objectos descritos no anexo II-A ao Regulamento (CEE) n.º <a href="eurlex.asp?ano=1983&id=383R0918" title="Link para Regulamento da Comunidade Europeia">918/83</a>, do Conselho, de 28 de Março de 1983, quando produzidos pela Organização das Nações Unidas ou por um dos seus organismos especializados, qualquer que seja o seu destinatário e o uso a que se destinem;
+q) Os objectos descritos no anexo II-A ao Regulamento (CEE) n.º 918/83, do Conselho, de 28 de Março de 1983, quando produzidos pela Organização das Nações Unidas ou por um dos seus organismos especializados, qualquer que seja o seu destinatário e o uso a que se destinem;
 
 r) Os objectos de colecção e obras de arte de carácter cultural que não se destinem a venda, importados por museus, galerias de arte e estabelecimentos similares pertencentes ao Estado, pessoas colectivas de direito público e outras entidades sem finalidade lucrativa, desde que tais objectos sejam importados a título gratuito ou, se importados a título oneroso, forem adquiridos a particulares ou instituições congéneres das que beneficiam da isenção;
 

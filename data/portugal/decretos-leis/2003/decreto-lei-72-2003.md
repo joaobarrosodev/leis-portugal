@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/72/2003/p/cons/20040703/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-167838330
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-167838330
-  retrieved_at: '2026-10-22T12:43:56Z'
+  retrieved_at: '2026-12-18T10:11:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 64c7c306e916ee6d0b4de532c09dfa18be89d00b996d48555b4bed811323a5dc
+  source_sha256: 154cbf16b3edfa6c4716974b8912d234b6122605b85dc07de9dd214be4eada37
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:43:56Z'
+  generated_at: '2026-12-18T10:11:39Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-72-2003.versoes.json.
 reuse:
   status: permitted
@@ -133,6 +133,18 @@ relationships:
   target: celex:32003R1829
   label: null
   source: null
+- type: transposes
+  target: celex:31990L0219
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0081
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0018
+  label: null
+  source: null
 article_structure:
   article_count: 43
   section_count: 16
@@ -142,24 +154,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:43:56Z'
+  checked_at: '2026-12-18T10:11:39Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 72/2003
 
-Decreto-Lei n.º 72/2003
-
-de 10 de Abril
-
 A protecção da saúde humana e do ambiente exige uma atenção particular aos riscos relacionados com a utilização das biotecnologias, em particular dos novos produtos que resultam da alteração genética de seres vivos. A libertação no ambiente de organismos geneticamente modificados (OGM) e a comercialização de produtos que contenham ou sejam constituídos por OGM devem ser acompanhadas de instrumentos que proporcionem uma avaliação rigorosa dos riscos envolvidos.
 
-Assim, tomando em consideração o princípio da precaução e a clarificação do âmbito de aplicação da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, a União Europeia adoptou a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Março, relativa à libertação deliberada no ambiente de OGM e que revoga a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, do Conselho, de 23 de Abril.
+Assim, tomando em consideração o princípio da precaução e a clarificação do âmbito de aplicação da Directiva n.º 90/220/CEE, a União Europeia adoptou a Directiva n.º 2001/18/CE, do Parlamento Europeu e do Conselho, de 12 de Março, relativa à libertação deliberada no ambiente de OGM e que revoga a Directiva n.º 90/220/CEE, do Conselho, de 23 de Abril.
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a> e revoga, entre outros, o Decreto-Lei n.º 126/93, de 20 de Abril, diploma que regula a utilização e libertação no ambiente de OGM, bem como a comercialização de produtos que contenham ou sejam constituídos por OGM, instrumento jurídico que, pela primeira vez, transpôs para o ordenamento jurídico português as disposições comunitárias nesta matéria, dotando os serviços com as necessárias competências para procederem às autorizações indispensáveis à libertação daqueles organismos.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2001/18/CE e revoga, entre outros, o Decreto-Lei n.º 126/93, de 20 de Abril, diploma que regula a utilização e libertação no ambiente de OGM, bem como a comercialização de produtos que contenham ou sejam constituídos por OGM, instrumento jurídico que, pela primeira vez, transpôs para o ordenamento jurídico português as disposições comunitárias nesta matéria, dotando os serviços com as necessárias competências para procederem às autorizações indispensáveis à libertação daqueles organismos.
 
-Tendo em conta as alterações que a União Europeia introduziu no ordenamento jurídico comunitário através da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, no que respeita à libertação no ambiente dos OGM, do presente diploma constam, nomeadamente:
+Tendo em conta as alterações que a União Europeia introduziu no ordenamento jurídico comunitário através da Directiva n.º 2001/18/CE, no que respeita à libertação no ambiente dos OGM, do presente diploma constam, nomeadamente:
 
 Uma avaliação de riscos ambientais de acordo com princípios previamente estabelecidos;
 
@@ -187,7 +195,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente diploma regula a libertação deliberada no ambiente de organismos geneticamente modificados para qualquer fim diferente da colocação no mercado, bem como a colocação no mercado de produtos que os contenham ou por eles sejam constituídos, em conformidade com o princípio da precaução e tendo em vista a protecção da saúde humana e do ambiente.
 
-2 - Este diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Março, relativa à libertação deliberada no ambiente de organismos geneticamente modificados.
+2 - Este diploma transpõe para a ordem jurídica interna a Directiva n.º 2001/18/CE, do Parlamento Europeu e do Conselho, de 12 de Março, relativa à libertação deliberada no ambiente de organismos geneticamente modificados.
 
 ###### Artigo 2.º — Definições
 
@@ -205,7 +213,7 @@ c) «Libertação deliberada» qualquer introdução intencional no ambiente de 
 
 d) «Colocação no mercado» a colocação à disposição de terceiros, quer a título oneroso quer gratuito, excluindo-se as seguintes operações:
 
-i) A disponibilização de microrganismos geneticamente modificados para actividades regulamentadas pelo Decreto-Lei n.º 2/2001, de 4 de Janeiro, que regula a utilização confinada de microrganismos geneticamente modificados, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0081" title="Link para Directiva da Comunidade Europeia">98/81/CE</a>, do Conselho, de 26 de Outubro, que altera a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0219" title="Link para Directiva da Comunidade Europeia">90/219/CEE</a>, do Conselho, de 23 de Abril, incluindo a constituição de colecções de culturas;
+i) A disponibilização de microrganismos geneticamente modificados para actividades regulamentadas pelo Decreto-Lei n.º 2/2001, de 4 de Janeiro, que regula a utilização confinada de microrganismos geneticamente modificados, transpondo para a ordem jurídica interna a Directiva n.º 98/81/CE, do Conselho, de 26 de Outubro, que altera a Directiva n.º 90/219/CEE, do Conselho, de 23 de Abril, incluindo a constituição de colecções de culturas;
 
 ii) A disponibilização de OGM que não sejam os microrganismos referidos na subalínea anterior, a utilizar exclusivamente em actividades em que sejam tomadas medidas adequadas de confinamento rigoroso, baseadas nos princípios de confinamento estabelecidos no Decreto-Lei n.º 2/2001, de 4 de Janeiro, com o objectivo de limitar o seu contacto com a população em geral e com o ambiente e de proporcionar um elevado nível de segurança;
 
@@ -303,7 +311,7 @@ e) Adoptar de imediato as medidas necessárias para proteger a saúde humana e o
 
 1 - No caso de a autoridade competente considerar que adquiriu experiência suficiente de libertação de certos OGM em determinados ecossistemas e se os OGM em questão preencherem os critérios do anexo V, a autoridade competente pode apresentar à Comissão uma proposta fundamentada para a aplicação de procedimentos diferenciados a esses tipos de OGM.
 
-2 - Relativamente a cada proposta apresentada, é tomada uma decisão pelo comité que assiste a Comissão, nos termos do n.º 1 do artigo 30.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, de 12 de Março, a qual deve indicar a informação técnica mínima, nos termos do anexo III, necessária para avaliar quaisquer riscos previsíveis resultantes da libertação.
+2 - Relativamente a cada proposta apresentada, é tomada uma decisão pelo comité que assiste a Comissão, nos termos do n.º 1 do artigo 30.º da Directiva n.º 2001/18/CE, de 12 de Março, a qual deve indicar a informação técnica mínima, nos termos do anexo III, necessária para avaliar quaisquer riscos previsíveis resultantes da libertação.
 
 3 - A decisão referida no n.º 2 deve determinar que o notificador só possa proceder à libertação depois de ter recebido por escrito a aprovação da autoridade competente e deve proceder à libertação em conformidade com todas as condições impostas nessa autorização.
 
@@ -363,13 +371,13 @@ f) Assegurar que os OGM autorizados a serem libertados ao abrigo do capítulo II
 
 3 - As disposições do presente capítulo não são aplicáveis a produtos que contenham ou sejam constituídos por OGM, desde que tenham sido autorizados por legislação comunitária que preveja uma avaliação específica dos riscos ambientais efectuada em conformidade com os princípios e informações estabelecidos nos anexos II e III do presente diploma, que preveja requisitos em matéria de gestão dos riscos, de rotulagem, de monitorização adequada, de informações a fornecer ao público e de cláusula de salvaguarda, pelo menos equivalentes aos previstos no presente diploma, sem prejuízo dos requisitos adicionais previstos naquela legislação.
 
-4 - As disposições do presente capítulo não são aplicáveis aos produtos que contenham ou sejam constituídos por OGM, desde que tenham sido autorizados ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R2309" title="Link para Regulamento da Comunidade Europeia">2309/93</a>, do Conselho, e tenha sido efectuada uma avaliação específica dos riscos ambientais em conformidade com os princípios e informações estabelecidos nos anexos II e III do presente diploma, sem prejuízo de outros requisitos em matéria de avaliação e gestão dos riscos, de rotulagem, de monitorização, de informações a fornecer ao público e de cláusula de salvaguarda, previstos em legislação comunitária para os produtos medicinais para uso humano e veterinário.
+4 - As disposições do presente capítulo não são aplicáveis aos produtos que contenham ou sejam constituídos por OGM, desde que tenham sido autorizados ao abrigo do Regulamento (CE) n.º 2309/93, do Conselho, e tenha sido efectuada uma avaliação específica dos riscos ambientais em conformidade com os princípios e informações estabelecidos nos anexos II e III do presente diploma, sem prejuízo de outros requisitos em matéria de avaliação e gestão dos riscos, de rotulagem, de monitorização, de informações a fornecer ao público e de cláusula de salvaguarda, previstos em legislação comunitária para os produtos medicinais para uso humano e veterinário.
 
-5 - Até à entrada em vigor do regulamento do Parlamento Europeu e do Conselho, previsto no n.º 3 do artigo 12.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, de 12 de Março, que introduza os procedimentos destinados a assegurar que a avaliação dos riscos e os requisitos em matéria de gestão dos riscos, de rotulagem, de monitorização adequada, de informações a fornecer ao público e de cláusula de salvaguarda sejam equivalentes aos previstos na Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, quaisquer produtos que contenham ou sejam constituídos por OGM, desde que estejam autorizados por outra legislação comunitária, só serão colocados no mercado depois de terem sido aceites ao abrigo da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, de 12 de Março.
+5 - Até à entrada em vigor do regulamento do Parlamento Europeu e do Conselho, previsto no n.º 3 do artigo 12.º da Directiva n.º 2001/18/CE, de 12 de Março, que introduza os procedimentos destinados a assegurar que a avaliação dos riscos e os requisitos em matéria de gestão dos riscos, de rotulagem, de monitorização adequada, de informações a fornecer ao público e de cláusula de salvaguarda sejam equivalentes aos previstos na Directiva n.º 2001/18/CE, quaisquer produtos que contenham ou sejam constituídos por OGM, desde que estejam autorizados por outra legislação comunitária, só serão colocados no mercado depois de terem sido aceites ao abrigo da Directiva n.º 2001/18/CE, de 12 de Março.
 
 6 - Os produtos cuja colocação no mercado tenha sido objecto de uma autorização escrita por parte de uma autoridade competente de outro Estado membro poderão ser utilizados desde que as condições específicas de utilização e a protecção de ecossistemas/ambientes e ou zonas geográficas estipuladas na mesma autorização sejam estritamente respeitadas.
 
-7 - Os produtos que contenham ou sejam constituídos por OGM, cuja colocação no mercado tenha sido autorizada por uma entidade competente de outro Estado membro, em conformidade com as disposições da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, não podem ser proibidos, restringidos ou impedidos ressalvada a excepção prevista na alínea b) do artigo 25.º
+7 - Os produtos que contenham ou sejam constituídos por OGM, cuja colocação no mercado tenha sido autorizada por uma entidade competente de outro Estado membro, em conformidade com as disposições da Directiva n.º 2001/18/CE, não podem ser proibidos, restringidos ou impedidos ressalvada a excepção prevista na alínea b) do artigo 25.º
 
 8 - Neste último caso, a autoridade competente informará imediatamente a Comissão, que deverá pronunciar-se no prazo de 60 dias, bem como os restantes Estados membros, da medida tomada, indicando as razões da sua decisão.
 
@@ -459,11 +467,11 @@ f) Os requisitos em matéria de monitorização nos termos do anexo VII do prese
 
 ###### Artigo 21.º — Renovação da autorização
 
-1 - A renovação das autorizações para colocação no mercado de produtos que contenham ou sejam constituídos por OGM, concedidas ao abrigo dos artigos 16.º a 25.º do presente diploma, deve ser solicitada no prazo máximo de nove meses antes da caducidade das respectivas autorizações ou até 17 de Outubro de 2006, no caso das autorizações concedidas ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, devendo o interessado submeter à autoridade competente uma notificação que contenha:
+1 - A renovação das autorizações para colocação no mercado de produtos que contenham ou sejam constituídos por OGM, concedidas ao abrigo dos artigos 16.º a 25.º do presente diploma, deve ser solicitada no prazo máximo de nove meses antes da caducidade das respectivas autorizações ou até 17 de Outubro de 2006, no caso das autorizações concedidas ao abrigo da Directiva n.º 90/220/CEE, devendo o interessado submeter à autoridade competente uma notificação que contenha:
 
 a) Uma cópia da autorização de colocação do OGM no mercado;
 
-b) Um relatório com os resultados da monitorização realizada nos termos da alínea d) do artigo 22.º que, no caso das autorizações concedidas ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, deve ser entregue aquando da realização da monitorização;
+b) Um relatório com os resultados da monitorização realizada nos termos da alínea d) do artigo 22.º que, no caso das autorizações concedidas ao abrigo da Directiva n.º 90/220/CEE, deve ser entregue aquando da realização da monitorização;
 
 c) Qualquer nova informação que tenha surgido em relação aos riscos do produto para a saúde humana e ou para o ambiente;
 

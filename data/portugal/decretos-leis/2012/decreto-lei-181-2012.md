@@ -118,7 +118,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/181/2012/p/cons/20260522/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-34582975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-34582975
-  retrieved_at: '2026-10-22T11:54:42Z'
+  retrieved_at: '2026-12-18T10:23:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -129,7 +129,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:42Z'
+  generated_at: '2026-12-18T10:23:49Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-181-2012.versoes.json.
 reuse:
   status: permitted
@@ -190,18 +190,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:42Z'
+  checked_at: '2026-12-18T10:23:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 181/2012
 
-Decreto-Lei n.º 181/2012
-
 de 6 de agosto
 
-A Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de atividades de serviços na União Europeia, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de julho. Menos burocracia, procedimentos mais rápidos e um acesso mais fácil ao exercício de atividades tornam o mercado de serviços mais competitivo, contribuindo para o crescimento económico e para a criação de emprego. Para além da competitividade do mercado dos serviços, garante-se ainda aos consumidores uma maior transparência e informação, proporcionando uma oferta de serviços mais ampla, mais diversificada e de qualidade superior.
+A Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno, que estabeleceu os princípios e os critérios que devem ser observados pelos regimes de acesso e de exercício de atividades de serviços na União Europeia, foi transposta para a ordem jurídica interna pelo Decreto-Lei n.º 92/2010, de 26 de julho. Menos burocracia, procedimentos mais rápidos e um acesso mais fácil ao exercício de atividades tornam o mercado de serviços mais competitivo, contribuindo para o crescimento económico e para a criação de emprego. Para além da competitividade do mercado dos serviços, garante-se ainda aos consumidores uma maior transparência e informação, proporcionando uma oferta de serviços mais ampla, mais diversificada e de qualidade superior.
 
 O presente decreto-lei visa, neste contexto, simplificar o regime jurídico de acesso e de exercício da atividade de aluguer de veículos de passageiros sem condutor, designada por rent-a-car, quando exercida por prestadores estabelecidos em território nacional.
 

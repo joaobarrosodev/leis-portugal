@@ -386,7 +386,8 @@
     "107794715",
     "107794716",
     "107794709"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -396,7 +397,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 45/2011\n\nde 24 de Junho\n\nCria, na dependência da Polícia Judiciária, o Gabinete de Recuperação de Activos (GRA)\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 24 de Junho\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "70915614": {
    "fragment_id": "70915700",
@@ -412,7 +413,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei procede à criação do Gabinete de Recuperação de Activos, em cumprimento da Decisão n.º <a href=\"eurlex.asp?ano=2007&id=307D0845\" title=\"Link para Decisão da Comunidade Europeia\">2007/845/JAI</a>, do Conselho, de 6 de Dezembro, relativa à cooperação entre os gabinetes de recuperação de bens dos Estados membros no domínio da detecção e identificação de produtos ou outros bens relacionados com o crime.\n\n2 - Estabelecem-se, ainda, as regras de administração dos bens recuperados, apreendidos ou perdidos a favor do Estado, visando a sua boa gestão e, se possível, o seu incremento patrimonial."
+   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei procede à criação do Gabinete de Recuperação de Activos, em cumprimento da Decisão n.º 2007/845/JAI, do Conselho, de 6 de Dezembro, relativa à cooperação entre os gabinetes de recuperação de bens dos Estados membros no domínio da detecção e identificação de produtos ou outros bens relacionados com o crime.\n\n2 - Estabelecem-se, ainda, as regras de administração dos bens recuperados, apreendidos ou perdidos a favor do Estado, visando a sua boa gestão e, se possível, o seu incremento patrimonial."
   },
   "70915616": {
    "fragment_id": "70915702",

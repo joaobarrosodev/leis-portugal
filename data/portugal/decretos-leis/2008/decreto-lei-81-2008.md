@@ -103,18 +103,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/81/2008/p/cons/20141106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-58800859
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-58800859
-  retrieved_at: '2026-10-22T11:56:01Z'
+  retrieved_at: '2026-12-18T10:19:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7b4f2b3ac46d7a1c900937178e70268435a0796a577c6db74eda65d3663f375c
+  source_sha256: 9f0d397ad146d18925a7b8a30b58f0002e982105d0678ad47afd0d981cb2a711
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:01Z'
+  generated_at: '2026-12-18T10:19:34Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-81-2008.versoes.json.
 reuse:
   status: permitted
@@ -172,22 +172,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:01Z'
+  checked_at: '2026-12-18T10:19:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 81/2008
 
-Decreto-Lei n.º 81/2008
-
 de 16 de Maio
 
-O Plano Estratégico Nacional para as Pescas (PEN), aprovado em conformidade com o artigo 15.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, que institui o Fundo Europeu das Pescas (FEP), e definindo o quadro de apoio comunitário a favor do desenvolvimento sustentável do sector das pescas e das zonas de pesca, para o período de 2007 a 2013, explicitou, nos seguintes termos, o objectivo global que lhe preside: «Promover a competitividade e sustentabilidade, a prazo, das empresas do sector, apostando na inovação e na qualidade dos produtos, aproveitando melhor todas as possibilidades de pesca e potencialidades de produção aquícola, recorrendo a regimes de produção e exploração biológica e ecologicamente sustentáveis e adaptando o esforço de pesca aos recursos pesqueiros disponíveis.»
+O Plano Estratégico Nacional para as Pescas (PEN), aprovado em conformidade com o artigo 15.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho, que institui o Fundo Europeu das Pescas (FEP), e definindo o quadro de apoio comunitário a favor do desenvolvimento sustentável do sector das pescas e das zonas de pesca, para o período de 2007 a 2013, explicitou, nos seguintes termos, o objectivo global que lhe preside: «Promover a competitividade e sustentabilidade, a prazo, das empresas do sector, apostando na inovação e na qualidade dos produtos, aproveitando melhor todas as possibilidades de pesca e potencialidades de produção aquícola, recorrendo a regimes de produção e exploração biológica e ecologicamente sustentáveis e adaptando o esforço de pesca aos recursos pesqueiros disponíveis.»
 
 Por sua vez, em cumprimento do artigo 17.º do citado regulamento comunitário, Portugal elaborou e apresentou à Comissão Europeia, o Programa Operacional Pesca, para o período de referência em causa, no âmbito do qual incorporou o objectivo global do PEN supratranscrito e, bem assim, os seguintes objectivos específicos, que constituem grandes prioridades para a política da intervenção a desenvolver: promover a competitividade do sector pesqueiro num quadro de adequação aos recursos pesqueiros disponíveis; reforçar, inovar e diversificar a produção aquícola; criar mais valor e diversificar a produção da indústria transformadora; assegurar o desenvolvimento sustentado das zonas costeiras mais dependentes da pesca.
 
-O Programa Operacional das Pescas foi aprovado pela Decisão C (2007) 6442, da Comissão Europeia, de 11 de Dezembro de 2007, tendo o Decreto-Lei n.º 80/2008, de 16 de Maio, instituído os órgãos que exercem as funções de autoridade de gestão, certificação e auditoria do Programa, tal como previstas no artigo 58.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho.
+O Programa Operacional das Pescas foi aprovado pela Decisão C (2007) 6442, da Comissão Europeia, de 11 de Dezembro de 2007, tendo o Decreto-Lei n.º 80/2008, de 16 de Maio, instituído os órgãos que exercem as funções de autoridade de gestão, certificação e auditoria do Programa, tal como previstas no artigo 58.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho.
 
 Neste contexto, importa agora estabelecer o enquadramento nacional dos apoios a conceder ao sector da pesca, de acordo com o Programa Operacional aprovado pela Comissão, definindo as regras gerais de aplicação do Programa, designado por PROMAR, em conformidade com as orientações estratégicas do PEN, e com o modelo de governação e a estrutura orgânica definida no Decreto-Lei n.º 80/2008, de 16 de Maio.
 
@@ -199,7 +197,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto e âmbito
 
-O presente decreto-lei estabelece o enquadramento nacional dos apoios a conceder ao sector da pesca no âmbito do Programa Operacional Pesca 2007-2013, doravante designado por PROMAR, no quadro do Fundo Europeu das Pescas (FEP), aprovado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, cujas normas de execução constam do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R0498" title="Link para Regulamento da Comunidade Europeia">498/2007</a>, da Comissão de 26 de Março, e do Plano Estratégico Nacional (PEN).
+O presente decreto-lei estabelece o enquadramento nacional dos apoios a conceder ao sector da pesca no âmbito do Programa Operacional Pesca 2007-2013, doravante designado por PROMAR, no quadro do Fundo Europeu das Pescas (FEP), aprovado pelo Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho, cujas normas de execução constam do Regulamento (CE) n.º 498/2007, da Comissão de 26 de Março, e do Plano Estratégico Nacional (PEN).
 
 ###### Artigo 2.º — Objectivos
 
@@ -399,7 +397,7 @@ ii) Garantia mútua, capital de risco ou outros instrumentos de engenharia finan
 
 2 - As modalidades de atribuição dos apoios previstos na alínea b) do número anterior são objecto de contratos, a celebrar entre o gestor e as instituições financeiras que venham a ser seleccionadas com base nos planos de actividades propostos.
 
-3 - O montante máximo acumulado dos apoios concedidos a cada projecto, independentemente das modalidades que assuma, não pode, em qualquer caso, ultrapassar os limites de participação pública prevista na tabela do anexo ii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho.
+3 - O montante máximo acumulado dos apoios concedidos a cada projecto, independentemente das modalidades que assuma, não pode, em qualquer caso, ultrapassar os limites de participação pública prevista na tabela do anexo ii do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho.
 
 4 - Quando os apoios financeiros sejam concedidos sob a forma de subsídios reembolsáveis, os regimes de apoio podem prever a possibilidade da sua conversão, total ou parcial, em subsídio a fundo perdido, em função do nível de realização das metas contratadas.
 

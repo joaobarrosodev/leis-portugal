@@ -171,18 +171,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/306/2007/p/cons/20230821/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-114324026
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-114324026
-  retrieved_at: '2026-10-22T12:15:57Z'
+  retrieved_at: '2026-12-18T10:16:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d808219d880c682cf60f1329f24fd469edd58110c670e803be730f04cb99a8d1
+  source_sha256: 7bc14eea1a4c9e430495d630462b60d11640ca133341aebb8a252bf8ca41c38f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:15:57Z'
+  generated_at: '2026-12-18T10:16:18Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-306-2007.versoes.json.
 reuse:
   status: permitted
@@ -265,6 +265,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31998L0083
+  label: null
+  source: null
+- type: transposes
   target: celex:32000L0060
   label: null
   source: null
@@ -277,24 +281,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:15:57Z'
+  checked_at: '2026-12-18T10:16:18Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 306/2007
 
-Decreto-Lei n.º 306/2007
-
 de 27 de Agosto
 
-O Decreto-Lei n.º 243/2001, de 5 de Setembro, que transpôs para ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, do Conselho, de 3 de Novembro, relativa à qualidade da água destinada ao consumo humano, manteve aspectos fundamentais do anterior diploma, o Decreto-Lei n.º 236/98, de 1 de Agosto. Este definia já o essencial das obrigações das entidades gestoras, nomeadamente a apresentação do programa de controlo da qualidade da água para consumo humano, a frequência de amostragem de acordo com a população servida, a comunicação dos incumprimentos de valores paramétricos e de outras situações que comportassem risco para a saúde humana, a publicação trimestral dos resultados obtidos nas análises de demonstração de conformidade, a comunicação, até 31 de Março de cada ano, dos dados analíticos da implementação do programa de controlo da qualidade da água relativos ao ano transacto, a realização de análises preferencialmente em laboratórios de ensaios credenciados e os métodos analíticos de referência.
+O Decreto-Lei n.º 243/2001, de 5 de Setembro, que transpôs para ordem jurídica interna a Directiva n.º 98/83/CE, do Conselho, de 3 de Novembro, relativa à qualidade da água destinada ao consumo humano, manteve aspectos fundamentais do anterior diploma, o Decreto-Lei n.º 236/98, de 1 de Agosto. Este definia já o essencial das obrigações das entidades gestoras, nomeadamente a apresentação do programa de controlo da qualidade da água para consumo humano, a frequência de amostragem de acordo com a população servida, a comunicação dos incumprimentos de valores paramétricos e de outras situações que comportassem risco para a saúde humana, a publicação trimestral dos resultados obtidos nas análises de demonstração de conformidade, a comunicação, até 31 de Março de cada ano, dos dados analíticos da implementação do programa de controlo da qualidade da água relativos ao ano transacto, a realização de análises preferencialmente em laboratórios de ensaios credenciados e os métodos analíticos de referência.
 
 Relativamente ao anterior diploma legal, o Decreto-Lei n.º 243/2001, de 5 de Setembro, modificou a lista dos parâmetros a realizar, alterou alguns valores paramétricos, abordou de uma forma mais racionalizada o controlo dos pesticidas, estabeleceu que o controlo da qualidade da água passava a ser feito na torneira do consumidor e definiu a necessidade de regulamentação das situações em que a gestão e a exploração de um sistema de abastecimento público de água estão sob a responsabilidade de duas ou mais entidades gestoras.
 
 Contudo, a alteração mais significativa foi a criação de uma autoridade competente, o Instituto Regulador de Águas e Resíduos (IRAR), responsável pela coordenação da implementação do diploma. Procedeu-se, assim, à concentração de um conjunto essencial de atribuições, anteriormente dispersas por várias entidades públicas, o que dificultava uma maior eficiência da Administração na fiscalização de uma matéria essencial à protecção da saúde humana. Deste modo, criou-se um quadro institucional mais favorável à consecução do objectivo tendente a alcançar melhores indicadores da qualidade para a água de consumo humano.
 
-Passaram mais de cinco anos sobre a publicação daquele diploma, que se traduziu em consequências globalmente muito positivas para a qualidade da água destinada ao consumo humano, materializadas através de diversos indicadores objectivos. No entanto, um balanço rigoroso sobre a sua implementação não pode deixar de identificar um conjunto de aspectos que importa rever, e que estão na base da presente revisão. Não estando prevista, a curto ou médio prazo, a revisão da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, do Conselho, de 3 de Novembro, diploma que procedeu à sua transposição, torna-se inadiável a revisão do Decreto-Lei n.º 243/2001, de 5 de Setembro.
+Passaram mais de cinco anos sobre a publicação daquele diploma, que se traduziu em consequências globalmente muito positivas para a qualidade da água destinada ao consumo humano, materializadas através de diversos indicadores objectivos. No entanto, um balanço rigoroso sobre a sua implementação não pode deixar de identificar um conjunto de aspectos que importa rever, e que estão na base da presente revisão. Não estando prevista, a curto ou médio prazo, a revisão da Directiva n.º 98/83/CE, do Conselho, de 3 de Novembro, diploma que procedeu à sua transposição, torna-se inadiável a revisão do Decreto-Lei n.º 243/2001, de 5 de Setembro.
 
 Optou-se na presente revisão por incorporar os aspectos vertidos no anterior diploma legal e na Portaria n.º 1216/2003, de 16 de Outubro, relativa à repartição de responsabilidades entre entidades gestoras quanto ao controlo da qualidade da água para consumo humano.
 
@@ -310,7 +312,7 @@ Por outro lado, a experiência decorrente da aplicação do regime ora revisto s
 
 Tendo em conta que a água para consumo humano pode ser fornecida através de sistemas públicos ou particulares de abastecimento, torna-se também necessário proceder ao tratamento das especificidades destes últimos.
 
-Relevante para a decisão de revisão do actual diploma foi igualmente a necessidade de adaptar melhor a legislação nacional relativa à qualidade da água para consumo humano à Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, do Conselho, de 3 de Novembro.
+Relevante para a decisão de revisão do actual diploma foi igualmente a necessidade de adaptar melhor a legislação nacional relativa à qualidade da água para consumo humano à Directiva n.º 98/83/CE, do Conselho, de 3 de Novembro.
 
 Para além destas razões, há outras situações que, embora de menor importância, foram objecto de clarificação no presente decreto-lei.
 
@@ -326,7 +328,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece o regime da qualidade da água destinada ao consumo humano, procedendo à revisão do Decreto-Lei n.º 243/2001, de 5 de Setembro, que transpôs para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, do Conselho, de 3 de Novembro, tendo por objectivo proteger a saúde humana dos efeitos nocivos resultantes da eventual contaminação dessa água e assegurar a disponibilização tendencialmente universal de água salubre, limpa e desejavelmente equilibrada na sua composição.
+1 - O presente decreto-lei estabelece o regime da qualidade da água destinada ao consumo humano, procedendo à revisão do Decreto-Lei n.º 243/2001, de 5 de Setembro, que transpôs para o ordenamento jurídico interno a Directiva n.º 98/83/CE, do Conselho, de 3 de Novembro, tendo por objectivo proteger a saúde humana dos efeitos nocivos resultantes da eventual contaminação dessa água e assegurar a disponibilização tendencialmente universal de água salubre, limpa e desejavelmente equilibrada na sua composição.
 
 2 - O presente decreto-lei estabelece ainda os critérios de repartição da responsabilidade pela gestão de um sistema de abastecimento público de água para consumo humano, quando a mesma seja partilhada por duas ou mais entidades gestoras.
 
@@ -741,6 +743,8 @@ b) No caso das entidades gestoras em baixa, até 30 de Setembro do ano anterior 
 13 - As entidades gestoras dos sistemas de abastecimento público devem comunicar à ERSAR, logo que dela tenham conhecimento, qualquer alteração das circunstâncias com base nas quais foi concedida a supressão ou redução da frequência do controlo analítico, bem como a dispensa do controlo dos pesticidas prevista no artigo 12.º
 
 14 - Em sede de fiscalização são verificados os registos a que se refere o presente artigo, podendo a ERSAR, ou a ASAE no caso das entidades gestoras dos sistemas de abastecimento particular, suspender a supressão de parâmetros ou redução de frequência concedida ou definir controlos suplementares, em situações devidamente justificadas.
+
+> Nota: [Artigo 55.º, Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533) mantém em vigor o disposto no presente artigo, até 31 de dezembro de 2027.
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2022-01-01
 
@@ -1246,6 +1250,8 @@ e) A omissão de fornecimento de informação sobre a caracterização e funcion
 
 6- Sempre que a contra-ordenação consista na omissão de um dever, o pagamento da coima não dispensa o infractor do seu cumprimento se este ainda for possível.
 
+> Nota: [Artigo 55.º, Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533) mantém em vigor o disposto nas alíneas m), n), o) e p) do n.º 2 do presente artigo, até 31 de dezembro de 2027.
+
 > Alterado pelo/a Artigo 82.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01
@@ -1362,7 +1368,7 @@ h) As isenções concedidas e as respetivas avaliações do risco relativas à m
 
 ###### Artigo 37.º — Regime transitório
 
-1 - Os parâmetros radiológicos constantes da parte iii do anexo i do presente decreto-lei não são de determinação obrigatória até à definição de directrizes por parte da Comissão Europeia, nos termos do disposto no artigo 12.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, do Conselho, de 3 de Novembro.
+1 - Os parâmetros radiológicos constantes da parte iii do anexo i do presente decreto-lei não são de determinação obrigatória até à definição de directrizes por parte da Comissão Europeia, nos termos do disposto no artigo 12.º da Directiva n.º 98/83/CE, do Conselho, de 3 de Novembro.
 
 2 - Sem prejuízo do disposto no número anterior, a autoridade competente promove, após a entrada em vigor do presente decreto-lei, uma caracterização radiológica nacional das águas subterrâneas e superficiais tendente à definição das áreas geográficas em relação às quais passe a ser obrigatória a determinação dos parâmetros radiológicos.
 
@@ -1622,11 +1628,11 @@ Notas
 
 1 - O valor paramétrico refere-se à concentração residual do monómero na água, calculada em função das especificações, fornecidas pelo fabricante, da migração máxima do polímero correspondente em contacto com a água.
 
-2 - O valor deve ser tão baixo quanto possível sem comprometer a eficácia da desinfecção. Quanto à água a que se refere as alíneas a), b), c), d) e f) do n.º 2 do artigo 10.º, este valor deve ser respeitado, o mais tardar, 10 anos civis após a data de entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>. No período compreendido entre os 5 e 10 anos após a entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, o valor paramétrico para os bromatos é de 25 (mi)g/l BrO(índice 3).
+2 - O valor deve ser tão baixo quanto possível sem comprometer a eficácia da desinfecção. Quanto à água a que se refere as alíneas a), b), c), d) e f) do n.º 2 do artigo 10.º, este valor deve ser respeitado, o mais tardar, 10 anos civis após a data de entrada em vigor da Directiva n.º 98/83/CE. No período compreendido entre os 5 e 10 anos após a entrada em vigor da Directiva n.º 98/83/CE, o valor paramétrico para os bromatos é de 25 (mi)g/l BrO(índice 3).
 
-3 - No caso das entidades gestoras em baixa, o valor aplica-se a uma amostra de água destinada ao consumo humano obtida na torneira, por um método de amostragem adequado, e recolhida de modo a ser representativa do valor médio semanal ingerido pelos consumidores. Sempre que apropriado, os métodos de amostragem e de controlo serão postos em prática de maneira harmonizada, a elaborar de acordo com o n.º 4 do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, devendo até lá as entidades gestoras seguir as recomendações emanadas pela autoridade competente. Para as entidades gestoras em alta, não há um método de amostragem específico, o que não as isenta da pesquisa destes parâmetros.
+3 - No caso das entidades gestoras em baixa, o valor aplica-se a uma amostra de água destinada ao consumo humano obtida na torneira, por um método de amostragem adequado, e recolhida de modo a ser representativa do valor médio semanal ingerido pelos consumidores. Sempre que apropriado, os métodos de amostragem e de controlo serão postos em prática de maneira harmonizada, a elaborar de acordo com o n.º 4 do artigo 7.º da Directiva n.º 98/83/CE, devendo até lá as entidades gestoras seguir as recomendações emanadas pela autoridade competente. Para as entidades gestoras em alta, não há um método de amostragem específico, o que não as isenta da pesquisa destes parâmetros.
 
-4 - Quanto à água a que se referem as alíneas a), b), c), d) e f) do n.º 2 do artigo 10.º, este valor deve ser respeitado, o mais tardar, 15 anos civis após a entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>. No período compreendido entre 5 e 15 anos após a entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>, o valor paramétrico para o chumbo é de 25 (mi)g/l Pb. Devem ser tomadas todas as medidas necessárias para reduzir, tanto quanto possível, a concentração do chumbo na água destinada ao consumo humano durante o período necessário ao cumprimento do valor paramétrico. A aplicação destas medidas deve, prioritariamente, privilegiar os pontos em que as concentrações de chumbo na água destinada ao consumo humano são as mais elevadas. As entidades gestoras devem seguir as recomendações emanadas pela autoridade competente no que diz respeito à amostragem.
+4 - Quanto à água a que se referem as alíneas a), b), c), d) e f) do n.º 2 do artigo 10.º, este valor deve ser respeitado, o mais tardar, 15 anos civis após a entrada em vigor da Directiva n.º 98/83/CE. No período compreendido entre 5 e 15 anos após a entrada em vigor da Directiva n.º 98/83/CE, o valor paramétrico para o chumbo é de 25 (mi)g/l Pb. Devem ser tomadas todas as medidas necessárias para reduzir, tanto quanto possível, a concentração do chumbo na água destinada ao consumo humano durante o período necessário ao cumprimento do valor paramétrico. A aplicação destas medidas deve, prioritariamente, privilegiar os pontos em que as concentrações de chumbo na água destinada ao consumo humano são as mais elevadas. As entidades gestoras devem seguir as recomendações emanadas pela autoridade competente no que diz respeito à amostragem.
 
 5 - Compete às entidades gestoras, nomeadamente dos sistemas com estações de tratamento de água, assegurar à saída dessas estações a condição [nitratos]/50 + [nitritos]/3 (igual ou menor que) 1, em que os parênteses rectos representam as concentrações em mg/l para os nitratos (NO(índice 3) e para os nitritos (NO(índice 2), bem como do valor limite de 0,10 mg/l para os nitritos.
 
@@ -1668,7 +1674,7 @@ c) Benzo[ghi]perileno;
 
 d) Indeno[1,2,3-cd]pireno.
 
-10 - Sempre que possível, sem que, no entanto, se comprometa a desinfecção, deve ser reduzida a concentração em compostos organoclorados na água. Os compostos especificados são: clorofórmio, bromofórmio, dibromoclorometano e bromodiclorometano. Quanto à água a que se referem as alíneas a), b), c), d) e f) do n.º 2 do artigo 10.º, este valor (100 (mi)g/l) deve ser respeitado, o mais tardar 10 anos civis após a entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>. O valor de THM de 150 (mi)g/l deve ser respeitado no período compreendido entre os 5 e os 10 anos após a entrada em vigor da referida directiva.
+10 - Sempre que possível, sem que, no entanto, se comprometa a desinfecção, deve ser reduzida a concentração em compostos organoclorados na água. Os compostos especificados são: clorofórmio, bromofórmio, dibromoclorometano e bromodiclorometano. Quanto à água a que se referem as alíneas a), b), c), d) e f) do n.º 2 do artigo 10.º, este valor (100 (mi)g/l) deve ser respeitado, o mais tardar 10 anos civis após a entrada em vigor da Directiva n.º 98/83/CE. O valor de THM de 150 (mi)g/l deve ser respeitado no período compreendido entre os 5 e os 10 anos após a entrada em vigor da referida directiva.
 
 Devem ser adoptadas todas as medidas necessárias para reduzir, tanto quanto possível, a concentração de THM na água destinada ao consumo humano, durante o período previsto, até o cumprimento do valor paramétrico. A aplicação das medidas deve, prioritariamente, privilegiar os pontos em que as concentrações de THM na água destinada ao consumo humano são mais elevadas.
 
@@ -1708,7 +1714,7 @@ Notas
 
 13 - Com excepção do trítio, potássio-40, radão e produtos de desintegração do radão, frequências de controlo, métodos de controlo e localizações mais adequadas para os pontos de controlo a estabelecer posteriormente no anexo ii ao presente decreto-lei.
 
-14 - As propostas a apresentar nos termos da n. 11, sobre frequências de controlo, e da n. 12, sobre frequências de controlo, métodos de controlo e localizações mais adequadas para os pontos de controlo, do anexo ii ao presente decreto-lei serão adoptadas nos termos do artigo 12.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0083" title="Link para Directiva da Comunidade Europeia">98/83/CE</a>.
+14 - As propostas a apresentar nos termos da n. 11, sobre frequências de controlo, e da n. 12, sobre frequências de controlo, métodos de controlo e localizações mais adequadas para os pontos de controlo, do anexo ii ao presente decreto-lei serão adoptadas nos termos do artigo 12.º da Directiva n.º 98/83/CE.
 
 15 - A dose indicativa total só é determinada quando ocorrem incumprimentos dos parâmetros (alfa)-total e ou (beta)-total. Nestes casos procede-se à determinação das concentrações dos radionuclídeos específicos emissores (alfa) e ou (beta).
 

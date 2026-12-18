@@ -149,7 +149,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/73/1990/p/cons/20110727/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-138058977
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-138058977
-  retrieved_at: '2026-10-22T12:33:42Z'
+  retrieved_at: '2026-12-18T10:03:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -160,7 +160,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:42Z'
+  generated_at: '2026-12-18T10:03:40Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-73-90.versoes.json.
 reuse:
   status: permitted
@@ -227,6 +227,10 @@ relationships:
   label: Altera Artigo 11.º; Repoe em Vigor Artigo 9.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2011-669540
   date: '2011-07-27'
+- type: cites
+  target: celex:31986L0457
+  label: null
+  source: null
 article_structure:
   article_count: 63
   section_count: 8
@@ -236,16 +240,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:42Z'
+  checked_at: '2026-12-18T10:03:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 73/90
-
-Decreto-Lei n.º 73/90
-
-de 6 de Março
 
 O presente diploma reformula o regime legal das carreiras médicas dos serviços e estabelecimentos do Serviço Nacional de Saúde, enquadrando-se no objectivo prioritário do Governo de modernização da Administração Pública, através de um projecto de desenvolvimento e valorização dos seus profissionais, com vista à melhoria da rentabilidade e qualidade dos serviços a prestar.
 
@@ -261,7 +261,7 @@ Na reformulação do regime das carreiras, sem modificar a sua filosofia ou intr
 
 A introdução de uma categoria intermédia possibilitará progressão económica e promoção profissonal mais alargadas e uma diferenciação técnico-funcional, tendo em atenção a experiência e qualificação adquiridas.
 
-A carreira médica de clínica geral é já adaptada, mormente quanto às regras de ingresso e às exigências da CEE atinentes à preparação técnica específica dos médicos generalistas, ficando preparada para a cabal aplicação antecipada da Directiva n.º <a href="eurlex.asp?ano=1986&id=386L0457" title="Link para Directiva da Comunidade Europeia">86/457/CEE</a>.
+A carreira médica de clínica geral é já adaptada, mormente quanto às regras de ingresso e às exigências da CEE atinentes à preparação técnica específica dos médicos generalistas, ficando preparada para a cabal aplicação antecipada da Directiva n.º 86/457/CEE.
 
 Nos regimes de trabalho, para além da fixação de uma duração semanal de trabalho igual à da maioria dos funcionários, admite-se e motiva-se a prática do regime de dedicação exclusiva, sem condicionamentos e com possível alargamento da duração semanal do trabalho.
 

@@ -176,18 +176,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/12/2006/p/cons/20200723/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529475
-  retrieved_at: '2026-10-22T11:49:48Z'
+  retrieved_at: '2026-12-18T10:14:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2341412424a507f874f3751c4a66b8a6e34e42720698ce8417af2e03eb49c978
+  source_sha256: 7b9fc6898e42d95c794930545450f7537e6b3ed7fa6677dc63a0876078f2d2f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:48Z'
+  generated_at: '2026-12-18T10:14:57Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-12-2006.versoes.json.
 reuse:
   status: permitted
@@ -269,6 +269,14 @@ relationships:
   target: celex:32009R1060
   label: null
   source: null
+- type: transposes
+  target: celex:32002L0092
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0041
+  label: null
+  source: null
 article_structure:
   article_count: 126
   section_count: 36
@@ -278,18 +286,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:48Z'
+  checked_at: '2026-12-18T10:14:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 12/2006
 
-Decreto-Lei n.º 12/2006
-
-de 20 de Janeiro
-
-A transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0041" title="Link para Directiva da Comunidade Europeia">2003/41/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Junho, relativa às actividades e à supervisão das instituições de realização de planos de pensões profissionais, constitui ensejo para proceder à revisão geral do regime dos fundos de pensões, incrementando o nível da protecção de participantes e beneficiários, bem como procedendo ao seu aperfeiçoamento técnico tendo em conta a experiência de supervisão dos fundos de pensões.
+A transposição da Directiva n.º 2003/41/CE, do Parlamento Europeu e do Conselho, de 3 de Junho, relativa às actividades e à supervisão das instituições de realização de planos de pensões profissionais, constitui ensejo para proceder à revisão geral do regime dos fundos de pensões, incrementando o nível da protecção de participantes e beneficiários, bem como procedendo ao seu aperfeiçoamento técnico tendo em conta a experiência de supervisão dos fundos de pensões.
 
 Assim, o presente decreto-lei revê de forma global o regime do Decreto-Lei n.º 475/99, de 9 de Novembro, alterado pelos Decretos-Leis n.os 292/2001, de 20 de Novembro, e 251/2003, de 14 de Outubro, sem privilegiar os fundos de pensões ao serviço de planos de pensões, seja do segundo pilar (planos de pensões «empresariais») seja do terceiro pilar (planos de pensões «individuais»), da protecção social, quando aquela directiva abrange apenas os primeiros.
 
@@ -317,6 +321,12 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 180/2007 - Diário da República n.º 89/2007, Série I de 2007-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2007-520853), em vigor a partir de 2007-07-08
+
 ## Título I — Disposições gerais
 
 > Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
@@ -325,7 +335,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei regula a constituição e o funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões.
 
-2 - O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0041" title="Link para Directiva da Comunidade Europeia">2003/41/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Junho, relativa às actividades e à supervisão das instituições de realização de planos de pensões profissionais.
+2 - O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º 2003/41/CE, do Parlamento Europeu e do Conselho, de 3 de Junho, relativa às actividades e à supervisão das instituições de realização de planos de pensões profissionais.
 
 > Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
@@ -2243,7 +2253,7 @@ a) As disposições da legislação social e laboral relevantes em matéria de p
 
 b) Os requisitos e procedimentos de informação aplicáveis; e
 
-c) Se for caso disso, os limites ao investimento do fundo de pensões, de acordo com o disposto no n.º 7 do artigo 18.º da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0041" title="Link para Directiva da Comunidade Europeia">2003/41/CE</a>, do Parlamento Europeu e do Conselho, de 3 de Junho, podendo, para este efeito, a autoridade competente do Estado membro de acolhimento solicitar ao Instituto de Seguros de Portugal a autonomização dos activos e responsabilidades adstritos ao cumprimento do plano de pensões.
+c) Se for caso disso, os limites ao investimento do fundo de pensões, de acordo com o disposto no n.º 7 do artigo 18.º da Directiva n.º 2003/41/CE, do Parlamento Europeu e do Conselho, de 3 de Junho, podendo, para este efeito, a autoridade competente do Estado membro de acolhimento solicitar ao Instituto de Seguros de Portugal a autonomização dos activos e responsabilidades adstritos ao cumprimento do plano de pensões.
 
 2 - Após a recepção da informação referida no número anterior, ou na falta dela no prazo de dois meses a contar da recepção da comunicação prevista no n.º 4 do artigo anterior, a entidade gestora encontra-se autorizada a iniciar a gestão do plano de pensões no Estado membro de acolhimento, de acordo com as disposições e regras referidas no número anterior.
 
@@ -2911,7 +2921,7 @@ b) Alterar os contratos de gestão de fundos de pensões fechados, os regulament
 
 c) Informar os participantes de fundos de pensões fechados e de adesões colectivas a fundos de pensões abertos sobre os elementos referidos no n.º 1 do artigo 60.º, aquando do cumprimento, pela primeira vez, do disposto no n.º 4 do artigo 61.º
 
-2 - Até que esteja concluída a transposição para o direito português da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0092" title="Link para Directiva da Comunidade Europeia">2002/92/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros, e sem prejuízo do que de tal transposição resultar, as entidades legalmente autorizadas a comercializar produtos do ramo «Vida» podem comercializar unidades de participação de fundos de pensões abertos.
+2 - Até que esteja concluída a transposição para o direito português da Directiva n.º 2002/92/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros, e sem prejuízo do que de tal transposição resultar, as entidades legalmente autorizadas a comercializar produtos do ramo «Vida» podem comercializar unidades de participação de fundos de pensões abertos.
 
 > Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 

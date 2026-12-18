@@ -361,7 +361,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/322-a/2001/p/cons/20260819/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775
-  retrieved_at: '2026-10-22T13:50:54Z'
+  retrieved_at: '2026-12-18T10:10:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-08-21T00:00:00Z'
@@ -372,7 +372,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:50:54Z'
+  generated_at: '2026-12-18T10:10:49Z'
   notes: 38 versão(ões); histórico completo em decreto-lei-322-a-2001.versoes.json.
 reuse:
   status: permitted
@@ -649,7 +649,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:50:54Z'
+  checked_at: '2026-12-18T10:10:49Z'
   warnings: []
   errors: []
 ---
@@ -690,7 +690,7 @@ Ora, o presente Regulamento Emolumentar foi organizado numericamente (v. capítu
 
 Este novo sistema permitirá, pois, a actualização atempada dos montantes das taxas previstos, garantindo a proporcionalidade da tributação pela sistemática e permanente actualização dos tipos de receita relativamente aos fluxos de despesa verificados ano a ano, bem como a avaliação da receita cessante derivada da existência de isenções ou reduções emolumentares.
 
-A adaptação da tributação emolumentar à jurisprudência do Tribunal de Justiça das Comunidades Europeias (TJCE) relativa à Directiva n.º <a href="eurlex.asp?ano=1965&id=365L0335" title="Link para Directiva da Comunidade Europeia">65/335/CEE</a>, sobre reunião de capitais, foi o motivo que despoletou todo este esforço de reforma. Porém, como se pode verificar pelo que foi referido anteriormente, o resultado desta reforma ultrapassou em muito este intuito inicial.
+A adaptação da tributação emolumentar à jurisprudência do Tribunal de Justiça das Comunidades Europeias (TJCE) relativa à Directiva n.º 65/335/CEE, sobre reunião de capitais, foi o motivo que despoletou todo este esforço de reforma. Porém, como se pode verificar pelo que foi referido anteriormente, o resultado desta reforma ultrapassou em muito este intuito inicial.
 
 Ora, no presente Regulamento Emolumentar não se referem quaisquer taxas proporcionais, atentatórias, segundo o TJCE, do carácter remuneratório do tributo, e todas as taxas específicas foram calculadas de acordo com os critérios objectivos sucessivamente emanados pelo Tribunal na sua jurisprudência recente. Não se prevê, igualmente, qualquer elemento de solidariedade entre empresas ou quaisquer outros sujeitos passivos, baseando-se os escalões existentes simplesmente em reduções de taxas de remuneração de determinados serviços, que ficam assim abaixo do custo, tendo em consideração a reduzida capacidade contributiva de alguns sujeitos. Nestes termos, a solidariedade entre sujeitos não é alcançada pela oneração em excesso dos sujeitos que revelam superior capacidade tributária mas pela redução da imposição aos que revelam menos capacidade, sem compensação em qualquer oneração suplementar dos restantes.
 
@@ -705,6 +705,22 @@ Finalmente, tendo em consideração que o princípio básico adoptado é o princ
 Assim:
 
 No uso da autorização legislativa concedida ao Governo pelo n.º 2 do artigo 10.º da Lei n.º 85/2001, de 4 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
+
+> Alterado pelo/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13
+
+> Alterado pelo/a [Decreto-Lei n.º 199/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2004-480709), em vigor a partir de 2004-08-23
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
+
+> Alterado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-08-22
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
+
+> Alterado pelo/a Artigo 76.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 315/2002 - Diário da República n.º 299/2002, Série I-A de 2002-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2002-404747), em vigor a partir de 2002-09-01
 
 ###### Artigo 1.º — Aprovação do Regulamento Emolumentar dos Registos e Notariado
 
@@ -1713,6 +1729,8 @@ c) (Revogado.)
 7.1 - Pelos actos requisitados que não sejam outorgados por motivos imputáveis às partes será devido um emolumento correspondente a 80% do emolumento do respectivo acto.
 
 7.2 - Tratando-se, porém, de escrituras de partilha, doação, proposta de doação ou de aceitação de doação, ao emolumento previsto no número anterior acresce o emolumento previsto no n.º 1.2 reduzido a metade.
+
+> Nota: [Artigo 36.º, Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492) Entram em vigor no dia 1 de janeiro de 2009 as disposições que permitem e regulam a realização, por documento particular autenticado, dos actos que importem reconhecimento, constituição, aquisição, modificação, divisão ou extinção dos direitos de propriedade, usufruto, uso e habitação, superfície ou servidão sobre coisas imóveis ou outros equivalentes, nomeadamente: os n.os 2.2, 2.4, 2.6, 2.10 e 2.13 do artigo 21.º do Regulamento Emolumentar dos Registos e do Notariado.
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 

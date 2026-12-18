@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/20/2013/p/cons/20130905/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-58037501
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-58037501
-  retrieved_at: '2026-10-22T11:55:31Z'
+  retrieved_at: '2026-12-18T10:24:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5ca507adc63bf0a09c037b0c369b063ee3a5602398307db858cc2706dd3d3e4d
+  source_sha256: 45b5746fa048e42fafa5d2fb94f0dfbbd68290e04ef6a47551902c1c9747c3a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:31Z'
+  generated_at: '2026-12-18T10:24:57Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-20-2013.versoes.json.
 reuse:
   status: permitted
@@ -114,9 +114,21 @@ relationships:
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269
   date: '2013-09-05'
 - type: cites
+  target: celex:31990L0385
+  label: null
+  source: null
+- type: cites
+  target: celex:31993L0042
+  label: null
+  source: null
+- type: cites
   target: celex:31994L0036
   label: null
   source: http://data.europa.eu/eli/dir/1994/36/oj
+- type: cites
+  target: celex:32000R0141
+  label: null
+  source: null
 - type: cites
   target: celex:32001L0083
   label: null
@@ -126,6 +138,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2002/98/oj
 - type: cites
+  target: celex:32003L0032
+  label: null
+  source: null
+- type: cites
   target: celex:32003L0063
   label: null
   source: http://data.europa.eu/eli/dir/2003/63/oj
@@ -134,9 +150,29 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2003/94/oj
 - type: cites
+  target: celex:32003R1085
+  label: null
+  source: null
+- type: cites
+  target: celex:32004L0023
+  label: null
+  source: null
+- type: cites
+  target: celex:32004L0024
+  label: null
+  source: null
+- type: cites
+  target: celex:32004L0027
+  label: null
+  source: null
+- type: cites
   target: celex:32004R0726
   label: null
   source: http://data.europa.eu/eli/reg/2004/726/oj
+- type: cites
+  target: celex:32005L0028
+  label: null
+  source: null
 - type: cites
   target: celex:32007R1394
   label: null
@@ -165,6 +201,22 @@ relationships:
   target: pt:dre:540387:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/176/2006/08/30/p/dre
+- type: transposes
+  target: celex:31990L0220
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0018
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0083
+  label: null
+  source: null
+- type: transposes
+  target: celex:32010L0084
+  label: null
+  source: null
 article_structure:
   article_count: 235
   section_count: 61
@@ -174,18 +226,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:31Z'
+  checked_at: '2026-12-18T10:24:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 20/2013
 
-Decreto-Lei n.º 20/2013
-
 de 14 de fevereiro
 
-A Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0084" title="Link para Directiva da Comunidade Europeia">2010/84/UE</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, veio introduzir, no que concerne à farmacovigilância, diversas alterações na Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, já por diversas vezes alterada, e que se encontra transposta para o direito nacional pelo Decreto-Lei n.º 176/2006, de 30 de agosto, que estabelece o regime jurídico dos medicamentos de uso humano, habitualmente denominado por Estatuto do Medicamento, alterado pelos Decretos-Leis n.os 182/2009, de 7 de agosto, 64/2010, de 9 de junho, e 106-A/2010, de 1 de outubro, e pelas Leis n.os 25/2011, de 16 de junho, 62/2011, de 12 de dezembro, e 11/2012, de 8 de março.
+A Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, veio introduzir, no que concerne à farmacovigilância, diversas alterações na Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, já por diversas vezes alterada, e que se encontra transposta para o direito nacional pelo Decreto-Lei n.º 176/2006, de 30 de agosto, que estabelece o regime jurídico dos medicamentos de uso humano, habitualmente denominado por Estatuto do Medicamento, alterado pelos Decretos-Leis n.os 182/2009, de 7 de agosto, 64/2010, de 9 de junho, e 106-A/2010, de 1 de outubro, e pelas Leis n.os 25/2011, de 16 de junho, 62/2011, de 12 de dezembro, e 11/2012, de 8 de março.
 
 Importa assim proceder à respetiva transposição e reformular o Sistema Nacional de Farmacovigilância, de forma a incorporar as novas exigências previstas que assegurem uma melhor capacidade de deteção, monitorização e supervisão e deteção de riscos na utilização de medicamentos no âmbito europeu. Deste modo, a segurança na utilização de medicamentos no nosso país sai reforçada, permitindo que doentes, profissionais de saúde e sociedade aumentem a sua confiança no medicamento como tecnologia de saúde mais utilizada nos sistemas de saúde modernos. Por outro lado, fruto da aplicação, desde há cerca de seis anos, do Decreto-Lei n.º 176/2006, de 30 de agosto, procedem-se a diversos ajustamentos e melhorias que visam reajustar procedimentos e colmatar necessidades de regulação decorrentes da evolução do sector do medicamento, clarificando disposições relativas a medicamentos alérgenios e homeopáticos, flexibilização do regime de distribuição por grosso e medicamentos, procedimentos relativos à atribuição e caducidade da autorização de introdução no mercado de medicamentos, aspetos relacionados com a publicidade e a atualização do regime contraordenacional.
 
@@ -203,7 +253,7 @@ No desenvolvimento do regime jurídico estabelecido pela Lei de Bases da Saúde,
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma procede à sétima alteração ao Decreto-Lei n.º 176/2006, de 30 de agosto, que estabelece o regime jurídico dos medicamentos de uso humano, alterado pelos Decretos-Leis n.os 182/2009, de 7 de agosto, 64/2010, de 9 de junho, e 106-A/2010, de 1 de outubro, e pelas Leis n.os 25/2011, de 16 de junho, 62/2011, de 12 de dezembro, e 11/2012, de 8 de março, transpondo para o ordenamento jurídico nacional a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0084" title="Link para Directiva da Comunidade Europeia">2010/84/UE</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, que estabelece um código comunitário relativo aos medicamentos para uso humano.
+O presente diploma procede à sétima alteração ao Decreto-Lei n.º 176/2006, de 30 de agosto, que estabelece o regime jurídico dos medicamentos de uso humano, alterado pelos Decretos-Leis n.os 182/2009, de 7 de agosto, 64/2010, de 9 de junho, e 106-A/2010, de 1 de outubro, e pelas Leis n.os 25/2011, de 16 de junho, 62/2011, de 12 de dezembro, e 11/2012, de 8 de março, transpondo para o ordenamento jurídico nacional a Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano.
 
 ###### Artigo 2.º — Alteração ao Decreto-Lei n.º 176/2006, de 30 de agosto
 
@@ -229,11 +279,11 @@ e) [...];
 
 f) [...];
 
-g) A Diretiva n.º <a href="eurlex.asp?ano=2008&id=308L0029" title="Link para Directiva da Comunidade Europeia">2008/29/CE</a>, do Parlamento Europeu e do Conselho, de 11 de março de 2008, que altera a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, que estabelece um código comunitário relativo aos medicamentos para uso humano, no que diz respeito às competências de execução atribuídas à Comissão;
+g) A Diretiva n.º 2008/29/CE, do Parlamento Europeu e do Conselho, de 11 de março de 2008, que altera a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano, no que diz respeito às competências de execução atribuídas à Comissão;
 
-h) A Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0120" title="Link para Directiva da Comunidade Europeia">2009/120/CE</a>, da Comissão, de 14 de setembro de 2009, que altera a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, que estabelece um código comunitário relativo aos medicamentos para uso humano no que diz respeito aos medicamentos de terapia avançada;
+h) A Diretiva n.º 2009/120/CE, da Comissão, de 14 de setembro de 2009, que altera a Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, que estabelece um código comunitário relativo aos medicamentos para uso humano no que diz respeito aos medicamentos de terapia avançada;
 
-i) A Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0084" title="Link para Directiva da Comunidade Europeia">2010/84/UE</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, que estabelece um código comunitário relativo aos medicamentos para uso humano.
+i) A Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano.
 
 3 - [...].
 
@@ -325,7 +375,7 @@ gg) [Anterior alínea hh)];
 
 hh) [Anterior alínea ii)];
 
-ii) «Medicamento de terapia avançada», produto definido no artigo 2.º do Regulamento (CE) n º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>, do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, e no n.º 2 da parte IV do anexo I ao presente decreto-lei;
+ii) «Medicamento de terapia avançada», produto definido no artigo 2.º do Regulamento (CE) n º 1394/2007, do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, e no n.º 2 da parte IV do anexo I ao presente decreto-lei;
 
 jj) [...];
 
@@ -517,7 +567,7 @@ Artigo 18.º
 
 4 - [...].
 
-5 - O resumo das características de medicamentos incluídos na lista a que se refere o artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, deve incluir a menção «Medicamento sujeito a monitorização adicional», precedida do símbolo de cor preta referido no mesmo artigo e de uma frase explicativa normalizada a definir pelo INFARMED, I.P.
+5 - O resumo das características de medicamentos incluídos na lista a que se refere o artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, deve incluir a menção «Medicamento sujeito a monitorização adicional», precedida do símbolo de cor preta referido no mesmo artigo e de uma frase explicativa normalizada a definir pelo INFARMED, I.P.
 
 6 - Cada medicamento é acompanhado de um texto normalizado em que se solicite expressamente aos profissionais de saúde que notifiquem todas as suspeitas de reações adversas, em conformidade com o sistema nacional de notificação espontânea a que se refere o n.º 1 do artigo 172.º, através dos meios previstos no n.º 3 do mesmo artigo.
 
@@ -629,7 +679,7 @@ k) [Anterior alínea l)];
 
 l) [Anterior alínea m)];
 
-m) Assegura que as informações do medicamento se mantêm atualizadas em relação aos conhecimentos científicos mais recentes e incluem as conclusões da avaliação e as recomendações publicadas no portal europeu de medicamentos, a que se refere o artigo 26.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
+m) Assegura que as informações do medicamento se mantêm atualizadas em relação aos conhecimentos científicos mais recentes e incluem as conclusões da avaliação e as recomendações publicadas no portal europeu de medicamentos, a que se refere o artigo 26.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
 
 n) Apresenta ao INFARMED, I.P., mediante pedido e no prazo máximo de sete dias, uma cópia do dossiê principal do sistema de farmacovigilância;
 
@@ -669,7 +719,7 @@ Artigo 45.º
 
 1 - Sem prejuízo do disposto no n.º 6, pode ser pedida a intervenção do Comité dos Medicamentos para Uso Humano da Agência (CHMP), sempre que ocorra uma das seguintes situações:
 
-a) Na sequência do parecer previsto no artigo anterior, o acordo entre os Estados membros envolvidos não for alcançado no seio do Grupo de Coordenação previsto no artigo 27.º da Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, na redação dada pela Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0084" title="Link para Directiva da Comunidade Europeia">2010/84/UE</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, no prazo de 60 dias;
+a) Na sequência do parecer previsto no artigo anterior, o acordo entre os Estados membros envolvidos não for alcançado no seio do Grupo de Coordenação previsto no artigo 27.º da Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, na redação dada pela Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, no prazo de 60 dias;
 
 b) O interesse comunitário o justifique e o INFARMED, I.P., se proponha tomar decisão de alteração dos termos de uma autorização de introdução no mercado, ou da sua suspensão ou revogação;
 
@@ -1013,7 +1063,7 @@ j) [...].
 
 6 - [...].
 
-7 - No caso dos medicamentos incluídos na lista referida no artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, é incluída a menção complementar: «Medicamento sujeito a monitorização adicional», a qual deve ser precedida pelo símbolo de cor preta referido no mesmo artigo e seguida por uma frase explicativa adequada e normalizada.
+7 - No caso dos medicamentos incluídos na lista referida no artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, é incluída a menção complementar: «Medicamento sujeito a monitorização adicional», a qual deve ser precedida pelo símbolo de cor preta referido no mesmo artigo e seguida por uma frase explicativa adequada e normalizada.
 
 8 - Todos os medicamentos são acompanhados por um texto normalizado no qual se solicita expressamente aos utentes que notifiquem todas as suspeitas de reações adversas ao seu médico, farmacêutico ou outro profissional de saúde, ou diretamente ao sistema nacional de notificação espontânea a que se refere o n.º 1 do artigo 172.º, pelos meios previstos no n.º 3 do mesmo preceito.
 
@@ -1311,7 +1361,7 @@ a) Registar todas as suspeitas de reações adversas na União Europeia ou em pa
 
 b) Garantir que as notificações referidas na alínea anterior se encontram disponíveis num único ponto na União;
 
-c) Transmitir por meios eletrónicos à base de dados e à rede de tratamento de dados referida no artigo 24.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004 (base de dados Eudravigilance), informações sobre todas as suspeitas de reações adversas graves ocorridas na União Europeia e em países terceiros no prazo de 15 dias, a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido.
+c) Transmitir por meios eletrónicos à base de dados e à rede de tratamento de dados referida no artigo 24.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004 (base de dados Eudravigilance), informações sobre todas as suspeitas de reações adversas graves ocorridas na União Europeia e em países terceiros no prazo de 15 dias, a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido.
 
 d) Transmitir por meios eletrónicos à base de dados Eudravigilance informações sobre todas as suspeitas de reações adversas não graves ocorridas na União Europeia no prazo de 90 dias, a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido, sem prejuízo do disposto no n.º 3;
 
@@ -1325,7 +1375,7 @@ h) Tomar em consideração todas as notificações de suspeitas de reações adv
 
 2 - As suspeitas de reações adversas ocorridas no âmbito de ensaios clínicos são registadas e notificadas nos termos da Lei n.º 46/2004, de 19 de agosto.
 
-3 - No caso de medicamentos que contenham as substâncias ativas referidas na lista de publicações acompanhadas pela Agência nos termos do artigo 27.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares de autorização de introdução no mercado:
+3 - No caso de medicamentos que contenham as substâncias ativas referidas na lista de publicações acompanhadas pela Agência nos termos do artigo 27.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares de autorização de introdução no mercado:
 
 a) Estão dispensados de notificar à base de dados Eudravigilance as suspeitas de reações adversas incluídas na literatura médica inventariada;
 
@@ -1573,7 +1623,7 @@ i) [...];
 
 4 - [Anterior n.º 5].
 
-5 - O disposto no presente artigo é aplicável sem prejuízo do disposto no n.º 3 do artigo 84.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
+5 - O disposto no presente artigo é aplicável sem prejuízo do disposto no n.º 3 do artigo 84.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
 
 6 - [Revogado].
 
@@ -1705,7 +1755,7 @@ Artigo 170.º-A
 
 Portal nacional de medicamentos
 
-O INFARMED, I.P., cria e gere, na sua página eletrónica na Internet, um portal nacional de medicamentos, que deve estar ligado ao portal europeu de medicamentos, criado nos termos do artigo 26.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, no qual deve, no mínimo, publicar as seguintes informações:
+O INFARMED, I.P., cria e gere, na sua página eletrónica na Internet, um portal nacional de medicamentos, que deve estar ligado ao portal europeu de medicamentos, criado nos termos do artigo 26.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, no qual deve, no mínimo, publicar as seguintes informações:
 
 a) Relatórios de avaliação públicos e respetivos resumos;
 
@@ -1713,9 +1763,9 @@ b) Resumos das características dos medicamentos e folhetos informativos;
 
 c) Resumos dos planos de gestão dos riscos para medicamentos autorizados em conformidade com o presente decreto-lei;
 
-d) A lista de medicamentos sujeitos a monitorização adicional referida no artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
+d) A lista de medicamentos sujeitos a monitorização adicional referida no artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
 
-e) Informações sobre as diferentes formas de notificação de suspeitas de reações adversas a medicamentos às autoridades nacionais competentes pelos profissionais de saúde e pelos doentes, incluindo os formulários normalizados acessíveis em linha, referidos no artigo 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
+e) Informações sobre as diferentes formas de notificação de suspeitas de reações adversas a medicamentos às autoridades nacionais competentes pelos profissionais de saúde e pelos doentes, incluindo os formulários normalizados acessíveis em linha, referidos no artigo 25.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
 
 Artigo 170.º-B
 
@@ -1993,7 +2043,7 @@ b) 21 de julho de 2015.
 
 9 - A obrigação imposta ao titular da autorização de introdução no mercado de transmitir por meios eletrónicos à base de dados Eudravigilance informações sobre suspeitas de reações adversas, prevista nas alíneas c) e d) do n.º 1 e no n.º 3 do artigo 171.º do Decreto-Lei n.º 176/2006, de 30 de agosto, na redação dada pelo presente diploma, apenas se aplica seis meses após as funcionalidades da base de dados terem sido estabelecidas e esse facto ter sido anunciado pela Agência.
 
-10 - Enquanto a Agência não puder garantir as funcionalidades da base de dados Eudravigilance, tal como descritas no artigo 24.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares da autorização de introdução no mercado devem, no prazo de 15 dias, a contar do conhecimento, notificar:
+10 - Enquanto a Agência não puder garantir as funcionalidades da base de dados Eudravigilance, tal como descritas no artigo 24.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares da autorização de introdução no mercado devem, no prazo de 15 dias, a contar do conhecimento, notificar:
 
 a) O INFARMED, I.P., de todas as suspeitas de reações adversas graves que ocorram em território nacional;
 
@@ -2191,23 +2241,23 @@ f) Os doentes.
 
 2 - O presente decreto-lei transpõe:
 
-a) A Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano, adiante designada por Diretiva n.º 2001/83;
+a) A Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano, adiante designada por Diretiva n.º 2001/83;
 
-b) O artigo 31.º da Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0098" title="Link para Directiva da Comunidade Europeia">2002/98/CE</a>, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, que estabelece normas de qualidade e segurança em relação à colheita, análise, processamento, armazenamento e distribuição de sangue humano e de componentes sanguíneos e que altera a Diretiva n.º 2001/83;
+b) O artigo 31.º da Diretiva n.º 2002/98/CE, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, que estabelece normas de qualidade e segurança em relação à colheita, análise, processamento, armazenamento e distribuição de sangue humano e de componentes sanguíneos e que altera a Diretiva n.º 2001/83;
 
-c) A Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0063" title="Link para Directiva da Comunidade Europeia">2003/63/CE</a>, da Comissão, de 25 de junho de 2003, que altera a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+c) A Diretiva n.º 2003/63/CE, da Comissão, de 25 de junho de 2003, que altera a Diretiva n.º 2001/83/CE;
 
-d) A Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0094" title="Link para Directiva da Comunidade Europeia">2003/94/CE</a>, da Comissão, de 8 de outubro de 2003, que estabelece princípios e diretrizes das boas práticas de fabrico de medicamentos para uso humano e de medicamentos experimentais para uso humano;
+d) A Diretiva n.º 2003/94/CE, da Comissão, de 8 de outubro de 2003, que estabelece princípios e diretrizes das boas práticas de fabrico de medicamentos para uso humano e de medicamentos experimentais para uso humano;
 
-e) A Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0024" title="Link para Directiva da Comunidade Europeia">2004/24/CE</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, que altera, em relação aos medicamentos tradicionais à base de plantas, a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+e) A Diretiva n.º 2004/24/CE, do Parlamento Europeu e do Conselho, de 31 de março de 2004, que altera, em relação aos medicamentos tradicionais à base de plantas, a Diretiva n.º 2001/83/CE;
 
-f) A Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0027" title="Link para Directiva da Comunidade Europeia">2004/27/CE</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, que alterou a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>.
+f) A Diretiva n.º 2004/27/CE, do Parlamento Europeu e do Conselho, de 31 de março de 2004, que alterou a Diretiva n.º 2001/83/CE.
 
-g) A Diretiva n.º <a href="eurlex.asp?ano=2008&id=308L0029" title="Link para Directiva da Comunidade Europeia">2008/29/CE</a>, do Parlamento Europeu e do Conselho, de 11 de março de 2008, que altera a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, que estabelece um código comunitário relativo aos medicamentos para uso humano, no que diz respeito às competências de execução atribuídas à Comissão;
+g) A Diretiva n.º 2008/29/CE, do Parlamento Europeu e do Conselho, de 11 de março de 2008, que altera a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano, no que diz respeito às competências de execução atribuídas à Comissão;
 
-h) A Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0120" title="Link para Directiva da Comunidade Europeia">2009/120/CE</a>, da Comissão, de 14 de setembro de 2009, que altera a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, que estabelece um código comunitário relativo aos medicamentos para uso humano no que diz respeito aos medicamentos de terapia avançada;
+h) A Diretiva n.º 2009/120/CE, da Comissão, de 14 de setembro de 2009, que altera a Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, que estabelece um código comunitário relativo aos medicamentos para uso humano no que diz respeito aos medicamentos de terapia avançada;
 
-i) A Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0084" title="Link para Directiva da Comunidade Europeia">2010/84/UE</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, que estabelece um código comunitário relativo aos medicamentos para uso humano.
+i) A Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano.
 
 3 - Os anexos ao presente decreto-lei fazem dele parte integrante.
 
@@ -2251,7 +2301,7 @@ b) «Acondicionamento primário», recipiente ou qualquer outra forma de acondic
 
 c) «Acondicionamento secundário», embalagem exterior em que o acondicionamento primário é colocado;
 
-d) «Agência», a Agência Europeia de Medicamentos, instituída pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
+d) «Agência», a Agência Europeia de Medicamentos, instituída pelo Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
 
 e) «Alteração dos termos de uma autorização de introdução no mercado», a alteração dos termos em que uma autorização de introdução no mercado de um medicamento foi concedida, desde que não seja qualificável como extensão;
 
@@ -2313,7 +2363,7 @@ gg) «Medicamento derivado do sangue ou do plasma humanos», medicamento prepara
 
 hh) «Medicamento de referência», medicamento que foi autorizado com base em documentação completa, incluindo resultados de ensaios farmacêuticos, pré-clínicos e clínicos;
 
-ii) «Medicamento de terapia avançada», produto definido no artigo 2.º do Regulamento (CE) n º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>, do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, e no n.º 2 da parte IV do anexo I ao presente decreto-lei;
+ii) «Medicamento de terapia avançada», produto definido no artigo 2.º do Regulamento (CE) n º 1394/2007, do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, e no n.º 2 da parte IV do anexo I ao presente decreto-lei;
 
 jj) «Medicamento equivalente», o medicamento tradicional à base de plantas que se caracteriza por possuir as mesmas substâncias ativas, independentemente dos excipientes utilizados, uma finalidade pretendida idêntica, uma dosagem e posologia equivalentes e uma via de administração idêntica à do medicamento tradicional à base de plantas a que o pedido se refere;
 
@@ -2327,7 +2377,7 @@ nn) «Medicamento homeopático», medicamento obtido a partir de substâncias de
 
 oo) «Medicamento imunológico», vacinas, toxinas e soros, incluindo, nomeadamente, qualquer produto administrado para produzir uma imunidade ativa ou passiva específica, bem como qualquer produto destinado a diagnosticar, induzir ou reduzir uma hipersensibilidade específica na resposta imunológica a um agente alergeno;
 
-pp) «Medicamento órfão», qualquer medicamento que, ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia">141/2000</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro de 1999, seja designado como tal;
+pp) «Medicamento órfão», qualquer medicamento que, ao abrigo do Regulamento (CE) n.º 141/2000, do Parlamento Europeu e do Conselho, de 16 de dezembro de 1999, seja designado como tal;
 
 qq) «Medicamento radiofarmacêutico», qualquer medicamento que, quando pronto para ser utilizado, contenha um ou vários radionuclidos ou isótopos radioativos destinados a diagnóstico ou a utilização terapêutica;
 
@@ -2511,7 +2561,7 @@ o) Cópia das autorizações de introdução no mercado do medicamento em paíse
 
 p) Indicação dos Estados membros em que tenha sido apresentado pedido de autorização de introdução no mercado para o medicamento em questão, incluindo cópias dos resumos das características dos medicamentos e dos folhetos informativos aí propostos ou autorizados;
 
-q) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia">141/2000</a>, do Parlamento Europeu e do Conselho, de 16 de dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
+q) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º 141/2000, do Parlamento Europeu e do Conselho, de 16 de dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
 
 r) [Revogada];
 
@@ -2637,7 +2687,7 @@ i) Data da revisão do texto.
 
 4 - Nos casos abrangidos pelo artigo seguinte, é permitida a aprovação de um resumo das características do medicamento idêntico ao do medicamento de referência, sem prejuízo de não ser permitida a divulgação, por qualquer forma, das partes do resumo das características do medicamento que se refiram às indicações ou à dosagem que ainda se encontrem protegidas por direitos de propriedade industrial na altura da comercialização do medicamento genérico.
 
-5 - O resumo das características de medicamentos incluídos na lista a que se refere o artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, deve incluir a menção «Medicamento sujeito a monitorização adicional», precedida do símbolo de cor preta referido no mesmo artigo e de uma frase explicativa normalizada a definir pelo INFARMED, I.P.
+5 - O resumo das características de medicamentos incluídos na lista a que se refere o artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, deve incluir a menção «Medicamento sujeito a monitorização adicional», precedida do símbolo de cor preta referido no mesmo artigo e de uma frase explicativa normalizada a definir pelo INFARMED, I.P.
 
 6 - Cada medicamento é acompanhado de um texto normalizado em que se solicite expressamente aos profissionais de saúde que notifiquem todas as suspeitas de reações adversas, em conformidade com o sistema nacional de notificação espontânea a que se refere o n.º 1 do artigo 172.º, através dos meios previstos no n.º 3 do mesmo artigo.
 
@@ -2845,7 +2895,7 @@ k) Cumpre as obrigações em matéria de farmacovigilância e assegura que as me
 
 l) Responsabiliza-se pela recolha de medicamentos e participa na sua execução, nos termos previstos no presente diploma;
 
-m) Assegura que as informações do medicamento se mantêm atualizadas em relação aos conhecimentos científicos mais recentes e incluem as conclusões da avaliação e as recomendações publicadas no portal europeu de medicamentos, a que se refere o artigo 26.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
+m) Assegura que as informações do medicamento se mantêm atualizadas em relação aos conhecimentos científicos mais recentes e incluem as conclusões da avaliação e as recomendações publicadas no portal europeu de medicamentos, a que se refere o artigo 26.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
 
 n) Apresenta ao INFARMED, I.P., mediante pedido e no prazo máximo de sete dias, uma cópia do dossiê principal do sistema de farmacovigilância.
 
@@ -3001,7 +3051,7 @@ b) A pessoa em favor da qual a transferência deva ser efetuada não esteja esta
 
 ###### Artigo 38.º — Alterações provisórias por motivos de saúde pública
 
-No caso de pandemia relacionada com um vírus, desde que devidamente reconhecida pela Organização Mundial de Saúde, ou no quadro da rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade Europeia, instituída pela Decisão n.º <a href="eurlex.asp?ano=1998&id=398D2119" title="Link para Decisão da Comunidade Europeia">2119/98/CE</a> do Parlamento Europeu e do Conselho, de 24 de setembro, o INFARMED, I.P., pode, a título excecional e temporário, tomar uma decisão provisória relativa a um pedido de alteração dos termos de uma autorização de introdução no mercado, sem prejuízo da apresentação de dados completos relativos à segurança e eficácia clínicas do medicamento e da aplicação paralela do procedimento previsto no presente decreto-lei.
+No caso de pandemia relacionada com um vírus, desde que devidamente reconhecida pela Organização Mundial de Saúde, ou no quadro da rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade Europeia, instituída pela Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho, de 24 de setembro, o INFARMED, I.P., pode, a título excecional e temporário, tomar uma decisão provisória relativa a um pedido de alteração dos termos de uma autorização de introdução no mercado, sem prejuízo da apresentação de dados completos relativos à segurança e eficácia clínicas do medicamento e da aplicação paralela do procedimento previsto no presente decreto-lei.
 
 ###### Artigo 39.º — Medidas urgentes de segurança
 
@@ -3067,7 +3117,7 @@ c) Todos os demais elementos relevantes para a elaboração do relatório de ava
 
 1 - Sem prejuízo do disposto no n.º 6, pode ser pedida a intervenção do Comité dos Medicamentos para Uso Humano da Agência (CHMP), sempre que ocorra uma das seguintes situações:
 
-a) Na sequência do parecer previsto no artigo anterior, o acordo entre os Estados membros envolvidos não for alcançado no seio do Grupo de Coordenação previsto no artigo 27.º da Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, na redação dada pela Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0084" title="Link para Directiva da Comunidade Europeia">2010/84/UE</a>, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, no prazo de 60 dias;
+a) Na sequência do parecer previsto no artigo anterior, o acordo entre os Estados membros envolvidos não for alcançado no seio do Grupo de Coordenação previsto no artigo 27.º da Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, na redação dada pela Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, no prazo de 60 dias;
 
 b) O interesse comunitário o justifique e o INFARMED, I.P., se proponha tomar decisão de alteração dos termos de uma autorização de introdução no mercado, ou da sua suspensão ou revogação;
 
@@ -4135,7 +4185,7 @@ c) Indicar os excipientes cujo conhecimento seja importante para uma utilizaçã
 
 6 - O presidente do órgão máximo do INFARMED, I.P., ouvida a comissão técnica especializada competente, pode decidir da omissão no folheto informativo de algumas indicações terapêuticas cuja difusão seja suscetível de trazer graves inconvenientes ao doente.
 
-7 - No caso dos medicamentos incluídos na lista referida no artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, é incluída a menção complementar: «Medicamento sujeito a monitorização adicional», a qual deve ser precedida pelo símbolo de cor preta referido no mesmo artigo e seguida por uma frase explicativa adequada e normalizada.
+7 - No caso dos medicamentos incluídos na lista referida no artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, é incluída a menção complementar: «Medicamento sujeito a monitorização adicional», a qual deve ser precedida pelo símbolo de cor preta referido no mesmo artigo e seguida por uma frase explicativa adequada e normalizada.
 
 8 - Todos os medicamentos são acompanhados por um texto normalizado no qual se solicita expressamente aos utentes que notifiquem todas as suspeitas de reações adversas ao seu médico, farmacêutico ou outro profissional de saúde, ou diretamente ao sistema nacional de notificação espontânea a que se refere o n.º 1 do artigo 172.º, pelos meios previstos no n.º 3 do mesmo preceito.
 
@@ -5113,7 +5163,7 @@ b) O nome, residência habitual, domicílio profissional, números de telefone e
 
 ###### Artigo 170.º-A — Portal nacional de medicamentos
 
-O INFARMED, I.P., cria e gere, na sua página eletrónica na Internet, um portal nacional de medicamentos, que deve estar ligado ao portal europeu de medicamentos, criado nos termos do artigo 26.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, no qual deve, no mínimo, publicar as seguintes informações:
+O INFARMED, I.P., cria e gere, na sua página eletrónica na Internet, um portal nacional de medicamentos, que deve estar ligado ao portal europeu de medicamentos, criado nos termos do artigo 26.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, no qual deve, no mínimo, publicar as seguintes informações:
 
 a) Relatórios de avaliação públicos e respetivos resumos;
 
@@ -5121,9 +5171,9 @@ b) Resumos das c-aracterísticas dos medicamentos e folhetos informativos;
 
 c) Resumos dos planos de gestão dos riscos para medicamentos autorizados em conformidade com o presente decreto-lei;
 
-d) A lista de medicamentos sujeitos a monitorização adicional referida no artigo 23.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
+d) A lista de medicamentos sujeitos a monitorização adicional referida no artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
 
-e) Informações sobre as diferentes formas de notificação de suspeitas de reações adversas a medicamentos às autoridades nacionais competentes pelos profissionais de saúde e pelos doentes, incluindo os formulários normalizados acessíveis em linha, referidos no artigo 25.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
+e) Informações sobre as diferentes formas de notificação de suspeitas de reações adversas a medicamentos às autoridades nacionais competentes pelos profissionais de saúde e pelos doentes, incluindo os formulários normalizados acessíveis em linha, referidos no artigo 25.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
 
 ###### Artigo 170.º-B — Divulgação de informações sobre farmacovigilância
 
@@ -5155,7 +5205,7 @@ a) Registar todas as suspeitas de reações adversas na União Europeia ou em pa
 
 b) Garantir que as notificações referidas na alínea anterior se encontram disponíveis num único ponto na União;
 
-c) Transmitir por meios eletrónicos à base de dados e à rede de tratamento de dados referida no artigo 24.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004 (base de dados Eudravigilance), informações sobre todas as suspeitas de reações adversas graves ocorridas na União Europeia e em países terceiros no prazo de 15 dias, a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido.
+c) Transmitir por meios eletrónicos à base de dados e à rede de tratamento de dados referida no artigo 24.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004 (base de dados Eudravigilance), informações sobre todas as suspeitas de reações adversas graves ocorridas na União Europeia e em países terceiros no prazo de 15 dias, a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido.
 
 d) Transmitir por meios eletrónicos à base de dados Eudravigilance informações sobre todas as suspeitas de reações adversas não graves ocorridas na União Europeia no prazo de 90 dias, a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido, sem prejuízo do disposto no n.º 3;
 
@@ -5169,7 +5219,7 @@ h) Tomar em consideração todas as notificações de suspeitas de reações adv
 
 2 - As suspeitas de reações adversas ocorridas no âmbito de ensaios clínicos são registadas e notificadas nos termos da Lei n.º 46/2004, de 19 de agosto.
 
-3 - No caso de medicamentos que contenham as substâncias ativas referidas na lista de publicações acompanhadas pela Agência nos termos do artigo 27.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares de autorização de introdução no mercado:
+3 - No caso de medicamentos que contenham as substâncias ativas referidas na lista de publicações acompanhadas pela Agência nos termos do artigo 27.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares de autorização de introdução no mercado:
 
 a) Estão dispensados de notificar à base de dados Eudravigilance as suspeitas de reações adversas incluídas na literatura médica inventariada;
 
@@ -5587,7 +5637,7 @@ i) O fornecimento de amostras gratuitas de medicamentos fora dos casos permitido
 
 4 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos da coima reduzidos a metade dos valores fixados nos números anteriores.
 
-5 - O disposto no presente artigo é aplicável sem prejuízo do disposto no n.º 3 do artigo 84.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
+5 - O disposto no presente artigo é aplicável sem prejuízo do disposto no n.º 3 do artigo 84.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
 
 6 - [Revogado].
 
@@ -5951,7 +6001,7 @@ Introdução e princípios gerais.
 
 (10) Os ensaios realizados com animais devem decorrer em conformidade com o disposto na legislação nacional e comunitária aplicável e respeitante à proteção dos animais utilizados para fins experimentais e outros fins científicos.
 
-(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1084" title="Link para Regulamento da Comunidade Europeia">1084/2003</a> ou (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a> da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
+(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º 1084/2003 ou (CE) n.º 1085/2003 da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
 
 O presente anexo divide-se em quatro partes distintas:
 
@@ -6021,7 +6071,7 @@ Os requisitos específicos para os diferentes tipos de pedidos são tratados na 
 
 1.6. - Avaliação do risco ambiental.
 
-Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na aceção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de abril que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, do Parlamento Europeu e do Conselho, de 12 de março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, do Conselho.
+Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na aceção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de abril que transpõe para a ordem jurídica interna a Diretiva n.º 2001/18/CE, do Parlamento Europeu e do Conselho, de 12 de março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Diretiva n.º 90/220/CEE, do Conselho.
 
 A informação relativa ao risco ambiental deve ser apresentada como apêndice ao módulo 1.
 
@@ -6343,7 +6393,7 @@ No que respeita aos medicamentos biológicos, entende-se por substâncias de bas
 
 Um medicamento biológico é um medicamento cuja substância ativa é uma substância biológica.
 
-Entende-se por substância biológica uma substância extraída ou produzida a partir de uma fonte biológica e cuja caracterização e definição de qualidade requerem a combinação de ensaios físicos, químicos e biológicos, em conjunto com o processo de fabrico e respetivo controlo. Devem considerar-se como medicamentos biológicos os seguintes medicamentos: medicamentos imunológicos e medicamentos derivados do sangue e plasma humanos, tal como definidos no presente diploma, os medicamentos abrangidos pelos n.os 1 e 2 do anexo ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a> e os medicamentos de terapia avançada definidos na parte IV do presente anexo.
+Entende-se por substância biológica uma substância extraída ou produzida a partir de uma fonte biológica e cuja caracterização e definição de qualidade requerem a combinação de ensaios físicos, químicos e biológicos, em conjunto com o processo de fabrico e respetivo controlo. Devem considerar-se como medicamentos biológicos os seguintes medicamentos: medicamentos imunológicos e medicamentos derivados do sangue e plasma humanos, tal como definidos no presente diploma, os medicamentos abrangidos pelos n.os 1 e 2 do anexo ao Regulamento (CE) n.º 726/2004 e os medicamentos de terapia avançada definidos na parte IV do presente anexo.
 
 Quaisquer outras substâncias utilizadas para o fabrico ou para a extração da ou das substâncias ativas, mas das quais esta(s) não é(são) diretamente derivada(s), como reagentes, meios de cultura, soro fetal de vitelo, aditivos e soluções-tampão envolvidas em cromatografia, etc., são denominadas matérias-primas.
 
@@ -6427,7 +6477,7 @@ Entende-se por «terminologia habitual», a utilizar na descrição dos componen
 
 - No que respeita a outras substâncias, a denominação comum ou, caso não exista, a denominação científica exata; as substâncias que não disponham de denominação comum nem de denominação científica exata devem ser descritas através de uma menção da origem e do modo como foram preparadas, complementada, se necessário, por outros elementos relevantes;
 
-- No que respeita às matérias corantes, a designação através do código «E» que lhes foi atribuído pela Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0035" title="Link para Directiva da Comunidade Europeia">2009/35/CE</a>, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à aproximação das legislações dos Estados membros respeitantes às matérias que podem ser adicionadas aos medicamentos tendo em vista a sua coloração ou na Diretiva <a href="eurlex.asp?ano=1994&id=394L0036" title="Link para Directiva da Comunidade Europeia">94/36/CE</a>, do Parlamento Europeu e do Conselho, de 30 de junho de 1994, relativa aos corantes para utilização nos géneros alimentícios, transpostos para a ordem jurídica interna pelo Decreto-Lei n.º 193/2000, de 18 de agosto, com a última redação resultante do Decreto-Lei n.º 166/2002, de 18 de julho.
+- No que respeita às matérias corantes, a designação através do código «E» que lhes foi atribuído pela Diretiva n.º 2009/35/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à aproximação das legislações dos Estados membros respeitantes às matérias que podem ser adicionadas aos medicamentos tendo em vista a sua coloração ou na Diretiva 94/36/CE, do Parlamento Europeu e do Conselho, de 30 de junho de 1994, relativa aos corantes para utilização nos géneros alimentícios, transpostos para a ordem jurídica interna pelo Decreto-Lei n.º 193/2000, de 18 de agosto, com a última redação resultante do Decreto-Lei n.º 166/2002, de 18 de julho.
 
 Por forma a especificar a «composição quantitativa» da ou das substâncias ativas do produto acabado, importa, dependendo da forma farmacêutica em questão, especificar a massa ou o número de unidades de atividade biológica por unidade de dose ou por unidade de massa ou volume, de cada substância ativa.
 
@@ -6491,7 +6541,7 @@ c) Devem ser apresentados a descrição, a documentação e os resultados dos es
 
 a) Todas as substâncias necessárias para fabricar o ou os excipientes devem ser indicadas, identificando em que fase do processo cada substância é utilizada. Devem ser fornecidas informações sobre a qualidade e o controlo dessas substâncias, bem como, informações que demonstram que as substâncias satisfazem os padrões adequados para o uso a que se destinam.
 
-Os corantes, em todos os casos, devem satisfazer os requisitos das Diretivas n.º <a href="eurlex.asp?ano=1978&id=378L0025" title="Link para Directiva da Comunidade Europeia">78/25/CEE</a> e/ou <a href="eurlex.asp?ano=1994&id=394L0036" title="Link para Directiva da Comunidade Europeia">94/36/CE</a>, respeitando os critérios de pureza estabelecidos no Decreto-Lei n.º 193/2000, de 18 de agosto, na redação resultante do Decreto-Lei n.º 166/2002, de 18 de julho.
+Os corantes, em todos os casos, devem satisfazer os requisitos das Diretivas n.º 78/25/CEE e/ou 94/36/CE, respeitando os critérios de pureza estabelecidos no Decreto-Lei n.º 193/2000, de 18 de agosto, na redação resultante do Decreto-Lei n.º 166/2002, de 18 de julho.
 
 b) Para cada excipiente, as especificações e as suas justificações devem ser detalhadas. Os procedimentos analíticos devem ser descritos e devidamente validados.
 
@@ -6811,7 +6861,7 @@ No entanto, os documentos podem ser conservados durante mais tempo se os requisi
 
 O promotor ou outro proprietário dos dados deve conservar toda a restante documentação relativa ao ensaio durante o período em que o medicamento é autorizado. Estes dados devem abranger: o protocolo do ensaio, incluindo a fundamentação, os objetivos e a conceção estatística e a metodologia do ensaio, as condições ao abrigo das quais este se processa e é gerido, bem como informações sobre o medicamento experimental, o medicamento de referência e/ou o placebo utilizados; os processos operativos normalizados; todos os pareceres escritos relativos ao protocolo e aos processos; a brochura do investigador; os formulários de notificação de casos relativos a cada um dos participantes no ensaio; o relatório final; o ou os certificados de auditoria, se disponíveis. O promotor ou proprietário subsequente deve conservar o relatório final durante cinco anos após a autorização do medicamento ter sido cancelada.
 
-Além dos ensaios realizados no território da Comunidade Europeia, o titular da autorização de introdução no mercado toma as medidas adicionais necessárias para arquivar a documentação em conformidade com o disposto na Lei n.º 46/2004, de 19 de agosto, e na Diretiva n.º <a href="eurlex.asp?ano=2005&id=305L0028" title="Link para Directiva da Comunidade Europeia">2005/28/CE</a> e aplica as orientações pormenorizadas.
+Além dos ensaios realizados no território da Comunidade Europeia, o titular da autorização de introdução no mercado toma as medidas adicionais necessárias para arquivar a documentação em conformidade com o disposto na Lei n.º 46/2004, de 19 de agosto, e na Diretiva n.º 2005/28/CE e aplica as orientações pormenorizadas.
 
 Deve ser documentada qualquer mudança de propriedade dos dados.
 
@@ -7117,9 +7167,9 @@ c) Avaliação e certificação.
 
 - O PMF deve ser atualizado e sujeito a nova certificação anualmente.
 
-- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a> da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>.
+- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º 1085/2003 da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º 726/2004.
 
-- As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a>.
+- As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º 1085/2003.
 
 - Numa segunda fase, no seguimento das disposições dos primeiro, segundo, terceiro e quarto travessões, a autoridade competente que concederá ou concedeu a autorização de introdução no mercado deve ter em conta a certificação, a nova certificação ou a alteração do PMF relativas ao ou aos medicamentos em causa.
 
@@ -7169,7 +7219,7 @@ c) Avaliação e certificação.
 
 - O disposto no primeiro travessão também se aplica a cada vacina que consista numa nova combinação de antigéneos, independentemente de um ou mais desses antigéneos fazerem ou não parte de vacinas já autorizadas na Comunidade.
 
-- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objeto de uma avaliação científica e técnica efetuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a>, da Comissão.
+- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objeto de uma avaliação científica e técnica efetuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º 1085/2003, da Comissão.
 
 No caso de uma avaliação positiva, a Agência emitirá um certificado de conformidade com a legislação comunitária para o VAMF. O certificado emitido é aplicável em toda a Comunidade.
 
@@ -7325,7 +7375,7 @@ No que respeita ao desenvolvimento da formulação, deve ser fornecido um resumo
 
 5 - Medicamentos órfãos.
 
-- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia">141/2000</a>, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excecionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
+- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º 141/2000, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excecionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
 
 - Quando um requerente de uma autorização de introdução no mercado para um medicamento órfão invocar as disposições do artigo 20.º e do ponto 1 da parte II do presente anexo (finalidade terapêutica já explorada), a utilização sistemática e documentada da substância em causa pode dizer respeito - como forma de derrogação
 
@@ -7333,7 +7383,7 @@ No que respeita ao desenvolvimento da formulação, deve ser fornecido um resumo
 
 ## Parte IV — Medicamentos de terapia avançada
 
-1 - Introdução. - Os pedidos de autorização de introdução no mercado relativos a medicamentos de terapia avançada, tal como definidos na alínea a) do n.º 1 do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>, devem respeitar os requisitos de apresentação (módulos 1, 2, 3, 4 e 5) descritos na parte i do presente anexo.
+1 - Introdução. - Os pedidos de autorização de introdução no mercado relativos a medicamentos de terapia avançada, tal como definidos na alínea a) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007, devem respeitar os requisitos de apresentação (módulos 1, 2, 3, 4 e 5) descritos na parte i do presente anexo.
 
 São aplicáveis os requisitos técnicos dos módulos 3, 4 e 5 relativos aos medicamentos biológicos descritos na parte i do presente anexo. Os requisitos específicos relativos a medicamentos de terapia avançada descritos nos n.os 3, 4 e 5 da presente parte explicam de que modo os requisitos constantes da parte i se aplicam aos medicamentos de terapia avançada. Estabeleceram-se ainda requisitos suplementares nos casos em que tal se afigurou adequado, tendo em conta as características específicas dos medicamentos de terapia avançada.
 
@@ -7345,7 +7395,7 @@ Os dados não clínicos e clínicos pertinentes disponíveis ou a experiência c
 
 Quaisquer desvios aos requisitos do presente anexo devem ser cientificamente fundamentados no módulo 2 do dossier de pedido de autorização. Caso se realize a análise do risco acima referida, esta deverá ser incluída e descrita no módulo 2. Neste caso, a metodologia adotada, a natureza dos riscos identificados e as implicações que a abordagem em função dos riscos terá para o programa de desenvolvimento e avaliação serão discutidos, devendo indicar-se quaisquer desvios aos requisitos do presente anexo decorrentes da análise do risco.
 
-2 - Definições. - Para efeitos do presente anexo, para além das definições constantes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>, são aplicáveis as definições estabelecidas nos n.os 2.1 e 2.2.
+2 - Definições. - Para efeitos do presente anexo, para além das definições constantes do Regulamento (CE) n.º 1394/2007, são aplicáveis as definições estabelecidas nos n.os 2.1 e 2.2.
 
 2.1 - Medicamento de terapia génica. - Entende-se por medicamento de terapia génica um medicamento biológico com as seguintes características:
 
@@ -7361,13 +7411,13 @@ a) Contém ou consiste em células ou tecidos que foram sujeitos a manipulação
 
 b) É apresentado como tendo propriedades que permitem o tratamento, a prevenção ou o diagnóstico de uma doença no ser humano, ou é usado ou administrado tendo em vista esse fim, através da ação farmacológica, imunológica ou metabólica das suas células ou dos seus tecidos.
 
-Para efeitos da alínea a), não são consideradas como manipulações substanciais as manipulações constantes do anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>.
+Para efeitos da alínea a), não são consideradas como manipulações substanciais as manipulações constantes do anexo i do Regulamento (CE) n.º 1394/2007.
 
 3 - Requisitos específicos no que respeita ao módulo 3:
 
 3.1 - Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada. - Deve apresentar-se uma descrição do sistema de rastreabilidade que o titular da autorização de introdução no mercado deve criar e manter para assegurar a rastreabilidade do medicamento em causa e das respetivas substâncias de base e matérias-primas, incluindo todas as substâncias que entram em contacto com as células ou tecidos que possa conter, ao longo do seu percurso desde a origem, passando pelo fabrico, embalagem, armazenagem e transporte, até à entrega ao hospital, à instituição ou ao consultório particular onde o medicamento é utilizado.
 
-O sistema de rastreabilidade deve caracterizar-se pela complementaridade e pela compatibilidade com os requisitos estabelecidos na Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0023" title="Link para Directiva da Comunidade Europeia">2004/23/CE</a>, do Parlamento Europeu e do Conselho, de 31 de março, no que respeita às células e aos tecidos de origem humana com exceção de células sanguíneas, e na Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0098" title="Link para Directiva da Comunidade Europeia">2002/98/CE</a>, no que respeita às células sanguíneas humanas.
+O sistema de rastreabilidade deve caracterizar-se pela complementaridade e pela compatibilidade com os requisitos estabelecidos na Diretiva n.º 2004/23/CE, do Parlamento Europeu e do Conselho, de 31 de março, no que respeita às células e aos tecidos de origem humana com exceção de células sanguíneas, e na Diretiva n.º 2002/98/CE, no que respeita às células sanguíneas humanas.
 
 3.2 - Requisitos específicos aplicáveis aos medicamentos de terapia génica:
 
@@ -7415,7 +7465,7 @@ São considerados matérias-primas os materiais utilizados no fabrico da substâ
 
 3.3.2.1 - Substâncias de base:
 
-a) Deve fornecer-se informação resumida sobre a dádiva, a colheita e a análise dos tecidos e células de origem humana utilizados como substâncias de base realizadas em conformidade com a Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0023" title="Link para Directiva da Comunidade Europeia">2004/23/CE</a>. A utilização de tecidos ou células doentes (por exemplo, tecido cancerígeno) enquanto substâncias de base deve ser fundamentada;
+a) Deve fornecer-se informação resumida sobre a dádiva, a colheita e a análise dos tecidos e células de origem humana utilizados como substâncias de base realizadas em conformidade com a Diretiva n.º 2004/23/CE. A utilização de tecidos ou células doentes (por exemplo, tecido cancerígeno) enquanto substâncias de base deve ser fundamentada;
 
 b) Caso se proceda à junção de populações de células alogénicas, devem descrever-se as estratégias de junção e as medidas tomadas para garantir a rastreabilidade;
 
@@ -7457,11 +7507,11 @@ e) Sempre que uma estrutura tridimensional faz parte da função prevista, o est
 
 3.4 - Requisitos específicos aplicáveis aos medicamentos de terapia avançada que contenham dispositivos:
 
-3.4.1 - Medicamento de terapia avançada que contém dispositivos, em conformidade com o artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>. - Deve apresentar-se uma descrição das características físicas e do desempenho do produto e uma descrição dos métodos de conceção do produto.
+3.4.1 - Medicamento de terapia avançada que contém dispositivos, em conformidade com o artigo 7.º do Regulamento (CE) n.º 1394/2007. - Deve apresentar-se uma descrição das características físicas e do desempenho do produto e uma descrição dos métodos de conceção do produto.
 
 Deve descrever-se a interação e a compatibilidade entre genes, células e ou tecidos e os componentes estruturais.
 
-3.4.2 - Medicamentos combinados de terapia avançada, na aceção da alínea d) do n.º 1 do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1394" title="Link para Regulamento da Comunidade Europeia">1394/2007</a>. - São aplicáveis, no que diz respeito à estrutura celular ou tecidular dos medicamentos combinados de terapia avançada, os requisitos específicos relativos aos medicamentos de terapia celular somática e aos produtos de engenharia de tecidos estabelecidos no n.º 3.3 e, no que respeita às células geneticamente modificadas, os requisitos específicos relativos aos medicamentos de terapia génica estabelecidos no n.º 3.2.
+3.4.2 - Medicamentos combinados de terapia avançada, na aceção da alínea d) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007. - São aplicáveis, no que diz respeito à estrutura celular ou tecidular dos medicamentos combinados de terapia avançada, os requisitos específicos relativos aos medicamentos de terapia celular somática e aos produtos de engenharia de tecidos estabelecidos no n.º 3.3 e, no que respeita às células geneticamente modificadas, os requisitos específicos relativos aos medicamentos de terapia génica estabelecidos no n.º 3.2.
 
 O dispositivo médico ou o dispositivo médico implantável ativo pode fazer parte integrante da substância ativa. O dispositivo médico ou o dispositivo médico implantável ativo é considerado parte integrante do medicamento final nos casos em que são combinados com as células no momento do fabrico, da aplicação ou da administração dos produtos finais.
 
@@ -7471,13 +7521,13 @@ Esta informação deve incluir:
 
 a) Informação sobre a escolha do dispositivo médico ou do dispositivo médico implantável ativo e a função a que se destina, bem como uma demonstração da compatibilidade do dispositivo com outros componentes do medicamento;
 
-b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo i da Diretiva n.º <a href="eurlex.asp?ano=1993&id=393L0042" title="Link para Directiva da Comunidade Europeia">93/42/CEE</a>, do Conselho, ou da conformidade do dispositivo médico implantável ativo com os requisitos essenciais estabelecidos no anexo n.º 1 da Diretiva n.º <a href="eurlex.asp?ano=1990&id=390L0385" title="Link para Directiva da Comunidade Europeia">90/385/CEE</a>, do Conselho;
+b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo i da Diretiva n.º 93/42/CEE, do Conselho, ou da conformidade do dispositivo médico implantável ativo com os requisitos essenciais estabelecidos no anexo n.º 1 da Diretiva n.º 90/385/CEE, do Conselho;
 
-c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão;
+c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Diretiva n.º 2003/32/CE, da Comissão;
 
-d) Se for caso disso, os resultados de qualquer avaliação do dispositivo médico ou do dispositivo médico implantável ativo por um organismo notificado em conformidade com a Diretiva n.º <a href="eurlex.asp?ano=1993&id=393L0042" title="Link para Directiva da Comunidade Europeia">93/42/CEE</a> ou a Diretiva n.º <a href="eurlex.asp?ano=1990&id=390L0385" title="Link para Directiva da Comunidade Europeia">90/385/CEE</a>.
+d) Se for caso disso, os resultados de qualquer avaliação do dispositivo médico ou do dispositivo médico implantável ativo por um organismo notificado em conformidade com a Diretiva n.º 93/42/CEE ou a Diretiva n.º 90/385/CEE.
 
-A pedido da autoridade competente que avalia o pedido, o organismo notificado que realizou a avaliação prevista na alínea d) deste número deve disponibilizar quaisquer informações relativas aos resultados da avaliação nos termos da Diretiva n.º <a href="eurlex.asp?ano=1993&id=393L0042" title="Link para Directiva da Comunidade Europeia">93/42/CEE</a> ou Diretiva n.º <a href="eurlex.asp?ano=1990&id=390L0385" title="Link para Directiva da Comunidade Europeia">90/385/CEE</a>, nomeadamente informações e documentos constantes do pedido de avaliação de conformidade em causa, que sejam necessários para efeitos da avaliação do medicamento combinado de terapia avançada no seu conjunto.
+A pedido da autoridade competente que avalia o pedido, o organismo notificado que realizou a avaliação prevista na alínea d) deste número deve disponibilizar quaisquer informações relativas aos resultados da avaliação nos termos da Diretiva n.º 93/42/CEE ou Diretiva n.º 90/385/CEE, nomeadamente informações e documentos constantes do pedido de avaliação de conformidade em causa, que sejam necessários para efeitos da avaliação do medicamento combinado de terapia avançada no seu conjunto.
 
 4 - Requisitos específicos no que respeita ao módulo 4:
 

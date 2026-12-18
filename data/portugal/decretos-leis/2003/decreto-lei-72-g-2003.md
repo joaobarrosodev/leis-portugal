@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/72-g/2003/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156295301
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156295301
-  retrieved_at: '2026-10-22T12:38:31Z'
+  retrieved_at: '2026-12-18T10:11:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 9b40a58fe60381534c37412bdf46705ef05093b390c00e02dd293ecce82883b6
+  source_sha256: bee91db8e575d58cf3774b298946bf13e981cd1c66ab8b67e49b8797857d10b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:31Z'
+  generated_at: '2026-12-18T10:11:23Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-72-g-2003.versoes.json.
 reuse:
   status: permitted
@@ -135,6 +135,10 @@ relationships:
   target: celex:32002L0016
   label: null
   source: http://data.europa.eu/eli/dir/2002/16/oj
+- type: transposes
+  target: celex:32002L0016
+  label: null
+  source: null
 article_structure:
   article_count: 13
   section_count: 2
@@ -144,16 +148,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:31Z'
+  checked_at: '2026-12-18T10:11:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 72-G/2003
-
-Decreto-Lei n.º 72-G/2003
-
-de 14 de Abril
 
 O Decreto-Lei n.º 193/88, de 30 de Maio, estabelece os princípios gerais a que devem obedecer os materiais e objectos destinados a entrar em contacto com os géneros alimentícios, remetendo para legislação posterior a regulamentação dos limites específicos de migração de certos constituintes ou grupos de constituintes para os géneros alimentícios.
 
@@ -165,11 +165,11 @@ Realizaram-se ensaios para avaliar quais as tendências de migração destas sub
 
 A fim de evitar riscos para a saúde humana, bem como obstáculos à livre circulação de bens é necessário regulamentar a utilização e ou presença de «BADGE», «BFDGE» e «NOGE» em materiais e objectos de plástico, em revestimentos de superfície, tais como vernizes, lacas e tintas, assim como em adesivos.
 
-Nestes termos, a Comissão adoptou a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0061" title="Link para Directiva da Comunidade Europeia">2001/61/CE</a>, da Comissão, de 8 de Agosto, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios.
+Nestes termos, a Comissão adoptou a Directiva n.º 2001/61/CE, da Comissão, de 8 de Agosto, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios.
 
-Porém, à luz dos novos requisitos técnicos, a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0061" title="Link para Directiva da Comunidade Europeia">2001/61/CE</a>, da Comissão, de 8 de Agosto, foi revogada, por razões de clareza, pela Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0016" title="Link para Directiva da Comunidade Europeia">2002/16/CE</a>, da Comissão, de 20 de Fevereiro, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios.
+Porém, à luz dos novos requisitos técnicos, a Directiva n.º 2001/61/CE, da Comissão, de 8 de Agosto, foi revogada, por razões de clareza, pela Directiva n.º 2002/16/CE, da Comissão, de 20 de Fevereiro, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios.
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0016" title="Link para Directiva da Comunidade Europeia">2002/16/CE</a>, da Comissão, de 20 de Fevereiro, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios, estabelecendo as normas relativas à utilização e ou presença de «BADGE», «BFDGE» e «NOGE», bem como alguns dos seus derivados, nos materiais e objectos destinados a entrar em contacto com géneros alimentícios, fixando igualmente, os respectivos limites de migração específica.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 2002/16/CE, da Comissão, de 20 de Fevereiro, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios, estabelecendo as normas relativas à utilização e ou presença de «BADGE», «BFDGE» e «NOGE», bem como alguns dos seus derivados, nos materiais e objectos destinados a entrar em contacto com géneros alimentícios, fixando igualmente, os respectivos limites de migração específica.
 
 Assim:
 
@@ -177,7 +177,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0016" title="Link para Directiva da Comunidade Europeia">2002/16/CE</a> da Comissão, de 20 de Fevereiro de 2002, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 2002/16/CE da Comissão, de 20 de Fevereiro de 2002, relativa à utilização de determinados derivados epoxídicos em materiais e objectos destinados a entrar em contacto com géneros alimentícios.
 
 ###### Artigo 2.º — Âmbito
 

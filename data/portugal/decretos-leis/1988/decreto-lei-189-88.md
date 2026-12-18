@@ -126,7 +126,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/189/1988/p/cons/20070531/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-211712488
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-211712488
-  retrieved_at: '2026-10-22T12:56:14Z'
+  retrieved_at: '2026-12-18T10:03:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -137,7 +137,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:56:14Z'
+  generated_at: '2026-12-18T10:03:04Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-189-88.versoes.json.
 reuse:
   status: permitted
@@ -185,6 +185,10 @@ relationships:
   label: Altera Anexo II
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2007-638769
   date: '2007-05-31'
+- type: cites
+  target: celex:31986R3301
+  label: null
+  source: null
 article_structure:
   article_count: 35
   section_count: 14
@@ -194,7 +198,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:56:14Z'
+  checked_at: '2026-12-18T10:03:04Z'
   warnings: []
   errors: []
 ---
@@ -221,7 +225,7 @@ Em sintonia, o Governo veio, oportunamente, alargar o conceito de autoprodutor a
 
 Pelo presente decreto-lei, o Governo altera, criando regime especial, o artigo 4.º, alínea a), da Lei n.º 46/77, de 8 de Julho, circunscrita esta alteração aos propósitos específicos deste diploma.
 
-3. Mais recentemente, a aprovação do programa comunitário VALOREN, criado pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R3301" title="Link para Regulamento da Comunidade Europeia">3301/86</a>, de 27 de Outubro, veio pôr de novo em foco esta questão.
+3. Mais recentemente, a aprovação do programa comunitário VALOREN, criado pelo Regulamento (CEE) n.º 3301/86, de 27 de Outubro, veio pôr de novo em foco esta questão.
 
 Efectivamente, o aproveitamento daquele programa em Portugal só será possível pelo acesso de pequenos produtores à actividade de produção de energia eléctrica, através de um processo mais expedito que o até agora existente, bem como da criação de condições que permitam a viabilização económica de pequenas unidades produtoras comprovadamente eficientes.
 
@@ -632,6 +636,8 @@ Referendado em 16 de Maio de 1988.
 O Primeiro-Ministro, Aníbal António Cavaco Silva.
 
 ## Anexo I — Regulamento para Autorização das Instalações de Produção de Energia Eléctrica Integradas no Sistema Eléctrico Independente e Baseadas na Utilização de Recursos Renováveis
+
+> Nota: [Artigo 24.º, Decreto-Lei n.º 312/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2001-576278) Revoga as disposições previstas nos artigos 2.º, 5.º, 7.º e 8.º do presente anexo, quando quando aplicáveis à informação, gestão, atribuição e caducidade dos pontos de recepção.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 168/99 - Diário da República n.º 115/1999, Série I-A de 1999-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), em vigor a partir de 1999-05-23
 

@@ -67,7 +67,7 @@ source:
   metadata_url: https://data.dre.pt/eli/resolconsmin/92/1999/p/cons/19990930/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/1999-200672673
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/1999-200672673
-  retrieved_at: '2026-10-22T12:52:23Z'
+  retrieved_at: '2026-12-18T10:34:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -78,7 +78,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:52:23Z'
+  generated_at: '2026-12-18T10:34:36Z'
   notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-92-99.versoes.json.
 reuse:
   status: permitted
@@ -142,14 +142,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:52:23Z'
+  checked_at: '2026-12-18T10:34:36Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 92/99
-
-Resolução do Conselho de Ministros n.º 92/99
 
 A Assembleia Municipal de Viana do Castelo aprovou, em 21 de Julho de 1998, o Plano de Urbanização da Cidade de Viana do Castelo.
 

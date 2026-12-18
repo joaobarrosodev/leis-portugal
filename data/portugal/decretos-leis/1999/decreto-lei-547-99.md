@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/547/1999/p/cons/20201103/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-147524007
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-147524007
-  retrieved_at: '2026-10-22T13:30:10Z'
+  retrieved_at: '2026-12-18T10:08:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-20T00:00:00Z'
 integrity:
-  source_sha256: 79baf4e3ce3b8cc32c721bb5d7bd8e6e1f7efd73b14d31174158f442ced9fcb3
+  source_sha256: e644136ec96da12432477f6fde8655be8cee2ff6009f8d45facd30d9b49575b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:30:10Z'
+  generated_at: '2026-12-18T10:08:09Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-547-99.versoes.json.
 reuse:
   status: permitted
@@ -133,18 +133,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:30:10Z'
+  checked_at: '2026-12-18T10:08:09Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 547/99
 
-Decreto-Lei n.º 547/99
-
-de 14 de Dezembro
-
-Na sequência de graves acidentes ocorridos em navios de passageiros que provocaram enormes perdas de vidas humanas, a União Europeia aprovou a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0041" title="Link para Directiva da Comunidade Europeia">98/41/CE</a>, do Conselho, de 18 de Junho, que visa aumentar a segurança do transporte marítimo de pessoas e facilitar as operações de busca e salvamento marítimo.
+Na sequência de graves acidentes ocorridos em navios de passageiros que provocaram enormes perdas de vidas humanas, a União Europeia aprovou a Directiva n.º 98/41/CE, do Conselho, de 18 de Junho, que visa aumentar a segurança do transporte marítimo de pessoas e facilitar as operações de busca e salvamento marítimo.
 
 Para atingir tais objectivos, a directiva obriga à contagem e ao registo das pessoas que viajem em navios de passageiros que operem de ou para portos comunitários e à disponibilização desses dados às entidades responsáveis pela busca e salvamento marítimo em caso de acidente.
 
@@ -155,6 +151,8 @@ Foram ouvidos os órgãos de governo próprios das Regiões Autónomas.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
 
 ###### Artigo 1.º — Objecto e campo de aplicação
 

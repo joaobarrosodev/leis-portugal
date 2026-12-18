@@ -54,61 +54,6 @@
      "date": "2009-07-05"
     }
    ]
-  },
-  {
-   "date": "2009-08-03",
-   "future": false,
-   "acts": [
-    {
-     "id": "pt:dre:493035:por",
-     "title": "Declaração de Rectificação n.º 56/2009",
-     "published": "2009-08-03",
-     "dre_path": "/dr/detalhe/declaracao-rectificacao/56-2009-493035"
-    }
-   ],
-   "changes": [
-    "Retifica Artigo 3.º",
-    "Retifica Artigo 3.º",
-    "Retifica Artigo 3.º",
-    "Altera Artigo 3.º",
-    "Altera Artigo Anexo — Certidão a que se refere o artigo 5.º"
-   ],
-   "consolidated_by": "leis-portugal (consolidacao/camada1.py, linha 9 «dre»): sobre a versão consolidada pelo DRE",
-   "fragments": [
-    "213499682",
-    "213499683",
-    "213499684",
-    "213499685",
-    "19652e9f9a7b7430",
-    "213499687",
-    "213499688",
-    "213499689",
-    "213499690",
-    "213499691",
-    "213499692",
-    "213499693",
-    "213499694",
-    "213499695",
-    "213499696",
-    "213499697",
-    "213499698",
-    "213499699",
-    "213499700",
-    "213499701",
-    "213499702",
-    "213499703",
-    "213499704",
-    "213499705",
-    "213499706",
-    "213499707",
-    "213499708",
-    "213499709",
-    "213499710",
-    "213499711",
-    "213499712",
-    "213499713",
-    "c6f455f24059de8e"
-   ]
   }
  ],
  "fragments": {
@@ -118,7 +63,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 25/2009\n\nde 5 de Junho\n\nEstabelece o regime jurídico da emissão e da execução de decisões de apreensão de bens ou elementos de prova na União Europeia, em cumprimento da Decisão Quadro n.º <a href=\"eurlex.asp?ano=2003&id=32003F0577\" title=\"Link para Decisão da Comunidade Europeia\">2003/577/JAI</a>, do Conselho, de 22 de Julho de 2003.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 49.º, Lei n.º 88/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/88-2017-108028570) revoga o presente diploma, no que respeita à execução das decisões de apreensão de elementos de prova,"
+   "markdown": "Lei n.º 25/2009\n\nde 5 de Junho\n\nEstabelece o regime jurídico da emissão e da execução de decisões de apreensão de bens ou elementos de prova na União Europeia, em cumprimento da Decisão Quadro n.º 2003/577/JAI, do Conselho, de 22 de Julho de 2003.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 49.º, Lei n.º 88/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/88-2017-108028570) revoga o presente diploma, no que respeita à execução das decisões de apreensão de elementos de prova,"
   },
   "213499683": {
    "fragment_id": "213497692",
@@ -134,7 +79,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei estabelece o regime jurídico da emissão e transmissão, pelas autoridades judiciárias portuguesas, de decisões de apreensão para efeitos de recolha de elementos de prova ou de subsequente perda de bens no âmbito de um processo penal, tendo em vista o seu reconhecimento e execução em outro Estado membro da União Europeia.\n\n2 - A presente lei estabelece também o regime jurídico do reconhecimento e da execução em Portugal das decisões de apreensão tomadas por uma autoridade judiciária de outro Estado membro da União Europeia no âmbito de um processo penal, para efeitos de recolha de elementos de prova ou de subsequente perda de bens.\n\n3 - A execução na União Europeia das decisões de apreensão de bens ou de elementos de prova é baseada no princípio do reconhecimento mútuo e realizada em conformidade com o disposto na Decisão Quadro n.º <a href=\"eurlex.asp?ano=2003&id=32003F0577\" title=\"Link para Decisão da Comunidade Europeia\">2003/577/JAI</a>, do Conselho, de 22 de Julho."
+   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei estabelece o regime jurídico da emissão e transmissão, pelas autoridades judiciárias portuguesas, de decisões de apreensão para efeitos de recolha de elementos de prova ou de subsequente perda de bens no âmbito de um processo penal, tendo em vista o seu reconhecimento e execução em outro Estado membro da União Europeia.\n\n2 - A presente lei estabelece também o regime jurídico do reconhecimento e da execução em Portugal das decisões de apreensão tomadas por uma autoridade judiciária de outro Estado membro da União Europeia no âmbito de um processo penal, para efeitos de recolha de elementos de prova ou de subsequente perda de bens.\n\n3 - A execução na União Europeia das decisões de apreensão de bens ou de elementos de prova é baseada no princípio do reconhecimento mútuo e realizada em conformidade com o disposto na Decisão Quadro n.º 2003/577/JAI, do Conselho, de 22 de Julho."
   },
   "213499685": {
    "fragment_id": "213497694",
@@ -350,7 +295,7 @@
    "heading": "Artigo 18.º — Casos especiais de transmissão",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 18.º — Casos especiais de transmissão\n\nCaso o Reino Unido ou a Irlanda o declarem, nos termos e para os efeitos a que se refere o n.º 2 do artigo 4.º da Decisão Quadro n.º <a href=\"eurlex.asp?ano=2003&id=32003F0577\" title=\"Link para Decisão da Comunidade Europeia\">2003/577/JAI</a>, do Conselho, de 22 de Julho, as transmissões a que se refere o artigo 6.º desta lei são efectuadas através da ou das autoridades centrais especificadas em tais declarações."
+   "markdown": "###### Artigo 18.º — Casos especiais de transmissão\n\nCaso o Reino Unido ou a Irlanda o declarem, nos termos e para os efeitos a que se refere o n.º 2 do artigo 4.º da Decisão Quadro n.º 2003/577/JAI, do Conselho, de 22 de Julho, as transmissões a que se refere o artigo 6.º desta lei são efectuadas através da ou das autoridades centrais especificadas em tais declarações."
   },
   "213499712": {
    "fragment_id": "213497721",
@@ -375,29 +320,13 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "## Anexo — Certidão a que se refere o artigo 5.º\n\n(ver documento original)"
-  },
-  "19652e9f9a7b7430": {
-   "fragment_id": null,
-   "type": null,
-   "heading": "Artigo 3.º — Âmbito de aplicação",
-   "in_force_from": "2009-08-03",
-   "changed_by": [
-    "Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.",
-    "Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.",
-    "Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.",
-    "Alterado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03."
-   ],
-   "markdown": "###### Artigo 3.º — Âmbito de aplicação\n\n1 - São reconhecidas e executadas, sem controlo da dupla incriminação do facto, as decisões de apreensão tomadas no âmbito de processos penais que respeitem às seguintes infracções, desde que, de acordo com a legislação do Estado de emissão, estas sejam puníveis com pena privativa da liberdade de duração máxima não inferior a três anos:\n\na) Associação criminosa;\n\nb) Terrorismo;\n\nc) Tráfico de seres humanos;\n\nd) Exploração sexual de menores e pornografia de menores;\n\ne) Tráfico de estupefacientes e de substâncias psicotrópicas;\n\nf) Tráfico de armas, munições e explosivos;\n\ng) Corrupção;\n\nh) Fraude na obtenção ou desvio de subsídio ou subvenção, incluindo a fraude lesiva dos interesses financeiros das Comunidades Europeias na acepção da Convenção, de 26 de Julho de 1995, relativa à protecção dos interesses financeiros das Comunidades Europeias;\n\ni) Branqueamento de produtos do crime;\n\nj) Contrafacção de moeda, incluindo o euro;\n\nl) Cibercriminalidade;\n\nm) Crimes contra o ambiente, incluindo o tráfico de espécies animais ameaçadas e de espécies e variedades vegetais ameaçadas;\n\nn) Auxílio à entrada e à permanência de imigrantes ilegais;\n\no) Homicídio e ofensas à integridade física graves ou qualificadas;\n\np) Tráfico de órgãos e tecidos humanos;\n\nq) Rapto, sequestro e tomada de reféns;\n\nr) Racismo e xenofobia;\n\ns) Roubo;\n\nt) Tráfico de bens culturais, incluindo antiguidades e obras de arte;\n\nu) Burla;\n\nv) Coação ou extorsão;\n\nx) Contrafacção, imitação e uso ilegal de marca ou de produtos;\n\nz) Falsificação de documentos administrativos e respectivo tráfico;\n\naa) Falsificação de meios de pagamento;\n\nab) Tráfico de substâncias hormonais e outros estimuladores de crescimento;\n\nac) Tráfico de materiais nucleares ou radioactivos;\n\nad) Tráfico de veículos furtados ou roubados;\n\nae) Violação;\n\naf) Incêndio provocado;\n\nag) Crimes abrangidos pela jurisdição do Tribunal Penal Internacional;\n\nah) Desvio de avião ou navio;\n\nai) Sabotagem.\n\n2 - Ressalvado o disposto no n.º 4 do artigo 8.º, no que respeita às situações não previstas no número anterior só são admissíveis o reconhecimento e a execução pelas autoridades judiciárias portuguesas das decisões de apreensão se os factos em causa constituírem infracção punível pela lei portuguesa, independentemente dos seus elementos constitutivos ou da sua qualificação no direito do Estado de emissão.\n\n3 - Também no que respeita às situações não previstas no n.º 1, só são admissíveis o reconhecimento e a execução pelas autoridades judiciárias portuguesas das decisões de apreensão para efeitos de subsequente perda de bens se a lei portuguesa permitir a apreensão em processo pelos factos em causa, independentemente dos seus elementos constitutivos ou da sua qualificação no direito do Estado de emissão.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.\n\n> Alterado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03."
-  },
-  "c6f455f24059de8e": {
-   "fragment_id": null,
-   "type": null,
-   "heading": "Anexo — Certidão a que se refere o artigo 5.º",
-   "in_force_from": "2009-08-03",
-   "changed_by": [
-    "Alterado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03."
-   ],
-   "markdown": "## Anexo — Certidão a que se refere o artigo 5.º\n\n[(ver documento original)](https://files.diariodarepublica.pt/1s/2009/08/14800/0498304985.pdf)\n\n> Alterado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 56/2009",
+   "date": "2009-07-05",
+   "published": "2009-08-03"
+  }
+ ]
 }

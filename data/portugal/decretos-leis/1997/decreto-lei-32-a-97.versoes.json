@@ -21,6 +21,25 @@
     "870590566",
     "870590568"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "870590559",
+    "870590560",
+    "870590561",
+    "870590562",
+    "870590563",
+    "870590564",
+    "870590565",
+    "870590566",
+    "870590567",
+    "870590568"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -30,7 +49,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 32-A/97\n\nde 28 de Janeiro\n\nAs encefalopatias espongiformes constituem quadros nosológicos de extrema gravidade, quer no animal, quer no homem, não sendo conhecido, por enquanto, qualquer tratamento.\n\nApesar de limitados, os conhecimentos científicos actuais levam a considerar a possibilidade de transmissão dos agentes infectantes, entre espécies animais e do animal ao homem, assim como o aparecimento de uma nova variante da doença de Creutzfeld-Jakob; razões de saúde pública exigem assim a adopção de medidas preventivas no sentido de se garantir a qualidade e segurança dos alimentos e bens de consumo público através de restrições de utilização de matéria-prima de origem bovina.\n\nEstas medidas entroncam, aliás, nas Decisões da Comissão n.º 96/239/CE, de 27 de Março de 1996, recentemente alterada pela Decisão da Comissão n.º 96/362/CE, de 11 de Junho de 1996, e 96/449/CE, de 18  de Julho  de 1996, e na Conclusão do Conselho de Ministros da Saúde n.º 96/C/194/01, de 18 de Junho de 1996, relativa a determinadas medidas de emergência em matéria de protecção contra a encefalopatia espongiforme dos bovinos, que proíbem o Reino Unido de expedir do seu território bovinos e seus derivados orgânicos e transformados e, simultaneamente, impõem aos demais Estados membros a adopção de medidas internas que se conformem com aquela proibição, assim como com a situação epidemiológica do país no respeitante a encefalopatias espongiformes, bem como nas recomendações constantes dos pareceres da Organização Mundial de Saúde e da Agência Europeia de Avaliação dos Medicamentos.\n\nAs medidas adoptadas pelo presente diploma serão revistas em função de evolução natural da doença e dos conhecimentos científicos.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 12.º, Decreto-Lei n.º 387/98 - Diário da República n.º 280/1998, Série I-A de 1998-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1998-222073) São revogadas as disposições do presente decreto-lei, que contrariem o disposto no [Decreto-Lei n.º 387/98, de 4 de dezembro](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1998-222073)"
+   "markdown": "As encefalopatias espongiformes constituem quadros nosológicos de extrema gravidade, quer no animal, quer no homem, não sendo conhecido, por enquanto, qualquer tratamento.\n\nApesar de limitados, os conhecimentos científicos actuais levam a considerar a possibilidade de transmissão dos agentes infectantes, entre espécies animais e do animal ao homem, assim como o aparecimento de uma nova variante da doença de Creutzfeld-Jakob; razões de saúde pública exigem assim a adopção de medidas preventivas no sentido de se garantir a qualidade e segurança dos alimentos e bens de consumo público através de restrições de utilização de matéria-prima de origem bovina.\n\nEstas medidas entroncam, aliás, nas Decisões da Comissão n.º 96/239/CE, de 27 de Março de 1996, recentemente alterada pela Decisão da Comissão n.º 96/362/CE, de 11 de Junho de 1996, e 96/449/CE, de 18  de Julho  de 1996, e na Conclusão do Conselho de Ministros da Saúde n.º 96/C/194/01, de 18 de Junho de 1996, relativa a determinadas medidas de emergência em matéria de protecção contra a encefalopatia espongiforme dos bovinos, que proíbem o Reino Unido de expedir do seu território bovinos e seus derivados orgânicos e transformados e, simultaneamente, impõem aos demais Estados membros a adopção de medidas internas que se conformem com aquela proibição, assim como com a situação epidemiológica do país no respeitante a encefalopatias espongiformes, bem como nas recomendações constantes dos pareceres da Organização Mundial de Saúde e da Agência Europeia de Avaliação dos Medicamentos.\n\nAs medidas adoptadas pelo presente diploma serão revistas em função de evolução natural da doença e dos conhecimentos científicos.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 12.º, Decreto-Lei n.º 387/98 - Diário da República n.º 280/1998, Série I-A de 1998-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1998-222073) São revogadas as disposições do presente decreto-lei, que contrariem o disposto no [Decreto-Lei n.º 387/98, de 4 de dezembro](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1998-222073)"
   },
   "870590560": {
    "fragment_id": "870757887",
@@ -95,6 +114,14 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "## Anexo\n\n(a que se referem os n.os 1 e 2 do artigo 3.º)\n\n1 - Gelatina e fosfato dicálcico, obtidos por um processo que assegure que:\n\na) Toda a matéria óssea seja submetida a desengorduramento, seguido de tratamento ácido de pH < 1,5 durante, pelo menos, 4 dias, seguido de um tratamento alcalino que utilize quer cal a pH > 12,5 durante, pelo menos, 45 dias, quer 0,3 N hidróxido de sódio durante 10 a 14 dias, seguido de aquecimento a 138ºC-140ºC durante quatro segundos;\n\nb) As demais matérias-primas (peles, tendões e ligamentos) sejam submetidas a tratamento alcalino, como o referido na alínea anterior, seguido de aquecimento a 138ºC-140ºC durante quatro segundos.\n\n2 - Aminoácidos e péptidos produzidos a partir de peles mediante um processo que envolve a exposição do material a um pH de 1 a 2, seguido de um pH > 11, seguido de tratamento térmico a 140ºC durante trinta minutos a 3 bar.\n\n3 - Sebo e produtos à base de sebo produzidos a partir de material proveniente de animais destinados a consumo humano que tenha sido submetido a um dos processos descritos no artigo 2.º da Decisão da Comissão n.º 94/382/CE, de 27 de Junho de 1994 (ver nota 1), alterada pela Decisão da Comissão n.º 95/29/CE, de 13 de Fevereiro de 1995 (ver nota 2).\n\n4 - Produtos derivados do sebo que tenham sido obtidos por hidrólise a uma temperatura igual ou superior a 250ºC.\n\n5 - Os produtos referidos nos n.os 1, 2, 3 e 4, com excepção do fosfato dicálcico, devem ser filtrados após a produção.\n\n6 - Nos casos previstos nos n.os 1, 2, 3 e 4, não podem ser utilizados como matéria-prima o crânio, a coluna vertebral, o encéfalo, a medula espinal, os olhos, as amígdalas, o timo, o intestino e o baço.\n\n(nota 1) JO, n.º L 172, de 7 de Julho de 1994, p. 25.\n\n(nota 2) JO, n.º L 38, de 18 de Fevereiro de 1995, p. 17."
+  },
+  "870590567": {
+   "fragment_id": "870757894",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 21 de Novembro de 1996. - António Manuel de Oliveira Guterres - Augusto Carlos Serra Ventura Mateus - Fernando Manuel Van-Zeller Gomes da Silva - Maria de Belém Roseira Martins Coelho Henriques de Pina - Elisa Maria da Costa Guimarães Ferreira.\n\nPromulgado em 27 de Janeiro de 1997.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendado em 27 de Janeiro de 1997.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres."
   }
  }
 }

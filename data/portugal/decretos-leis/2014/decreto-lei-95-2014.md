@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/95/2014/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-156121957
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-156121957
-  retrieved_at: '2026-10-22T12:38:03Z'
+  retrieved_at: '2026-12-18T10:25:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 37a6689236d65eb1e61f68230a45e90a0a570fef5ca7da922d6715bf16090580
+  source_sha256: a2c737c4c6dccc782d4e5f3efadb26c2c594b3b6c5ede6afbbd49293d5b6a7bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:03Z'
+  generated_at: '2026-12-18T10:25:31Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-95-2014.versoes.json.
 reuse:
   status: permitted
@@ -148,14 +148,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:03Z'
+  checked_at: '2026-12-18T10:25:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 95/2014
-
-Decreto-Lei n.º 95/2014
 
 de 24 de junho
 
@@ -249,7 +247,7 @@ Para a utilização da denominação de venda de produtos associada à referênc
 
 ###### Artigo 9.º — Rastreabilidade
 
-1 - Sem prejuízo do disposto nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, em matéria de rastreabilidade, os operadores do setor alimentar que produzam, abatam, transformem, armazenem, distribuam ou vendam animais ou produtos, frescos ou transformados, deles derivados cuja rotulagem inclua a referência «porco preto» ou «porco preto de produção intensiva» ou de qualquer forma façam alusão àquelas referências, devem possuir um sistema de rastreabilidade que permita comprovar que os mesmos respeitam o disposto no presente decreto-lei.
+1 - Sem prejuízo do disposto nos Regulamentos (CE) n.os 178/2002, do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, 852/2004, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, e 853/2004, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, em matéria de rastreabilidade, os operadores do setor alimentar que produzam, abatam, transformem, armazenem, distribuam ou vendam animais ou produtos, frescos ou transformados, deles derivados cuja rotulagem inclua a referência «porco preto» ou «porco preto de produção intensiva» ou de qualquer forma façam alusão àquelas referências, devem possuir um sistema de rastreabilidade que permita comprovar que os mesmos respeitam o disposto no presente decreto-lei.
 
 2 - Para dar cumprimento ao disposto no número anterior, os operadores do setor alimentar devem evidenciar documentalmente, em termos de rastreabilidade, o lote de abate, o lote de desmancha e, quando aplicável, o lote de produção.
 

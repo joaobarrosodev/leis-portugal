@@ -190,7 +190,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/178/2006/p/cons/20210506/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530275
-  retrieved_at: '2026-10-22T11:50:06Z'
+  retrieved_at: '2026-12-18T10:15:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -201,7 +201,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:06Z'
+  generated_at: '2026-12-18T10:15:21Z'
   notes: 14 versão(ões); histórico completo em decreto-lei-178-2006.versoes.json.
 reuse:
   status: permitted
@@ -355,6 +355,10 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:32006L0012
+  label: null
+  source: null
+- type: transposes
   target: celex:32008L0098
   label: null
   source: null
@@ -367,16 +371,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:06Z'
+  checked_at: '2026-12-18T10:15:21Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 178/2006
 
-1 - O regime jurídico de gestão de resíduos foi pela primeira vez aprovado em Portugal por meio do Decreto-Lei n.º 488/85, de 25 de Novembro. A evolução rápida do direito comunitário - com a alteração da Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0442" title="Link para Directiva da Comunidade Europeia">75/442/CEE</a>, do Conselho, de 15 de Julho, pela Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0156" title="Link para Directiva da Comunidade Europeia">91/156/CEE</a>, do Conselho, de 18 de Março, e a aprovação da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0689" title="Link para Directiva da Comunidade Europeia">91/689/CEE</a>, do Conselho, de 12 de Dezembro - determinaria a revogação daquele diploma pelo Decreto-Lei n.º 310/95, de 20 de Novembro, e, mais tarde, a revogação deste pelo Decreto-Lei n.º 239/97, de 9 de Setembro, actualmente em vigor.
+1 - O regime jurídico de gestão de resíduos foi pela primeira vez aprovado em Portugal por meio do Decreto-Lei n.º 488/85, de 25 de Novembro. A evolução rápida do direito comunitário - com a alteração da Directiva n.º 75/442/CEE, do Conselho, de 15 de Julho, pela Directiva n.º 91/156/CEE, do Conselho, de 18 de Março, e a aprovação da Directiva n.º 91/689/CEE, do Conselho, de 12 de Dezembro - determinaria a revogação daquele diploma pelo Decreto-Lei n.º 310/95, de 20 de Novembro, e, mais tarde, a revogação deste pelo Decreto-Lei n.º 239/97, de 9 de Setembro, actualmente em vigor.
 
-Vários factores concorrem para a necessidade de aprovar um novo regime jurídico para a gestão de resíduos que substitua este último regime de 1997. Desde logo, avulta a de transpor para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0012" title="Link para Directiva da Comunidade Europeia">2006/12/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Abril, codificadora da dispersa regulamentação comunitária sobre resíduos. Essa codificação, por seu turno, reflecte a evolução do direito e da ciência que nesta área atingiu, no quadro europeu, a estabilidade suficiente para consagrar agora no ordenamento jurídico nacional um conjunto de princípios rectores da maior importância em matéria de gestão de resíduos. É o que se verifica relativamente à noção da auto-suficiência, ao princípio da prevenção, à prevalência da valorização dos resíduos sobre a sua eliminação e, no âmbito daquela, ao estabelecimento de uma preferência tendencial pela reutilização sobre a reciclagem, e de uma preferência tendencial da reciclagem sobre a recuperação energética.
+Vários factores concorrem para a necessidade de aprovar um novo regime jurídico para a gestão de resíduos que substitua este último regime de 1997. Desde logo, avulta a de transpor para o ordenamento jurídico interno a Directiva n.º 2006/12/CE, do Parlamento Europeu e do Conselho, de 5 de Abril, codificadora da dispersa regulamentação comunitária sobre resíduos. Essa codificação, por seu turno, reflecte a evolução do direito e da ciência que nesta área atingiu, no quadro europeu, a estabilidade suficiente para consagrar agora no ordenamento jurídico nacional um conjunto de princípios rectores da maior importância em matéria de gestão de resíduos. É o que se verifica relativamente à noção da auto-suficiência, ao princípio da prevenção, à prevalência da valorização dos resíduos sobre a sua eliminação e, no âmbito daquela, ao estabelecimento de uma preferência tendencial pela reutilização sobre a reciclagem, e de uma preferência tendencial da reciclagem sobre a recuperação energética.
 
 A necessidade de minimizar a produção de resíduos e de assegurar a sua gestão sustentável transformou-se, entretanto, numa questão de cidadania. Existe uma consciência cada vez mais clara de que a responsabilidade pela gestão dos resíduos deve ser partilhada pelo todo da colectividade: do produtor de um bem ao cidadão consumidor, do produtor do resíduo ao detentor, dos operadores de gestão às autoridades administrativas reguladoras. No que diz respeito aos custos inerentes à gestão de resíduos, a afirmação crescente do princípio do «poluidor-pagador» tem vindo a determinar a responsabilização prioritária dos produtores de bens de consumo, dos produtores de resíduos ou dos detentores. No campo da valorização energética, o Decreto-Lei n.º 85/2005, de 28 de Abril, que regula a incineração e co-incineração de resíduos perigosos e não perigosos, havia já feito eco da importância dada à recuperação energética dos resíduos ao determinar a aplicação dos mesmos valores limite às emissões geradas por estas operações independentemente do tipo de resíduos em causa, uma vez que a distinção entre resíduos perigosos e resíduos não perigosos se baseia essencialmente nas propriedades que possuem antes da sua valorização energética e não nas diferenças de emissões que estão associadas a essa valorização.
 

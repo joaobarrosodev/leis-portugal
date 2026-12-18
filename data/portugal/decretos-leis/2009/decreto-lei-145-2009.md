@@ -166,7 +166,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/145/2009/p/cons/20240405/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34519175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34519175
-  retrieved_at: '2026-10-22T11:48:33Z'
+  retrieved_at: '2026-12-18T10:20:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -177,7 +177,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:33Z'
+  generated_at: '2026-12-18T10:20:38Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-145-2009.versoes.json.
 reuse:
   status: permitted
@@ -293,6 +293,14 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2001/83/oj
 - type: cites
+  target: celex:32001R0999
+  label: null
+  source: null
+- type: cites
+  target: celex:32002R1774
+  label: null
+  source: null
+- type: cites
   target: celex:32003L0032
   label: null
   source: http://data.europa.eu/eli/dir/2003/32/oj
@@ -312,6 +320,34 @@ relationships:
   target: celex:32017R0746
   label: null
   source: null
+- type: transposes
+  target: celex:31967L0548
+  label: null
+  source: null
+- type: transposes
+  target: celex:31989L0686
+  label: null
+  source: null
+- type: transposes
+  target: celex:31990L0385
+  label: null
+  source: null
+- type: transposes
+  target: celex:31993L0042
+  label: null
+  source: null
+- type: transposes
+  target: celex:32001L0083
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0032
+  label: null
+  source: null
+- type: transposes
+  target: celex:32007L0047
+  label: null
+  source: null
 article_structure:
   article_count: 75
   section_count: 38
@@ -321,7 +357,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:33Z'
+  checked_at: '2026-12-18T10:20:38Z'
   warnings: []
   errors: []
 ---
@@ -330,19 +366,19 @@ validation:
 
 A disciplina jurídica dos dispositivos médicos é regida por um conjunto disperso de normas decorrentes do contínuo progresso técnico e científico e da necessidade de adaptar a legislação nacional às normas da União Europeia.
 
-A obrigação de proceder à transposição, para a ordem jurídica interna, da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0047" title="Link para Directiva da Comunidade Europeia">2007/47/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Setembro, que altera a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0385" title="Link para Directiva da Comunidade Europeia">90/385/CEE</a>, do Conselho, de 20 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos dispositivos médicos implantáveis activos, a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0042" title="Link para Directiva da Comunidade Europeia">93/42/CEE</a>, do Conselho, de 14 de Junho, relativa aos dispositivos médicos, e a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação de produtos biocidas no mercado, constitui a oportunidade de incluir no mesmo diploma o regime jurídico aplicável a todos os dispositivos médicos, incluindo os dispositivos médicos implantáveis activos.
+A obrigação de proceder à transposição, para a ordem jurídica interna, da Directiva n.º 2007/47/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro, que altera a Directiva n.º 90/385/CEE, do Conselho, de 20 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos dispositivos médicos implantáveis activos, a Directiva n.º 93/42/CEE, do Conselho, de 14 de Junho, relativa aos dispositivos médicos, e a Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação de produtos biocidas no mercado, constitui a oportunidade de incluir no mesmo diploma o regime jurídico aplicável a todos os dispositivos médicos, incluindo os dispositivos médicos implantáveis activos.
 
-Dada a sua especificidade, e atendendo ao facto de não estarem abrangidos pela Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0047" title="Link para Directiva da Comunidade Europeia">2007/47/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Setembro, os dispositivos médicos para diagnóstico in vitro continuam a ser objecto de disciplina autónoma, sem prejuízo da aplicação a estes dispositivos de algumas normas do presente decreto-lei.
+Dada a sua especificidade, e atendendo ao facto de não estarem abrangidos pela Directiva n.º 2007/47/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro, os dispositivos médicos para diagnóstico in vitro continuam a ser objecto de disciplina autónoma, sem prejuízo da aplicação a estes dispositivos de algumas normas do presente decreto-lei.
 
-O presente decreto-lei inclui igualmente as disposições específicas aplicáveis a dispositivos médicos fabricados mediante a utilização de tecidos de origem animal, transpondo para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e disciplina também o Sistema Nacional de Vigilância de Dispositivos Médicos, matérias até agora objecto de legislação autónoma.
+O presente decreto-lei inclui igualmente as disposições específicas aplicáveis a dispositivos médicos fabricados mediante a utilização de tecidos de origem animal, transpondo para a ordem jurídica nacional a Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e disciplina também o Sistema Nacional de Vigilância de Dispositivos Médicos, matérias até agora objecto de legislação autónoma.
 
-Procedeu-se, ainda, à disciplina da investigação clínica de dispositivos médicos de acordo com as alterações introduzidas pela Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0047" title="Link para Directiva da Comunidade Europeia">2007/47/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Setembro, e também através da adaptação dos princípios éticos constantes do regime jurídico dos ensaios clínicos de medicamentos de uso humano à investigação clínica de dispositivos médicos.
+Procedeu-se, ainda, à disciplina da investigação clínica de dispositivos médicos de acordo com as alterações introduzidas pela Directiva n.º 2007/47/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro, e também através da adaptação dos princípios éticos constantes do regime jurídico dos ensaios clínicos de medicamentos de uso humano à investigação clínica de dispositivos médicos.
 
 Através do presente decreto-lei, o exercício da actividade de fabrico e distribuição por grosso de dispositivos médicos passa a estar sujeito à notificação à autoridade competente e à obrigação de o interessado dispor de responsável técnico que assegure a qualidade das actividades desenvolvidas e de instalações e equipamentos adequados, de modo a garantir a manutenção dos requisitos de segurança e desempenho dos dispositivos.
 
 Prevê-se também a aprovação por portaria do Ministro da Saúde dos requisitos mínimos relativos ao fabrico de dispositivos médicos e também das regras relativas às boas práticas de distribuição por grosso de dispositivos médicos.
 
-Ao proceder à transposição, para a ordem jurídica interna, da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0047" title="Link para Directiva da Comunidade Europeia">2007/47/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Setembro, o presente decreto-lei acolhe os objectivos que presidiram à aprovação desta directiva.
+Ao proceder à transposição, para a ordem jurídica interna, da Directiva n.º 2007/47/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro, o presente decreto-lei acolhe os objectivos que presidiram à aprovação desta directiva.
 
 Assim, é assegurada a coerência na interpretação e na aplicação, aos dispositivos médicos implantáveis activos do quadro jurídico relacionado com aspectos como os mandatários, o banco de dados europeu, as medidas de protecção da saúde e o âmbito de aplicação do diploma, no que se refere aos dispositivos que integram derivados do sangue ou do plasma humanos. Pretende-se também uma aplicação mais consistente das medidas em matéria de protecção da saúde, de modo a garantir, em particular, que os dispositivos médicos não constituem um perigo para a segurança ou a saúde dos doentes aquando da sua utilização.
 
@@ -380,13 +416,15 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece as regras a que devem obedecer a investigação, o fabrico, a comercialização, a entrada em serviço, a vigilância e a publicidade dos dispositivos médicos e respectivos acessórios, adiante designados por dispositivos, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0047" title="Link para Directiva da Comunidade Europeia">2007/47/CE</a>, do Parlamento Europeu e do Conselho, de 5 de Setembro.
+O presente decreto-lei estabelece as regras a que devem obedecer a investigação, o fabrico, a comercialização, a entrada em serviço, a vigilância e a publicidade dos dispositivos médicos e respectivos acessórios, adiante designados por dispositivos, transpondo para a ordem jurídica interna a Directiva n.º 2007/47/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro.
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -420,11 +458,11 @@ g) Aos órgãos, tecidos ou células de origem animal, excepto se se tratarem de
 
 4 - Aos dispositivos referidos na alínea c) do número anterior são aplicáveis os requisitos essenciais previstos no anexo i do presente decreto-lei, do qual faz parte integrante, relativamente aos aspectos de segurança e desempenho.
 
-5 - Os dispositivos destinados pelo fabricante a ser utilizados em conformidade com as disposições relativas aos equipamentos de protecção individual e com o presente decreto-lei, devem igualmente cumprir os requisitos relevantes em matéria de preservação da saúde e de segurança previstos no Decreto-Lei n.º 128/93, de 22 de Abril, alterado pelo Decreto-Lei n.º 139/95, de 14 de Junho, e pelo Decreto-Lei n.º 374/98, de 24 de Novembro, que procede à transposição da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0686" title="Link para Directiva da Comunidade Europeia">89/686/CEE</a>, do Conselho, de 21 de Dezembro.
+5 - Os dispositivos destinados pelo fabricante a ser utilizados em conformidade com as disposições relativas aos equipamentos de protecção individual e com o presente decreto-lei, devem igualmente cumprir os requisitos relevantes em matéria de preservação da saúde e de segurança previstos no Decreto-Lei n.º 128/93, de 22 de Abril, alterado pelo Decreto-Lei n.º 139/95, de 14 de Junho, e pelo Decreto-Lei n.º 374/98, de 24 de Novembro, que procede à transposição da Directiva n.º 89/686/CEE, do Conselho, de 21 de Dezembro.
 
 6 - O presente decreto-lei constitui um diploma específico na acepção do n.º 3 do artigo 2.º do Decreto-Lei n.º 325/2007, de 28 de Setembro, relativo à compatibilidade electromagnética dos equipamentos.
 
-7 - O presente decreto-lei não prejudica a aplicação dos Decretos-Leis n.os 165/2002, de 17 de Julho, e 167/2002, de 18 de Julho, relativos à protecção contra radiações ionizantes, nem do Decreto-Lei n.º 180/2002, de 8 de Agosto, relativo à protecção da saúde das pessoas contra os perigos resultantes de radiações ionizantes em exposições radiológicas médicas, que procedem à transposição das Directivas n.os <a href="eurlex.asp?ano=1996&id=396L0029" title="Link para Directiva da Comunidade Europeia">96/29/Euratom</a> e <a href="eurlex.asp?ano=1997&id=397L0043" title="Link para Directiva da Comunidade Europeia">97/43/Euratom</a>, do Conselho, de 13 de Maio, e 30 de Junho, respectivamente.
+7 - O presente decreto-lei não prejudica a aplicação dos Decretos-Leis n.os 165/2002, de 17 de Julho, e 167/2002, de 18 de Julho, relativos à protecção contra radiações ionizantes, nem do Decreto-Lei n.º 180/2002, de 8 de Agosto, relativo à protecção da saúde das pessoas contra os perigos resultantes de radiações ionizantes em exposições radiológicas médicas, que procedem à transposição das Directivas n.os 96/29/Euratom e 97/43/Euratom, do Conselho, de 13 de Maio, e 30 de Junho, respectivamente.
 
 8 - As obrigações que resultam do presente decreto-lei, para os fabricantes, aplicam-se igualmente à pessoa singular ou colectiva que monta, acondiciona, executa, renova, remodela, altera o tipo ou rotula um ou vários produtos prefabricados ou destinados a um dispositivo com vista à sua colocação no mercado em seu próprio nome.
 
@@ -572,7 +610,7 @@ b) Ostentem a marcação CE, nos termos do artigo 7.º;
 
 c) Tenham sido objecto de uma avaliação de conformidade, nos termos do artigo 8.º
 
-2 - Sempre que exista um risco relevante, os dispositivos que sejam igualmente máquinas na acepção da alínea a) do artigo 2.º da Directiva <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a> do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas, devem obedecer igualmente aos requisitos essenciais em matéria de saúde e segurança enunciados no anexo i dessa directiva, na medida em que esses requisitos essenciais em matéria de saúde e segurança sejam mais específicos do que os requisitos essenciais enunciados no anexo i do presente decreto-lei, do qual faz parte integrante, ou, tratando-se de dispositivos médicos implantáveis activos, no anexo x do presente decreto-lei, do qual faz parte integrante.
+2 - Sempre que exista um risco relevante, os dispositivos que sejam igualmente máquinas na acepção da alínea a) do artigo 2.º da Directiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas, devem obedecer igualmente aos requisitos essenciais em matéria de saúde e segurança enunciados no anexo i dessa directiva, na medida em que esses requisitos essenciais em matéria de saúde e segurança sejam mais específicos do que os requisitos essenciais enunciados no anexo i do presente decreto-lei, do qual faz parte integrante, ou, tratando-se de dispositivos médicos implantáveis activos, no anexo x do presente decreto-lei, do qual faz parte integrante.
 
 3 - Os dispositivos destinados à investigação clínica podem ser colocados à disposição dos investigadores, desde que preencham as condições estabelecidas no presente decreto-lei.
 
@@ -1804,6 +1842,8 @@ e) O comportamento do infrator na eliminação ou minimização dos efeitos da i
 
 2 - A decisão que decrete a aplicação de uma coima por violação dos deveres prescritos no capítulo xiii pode determinar a publicitação, em meios de comunicação social e a expensas do arguido, dos elementos essenciais da condenação, bem como a suspensão, por período que não pode exceder dois anos, da publicidade do dispositivo.
 
+> Nota: [Artigo 52.º, Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101) Até à publicação de novo ato legislativo referente à publicidade de dispositivos médicos, mantém-se em vigor o presente artigo.
+
 ###### Artigo 63.º — Procedimento de contra-ordenação e aplicação de coimas
 
 1 - Aos processos de contraordenação previstos no presente decreto-lei aplica-se subsidiariamente o disposto no RJCE.
@@ -1864,6 +1904,8 @@ h) O artigo 65.º;
 
 i) O artigo 70.º, relativo aos estabelecimentos onde são exercidas as actividades referidas no n.º 1 do artigo 30.º e as de distribuição por grosso de dispositivos que se encontrem em funcionamento à data da entrada em vigor do presente decreto-lei.
 
+> Nota: [Artigo 52.º, Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101) Até à publicação do ato legislativo que assegure a execução, na ordem jurídica interna, do Regulamento (UE) 2017/746, do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos para diagnóstico in vitro, mantêm-se em vigor o presente artigo.
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21
 
 ###### Artigo 67.º — Dispositivo para diagnóstico in vitro de autodiagnóstico
@@ -1899,6 +1941,8 @@ d) Aconselhamento no sentido de não serem adoptadas quaisquer medidas médicas 
 3 - Para os efeitos do disposto no número anterior considera-se profissional de saúde devidamente qualificado a pessoa que detenha um título reconhecido de especialista na área de clínica laboratorial.
 
 4 - Os ensaios laboratoriais realizados com os dispositivos referidos no n.º 1 devem ser objecto de prescrição médica, sem prejuízo de serem utilizados sob a tutela ou autorização de entidades e organismos directamente dependentes do Ministério da Saúde.
+
+> Nota: [Artigo 52.º, Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101) Até à publicação do ato legislativo que assegure a execução, na ordem jurídica interna, do Regulamento (UE) 2017/746, do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos para diagnóstico in vitro, mantêm-se em vigor o presente artigo.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 79/2018 - Diário da República n.º 198/2018, Série I de 2018-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2018-116673879), em vigor a partir de 2018-11-01
 
@@ -2076,13 +2120,13 @@ Propriedades químicas, físicas e biológicas
 
 7.3 - Os dispositivos devem ser concebidos e fabricados por forma a poderem ser utilizados em segurança com os materiais, substâncias ou gases com que entrem em contacto no decurso da sua utilização normal ou de processos de rotina e, caso se destinem à administração de medicamentos, devem ser concebidos e fabricados de modo a serem compatíveis com os medicamentos em questão, de acordo com as disposições e restrições que regem esses produtos, de modo que o seu nível de adequação se mantenha conforme à finalidade prevista.
 
-7.4 - Quando um dispositivo inclua, como parte integrante, uma substância que, quando utilizada separadamente, possa ser considerada um medicamento nos termos do Decreto-Lei n.º 176/2006, de 30 de Agosto, que procedeu à transposição da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, e possa ter efeitos sobre o corpo humano através de uma acção acessória à do dispositivo, deve-se verificar a qualidade, segurança e utilidade da substância, de forma análoga aos métodos previstos no anexo i da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (anexo i do Decreto-Lei n.º 176/206, de 30 de Agosto).
+7.4 - Quando um dispositivo inclua, como parte integrante, uma substância que, quando utilizada separadamente, possa ser considerada um medicamento nos termos do Decreto-Lei n.º 176/2006, de 30 de Agosto, que procedeu à transposição da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, e possa ter efeitos sobre o corpo humano através de uma acção acessória à do dispositivo, deve-se verificar a qualidade, segurança e utilidade da substância, de forma análoga aos métodos previstos no anexo i da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (anexo i do Decreto-Lei n.º 176/206, de 30 de Agosto).
 
-7.4.1 - Relativamente às substâncias referidas no n.º 7.4., o organismo notificado, após verificação da utilidade da substância como parte do dispositivo e tendo em conta a finalidade do dispositivo, solicita a uma das autoridades competentes no âmbito da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, designadas pelos Estados membros ou à Agência Europeia de Medicamentos (EMEA), que actua, nomeadamente, através do seu comité em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, um parecer científico quanto à qualidade e à segurança da substância, incluindo o perfil clínico benefício-risco da incorporação da substância no dispositivo.
+7.4.1 - Relativamente às substâncias referidas no n.º 7.4., o organismo notificado, após verificação da utilidade da substância como parte do dispositivo e tendo em conta a finalidade do dispositivo, solicita a uma das autoridades competentes no âmbito da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, designadas pelos Estados membros ou à Agência Europeia de Medicamentos (EMEA), que actua, nomeadamente, através do seu comité em conformidade com o Regulamento (CE) n.º 726/2004, um parecer científico quanto à qualidade e à segurança da substância, incluindo o perfil clínico benefício-risco da incorporação da substância no dispositivo.
 
 7.4.2 - Ao emitir o seu parecer referido no número anterior, a autoridade competente ou a EMEA toma em devida conta o processo de fabrico e os dados relacionados com a utilidade da incorporação da substância no dispositivo conforme determinado pelo organismo notificado.
 
-7.5 - Quando um dispositivo incorpore, como parte integrante, uma substância derivada de sangue humano, o organismo notificado, após verificação da utilidade da substância como parte do dispositivo e tendo em conta a finalidade do dispositivo, solicita à EMEA, que actua, nomeadamente, através do seu comité em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, um parecer científico quanto à qualidade e à segurança da substância, incluindo o perfil clínico risco-benefício da incorporação da substância derivada de sangue humano no dispositivo.
+7.5 - Quando um dispositivo incorpore, como parte integrante, uma substância derivada de sangue humano, o organismo notificado, após verificação da utilidade da substância como parte do dispositivo e tendo em conta a finalidade do dispositivo, solicita à EMEA, que actua, nomeadamente, através do seu comité em conformidade com o Regulamento (CE) n.º 726/2004, um parecer científico quanto à qualidade e à segurança da substância, incluindo o perfil clínico risco-benefício da incorporação da substância derivada de sangue humano no dispositivo.
 
 7.5.1 - Ao emitir o parecer referido no número anterior a EMEA toma em devida conta o processo de fabrico e os dados relacionados com a utilidade da incorporação da substância no dispositivo conforme determinado pelo organismo notificado.
 
@@ -2090,9 +2134,9 @@ Propriedades químicas, físicas e biológicas
 
 7.6.1 - Sempre que a autoridade competente em matéria de medicamentos (ou seja, a que tenha participado na consulta inicial) tenha obtido informações sobre a substância auxiliar susceptíveis de terem repercussões no perfil benefício-risco conhecido relativo à incorporação da substância no dispositivo médico, emite o parecer ao organismo notificado sobre a questão de saber se estas informações têm ou não um impacte no perfil benefício-risco estabelecido relativo à incorporação da substância no dispositivo médico, devendo o organismo notificado ter em devida conta o parecer científico actualizado aquando da sua avaliação do processo de avaliação da conformidade.
 
-7.7 - Os dispositivos devem ser concebidos e fabricados por forma a reduzirem a um mínimo os riscos colocados pela libertação de substâncias do dispositivo, devendo ser concedida especial atenção a substâncias cancerígenas, mutagénicas ou tóxicas para a reprodução, em conformidade com o anexo i da Directiva <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas. (Decreto-Lei n.º 280-A/87, de 17 de Julho, que estabelece medidas relativas à notificação de substâncias químicas e à classificação, embalagem e rotulagem de substâncias perigosas; Decreto-Lei n.º 82/95, de 22 de Abril, que transpõe para a ordem jurídica interna várias directivas que alteram a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem de substâncias perigosas; Portaria n.º 732-A/96, de 11 de Novembro, que aprova o Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas.)
+7.7 - Os dispositivos devem ser concebidos e fabricados por forma a reduzirem a um mínimo os riscos colocados pela libertação de substâncias do dispositivo, devendo ser concedida especial atenção a substâncias cancerígenas, mutagénicas ou tóxicas para a reprodução, em conformidade com o anexo i da Directiva 67/548/CEE, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas. (Decreto-Lei n.º 280-A/87, de 17 de Julho, que estabelece medidas relativas à notificação de substâncias químicas e à classificação, embalagem e rotulagem de substâncias perigosas; Decreto-Lei n.º 82/95, de 22 de Abril, que transpõe para a ordem jurídica interna várias directivas que alteram a Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem de substâncias perigosas; Portaria n.º 732-A/96, de 11 de Novembro, que aprova o Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas.)
 
-7.7.1 - No caso de partes do dispositivo (ou o próprio dispositivo) destinadas a administrar medicamentos, líquidos corporais ou outras substâncias no corpo humano e, ou, a removê-las do corpo humano, ou dispositivos destinados ao transporte e ao armazenamento desses fluidos ou substâncias corporais, contenham ftalatos que sejam classificados como cancerígenos, mutagénicos ou tóxicos para a reprodução, da categoria 1 ou 2, em conformidade com o anexo i da Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, deve ser aposta na rotulagem do próprio dispositivo e ou na embalagem de cada unidade ou, se for caso disso, na embalagem de venda, uma indicação de que se trata de um dispositivo que contém ftalatos.
+7.7.1 - No caso de partes do dispositivo (ou o próprio dispositivo) destinadas a administrar medicamentos, líquidos corporais ou outras substâncias no corpo humano e, ou, a removê-las do corpo humano, ou dispositivos destinados ao transporte e ao armazenamento desses fluidos ou substâncias corporais, contenham ftalatos que sejam classificados como cancerígenos, mutagénicos ou tóxicos para a reprodução, da categoria 1 ou 2, em conformidade com o anexo i da Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, deve ser aposta na rotulagem do próprio dispositivo e ou na embalagem de cada unidade ou, se for caso disso, na embalagem de venda, uma indicação de que se trata de um dispositivo que contém ftalatos.
 
 7.7.2 - Se a utilização pretendida desses dispositivos incluir o tratamento de crianças ou o tratamento de mulheres grávidas ou em aleitamento, o fabricante deve fornecer uma justificação específica para a utilização dessas substâncias no que se refere ao cumprimento dos requisitos essenciais, nomeadamente dos constantes no presente número e nos n.os 7.7 e 7.7.1, na documentação técnica e nas instruções de utilização sobre os riscos residuais para estes grupos de doentes e, se for caso disso, as medidas de precaução adequadas.
 
@@ -2382,7 +2426,7 @@ B - Documentação
 
 4.4.3.5 - Uma declaração que indique se o dispositivo inclui ou não, como parte integrante, uma substância que, quando utilizada separadamente, possa ser considerada um medicamento ou uma substância derivada do sangue humano, referidas nos n.os 7.4 e 7.5 do anexo i, bem como dados relativos aos ensaios efectuados para o efeito e que são necessários à avaliação da segurança, da qualidade e da utilidade dessa substância ou dessa substância derivada do sangue humano, atendendo à finalidade do dispositivo;
 
-4.4.3.6 - Uma declaração que indique se, no fabrico do dispositivo, se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
+4.4.3.6 - Uma declaração que indique se, no fabrico do dispositivo, se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
 
 4.4.3.7 - As soluções adoptadas, tal como referidas no n.º 2 do capítulo i do anexo i;
 
@@ -2428,7 +2472,7 @@ Exame da concepção do produto
 
 5.4 - O certificado deve conter as conclusões do exame, as condições da sua validade, os dados necessários à identificação da concepção aprovada e, se necessário, uma descrição da finalidade do produto.
 
-5.5 - No caso dos dispositivos referidos no n.º 7.4 do anexo i, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados membros nos termos da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
+5.5 - No caso dos dispositivos referidos no n.º 7.4 do anexo i, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados membros nos termos da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
 
 5.5.1 - O parecer da autoridade nacional competente consultada ou da EMEA, referido no número anterior, é formulado no prazo de 210 dias após a recepção de documentação válida.
 
@@ -2448,7 +2492,7 @@ Exame da concepção do produto
 
 5.6.4 - O organismo notificado informa a EMEA da sua decisão final.
 
-5.7 - No caso dos dispositivos médicos fabricados mediante a utilização de tecidos de origem animal referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante, o organismo notificado deve seguir os procedimentos mencionados nessa directiva.
+5.7 - No caso dos dispositivos médicos fabricados mediante a utilização de tecidos de origem animal referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante, o organismo notificado deve seguir os procedimentos mencionados nessa directiva.
 
 5.8 - As alterações introduzidas na concepção aprovada devem receber uma aprovação complementar por parte do organismo notificado que tiver emitido o certificado de exame CE de concepção, sempre que essas alterações possam afectar a conformidade com os requisitos essenciais do presente decreto-lei ou com as condições definidas para a utilização do produto, devendo o requerente informar o organismo notificado que tiver emitido o certificado de exame CE de concepção de qualquer alteração introduzida na concepção aprovada.
 
@@ -2508,7 +2552,7 @@ Parte VI
 
 Aplicação aos dispositivos que incorporem uma substância derivada do sangue humano na acepção da alínea b) do n.º 2 do artigo 2.º
 
-9 - Concluído o fabrico de cada lote do dispositivo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe o certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+9 - Concluído o fabrico de cada lote do dispositivo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe o certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -2544,7 +2588,7 @@ B - Documentação
 
 3.6 - Uma declaração que indique se o dispositivo inclui ou não, como parte integrante, uma substância que, quando utilizada separadamente, possa ser considerada um medicamento ou uma substância derivada do sangue humano, referidas nos n.os 7.4 a 7.5 do anexo i, bem como dados relativos aos ensaios efectuados para o efeito e que são necessários à avaliação da segurança, da qualidade e da utilidade dessa substância ou dessa substância derivada do sangue humano, atendendo à finalidade do dispositivo;
 
-3.7 - Uma declaração que indique se, no fabrico do dispositivo, se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
+3.7 - Uma declaração que indique se, no fabrico do dispositivo, se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
 
 3.8 - As soluções adoptadas, tal como referidas no n.º 2 do anexo i;
 
@@ -2570,7 +2614,7 @@ C - Organismo notificado
 
 5 - Se o tipo satisfizer as disposições do presente decreto-lei, o organismo notificado passa ao requerente o certificado de exame CE de tipo, o qual contém o nome e o endereço do fabricante, as conclusões da inspecção, as condições de validade do certificado e os dados necessários para a identificação do tipo aprovado, devendo as partes significativas da documentação ficar anexadas ao certificado e o organismo notificado conservar uma cópia.
 
-5.1 - No caso dos dispositivos referidos no n.º 7.4 do anexo i, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados membros nos termos da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
+5.1 - No caso dos dispositivos referidos no n.º 7.4 do anexo i, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados membros nos termos da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
 
 5.1.1 - O parecer da autoridade nacional competente consultada ou da EMEA é formulado no prazo de 210 dias após a recepção de documentação válida.
 
@@ -2590,7 +2634,7 @@ C - Organismo notificado
 
 5.2.4 - O organismo notificado informa a EMEA da sua decisão final.
 
-5.3 - No caso dos dispositivos médicos fabricados mediante a utilização de tecidos de origem animal referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante, o organismo notificado deve seguir os procedimentos mencionados nessa directiva.
+5.3 - No caso dos dispositivos médicos fabricados mediante a utilização de tecidos de origem animal referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante, o organismo notificado deve seguir os procedimentos mencionados nessa directiva.
 
 6 - O requerente deve informar o organismo notificado que tiver emitido o certificado de exame CE de tipo de quaisquer modificações significativas introduzidas no produto aprovado.
 
@@ -2664,7 +2708,7 @@ Aplicação aos dispositivos da classe IIa
 
 Aplicação aos dispositivos que incorporem uma substância derivada do sangue humano na acepção da alínea b) do n.º 2 do artigo 2.º
 
-9 - No caso previsto no n.º 5, uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante e no caso da verificação prevista no n.º 6 do presente anexo, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe o certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+9 - No caso previsto no n.º 5, uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante e no caso da verificação prevista no n.º 6 do presente anexo, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe o certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -2792,7 +2836,7 @@ Parte V
 
 Aplicação aos dispositivos que incorporem uma substância derivada do sangue humano na acepção da alínea b) do n.º 2 do artigo 2.º
 
-7 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+7 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -3002,7 +3046,7 @@ Declaração relativa aos dispositivos para fins específicos
 
 2.2.6 - Uma declaração que indique se o dispositivo inclui ou não, como parte integrante, uma substância que, quando utilizada separadamente, possa ser considerada um medicamento ou uma substância derivada do sangue humano, referidas nos n.os 7.4 e 7.5 do anexo i;
 
-2.2.7 - Uma declaração que indique se, no fabrico do dispositivo, se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
+2.2.7 - Uma declaração que indique se, no fabrico do dispositivo, se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
 
 2.2.8 - O parecer da comissão de ética para a saúde competente;
 
@@ -3030,7 +3074,7 @@ Declaração relativa aos dispositivos para fins específicos
 
 3.2.5 - Se o dispositivo incluir, como parte integrante, uma substância ou uma substância derivada do sangue humano, referidas nos n.os 7.4 e 7.5 do anexo i, os dados relativos aos ensaios efectuados para o efeito e que sejam necessários à avaliação da segurança, da qualidade e da utilidade dessa substância ou dessa substância derivada do sangue humano, atendendo à finalidade do dispositivo;
 
-3.2.6 - Se, no fabrico do dispositivo, são utilizados ou não tecidos de origem animal, tal como referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante, bem como as medidas de gestão dos riscos aplicadas para o efeito a fim de reduzir o risco de infecção;
+3.2.6 - Se, no fabrico do dispositivo, são utilizados ou não tecidos de origem animal, tal como referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante, bem como as medidas de gestão dos riscos aplicadas para o efeito a fim de reduzir o risco de infecção;
 
 3.2.7 - Os resultados dos cálculos de concepção, dos controlos e dos ensaios técnicos efectuados, etc.;
 
@@ -3328,9 +3372,9 @@ f) Possibilidade de se manterem estanques, de acordo com as necessidades;
 
 g) Bom funcionamento dos sistemas de comando, de programação e de controlo, incluindo o suporte lógico, sendo que no que diz respeito a dispositivos que incorporem um software ou que sejam eles próprios um software com finalidade médica, este deve ser validado de acordo com o estado da técnica, tendo em consideração os princípios do ciclo de vida, do desenvolvimento, da gestão dos riscos, da validação e da verificação.
 
-11 - Quando um dispositivo inclua, como parte integrante, uma substância que, quando utilizada separadamente, seja susceptível de ser considerada um medicamento, nos termos do regime jurídico dos medicamentos de uso humano, e possa ter efeitos sobre o corpo humano através de uma acção acessória à do dispositivo, deve-se verificar a qualidade, segurança e utilidade da substância, de forma análoga aos métodos previstos no anexo i da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (Decreto-Lei n.º 176/2006, de 30 de Agosto).
+11 - Quando um dispositivo inclua, como parte integrante, uma substância que, quando utilizada separadamente, seja susceptível de ser considerada um medicamento, nos termos do regime jurídico dos medicamentos de uso humano, e possa ter efeitos sobre o corpo humano através de uma acção acessória à do dispositivo, deve-se verificar a qualidade, segurança e utilidade da substância, de forma análoga aos métodos previstos no anexo i da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
-11.1 - Relativamente às substâncias referidas no n.º 11, o organismo notificado, após verificação da utilidade da substância como parte do dispositivo e tendo em conta a finalidade do dispositivo, solicita a uma das autoridades competentes no âmbito da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, designadas pelos Estados membros ou à Agência Europeia de Medicamentos (EMEA), que actua nomeadamente através do seu comité em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, um parecer científico quanto à qualidade e à segurança da substância, incluindo o perfil clínico benefício-risco da incorporação da substância no dispositivo.
+11.1 - Relativamente às substâncias referidas no n.º 11, o organismo notificado, após verificação da utilidade da substância como parte do dispositivo e tendo em conta a finalidade do dispositivo, solicita a uma das autoridades competentes no âmbito da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, designadas pelos Estados membros ou à Agência Europeia de Medicamentos (EMEA), que actua nomeadamente através do seu comité em conformidade com o Regulamento (CE) n.º 726/2004, um parecer científico quanto à qualidade e à segurança da substância, incluindo o perfil clínico benefício-risco da incorporação da substância no dispositivo.
 
 11.2 - Ao emitir o seu parecer referido no número anterior a autoridade competente ou a EMEA toma em devida conta o processo de fabrico e os dados relacionados com a utilidade da incorporação da substância no dispositivo conforme determinado pelo organismo notificado.
 
@@ -3538,7 +3582,7 @@ e) O projecto da rotulagem e das instruções de utilização.
 
 11.2 - O certificado deve conter as conclusões do exame, as condições da sua validade, os dados necessários à identificação da concepção aprovada e, se necessário, uma descrição da finalidade do produto.
 
-12 - No caso dos dispositivos referidos no n.º 11 do anexo x, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados-membros nos termos da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
+12 - No caso dos dispositivos referidos no n.º 11 do anexo x, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados-membros nos termos da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
 
 12.1 - O parecer da autoridade nacional competente ou da EMEA, referido no número anterior, é formulado no prazo de 210 dias após a recepção de documentação válida.
 
@@ -3600,7 +3644,7 @@ Parte V
 
 Aplicação aos dispositivos que incorporem uma substância derivada do sangue humano na acepção da alínea b) do n.º 2 do artigo 2.º
 
-20 - Concluído o fabrico de cada lote do dispositivo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe o certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, emitido por um laboratório estatal ou por um laboratório designado para o efeito por um Estado membro, nos termos do n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+20 - Concluído o fabrico de cada lote do dispositivo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe o certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, emitido por um laboratório estatal ou por um laboratório designado para o efeito por um Estado membro, nos termos do n.º 2 do artigo 114.º da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -3660,7 +3704,7 @@ C - Organismo notificado
 
 5 - Se o tipo satisfizer as disposições do presente decreto-lei, o organismo notificado passa ao requerente o certificado de exame CE de tipo, o qual contém o nome e o endereço do fabricante, as conclusões da inspecção, as condições de validade do certificado e os dados necessários para a identificação do tipo aprovado, devendo as partes significativas da documentação ficar anexadas ao certificado e o organismo notificado conservar uma cópia.
 
-5.1 - No caso dos dispositivos referidos no n.º 11 do anexo x, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados membros nos termos da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
+5.1 - No caso dos dispositivos referidos no n.º 11 do anexo x, antes de tomar uma decisão, o organismo notificado deve consultar, no que se refere aos aspectos referidos nesse número, uma das autoridades competentes designadas pelos Estados membros nos termos da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro, ou a EMEA.
 
 5.1.2 - O parecer da autoridade nacional competente ou da EMEA é formulado no prazo de 210 dias após a recepção de documentação válida.
 
@@ -3724,7 +3768,7 @@ Verificação estatística
 
 6.4 - O fabricante ou o seu mandatário deve manter à disposição da autoridade competente os certificados de conformidade do organismo notificado durante, pelo menos 15 anos a partir da data de fabrico do dispositivo.
 
-7 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea c) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, emitido por um laboratório estatal ou por um laboratório designado para o efeito por um Estado membro, nos termos do n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+7 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea c) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, emitido por um laboratório estatal ou por um laboratório designado para o efeito por um Estado membro, nos termos do n.º 2 do artigo 114.º da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -3832,7 +3876,7 @@ Parte III
 
 Aplicação aos dispositivos que incorporem uma substância derivada do sangue humano na acepção da alínea b) do n.º 2 do artigo 2.º
 
-10 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, emitido por um laboratório estatal ou por um laboratório designado para o efeito por um Estado membro, nos termos do n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+10 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, emitido por um laboratório estatal ou por um laboratório designado para o efeito por um Estado membro, nos termos do n.º 2 do artigo 114.º da Directiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
 
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
@@ -3872,7 +3916,7 @@ e) Os documentos usados para obter o consentimento livre e esclarecido;
 
 f) Uma declaração que indique se o dispositivo inclui ou não, como parte integrante, uma substância ou uma substância derivada do sangue humano referidas nos n.os 11 e 12 do anexo x;
 
-g) Uma declaração que indique se no fabrico do dispositivo se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0032" title="Link para Directiva da Comunidade Europeia">2003/32/CE</a>, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
+g) Uma declaração que indique se no fabrico do dispositivo se utilizam ou não tecidos de origem animal, tal como referidos na Directiva n.º 2003/32/CE, da Comissão, de 23 de Abril, e no capítulo vii do decreto-lei de que o presente anexo é parte integrante;
 
 h) O parecer da comissão de ética para a saúde competente e informações sobre os aspectos incluídos nesse parecer;
 
@@ -4056,7 +4100,7 @@ Ao seguir a estratégia de análise do risco e de gestão do risco, devem ser de
 
 1.2.1 - Os animais como origem de matérias. - O risco de EET depende das espécies de origem, das estirpes e da natureza do tecido de base. Uma vez que a infecciosidade das EET se acumula durante um período de incubação de vários anos, o abastecimento de animais jovens e saudáveis é considerado um factor de redução do risco. Os animais de risco, como os animais encontrados mortos, os animais abatidos de emergência e os animais suspeitos de EET, têm de ser excluídos.
 
-1.2.2 - Abastecimento geográfico. - Enquanto se aguarda a classificação dos países em função do estatuto da EEB, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0999" title="Link para Regulamento da Comunidade Europeia">999/2001</a>, do Parlamento Europeu e do Conselho, de 22 de Maio, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis, o risco do país de origem é avaliado com base no risco geográfico de EEB (GBR - Geographical BSE Risk). O GBR é um indicador qualitativo da probabilidade da presença de um ou mais bovinos infectados com EEB, quer pré-clinicamente quer clinicamente, num dado momento, num determinado país. Quando essa presença se confirme, o GBR indica o nível de infecção, tal como a seguir se especifica:
+1.2.2 - Abastecimento geográfico. - Enquanto se aguarda a classificação dos países em função do estatuto da EEB, nos termos do Regulamento (CE) n.º 999/2001, do Parlamento Europeu e do Conselho, de 22 de Maio, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis, o risco do país de origem é avaliado com base no risco geográfico de EEB (GBR - Geographical BSE Risk). O GBR é um indicador qualitativo da probabilidade da presença de um ou mais bovinos infectados com EEB, quer pré-clinicamente quer clinicamente, num dado momento, num determinado país. Quando essa presença se confirme, o GBR indica o nível de infecção, tal como a seguir se especifica:
 
 (ver documento original)
 
@@ -4070,13 +4114,13 @@ O fabricante deve garantir que não existe qualquer risco de contaminação cruz
 
 O fabricante não utiliza tecidos ou derivados de origem animal com um elevado potencial de infecciosidade de EET, a menos que o abastecimento dessas matérias seja necessário em circunstâncias excepcionais, tendo em conta os benefícios importantes para os pacientes e a ausência de tecidos de base alternativos.
 
-Além disso, são aplicadas as disposições do Regulamento (CE) n.º<a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos de origem animal não destinados ao consumo humano.
+Além disso, são aplicadas as disposições do Regulamento (CE) n.º1774/2002, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos de origem animal não destinados ao consumo humano.
 
 1.2.3.1 - Ovinos e caprinos. - Foi estabelecida uma classificação de infecciosidade dos tecidos de ovinos e caprinos, à luz dos conhecimentos actuais, com base nos títulos de agentes transmissíveis encontrados nos tecidos e fluidos orgânicos de ovinos infectados naturalmente e de caprinos com tremor epizoótico clínico. Em anexo ao parecer do Comité Científico Director de 22 e 23 de Julho de 1999 sobre 'The policy of breeding and genotyping of sheep' figura uma tabela (disponível no sítio da Comissão Europeia, em http://ec.europa.eu/food/fs/sc/ssc/outcome_en.html), posteriormente actualizada no parecer do mesmo Comité intitulado 'TSE infectivity distributed in ruminant tissues state of knowledge - December 2001', adoptado em 10 e 11 de Janeiro de 2002 (disponível no sítio da Comissão Europeia, em http://ec.europa.eu/food/fs/sc/ssc/outcome_en.html).
 
 Esta classificação pode ser revista à luz de novas provas científicas (por exemplo, utilizando pareceres pertinentes dos comités científicos, do Comité das Especialidades Farmacêuticas e das medidas da Comissão Europeia que regulam a utilização de matérias que apresentam riscos de EET). Um inventário das referências aos documentos/pareceres relevantes é publicado no Jornal Oficial da União Europeia; após a decisão da Comissão Europeia é criada uma lista.
 
-1.2.3.2 - Bovinos. - As matérias de risco especificadas enumeradas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R0999" title="Link para Regulamento da Comunidade Europeia">999/2001</a> são consideradas como tendo um potencial de elevada infecciosidade de EET.
+1.2.3.2 - Bovinos. - As matérias de risco especificadas enumeradas no Regulamento (CE) n.º 999/2001 são consideradas como tendo um potencial de elevada infecciosidade de EET.
 
 1.2.4 - Inactivação ou remoção de agentes transmissíveis:
 

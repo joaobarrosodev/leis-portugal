@@ -150,7 +150,7 @@
    "heading": "Artigo 1.º — Objeto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei define o regime jurídico da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness), designadamente os ginásios, academias ou clubes de saúde (healthclubs), independentemente da designação adotada e forma de exploração, bem como determinadas regras sobre o seu funcionamento, em conformidade com o Decreto-Lei n.º 92/2010, de 26 de julho, que transpôs para o ordenamento jurídico interno a Diretiva n.º <a href=\"eurlex.asp?ano=2006&id=306L0123\" title=\"Link para Directiva da Comunidade Europeia\">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro, relativa aos serviços no mercado interno, com a Lei n.º 9/2009, de 4 de março, que transpôs para o ordenamento jurídico interno a Diretiva n.º <a href=\"eurlex.asp?ano=2005&id=305L0036\" title=\"Link para Directiva da Comunidade Europeia\">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de setembro, relativa ao reconhecimento das qualificações profissionais, e com o Decreto-Lei n.º 92/2011, de 27 de julho, que cria o Sistema de Regulação de Acesso a Profissões (SRAP)."
+   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei define o regime jurídico da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness), designadamente os ginásios, academias ou clubes de saúde (healthclubs), independentemente da designação adotada e forma de exploração, bem como determinadas regras sobre o seu funcionamento, em conformidade com o Decreto-Lei n.º 92/2010, de 26 de julho, que transpôs para o ordenamento jurídico interno a Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro, relativa aos serviços no mercado interno, com a Lei n.º 9/2009, de 4 de março, que transpôs para o ordenamento jurídico interno a Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro, relativa ao reconhecimento das qualificações profissionais, e com o Decreto-Lei n.º 92/2011, de 27 de julho, que cria o Sistema de Regulação de Acesso a Profissões (SRAP)."
   },
   "155874197": {
    "fragment_id": "155873815",
@@ -512,5 +512,12 @@
    "changed_by": [],
    "markdown": "Aprovada em 6 de julho de 2012.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 14 de agosto de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 17 de agosto de 2012.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Decreto-Lei n.º 102/2017",
+   "date": "2017-07-01",
+   "published": "2017-08-23"
+  }
+ ]
 }

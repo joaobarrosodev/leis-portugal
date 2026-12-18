@@ -193,7 +193,8 @@
     "107738374",
     "107760675",
     "107760676"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -202,8 +203,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2016-10-01",
-   "changed_by": [],
-   "markdown": "Lei n.º 46/2007\n\nde 24 de Agosto\n\nRegula o acesso aos documentos administrativos e a sua reutilização, revoga a Lei n.º 65/93, de 26 de Agosto, com a redacção introduzida pelas Lei n.os 8/95, de 29 de Março, e 94/99, de 16 de Julho, e transpõe para a ordem jurídica nacional a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0098\" title=\"Link para Directiva da Comunidade Europeia\">2003/98/CE</a>, do Parlamento e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
+   ],
+   "markdown": "de 24 de Agosto\n\nRegula o acesso aos documentos administrativos e a sua reutilização, revoga a Lei n.º 65/93, de 26 de Agosto, com a redacção introduzida pelas Lei n.os 8/95, de 29 de Março, e 94/99, de 16 de Julho, e transpõe para a ordem jurídica nacional a Directiva n.º 2003/98/CE, do Parlamento e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
   },
   "70467880": {
    "fragment_id": "70462234",
@@ -227,7 +230,7 @@
    "heading": "Artigo 2.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 2.º — Objecto\n\n1 - A presente lei regula o acesso aos documentos administrativos, sem prejuízo do disposto na legislação relativa ao acesso à informação em matéria de ambiente.\n\n2 - A presente lei regula ainda a reutilização de documentos relativos a actividades desenvolvidas pelas entidades referidas no artigo 4.º, transpondo para a ordem jurídica nacional a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0098\" title=\"Link para Directiva da Comunidade Europeia\">2003/98/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\n3 - O acesso a documentos nominativos, nomeadamente quando incluam dados de saúde, efectuado pelo titular da informação, por terceiro autorizado pelo titular ou por quem demonstre um interesse directo, pessoal e legítimo rege-se pela presente lei.\n\n4 - O regime de exercício do direito dos cidadãos a serem informados pela Administração sobre o andamento dos processos em que sejam directamente interessados e a conhecer as resoluções definitivas que sobre eles forem tomadas consta de legislação própria.\n\n5 - O acesso aos documentos notariais e registrais, aos documentos de identificação civil e criminal e aos documentos depositados em arquivos históricos rege-se por legislação própria."
+   "markdown": "###### Artigo 2.º — Objecto\n\n1 - A presente lei regula o acesso aos documentos administrativos, sem prejuízo do disposto na legislação relativa ao acesso à informação em matéria de ambiente.\n\n2 - A presente lei regula ainda a reutilização de documentos relativos a actividades desenvolvidas pelas entidades referidas no artigo 4.º, transpondo para a ordem jurídica nacional a Directiva n.º 2003/98/CE, do Parlamento Europeu e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\n3 - O acesso a documentos nominativos, nomeadamente quando incluam dados de saúde, efectuado pelo titular da informação, por terceiro autorizado pelo titular ou por quem demonstre um interesse directo, pessoal e legítimo rege-se pela presente lei.\n\n4 - O regime de exercício do direito dos cidadãos a serem informados pela Administração sobre o andamento dos processos em que sejam directamente interessados e a conhecer as resoluções definitivas que sobre eles forem tomadas consta de legislação própria.\n\n5 - O acesso aos documentos notariais e registrais, aos documentos de identificação civil e criminal e aos documentos depositados em arquivos históricos rege-se por legislação própria."
   },
   "70467883": {
    "fragment_id": "70462237",
@@ -587,7 +590,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 46/2007\n\nde 24 de Agosto\n\nRegula o acesso aos documentos administrativos e a sua reutilização, revoga a Lei n.º 65/93, de 26 de Agosto, com a redacção introduzida pelas Lei n.os 8/95, de 29 de Março, e 94/99, de 16 de Julho, e transpõe para a ordem jurídica nacional a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0098\" title=\"Link para Directiva da Comunidade Europeia\">2003/98/CE</a>, do Parlamento e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 24 de Agosto\n\nRegula o acesso aos documentos administrativos e a sua reutilização, revoga a Lei n.º 65/93, de 26 de Agosto, com a redacção introduzida pelas Lei n.os 8/95, de 29 de Março, e 94/99, de 16 de Julho, e transpõe para a ordem jurídica nacional a Directiva n.º 2003/98/CE, do Parlamento e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "70467928": {
    "fragment_id": "70462250",
@@ -655,7 +658,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
    ],
-   "markdown": "###### Artigo 2.º — Objecto\n\n1 - A presente lei regula o acesso aos documentos administrativos, sem prejuízo do disposto na legislação relativa ao acesso à informação em matéria de ambiente.\n\n2 - A presente lei regula ainda a reutilização de documentos relativos a actividades desenvolvidas pelas entidades referidas no artigo 4.º, transpondo para a ordem jurídica nacional a Directiva n.º <a href=\"eurlex.asp?ano=2003&id=303L0098\" title=\"Link para Directiva da Comunidade Europeia\">2003/98/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\n3 - O acesso a documentos nominativos, nomeadamente quando incluam dados de saúde, efectuado pelo titular da informação, por terceiro autorizado pelo titular ou por quem demonstre um interesse directo, pessoal e legítimo rege-se pela presente lei.\n\n4 - O regime de exercício do direito dos cidadãos a serem informados pela Administração sobre o andamento dos processos em que sejam directamente interessados e a conhecer as resoluções definitivas que sobre eles forem tomadas consta de legislação própria.\n\n5 - O acesso aos documentos notariais e registrais, aos documentos de identificação civil e criminal e aos documentos depositados em arquivos históricos rege-se por legislação própria.\n\n> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
+   "markdown": "###### Artigo 2.º — Objecto\n\n1 - A presente lei regula o acesso aos documentos administrativos, sem prejuízo do disposto na legislação relativa ao acesso à informação em matéria de ambiente.\n\n2 - A presente lei regula ainda a reutilização de documentos relativos a actividades desenvolvidas pelas entidades referidas no artigo 4.º, transpondo para a ordem jurídica nacional a Directiva n.º 2003/98/CE, do Parlamento Europeu e do Conselho, de 17 de Novembro, relativa à reutilização de informações do sector público.\n\n3 - O acesso a documentos nominativos, nomeadamente quando incluam dados de saúde, efectuado pelo titular da informação, por terceiro autorizado pelo titular ou por quem demonstre um interesse directo, pessoal e legítimo rege-se pela presente lei.\n\n4 - O regime de exercício do direito dos cidadãos a serem informados pela Administração sobre o andamento dos processos em que sejam directamente interessados e a conhecer as resoluções definitivas que sobre eles forem tomadas consta de legislação própria.\n\n5 - O acesso aos documentos notariais e registrais, aos documentos de identificação civil e criminal e aos documentos depositados em arquivos históricos rege-se por legislação própria.\n\n> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01"
   },
   "107738332": {
    "fragment_id": "70462237",

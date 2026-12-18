@@ -150,7 +150,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/61/2013/p/cons/20260603/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-119552364
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-119552364
-  retrieved_at: '2026-10-22T12:24:31Z'
+  retrieved_at: '2026-12-18T10:24:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -161,7 +161,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:24:31Z'
+  generated_at: '2026-12-18T10:24:30Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-61-2013.versoes.json.
 reuse:
   status: permitted
@@ -295,6 +295,10 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/lei/66-b/2012/12/31/p/dre
 - type: transposes
+  target: celex:31977L0799
+  label: null
+  source: null
+- type: transposes
   target: celex:32010L0024
   label: null
   source: null
@@ -315,7 +319,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:24:31Z'
+  checked_at: '2026-12-18T10:24:30Z'
   warnings: []
   errors: []
 ---
@@ -326,15 +330,15 @@ Decreto-Lei n.º 61/2013
 
 de 10 de maio
 
-O presente decreto-lei tem por objeto a transposição para o ordenamento jurídico nacional da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0016" title="Link para Directiva da Comunidade Europeia">2011/16/UE</a>, do Conselho, de 15 de fevereiro de 2011, relativa à cooperação administrativa no domínio da fiscalidade e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1977&id=377L0799" title="Link para Directiva da Comunidade Europeia">77/799/CEE</a>, do Conselho, de 19 de dezembro de 1977, relativa à assistência mútua das autoridades competentes dos Estados-Membros no domínio dos impostos diretos e prémios de seguros.
+O presente decreto-lei tem por objeto a transposição para o ordenamento jurídico nacional da Diretiva n.º 2011/16/UE, do Conselho, de 15 de fevereiro de 2011, relativa à cooperação administrativa no domínio da fiscalidade e que revoga a Diretiva n.º 77/799/CEE, do Conselho, de 19 de dezembro de 1977, relativa à assistência mútua das autoridades competentes dos Estados-Membros no domínio dos impostos diretos e prémios de seguros.
 
-A Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0016" title="Link para Directiva da Comunidade Europeia">2011/16/UE</a>, acima identificada, baseia-se nos resultados da Diretiva n.º <a href="eurlex.asp?ano=1977&id=377L0799" title="Link para Directiva da Comunidade Europeia">77/799/CEE</a>, supra referida, mas estabelece regras mais claras e mais desenvolvidas para reger a cooperação administrativa entre Estados-Membros, e fornece instrumentos suscetíveis de garantir uma atuação mais eficaz contra os fenómenos da evasão e fraude fiscais no contexto internacional evitando, assim, perdas significativas de receitas fiscais. Com efeito, à medida que se intensifica a globalização das economias nacionais, estes fenómenos adquirem uma crescente dimensão transnacional, tendo reflexo nas novas formas como as operações comerciais e financeiras são estruturadas. Neste contexto, as administrações tributárias dos Estados-Membros só podem enfrentar devidamente os problemas resultantes da evasão e da fraude se a sua atuação se ancorar numa visão global destes fenómenos, mediante a adoção de diversas formas de cooperação mútua.
+A Diretiva n.º 2011/16/UE, acima identificada, baseia-se nos resultados da Diretiva n.º 77/799/CEE, supra referida, mas estabelece regras mais claras e mais desenvolvidas para reger a cooperação administrativa entre Estados-Membros, e fornece instrumentos suscetíveis de garantir uma atuação mais eficaz contra os fenómenos da evasão e fraude fiscais no contexto internacional evitando, assim, perdas significativas de receitas fiscais. Com efeito, à medida que se intensifica a globalização das economias nacionais, estes fenómenos adquirem uma crescente dimensão transnacional, tendo reflexo nas novas formas como as operações comerciais e financeiras são estruturadas. Neste contexto, as administrações tributárias dos Estados-Membros só podem enfrentar devidamente os problemas resultantes da evasão e da fraude se a sua atuação se ancorar numa visão global destes fenómenos, mediante a adoção de diversas formas de cooperação mútua.
 
 Os novos elementos incorporados nesta diretiva são, entre outros: (i) a extensão substancial do âmbito da cooperação administrativa em matéria de impostos e modalidades de cooperação; (ii) a inclusão das informações na posse de instituições bancárias ou financeiras; (iii) a introdução da troca obrigatória e automática em determinados domínios; (iv) a fixação de prazos para efetuar a transmissão de dados; (v) o retorno de informação e a utilização de formulários e canais de comunicação normalizados.
 
 Dada a ausência de disposições, em especial na Lei Geral Tributária, que definam, de forma expressa, o âmbito dos poderes e deveres da Autoridade Tributária e Aduaneira no exercício da atividade de recolha e transmissão de dados, procede-se no presente decreto-lei a uma extensão do respetivo âmbito de aplicação, com as necessárias adaptações, a todos os instrumentos internacionais, de caráter bilateral ou multilateral, em matéria de cooperação administrativa.
 
-Tendo em conta as significativas alterações que a transposição da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0016" title="Link para Directiva da Comunidade Europeia">2011/16/UE</a>, do Conselho, de 15 de fevereiro de 2011, implica na regulamentação constante do Decreto-Lei n.º 127/90, de 17 de abril, o presente decreto-lei prevê a sua revogação e concomitante substituição.
+Tendo em conta as significativas alterações que a transposição da Diretiva n.º 2011/16/UE, do Conselho, de 15 de fevereiro de 2011, implica na regulamentação constante do Decreto-Lei n.º 127/90, de 17 de abril, o presente decreto-lei prevê a sua revogação e concomitante substituição.
 
 Foi ouvida a Comissão Nacional de Proteção de Dados.
 
@@ -496,7 +500,7 @@ d) A operação ou série de operações são transfronteiriças quando envolvam
 
 3 - A troca de informações com outros Estados-Membros é feita através da Direção de Serviços de Relações Internacionais, que funciona como «serviço central de ligação», sendo igualmente responsável pelos contactos com a Comissão Europeia.
 
-4 - São reconhecidas como autoridades competentes de outros Estados-Membros, com competência para solicitar as informações a que se refere o presente decreto-lei, as autoridades que constem da lista publicada pela Comissão Europeia no Jornal Oficial da União Europeia ao abrigo do n.º 1 do artigo 4.º da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0016" title="Link para Directiva da Comunidade Europeia">2011/16/UE</a>, relativa à cooperação administrativa no domínio da fiscalidade e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1977&id=377L0799" title="Link para Directiva da Comunidade Europeia">77/799/CEE</a>, do Conselho, de 19 de dezembro de 1977, os serviços centrais de ligação, os serviços de ligação e os funcionários competentes por estas designados nos termos daquela Diretiva.
+4 - São reconhecidas como autoridades competentes de outros Estados-Membros, com competência para solicitar as informações a que se refere o presente decreto-lei, as autoridades que constem da lista publicada pela Comissão Europeia no Jornal Oficial da União Europeia ao abrigo do n.º 1 do artigo 4.º da Diretiva n.º 2011/16/UE, relativa à cooperação administrativa no domínio da fiscalidade e que revoga a Diretiva n.º 77/799/CEE, do Conselho, de 19 de dezembro de 1977, os serviços centrais de ligação, os serviços de ligação e os funcionários competentes por estas designados nos termos daquela Diretiva.
 
 ### Capítulo II — Definições específicas no âmbito da troca obrigatória e automática de informações
 
@@ -2696,6 +2700,8 @@ ii) Documentos comprovativos de que o titular da conta não está sujeito a comu
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
+
 ###### Artigo 7.º — Prazo para os procedimentos de análise
 
 A análise das contas preexistentes de menor valor de pessoas singulares deve estar concluída até 31 de dezembro de 2017.
@@ -2894,6 +2900,8 @@ c) Para determinar se uma pessoa que exerce o controlo de uma ENF passiva é uma
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
+
 #### Secção II — Procedimentos de diligência devida para contas novas de entidades
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
@@ -2997,6 +3005,8 @@ b) «Contrato de renda em grupo» um contrato de renda cujos credores são pesso
 2 - Para efeitos do disposto no número anterior, atribui-se a cada titular de uma conta financeira conjunta a totalidade do saldo ou do valor dessa conta para aplicação dos requisitos de agregação.
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
 
 ###### Artigo 27.º — Agregação aplicável aos gestores de conta
 
@@ -3131,6 +3141,8 @@ b) Em países ou outros territórios terceiros com os quais a União Europeia te
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 17/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/17-2019-119556787), em vigor a partir de 2019-02-15
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
 
 ## Anexo II — Procedimentos de diligência devida, obrigações de comunicação e outras regras aplicáveis aos operadores de plataformas reportantes
 

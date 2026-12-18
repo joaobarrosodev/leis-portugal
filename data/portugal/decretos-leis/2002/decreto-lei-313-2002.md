@@ -83,18 +83,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/313/2002/p/cons/20200709/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-137571393
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-137571393
-  retrieved_at: '2026-10-22T12:33:11Z'
+  retrieved_at: '2026-12-18T10:10:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 398e0c368df3b5590f2beda7615504e9dbabc719fb53fa663aa92d2dfac6f8b8
+  source_sha256: 2b528973cfdbc1716fde71cac5440c757822aeb240159ee3866aac4e566a222e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:11Z'
+  generated_at: '2026-12-18T10:10:36Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-313-2002.versoes.json.
 reuse:
   status: permitted
@@ -147,22 +147,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:11Z'
+  checked_at: '2026-12-18T10:10:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 313/2002
 
-Decreto-Lei n.º 313/2002
-
-de 23 de Dezembro
-
 Os modos de transporte terrestre que utilizam infra-estruturas em sítio próprio, isto é, não partilhadas por outros modos de transporte, constituem um instrumento essencial para o aumento da qualidade de vida das populações, permitindo o transporte com um grau elevado de fiabilidade e segurança nas deslocações de pessoas, para além de contribuírem para o desenvolvimento do ordenamento do território e para a salvaguarda do ambiente.
 
 Estes modos de transporte terrestre incluem, para além do caminho-de-ferro propriamente dito, outros modos com características técnicas específicas, onde se integram as instalações por cabo para o transporte de pessoas que abrangem os funiculares, os teleféricos, os telesquis e ainda outros sistemas com características próprias mas que têm em comum o transporte de pessoas em veículos ou aparelhos cuja sustentação e ou tracção é assegurada por cabos dispostos ao longo do percurso efectuado.
 
-O presente diploma procura garantir as condições de segurança das instalações por cabo para o transporte de pessoas, possibilitando um controlo eficaz dos componentes de segurança, dos subsistemas e das próprias instalações no seu conjunto através da avaliação da conformidade com os requisitos essenciais em matéria de segurança, nos termos definidos pela Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março, a cuja transposição se procede.
+O presente diploma procura garantir as condições de segurança das instalações por cabo para o transporte de pessoas, possibilitando um controlo eficaz dos componentes de segurança, dos subsistemas e das próprias instalações no seu conjunto através da avaliação da conformidade com os requisitos essenciais em matéria de segurança, nos termos definidos pela Directiva n.º 2000/9/CE, do Parlamento Europeu e do Conselho, de 20 de Março, a cuja transposição se procede.
 
 Pretende-se reforçar, desta forma, as potencialidades deste modo de transporte, quer enquanto sistema de transporte urbano quer como estrutura de apoio ao turismo, através da previsão de mecanismos que garantem a observância de padrões elevados de segurança na concepção, construção, colocação em serviço, exploração e fiscalização das instalações.
 
@@ -171,6 +167,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
 ### Capítulo I — Disposições gerais
 
@@ -240,7 +238,7 @@ e) «Requisitos técnicos de exploração» o conjunto das disposições e medid
 
 f) «Requisitos técnicos de manutenção» o conjunto das disposições e medidas técnicas com incidência na planificação e na execução e indispensáveis às operações de manutenção destinadas a assegurar que a exploração seja feita em condições de segurança;
 
-g) «Especificação europeia» uma especificação técnica comum, uma aprovação técnica europeia ou uma norma portuguesa que transponha uma norma europeia, tal como estão definidas nos n.os 8 a 12 da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0038" title="Link para Directiva da Comunidade Europeia">93/38/CE</a>.
+g) «Especificação europeia» uma especificação técnica comum, uma aprovação técnica europeia ou uma norma portuguesa que transponha uma norma europeia, tal como estão definidas nos n.os 8 a 12 da Directiva n.º 93/38/CE.
 
 > Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
@@ -258,7 +256,7 @@ g) «Especificação europeia» uma especificação técnica comum, uma aprovaç
 
 6 - As especificações técnicas suplementares que possam ser necessárias para completar as especificações europeias ou outras normas têm de respeitar os requisitos essenciais referidos no n.º 1.
 
-7 - Caso o INTF considere que uma especificação europeia não cumpre inteiramente os requisitos essenciais referidos no n.º 1, apresentará o assunto ao comité previsto no artigo 17.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>.
+7 - Caso o INTF considere que uma especificação europeia não cumpre inteiramente os requisitos essenciais referidos no n.º 1, apresentará o assunto ao comité previsto no artigo 17.º da Directiva n.º 2000/9/CE.
 
 > Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
@@ -286,7 +284,7 @@ g) «Especificação europeia» uma especificação técnica comum, uma aprovaç
 
 ###### Artigo 8.º — Avaliação da conformidade dos componentes de segurança
 
-1 - A colocação no mercado dos componentes de segurança será antecedida pela sua sujeição a um processo de avaliação da conformidade de acordo com o anexo V, para a aposição da marcação CE de conformidade e a emissão de declaração CE de conformidade, nos termos do anexo IV, com base nos módulos da Decisão n.º <a href="eurlex.asp?ano=1993&id=393D0465" title="Link para Decisão da Comunidade Europeia">93/465/CE</a>.
+1 - A colocação no mercado dos componentes de segurança será antecedida pela sua sujeição a um processo de avaliação da conformidade de acordo com o anexo V, para a aposição da marcação CE de conformidade e a emissão de declaração CE de conformidade, nos termos do anexo IV, com base nos módulos da Decisão n.º 93/465/CE.
 
 2 - O processo de avaliação da conformidade de um componente de segurança é realizado por um organismo notificado nos termos do artigo 19.º, escolhido pelo fabricante ou pelo seu mandatário estabelecido num dos Estados membros da União Europeia.
 
@@ -852,19 +850,19 @@ A análise de segurança implica a inventariação dos riscos e das situações 
 
 ## Anexo IV — Componentes de segurança - Declaração CE de conformidade
 
-O presente anexo aplica-se aos componentes de segurança referidos no n.º 5 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a> e destina-se a garantir que estes satisfazem os requisitos essenciais que lhes digam respeito referidos no n.º 1 do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a> e definidos no anexo II.
+O presente anexo aplica-se aos componentes de segurança referidos no n.º 5 do artigo 1.º da Directiva n.º 2000/9/CE e destina-se a garantir que estes satisfazem os requisitos essenciais que lhes digam respeito referidos no n.º 1 do artigo 3.º da Directiva n.º 2000/9/CE e definidos no anexo II.
 
 A declaração CE de conformidade e os documentos que a acompanham devem ser datados e assinados. Essa declaração deve ser redigida em português.
 
 A declaração deve conter os seguintes elementos:
 
-- Referências da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>;
+- Referências da Directiva n.º 2000/9/CE;
 
 - Nome, firma e endereço completo do fabricante ou do seu mandatário estabelecido na Comunidade. Se se tratar de um mandatário, há que indicar igualmente a firma e o endereço completo do fabricante;
 
 - Descrição do componente (marca, tipo, etc.);
 
-- Indicação do procedimento utilizado para declarar a conformidade (artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>);
+- Indicação do procedimento utilizado para declarar a conformidade (artigo 7.º da Directiva n.º 2000/9/CE);
 
 - Todas as disposições pertinentes que o componente deve observar, designadamente as disposições associadas à utilização;
 
@@ -878,9 +876,9 @@ A declaração deve conter os seguintes elementos:
 
 ## Anexo V — Componentes de segurança - Avaliação da conformidade
 
-1 - Âmbito de aplicação - o presente anexo aplica-se aos componentes de segurança e diz respeito à verificação da observância dos requisitos essenciais previstos no n.º 1 do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a> e definidos no anexo II. O presente anexo refere-se à avaliação por um ou mais organismos notificados da conformidade intrínseca de um componente, analisado isoladamente, com as especificações técnicas que deve respeitar.
+1 - Âmbito de aplicação - o presente anexo aplica-se aos componentes de segurança e diz respeito à verificação da observância dos requisitos essenciais previstos no n.º 1 do artigo 3.º da Directiva n.º 2000/9/CE e definidos no anexo II. O presente anexo refere-se à avaliação por um ou mais organismos notificados da conformidade intrínseca de um componente, analisado isoladamente, com as especificações técnicas que deve respeitar.
 
-2 - Procedimentos - os procedimentos de avaliação utilizados pelos organismos notificados, quer na fase de concepção quer na de produção, baseiam-se nos módulos definidos na Decisão n.º <a href="eurlex.asp?ano=1993&id=393D0465" title="Link para Decisão da Comunidade Europeia">93/465/CEE</a>, do Conselho, de acordo com as modalidades referidas no quadro que se segue. As soluções indicadas neste quadro são consideradas equivalentes e podem ser utilizadas à escolha do fabricante.
+2 - Procedimentos - os procedimentos de avaliação utilizados pelos organismos notificados, quer na fase de concepção quer na de produção, baseiam-se nos módulos definidos na Decisão n.º 93/465/CEE, do Conselho, de acordo com as modalidades referidas no quadro que se segue. As soluções indicadas neste quadro são consideradas equivalentes e podem ser utilizadas à escolha do fabricante.
 
 Avaliação da conformidade dos componentes de segurança
 
@@ -908,7 +906,7 @@ Os módulos devem ser aplicados tendo em consideração as condições suplement
 
 Módulo B - Exame CE de tipo
 
-1 - Este módulo descreve a parte de procedimento pela qual um organismo notificado verifica e certifica que um exemplar representativo da produção em causa cumpre as disposições da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>.
+1 - Este módulo descreve a parte de procedimento pela qual um organismo notificado verifica e certifica que um exemplar representativo da produção em causa cumpre as disposições da Directiva n.º 2000/9/CE.
 
 2 - O requerimento de exame CE de tipo deve ser apresentado pelo fabricante ou pelo seu mandatário estabelecido na Comunidade a um organismo notificado da sua escolha. O requerimento deve incluir:
 
@@ -948,7 +946,7 @@ Deve igualmente indicar o domínio de utilização do componente.
 
 4.4 - Acordar com o requerente o local onde os controlos e os ensaios necessários serão efectuados.
 
-5 - Quando o tipo satisfizer as disposições da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>, o organismo notificado entregará ao requerente um certificado de exame CE de tipo. O certificado incluirá o nome e o endereço do fabricante, as conclusões do controlo, as condições e o prazo de validade do certificado e os dados necessários para a identificação do tipo aprovado.
+5 - Quando o tipo satisfizer as disposições da Directiva n.º 2000/9/CE, o organismo notificado entregará ao requerente um certificado de exame CE de tipo. O certificado incluirá o nome e o endereço do fabricante, as conclusões do controlo, as condições e o prazo de validade do certificado e os dados necessários para a identificação do tipo aprovado.
 
 Uma lista dos elementos importantes da documentação técnica deve ser anexada ao certificado, devendo o organismo notificado conservar uma cópia. Se recusar a um fabricante o certificado de exame CE de tipo, o organismo notificado deve justificar pormenorizadamente essa recusa. Deve ser previsto um procedimento de recurso.
 
@@ -980,7 +978,7 @@ O requerimento deve incluir:
 
 - Se for caso disso, a documentação técnica relativa ao tipo aprovado e uma cópia do certificado de exame CE de tipo.
 
-3.2 - O sistema da qualidade deve garantir a conformidade dos componentes com o tipo descrito no certificado de exame CE de tipo e com os requisitos da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>.
+3.2 - O sistema da qualidade deve garantir a conformidade dos componentes com o tipo descrito no certificado de exame CE de tipo e com os requisitos da Directiva n.º 2000/9/CE.
 
 Todos os elementos, requisitos e disposições adoptados pelo fabricante devem ser reunidos de modo sistemático e ordenados numa documentação sob a forma de medidas, procedimentos e instruções escritas. Essa documentação relativa ao sistema de qualidade deve permitir uma interpretação uniforme dos programas, planos, manuais e registos da qualidade. A documentação deve conter, em especial, uma descrição adequada:
 
@@ -1034,7 +1032,7 @@ Módulo F - Verificação dos produtos
 
 1 - Este módulo descreve o procedimento mediante o qual o fabricante ou o seu mandatário estabelecido na Comunidade garante e declara que os componentes que foram submetidos às disposições do n.º 3 são conformes com o tipo descrito no certificado de exame CE de tipo e satisfazem os requisitos do presente diploma.
 
-2 - O fabricante deve tomar todas as medidas necessárias para que o processo de fabrico garanta a conformidade dos componentes com o tipo descrito no certificado de exame CE de tipo e com os requisitos da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>. O fabricante ou o seu mandatário deve apor a marcação CE de conformidade em cada componente e emitir uma declaração de conformidade.
+2 - O fabricante deve tomar todas as medidas necessárias para que o processo de fabrico garanta a conformidade dos componentes com o tipo descrito no certificado de exame CE de tipo e com os requisitos da Directiva n.º 2000/9/CE. O fabricante ou o seu mandatário deve apor a marcação CE de conformidade em cada componente e emitir uma declaração de conformidade.
 
 3 - O organismo notificado deve efectuar os exames e ensaios adequados a fim de verificar a conformidade dos componentes com os requisitos da presente directiva, mediante controlo e ensaio de cada componente, como indicado no n.º 4, ou mediante controlo e ensaio dos componentes numa base estatística, como indicado no n.º 5, à escolha do fabricante.
 
@@ -1052,7 +1050,7 @@ O fabricante ou o seu mandatário deve conservar um exemplar da declaração de 
 
 5.1 - O fabricante deve apresentar os seus componentes sob a forma de lotes homogéneos e adoptar todas as medidas necessárias para que o processo de fabrico garanta a homogeneidade de cada lote produzido.
 
-5.2 - Todos os componentes devem encontrar-se disponíveis para efeitos de verificação sob a forma de lotes homogéneos. Deve ser retirada uma amostra de cada lote, de forma aleatória. Os componentes que constituem a amostra devem ser examinados individualmente, devendo ser efectuados ensaios adequados, tal como definidos na ou nas especificações europeias referidas no n.º 2 do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>, ou ensaios equivalentes, a fim de verificar a sua conformidade com os requisitos da referida directiva e de determinar a aceitação ou a recusa do lote.
+5.2 - Todos os componentes devem encontrar-se disponíveis para efeitos de verificação sob a forma de lotes homogéneos. Deve ser retirada uma amostra de cada lote, de forma aleatória. Os componentes que constituem a amostra devem ser examinados individualmente, devendo ser efectuados ensaios adequados, tal como definidos na ou nas especificações europeias referidas no n.º 2 do artigo 2.º da Directiva n.º 2000/9/CE, ou ensaios equivalentes, a fim de verificar a sua conformidade com os requisitos da referida directiva e de determinar a aceitação ou a recusa do lote.
 
 5.3 - O procedimento estatístico deve utilizar os seguintes elementos:
 
@@ -1076,7 +1074,7 @@ Módulo G - Verificação por unidade
 
 O organismo notificado deve apor ou mandar apor o seu número de identificação no componente e emitir um certificado de conformidade relativo aos ensaios efectuados.
 
-3 - A documentação técnica tem por objectivo permitir a avaliação da conformidade com os requisitos da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>, bem como a compreensão da concepção, do fabrico e do funcionamento do componente.
+3 - A documentação técnica tem por objectivo permitir a avaliação da conformidade com os requisitos da Directiva n.º 2000/9/CE, bem como a compreensão da concepção, do fabrico e do funcionamento do componente.
 
 A documentação deve conter, na medida em que tal seja necessário à avaliação:
 
@@ -1086,7 +1084,7 @@ A documentação deve conter, na medida em que tal seja necessário à avaliaç�
 
 - As descrições e explicações necessárias à compreensão dos referidos desenhos e esquemas e do funcionamento do componente;
 
-- Uma lista das especificações europeias referidas no n.º 2 do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>, aplicadas total ou parcialmente, e uma descrição das soluções adoptadas para dar cumprimento aos requisitos da referida directiva quando não tiverem sido adoptadas as especificações europeias referidas no n.º 2 do artigo 2.º;
+- Uma lista das especificações europeias referidas no n.º 2 do artigo 2.º da Directiva n.º 2000/9/CE, aplicadas total ou parcialmente, e uma descrição das soluções adoptadas para dar cumprimento aos requisitos da referida directiva quando não tiverem sido adoptadas as especificações europeias referidas no n.º 2 do artigo 2.º;
 
 - Os resultados dos cálculos de projecto realizados, dos exames efectuados, etc.;
 
@@ -1184,7 +1182,7 @@ O requerimento deve incluir:
 
 7.3 - O organismo notificado examinará o requerimento e, se a concepção for conforme com as disposições do presente diploma, emitirá ao requerente um certificado de exame CE da concepção. O certificado deve conter as conclusões do exame, as condições da sua validade, os dados necessários à identificação da concepção aprovada e, se necessário, uma descrição do funcionamento do componente,
 
-7.4 - O requerente deve informar o organismo notificado que emitiu o certificado de exame de qualquer alteração introduzida na concepção aprovada. As alterações introduzidas na concepção aprovada devem obter uma aprovação suplementar do organismo notificado que emitiu o certificado de exame CE da concepção se forem susceptíveis de afectar a conformidade com os requisitos essenciais referidos no n.º 1 do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a> ou com as condições previstas para a utilização do componente. Essa aprovação suplementar deve ser concedida sob a forma de um aditamento ao certificado de exame CE da concepção.
+7.4 - O requerente deve informar o organismo notificado que emitiu o certificado de exame de qualquer alteração introduzida na concepção aprovada. As alterações introduzidas na concepção aprovada devem obter uma aprovação suplementar do organismo notificado que emitiu o certificado de exame CE da concepção se forem susceptíveis de afectar a conformidade com os requisitos essenciais referidos no n.º 1 do artigo 3.º da Directiva n.º 2000/9/CE ou com as condições previstas para a utilização do componente. Essa aprovação suplementar deve ser concedida sob a forma de um aditamento ao certificado de exame CE da concepção.
 
 7.5 - Cada organismo notificado transmitirá aos outros organismos notificados informações pertinentes sobre:
 
@@ -1198,19 +1196,19 @@ O requerimento deve incluir:
 
 ## Anexo VI — Subsistemas - Declaração CE de conformidade
 
-O presente anexo aplica-se aos subsistemas referidos no artigo 8.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a> e destina-se a garantir que estes satisfazem os requisitos essenciais que lhes digam respeito referidos no n.º 1 do artigo 3.º da referida directiva.
+O presente anexo aplica-se aos subsistemas referidos no artigo 8.º da Directiva n.º 2000/9/CE e destina-se a garantir que estes satisfazem os requisitos essenciais que lhes digam respeito referidos no n.º 1 do artigo 3.º da referida directiva.
 
 A declaração CE de conformidade é emitida pelo fabricante, pelo seu mandatário estabelecido na Comunidade ou, na sua falta, pela pessoa singular ou colectiva que proceder à colocação do subsistema no mercado; tanto a declaração como a documentação técnica anexa devem ser datadas e assinadas.
 
 A declaração CE de conformidade, tal como a documentação técnica, deve ser redigida em português:
 
-- Referências da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>;
+- Referências da Directiva n.º 2000/9/CE;
 
 - Nome e endereço da entidade que requereu o exame CE;
 
 - Descrição do subsistema;
 
-- Nome e endereço do organismo notificado que efectuou o exame CE previsto no artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a>;
+- Nome e endereço do organismo notificado que efectuou o exame CE previsto no artigo 10.º da Directiva n.º 2000/9/CE;
 
 - Todas as disposições pertinentes a satisfazer pelo subsistema, em especial as condições ou restrições à exploração eventuais;
 
@@ -1238,7 +1236,7 @@ A declaração CE de conformidade, tal como a documentação técnica, deve ser 
 
 - Desenhos de execução e cálculos, esquemas eléctricos e hidráulicos, diagramas dos circuitos de comando, uma descrição dos sistemas informáticos e dos automatismos, instruções de serviço e de manutenção, etc.;
 
-- Uma lista dos componentes de segurança referidos no n.º 2 do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0009" title="Link para Directiva da Comunidade Europeia">2000/9/CE</a> utilizados no subsistema em questão;
+- Uma lista dos componentes de segurança referidos no n.º 2 do artigo 4.º da Directiva n.º 2000/9/CE utilizados no subsistema em questão;
 
 - Cópias da declaração CE de conformidade dos componentes de segurança prevista no anexo IV, com as correspondentes notas de cálculo e os desenhos de fabrico, bem como uma cópia dos relatórios de todas as verificações e ensaios que tiverem sido efectuados.
 

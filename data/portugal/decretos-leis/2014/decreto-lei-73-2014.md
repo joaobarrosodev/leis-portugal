@@ -40,24 +40,18 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2014-06-18'
+  consolidation_date: '2014-05-13'
 version_history:
   file: decreto-lei-73-2014.versoes.json
-  count: 2
+  count: 1
   source_lastmod: '2024-06-25'
   versions:
   - date: '2014-05-13'
     amending: null
     amending_title: null
     changes: []
-  - date: '2014-06-18'
-    amending: pt:dre:25676916:por
-    amending_title: Declaração de Retificação n.º 30/2014
-    changes:
-    - Altera Artigo 2.º
-    - Altera Artigo Anexo — (a que se refere o artigo 7.º)::33.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/73/2014/p/cons/20140618/pt/html
@@ -72,7 +66,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/73/2014/p/cons/20140618/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-74173275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-74173275
-  retrieved_at: '2026-10-22T12:06:17Z'
+  retrieved_at: '2026-12-18T10:26:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -83,9 +77,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:06:17Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal sobre a versão consolidada pelo DRE de 2014-05-13 com as alterações
-    publicadas em: Declaração de Retificação n.º 30/2014. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2014/decreto-lei-73-2014.alteracoes.json'
+  generated_at: '2026-12-18T10:26:07Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-73-2014.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -166,7 +159,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:06:17Z'
+  checked_at: '2026-12-18T10:26:07Z'
   warnings: []
   errors: []
 ---
@@ -183,7 +176,7 @@ No entanto, o caráter inovador do referido decreto-lei foi, também ele, erodid
 
 A modernização e simplificação administrativas correspondem, aliás, a um desígnio político plenamente assumido pelo XIX Governo constitucional, que o inscreveu nas Grandes Opções do Plano para 2014, mas também na Agenda Portugal Digital, aprovada pela Resolução do Conselho de Ministros n.º 112/2012, de 31 de dezembro, e ainda no Plano Global Estratégico de Racionalização e Redução de Custos com as Tecnologias de Informação e Comunicação na Administração Pública, foi aprovado pela Resolução do Conselho de Ministros n.º 12/2012, de 7 de fevereiro.
 
-Em particular, importa adequar o modo de funcionamento da Administração Pública a um paradigma de prestação digital de serviços públicos, o qual vem sendo aprofundado pelo presente Governo, designadamente através de um conjunto considerável de diplomas que alargam o número de serviços disponíveis no «balcão único eletrónico dos serviços», que se assume como ponto único de contacto entre os cidadãos ou demais agentes económicos e a Administração Pública, exigido, em larga medida, para dar cumprimento à Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno.
+Em particular, importa adequar o modo de funcionamento da Administração Pública a um paradigma de prestação digital de serviços públicos, o qual vem sendo aprofundado pelo presente Governo, designadamente através de um conjunto considerável de diplomas que alargam o número de serviços disponíveis no «balcão único eletrónico dos serviços», que se assume como ponto único de contacto entre os cidadãos ou demais agentes económicos e a Administração Pública, exigido, em larga medida, para dar cumprimento à Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno.
 
 Urge assim promover a revisão do regime jurídico estabelecido pelo Decreto-Lei n.º 135/99, de 22 de abril, quer no que respeita à atuação da Administração Pública face ao cidadão, tendo em conta a multiplicidade de formas de atendimento hoje existente ou que se pretendem vir a instalar, quer em relação às normas vigentes relativas ao contínuo esforço de modernização administrativa.
 
@@ -493,7 +486,7 @@ b) De declaração de conformidade do dirigente competente do respetivo arquivo,
 
 Artigo 33.º
 
-Substituição do atestado de residência pelo cartão de cidadão
+[...]
 
 1 - O atestado de residência para instrução de processos administrativos, quando legalmente exigido, é substituído pela apresentação do cartão de cidadão ou de quaisquer outros elementos que sejam adequados a demonstrar inequivocamente a residência do cidadão.
 
@@ -690,8 +683,6 @@ Artigo 50.º
 1 - O presente decreto-lei prevalece sobre quaisquer disposições gerais relativas aos diversos serviços e organismos da Administração Pública.
 
 2 - [...].»
-
-> Alterado pelo/a [Declaração de Retificação n.º 30/2014](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2014-25676916), publicado em 2014-06-18.
 
 ###### Artigo 3.º — Aditamento ao Decreto-Lei n.º 135/99, de 22 de abril
 
@@ -1147,7 +1138,7 @@ b) De declaração de conformidade do dirigente competente do respetivo arquivo,
 
 5 - As cópias simples de documentos, reconhecidas nos termos dos números anteriores, não produzem fé pública.
 
-###### Artigo 33.º — Substituição do atestado de residência pelo cartão de cidadão
+###### Artigo 33.º — Substituição do atestado de residência pelo cartão de eleitor
 
 1 - O atestado de residência para instrução de processos administrativos, quando legalmente exigido, é substituído pela apresentação do cartão de cidadão ou de quaisquer outros elementos que sejam adequados a demonstrar inequivocamente a residência do cidadão.
 
@@ -1156,8 +1147,6 @@ b) De declaração de conformidade do dirigente competente do respetivo arquivo,
 3 - No caso de envio de documentação por via eletrónica ou através dos serviços de correio, o interessado deve juntar ao processo cópia de documento de identificação civil.
 
 4 - Em caso de dúvida quanto à veracidade das declarações, os serviços devem promover oficiosamente a confirmação dos dados relativos à residência, junto das juntas de freguesia respetivas.
-
-> Alterado pelo/a [Declaração de Retificação n.º 30/2014](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2014-25676916), publicado em 2014-06-18.
 
 ###### Artigo 34.º — Atestados emitidos pelas juntas de freguesia
 

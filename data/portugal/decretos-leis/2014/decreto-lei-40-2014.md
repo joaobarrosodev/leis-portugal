@@ -117,18 +117,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/40/2014/p/cons/20250106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-55536403
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-55536403
-  retrieved_at: '2026-10-22T11:54:56Z'
+  retrieved_at: '2026-12-18T10:25:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 82849d78144c388b49c47ac224e76ed104092471d6a0fe854ef84c0fac1f4403
+  source_sha256: 9ecf344f9ca5763aabcb07877bc4c8ecee32f6d69956d0d0e16cb869d5bb7972
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:56Z'
+  generated_at: '2026-12-18T10:25:45Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-40-2014.versoes.json.
 reuse:
   status: permitted
@@ -254,20 +254,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:56Z'
+  checked_at: '2026-12-18T10:25:45Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 40/2014
 
-Decreto-Lei n.º 40/2014
-
 de 18 de março
 
 A crise financeira evidenciou os riscos inerentes à utilização de contratos de derivados negociados fora de mercado regulamentado, atenta a complexa rede de interdependências que estabelecem e a ausência de transparência, uma vez que são negociados de forma exclusivamente bilateral.
 
-Nessa medida, foi aprovado o Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0648" title="Link para Regulamento da Comunidade Europeia">648/2012</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012 (Regulamento), relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações, vulgarmente designado pelo acrónimo EMIR (da designação em língua inglesa European Market Infrastructure Regulation).
+Nessa medida, foi aprovado o Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012 (Regulamento), relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações, vulgarmente designado pelo acrónimo EMIR (da designação em língua inglesa European Market Infrastructure Regulation).
 
 O regime previsto no Regulamento estabelece a obrigatoriedade de determinadas classes destes contratos de derivados, pela sua padronização e relevância financeira, serem compensadas através de contrapartes centrais, com o intuito de assegurar o regular funcionamento do mercado, evitando a propagação de episódios de incumprimento com efeitos sistémicos relevantes.
 
@@ -297,7 +295,7 @@ O presente decreto-lei define, igualmente, o regime sancionatório aplicável à
 
 Para maior coerência sistemática, uma vez que as normas relativas à atividade de contraparte central estão previstas no Código dos Valores Mobiliários, o regime sancionatório aplicável às contrapartes centrais mantém-se neste mesmo Código.
 
-Por último, o Regulamento alterou a Diretiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamento e de liquidação de valores mobiliários, no sentido de proteger os direitos dos operadores que, no quadro de um sistema interoperável, tenham constituído garantias a favor do operador de um sistema recetor, em caso de insolvência do mesmo. Consequentemente, procede-se à alteração pontual do Decreto-Lei n.º 221/2000, de 9 de setembro, alterado pelos Decretos-Leis n.os 85/2011, de 29 de junho, e 18/2013, de 6 de fevereiro, que transpôs a Diretiva em apreço, bem como do Código dos Valores Mobiliários nesta matéria.
+Por último, o Regulamento alterou a Diretiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamento e de liquidação de valores mobiliários, no sentido de proteger os direitos dos operadores que, no quadro de um sistema interoperável, tenham constituído garantias a favor do operador de um sistema recetor, em caso de insolvência do mesmo. Consequentemente, procede-se à alteração pontual do Decreto-Lei n.º 221/2000, de 9 de setembro, alterado pelos Decretos-Leis n.os 85/2011, de 29 de junho, e 18/2013, de 6 de fevereiro, que transpôs a Diretiva em apreço, bem como do Código dos Valores Mobiliários nesta matéria.
 
 Foram ouvidos o Banco de Portugal, a Comissão do Mercado de Valores Mobiliários, o Instituto de Seguros de Portugal, o Conselho Nacional de Supervisores Financeiros, a Associação Portuguesa de Bancos, a Associação Portuguesa de Seguradores, a Associação Portuguesa de Fundos de Investimento, Pensões e Patrimónios, e a OMIClear - Sociedade de Compensação de Mercados de Energia, S.G.C.C.C.C., S. A.
 
@@ -741,11 +739,11 @@ Artigo 258.º
 
 1 - O disposto no presente capítulo é aplicável a todas as operações em que intervenha uma contraparte central.
 
-2 - Sem prejuízo do disposto nos artigos seguintes, e na demais legislação aplicável, a autorização e o exercício da atividade das contrapartes centrais obedecem ao disposto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0648" title="Link para Regulamento da Comunidade Europeia">648/2012</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, e nos respetivos atos delegados e atos de execução.
+2 - Sem prejuízo do disposto nos artigos seguintes, e na demais legislação aplicável, a autorização e o exercício da atividade das contrapartes centrais obedecem ao disposto no Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, e nos respetivos atos delegados e atos de execução.
 
 3 - As operações em que intervenha uma contraparte central tornam-se eficazes perante esta após o seu registo junto da mesma.
 
-4 - Além das operações previstas no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0648" title="Link para Regulamento da Comunidade Europeia">648/2012</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, estão ainda sujeitas a compensação com interposição de contraparte central as operações realizadas em mercado regulamentado e sistema de negociação multilateral sobre os instrumentos financeiros referidos nas alíneas e) e f) do n.º 1 do artigo 2.º
+4 - Além das operações previstas no Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, estão ainda sujeitas a compensação com interposição de contraparte central as operações realizadas em mercado regulamentado e sistema de negociação multilateral sobre os instrumentos financeiros referidos nas alíneas e) e f) do n.º 1 do artigo 2.º
 
 Artigo 259.º
 
@@ -1227,7 +1225,7 @@ As contrapartes centrais não podem adquirir imóveis que não sejam indispensá
 
 1 - No cômputo dos direitos de voto do participante na contraparte central é aplicável o disposto nos artigos 20.º, 20.º-A e 21.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, com as devidas adaptações.
 
-2 - No cômputo das participações qualificadas, tal como definidas no ponto 20 do artigo 2.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0648" title="Link para Regulamento da Comunidade Europeia">648/2012</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012 (Regulamento), nas contrapartes centrais não são considerados:
+2 - No cômputo das participações qualificadas, tal como definidas no ponto 20 do artigo 2.º do Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012 (Regulamento), nas contrapartes centrais não são considerados:
 
 a) Os direitos de voto detidos em resultado da tomada firme ou da colocação com garantia de instrumentos financeiros, desde que os direitos de voto não sejam exercidos ou de outra forma utilizados para intervir na gestão da sociedade e sejam cedidos no prazo de um ano a contar da aquisição;
 

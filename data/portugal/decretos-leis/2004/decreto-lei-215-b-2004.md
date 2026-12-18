@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/215-b/2004/p/cons/20150427/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-168461442
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-168461442
-  retrieved_at: '2026-10-22T13:14:47Z'
+  retrieved_at: '2026-12-18T10:12:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-09-06T00:00:00Z'
 integrity:
-  source_sha256: c56c039f972ab4de19aadae19e982652be23b233b6c695a4a4922b9350812f4b
+  source_sha256: e12d429a24e840133a0d4dd3a7a8e42dd88c9e492fd79a13b1f5117a7f393d68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:14:47Z'
+  generated_at: '2026-12-18T10:12:39Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-215-b-2004.versoes.json.
 reuse:
   status: permitted
@@ -133,16 +133,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:14:47Z'
+  checked_at: '2026-12-18T10:12:39Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 215-B/2004
-
-Decreto-Lei n.º 215-B/2004
-
-de 16 de Setembro
 
 Considerando a necessidade de aumento da oferta de infra-estruturas rodoviárias e o concomitante apelo à iniciativa privada para a construção e exploração de novas auto-estradas, foi publicado o Decreto-Lei n.º 9/97, de 10 de Janeiro, que estabeleceu o regime de realização de concursos públicos internacionais para a concessão da concepção, projecto, construção, financiamento, conservação e exploração de lanços de auto-estradas e conjuntos viários associados em regime de portagem efectiva.
 
@@ -157,6 +153,8 @@ Importa agora, ao abrigo do artigo 3.º do Decreto-Lei n.º 119-B/99, de 14 de A
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 97/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/97-2004-547654), produz efeitos a partir de 2004-09-17
 
 ###### Artigo 1.º — Bases da concessão
 
@@ -302,7 +300,7 @@ ss) «Sublanço» - o troço viário da Auto-Estrada entre dois nós de ligaçã
 
 tt) «TIR» - a taxa interna de rendibilidade para os accionistas, em termos anuais nominais, para todo o prazo da Concessão, definida como a TIR nominal dos fundos disponibilizados pelos accionistas e do cash-flow distribuído aos accionistas (designadamente sob a forma de juros e reembolso de prestações acessórias e outros empréstimos subordinados, dividendos pagos ou reservas distribuídas), a preços correntes, durante todo o período da Concessão, calculada nos termos constantes do Caso Base;
 
-uu) «Terceiras Entidades» - entidades que não sejam Accionistas da Concessionária nem empresas associadas daquelas, tal como definidas no n.º 4 do artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0037" title="Link para Directiva da Comunidade Europeia">93/37/CE</a>, do Conselho, de 14 de Julho;
+uu) «Terceiras Entidades» - entidades que não sejam Accionistas da Concessionária nem empresas associadas daquelas, tal como definidas no n.º 4 do artigo 3.º da Directiva n.º 93/37/CE, do Conselho, de 14 de Julho;
 
 vv) «Termo da Concessão» - extinção do Contrato de Concessão, independentemente do motivo pelo qual a mesma ocorra;
 
@@ -748,7 +746,7 @@ a) Vedação - a Auto-Estrada será vedada em toda a sua extensão, utilizando-s
 
 b) Sinalização - será estabelecida a sinalização, horizontal, vertical e variável, indispensável para a conveniente orientação e segurança da circulação, segundo as normas em uso no IEP. Deverá ser ainda prevista sinalização específica para a circulação em situação de condições atmosféricas adversas;
 
-c) Equipamentos de segurança - serão instaladas guardas e outros equipamentos de segurança, nomeadamente no limite da plataforma da Auto-Estrada junto dos aterros com altura superior a 3 m, no separador quando tenha largura inferior a 9 m, bem como na protecção a obstáculos próximos da plataforma ou nos casos previstos na Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0189" title="Link para Directiva da Comunidade Europeia">83/189/CEE</a>. Deverão ser previstas estações meteorológicas;
+c) Equipamentos de segurança - serão instaladas guardas e outros equipamentos de segurança, nomeadamente no limite da plataforma da Auto-Estrada junto dos aterros com altura superior a 3 m, no separador quando tenha largura inferior a 9 m, bem como na protecção a obstáculos próximos da plataforma ou nos casos previstos na Directiva n.º 83/189/CEE. Deverão ser previstas estações meteorológicas;
 
 d) Integração e enquadramento paisagístico - a integração da Auto-Estrada na paisagem e o seu enquadramento adaptado à região que atravessa serão objecto de projectos especializados que contemplem a implantação do traçado, a modulação dos taludes e o revestimento, quer destes, quer das margens, separador e Áreas de Serviço;
 

@@ -645,6 +645,157 @@
     "73895474",
     "187584813"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "73838052",
+    "187584802",
+    "73838054",
+    "187584862",
+    "187584863",
+    "187584067",
+    "187584068",
+    "187579581",
+    "187579624",
+    "187579625",
+    "187579626",
+    "187579627",
+    "187584803",
+    "187584860",
+    "175576077",
+    "73838065",
+    "73838066",
+    "73838067",
+    "187584861",
+    "200198103",
+    "200198104",
+    "200198105",
+    "200198106",
+    "200198107",
+    "200198108",
+    "200198109",
+    "200198110",
+    "200198111",
+    "868814376",
+    "200198113",
+    "200198114",
+    "200198115",
+    "200198116",
+    "200198117",
+    "200198118",
+    "200198119",
+    "200198120",
+    "200198121",
+    "200198122",
+    "200198123",
+    "200198124",
+    "200198125",
+    "200198126",
+    "200198127",
+    "200198128",
+    "200198102",
+    "200198129",
+    "200198130",
+    "200198131",
+    "187584804",
+    "73895393",
+    "73895394",
+    "73895395",
+    "73895396",
+    "73895397",
+    "73895398",
+    "73895399",
+    "73895400",
+    "73895401",
+    "187579596",
+    "73895403",
+    "73895404",
+    "73895405",
+    "73895406",
+    "73895407",
+    "187579597",
+    "73895409",
+    "73895410",
+    "73895411",
+    "73895412",
+    "73895413",
+    "187579598",
+    "73895415",
+    "73895416",
+    "73895417",
+    "73895418",
+    "187579599",
+    "187584805",
+    "73895421",
+    "73895422",
+    "73895423",
+    "73895424",
+    "187579600",
+    "187584806",
+    "73895427",
+    "187584807",
+    "73895429",
+    "187584808",
+    "187579601",
+    "187579602",
+    "187579603",
+    "73895434",
+    "73895435",
+    "187579604",
+    "187579605",
+    "187579606",
+    "187584809",
+    "73895440",
+    "73895441",
+    "187579608",
+    "73895443",
+    "187579609",
+    "187579610",
+    "187579611",
+    "73895447",
+    "187579612",
+    "187584823",
+    "187584827",
+    "187584831",
+    "187584834",
+    "187584837",
+    "187579613",
+    "187584848",
+    "187584810",
+    "73895452",
+    "73895453",
+    "187579614",
+    "187579615",
+    "187579616",
+    "187584850",
+    "187579617",
+    "187584852",
+    "187579618",
+    "187584856",
+    "187579619",
+    "187584859",
+    "73895461",
+    "187579620",
+    "187579621",
+    "73895464",
+    "187584811",
+    "73895466",
+    "187579628",
+    "187584812",
+    "73895468",
+    "187579622",
+    "73895470",
+    "73895471",
+    "73895472",
+    "73895473",
+    "73895474",
+    "187584813"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -654,7 +805,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 19/2012\n\nde 8 de maio\n\nAprova o novo regime jurídico da concorrência, revogando as Leis n.os 18/2003, de 11 de junho, e 39/2006, de 25 de agosto, e procede à segunda alteração à Lei n.º 2/99, de 13 de janeiro\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 8 de maio\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "73838053": {
    "fragment_id": "73888500",
@@ -830,7 +981,7 @@
    "heading": "Artigo 18.º — Poderes de inquirição, busca e apreensão",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 18.º — Poderes de inquirição, busca e apreensão\n\n1 - No exercício de poderes sancionatórios, a Autoridade da Concorrência, através dos seus órgãos ou funcionários, pode, designadamente:\n\na) Interrogar a empresa e demais pessoas envolvidas, pessoalmente ou através de representante legal, bem como solicitar-lhes documentos e outros elementos de informação que entenda convenientes ou necessários para o esclarecimento dos factos;\n\nb) Inquirir quaisquer outras pessoas, pessoalmente ou através de representantes legais, cujas declarações considere pertinentes, bem como solicitar-lhes documentos e outros elementos de informação;\n\nc) Proceder, nas instalações, terrenos ou meios de transporte de empresas ou de associações de empresas, à busca, exame, recolha e apreensão de extratos da escrita e demais documentação, independentemente do seu suporte, sempre que tais diligências se mostrem necessárias à obtenção de prova;\n\nd) Proceder à selagem dos locais das instalações de empresas e de associações de empresas em que se encontrem ou sejam suscetíveis de se encontrar elementos da escrita ou demais documentação, bem como dos respetivos suportes, incluindo computadores e outros equipamentos eletrónicos de armazenamento de dados, durante o período e na medida estritamente necessária à realização das diligências a que se refere a alínea anterior;\n\ne) Requerer a quaisquer serviços da Administração Pública, incluindo as entidades policiais, a colaboração que se mostrar necessária ao cabal desempenho das suas funções.\n\n2 - As diligências previstas nas alíneas c) e d) do número anterior dependem de decisão da autoridade judiciária competente.\n\n3 - A autorização referida no número anterior é solicitada previamente pela Autoridade da Concorrência, em requerimento fundamentado, devendo o despacho ser proferido no prazo de 48 horas.\n\n4 - Os funcionários que, no exterior, procedam às diligências previstas nas alíneas a) a c) do n.º 1 devem ser portadores:\n\na) Nos casos das alíneas a) e b), de credencial emitida pela Autoridade da Concorrência, da qual constará a finalidade da diligência;\n\nb) Nos casos da alínea c), da credencial referida na alínea anterior e do despacho previsto no n.º 3, que é, nesse momento, notificado ao visado.\n\n5 - A notificação a que refere a alínea b) do número anterior é realizada na pessoa do representante legal ou, na ausência do mesmo, na de qualquer colaborador da empresa ou associação de empresas que se encontre presente.\n\n6 - Na realização das diligências previstas nas alíneas c) e d) do n.º 1, a Autoridade da Concorrência pode fazer-se acompanhar das entidades policiais.\n\n7 - Não se encontrando nas instalações o representante legal do visado, trabalhadores ou outros colaboradores, ou havendo recusa da notificação, a mesma é efetuada mediante afixação de duplicado do termo da diligência em local visível das instalações.\n\n8 - Das diligências previstas nas alíneas a) a d) do n.º 1 é elaborado auto, que é notificado aos visados.\n\n9 - A falta de comparência das pessoas convocadas a prestar declarações junto da Autoridade da Concorrência não obsta a que os processos sigam os seus termos.\n\n> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do presente artigo, no n.º 1 do artigo 20.º e no artigo 21.º do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.\n\n> Nota: [Acórdão (extrato) n.º 91/2023 - Diário da República n.º 92/2023, Série II de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/91-2023-212983367) Declara a inconstitucionalidade da norma extraída das disposições conjugadas do n.º 2 do presente artigo e do n.º 1 do artigo 20.º, na versão aprovada pela Lei n.º 19/2012, de 8 de maio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição."
+   "markdown": "###### Artigo 18.º — Poderes de inquirição, busca e apreensão\n\n1 - No exercício de poderes sancionatórios, a Autoridade da Concorrência, através dos seus órgãos ou funcionários, pode, designadamente:\n\na) Interrogar a empresa e demais pessoas envolvidas, pessoalmente ou através de representante legal, bem como solicitar-lhes documentos e outros elementos de informação que entenda convenientes ou necessários para o esclarecimento dos factos;\n\nb) Inquirir quaisquer outras pessoas, pessoalmente ou através de representantes legais, cujas declarações considere pertinentes, bem como solicitar-lhes documentos e outros elementos de informação;\n\nc) Proceder, nas instalações, terrenos ou meios de transporte de empresas ou de associações de empresas, à busca, exame, recolha e apreensão de extratos da escrita e demais documentação, independentemente do seu suporte, sempre que tais diligências se mostrem necessárias à obtenção de prova;\n\nd) Proceder à selagem dos locais das instalações de empresas e de associações de empresas em que se encontrem ou sejam suscetíveis de se encontrar elementos da escrita ou demais documentação, bem como dos respetivos suportes, incluindo computadores e outros equipamentos eletrónicos de armazenamento de dados, durante o período e na medida estritamente necessária à realização das diligências a que se refere a alínea anterior;\n\ne) Requerer a quaisquer serviços da Administração Pública, incluindo as entidades policiais, a colaboração que se mostrar necessária ao cabal desempenho das suas funções.\n\n2 - As diligências previstas nas alíneas c) e d) do número anterior dependem de decisão da autoridade judiciária competente.\n\n3 - A autorização referida no número anterior é solicitada previamente pela Autoridade da Concorrência, em requerimento fundamentado, devendo o despacho ser proferido no prazo de 48 horas.\n\n4 - Os funcionários que, no exterior, procedam às diligências previstas nas alíneas a) a c) do n.º 1 devem ser portadores:\n\na) Nos casos das alíneas a) e b), de credencial emitida pela Autoridade da Concorrência, da qual constará a finalidade da diligência;\n\nb) Nos casos da alínea c), da credencial referida na alínea anterior e do despacho previsto no n.º 3, que é, nesse momento, notificado ao visado.\n\n5 - A notificação a que refere a alínea b) do número anterior é realizada na pessoa do representante legal ou, na ausência do mesmo, na de qualquer colaborador da empresa ou associação de empresas que se encontre presente.\n\n6 - Na realização das diligências previstas nas alíneas c) e d) do n.º 1, a Autoridade da Concorrência pode fazer-se acompanhar das entidades policiais.\n\n7 - Não se encontrando nas instalações o representante legal do visado, trabalhadores ou outros colaboradores, ou havendo recusa da notificação, a mesma é efetuada mediante afixação de duplicado do termo da diligência em local visível das instalações.\n\n8 - Das diligências previstas nas alíneas a) a d) do n.º 1 é elaborado auto, que é notificado aos visados.\n\n9 - A falta de comparência das pessoas convocadas a prestar declarações junto da Autoridade da Concorrência não obsta a que os processos sigam os seus termos."
   },
   "73895375": {
    "fragment_id": "73888522",
@@ -846,7 +997,7 @@
    "heading": "Artigo 20.º — Apreensão",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 20.º — Apreensão\n\n1 - As apreensões de documentos, independentemente da sua natureza ou do seu suporte, são autorizadas, ordenadas ou validadas por despacho da autoridade judiciária.\n\n2 - A Autoridade da Concorrência pode efetuar apreensões no decurso de buscas ou quando haja urgência ou perigo na demora.\n\n3 - As apreensões efetuadas pela Autoridade da Concorrência não previamente autorizadas ou ordenadas são sujeitas a validação pela autoridade judiciária, no prazo máximo de 72 horas.\n\n4 - À apreensão de documentos operada em escritório de advogado ou em consultório médico é correspondentemente aplicável o disposto nos n.os 7 e 8 do artigo anterior.\n\n5 - Nos casos referidos no número anterior não é permitida, sob pena de nulidade, a apreensão de documentos abrangidos pelo segredo profissional, ou abrangidos por segredo profissional médico, salvo se eles mesmos constituírem objeto ou elemento da infração.\n\n6 - A apreensão em bancos ou outras instituições de crédito de documentos abrangidos por sigilo bancário é efetuada pelo juiz de instrução, quando tiver fundadas razões para crer que eles estão relacionados com uma infração e se revelam de grande interesse para a descoberta da verdade ou para a prova, mesmo que não pertençam ao visado.\n\n7 - O juiz de instrução pode examinar qualquer documentação bancária para descoberta dos objetos a apreender nos termos do número anterior.\n\n8 - O exame é feito pessoalmente pelo juiz de instrução, coadjuvado, quando necessário, pelas entidades policiais e por técnicos qualificados da Autoridade da Concorrência, ficando ligados por dever de segredo relativamente a tudo aquilo de que tiverem tomado conhecimento e não tiver interesse para a prova.\n\n> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do artigo 18.º, no n.º 1 do presente artigo e no artigo 21.º do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.\n\n> Nota: [Acórdão (extrato) n.º 91/2023 - Diário da República n.º 92/2023, Série II de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/91-2023-212983367) Declara a inconstitucionalidade da norma extraída das disposições conjugadas do n.º 2 do artigo 18.º e do n.º 1 do presente artigo, na versão aprovada pela Lei n.º 19/2012, de 8 de maio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição."
+   "markdown": "###### Artigo 20.º — Apreensão\n\n1 - As apreensões de documentos, independentemente da sua natureza ou do seu suporte, são autorizadas, ordenadas ou validadas por despacho da autoridade judiciária.\n\n2 - A Autoridade da Concorrência pode efetuar apreensões no decurso de buscas ou quando haja urgência ou perigo na demora.\n\n3 - As apreensões efetuadas pela Autoridade da Concorrência não previamente autorizadas ou ordenadas são sujeitas a validação pela autoridade judiciária, no prazo máximo de 72 horas.\n\n4 - À apreensão de documentos operada em escritório de advogado ou em consultório médico é correspondentemente aplicável o disposto nos n.os 7 e 8 do artigo anterior.\n\n5 - Nos casos referidos no número anterior não é permitida, sob pena de nulidade, a apreensão de documentos abrangidos pelo segredo profissional, ou abrangidos por segredo profissional médico, salvo se eles mesmos constituírem objeto ou elemento da infração.\n\n6 - A apreensão em bancos ou outras instituições de crédito de documentos abrangidos por sigilo bancário é efetuada pelo juiz de instrução, quando tiver fundadas razões para crer que eles estão relacionados com uma infração e se revelam de grande interesse para a descoberta da verdade ou para a prova, mesmo que não pertençam ao visado.\n\n7 - O juiz de instrução pode examinar qualquer documentação bancária para descoberta dos objetos a apreender nos termos do número anterior.\n\n8 - O exame é feito pessoalmente pelo juiz de instrução, coadjuvado, quando necessário, pelas entidades policiais e por técnicos qualificados da Autoridade da Concorrência, ficando ligados por dever de segredo relativamente a tudo aquilo de que tiverem tomado conhecimento e não tiver interesse para a prova."
   },
   "73895377": {
    "fragment_id": "73888524",
@@ -854,7 +1005,7 @@
    "heading": "Artigo 21.º — Competência territorial",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 21.º — Competência territorial\n\nÉ competente para autorizar as diligências previstas nas alíneas c) e d) do n.º 1 do artigo 18.º e nos artigos 19.º e 20.º o Ministério Público ou, quando expressamente previsto, o juiz de instrução, ambos da área da sede da Autoridade da Concorrência.\n\n> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do artigo 18.º, no n.º 1 do artigo 20.º e no presente artigo do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição."
+   "markdown": "###### Artigo 21.º — Competência territorial\n\nÉ competente para autorizar as diligências previstas nas alíneas c) e d) do n.º 1 do artigo 18.º e nos artigos 19.º e 20.º o Ministério Público ou, quando expressamente previsto, o juiz de instrução, ambos da área da sede da Autoridade da Concorrência."
   },
   "73895378": {
    "fragment_id": "73888525",
@@ -1342,7 +1493,7 @@
    "heading": "Artigo 74.º — Prescrição",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 74.º — Prescrição\n\n1 - O procedimento de contraordenação extingue-se por prescrição no prazo, contado nos termos do artigo 119.º do Código Penal, de:\n\na) Três anos, nos casos previstos nas alíneas h) a k) do n.º 1 do artigo 68.º;\n\nb) Cinco anos, nos restantes casos.\n\n2 - O prazo de prescrição das sanções é de cinco anos a contar do dia em que se torna definitiva ou que transita em julgado a decisão que determinou a sua aplicação, salvo nos casos previstos nos n.os 3, 6 e 7 do artigo 69.º, que é de três anos.\n\n3 - A prescrição do procedimento por contraordenação interrompe-se com a constituição de visado ou com a notificação a este de qualquer ato da Autoridade da Concorrência que pessoalmente o afete, produzindo a interrupção efeitos desde a notificação do ato a qualquer um dos visados pelo processo.\n\n4 - A prescrição do procedimento por contraordenação suspende-se:\n\na) Pelo período de tempo em que a decisão da Autoridade da Concorrência for objeto de recurso judicial;\n\nb) A partir do envio do processo ao Ministério Público e até à sua devolução à Autoridade da Concorrência, nos termos previstos no artigo 40.º do regime geral do ilícito de mera ordenação social.\n\n5 - Nos casos em que a Autoridade da Concorrência tenha dado início a um processo de contraordenação por infração aos artigos 101.º e 102.º do Tratado sobre o Funcionamento da União Europeia, o prazo de prescrição suspende-se quando a Autoridade da Concorrência, tendo tido conhecimento de que uma autoridade nacional de concorrência de outro Estado membro deu início, pelos mesmos factos, a um processo por infração aos mesmos artigos do Tratado, notifique o visado pelo processo da decisão de suspensão do processo ao abrigo do n.º 1 do artigo 13.º do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2003&id=303R0001\" title=\"Link para Regulamento da Comunidade Europeia\">1/2003</a>, do Conselho, de 16 de dezembro de 2002.\n\n6 - No caso referido no número anterior, a suspensão termina na data em que a Autoridade da Concorrência tome conhecimento da decisão proferida naquele processo.\n\n7 - A suspensão da prescrição do procedimento não pode ultrapassar três anos.\n\n8 - A prescrição do procedimento tem sempre lugar quando tiverem decorrido cinco ou sete anos e meio, respetivamente nos casos das alíneas a) ou b) do n.º 1, ressalvado o tempo de suspensão."
+   "markdown": "###### Artigo 74.º — Prescrição\n\n1 - O procedimento de contraordenação extingue-se por prescrição no prazo, contado nos termos do artigo 119.º do Código Penal, de:\n\na) Três anos, nos casos previstos nas alíneas h) a k) do n.º 1 do artigo 68.º;\n\nb) Cinco anos, nos restantes casos.\n\n2 - O prazo de prescrição das sanções é de cinco anos a contar do dia em que se torna definitiva ou que transita em julgado a decisão que determinou a sua aplicação, salvo nos casos previstos nos n.os 3, 6 e 7 do artigo 69.º, que é de três anos.\n\n3 - A prescrição do procedimento por contraordenação interrompe-se com a constituição de visado ou com a notificação a este de qualquer ato da Autoridade da Concorrência que pessoalmente o afete, produzindo a interrupção efeitos desde a notificação do ato a qualquer um dos visados pelo processo.\n\n4 - A prescrição do procedimento por contraordenação suspende-se:\n\na) Pelo período de tempo em que a decisão da Autoridade da Concorrência for objeto de recurso judicial;\n\nb) A partir do envio do processo ao Ministério Público e até à sua devolução à Autoridade da Concorrência, nos termos previstos no artigo 40.º do regime geral do ilícito de mera ordenação social.\n\n5 - Nos casos em que a Autoridade da Concorrência tenha dado início a um processo de contraordenação por infração aos artigos 101.º e 102.º do Tratado sobre o Funcionamento da União Europeia, o prazo de prescrição suspende-se quando a Autoridade da Concorrência, tendo tido conhecimento de que uma autoridade nacional de concorrência de outro Estado membro deu início, pelos mesmos factos, a um processo por infração aos mesmos artigos do Tratado, notifique o visado pelo processo da decisão de suspensão do processo ao abrigo do n.º 1 do artigo 13.º do Regulamento (CE) n.º 1/2003, do Conselho, de 16 de dezembro de 2002.\n\n6 - No caso referido no número anterior, a suspensão termina na data em que a Autoridade da Concorrência tome conhecimento da decisão proferida naquele processo.\n\n7 - A suspensão da prescrição do procedimento não pode ultrapassar três anos.\n\n8 - A prescrição do procedimento tem sempre lugar quando tiverem decorrido cinco ou sete anos e meio, respetivamente nos casos das alíneas a) ou b) do n.º 1, ressalvado o tempo de suspensão."
   },
   "73895439": {
    "fragment_id": "73895486",
@@ -1900,7 +2051,7 @@
    "changed_by": [
     "Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16"
    ],
-   "markdown": "###### Artigo 18.º — Poderes de busca, exame, recolha e apreensão\n\n1 - No exercício de poderes sancionatórios, a AdC, através dos seus órgãos ou trabalhadores pode, designadamente:\n\na) Aceder sem aviso prévio a todas as instalações, terrenos, meios de transporte, dispositivos ou equipamentos da empresa, ou à mesma afetos;\n\nb) Inspecionar os livros e outros registos relativos à empresa, independentemente do suporte em que estiverem armazenados, tendo o direito de aceder a quaisquer informações acessíveis à entidade inspecionada;\n\nc) Tirar ou obter sob qualquer forma cópias ou extratos dos documentos controlados e, sempre que o considere adequado, continuar a efetuar esse tipo de pesquisa de informação e seleção de cópias ou extratos nas instalações da AdC ou em quaisquer outras instalações designadas;\n\nd) Proceder à selagem de quaisquer instalações, livros ou registos relativos à empresa, ou à mesma afetos, em que se encontrem ou sejam suscetíveis de se encontrar as informações, bem como os respetivos suportes, a que se refere a alínea anterior, durante o período e na medida necessária à realização das diligências referidas na mesma alínea;\n\ne) Solicitar, no decurso das diligências a que se referem as alíneas anteriores, a qualquer representante ou trabalhador da empresa, esclarecimentos necessários ao desenvolvimento das diligências;\n\nf) Inquirir, no decurso das diligências a que se referem as alíneas anteriores, qualquer representante ou trabalhador da empresa, sobre factos ou documentos relacionados com o objeto e a finalidade da busca, registando as suas respostas, sendo correspondentemente aplicável, com as devidas adaptações, o disposto no artigo 17.º-A;\n\ng) Requerer a quaisquer serviços da Administração Pública, incluindo as entidades policiais, a colaboração que se mostrar necessária ao cabal desempenho das suas funções.\n\n2 - As diligências previstas nas alíneas a) a d) do número anterior dependem de autorização da autoridade judiciária competente.\n\n3 - A autorização referida no número anterior é solicitada previamente pela Autoridade da Concorrência, em requerimento fundamentado, devendo o despacho ser proferido no prazo de 48 horas.\n\n4 - Da recusa, por parte da autoridade judiciária competente, em conceder à AdC a autorização referida nos números anteriores cabe:\n\na) No caso de decisão do Ministério Público, reclamação para o superior hierárquico imediato;\n\nb) No caso de decisão do juiz de instrução, recurso para o tribunal da relação competente, que decide em última instância.\n\n5 - Os trabalhadores da AdC que procedam às diligências previstas nas alíneas a) a f) do n.º 1 devem ser portadores de credencial emitida pela AdC, da qual constará a finalidade da diligência e, sendo o caso, do despacho previsto no n.º 3, que é, nesse momento, notificado à empresa.\n\n6 - A notificação a que refere o número anterior é realizada na pessoa do representante legal ou, na ausência do mesmo, na de qualquer trabalhador da empresa que se encontre presente.\n\n7 - Na realização das diligências previstas no presente artigo, a AdC pode fazer-se acompanhar das entidades policiais, das pessoas referidas no artigo 35.º-A, bem como de quaisquer outros acompanhantes autorizados pela AdC ou nomeados para o efeito.\n\n8 - Não se encontrando nas instalações o representante legal ou trabalhadores da empresa ou havendo recusa da notificação, a mesma é efetuada mediante afixação de duplicado do termo da diligência em local visível das instalações.\n\n9 - A empresa é obrigada a sujeitar-se às diligências autorizadas nos termos previstos no presente artigo, podendo a AdC obter a assistência necessária das entidades policiais, incluindo a título preparatório ou preventivo, a fim de lhe permitir realizar as mesmas, caso a empresa se oponha à sua realização.\n\n10 - Sempre que a AdC continue as diligências previstas na alínea c) do n.º 1 nas suas instalações ou em quaisquer outras instalações designadas, notifica a empresa do auto de apreensão, incluindo da cópia da informação ou dos dados selecionados e recolhidos, e procede à devolução dos objetos apreendidos.\n\n11 - Das diligências previstas nas alíneas a) a d) e f) do n.º 1 é igualmente elaborado auto, que é notificado à empresa.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16"
+   "markdown": "###### Artigo 18.º — Poderes de busca, exame, recolha e apreensão\n\n1 - No exercício de poderes sancionatórios, a AdC, através dos seus órgãos ou trabalhadores pode, designadamente:\n\na) Aceder sem aviso prévio a todas as instalações, terrenos, meios de transporte, dispositivos ou equipamentos da empresa, ou à mesma afetos;\n\nb) Inspecionar os livros e outros registos relativos à empresa, independentemente do suporte em que estiverem armazenados, tendo o direito de aceder a quaisquer informações acessíveis à entidade inspecionada;\n\nc) Tirar ou obter sob qualquer forma cópias ou extratos dos documentos controlados e, sempre que o considere adequado, continuar a efetuar esse tipo de pesquisa de informação e seleção de cópias ou extratos nas instalações da AdC ou em quaisquer outras instalações designadas;\n\nd) Proceder à selagem de quaisquer instalações, livros ou registos relativos à empresa, ou à mesma afetos, em que se encontrem ou sejam suscetíveis de se encontrar as informações, bem como os respetivos suportes, a que se refere a alínea anterior, durante o período e na medida necessária à realização das diligências referidas na mesma alínea;\n\ne) Solicitar, no decurso das diligências a que se referem as alíneas anteriores, a qualquer representante ou trabalhador da empresa, esclarecimentos necessários ao desenvolvimento das diligências;\n\nf) Inquirir, no decurso das diligências a que se referem as alíneas anteriores, qualquer representante ou trabalhador da empresa, sobre factos ou documentos relacionados com o objeto e a finalidade da busca, registando as suas respostas, sendo correspondentemente aplicável, com as devidas adaptações, o disposto no artigo 17.º-A;\n\ng) Requerer a quaisquer serviços da Administração Pública, incluindo as entidades policiais, a colaboração que se mostrar necessária ao cabal desempenho das suas funções.\n\n2 - As diligências previstas nas alíneas a) a d) do número anterior dependem de autorização da autoridade judiciária competente.\n\n3 - A autorização referida no número anterior é solicitada previamente pela Autoridade da Concorrência, em requerimento fundamentado, devendo o despacho ser proferido no prazo de 48 horas.\n\n4 - Da recusa, por parte da autoridade judiciária competente, em conceder à AdC a autorização referida nos números anteriores cabe:\n\na) No caso de decisão do Ministério Público, reclamação para o superior hierárquico imediato;\n\nb) No caso de decisão do juiz de instrução, recurso para o tribunal da relação competente, que decide em última instância.\n\n5 - Os trabalhadores da AdC que procedam às diligências previstas nas alíneas a) a f) do n.º 1 devem ser portadores de credencial emitida pela AdC, da qual constará a finalidade da diligência e, sendo o caso, do despacho previsto no n.º 3, que é, nesse momento, notificado à empresa.\n\n6 - A notificação a que refere o número anterior é realizada na pessoa do representante legal ou, na ausência do mesmo, na de qualquer trabalhador da empresa que se encontre presente.\n\n7 - Na realização das diligências previstas no presente artigo, a AdC pode fazer-se acompanhar das entidades policiais, das pessoas referidas no artigo 35.º-A, bem como de quaisquer outros acompanhantes autorizados pela AdC ou nomeados para o efeito.\n\n8 - Não se encontrando nas instalações o representante legal ou trabalhadores da empresa ou havendo recusa da notificação, a mesma é efetuada mediante afixação de duplicado do termo da diligência em local visível das instalações.\n\n9 - A empresa é obrigada a sujeitar-se às diligências autorizadas nos termos previstos no presente artigo, podendo a AdC obter a assistência necessária das entidades policiais, incluindo a título preparatório ou preventivo, a fim de lhe permitir realizar as mesmas, caso a empresa se oponha à sua realização.\n\n10 - Sempre que a AdC continue as diligências previstas na alínea c) do n.º 1 nas suas instalações ou em quaisquer outras instalações designadas, notifica a empresa do auto de apreensão, incluindo da cópia da informação ou dos dados selecionados e recolhidos, e procede à devolução dos objetos apreendidos.\n\n11 - Das diligências previstas nas alíneas a) a d) e f) do n.º 1 é igualmente elaborado auto, que é notificado à empresa.\n\n> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do presente artigo, no n.º 1 do artigo 20.º e no artigo 21.º do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.\n\n> Nota: [Acórdão (extrato) n.º 91/2023 - Diário da República n.º 92/2023, Série II de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/91-2023-212983367) Declara a inconstitucionalidade da norma extraída das disposições conjugadas do n.º 2 do presente artigo e do n.º 1 do artigo 20.º, na versão aprovada pela Lei n.º 19/2012, de 8 de maio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16"
   },
   "200198110": {
    "fragment_id": "73888522",
@@ -1918,7 +2069,7 @@
    "heading": "Artigo 20.º — Apreensão",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 20.º — Apreensão\n\n1 - As apreensões de documentos, independentemente da sua natureza ou do seu suporte, são autorizadas, ordenadas ou validadas por despacho da autoridade judiciária.\n\n2 - A Autoridade da Concorrência pode efetuar apreensões no decurso de buscas ou quando haja urgência ou perigo na demora.\n\n3 - As apreensões efetuadas pela Autoridade da Concorrência não previamente autorizadas ou ordenadas são sujeitas a validação pela autoridade judiciária, no prazo máximo de 72 horas.\n\n4 - À apreensão de documentos operada em escritório de advogado ou em consultório médico é correspondentemente aplicável o disposto nos n.os 7 e 8 do artigo anterior.\n\n5 - Nos casos referidos no número anterior não é permitida, sob pena de nulidade, a apreensão de documentos abrangidos pelo segredo profissional, ou abrangidos por segredo profissional médico, salvo se eles mesmos constituírem objeto ou elemento da infração.\n\n6 - A apreensão em bancos ou outras instituições de crédito de documentos abrangidos por sigilo bancário é efetuada pelo juiz de instrução, quando tiver fundadas razões para crer que eles estão relacionados com uma infração e se revelam de grande interesse para a descoberta da verdade ou para a prova, mesmo que não pertençam ao visado.\n\n7 - O juiz de instrução pode examinar qualquer documentação bancária para descoberta dos objetos a apreender nos termos do número anterior.\n\n8 - O exame é feito pessoalmente pelo juiz de instrução, coadjuvado, quando necessário, pelas entidades policiais e por técnicos qualificados da Autoridade da Concorrência, ficando ligados por dever de segredo relativamente a tudo aquilo de que tiverem tomado conhecimento e não tiver interesse para a prova."
+   "markdown": "###### Artigo 20.º — Apreensão\n\n1 - As apreensões de documentos, independentemente da sua natureza ou do seu suporte, são autorizadas, ordenadas ou validadas por despacho da autoridade judiciária.\n\n2 - A Autoridade da Concorrência pode efetuar apreensões no decurso de buscas ou quando haja urgência ou perigo na demora.\n\n3 - As apreensões efetuadas pela Autoridade da Concorrência não previamente autorizadas ou ordenadas são sujeitas a validação pela autoridade judiciária, no prazo máximo de 72 horas.\n\n4 - À apreensão de documentos operada em escritório de advogado ou em consultório médico é correspondentemente aplicável o disposto nos n.os 7 e 8 do artigo anterior.\n\n5 - Nos casos referidos no número anterior não é permitida, sob pena de nulidade, a apreensão de documentos abrangidos pelo segredo profissional, ou abrangidos por segredo profissional médico, salvo se eles mesmos constituírem objeto ou elemento da infração.\n\n6 - A apreensão em bancos ou outras instituições de crédito de documentos abrangidos por sigilo bancário é efetuada pelo juiz de instrução, quando tiver fundadas razões para crer que eles estão relacionados com uma infração e se revelam de grande interesse para a descoberta da verdade ou para a prova, mesmo que não pertençam ao visado.\n\n7 - O juiz de instrução pode examinar qualquer documentação bancária para descoberta dos objetos a apreender nos termos do número anterior.\n\n8 - O exame é feito pessoalmente pelo juiz de instrução, coadjuvado, quando necessário, pelas entidades policiais e por técnicos qualificados da Autoridade da Concorrência, ficando ligados por dever de segredo relativamente a tudo aquilo de que tiverem tomado conhecimento e não tiver interesse para a prova.\n\n> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do artigo 18.º, no n.º 1 do presente artigo e no artigo 21.º do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.\n\n> Nota: [Acórdão (extrato) n.º 91/2023 - Diário da República n.º 92/2023, Série II de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/91-2023-212983367) Declara a inconstitucionalidade da norma extraída das disposições conjugadas do n.º 2 do artigo 18.º e do n.º 1 do presente artigo, na versão aprovada pela Lei n.º 19/2012, de 8 de maio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição."
   },
   "200198112": {
    "fragment_id": "73888524",
@@ -1949,7 +2100,7 @@
    "changed_by": [
     "Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042)."
    ],
-   "markdown": "###### Artigo 23 — Decisão de imposição de condições no inquérito\n\n1 - A AdC pode aceitar compromissos propostos pelo visado que sejam suscetíveis de eliminar os efeitos sobre a concorrência decorrentes das práticas em causa, pondo fim ao processo mediante a imposição de condições destinadas a garantir o cumprimento dos compromissos propostos.2 - A AdC, sempre que considere adequado, notifica o visado de uma apreciação preliminar dos factos, dando-lhe a oportunidade de apresentar compromissos suscetíveis de eliminar os efeitos sobre a concorrência decorrentes das práticas em causa.3 - A AdC ou os visados podem decidir interromper as conversações a qualquer momento, prosseguindo o processo de contraordenação os seus termos.4 - Antes da aprovação de uma decisão de imposição de condições, a AdC publica na sua página eletrónica e em dois dos jornais de maior circulação nacional, a expensas da empresa, resumo do processo, identificando a referida empresa, bem como o conteúdo essencial dos compromissos propostos, fixando prazo não inferior a 20 dias úteis para a apresentação de observações por terceiros interessados.5 - A decisão identifica o visado, os factos que lhe são imputados, o objeto do inquérito, as objeções expressas, as condições impostas pela AdC, as obrigações do visado relativas ao cumprimento das condições, os prazos eventualmente aplicáveis às condições e obrigações, e o modo de fiscalização.6 - A decisão de aceitação de compromissos e imposição de condições nos termos do presente artigo não conclui pela existência de uma infração à presente lei, mas torna obrigatório para os destinatários o cumprimento dos compromissos assumidos.7 - Sem prejuízo das sanções que devam ser aplicadas, a AdC pode reabrir o processo que tenha sido terminado com condições, sempre que:a) Tiver ocorrido uma alteração substancial da situação de facto em que a decisão se fundou;b) As condições não sejam cumpridas;c) A decisão de aceitação de compromissos e imposição de condições tiver sido fundada em informações falsas, inexatas ou incompletas.8 - Compete à AdC controlar a aplicação dos compromissos.9 - (Revogado.)\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042)."
+   "markdown": "###### Artigo 23 — Decisão de imposição de condições no inquérito\n\n1 - A AdC pode aceitar compromissos propostos pelo visado que sejam suscetíveis de eliminar os efeitos sobre a concorrência decorrentes das práticas em causa, pondo fim ao processo mediante a imposição de condições destinadas a garantir o cumprimento dos compromissos propostos. 2 - A AdC, sempre que considere adequado, notifica o visado de uma apreciação preliminar dos factos, dando-lhe a oportunidade de apresentar compromissos suscetíveis de eliminar os efeitos sobre a concorrência decorrentes das práticas em causa. 3 - A AdC ou os visados podem decidir interromper as conversações a qualquer momento, prosseguindo o processo de contraordenação os seus termos. 4 - Antes da aprovação de uma decisão de imposição de condições, a AdC publica na sua página eletrónica e em dois dos jornais de maior circulação nacional, a expensas da empresa, resumo do processo, identificando a referida empresa, bem como o conteúdo essencial dos compromissos propostos, fixando prazo não inferior a 20 dias úteis para a apresentação de observações por terceiros interessados. 5 - A decisão identifica o visado, os factos que lhe são imputados, o objeto do inquérito, as objeções expressas, as condições impostas pela AdC, as obrigações do visado relativas ao cumprimento das condições, os prazos eventualmente aplicáveis às condições e obrigações, e o modo de fiscalização. 6 - A decisão de aceitação de compromissos e imposição de condições nos termos do presente artigo não conclui pela existência de uma infração à presente lei, mas torna obrigatório para os destinatários o cumprimento dos compromissos assumidos. 7 - Sem prejuízo das sanções que devam ser aplicadas, a AdC pode reabrir o processo que tenha sido terminado com condições, sempre que: a) Tiver ocorrido uma alteração substancial da situação de facto em que a decisão se fundou; b) As condições não sejam cumpridas; c) A decisão de aceitação de compromissos e imposição de condições tiver sido fundada em informações falsas, inexatas ou incompletas. 8 - Compete à AdC controlar a aplicação dos compromissos. 9 - (Revogado.)\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042)."
   },
   "200198115": {
    "fragment_id": "73888527",
@@ -2579,6 +2730,17 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Aprovada em 22 de março de 2012.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 26 de abril de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 27 de abril de 2012.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "868814376": {
+   "fragment_id": "73888524",
+   "type": 11,
+   "heading": "Artigo 21.º — Competência territorial",
+   "in_force_from": null,
+   "changed_by": [
+    "Declarada Inconstitucionalidade pelo/a [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742)",
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042)."
+   ],
+   "markdown": "###### Artigo 21.º — Competência territorial\n\nÉ competente para autorizar as diligências previstas nas alíneas c) e d) do n.º 1 do artigo 18.º e nos artigos 19.º e 20.º o Ministério Público ou, quando expressamente previsto, o juiz de instrução, ambos da área da sede da Autoridade da Concorrência.\n\n> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do artigo 18.º, no n.º 1 do artigo 20.º e no presente artigo do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.\n\n> Declarada Inconstitucionalidade pelo/a [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742)\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042)."
   }
  }
 }

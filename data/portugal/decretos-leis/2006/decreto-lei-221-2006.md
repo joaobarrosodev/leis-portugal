@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/221/2006/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156246098
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-156246098
-  retrieved_at: '2026-10-22T12:38:11Z'
+  retrieved_at: '2026-12-18T10:14:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 02367c6cf3910ad6b19d93d8b3393aad3b35520999d18d79736e36a36089c2cb
+  source_sha256: c9de93fa6785171e208e6bdc11281af550d8c68994cc3da8de938aec94edb9e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:11Z'
+  generated_at: '2026-12-18T10:14:30Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-221-2006.versoes.json.
 reuse:
   status: permitted
@@ -122,6 +122,14 @@ relationships:
   target: celex:32005L0088
   label: null
   source: http://data.europa.eu/eli/dir/2005/88/oj
+- type: transposes
+  target: celex:32000L0014
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0088
+  label: null
+  source: null
 article_structure:
   article_count: 20
   section_count: 15
@@ -131,18 +139,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:11Z'
+  checked_at: '2026-12-18T10:14:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 221/2006
 
-Decreto-Lei n.º 221/2006
-
-de 8 de Novembro
-
-O presente decreto-lei estabelece as regras em matéria de emissões sonoras relativas à colocação no mercado e entrada em serviço de equipamento para utilização no exterior, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0088" title="Link para Directiva da Comunidade Europeia">2005/88/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Dezembro, que altera a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0014" title="Link para Directiva da Comunidade Europeia">2000/14/CE</a>, do Parlamento Europeu e do Conselho, de 8 de Maio, transposta para o direito interno pelo Decreto-Lei n.º 76/2002, de 26 de Março.
+O presente decreto-lei estabelece as regras em matéria de emissões sonoras relativas à colocação no mercado e entrada em serviço de equipamento para utilização no exterior, transpondo para a ordem jurídica interna a Directiva n.º 2005/88/CE, do Parlamento Europeu e do Conselho, de 14 de Dezembro, que altera a Directiva n.º 2000/14/CE, do Parlamento Europeu e do Conselho, de 8 de Maio, transposta para o direito interno pelo Decreto-Lei n.º 76/2002, de 26 de Março.
 
 Nestes termos, o presente decreto-lei estabelece as regras a aplicar em matéria de emissões sonoras de equipamento para utilização no exterior, de procedimentos de avaliação da conformidade, de regras sobre marcação do equipamento, de documentação técnica e de recolha de dados sobre as emissões sonoras para o ambiente, com vista a contribuir para a protecção da saúde e bem-estar das pessoas, bem como para o funcionamento harmonioso do mercado desse equipamento.
 
@@ -164,9 +168,9 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece as regras em matéria de emissões sonoras de equipamento para utilização no exterior, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0088" title="Link para Directiva da Comunidade Europeia">2005/88/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Dezembro, que altera a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0014" title="Link para Directiva da Comunidade Europeia">2000/14/CE</a>, relativa à aproximação das legislações em matéria de emissões sonoras para o ambiente dos equipamentos para utilização no exterior.
+1 - O presente decreto-lei estabelece as regras em matéria de emissões sonoras de equipamento para utilização no exterior, transpondo para a ordem jurídica interna a Directiva n.º 2005/88/CE, do Parlamento Europeu e do Conselho, de 14 de Dezembro, que altera a Directiva n.º 2000/14/CE, relativa à aproximação das legislações em matéria de emissões sonoras para o ambiente dos equipamentos para utilização no exterior.
 
-2 - Procede-se ainda à consolidação na ordem jurídica interna da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0014" title="Link para Directiva da Comunidade Europeia">2000/14/CE</a> referida no número anterior, cuja transposição foi efectuada pelo Decreto-Lei n.º 76/2002, de 26 de Março.
+2 - Procede-se ainda à consolidação na ordem jurídica interna da Directiva n.º 2000/14/CE referida no número anterior, cuja transposição foi efectuada pelo Decreto-Lei n.º 76/2002, de 26 de Março.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -416,7 +420,7 @@ c) Procedimento de garantia de qualidade total, a que se refere o anexo IX ao pr
 
 3 - A Comissão Europeia e qualquer outro Estado membro, mediante pedido fundamentado, têm acesso a todas as informações utilizadas no procedimento de avaliação de conformidade relativo a um tipo de equipamento e, em especial, à documentação técnica prevista no n.º 3 do anexo VI, no n.º 3 do anexo VII, no n.º 2 do anexo VIII e nos n.os 3.1 e 3.3 do anexo IX, todos anexos ao presente decreto-lei.
 
-4 - Os certificados de exame CEE de tipo e as medições acústicas a que se refere o n.º 2 do artigo 21.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0014" title="Link para Directiva da Comunidade Europeia">2000/14/CE</a>, do Parlamento Europeu e do Conselho, de 8 de Maio, podem ser utilizados na elaboração da documentação técnica prevista no n.º 3 do anexo VI, no n.º 3 do anexo VII, no n.º 2 do anexo VIII e nos n.os 3.1 e 3.3 do anexo IX, todos anexos ao presente decreto-lei.
+4 - Os certificados de exame CEE de tipo e as medições acústicas a que se refere o n.º 2 do artigo 21.º da Directiva n.º 2000/14/CE, do Parlamento Europeu e do Conselho, de 8 de Maio, podem ser utilizados na elaboração da documentação técnica prevista no n.º 3 do anexo VI, no n.º 3 do anexo VII, no n.º 2 do anexo VIII e nos n.os 3.1 e 3.3 do anexo IX, todos anexos ao presente decreto-lei.
 
 ###### Artigo 14.º — Organismos notificados
 
@@ -736,7 +740,7 @@ f) Nível de potência sonora garantido para este equipamento;
 
 g) Uma remissão para o presente decreto-lei;
 
-h) Uma remissão para a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0014" title="Link para Directiva da Comunidade Europeia">2000/14/CE</a>;
+h) Uma remissão para a Directiva n.º 2000/14/CE;
 
 i) Declaração de que o equipamento satisfaz os requisitos do presente decreto-lei;
 

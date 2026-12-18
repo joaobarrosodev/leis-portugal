@@ -78,7 +78,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/246/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34560775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34560775
-  retrieved_at: '2026-10-22T11:52:49Z'
+  retrieved_at: '2026-12-18T10:17:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -89,7 +89,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:49Z'
+  generated_at: '2026-12-18T10:17:57Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-246-2007.versoes.json.
 reuse:
   status: permitted
@@ -145,7 +145,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:49Z'
+  checked_at: '2026-12-18T10:17:57Z'
   warnings: []
   errors: []
 ---
@@ -160,7 +160,7 @@ No âmbito deste novo sistema a competência para emitir moedas metálicas perte
 
 As moedas metálicas expressas em euros, emitidas de acordo com as denominações e as especificações técnicas estabelecidas, destinam-se à circulação em toda a zona euro, são as únicas com curso legal em todos os Estados membros participantes e caracterizam-se por uma face comum e uma face nacional.
 
-A sua introdução e as respectivas especificações técnicas foram definidas nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=1998&id=398R0974" title="Link para Regulamento da Comunidade Europeia">974/98</a> e <a href="eurlex.asp?ano=1998&id=398R0975" title="Link para Regulamento da Comunidade Europeia">975/98</a>, do Conselho, de 3 de Maio, na redacção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1999&id=399R0423" title="Link para Regulamento da Comunidade Europeia">423/99</a>, do Conselho, de 22 de Fevereiro, constando as respectivas características visuais da Comunicação da Comissão Europeia n.º 373/2001, publicada no Jornal Oficial das Comunidades Europeias de 28 de Dezembro de 2001.
+A sua introdução e as respectivas especificações técnicas foram definidas nos Regulamentos (CE) n.os 974/98 e 975/98, do Conselho, de 3 de Maio, na redacção dada pelo Regulamento (CE) n.º 423/99, do Conselho, de 22 de Fevereiro, constando as respectivas características visuais da Comunicação da Comissão Europeia n.º 373/2001, publicada no Jornal Oficial das Comunidades Europeias de 28 de Dezembro de 2001.
 
 Por sua vez, o continuado interesse pelo coleccionismo numismático, associado à importância da divulgação do património artístico, cultural e histórico do País através da moeda, justificam que se continue a prever a emissão de moedas destinadas a fins comemorativos e a colecção.
 
@@ -168,7 +168,7 @@ A este propósito é de relevar o teor da Recomendação da Comissão Europeia d
 
 À luz do enquadramento comunitário acima descrito, o presente decreto-lei agrupa os conceitos associados ao sistema de moeda metálica com curso legal em Portugal, concretamente no que se refere às moedas correntes e às moedas de colecção, definindo ainda as características dos diferentes tipos de acabamento a que podem ser sujeitas e as competências e responsabilidades dos intervenientes na respectiva emissão, cunhagem, colocação em circulação e comercialização, nos aspectos que não são objecto de regulamentação por normas comunitárias.
 
-Simultaneamente e em ordem a cumprir o estipulado no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2182" title="Link para Regulamento da Comunidade Europeia">2182/2004</a>, do Conselho, de 6 de Dezembro, relativo a medalhas e fichas similares a moedas em euros, que exorta os Estados membros a introduzir sanções aplicáveis às infracções, tendo em vista alcançar uma protecção do euro contra medalhas e fichas similares, equivalente em toda a Comunidade, estabelece-se o regime sancionatório aplicável às infracções ao disposto neste decreto-lei.
+Simultaneamente e em ordem a cumprir o estipulado no Regulamento (CE) n.º 2182/2004, do Conselho, de 6 de Dezembro, relativo a medalhas e fichas similares a moedas em euros, que exorta os Estados membros a introduzir sanções aplicáveis às infracções, tendo em vista alcançar uma protecção do euro contra medalhas e fichas similares, equivalente em toda a Comunidade, estabelece-se o regime sancionatório aplicável às infracções ao disposto neste decreto-lei.
 
 No propósito de conciliar no âmbito do mesmo decreto-lei toda a legislação sobre esta matéria, procede-se à revogação do Decreto-Lei n.º 318/2002, de 28 de Dezembro, que fixa os limites de emissão de moedas correntes com acabamento especial, estabelecendo-se que, dentro do volume de emissão aprovado pelo Banco Central Europeu, a Imprensa Nacional-Casa da Moeda, S. A., é autorizada a cunhar e comercializar todas as denominações de moedas correntes com acabamento especial, dentro dos limites anuais fixados para cada tipo de moeda.
 
@@ -318,7 +318,7 @@ c) A emissão não contemple a cunhagem de moedas com acabamento normal.
 
 ###### Artigo 12.º — Medalhas e fichas similares a moedas em euros
 
-É proibida a produção e venda de medalhas e fichas similares a moedas em euros, bem como a importação ou outro modo de introdução em território nacional, a distribuição para venda ou outros fins comerciais, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2182" title="Link para Regulamento da Comunidade Europeia">2182/2004</a>, do Conselho, de 6 de Dezembro.
+É proibida a produção e venda de medalhas e fichas similares a moedas em euros, bem como a importação ou outro modo de introdução em território nacional, a distribuição para venda ou outros fins comerciais, nos termos previstos no Regulamento (CE) n.º 2182/2004, do Conselho, de 6 de Dezembro.
 
 ###### Artigo 13.º — Alteração de características técnicas e visuais
 

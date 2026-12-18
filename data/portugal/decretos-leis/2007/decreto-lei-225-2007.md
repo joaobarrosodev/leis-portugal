@@ -101,18 +101,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/225/2007/p/cons/20140624/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-211556201
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-211556201
-  retrieved_at: '2026-10-22T12:56:09Z'
+  retrieved_at: '2026-12-18T10:17:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4fb4311dc0a8da26db5154c583109a7a11cac025147ec6937bcb3f99653dfef9
+  source_sha256: 60976abdd8d302e43b71ac02098bee232ace47a3388c761251db97be486add15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:56:09Z'
+  generated_at: '2026-12-18T10:17:20Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-225-2007.versoes.json.
 reuse:
   status: permitted
@@ -157,6 +157,10 @@ relationships:
   target: pt:dre:595312:por
   label: null
   source: http://data.dre.pt/eli/resolconsmin/169/2005/10/24/p/dre
+- type: transposes
+  target: celex:31999L0031
+  label: null
+  source: null
 article_structure:
   article_count: 17
   section_count: 1
@@ -166,16 +170,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:56:09Z'
+  checked_at: '2026-12-18T10:17:20Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 225/2007
-
-Decreto-Lei n.º 225/2007
-
-de 31 de Maio
 
 A Resolução do Conselho de Ministros n.º 169/2005, de 24 de Outubro, que definiu a estratégia nacional para a energia vem estabelecer várias medidas, nomeadamente a criação de um quadro legislativo estável e transparente para o sector. Apesar de estar prevista a elaboração de um diploma para produção de electricidade a partir de energias renováveis que actualize a legislação vigente à luz dos princípios recentemente aprovados, importa iniciar desde já a operacionalização de um conjunto de medidas previstas na estratégia nacional para a energia.
 
@@ -185,7 +185,7 @@ Também o Programa Nacional para as Alterações Climáticas (PNAC 2006), aprova
 
 Ao nível dos critérios de remuneração de electricidade, as centrais de biogás encontram-se entre as tecnologias renováveis às quais foi atribuído um coeficiente Z, o que permitiu remunerar diferenciadamente a sua produção de energia eléctrica. No entanto, como só foi considerada a vertente de gás de aterro, ficaram de fora outras tecnologias baseadas na produção de energia eléctrica a partir do biogás, contemplando aproveitamentos mais nobres e interessantes deste gás, em particular: a produção de biogás proveniente do tratamento biológico de efluentes, agro-pecuários ou agro-industriais; a produção de biogás proveniente do tratamento biológico da fracção orgânica dos resíduos sólidos urbanos (RSU), obtida por recolha selectiva ou proveniente da recolha indiferenciada sujeita a tratamento mecânico e biológico; a produção de biogás proveniente do tratamento biológico das lamas das estações de tratamento das águas residuais (ETAR).
 
-Importa assim rever os critérios de remuneração ao nível do biogás e valorização energética de resíduos sólidos urbanos, tendo em consideração a efectiva componente renovável em cada tecnologia e dando prioridade àquelas tecnologias que contribuem para a implementação de uma estratégia nacional de redução de resíduos urbanos biodegradáveis destinados a aterros, dando claro apoio ao esforço de redução do depósito de matéria orgânica nesses locais, cujas metas e calendarização constam do Decreto-Lei n.º 152/2002, de 23 de Maio, que transpõe a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0031" title="Link para Directiva da Comunidade Europeia">1999/31/CE</a>, de 26 de Abril, relativa à deposição de resíduos em aterros. É ainda diferenciada a incineração de resíduos sólidos urbanos em bruto da incineração destes resíduos quando na forma de combustíveis derivados de resíduos (CdR), isto é, quando dos mesmos tenham sido extraídas, por tratamento mecânico e biológico ou equivalente, as fracções recicláveis ou susceptíveis de outras formas mais nobres de valorização. Estas vertentes e prioridades estão, aliás, em consonância com o Plano Estratégico para os Resíduos Sólidos Urbanos 2007-2016 (PERSU II), aprovado pela Portaria n.º 187/2007, de 12 de Fevereiro.
+Importa assim rever os critérios de remuneração ao nível do biogás e valorização energética de resíduos sólidos urbanos, tendo em consideração a efectiva componente renovável em cada tecnologia e dando prioridade àquelas tecnologias que contribuem para a implementação de uma estratégia nacional de redução de resíduos urbanos biodegradáveis destinados a aterros, dando claro apoio ao esforço de redução do depósito de matéria orgânica nesses locais, cujas metas e calendarização constam do Decreto-Lei n.º 152/2002, de 23 de Maio, que transpõe a Directiva n.º 1999/31/CE, de 26 de Abril, relativa à deposição de resíduos em aterros. É ainda diferenciada a incineração de resíduos sólidos urbanos em bruto da incineração destes resíduos quando na forma de combustíveis derivados de resíduos (CdR), isto é, quando dos mesmos tenham sido extraídas, por tratamento mecânico e biológico ou equivalente, as fracções recicláveis ou susceptíveis de outras formas mais nobres de valorização. Estas vertentes e prioridades estão, aliás, em consonância com o Plano Estratégico para os Resíduos Sólidos Urbanos 2007-2016 (PERSU II), aprovado pela Portaria n.º 187/2007, de 12 de Fevereiro.
 
 A aposta na microgeração é reflectida através da criação de uma tarifa específica para centrais fotovoltaicas de microgeração, quando instaladas em edifícios de natureza residencial, comercial, de serviços ou industrial.
 

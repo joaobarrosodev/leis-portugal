@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/39/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156465172
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156465172
-  retrieved_at: '2026-10-22T12:38:44Z'
+  retrieved_at: '2026-12-18T10:19:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5780f5f77c7efc0f1b823a2f8c6f0cbce169f6e49b56237fad1bff48030a5e21
+  source_sha256: 8a32454bb8f9567eb05f8f1d0033aeb0e014c830f948e58c15bcf473110946a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:44Z'
+  generated_at: '2026-12-18T10:19:57Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-39-2009.versoes.json.
 reuse:
   status: permitted
@@ -106,6 +106,10 @@ relationships:
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595
   date: '2021-01-29'
 - type: cites
+  target: celex:31976L0371
+  label: null
+  source: null
+- type: cites
   target: celex:31976L0895
   label: null
   source: http://data.europa.eu/eli/dir/1976/895/oj
@@ -125,6 +129,14 @@ relationships:
   target: celex:31991L0414
   label: null
   source: http://data.europa.eu/eli/dir/1991/414/oj
+- type: cites
+  target: celex:32002L0063
+  label: null
+  source: null
+- type: cites
+  target: celex:32002R0178
+  label: null
+  source: null
 - type: cites
   target: celex:32005R0396
   label: null
@@ -162,36 +174,34 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:44Z'
+  checked_at: '2026-12-18T10:19:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 39/2009
 
-Decreto-Lei n.º 39/2009
-
 de 10 de Fevereiro
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, do Parlamento Europeu e do Conselho, de 23 de Fevereiro, veio estabelecer o novo enquadramento legal comunitário aplicável ao estabelecimento de limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal.
+O Regulamento (CE) n.º 396/2005, do Parlamento Europeu e do Conselho, de 23 de Fevereiro, veio estabelecer o novo enquadramento legal comunitário aplicável ao estabelecimento de limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal.
 
-Na acepção do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, limites máximos de resíduos são os limites legais de concentração de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, fixados com base na utilização segura de produtos fitofarmacêuticos, nas boas práticas agrícolas (BPA) e na menor exposição possível dos consumidores necessária para proteger os consumidores vulneráveis, entendendo-se por resíduos de pesticidas os resíduos, incluindo, substâncias activas, metabolitos e ou produtos de degradação ou de reacção de substâncias activas, presentes no interior ou à superfície dos produtos agrícolas, utilizados actualmente ou anteriormente em produtos fitofarmacêuticos tal como definidos na Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0414" title="Link para Directiva da Comunidade Europeia">91/414/CEE</a>, do Conselho, de 15 de Julho, presentes nos produtos enumerados no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, incluindo, nomeadamente, os que possam surgir como resultado de uma utilização fitossanitária, em medicamentos veterinários ou como biocidas.
+Na acepção do artigo 3.º do Regulamento (CE) n.º 396/2005, limites máximos de resíduos são os limites legais de concentração de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, fixados com base na utilização segura de produtos fitofarmacêuticos, nas boas práticas agrícolas (BPA) e na menor exposição possível dos consumidores necessária para proteger os consumidores vulneráveis, entendendo-se por resíduos de pesticidas os resíduos, incluindo, substâncias activas, metabolitos e ou produtos de degradação ou de reacção de substâncias activas, presentes no interior ou à superfície dos produtos agrícolas, utilizados actualmente ou anteriormente em produtos fitofarmacêuticos tal como definidos na Directiva n.º 91/414/CEE, do Conselho, de 15 de Julho, presentes nos produtos enumerados no anexo i do Regulamento (CE) n.º 396/2005, incluindo, nomeadamente, os que possam surgir como resultado de uma utilização fitossanitária, em medicamentos veterinários ou como biocidas.
 
-Refira-se, que a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0414" title="Link para Directiva da Comunidade Europeia">91/414/CEE</a>, do Conselho, de 15 de Julho, relativa à colocação dos produtos fitofarmacêuticos no mercado, se encontra transposta para o direito nacional pelo Decreto-Lei n.º 284/94, de 11 de Novembro, e pelo Decreto-Lei n.º 94/98, de 15 de Abril, que aprova as normas técnicas de execução do regime aplicável à colocação dos produtos fitofarmacêuticos no mercado.
+Refira-se, que a Directiva n.º 91/414/CEE, do Conselho, de 15 de Julho, relativa à colocação dos produtos fitofarmacêuticos no mercado, se encontra transposta para o direito nacional pelo Decreto-Lei n.º 284/94, de 11 de Novembro, e pelo Decreto-Lei n.º 94/98, de 15 de Abril, que aprova as normas técnicas de execução do regime aplicável à colocação dos produtos fitofarmacêuticos no mercado.
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> diferiu a publicação dos seus sete anexos para momentos posteriores distintos, sendo que o anexo i foi estabelecido pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0178" title="Link para Regulamento da Comunidade Europeia">178/2006</a>, da Comissão, de 1 de Fevereiro, os anexos ii, iii e iv estabelecidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0149" title="Link para Regulamento da Comunidade Europeia">149/2008</a>, da Comissão, de 29 de Janeiro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0839" title="Link para Regulamento da Comunidade Europeia">839/2008</a>, da Comissão, de 31 de Julho, e o anexo vii estabelecido pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0260" title="Link para Regulamento da Comunidade Europeia">260/2008</a>, da Comissão, de 18 de Março.
+O Regulamento (CE) n.º 396/2005 diferiu a publicação dos seus sete anexos para momentos posteriores distintos, sendo que o anexo i foi estabelecido pelo Regulamento (CE) n.º 178/2006, da Comissão, de 1 de Fevereiro, os anexos ii, iii e iv estabelecidos pelo Regulamento (CE) n.º 149/2008, da Comissão, de 29 de Janeiro, alterado pelo Regulamento (CE) n.º 839/2008, da Comissão, de 31 de Julho, e o anexo vii estabelecido pelo Regulamento (CE) n.º 260/2008, da Comissão, de 18 de Março.
 
-Posteriormente, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> sofreu várias alterações ao seu articulado através do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0299" title="Link para Regulamento da Comunidade Europeia">299/2008</a>, do Parlamento Europeu e do Conselho, de 11 de Março, com o objectivo de actualizar disposições relativas às competências de execução atribuídas à Comissão Europeia.
+Posteriormente, o Regulamento (CE) n.º 396/2005 sofreu várias alterações ao seu articulado através do Regulamento (CE) n.º 299/2008, do Parlamento Europeu e do Conselho, de 11 de Março, com o objectivo de actualizar disposições relativas às competências de execução atribuídas à Comissão Europeia.
 
-Pese embora não estejam ainda publicados todos os seus anexos, o Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> diferiu grande parte da sua aplicabilidade prática, e a revogação da legislação que vem substituir, para seis meses após a publicação do último dos regulamentos que vieram estabelecer os seus anexos ii, iii e iv.
+Pese embora não estejam ainda publicados todos os seus anexos, o Regulamento (CE) n.º 396/2005 diferiu grande parte da sua aplicabilidade prática, e a revogação da legislação que vem substituir, para seis meses após a publicação do último dos regulamentos que vieram estabelecer os seus anexos ii, iii e iv.
 
-Assim, a partir de 1 de Setembro de 2008, passam a ser aplicáveis as alterações significativas que o Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> introduziu no regime legal comunitário até então aplicável e, consequentemente, no ordenamento jurídico nacional, em grande parte, pela harmonização legislativa realizada ao longo de quase três décadas, por força da transposição de directivas comunitárias sobre a matéria.
+Assim, a partir de 1 de Setembro de 2008, passam a ser aplicáveis as alterações significativas que o Regulamento (CE) n.º 396/2005 introduziu no regime legal comunitário até então aplicável e, consequentemente, no ordenamento jurídico nacional, em grande parte, pela harmonização legislativa realizada ao longo de quase três décadas, por força da transposição de directivas comunitárias sobre a matéria.
 
-Com efeito, a nova regulamentação comunitária, ao revogar as Directivas n.os <a href="eurlex.asp?ano=1976&id=376L0895" title="Link para Directiva da Comunidade Europeia">76/895/CEE</a>, do Conselho, de 23 de Novembro, <a href="eurlex.asp?ano=1986&id=386L0362" title="Link para Directiva da Comunidade Europeia">86/362/CEE</a>, do Conselho, de 24 de Julho, <a href="eurlex.asp?ano=1986&id=386L0363" title="Link para Directiva da Comunidade Europeia">86/363/CEE</a>, do Conselho, de 24 de Julho, e <a href="eurlex.asp?ano=1990&id=390L0642" title="Link para Directiva da Comunidade Europeia">90/642/CEE</a>, do Conselho, de 27 de Novembro, e todas as suas alterações, implica que se proceda à revogação de toda a legislação nacional que actualmente consagra a sua transposição no ordenamento jurídico interno.
+Com efeito, a nova regulamentação comunitária, ao revogar as Directivas n.os 76/895/CEE, do Conselho, de 23 de Novembro, 86/362/CEE, do Conselho, de 24 de Julho, 86/363/CEE, do Conselho, de 24 de Julho, e 90/642/CEE, do Conselho, de 27 de Novembro, e todas as suas alterações, implica que se proceda à revogação de toda a legislação nacional que actualmente consagra a sua transposição no ordenamento jurídico interno.
 
-A principal inovação introduzida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> traduz-se no facto de os limites máximos de resíduos de pesticidas nos géneros alimentícios e nos alimentos para animais, de origem vegetal ou animal, passarem a ser fixados unicamente a nível comunitário, deixando de vigorar a prerrogativa facultada aos Estados membros de poderem fixar limites máximos de resíduos de pesticidas aplicáveis no seu território, desde que não se encontrassem estabelecidos a nível comunitário.
+A principal inovação introduzida pelo Regulamento (CE) n.º 396/2005 traduz-se no facto de os limites máximos de resíduos de pesticidas nos géneros alimentícios e nos alimentos para animais, de origem vegetal ou animal, passarem a ser fixados unicamente a nível comunitário, deixando de vigorar a prerrogativa facultada aos Estados membros de poderem fixar limites máximos de resíduos de pesticidas aplicáveis no seu território, desde que não se encontrassem estabelecidos a nível comunitário.
 
-Não obstante a obrigatoriedade da aplicação directa do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> torna-se necessário identificar as entidades nacionais competentes que asseguram a sua implementação no País, identificar procedimentos, prever o regime de taxas aplicável e tipificar as infracções e respectivas sanções, em caso de violação das suas normas.
+Não obstante a obrigatoriedade da aplicação directa do Regulamento (CE) n.º 396/2005 torna-se necessário identificar as entidades nacionais competentes que asseguram a sua implementação no País, identificar procedimentos, prever o regime de taxas aplicável e tipificar as infracções e respectivas sanções, em caso de violação das suas normas.
 
 Por fim, importa realçar que o estabelecimento de limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, a nível comunitário, possibilita que a agricultura propicie o acesso a produtos mais seguros para o consumidor, contribuindo, deste modo, para uma mais eficaz política de saúde e segurança alimentar.
 
@@ -205,13 +215,13 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei assegura a execução e garante o cumprimento, na ordem jurídica interna, das obrigações decorrentes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, do Parlamento Europeu e do Conselho, de 23 de Fevereiro, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, a seguir designado por Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>.
+O presente decreto-lei assegura a execução e garante o cumprimento, na ordem jurídica interna, das obrigações decorrentes do Regulamento (CE) n.º 396/2005, do Parlamento Europeu e do Conselho, de 23 de Fevereiro, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, a seguir designado por Regulamento (CE) n.º 396/2005.
 
 ###### Artigo 2.º — Autoridades competentes
 
-1 - A Direcção-Geral de Agricultura e Desenvolvimento Rural (DGADR) é a autoridade competente para a recepção, avaliação, transmissão e coordenação no âmbito dos pedidos de fixação, alteração ou supressão dos limites máximos de resíduos, nos termos previstos, respectivamente, nos artigos 6.º a 25.º e 38.º a 42.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>.
+1 - A Direcção-Geral de Agricultura e Desenvolvimento Rural (DGADR) é a autoridade competente para a recepção, avaliação, transmissão e coordenação no âmbito dos pedidos de fixação, alteração ou supressão dos limites máximos de resíduos, nos termos previstos, respectivamente, nos artigos 6.º a 25.º e 38.º a 42.º do Regulamento (CE) n.º 396/2005.
 
-2 - No âmbito dos controlos oficiais de resíduos de pesticidas, relatórios e sanções, nos termos dos artigos 26.º a 34.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, são entidades competentes:
+2 - No âmbito dos controlos oficiais de resíduos de pesticidas, relatórios e sanções, nos termos dos artigos 26.º a 34.º do Regulamento (CE) n.º 396/2005, são entidades competentes:
 
 a) O Gabinete de Planeamento e Políticas (GPP), enquanto serviço responsável pela coordenação do Plano Nacional de Controlo Plurianual Integrado e, em particular, do controlo oficial dos géneros alimentícios destinados a uma alimentação especial;
 
@@ -221,7 +231,7 @@ c) A Autoridade de Segurança Alimentar e Económica (ASAE), enquanto serviço r
 
 d) A ASAE, na execução, em articulação com a Direcção-Geral de Veterinária (DGV), do Plano Nacional de Controlo de Resíduos;
 
-e) A DGV, enquanto serviço responsável pelo controlo dos produtos de origem animal e dos alimentos para animais, incluindo o controlo de resíduos de pesticidas nos produtos de origem animal e nos alimentos para animais, estes últimos na acepção do n.º 4 do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro.
+e) A DGV, enquanto serviço responsável pelo controlo dos produtos de origem animal e dos alimentos para animais, incluindo o controlo de resíduos de pesticidas nos produtos de origem animal e nos alimentos para animais, estes últimos na acepção do n.º 4 do artigo 3.º do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro.
 
 ###### Artigo 3.º — Laboratórios nacionais de referência
 
@@ -231,21 +241,21 @@ Os laboratórios nacionais de referência no domínio das análises de resíduos
 
 Os métodos de colheita de amostras e os métodos de análise necessários ao controlo dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, são os fixados a nível comunitário, nomeadamente através da:
 
-a) Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0063" title="Link para Directiva da Comunidade Europeia">2002/63/CE</a>, da Comissão, de 11 de Julho, que estabelece métodos de amostragem para o controlo oficial de resíduos de pesticidas no interior e à superfície de produtos de origem vegetal e animal, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 144/2003, de 2 de Julho, na parte respeitante aos produtos agrícolas de origem vegetal, e pelo Decreto-Lei n.º 288/2003, de 14 de Novembro, na parte respeitante aos géneros alimentícios de origem animal;
+a) Directiva n.º 2002/63/CE, da Comissão, de 11 de Julho, que estabelece métodos de amostragem para o controlo oficial de resíduos de pesticidas no interior e à superfície de produtos de origem vegetal e animal, transposta para a ordem jurídica interna pelo Decreto-Lei n.º 144/2003, de 2 de Julho, na parte respeitante aos produtos agrícolas de origem vegetal, e pelo Decreto-Lei n.º 288/2003, de 14 de Novembro, na parte respeitante aos géneros alimentícios de origem animal;
 
-b) Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0371" title="Link para Directiva da Comunidade Europeia">76/371/CEE</a>, da Comissão, de 1 de Março, que fixa as formas de recolha comunitárias de amostras para o controlo oficial de alimentos para animais, harmonizada pela «NP 3256 - Alimentos para Animais: Colheita de Amostras».
+b) Directiva n.º 76/371/CEE, da Comissão, de 1 de Março, que fixa as formas de recolha comunitárias de amostras para o controlo oficial de alimentos para animais, harmonizada pela «NP 3256 - Alimentos para Animais: Colheita de Amostras».
 
 ###### Artigo 5.º — Pedidos relativos a LMR
 
-Os pedidos relativos a limites máximos de resíduos, previstos nos artigos 6.º e 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, são efectuados à DGADR mediante entrega dos respectivos processos técnicos, de acordo com as formalidades e os requisitos técnicos por ela definidos, e ficam sujeitos ao pagamento de taxas em conformidade com o regime estabelecido pelo artigo 7.º
+Os pedidos relativos a limites máximos de resíduos, previstos nos artigos 6.º e 7.º do Regulamento (CE) n.º 396/2005, são efectuados à DGADR mediante entrega dos respectivos processos técnicos, de acordo com as formalidades e os requisitos técnicos por ela definidos, e ficam sujeitos ao pagamento de taxas em conformidade com o regime estabelecido pelo artigo 7.º
 
 ###### Artigo 6.º — Autorizações especiais
 
-As autorizações especiais previstas nos n.os 3 e 4 do artigo 18.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> são concedidas por despacho dos directores-gerais de Agricultura e Desenvolvimento Rural e de Veterinária, no quadro das suas competências.
+As autorizações especiais previstas nos n.os 3 e 4 do artigo 18.º do Regulamento (CE) n.º 396/2005 são concedidas por despacho dos directores-gerais de Agricultura e Desenvolvimento Rural e de Veterinária, no quadro das suas competências.
 
 ###### Artigo 7.º — Taxas
 
-Pelos serviços prestados inerentes aos pedidos relativos a limites máximos de resíduos, previstos no artigo 42.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, são devidas taxas de montante e regime a fixar por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+Pelos serviços prestados inerentes aos pedidos relativos a limites máximos de resíduos, previstos no artigo 42.º do Regulamento (CE) n.º 396/2005, são devidas taxas de montante e regime a fixar por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 ###### Artigo 8.º — Contra-ordenações
 
@@ -379,9 +389,9 @@ oo) Portaria n.º 1077/2000, de 8 de Novembro.
 
 ###### Artigo 13.º — Norma transitória
 
-1 - Em cumprimento do disposto no artigo 49.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a>, a legislação referida no artigo anterior permanece aplicável aos produtos agrícolas legalmente produzidos, importados ou transformados, desde que tratados com produtos fitofarmacêuticos antes de 1 de Setembro de 2008 e desde que salvaguardada a segurança para o consumidor.
+1 - Em cumprimento do disposto no artigo 49.º do Regulamento (CE) n.º 396/2005, a legislação referida no artigo anterior permanece aplicável aos produtos agrícolas legalmente produzidos, importados ou transformados, desde que tratados com produtos fitofarmacêuticos antes de 1 de Setembro de 2008 e desde que salvaguardada a segurança para o consumidor.
 
-2 - Até que seja alterada a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0063" title="Link para Directiva da Comunidade Europeia">2002/63/CE</a>, da Comissão, de 11 de Julho, a que se refere o artigo 4.º, e se proceda à respectiva transposição:
+2 - Até que seja alterada a Directiva n.º 2002/63/CE, da Comissão, de 11 de Julho, a que se refere o artigo 4.º, e se proceda à respectiva transposição:
 
 a) Mantém-se em vigor o disposto nos artigos 10.º e 11.º do Decreto-Lei n.º 144/2003, de 2 de Julho, relativos aos métodos de colheita de amostras e aos métodos de análise para controlo de resíduos de pesticidas nos produtos agrícolas de origem vegetal;
 
@@ -389,7 +399,7 @@ b) Mantém-se em vigor o Decreto-Lei n.º 288/2003, de 14 de Novembro, que estab
 
 ###### Artigo 14.º — Remissões
 
-Todas as referências feitas para os diplomas que agora se revogam consideram-se efectuadas para o Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0396" title="Link para Regulamento da Comunidade Europeia">396/2005</a> e para o presente decreto-lei.
+Todas as referências feitas para os diplomas que agora se revogam consideram-se efectuadas para o Regulamento (CE) n.º 396/2005 e para o presente decreto-lei.
 
 ###### Artigo 15.º — Entrada em vigor
 

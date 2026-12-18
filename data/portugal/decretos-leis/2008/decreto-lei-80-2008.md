@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/80/2008/p/cons/20141106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-58800817
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-58800817
-  retrieved_at: '2026-10-22T11:55:55Z'
+  retrieved_at: '2026-12-18T10:19:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 9f1ed7d70e19661a379a84a45818923f1abd116097b0620e23024b697b90b9d3
+  source_sha256: dab7196958a1963b94005dcefdbcf6e580a7ab323e47a2def89eb548dd70d06a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:55Z'
+  generated_at: '2026-12-18T10:19:26Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-80-2008.versoes.json.
 reuse:
   status: permitted
@@ -151,18 +151,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:55Z'
+  checked_at: '2026-12-18T10:19:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 80/2008
 
-Decreto-Lei n.º 80/2008
-
 de 16 de Maio
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, estabelece o Fundo Europeu das Pescas (FEP) e define o quadro de apoio comunitário a favor do desenvolvimento sustentável do sector das pescas e das zonas de pesca, para o período de 2007 a 2013.
+O Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho, estabelece o Fundo Europeu das Pescas (FEP) e define o quadro de apoio comunitário a favor do desenvolvimento sustentável do sector das pescas e das zonas de pesca, para o período de 2007 a 2013.
 
 Em conformidade com o disposto no artigo 15.º do citado Regulamento, Portugal aprovou o Plano Estratégico Nacional para as Pescas (PEN), havendo explicitado nos seguintes termos o objectivo global que preside ao mesmo:
 
@@ -172,7 +170,7 @@ Igualmente dando cumprimento ao artigo 17.º, ainda do mesmo Regulamento, Portug
 
 O Programa Operacional das Pescas foi aprovado pela Decisão C (2007) 6442, da Comissão Europeia, de 11 de Dezembro de 2007, e a garantia do correcto funcionamento do seu sistema de gestão implica a designação de uma autoridade de gestão, uma autoridade de certificação e uma autoridade de auditoria, especificando-se as respectivas responsabilidades.
 
-Este modelo de organização é determinado pelo artigo 58.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Junho, impondo-se, consequentemente, dar-lhe corpo, o que se faz pelo presente decreto-lei. Designam-se, pois, neste diploma, as entidades a quem caberá o exercício das funções de autoridade de gestão, certificação e auditoria do programa, respectivamente, definindo-se a sua composição, bem como as competências fundamentais de cada uma.
+Este modelo de organização é determinado pelo artigo 58.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Junho, impondo-se, consequentemente, dar-lhe corpo, o que se faz pelo presente decreto-lei. Designam-se, pois, neste diploma, as entidades a quem caberá o exercício das funções de autoridade de gestão, certificação e auditoria do programa, respectivamente, definindo-se a sua composição, bem como as competências fundamentais de cada uma.
 
 Acresce que, na instituição deste modelo de governação, além de se dar cumprimento às exigências constantes da fonte comunitária, se entendeu ser da maior utilidade incluir a existência de um órgão de coordenação estratégica que, mantendo uma visão abrangente dos diversos programas operacionais, permitisse garantir a coerência e a complementaridade do Programa Operacional Pesca com o Quadro de Referência Estratégico Nacional (QREN), bem como com o Plano Estratégico Nacional no âmbito do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e respectivos programas operacionais.
 
@@ -254,7 +252,7 @@ e) Apreciar as propostas de revisão e reprogramação do PEN e do PROMAR, sem p
 
 ###### Artigo 5.º — Órgãos da Autoridade de Gestão
 
-1 - As funções da Autoridade de Gestão do PROMAR, previstas nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, e <a href="eurlex.asp?ano=2007&id=307R0498" title="Link para Regulamento da Comunidade Europeia">498/2007</a>, da Comissão, de 26 de Março, são asseguradas por:
+1 - As funções da Autoridade de Gestão do PROMAR, previstas nos Regulamentos (CE) n.os 1198/2006, do Conselho, de 27 de Julho, e 498/2007, da Comissão, de 26 de Março, são asseguradas por:
 
 a) Um gestor, coadjuvado por um coordenador-adjunto e dois coordenadores regionais;
 
@@ -304,7 +302,7 @@ n) Submeter à apreciação do membro do Governo responsável pelo sector das pe
 
 o) Assegurar a recolha e o tratamento de dados físicos, financeiros e estatísticos sobre a execução, necessários à elaboração dos indicadores de acompanhamento e aos estudos de avaliação estratégica e operacional;
 
-p) Assegurar a criação e a descrição de um sistema de gestão, bem como garantir a criação e o funcionamento de um sistema de controlo interno que previna e detecte as situações de irregularidade e permita a adopção das medidas correctivas oportunas e adequadas e estabelecer os procedimentos destinados a assegurar que todos os documentos relativos a despesas necessários para garantir uma pista de auditoria adequada sejam conservados em conformidade com o disposto no artigo 87.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho;
+p) Assegurar a criação e a descrição de um sistema de gestão, bem como garantir a criação e o funcionamento de um sistema de controlo interno que previna e detecte as situações de irregularidade e permita a adopção das medidas correctivas oportunas e adequadas e estabelecer os procedimentos destinados a assegurar que todos os documentos relativos a despesas necessários para garantir uma pista de auditoria adequada sejam conservados em conformidade com o disposto no artigo 87.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho;
 
 q) Orientar os trabalhos da comissão de acompanhamento e fornecer-lhe os documentos necessários para assegurar o acompanhamento, sob o ponto de vista qualitativo, da execução do PROMAR, em função dos seus objectivos específicos;
 
@@ -328,7 +326,7 @@ Sem prejuízo das competências que lhes possam ser delegadas, compete aos coord
 
 a) Assegurar a realização, no sistema de informação disponibilizado pelo gestor, dos registos contabilísticos de cada operação a título do PROMAR, bem como a recolha dos dados sobre a execução necessários para a gestão financeira, o acompanhamento, as verificações, as auditorias e a avaliação;
 
-b) Apoiar o gestor no processo de avaliação intercalar do PROMAR, de modo que seja realizada em conformidade com as regras previstas no artigo 47.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho;
+b) Apoiar o gestor no processo de avaliação intercalar do PROMAR, de modo que seja realizada em conformidade com as regras previstas no artigo 47.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho;
 
 c) Assegurar que o gestor recebe todas as informações necessárias à realização das operações de controlo interno;
 
@@ -486,7 +484,7 @@ n) Um representante dos sindicatos da pesca afectos à UGT;
 
 o) Um representante das organizações não governamentais da área do ambiente;
 
-p) Um representante da Comissão Europeia a título consultivo, nos termos do n.º 2 do artigo 64.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho.
+p) Um representante da Comissão Europeia a título consultivo, nos termos do n.º 2 do artigo 64.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho.
 
 2 - Os representantes indicados nas alíneas i) a l) do número anterior são nomeados por despacho do membro do Governo responsável pelo sector das pescas.
 
@@ -496,7 +494,7 @@ p) Um representante da Comissão Europeia a título consultivo, nos termos do n.
 
 ###### Artigo 14.º — Competência da comissão de acompanhamento
 
-1 - Compete à comissão de acompanhamento o exercício das competências definidas nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, e <a href="eurlex.asp?ano=2007&id=307R0498" title="Link para Regulamento da Comunidade Europeia">498/2007</a>, da Comissão, de 26 de Março, para as comissões de acompanhamento, sendo especialmente responsável pelo exercício das seguintes competências:
+1 - Compete à comissão de acompanhamento o exercício das competências definidas nos Regulamentos (CE) n.os 1198/2006, do Conselho, de 27 de Julho, e 498/2007, da Comissão, de 26 de Março, para as comissões de acompanhamento, sendo especialmente responsável pelo exercício das seguintes competências:
 
 a) Examinar e aprovar os critérios de selecção das operações financiadas, no prazo de seis meses a contar da aprovação do PROMAR, e aprovar qualquer revisão desses critérios em função das necessidades de programação;
 
@@ -518,7 +516,7 @@ g) Elaborar e aprovar o respectivo regulamento interno, o qual pode prever a con
 
 ###### Artigo 15.º — Autoridade de certificação
 
-O Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), é a autoridade de certificação do PROMAR, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho.
+O Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), é a autoridade de certificação do PROMAR, nos termos do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho.
 
 ###### Artigo 16.º — Competências da autoridade de certificação
 
@@ -550,7 +548,7 @@ Constitui objectivo da auditoria, relativamente à execução do PROMAR, assegur
 
 1 - A auditoria ao PROMAR é assegurada pela autoridade de auditoria.
 
-2 - A IGF exerce as funções de autoridade de auditoria, prevista na alínea c) do n.º 1 do artigo 58.º e no artigo 61.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, garantindo a verificação do bom funcionamento do sistema de gestão e controlo.
+2 - A IGF exerce as funções de autoridade de auditoria, prevista na alínea c) do n.º 1 do artigo 58.º e no artigo 61.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho, garantindo a verificação do bom funcionamento do sistema de gestão e controlo.
 
 3 - As funções de auditoria sobre operações, previstas na alínea b) do n.º 1 do artigo 61.º do regulamento referido na alínea anterior, são ainda asseguradas pela Estrutura Segregada de Auditoria que integra o IFAP, I. P.
 
@@ -592,7 +590,7 @@ ii) As informações relativas às auditorias realizadas após 1 de Julho de 201
 
 iii) Emitir um parecer, com base nos controlos e auditorias efectuados sob a sua responsabilidade, sobre a eficácia do funcionamento do sistema de gestão e controlo de modo a dar garantias razoáveis de que as declarações de despesas apresentadas à Comissão são correctas e, consequentemente, dar garantias razoáveis de que as transacções subjacentes respeitam a legalidade e a regularidade;
 
-iv) Apresentar, se necessário, nos termos do artigo 85.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, uma declaração de encerramento parcial que avalie a legalidade e a regularidade das despesas em causa;
+iv) Apresentar, se necessário, nos termos do artigo 85.º do Regulamento (CE) n.º 1198/2006, do Conselho, de 27 de Julho, uma declaração de encerramento parcial que avalie a legalidade e a regularidade das despesas em causa;
 
 v) Apresentar à Comissão Europeia, até 31 de Março de 2017, uma declaração de encerramento que avalie a validade do pedido de pagamento do saldo e a legalidade e regularidade das transacções subjacentes abrangidas pela declaração final de despesas, acompanhada de um relatório de controlo final.
 
@@ -604,7 +602,7 @@ b) Assegurar que os controlos das operações, a realizar pela estrutura segrega
 
 ###### Artigo 21.º — Comunicação de irregularidades
 
-1 - No cumprimento do disposto nos artigos 54.º a 63.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R0498" title="Link para Regulamento da Comunidade Europeia">498/2007</a>, da Comissão, de 26 de Março, compete à autoridade de auditoria coordenar o tratamento da informação relativa às comunicações de irregularidades no âmbito do PROMAR.
+1 - No cumprimento do disposto nos artigos 54.º a 63.º do Regulamento (CE) n.º 498/2007, da Comissão, de 26 de Março, compete à autoridade de auditoria coordenar o tratamento da informação relativa às comunicações de irregularidades no âmbito do PROMAR.
 
 2 - Para efeitos do número anterior, compete à autoridade de auditoria:
 

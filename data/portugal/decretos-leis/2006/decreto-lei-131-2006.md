@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/131/2006/p/cons/20171011/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-106389933
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-106389933
-  retrieved_at: '2026-10-22T13:29:45Z'
+  retrieved_at: '2026-12-18T10:14:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-18T00:00:00Z'
 integrity:
-  source_sha256: f96cec095d6b897aab231e2d886a8ae3bc4d17c5abd242acc91fb9d22f9cc5a9
+  source_sha256: 0af8a7714ed1299781456b99b1a24ccf1a2392fdbfd6dad49b5d0cf87330d6e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:29:45Z'
+  generated_at: '2026-12-18T10:14:00Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-131-2006.versoes.json.
 reuse:
   status: permitted
@@ -116,6 +116,14 @@ relationships:
   target: pt:dre:226235:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/99/2005/06/21/p/dre
+- type: transposes
+  target: celex:31996L0053
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0007
+  label: null
+  source: null
 article_structure:
   article_count: 4
   section_count: 0
@@ -125,18 +133,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:29:45Z'
+  checked_at: '2026-12-18T10:14:00Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 131/2006
 
-Decreto-Lei n.º 131/2006
-
-de 11 de Julho
-
-O Decreto-Lei n.º 99/2005, de 21 de Junho, que aprova o Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação, transpôs para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0007" title="Link para Directiva da Comunidade Europeia">2002/7/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Fevereiro, que alterou a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0053" title="Link para Directiva da Comunidade Europeia">96/53/CE</a>, do Conselho, de 25 de Julho.
+O Decreto-Lei n.º 99/2005, de 21 de Junho, que aprova o Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação, transpôs para a ordem jurídica nacional a Directiva n.º 2002/7/CE, do Parlamento Europeu e do Conselho, de 18 de Fevereiro, que alterou a Directiva n.º 96/53/CE, do Conselho, de 25 de Julho.
 
 No entanto, considerando que as actividades ligadas ao transporte de material lenhoso têm grande importância para a economia nacional;
 
@@ -149,6 +153,8 @@ Considerando ainda que o artigo 10.º do referido Regulamento tem levantado algu
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
 
 ###### Artigo 1.º — Objecto
 

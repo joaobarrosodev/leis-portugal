@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/75/2006/p/cons/20140513/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-167838292
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-167838292
-  retrieved_at: '2026-10-22T12:43:56Z'
+  retrieved_at: '2026-12-18T10:14:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0d8ed62446f27b964c61d286a14a0587ec746f51ca4dbae9c99b6c6cfcc863ee
+  source_sha256: b2fcd599e6c2d77d1500b16f3de00a3b6455a9cb34ff5d0e8bd676fbab6fe9c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:43:56Z'
+  generated_at: '2026-12-18T10:14:35Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-75-2006.versoes.json.
 reuse:
   status: permitted
@@ -119,6 +119,10 @@ relationships:
   target: celex:32004L0054
   label: null
   source: http://data.europa.eu/eli/dir/2004/54/oj
+- type: transposes
+  target: celex:32004L0054
+  label: null
+  source: null
 article_structure:
   article_count: 24
   section_count: 4
@@ -128,24 +132,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:43:56Z'
+  checked_at: '2026-12-18T10:14:35Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 75/2006
 
-Decreto-Lei n.º 75/2006
-
-de 27 de Março
-
-O reconhecimento da importância dos túneis longos, designadamente daqueles que têm mais de 500 m de extensão, levou à adopção de vários documentos ao nível da União Europeia, entre os quais há a referir expressamente a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0054" title="Link para Directiva da Comunidade Europeia">2004/54/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa aos requisitos mínimos de segurança para os túneis da rede rodoviária transeuropeia.
+O reconhecimento da importância dos túneis longos, designadamente daqueles que têm mais de 500 m de extensão, levou à adopção de vários documentos ao nível da União Europeia, entre os quais há a referir expressamente a Directiva n.º 2004/54/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa aos requisitos mínimos de segurança para os túneis da rede rodoviária transeuropeia.
 
 Com efeito, estes túneis são infra-estruturas da maior importância que facilitam a comunicação entre as grandes zonas da Europa e desempenham um papel decisivo no funcionamento e desenvolvimento das economias regionais.
 
 A necessidade de garantir níveis de segurança, de serviço e de conforto elevados, uniformes e constantes em toda a rede rodoviária transeuropeia, levou a que a referida directiva estabelecesse um regime jurídico que prevê medidas relacionadas com a geometria do túnel e a sua concepção, os equipamentos de segurança, incluindo a sinalização, a gestão do tráfego, a formação do pessoal dos serviços de emergência, a gestão dos incidentes, as informações a fornecer aos utentes sobre o comportamento mais adequado a assumir nos túneis e a uma melhor comunicação entre as autoridades responsáveis e os serviços de emergência, nomeadamente as forças policiais, os bombeiros e as equipas de salvamento.
 
-A participação portuguesa nos trabalhos que conduziram à adopção da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0054" title="Link para Directiva da Comunidade Europeia">2004/54/CE</a>, a coerência e o equilíbrio do regime jurídico em causa, bem como as virtualidades que a nível técnico lhe são reconhecidas, aconselham que em Portugal se aplique o mesmo regime aos túneis da rede rodoviária nacional.
+A participação portuguesa nos trabalhos que conduziram à adopção da Directiva n.º 2004/54/CE, a coerência e o equilíbrio do regime jurídico em causa, bem como as virtualidades que a nível técnico lhe são reconhecidas, aconselham que em Portugal se aplique o mesmo regime aos túneis da rede rodoviária nacional.
 
 Assim:
 
@@ -153,7 +153,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0054" title="Link para Directiva da Comunidade Europeia">2004/54/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa aos requisitos mínimos de segurança para os túneis da rede rodoviária transeuropeia.
+1 - O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º 2004/54/CE, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa aos requisitos mínimos de segurança para os túneis da rede rodoviária transeuropeia.
 
 2 - O presente decreto-lei tem por objecto a criação de requisitos que permitam assegurar um nível mínimo de segurança nos túneis da rede rodoviária transeuropeia e da rede rodoviária nacional, através da prevenção de situações críticas que possam pôr em perigo a vida humana, o meio ambiente e as instalações dos túneis.
 
@@ -383,7 +383,7 @@ e) O número de veículos pesados e de mercadorias previsto por dia.
 
 4 - Se a decisão da Comissão Europeia for negativa, a autoridade administrativa não concede a derrogação.
 
-5 - Após exame prévio da Comissão, efectuado segundo o procedimento referido nos artigos 5.º e 7.º da Decisão n.º <a href="eurlex.asp?ano=1999&id=399D0468" title="Link para Decisão da Comunidade Europeia">1999/468/CE</a>, a decisão de conceder uma derrogação pode permitir que a derrogação seja aplicada a outros túneis.
+5 - Após exame prévio da Comissão, efectuado segundo o procedimento referido nos artigos 5.º e 7.º da Decisão n.º 1999/468/CE, a decisão de conceder uma derrogação pode permitir que a derrogação seja aplicada a outros túneis.
 
 ###### Artigo 22.º — Relatórios
 

@@ -109,18 +109,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/152/2009/p/cons/20141106/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-58847777
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-58847777
-  retrieved_at: '2026-10-22T11:56:04Z'
+  retrieved_at: '2026-12-18T10:20:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 498241e4a893275ecc77845dc4629553a041579b6de836b2a71d124cdcf18d16
+  source_sha256: df256f9b85a416db2a4cabb0c343f35a1647daa5504ff16e74a03dc7b7d5c04e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:04Z'
+  generated_at: '2026-12-18T10:20:43Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-152-2009.versoes.json.
 reuse:
   status: permitted
@@ -185,6 +185,10 @@ relationships:
   target: celex:32002R1774
   label: null
   source: http://data.europa.eu/eli/reg/2002/1774/oj
+- type: cites
+  target: celex:32004D0453
+  label: null
+  source: null
 - type: cites
   target: celex:32004R0726
   label: null
@@ -258,18 +262,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:04Z'
+  checked_at: '2026-12-18T10:20:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 152/2009
 
-Decreto-Lei n.º 152/2009
-
 de 2 de Julho
 
-As regras zoossanitárias específicas para a colocação no mercado e a importação de países terceiros dos produtos da aquicultura, bem como as medidas comunitárias minímas de combate a certas doenças dos peixes e dos moluscos bivalves, encontram-se fixadas nas Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0067" title="Link para Directiva da Comunidade Europeia">91/67/CEE</a>, do Conselho, de 28 de Janeiro, <a href="eurlex.asp?ano=1993&id=393L0053" title="Link para Directiva da Comunidade Europeia">93/53/CE</a>, do Conselho, de 24 de Junho, e <a href="eurlex.asp?ano=1995&id=395L0070" title="Link para Directiva da Comunidade Europeia">95/70/CE</a>, do Conselho, de 22 de Dezembro.
+As regras zoossanitárias específicas para a colocação no mercado e a importação de países terceiros dos produtos da aquicultura, bem como as medidas comunitárias minímas de combate a certas doenças dos peixes e dos moluscos bivalves, encontram-se fixadas nas Directivas n.os 91/67/CEE, do Conselho, de 28 de Janeiro, 93/53/CE, do Conselho, de 24 de Junho, e 95/70/CE, do Conselho, de 22 de Dezembro.
 
 Aquelas directivas foram transpostas para a ordem jurídica interna através de diversos diplomas que visam regular, especialmente, a criação em explorações de salmão, truta e ostras e que são o Decreto-Lei n.º 548/99, de 14 de Dezembro, que estabelece as condições de polícia sanitária que regem a introdução no mercado de animais e produtos de aquicultura, o Decreto-Lei n.º 149/97, de 12 de Junho, alterado pelo Decreto-Lei n.º 175/2001, de 1 de Junho, relativo a medidas mínimas de combate a certas doenças dos peixes, e o Decreto-Lei n.º 191/97, de 29 de Julho, que estabelece as medidas de controlo de certas doenças dos moluscos bivalves vivos, estabelecendo também regras a aplicar em caso de aparecimento das doenças mais importantes dos peixes e moluscos.
 
@@ -279,11 +281,11 @@ As medidas de combate às doenças têm um impacte económico significativo na a
 
 O desenvolvimento sustentável da aquicultura, que importa promover, depende da aplicação, neste sector, de normas mais exigentes em matéria de saúde e bem-estar animal, e o aumento da respectiva produtividade depende de regras sanitárias comuns que, para além de serem relevantes para a concretização do mercado interno, impedem a propagação de doenças infecciosas.
 
-Por estes motivos, os citados diplomas comunitários foram revogados pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0088" title="Link para Directiva da Comunidade Europeia">2006/88/CE</a>, do Conselho, de 24 de Outubro, que estabelece os requisitos zoosanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e ao combate a certas doenças dos animais aquáticos, a qual foi, entretanto, alterada pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0053" title="Link para Directiva da Comunidade Europeia">2008/53/CE</a>, do Conselho, de 30 de Abril.
+Por estes motivos, os citados diplomas comunitários foram revogados pela Directiva n.º 2006/88/CE, do Conselho, de 24 de Outubro, que estabelece os requisitos zoosanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e ao combate a certas doenças dos animais aquáticos, a qual foi, entretanto, alterada pela Directiva n.º 2008/53/CE, do Conselho, de 30 de Abril.
 
-A Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0088" title="Link para Directiva da Comunidade Europeia">2006/88/CE</a>, do Conselho, de 24 de Outubro, é aplicável aos animais de aquicultura e aos ambientes susceptíveis de afectar o estatuto sanitário desses animais. Para alcançar os objectivos já enunciados, a referida directiva permite o recurso a técnicas e conhecimentos avançados no domínio da análise dos riscos e da epidemiologia, introduz um sistema de autorização das explorações deste sector, aperfeiçoa os sistemas necessários para assegurar a rastreabilidade, obriga a uma monitorização cuidadosa das deslocações dos animais de aquicultura vivos, produtos derivados e equipamento susceptível de estar contaminado em caso de surto de doença e assegura que as remessas de animais da aquicultura vivos em trânsito na Comunidade cumprem os requistos zoosanitários aplicáveis às espécies em causa.
+A Directiva n.º 2006/88/CE, do Conselho, de 24 de Outubro, é aplicável aos animais de aquicultura e aos ambientes susceptíveis de afectar o estatuto sanitário desses animais. Para alcançar os objectivos já enunciados, a referida directiva permite o recurso a técnicas e conhecimentos avançados no domínio da análise dos riscos e da epidemiologia, introduz um sistema de autorização das explorações deste sector, aperfeiçoa os sistemas necessários para assegurar a rastreabilidade, obriga a uma monitorização cuidadosa das deslocações dos animais de aquicultura vivos, produtos derivados e equipamento susceptível de estar contaminado em caso de surto de doença e assegura que as remessas de animais da aquicultura vivos em trânsito na Comunidade cumprem os requistos zoosanitários aplicáveis às espécies em causa.
 
-O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0088" title="Link para Directiva da Comunidade Europeia">2006/88/CE</a>, do Conselho, de 24 de Outubro, com a alteração que lhe foi introduzida pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0053" title="Link para Directiva da Comunidade Europeia">2008/53/CE</a>, do Conselho, de 30 de Abril, e revoga os Decretos-Leis n.os 191/97, de 29 de Julho, 149/97, de 12 de Junho, 548/99, de 14 de Dezembro, e 175/2001, de 1 de Junho.
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2006/88/CE, do Conselho, de 24 de Outubro, com a alteração que lhe foi introduzida pela Directiva n.º 2008/53/CE, do Conselho, de 30 de Abril, e revoga os Decretos-Leis n.os 191/97, de 29 de Julho, 149/97, de 12 de Junho, 548/99, de 14 de Dezembro, e 175/2001, de 1 de Junho.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -411,9 +413,9 @@ a) Artigos 2.º e 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=
 
 b) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia!�852/2004</`�, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
-c) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+c) Artigo 2.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
-d) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+d) Artigo 2.º do Regulamento (CE) n.º 882/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11
 
@@ -439,7 +441,7 @@ a) A instalações diferentes das empresas de produção aquícola, onde sejam m
 
 b) A pesqueiros de largada e captura;
 
-c) A empresas de produção aquícola que coloquem animais de aquicultura no mercado, exclusivamente para consumo humano, nos termos da alínea c) do n.º 3 do artigo 1.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+c) A empresas de produção aquícola que coloquem animais de aquicultura no mercado, exclusivamente para consumo humano, nos termos da alínea c) do n.º 3 do artigo 1.º do Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 8 - Às situações referidas no número anterior aplicam-se as disposições do presente decreto-lei, com as devidas adaptações, tendo em conta a natureza, as características e a situação das instalações, dos pesqueiros de largada e captura ou das empresas em questão, bem como o risco de propagação de doenças dos animais aquáticos a outras populações de animais aquáticos, decorrente do seu funcionamento.
 
@@ -471,7 +473,7 @@ b) Terem instituído um sistema que lhes permita demonstrar à autoridade compet
 
 ###### Artigo 8.º — Controlos oficiais
 
-1 - O controlo oficial das empresas de produção aquícola e dos estabelecimentos de transformação autorizados, efectuado nos termos do artigo 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, compete à DGAV.
+1 - O controlo oficial das empresas de produção aquícola e dos estabelecimentos de transformação autorizados, efectuado nos termos do artigo 3.º do Regulamento (CE) n.º 882/2004, do Parlamento Europeu e do Conselho, de 29 de Abril, compete à DGAV.
 
 2 - O controlo oficial previsto no número anterior inclui inspecções, visitas, auditorias e, sempre que necessário, amostragens regulares em cada empresa de produção aquícola, tendo em conta o risco que as respectivas explorações aquícolas ou o estabelecimento de transformação autorizado representa em relação à contracção e à propagação de doenças.
 
@@ -637,7 +639,7 @@ b) Forem mantidos temporariamente em centros de expedição, centros de depuraç
 
 ###### Artigo 20.º — Animais de aquicultura e produtos derivados colocados no mercado para consumo humano sem transformação subsequente
 
-1 - A presente secção não é aplicável sempre que os animais de aquicultura das espécies sensíveis a uma ou mais doenças incluídas na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, ou os seus produtos derivados, sejam colocados no mercado para consumo humano sem transformação subsequente, na condição de estarem acondicionados em embalagens para venda a retalho que cumpram as disposições em matéria de embalagem e rotulagem previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+1 - A presente secção não é aplicável sempre que os animais de aquicultura das espécies sensíveis a uma ou mais doenças incluídas na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, ou os seus produtos derivados, sejam colocados no mercado para consumo humano sem transformação subsequente, na condição de estarem acondicionados em embalagens para venda a retalho que cumpram as disposições em matéria de embalagem e rotulagem previstas no Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 2 - Os moluscos e crustáceos vivos das espécies sensíveis a uma ou mais doenças incluídas na lista da parte ii do anexo iv do presente decreto-lei, do qual faz parte integrante, que sejam temporariamente afinados em águas comunitárias ou introduzidos em centros de expedição, centros de depuração ou estabelecimentos similares devem obedecer ao disposto no n.º 2 do artigo 19.º
 
@@ -973,7 +975,7 @@ c) Dar, se necessário, indicação exacta dos requisitos em matéria de vacinas
 
 2 - É proibida a vacinação contra as doenças não exóticas incluídas na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, em todas as partes do território nacional declaradas indemnes dessas doenças, nos termos dos artigos 50.º ou 51.º, ou abrangidas por um programa de vigilância aprovado nos termos do n.º 1 do artigo 45.º, podendo ser permitida a vacinação em partes do território nacional não declaradas indemnes dessas doenças ou onde a vacinação esteja integrada num programa de erradicação aprovado nos termos do n.º 2 do artigo 45.º
 
-3 - Apenas podem ser utilizadas vacinas autorizadas nos termos da legislação vigente em matéria de medicamentos veterinários e do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de Março.
+3 - Apenas podem ser utilizadas vacinas autorizadas nos termos da legislação vigente em matéria de medicamentos veterinários e do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de Março.
 
 4 - Os n.os 1 e 2 não são aplicáveis a estudos científicos para fins de elaboração e teste de vacinas em condições controladas.
 
@@ -1105,7 +1107,7 @@ d) 60 % para os cofres do Estado.
 
 1 - São revogados os Decretos-Leis n.os 149/97, de 12 de Junho, 191/97, de 29 de Julho, 216/99, de 15 de Junho, 548/99, de 14 de Dezembro, e 175/2001, de 1 de Junho.
 
-2 - Até à adopção das disposições necessárias relativas a limitar o impacte de doenças não incluídas na lista da parte ii do anexo iv do presente decreto-lei, do qual faz parte integrante, a Decisão n.º <a href="eurlex.asp?ano=2004&id=304D0453" title="Link para Decisão da Comunidade Europeia">2004/453/CE</a>, da Comissão, de 29 de Abril, continua a ser aplicável para efeitos do presente decreto-lei.
+2 - Até à adopção das disposições necessárias relativas a limitar o impacte de doenças não incluídas na lista da parte ii do anexo iv do presente decreto-lei, do qual faz parte integrante, a Decisão n.º 2004/453/CE, da Comissão, de 29 de Abril, continua a ser aplicável para efeitos do presente decreto-lei.
 
 ###### Artigo 62.º — Entrada em vigor
 

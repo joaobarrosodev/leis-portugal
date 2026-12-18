@@ -282,7 +282,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/290/1992/p/cons/20250324/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-34554675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-34554675
-  retrieved_at: '2026-10-22T11:52:39Z'
+  retrieved_at: '2026-12-18T10:04:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -293,7 +293,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:39Z'
+  generated_at: '2026-12-18T10:04:25Z'
   notes: 28 versão(ões); histórico completo em decreto-lei-290-92.versoes.json.
 reuse:
   status: permitted
@@ -476,6 +476,14 @@ relationships:
   target: celex:31992R0218
   label: null
   source: http://data.europa.eu/eli/reg/1992/218/oj
+- type: transposes
+  target: celex:31977L0388
+  label: null
+  source: null
+- type: transposes
+  target: celex:31991L0680
+  label: null
+  source: null
 article_structure:
   article_count: 46
   section_count: 11
@@ -485,16 +493,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:39Z'
+  checked_at: '2026-12-18T10:04:25Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 290/92
 
-1. Com o presente diploma procede-se à adaptação do regime jurídico do imposto sobre o valor acrescentado (IVA) à Directiva do Conselho n.º <a href="eurlex.asp?ano=1991&id=391L0680" title="Link para Directiva da Comunidade Europeia">91/680/CEE</a>, de 16 de Dezembro.
+1. Com o presente diploma procede-se à adaptação do regime jurídico do imposto sobre o valor acrescentado (IVA) à Directiva do Conselho n.º 91/680/CEE, de 16 de Dezembro.
 
-Neste acto comunitário - integrado no conjunto de medidas necessárias para a realização do mercado interno europeu de 1993 - altera-se e complementa-se a Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0388" title="Link para Directiva da Comunidade Europeia">77/388/CEE</a>, de 17 de Maio, conhecida por 6.ª Directiva, a qual constitui o texto normativo básico do sistema comum comunitário de imposto sobre o valor acrescentado.
+Neste acto comunitário - integrado no conjunto de medidas necessárias para a realização do mercado interno europeu de 1993 - altera-se e complementa-se a Directiva n.º 77/388/CEE, de 17 de Maio, conhecida por 6.ª Directiva, a qual constitui o texto normativo básico do sistema comum comunitário de imposto sobre o valor acrescentado.
 
 As alterações e acrescentos introduzidos na 6.ª Directiva são profundos e complexos e visam, entre outros fins secundários, eliminar, nas transacções entre países membros da CEE, todos os controlos associados à passagem das mercadorias pelas fronteiras interiores da Comunidade, garantindo, todavia, que, salvo casos excepcionais - de que se destaca a generalidade das compras dos particulares -, o imposto continue a ser pago à taxa do país de destino das mercadorias e a favor do respectivo Tesouro.
 
@@ -532,7 +540,7 @@ Regras correspondentes valem também para as prestações de serviços acessóri
 
 Esta técnica visa, afinal, obter, para as prestações de transporte intracomunitário de bens, solução equivalente à que vigorou até 1993 e que continuará a reger idênticas operações com o exterior da Comunidade. Na verdade, num sistema com fronteiras fiscais ostensivas, de tipo alfandegário, o valor daquelas prestações de serviços fará parte, em princípio, do valor aduaneiro dos bens, pelo que tais operações são atingidas pelo imposto que agrava as importações.
 
-Por seu turno, no sistema que a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0680" title="Link para Directiva da Comunidade Europeia">91/680/CEE</a> escogitou, as prestações de serviços em causa vão, em princípio, seguir igualmente a sorte das transacções de bens com que se conexionam - ou seja, o imposto respectivo vai ser posto a cargo do adquirente dos serviços, a mesma pessoa, afinal, que, nestas hipóteses, fica sujeita ao pagamento do IVA pela aquisição dos bens objecto da aquisição intracomunitária.
+Por seu turno, no sistema que a Directiva n.º 91/680/CEE escogitou, as prestações de serviços em causa vão, em princípio, seguir igualmente a sorte das transacções de bens com que se conexionam - ou seja, o imposto respectivo vai ser posto a cargo do adquirente dos serviços, a mesma pessoa, afinal, que, nestas hipóteses, fica sujeita ao pagamento do IVA pela aquisição dos bens objecto da aquisição intracomunitária.
 
 Quer dizer, à cobrança do imposto sobre estas prestações, por parte das autoridades alfandegárias, vigente até 1993 corresponderão agora regras próprias de localização dessas operações, conduzindo, em princípio, ao mesmo resultado.
 
@@ -540,7 +548,7 @@ Refira-se, por último, que foram também objecto de alteração signiticativa a
 
 4. É no Regime do IVA nas Transacções Intracomunitárias que se concentram as normas específicas sobre o tratamento das transacções intracomunitárias de mercadorias, quer as respeitantes à incidência, às isenções e ao valor tributável quer as que versam sobre obrigações dos sujeitos passivos, em especial de liquidação e de pagamento, e as obrigações acessórias, na parte em que acrescem ou modificam as constantes do CIVA.
 
-O texto normativo segue o título XVI-A da 6.ª Directiva, aditado pela Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0680" title="Link para Directiva da Comunidade Europeia">91/680/CEE</a>. E segue-o de perto, já que é muito restrita a margem de manobra deixada nestes domínios aos legisladores nacionais pelo referido acto comunitário.
+O texto normativo segue o título XVI-A da 6.ª Directiva, aditado pela Directiva n.º 91/680/CEE. E segue-o de perto, já que é muito restrita a margem de manobra deixada nestes domínios aos legisladores nacionais pelo referido acto comunitário.
 
 No fundamental, o objectivo do regime transitório IVA para as transacções intracomunitárias de bens é, como já se disse, a eliminação, nas relações entre os países membros da CEE, dos controlos associados à passagem das mercadorias pelas fronteiras interiores da Comunidade, mantendo o princípio de que o imposto, nas transacções entre os sujeitos passivos, continua a afluir ao país de destino e a ser determinado de acordo com a taxa nele vigente.
 
@@ -556,7 +564,7 @@ Paralelamente, os sujeitos passivos que efectuarem vendas para clientes estabele
 
 A tributação na origem para todas as transacções é o princípio natural num mercado único - é para aí que há-de tender a harmonização comunitária do IVA, quando estiver realizado em pleno o mercado comum europeu.
 
-Merece, pois, que se saliente que, apesar de não ter sido possível atingir em 1993 esse objectivo, tendo-se ficado aquém dele no regime, designado transitório, da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0680" title="Link para Directiva da Comunidade Europeia">91/680/CEE</a>, se deu, todavia, um importante passo nessa direcção no que respeita às transacções que não as que se processam entre sujeitos passivos.
+Merece, pois, que se saliente que, apesar de não ter sido possível atingir em 1993 esse objectivo, tendo-se ficado aquém dele no regime, designado transitório, da Directiva n.º 91/680/CEE, se deu, todavia, um importante passo nessa direcção no que respeita às transacções que não as que se processam entre sujeitos passivos.
 
 Especialmente os particulares (no nosso caso, os residentes em Portugal), enquanto consumidores finais, passarão a poder adquirir, em qualquer país da Comunidade, as mercadorias que quiserem, suportando o imposto da origem. Paralelamente, os residentes nos outros países da CEE, sempre que adquiram bens em Portugal, suportarão o IVA português. Desaparece assim o sistema de franquias até agora existente, não havendo, pois, limites, quantitativos ou de valor, à aquisição com o imposto da origem.
 
@@ -576,13 +584,13 @@ A solução, todavia, não se justifica quando o volume de vendas do vendedor à
 
 9. A abolição das fronteiras fiscais ostensivas, que ocorrerá em 1993, com a entrada em vigor deste diploma, constituindo um importante passo na construção do grande mercado interno europeu, não poderia significar enfraquecimento da segurança fiscal dos Estados membros, ou seja, não poderia resultar num risco de incremento da evasão e fraude ligadas às transacções intracomunitárias.
 
-O sistema estabelecido pela Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0680" title="Link para Directiva da Comunidade Europeia">91/680/CEE</a> comporta assim a previsão de medidas de controlo do funcionamento do regime transitório. Medidas que se pensa substituirão, sem dano da segurança e com vantagem de menores custos administrativos, os actuais controlos fronteiriços efectuados pelas autoridades alfandegárias.
+O sistema estabelecido pela Directiva n.º 91/680/CEE comporta assim a previsão de medidas de controlo do funcionamento do regime transitório. Medidas que se pensa substituirão, sem dano da segurança e com vantagem de menores custos administrativos, os actuais controlos fronteiriços efectuados pelas autoridades alfandegárias.
 
 Uma peça importante do sistema de controlo do regime transitório são as novas obrigações acessórias dos sujeitos passivos, previstas na directiva e vertidas para o Regime do IVA nas Transacções Intracomunitárias.
 
 Entre estas, destaca-se, pela sua importância decisiva no controlo fiscal, a obrigação, para os sujeitos passivos que efectuem transmissões de bens para outros países da CEE, de recolher o número de identificação fiscal dos adquirentes, para efeitos de IVA, nos países de destino das mercadorias e a de juntar à declaração periódica um «anexo recapitulativo» contendo o valor das transmissões efectuadas e os números de identificação dos adquirentes.
 
-A recolha destes dados servirá de base da intensa cooperação que se irá processar, a partir de 1993, entre as administrações fiscais dos Doze, cooperação tendente a garantir a correcta aplicação, em todo o território da Comunidade, do regime transitório do IVA, cuja disciplina se encontra contida no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0218" title="Link para Regulamento da Comunidade Europeia">218/92</a>, de 27 de Janeiro.
+A recolha destes dados servirá de base da intensa cooperação que se irá processar, a partir de 1993, entre as administrações fiscais dos Doze, cooperação tendente a garantir a correcta aplicação, em todo o território da Comunidade, do regime transitório do IVA, cuja disciplina se encontra contida no Regulamento (CEE) n.º 218/92, de 27 de Janeiro.
 
 A interconexão dos sistemas informáticos dos Estados membros assegurará que cada Estado possa aceder, em algumas situações de modo imediato e automático, à informação, constante dos computadores de outros Estados, com relevo para controlar as declarações dos seus próprios sujeitos passivos, designadamente para aferir da veracidade dos números fiscais constantes dos anexos recapitulativos ou das facturas e documentos equivalentes relativos a transacções intracomunitárias.
 
@@ -596,7 +604,7 @@ No uso da autorização legislativa concedida pelas alíneas c) e d) do artigo 4
 
 ###### Artigo 1.º
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0680" title="Link para Directiva da Comunidade Europeia">91/680/CEE</a>, do Conselho, de 16 de Dezembro de 1991, que completa o sistema comum do imposto sobre o valor acrescentado e altera, tendo em vista a abolição das fronteiras fiscais, a Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0388" title="Link para Directiva da Comunidade Europeia">77/388/CEE</a>, do Conselho, de 17 de Maio de 1977.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 91/680/CEE, do Conselho, de 16 de Dezembro de 1991, que completa o sistema comum do imposto sobre o valor acrescentado e altera, tendo em vista a abolição das fronteiras fiscais, a Directiva n.º 77/388/CEE, do Conselho, de 17 de Maio de 1977.
 
 ###### Artigo 2.º
 
@@ -968,13 +976,13 @@ Art. 60.º - 1 - ...
 
 Art. 126.º - 1 - Aos bens provenientes de um território terceiro tal como definido no n.º 2 do artigo 1.º e que entrem em território nacional aplicam-se:
 
-a) As formalidades relativas à entrada desses bens na Comunidade, nos termos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1991&id=391R0717" title="Link para Regulamento da Comunidade Europeia">717/91</a>, do Conselho, de 21 de Março de 1991;
+a) As formalidades relativas à entrada desses bens na Comunidade, nos termos do Regulamento (CEE) n.º 717/91, do Conselho, de 21 de Março de 1991;
 
 b) O procedimento de trânsito comunitário interno, sempre que esses bens, consumada a sua entrada em território nacional, se destinem a outro Estado membro, ou se destinem a ser reexportados para fora da Comunidade, após terem sido objecto de trabalhos de reparação, transformação ou complemento de fabrico, trabalho de empreitada ou acabamento no interior do território nacional ou se destinem a ser colocados no regime de importação temporária com isenção total de direitos.
 
 2 - Aos bens destinados a um território terceiro tal como definido no n.º 2 do artigo 1.º aplicam-se:
 
-a) As formalidades relativas à exportação para fora da Comunidade, nos termos do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1991&id=391R0717" title="Link para Regulamento da Comunidade Europeia">717/91</a>, do Conselho, de 21 de Março de 1991;
+a) As formalidades relativas à exportação para fora da Comunidade, nos termos do Regulamento (CEE) n.º 717/91, do Conselho, de 21 de Março de 1991;
 
 b) O procedimento de trânsito comunitário interno sempre que a exportação seja efectuada em território nacional e Portugal não seja o Estado de saída dos bens para fora da Comunidade.
 
@@ -1288,9 +1296,9 @@ iii) Ocorra destruição, perda, furto ou roubo dos bens, se devidamente comprov
 
 iv) Se deixe de verificar qualquer das demais condições previstas nos n.os 1 a 3 do artigo 7.º-A, no momento em que a condição deixar de estar preenchida.
 
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
-
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 
@@ -1448,9 +1456,9 @@ d) As transmissões de bens sujeitos a impostos especiais de consumo, efetuadas 
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29
 
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
-
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 
@@ -1842,9 +1850,9 @@ c) O valor das transmissões de bens efetuadas no território nacional nos termo
 
 6 - Os sujeitos passivos referidos no n.º 4 do artigo 16.º devem proceder ao registo, em contas de terceiros apropriadas, das importações de bens efetuadas por conta de sujeitos passivos não residentes, sem estabelecimento estável em território nacional, que beneficiem de isenção nos termos do n.º 3 do mesmo artigo, bem como das subsequentes transmissões com destino a outros Estados-Membros.
 
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
-
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 

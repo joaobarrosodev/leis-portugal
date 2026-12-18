@@ -78,7 +78,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/238/1991/p/cons/20090713/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34566775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34566775
-  retrieved_at: '2026-10-22T11:53:12Z'
+  retrieved_at: '2026-12-18T10:03:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -89,7 +89,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:12Z'
+  generated_at: '2026-12-18T10:03:47Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-238-91.versoes.json.
 reuse:
   status: permitted
@@ -137,16 +137,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:12Z'
+  checked_at: '2026-12-18T10:03:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 238/91
 
-O presente diploma tem como objectivo transpor para o direito interno as normas de consolidação de contas, estabelecidas na 7.ª Directiva (<a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>), relativa ao direito das sociedades, aprovada pelo Conselho das Comunidades Europeias em 13 de Junho de 1983, introduzindo, ainda, as alterações correspondentes ao Código das Sociedades Comerciais no Código do Registo Comercial e no Plano Oficial de Contabilidade.
+O presente diploma tem como objectivo transpor para o direito interno as normas de consolidação de contas, estabelecidas na 7.ª Directiva (83/349/CEE), relativa ao direito das sociedades, aprovada pelo Conselho das Comunidades Europeias em 13 de Junho de 1983, introduzindo, ainda, as alterações correspondentes ao Código das Sociedades Comerciais no Código do Registo Comercial e no Plano Oficial de Contabilidade.
 
-Aquela directiva tem como finalidade coordenar as legislações nacionais sobre a elaboração, a revisão de contas consolidadas, a publicidade das contas anuais consolidadas e o relatório consolidado de gestão, de forma a assegurar a comparabilidade e equivalência da informação financeira. O seu fundamento é o artigo 54.º, parágrafo 3, alínea g), do Tratado de Roma, que visa coordenar as garantias exigidas pelos Estados membros às sociedades para proteger os interesses tanto dos sócios como de terceiros, base que também serviu para a publicação da 4.ª Directiva (<a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a>), relativa às contas anuais de certos tipos de sociedades, já transposta para o direito interno pelo Decreto-Lei n.º 410/89, de 21 de Novembro, no que se refere a normas de natureza contabilística.
+Aquela directiva tem como finalidade coordenar as legislações nacionais sobre a elaboração, a revisão de contas consolidadas, a publicidade das contas anuais consolidadas e o relatório consolidado de gestão, de forma a assegurar a comparabilidade e equivalência da informação financeira. O seu fundamento é o artigo 54.º, parágrafo 3, alínea g), do Tratado de Roma, que visa coordenar as garantias exigidas pelos Estados membros às sociedades para proteger os interesses tanto dos sócios como de terceiros, base que também serviu para a publicação da 4.ª Directiva (78/660/CEE), relativa às contas anuais de certos tipos de sociedades, já transposta para o direito interno pelo Decreto-Lei n.º 410/89, de 21 de Novembro, no que se refere a normas de natureza contabilística.
 
 Na transposição agora efectuada foram adoptadas as disposições da 7.ª Directiva que revestem carácter imperativo, tendo-se restringido a obrigação de consolidação aos casos em que a empresa-mãe esteja organizada sob a forma de sociedade por acções ou sociedade por quotas.
 
@@ -159,6 +159,8 @@ Por tratarem, na sua maior parte, de aspectos de natureza contabilística, as no
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 158/2009 - Diário da República n.º 133/2009, Série I de 2009-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2009-492428), em vigor a partir de 2009-07-18, produz efeitos a partir de 2010-01-01
 
 ###### Artigo 1.º — Empresas consolidantes
 
@@ -226,7 +228,7 @@ b) Detiver 90%, ou mais, das partes de capital da empresa dispensada da obrigaç
 
 a) Sem prejuízo do disposto no artigo 4.º, a empresa dispensada bem como todas as suas empresas filiais sejam consolidadas nas demonstrações financeiras de um conjunto mais vasto de empresas cuja empresa-mãe esteja sujeita à legislação de um Estado membro das Comunidades Europeias;
 
-b) As demonstrações financeiras consolidadas referidas na alínea anterior bem como o relatório consolidado de gestão do conjunto mais vasto de empresas sejam elaborados pela empresa-mãe deste conjunto e sujeitos a revisão legal segundo a legislação do Estado membro a que ela esteja sujeita, adaptada à Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, de 13 de Junho;
+b) As demonstrações financeiras consolidadas referidas na alínea anterior bem como o relatório consolidado de gestão do conjunto mais vasto de empresas sejam elaborados pela empresa-mãe deste conjunto e sujeitos a revisão legal segundo a legislação do Estado membro a que ela esteja sujeita, adaptada à Directiva n.º 83/349/CEE, de 13 de Junho;
 
 c) As demonstrações financeiras consolidadas referidas na alínea a) e o relatório consolidado de gestão referido na alínea anterior, bem como o documento de revisão legal dessas contas, sejam objecto de publicidade por parte da empresa dispensada, em língua portuguesa;
 

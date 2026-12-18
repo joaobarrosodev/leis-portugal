@@ -92,18 +92,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/102/2010/p/cons/20170510/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-66891289
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-66891289
-  retrieved_at: '2026-10-22T11:58:25Z'
+  retrieved_at: '2026-12-18T10:21:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a990df6165a7177f62f69ff80165ebb6854cac567b894d319e614a14964b76c0
+  source_sha256: 0afccd48ab0ed27a812f33e74fc5a4ed971c911f150b9ecc6b524d35c96f905c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:25Z'
+  generated_at: '2026-12-18T10:21:43Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-102-2010.versoes.json.
 reuse:
   status: permitted
@@ -180,6 +180,14 @@ relationships:
   target: eli:http://data.europa.eu/eli/dir/
   label: null
   source: http://data.europa.eu/eli/dir/
+- type: transposes
+  target: celex:32004L0107
+  label: null
+  source: null
+- type: transposes
+  target: celex:32008L0050
+  label: null
+  source: null
 article_structure:
   article_count: 45
   section_count: 28
@@ -189,14 +197,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:25Z'
+  checked_at: '2026-12-18T10:21:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 102/2010
-
-Decreto-Lei n.º 102/2010
 
 de 23 de Setembro
 
@@ -216,11 +222,11 @@ De acordo com as medidas agora estabelecidas é possível verificar o nível de 
 
 Este regime introduz novos elementos relevantes para a avaliação e gestão da qualidade do ar ambiente, especialmente no que diz respeito à regulamentação e à vigilância das partículas finas (PM(índice 2,5)), com o estabelecimento de um valor alvo a ser cumprido a partir de 2010, o qual em 2015 passa a valor limite. É ainda estabelecido, com base num indicador médio de exposição, um limite de concentração de exposição de PM(índice 2,5) a cumprir em 2015, e um objectivo de redução nacional a cumprir em 2020.
 
-O presente decreto-lei procede à transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0050" title="Link para Directiva da Comunidade Europeia">2008/50/CE</a>, do Conselho, de 21 de Maio, relativa à qualidade do ar ambiente e a um ar mais limpo na Europa, a qual foi aprovada no âmbito da Estratégia Temática sobre Poluição Atmosférica da União Europeia.
+O presente decreto-lei procede à transposição para o direito interno da Directiva n.º 2008/50/CE, do Conselho, de 21 de Maio, relativa à qualidade do ar ambiente e a um ar mais limpo na Europa, a qual foi aprovada no âmbito da Estratégia Temática sobre Poluição Atmosférica da União Europeia.
 
 Tendo em conta critérios de eficiência e de simplificação, procede-se ainda à consolidação do regime jurídico relativo à avaliação e gestão da qualidade do ar ambiente, o qual se encontrava disperso por vários decretos-leis.
 
-Em consequência, incluiu-se ainda no presente decreto-lei a transposição da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0107" title="Link para Directiva da Comunidade Europeia">2004/107/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Dezembro, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente, cuja transposição tinha sido efectuada pelo Decreto-Lei n.º 351/2007, de 16 de Setembro, que ora se revoga.
+Em consequência, incluiu-se ainda no presente decreto-lei a transposição da Directiva n.º 2004/107/CE, do Parlamento Europeu e do Conselho, de 15 de Dezembro, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente, cuja transposição tinha sido efectuada pelo Decreto-Lei n.º 351/2007, de 16 de Setembro, que ora se revoga.
 
 Foi ouvida a Associação Nacional de Municípios Portugueses.
 
@@ -234,9 +240,9 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 1 - O presente decreto-lei estabelece o regime da avaliação e gestão da qualidade do ar ambiente, transpondo para a ordem jurídica interna as seguintes directivas:
 
-a) A Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0050" title="Link para Directiva da Comunidade Europeia">2008/50/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Maio, relativa à qualidade do ar ambiente e a um ar mais limpo na Europa; e
+a) A Directiva n.º 2008/50/CE, do Parlamento Europeu e do Conselho, de 21 de Maio, relativa à qualidade do ar ambiente e a um ar mais limpo na Europa; e
 
-b) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0107" title="Link para Directiva da Comunidade Europeia">2004/107/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Dezembro, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente.
+b) A Directiva n.º 2004/107/CE, do Parlamento Europeu e do Conselho, de 15 de Dezembro, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente.
 
 2 - O presente decreto-lei estabelece medidas destinadas a:
 
@@ -1224,7 +1230,7 @@ A - Localização em macroescala
 
 (ver documento original)
 
-Se adequado, a localização das estações de medição da poluição rural e da poluição rural de fundo deve coordenar-se com os requisitos de monitorização estabelecidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1737" title="Link para Regulamento da Comunidade Europeia">1737/2006</a> da Comissão, de 7 de Novembro, que estabelece as regras de execução do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R2152" title="Link para Regulamento da Comunidade Europeia">2152/2003</a> do Parlamento Europeu e do Conselho, relativo ao acompanhamento das florestas e das interacções ambientais na Comunidade (JO, n.º L 334, de 30 de Novembro de 2006, a p. 1).
+Se adequado, a localização das estações de medição da poluição rural e da poluição rural de fundo deve coordenar-se com os requisitos de monitorização estabelecidos pelo Regulamento (CE) n.º 1737/2006 da Comissão, de 7 de Novembro, que estabelece as regras de execução do Regulamento (CE) n.º 2152/2003 do Parlamento Europeu e do Conselho, relativo ao acompanhamento das florestas e das interacções ambientais na Comunidade (JO, n.º L 334, de 30 de Novembro de 2006, a p. 1).
 
 B - Localização em microescala
 

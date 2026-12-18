@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/76/2010/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-156691988
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-156691988
-  retrieved_at: '2026-10-22T12:38:58Z'
+  retrieved_at: '2026-12-18T10:21:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3bb975a56ca3d12abccea91841905d553cbb5e39aafe735daa0d0ddd5519016b
+  source_sha256: 2fb59238d8788af0185f8bb4130d6e73df436d0756571ef4fd1ee0d17566179c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:58Z'
+  generated_at: '2026-12-18T10:21:12Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-76-2010.versoes.json.
 reuse:
   status: permitted
@@ -143,6 +143,14 @@ relationships:
   target: celex:32009R0182
   label: null
   source: http://data.europa.eu/eli/reg/2009/182/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 1
@@ -152,14 +160,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:58Z'
+  checked_at: '2026-12-18T10:21:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 76/2010
-
-Decreto-Lei n.º 76/2010
 
 de 24 de Junho
 
@@ -167,17 +173,17 @@ A livre circulação de géneros alimentícios seguros constitui aspecto essenci
 
 O azeite possui qualidades organolépticas e nutricionais únicas, importando estabelecer critérios objectivos para a sua comercialização destinados a defender a sua autenticidade, a segurança alimentar e o consumidor.
 
-A nível nacional, o Decreto-Lei n.º 16/2004, de 14 de Janeiro, implementou o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho, relativo às normas de comercialização do azeite, estabelecendo igualmente as condições a observar na obtenção e tratamento do azeite e do óleo de bagaço de azeitona.
+A nível nacional, o Decreto-Lei n.º 16/2004, de 14 de Janeiro, implementou o Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho, relativo às normas de comercialização do azeite, estabelecendo igualmente as condições a observar na obtenção e tratamento do azeite e do óleo de bagaço de azeitona.
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0182" title="Link para Regulamento da Comunidade Europeia">182/2009</a>, da Comissão, de 6 de Março, que consubstancia a última alteração ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho, introduziu algumas modificações significativas no que respeita às regras de rotulagem deste produto, designadamente, quanto à obrigatoriedade da indicação da origem no caso do azeite virgem extra e do azeite virgem, bem como no caso dos loteamentos de azeites originários dos vários Estados membros e países terceiros.
+O Regulamento (CE) n.º 182/2009, da Comissão, de 6 de Março, que consubstancia a última alteração ao Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho, introduziu algumas modificações significativas no que respeita às regras de rotulagem deste produto, designadamente, quanto à obrigatoriedade da indicação da origem no caso do azeite virgem extra e do azeite virgem, bem como no caso dos loteamentos de azeites originários dos vários Estados membros e países terceiros.
 
-Também o Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas, estabeleceu normas de comercialização e condições de produção de vários produtos, nomeadamente, dos azeites e óleos de bagaço de azeitona.
+Também o Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas, estabeleceu normas de comercialização e condições de produção de vários produtos, nomeadamente, dos azeites e óleos de bagaço de azeitona.
 
 Por outro lado, no âmbito nacional, com o Programa de Reestruturação da Administração Central do Estado, as competências relativas às medidas de política no âmbito da qualidade e segurança alimentar, nomeadamente a regulamentação e coordenação do controlo oficial dos géneros alimentícios foram atribuídas ao Gabinete de Planeamento e Políticas do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, importando por isso também clarificar neste domínio o alcance das novas atribuições.
 
 Assim, o presente decreto-lei designa as novas entidades envolvidas, actualiza as regras aplicáveis ao azeite e ao óleo de bagaço de azeitona face à evolução da regulamentação comunitária e procede a uma unificação da legislação nacional, revogando algumas normas dispersas, numa óptica de simplificação legislativa.
 
-Importa, por último, referir que as regras técnicas nacionais relativas à obtenção e tratamento do azeite e do óleo de bagaço de azeitona contidas no presente decreto-lei foram a seu tempo notificadas à Comissão, nos termos do Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação.
+Importa, por último, referir que as regras técnicas nacionais relativas à obtenção e tratamento do azeite e do óleo de bagaço de azeitona contidas no presente decreto-lei foram a seu tempo notificadas à Comissão, nos termos do Decreto-Lei n.º 58/2000, de 18 de Abril, que transpôs a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação.
 
 Assim:
 
@@ -185,21 +191,21 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece as regras de execução, a nível nacional, do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho, relativo às normas de comercialização do azeite, com a última redacção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0182" title="Link para Regulamento da Comunidade Europeia">182/2009</a>, da Comissão, de 6 de Março, e estabelece as condições a observar na obtenção, tratamento e comercialização do azeite e do óleo de bagaço de azeitona.
+O presente decreto-lei estabelece as regras de execução, a nível nacional, do Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho, relativo às normas de comercialização do azeite, com a última redacção dada pelo Regulamento (CE) n.º 182/2009, da Comissão, de 6 de Março, e estabelece as condições a observar na obtenção, tratamento e comercialização do azeite e do óleo de bagaço de azeitona.
 
 ###### Artigo 2.º — Designações e definições
 
-Para efeitos do presente decreto-lei, as designações e definições do azeite e do óleo de bagaço de azeitona são as previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas.
+Para efeitos do presente decreto-lei, as designações e definições do azeite e do óleo de bagaço de azeitona são as previstas no Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de Outubro, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas.
 
 ###### Artigo 3.º — Autoridade competente
 
 1 - O Gabinete de Planeamento e Políticas é o organismo responsável pelas medidas de política relativas à qualidade e segurança dos produtos abrangidos pelo presente decreto-lei, adiante designado por autoridade competente, competindo-lhe, designadamente:
 
-a) Definir as medidas de gestão de risco, seleccionando as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
+a) Definir as medidas de gestão de risco, seleccionando as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
 b) Elaborar e coordenar a execução de um plano de controlo oficial que vise verificar o cumprimento das normas previstas no presente decreto-lei;
 
-c) Receber e responder aos pedidos de verificação da veracidade das menções de rotulagem previsto no artigo 8.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho.
+c) Receber e responder aos pedidos de verificação da veracidade das menções de rotulagem previsto no artigo 8.º do Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho.
 
 2 - Os serviços competentes nas Regiões Autónomas e as direcções regionais de agricultura e pescas executam o plano de controlo oficial previsto na alínea b) do número anterior.
 
@@ -231,7 +237,7 @@ c) Desodorização, pela passagem de vapor de água ou outros gases inertes, em 
 
 ###### Artigo 5.º — Misturas
 
-Sem prejuízo do disposto no n.º 1 do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho, é proibida a produção de misturas de azeite e outros óleos vegetais para consumo nacional.
+Sem prejuízo do disposto no n.º 1 do artigo 6.º do Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho, é proibida a produção de misturas de azeite e outros óleos vegetais para consumo nacional.
 
 ###### Artigo 6.º — Auxiliares tecnológicos
 
@@ -241,11 +247,11 @@ Sem prejuízo do disposto no n.º 1 do artigo 6.º do Regulamento (CE) n.º <a h
 
 ###### Artigo 7.º — Características e métodos de análise
 
-Os azeites e o óleo de bagaço de azeitona obedecem às características estabelecidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=1991&id=391R2568" title="Link para Regulamento da Comunidade Europeia">2568/91</a>, de 11 de Julho, e suas alterações, relativo às características dos azeites e do óleo de bagaço de azeitona e aos métodos utilizados na preparação de amostra e de análise para verificação das características destes produtos.
+Os azeites e o óleo de bagaço de azeitona obedecem às características estabelecidas no Regulamento (CE) n.º 2568/91, de 11 de Julho, e suas alterações, relativo às características dos azeites e do óleo de bagaço de azeitona e aos métodos utilizados na preparação de amostra e de análise para verificação das características destes produtos.
 
 ###### Artigo 8.º — Rotulagem, apresentação e publicidade
 
-1 - A rotulagem, apresentação e publicidade dos produtos abrangidos pelo presente decreto-lei regem-se pela legislação geral em vigor sobre rotulagem dos géneros alimentícios, observando-se igualmente o disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho.
+1 - A rotulagem, apresentação e publicidade dos produtos abrangidos pelo presente decreto-lei regem-se pela legislação geral em vigor sobre rotulagem dos géneros alimentícios, observando-se igualmente o disposto no Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho.
 
 2 - A pedido da autoridade competente ou das entidades responsáveis pelo controlo oficial ou pela fiscalização do disposto no presente decreto-lei, o operador apresenta, nos termos do artigo 7.º do Regulamento n.º 1019/2002, da Comissão, de 13 de Junho, a justificação das menções de rotulagem referidas nos artigos 4.º, 5.º e 6.º do mesmo regulamento.
 
@@ -263,7 +269,7 @@ d) Óleo de bagaço de azeitona.
 
 ###### Artigo 10.º — Acondicionamento
 
-Nos termos do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho, os produtos abrangidos pelo presente decreto-lei são apresentados ao consumidor final sob a forma pré-embalada, em embalagens de capacidade máxima de 5 l, munidas de um sistema de abertura que perca a sua integridade após a primeira utilização e devidamente rotuladas, podendo as embalagens atingir a capacidade máxima de 25 l, quando destinadas aos restaurantes, hospitais, cantinas e outras colectividades similares.
+Nos termos do artigo 2.º do Regulamento (CE) n.º 1019/2002, da Comissão, de 13 de Junho, os produtos abrangidos pelo presente decreto-lei são apresentados ao consumidor final sob a forma pré-embalada, em embalagens de capacidade máxima de 5 l, munidas de um sistema de abertura que perca a sua integridade após a primeira utilização e devidamente rotuladas, podendo as embalagens atingir a capacidade máxima de 25 l, quando destinadas aos restaurantes, hospitais, cantinas e outras colectividades similares.
 
 ###### Artigo 11.º — Fiscalização
 

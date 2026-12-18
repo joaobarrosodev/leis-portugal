@@ -149,18 +149,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/37/2008/a/cons/20230511/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-75669875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-75669875
-  retrieved_at: '2026-10-22T12:09:00Z'
+  retrieved_at: '2026-12-18T10:02:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 280f3291eb90041415641bdf59d85711c989188ee5bd228ea467373703e13da0
+  source_sha256: bca4909b3257ee215565d9922d5cd7f8d0d549dbd90d1d7aeadf0f1c5dd6e1a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:09:00Z'
+  generated_at: '2026-12-18T10:02:14Z'
   notes: 7 versão(ões); histórico completo em decreto-legislativo-regional-37-2008-a.versoes.json.
 reuse:
   status: permitted
@@ -242,14 +242,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:09:00Z'
+  checked_at: '2026-12-18T10:02:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 37/2008/A
-
-Decreto Legislativo Regional n.º 37/2008/A
 
 Regime jurídico de actividades sujeitas a licenciamento das câmaras municipais na Região Autónoma dos Açores
 
@@ -383,7 +381,7 @@ A violação dos deveres estabelecidos nas alíneas d) e h) do artigo anterior, 
 
 ###### Artigo 12.º — Requisitos da licença
 
-1 - A licença das actividades a que se refere o artigo anterior deve mencionar os requisitos mínimos de higiene e segurança a observar nas instalações em causa, tendo em conta o disposto nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a> e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento e do Conselho, de 29 de Abril.
+1 - A licença das actividades a que se refere o artigo anterior deve mencionar os requisitos mínimos de higiene e segurança a observar nas instalações em causa, tendo em conta o disposto nos Regulamentos (CE) n.os 852/2004 e 853/2004, do Parlamento e do Conselho, de 29 de Abril.
 
 2 - A câmara municipal promove a competente vistoria do médico veterinário municipal com vista à verificação das condições expressas no número anterior.
 

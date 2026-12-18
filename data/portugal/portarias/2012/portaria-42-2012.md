@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/42/2012/p/cons/20190401/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-121875531
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-121875531
-  retrieved_at: '2026-10-22T12:25:27Z'
+  retrieved_at: '2026-12-18T10:33:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 71761cf0aecc642242ae01ef6825ce448d92a510feaaad0495c4e8850f3dabdf
+  source_sha256: 00cfe06fab38a5613226920cc49e3bf71762f631ef3382a77038bb00c300e6f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:25:27Z'
+  generated_at: '2026-12-18T10:33:32Z'
   notes: 3 versão(ões); histórico completo em portaria-42-2012.versoes.json.
 reuse:
   status: permitted
@@ -143,20 +143,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:25:27Z'
+  checked_at: '2026-12-18T10:33:32Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 42/2012
 
-Portaria n.º 42/2012
-
 de 10 de fevereiro
 
 A Política Agrícola Comum, através da organização comum dos mercados agrícolas, prevê a possibilidade dos Estado membros concederem apoios aos produtores no âmbito das medidas de gestão de crises, nomeadamente apoios à contratualização de seguros de colheita de uvas para vinho.
 
-Este mecanismo de apoio é integralmente financiado pelo orçamento da União Europeia e tem como objetivo contribuir para proteger os rendimentos dos produtores, quando sejam afetados por catástrofes naturais de natureza climática, fenómenos climáticos adversos, tais como a geada, o granizo, o gelo, a chuva ou a seca, bem como pragas e doenças da vinha. A presente portaria estabelece as condições de aplicação da medida de apoio à contratualização de seguros de colheita de uva para vinho, prevista no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 23 de outubro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de maio, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a> da Comissão, de 27 de junho.
+Este mecanismo de apoio é integralmente financiado pelo orçamento da União Europeia e tem como objetivo contribuir para proteger os rendimentos dos produtores, quando sejam afetados por catástrofes naturais de natureza climática, fenómenos climáticos adversos, tais como a geada, o granizo, o gelo, a chuva ou a seca, bem como pragas e doenças da vinha. A presente portaria estabelece as condições de aplicação da medida de apoio à contratualização de seguros de colheita de uva para vinho, prevista no Regulamento (CE) n.º 1234/2007, do Conselho, de 23 de outubro, alterado pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de maio, e no Regulamento (CE) n.º 555/2008 da Comissão, de 27 de junho.
 
 Na conceção desta medida, que se pretende simples, procurou-se restringir as regras de aplicação ao mínimo indispensável ao seu correto funcionamento, nomeadamente ao nível da informação de suporte aos pedidos de apoio e mecanismos de controlo. Em paralelo e dentro dos limites definidos pela legislação europeia, é concedida total flexibilidade às relações contratuais entre os produtores e as empresas de seguros, promovendo desta forma contratos mais adaptados às condições de risco associadas à realidade de cada produtor.
 
@@ -168,7 +166,7 @@ Manda o Governo, pelo Secretário de Estado da Agricultura, ao abrigo do dispost
 
 ###### Artigo 1.º — Objeto
 
-A presente portaria estabelece as condições de aplicação da medida de apoio à contratualização do seguro vitícola de colheitas, previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a> do Conselho, de 23 de outubro, com a redação introduzida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de maio, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho.
+A presente portaria estabelece as condições de aplicação da medida de apoio à contratualização do seguro vitícola de colheitas, previsto no Regulamento (CE) n.º 1234/2007 do Conselho, de 23 de outubro, com a redação introduzida pelo Regulamento (CE) n.º 491/2009, do Conselho, de 25 de maio, e no Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho.
 
 ###### Artigo 2.º — Definições
 
@@ -314,7 +312,7 @@ f) Informação relativa ao recibo, emitido nos termos do n.º 7 do artigo 5.º.
 
 ###### Artigo 8.º — Controlos
 
-1 - O controlo administrativo, previsto no título v do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho, é efetuado de forma sistemática, recaindo sobre todos os pedidos de apoio antes do respetivo pagamento e visam a confirmação da elegibilidade do beneficiário e do nível de apoio.
+1 - O controlo administrativo, previsto no título v do Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho, é efetuado de forma sistemática, recaindo sobre todos os pedidos de apoio antes do respetivo pagamento e visam a confirmação da elegibilidade do beneficiário e do nível de apoio.
 
 2 - Os controlos são realizados pelo IFAP, I. P., através da verificação da inscrição das parcelas de vinha que suportam a produção segura no registo central vitícola gerido pelo IVV, I. P., e da confirmação do pagamento dos prémios, deduzido o valor do apoio.
 
@@ -328,7 +326,7 @@ f) Informação relativa ao recibo, emitido nos termos do n.º 7 do artigo 5.º.
 
 1 - Para aplicação da presente medida de apoio compete ao IVV, I. P.:
 
-a) Remeter à Comissão Europeia os elementos a que se refere o artigo 188.º-A do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de outubro;
+a) Remeter à Comissão Europeia os elementos a que se refere o artigo 188.º-A do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro;
 
 b) Elaborar o relatório anual da execução da medida, incluindo informação reportada pelas empresas de seguros.
 

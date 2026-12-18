@@ -142,7 +142,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/117/2010/p/cons/20221209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-75648897
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-75648897
-  retrieved_at: '2026-10-22T12:08:46Z'
+  retrieved_at: '2026-12-18T10:21:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -153,7 +153,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:08:46Z'
+  generated_at: '2026-12-18T10:21:58Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-117-2010.versoes.json.
 reuse:
   status: permitted
@@ -280,7 +280,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:08:46Z'
+  checked_at: '2026-12-18T10:21:58Z'
   warnings: []
   errors: []
 ---
@@ -297,7 +297,7 @@ Assim, a Resolução do Conselho de Ministros n.º 29/2010, de 15 de Abril, que 
 
 De facto, a incorporação de biocombustíveis nos transportes terrestres, em substituição dos combustíveis fósseis, para além de contribuir decisivamente para alcançar o objectivo de 31 % do consumo final de energia com origem renovável, assume especial relevância para a redução das emissões de gases com efeito de estufa, para a diversificação da origem da energia primária e para a redução da dependência energética externa em relação aos produtos petrolíferos, cumprindo os objectivos subjacentes à ENE 2020. Estes aspectos contribuem para reforçar a segurança do abastecimento energético e para dar cumprimento aos compromissos assumidos no âmbito da União Europeia decorrentes do Protocolo de Quioto e, em especial, para o cumprimento da Estratégia Nacional para a Energia e do Programa Nacional para as Alterações Climáticas (PNAC).
 
-Neste sentido, a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0028" title="Link para Directiva da Comunidade Europeia">2009/28/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril, relativa à promoção da utilização de energia proveniente de fontes renováveis, que altera e subsequentemente revoga as Directivas n.os <a href="eurlex.asp?ano=2001&id=301L0077" title="Link para Directiva da Comunidade Europeia">2001/77/CE</a> e <a href="eurlex.asp?ano=2003&id=303L0030" title="Link para Directiva da Comunidade Europeia">2003/30/CE</a> (Directiva FER), vem fixar uma meta de incorporação de 10 % de fontes de energia renovável até ao ano de 2020 no consumo final de energia no sector dos transportes.
+Neste sentido, a Directiva n.º 2009/28/CE, do Parlamento Europeu e do Conselho, de 23 de Abril, relativa à promoção da utilização de energia proveniente de fontes renováveis, que altera e subsequentemente revoga as Directivas n.os 2001/77/CE e 2003/30/CE (Directiva FER), vem fixar uma meta de incorporação de 10 % de fontes de energia renovável até ao ano de 2020 no consumo final de energia no sector dos transportes.
 
 Deste modo, o presente decreto-lei determina os critérios para a qualificação dos biocombustíveis e biolíquidos como sustentáveis e cria um novo mecanismo de apoio à incorporação dos biocombustíveis no cabaz de combustíveis consumidos no sector dos transportes, dando continuidade aos mecanismos de promoção da utilização dos biocombustíveis, previstos nos Decretos-Leis n.os 62/2006, de 21 de Março, e 49/2009, de 26 de Fevereiro.
 
@@ -312,6 +312,8 @@ Foi promovida a audição do Conselho Nacional do Consumo.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
 
 ### Capítulo I — Disposições gerais
 
@@ -1225,7 +1227,7 @@ a) «Terrenos gravemente degradados», terrenos que durante um período importan
 
 b) «Terrenos fortemente contaminados», terrenos inaptos para o cultivo de géneros alimentícios ou de alimentos para animais devido à contaminação do solo.
 
-Esses terrenos devem incluir os terrenos objecto de uma decisão da Comissão nos termos do quarto parágrafo do n.º 4 do artigo 18.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0028" title="Link para Directiva da Comunidade Europeia">2009/28/EC</a>.
+Esses terrenos devem incluir os terrenos objecto de uma decisão da Comissão nos termos do quarto parágrafo do n.º 4 do artigo 18.º da Directiva n.º 2009/28/EC.
 
 10 - A Comissão prevê aprovar directrizes para o cálculo das reservas de carbono nos solos com base nas orientações de 2006 do PIAC para os inventários nacionais de gases com efeito de estufa - volume 4. As directrizes da Comissão servem de base para o cálculo das reservas de carbono nos solos para efeitos da presente directiva.
 
@@ -1253,7 +1255,7 @@ Considera-se que resíduos e detritos de culturas agrícolas, como palha, bagaç
 
 Para os combustíveis produzidos em refinarias, a unidade de análise para efeitos do cálculo referido no número anterior é a refinaria.
 
-19 - Para os biocombustíveis, para efeitos do cálculo referido no n.º 4, o valor do combustível fóssil de referência EF é o último valor disponível para as emissões médias reais provenientes da parte fóssil da gasolina e do gasóleo rodoviário consumidos na Comunidade, comunicadas nos termos da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0070" title="Link para Directiva da Comunidade Europeia">98/70/CE</a>. Na ausência de tais dados, o valor utilizado é 83,8 gCO(índice 2eq)/MJ.
+19 - Para os biocombustíveis, para efeitos do cálculo referido no n.º 4, o valor do combustível fóssil de referência EF é o último valor disponível para as emissões médias reais provenientes da parte fóssil da gasolina e do gasóleo rodoviário consumidos na Comunidade, comunicadas nos termos da Directiva n.º 98/70/CE. Na ausência de tais dados, o valor utilizado é 83,8 gCO(índice 2eq)/MJ.
 
 Para os biolíquidos utilizados para a produção de electricidade, para efeitos do cálculo referido no n.º 4, o valor do combustível fóssil de referência EF é 91 gCO(índice 2eq)/MJ.
 

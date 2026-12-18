@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/275/1999/p/cons/20120127/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-58929722
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-58929722
-  retrieved_at: '2026-10-22T11:56:39Z'
+  retrieved_at: '2026-12-18T10:08:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 15ab5e80bcda727b6b0c860a488bfc61ba37d0a657b4f235f5a00f7e202b0e4d
+  source_sha256: ab64dc6f46ba6e049fb7d005aba3c282f7c3dea9fdfc11448b3617f2ea870e15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:39Z'
+  generated_at: '2026-12-18T10:08:50Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-275-99.versoes.json.
 reuse:
   status: permitted
@@ -140,16 +140,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:39Z'
+  checked_at: '2026-12-18T10:08:50Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 275/99
-
-Decreto-Lei n.º 275/99
-
-de 23 de Julho
 
 A assistência em escala ao tráfego aéreo é uma componente essencial ao funcionamento aeroportuário e um serviço complementar indispensável à indústria do transporte aéreo, justificando-se uma regulação por parte do Estado, visando garantir a existência de serviços eficientes e uma utilização eficaz das infra-estruturas, em condições de segurança.
 
@@ -159,7 +155,7 @@ A actividade tem vindo a desenvolver-se sem regras claras e, nas áreas da assis
 
 O Decreto-Lei n.º 102/90, de 21 de Março, sobre licenciamento do uso privativo dos bens do domínio público e das actividades desenvolvidas nos aeroportos e aeródromos nacionais, consagrava a necessidade de normas específicas de licenciamento para a assistência em escala, que remetia para legislação posterior cuja publicação não se concretizou.
 
-A Comunidade Europeia adoptou entretanto a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0067" title="Link para Directiva da Comunidade Europeia">96/67/CE</a>, do Conselho, de 15 de Outubro de 1996, relativa ao acesso ao mercado da assistência em escala nos aeroportos da Comunidade, a qual determina a abertura do referido mercado à concorrência, reconhecendo a existência de condicionalismos específicos de segurança e de limitação de capacidade das infra-estruturas, apontando para mecanismos de regulação e para uma liberalização gradual do sector.
+A Comunidade Europeia adoptou entretanto a Directiva n.º 96/67/CE, do Conselho, de 15 de Outubro de 1996, relativa ao acesso ao mercado da assistência em escala nos aeroportos da Comunidade, a qual determina a abertura do referido mercado à concorrência, reconhecendo a existência de condicionalismos específicos de segurança e de limitação de capacidade das infra-estruturas, apontando para mecanismos de regulação e para uma liberalização gradual do sector.
 
 Urge pois transpor a referida directiva para a ordem jurídica interna, liberalizando progressivamente este mercado, bem como regulamentar de forma clara, eficaz e compatível com as normas comunitárias o exercício das diversas actividades que integram o conceito genérico de assistência em escala nos aeródromos nacionais, abrangidos ou não pelas normas de acesso ao mercado da directiva.
 
@@ -199,7 +195,7 @@ f) Prestador de serviços de assistência em escala, uma pessoa singular ou cole
 
 g) Serviço de assistência em escala, cada uma das categorias de serviços constantes do anexo I ao presente diploma;
 
-h) Sistema de aeródromos, um conjunto de aeródromos que sirva a mesma área urbana, conforme o estipulado no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2408" title="Link para Regulamento da Comunidade Europeia">2408</a>, do Conselho, de 23 de Julho de 1992;
+h) Sistema de aeródromos, um conjunto de aeródromos que sirva a mesma área urbana, conforme o estipulado no Regulamento (CEE) n.º 2408, do Conselho, de 23 de Julho de 1992;
 
 i) Unidade de tráfego, unidade de referência da actividade aeroportuária que indiferenciadamente significa qualquer uma das seguintes realidades: um passageiro embarcado ou um passageiro desembarcado ou 100 kg de carga embarcada ou 100 kg de carga desembarcada. Os passageiros em trânsito directo não relevam para efeitos desta unidade de referência;
 

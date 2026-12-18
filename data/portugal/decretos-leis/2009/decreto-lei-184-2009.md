@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/184/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156566057
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-156566057
-  retrieved_at: '2026-10-22T12:38:50Z'
+  retrieved_at: '2026-12-18T10:20:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 60c95cf270d2cc2f0eb737eaef1a9136bd82178d1f9032a4c716e4c41a0af0ad
+  source_sha256: a1d7fcce921724bcfb5390b613f72a259d05d4eecba8ffc8e09772009dcf82a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:50Z'
+  generated_at: '2026-12-18T10:20:02Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-184-2009.versoes.json.
 reuse:
   status: permitted
@@ -123,14 +123,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:50Z'
+  checked_at: '2026-12-18T10:20:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 184/2009
-
-Decreto-Lei n.º 184/2009
 
 de 11 de Agosto
 
@@ -152,7 +150,7 @@ O presente decreto-lei vem substituir o regime actualmente existente, o qual obr
 
 Quer no âmbito do procedimento de declaração prévia, quer no caso da autorização prévia, prevê-se a concessão dos pedidos de funcionamento dos centros de atendimento médico-veterinários, por deferimento tácito, em caso de decurso dos prazos previstos, sem que exista uma decisão da Administração.
 
-O presente decreto-lei foi, ainda, ajustado ao disposto na Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, prevendo-se que o pedido de declaração ou autorização prévia de funcionamento possa ser realizado num balcão único ou por correio electrónico.
+O presente decreto-lei foi, ainda, ajustado ao disposto na Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno, prevendo-se que o pedido de declaração ou autorização prévia de funcionamento possa ser realizado num balcão único ou por correio electrónico.
 
 O Sistema de Informação do Mercado Interno (IMI), criado pela Comissão Europeia em conjunto com os Estados-membros - que consiste numa base de dados das entidades competentes de todo o Espaço Económico Europeu que participam, no dia-a-dia, na aplicação da legislação sobre o mercado interno nos seus respectivos territórios - tem igualmente relevância no âmbito presente decreto-lei, dado, tal base de dados, oferecer possibilidades de pesquisa multilingue que ajudam as autoridades competentes a encontrar o interlocutor adequado, tendo em conta que a utilização do IMI não obriga ao conhecimento prévio da estrutura administrativa dos outros Estados-membros.
 

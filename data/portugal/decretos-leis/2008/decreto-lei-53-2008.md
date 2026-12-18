@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/53/2008/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-156249855
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-156249855
-  retrieved_at: '2026-10-22T12:38:20Z'
+  retrieved_at: '2026-12-18T10:18:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2d2d605c6e7410a6e71e495b8aed3deb2188ca4dfe925f94d234e97c24615dfc
+  source_sha256: b80200cf838e81b852befe55edec19faead13a2af6bcafc8f7113dfa6daef3fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:20Z'
+  generated_at: '2026-12-18T10:18:44Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-53-2008.versoes.json.
 reuse:
   status: permitted
@@ -158,6 +158,18 @@ relationships:
   target: celex:32006L0125
   label: null
   source: http://data.europa.eu/eli/dir/2006/125/oj
+- type: transposes
+  target: celex:31996L0005
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0013
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0125
+  label: null
+  source: null
 article_structure:
   article_count: 17
   section_count: 7
@@ -167,22 +179,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:20Z'
+  checked_at: '2026-12-18T10:18:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 53/2008
 
-Decreto-Lei n.º 53/2008
-
 de 25 de Março
 
-A Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0125" title="Link para Directiva da Comunidade Europeia">2006/125/CE</a>, da Comissão, de 5 de Dezembro, relativa aos alimentos à base de cereais e aos alimentos para bebés destinados a lactentes e crianças jovens, veio codificar a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0005" title="Link para Directiva da Comunidade Europeia">96/5/CE</a>, da Comissão, de 16 de Fevereiro, que, entretanto, foi objecto de sucessivas alterações introduzidas pelas Directivas n.os <a href="eurlex.asp?ano=1998&id=398L0036" title="Link para Directiva da Comunidade Europeia">98/36/CE</a>, de 2 de Junho, <a href="eurlex.asp?ano=1999&id=399L0039" title="Link para Directiva da Comunidade Europeia">1999/39/CE</a>, de 6 de Maio, e <a href="eurlex.asp?ano=2003&id=303L0013" title="Link para Directiva da Comunidade Europeia">2003/13/CE</a>, de 10 de Fevereiro, todas da Comissão.
+A Directiva n.º 2006/125/CE, da Comissão, de 5 de Dezembro, relativa aos alimentos à base de cereais e aos alimentos para bebés destinados a lactentes e crianças jovens, veio codificar a Directiva n.º 96/5/CE, da Comissão, de 16 de Fevereiro, que, entretanto, foi objecto de sucessivas alterações introduzidas pelas Directivas n.os 98/36/CE, de 2 de Junho, 1999/39/CE, de 6 de Maio, e 2003/13/CE, de 10 de Fevereiro, todas da Comissão.
 
-Aquando da publicação do Decreto-Lei n.º 137/2004, de 5 de Junho, que transpôs para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0013" title="Link para Directiva da Comunidade Europeia">2003/13/CE</a>, da Comissão, de 10 de Fevereiro, procedeu-se à republicação do Decreto-Lei n.º 233/99, de 24 de Junho, que procedeu à transposição da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0005" title="Link para Directiva da Comunidade Europeia">96/5/CE</a>, da Comissão, de 16 de Fevereiro, para evitar a dispersão da regulamentação da matéria pelos diversos decretos-leis aprovados em sequência daqueles actos legislativos comunitários.
+Aquando da publicação do Decreto-Lei n.º 137/2004, de 5 de Junho, que transpôs para a ordem jurídica interna a Directiva n.º 2003/13/CE, da Comissão, de 10 de Fevereiro, procedeu-se à republicação do Decreto-Lei n.º 233/99, de 24 de Junho, que procedeu à transposição da Directiva n.º 96/5/CE, da Comissão, de 16 de Fevereiro, para evitar a dispersão da regulamentação da matéria pelos diversos decretos-leis aprovados em sequência daqueles actos legislativos comunitários.
 
-A referida Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0125" title="Link para Directiva da Comunidade Europeia">2006/125/CE</a> é uma directiva específica, nos termos da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0398" title="Link para Directiva da Comunidade Europeia">89/398/CEE</a>, do Conselho, de 3 de Maio, alterada pela Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0084" title="Link para Directiva da Comunidade Europeia">96/84/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Dezembro, relativa à aproximação das legislações dos Estados membros respeitantes aos géneros alimentícios destinados a uma alimentação especial, transpostas para o direito interno pelo Decreto-Lei n.º 227/99, de 22 de Junho.
+A referida Directiva n.º 2006/125/CE é uma directiva específica, nos termos da Directiva n.º 89/398/CEE, do Conselho, de 3 de Maio, alterada pela Directiva n.º 96/84/CE, do Parlamento Europeu e do Conselho, de 19 de Dezembro, relativa à aproximação das legislações dos Estados membros respeitantes aos géneros alimentícios destinados a uma alimentação especial, transpostas para o direito interno pelo Decreto-Lei n.º 227/99, de 22 de Junho.
 
 A directiva que ora se transpõe introduziu apenas modificações na sistematização dos anexos. Todavia, tendo-se detectado lapsos na legislação anteriormente publicada, aproveitou-se a oportunidade para os corrigir e, simultaneamente, porque foram integradas na Autoridade de Segurança Alimentar e Económica (ASAE) atribuições e competências anteriormente detidas pela Inspecção-Geral das Actividades Económicas em matéria de fiscalização, para actualizar a referência constante do artigo 11.º
 
@@ -198,7 +208,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0125" title="Link para Directiva da Comunidade Europeia">2006/125/CE</a>, da Comissão, de 5 de Dezembro, e estabelece o regime jurídico aplicável aos géneros alimentícios para utilização nutricional especial que satisfaçam os requisitos específicos relativos aos lactentes e crianças de pouca idade saudáveis e destinados a lactentes em fase de desmame e a crianças de pouca idade em suplemento das suas dietas e ou adaptação progressiva à alimentação normal.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2006/125/CE, da Comissão, de 5 de Dezembro, e estabelece o regime jurídico aplicável aos géneros alimentícios para utilização nutricional especial que satisfaçam os requisitos específicos relativos aos lactentes e crianças de pouca idade saudáveis e destinados a lactentes em fase de desmame e a crianças de pouca idade em suplemento das suas dietas e ou adaptação progressiva à alimentação normal.
 
 2 - O presente decreto-lei não se aplica aos leites destinados a crianças de pouca idade.
 

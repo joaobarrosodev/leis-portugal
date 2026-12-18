@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/26/1996/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-156101975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-156101975
-  retrieved_at: '2026-10-22T12:37:46Z'
+  retrieved_at: '2026-12-18T10:06:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7d4fc82a5fcf27ae6691da72bde4ad91b976c7c876b32fcaac797a540586269d
+  source_sha256: 87f62ff5a1761151b7079f795bc08c2fdec4376d37a2d480533677a4a6d81fa2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:46Z'
+  generated_at: '2026-12-18T10:06:12Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-26-96.versoes.json.
 reuse:
   status: permitted
@@ -142,22 +142,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:46Z'
+  checked_at: '2026-12-18T10:06:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 26/96
 
-Decreto-Lei n.º 26/96
-
-de 23 de Março
-
 É hoje um reconhecido direito dos consumidores ter acesso a uma informação correcta sobre os produtos que adquirem, por forma que possam fazer as suas opções de compra com base em critérios fundamentados na qualidade desses produtos. É também do interesse dos fabricantes dispor de meios legalmente instituídos para evidenciar a qualidade dos produtos que, directa ou indirectamente, colocam no mercado.
 
 O calçado é um produto de largo consumo, apresentado sob variados modelos fabricados com materiais cada vez mais diversos. Torna-se assim imprescindível estabelecer regras para a rotulagem relativa à natureza dos materiais utilizados no seu fabrico que permitam garantir, simultaneamente, a defesa dos interesses dos consumidores e da indústria do calçado.
 
-As regras relativas à rotulagem do calçado constam, aliás, da Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0011" title="Link para Directiva da Comunidade Europeia">94/11/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Março de 1994, que este diploma transpõe para o direito interno.
+As regras relativas à rotulagem do calçado constam, aliás, da Directiva n.º 94/11/CE, do Parlamento Europeu e do Conselho, de 23 de Março de 1994, que este diploma transpõe para o direito interno.
 
 Assim, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 

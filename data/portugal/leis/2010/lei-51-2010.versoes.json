@@ -266,7 +266,8 @@
     "835643178",
     "835643179",
     "835643180"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -276,7 +277,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 51/2010\n\nde 14 de Dezembro\n\nCria a Ordem dos Nutricionistas e aprova o seu Estatuto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 14 de Dezembro\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "835642764": {
    "fragment_id": "835642840",

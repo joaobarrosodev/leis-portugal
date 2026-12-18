@@ -76,7 +76,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/83/1997/p/cons/20150825/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34505975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34505975
-  retrieved_at: '2026-10-22T11:46:46Z'
+  retrieved_at: '2026-12-18T10:06:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -87,7 +87,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:46:46Z'
+  generated_at: '2026-12-18T10:06:50Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-83-97.versoes.json.
 reuse:
   status: permitted
@@ -124,7 +124,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:46:46Z'
+  checked_at: '2026-12-18T10:06:50Z'
   warnings: []
   errors: []
 ---
@@ -143,9 +143,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01
+
+> Alterado pelo/a [Decreto-Lei n.º 423/99 - Diário da República n.º 246/1999, Série I-A de 1999-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1999-667355), em vigor a partir de 1999-10-26
+
 ###### Artigo 1.º — Objectivo
 
-O disposto no presente decreto-lei destina-se a estabelecer as regras a observar pelos detentores de vinhas com mais de 1000 m2 de vinha estreme, ou área equivalente em produtividade pelas outras superfícies de vinha, no plantio e na cultura da vinha, qualquer que seja a categoria da sua utilização, bem como a fixar os procedimentos administrativos para a gestão e controlo do potencial vitícola, sem prejuízo do disposto sobre a matéria, na Organização Comum de Mercado Vitivinícola e, em particular, no título I do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1987&id=387R0822" title="Link para Regulamento da Comunidade Europeia">822/87</a>, do Conselho, de 16 de Março.
+O disposto no presente decreto-lei destina-se a estabelecer as regras a observar pelos detentores de vinhas com mais de 1000 m2 de vinha estreme, ou área equivalente em produtividade pelas outras superfícies de vinha, no plantio e na cultura da vinha, qualquer que seja a categoria da sua utilização, bem como a fixar os procedimentos administrativos para a gestão e controlo do potencial vitícola, sem prejuízo do disposto sobre a matéria, na Organização Comum de Mercado Vitivinícola e, em particular, no título I do Regulamento (CEE) n.º 822/87, do Conselho, de 16 de Março.
 
 > Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01
 

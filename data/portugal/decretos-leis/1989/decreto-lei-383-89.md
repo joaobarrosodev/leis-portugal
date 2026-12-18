@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/383/1989/p/cons/20010424/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-137808769
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-137808769
-  retrieved_at: '2026-10-22T12:33:23Z'
+  retrieved_at: '2026-12-18T10:03:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 51febb1f2fbadd9b2b1bc69179e9fa1956482779f2f54c2a99ecfb67fec7124e
+  source_sha256: 8fba253c7c26a9214a7fa671af083c5e5093c776d4e56e0016d311f7f516693a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:23Z'
+  generated_at: '2026-12-18T10:03:09Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-383-89.versoes.json.
 reuse:
   status: permitted
@@ -107,6 +107,10 @@ relationships:
   label: Altera Artigo 3.º; Altera Artigo 8.º; Altera Artigo 9.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2001-165044
   date: '2001-04-24'
+- type: transposes
+  target: celex:31985L0374
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 0
@@ -116,18 +120,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:23Z'
+  checked_at: '2026-12-18T10:03:09Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 383/89
 
-Decreto-Lei n.º 383/89
-
-de 6 de Novembro
-
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0374" title="Link para Directiva da Comunidade Europeia">85/374/CEE</a>, do Conselho, de 25 de Julho de 1985, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros em matéria da responsabilidade decorrente de produtos defeituosos.
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 85/374/CEE, do Conselho, de 25 de Julho de 1985, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros em matéria da responsabilidade decorrente de produtos defeituosos.
 
 No artigo 1.º consagra-se o princípio fundamental de responsabilidade objectiva do produtor, desenvolvido nas normas sucessivas. É a solução preconizada pela doutrina como a mais adequada à protecção do consumidor na produção técnica moderna, em que perpassa o propósito de alcançar uma justa repartição de riscos e um correspondente equilíbrio de interesses entre o lesado e o produtor.
 

@@ -100,18 +100,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/108/2010/p/cons/20171108/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-69920331
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-69920331
-  retrieved_at: '2026-10-22T13:24:38Z'
+  retrieved_at: '2026-12-18T10:21:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-03-28T00:00:00Z'
 integrity:
-  source_sha256: 1a8e552afb34af81ae3a76294e945aecc41767df54b1387688846db9d1e9c58b
+  source_sha256: a07d82e3e8b9358a743206dc93af69b2846d56230a0667ddc30c931fa3f7ee86
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:24:38Z'
+  generated_at: '2026-12-18T10:21:49Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-108-2010.versoes.json.
 reuse:
   status: permitted
@@ -184,6 +184,10 @@ relationships:
   target: celex:32017D0848
   label: null
   source: null
+- type: transposes
+  target: celex:32008L0056
+  label: null
+  source: null
 article_structure:
   article_count: 20
   section_count: 8
@@ -193,14 +197,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:24:38Z'
+  checked_at: '2026-12-18T10:21:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 108/2010
-
-Decreto-Lei n.º 108/2010
 
 de 13 de Outubro
 
@@ -212,7 +214,7 @@ O Programa do XVIII Governo Constitucional prevê expressamente a dinamização 
 
 O meio marinho é um património precioso que deve ser protegido, preservado, valorizado e recuperado, com o objectivo de manter a sua biodiversidade e de possibilitar a existência de oceanos e mares diversos, limpos, sãos e produtivos, continuando a sustentar a utilização pelo ser humano e o desenvolvimento de importantes actividades económicas.
 
-De acordo com o Sexto Programa Comunitário de Acção em Matéria de Ambiente foi desenvolvida uma estratégia temática comunitária para a protecção e conservação do meio marinho, com o objectivo de promover a utilização sustentável dos mares e a conservação dos ecossistemas marinhos. Em finais de 2007, durante a Presidência Portuguesa do Conselho da União Europeia, obteve-se o acordo político para aprovação da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0056" title="Link para Directiva da Comunidade Europeia">2008/56/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Junho, designada de Directiva-Quadro Estratégia Marinha.
+De acordo com o Sexto Programa Comunitário de Acção em Matéria de Ambiente foi desenvolvida uma estratégia temática comunitária para a protecção e conservação do meio marinho, com o objectivo de promover a utilização sustentável dos mares e a conservação dos ecossistemas marinhos. Em finais de 2007, durante a Presidência Portuguesa do Conselho da União Europeia, obteve-se o acordo político para aprovação da Directiva n.º 2008/56/CE, do Parlamento Europeu e do Conselho, de 17 de Junho, designada de Directiva-Quadro Estratégia Marinha.
 
 O presente regime jurídico vem transpor para a ordem jurídica interna a referida directiva, estabelecendo um quadro no âmbito do qual os Estados membros devem tomar as medidas necessárias para obter ou manter um bom estado ambiental no meio marinho até 2020.
 
@@ -240,7 +242,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição o Governo 
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei estabelece o regime jurídico das medidas necessárias para garantir o bom estado ambiental do meio marinho até 2020, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0056" title="Link para Directiva da Comunidade Europeia">2008/56/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Junho.
+O presente decreto-lei estabelece o regime jurídico das medidas necessárias para garantir o bom estado ambiental do meio marinho até 2020, transpondo para a ordem jurídica interna a Directiva n.º 2008/56/CE, do Parlamento Europeu e do Conselho, de 17 de Junho.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -600,7 +602,7 @@ f) Os relatórios das reuniões de acompanhamento previstos no artigo 4.º-A.
 
 1 - A DGRM assegura que a Comissão Europeia é notificada da seguinte informação:
 
-a) Da lista das autoridades competentes designadas, nos termos do artigo 4.º, juntamente com as informações constantes do anexo ii da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0056" title="Link para Directiva da Comunidade Europeia">2008/56/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Junho;
+a) Da lista das autoridades competentes designadas, nos termos do artigo 4.º, juntamente com as informações constantes do anexo ii da Directiva n.º 2008/56/CE, do Parlamento Europeu e do Conselho, de 17 de Junho;
 
 b) De qualquer alteração das informações prestadas relativas às autoridades competentes designadas, nos termos da alínea anterior, no prazo de seis meses a contar da data em que essa alteração comece a produzir efeitos;
 
@@ -624,7 +626,7 @@ b) De quaisquer problemas com impacto no estado ambiental das águas marinhas na
 
 6 - A DGRM assegura o envio das atualizações das estratégias marinhas, previstas no artigo 15.º, à Comissão Europeia, ao secretariado da Convenção OSPAR e a quaisquer Estados membros interessados, no prazo máximo de três meses a contar da sua publicação
 
-7 - Nos termos do artigo 22.º do Decreto-Lei n.º 180/2009, de 7 de Agosto, deve ser concedido à Comissão Europeia, para a execução das tarefas relacionadas com a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, em particular com a revisão do estado do ambiente marinho na União Europeia, nos termos da alínea b) do n.º 3 do artigo 20.º da referida Directiva, o direito de acesso aos dados e informações resultantes das avaliações iniciais efectuadas em aplicação do artigo 8.º e dos programas de monitorização estabelecidos em aplicação do artigo 11.º, e de utilização dos mesmos.
+7 - Nos termos do artigo 22.º do Decreto-Lei n.º 180/2009, de 7 de Agosto, deve ser concedido à Comissão Europeia, para a execução das tarefas relacionadas com a Directiva n.º 2007/2/CE, em particular com a revisão do estado do ambiente marinho na União Europeia, nos termos da alínea b) do n.º 3 do artigo 20.º da referida Directiva, o direito de acesso aos dados e informações resultantes das avaliações iniciais efectuadas em aplicação do artigo 8.º e dos programas de monitorização estabelecidos em aplicação do artigo 11.º, e de utilização dos mesmos.
 
 8 - Caso a gestão de uma atividade humana a nível comunitário ou internacional seja suscetível de ter impacto significativo no meio marinho, a DGRM, individualmente ou em conjunto com os organismos competentes do Estado membro ou dos Estados membros com os quais é partilhada a região ou sub-região marinha, informa a autoridade ou a organização internacional competente, para que sejam ponderadas e, se necessário, adotadas as medidas adequadas para a prossecução dos objetivos do presente decreto-lei, garantindo a manutenção ou a recuperação da integridade, da estrutura e do funcionamento dos ecossistemas.
 

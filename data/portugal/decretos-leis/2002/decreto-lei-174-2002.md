@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/174/2002/p/cons/20170818/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-108025359
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-108025359
-  retrieved_at: '2026-10-22T12:14:01Z'
+  retrieved_at: '2026-12-18T10:10:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1d9ab3c645504261294cd2674a45706875a90b11643003d43d406bb52ba69628
+  source_sha256: f2830b778b7b1656d40807f12fce403a3297fed93e36ed60d7898a70fc8b4c60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:14:01Z'
+  generated_at: '2026-12-18T10:10:20Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-174-2002.versoes.json.
 reuse:
   status: permitted
@@ -135,22 +135,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:14:01Z'
+  checked_at: '2026-12-18T10:10:20Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 174/2002
 
-Decreto-Lei n.º 174/2002
-
-de 25 de Julho
-
 Nas aplicações pacíficas da energia nuclear, reactores e outras instalações do ciclo do combustível nuclear, como nas utilizações de substâncias radioactivas e equipamentos produtores de radiações ionizantes em actividades económicas, médicas, de ensino e de investigação, podem ocorrer situações anormais que requeiram acções de intervenção para protecção das pessoas, das propriedades e do ambiente.
 
 As intervenções no caso de acidentes nucleares e emergências radiológicas ou nos casos de exposição prolongada após uma situação de emergência ou resultante de uma prática ou actividade laboral anterior ou antiga são, em primeiro lugar, uma responsabilidade do titular da instalação ou prática. Nos casos de maior gravidade são chamados também a intervir os serviços públicos de socorros e as autoridades locais e nacionais, e naqueles casos em que possa vir a ter consequências potenciais para populações numerosas ou vastas áreas territoriais poderá apelar-se ao sistema internacional, de que Portugal faz parte, o qual integra organizações com responsabilidades e funções específicas.
 
-No domínio da cooperação internacional destaca-se o Acordo Luso-Espanhol sobre Cooperação em Matéria de Segurança das Instalações Nucleares de Fronteira, Decreto n.º 36/80, de 30 de Maio, a Convenção sobre a Notificação Rápida de Um Acidente Nuclear, Decreto do Presidente da República n.º 15/92, de 3 de Julho, a Convenção sobre Assistência em Caso de Acidente Nuclear ou Emergência Radiológica, assinada em 26 de Setembro de 1986 e ainda não ratificada, e os compromissos assumidos pelo Estado Português decorrentes do <a href="eurlex/euratom.asp">tratado EURATOM</a>.
+No domínio da cooperação internacional destaca-se o Acordo Luso-Espanhol sobre Cooperação em Matéria de Segurança das Instalações Nucleares de Fronteira, Decreto n.º 36/80, de 30 de Maio, a Convenção sobre a Notificação Rápida de Um Acidente Nuclear, Decreto do Presidente da República n.º 15/92, de 3 de Julho, a Convenção sobre Assistência em Caso de Acidente Nuclear ou Emergência Radiológica, assinada em 26 de Setembro de 1986 e ainda não ratificada, e os compromissos assumidos pelo Estado Português decorrentes do tratado EURATOM.
 
 A legislação nacional confere competências a diversas entidades e serviços da Administração Pública, como sejam, de entre outros, o Serviço Nacional de Protecção Civil, o Instituto do Ambiente, a Direcção-Geral da Saúde, o Instituto Nacional de Emergência Médica, o Instituto Tecnológico e Nuclear, o Instituto de Meteorologia, a Comissão de Planeamento da Agricultura, Pescas e Alimentação de Emergência e as entidades referidas no Decreto-Lei n.º 36/95, de 14 de Fevereiro, relativo à informação da população sobre as medidas de protecção sanitária aplicáveis e sobre o comportamento a adoptar em caso de emergência radiológica.
 
@@ -161,6 +157,8 @@ O presente diploma visa definir os princípios de acção e clarificar os domín
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 ### Capítulo I — Disposições gerais
 

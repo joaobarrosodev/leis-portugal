@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/368/1991/p/cons/20150903/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-808125366
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-808125366
-  retrieved_at: '2026-10-22T13:01:21Z'
+  retrieved_at: '2026-12-18T10:03:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2c7608f4f6063f42c4dd7d21c9b4c0145fef8e0bfc9a233f0c99ed212b651264
+  source_sha256: 4d6bc9f02a3bcdf4f44e1f2168e7c8347410bb6edd02de5dc45ed768c98c4ed5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:01:21Z'
+  generated_at: '2026-12-18T10:03:53Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-368-91.versoes.json.
 reuse:
   status: permitted
@@ -129,16 +129,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:01:21Z'
+  checked_at: '2026-12-18T10:03:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 368/91
-
-Decreto-Lei n.º 368/91
-
-de 4 de Outubro
 
 O presente diploma responde à necessidade de instruir uma ordem profissional que regule e discipline o exercício da actividade médico-veterinária em termos de assegurar o respeito dos princípios deontológicos que devem nortear todos os profissionais que a ela se dedicam e de garantir a prossecução dos interesses públicos que lhe estão subjacentes.
 

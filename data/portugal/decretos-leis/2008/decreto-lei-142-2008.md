@@ -97,7 +97,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/142/2008/p/cons/20230210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34502775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34502775
-  retrieved_at: '2026-11-20T15:45:57Z'
+  retrieved_at: '2026-12-18T10:19:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -108,7 +108,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T15:45:57Z'
+  generated_at: '2026-12-18T10:19:20Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-142-2008.versoes.json.
 reuse:
   status: permitted
@@ -204,6 +204,14 @@ relationships:
   target: pt:dre:584781:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/19/1993/01/23/p/dre
+- type: transposes
+  target: celex:31979L0409
+  label: null
+  source: null
+- type: transposes
+  target: celex:31992L0043
+  label: null
+  source: null
 article_structure:
   article_count: 57
   section_count: 13
@@ -213,7 +221,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T15:45:57Z'
+  checked_at: '2026-12-18T10:19:20Z'
   warnings: []
   errors: []
 ---
@@ -228,7 +236,7 @@ Ainda em concretização da mesma opção estratégica, o presente decreto-lei e
 
 Por outro lado, com o objectivo de simplificar e adaptar o regime vigente às características específicas das reservas naturais, das paisagens protegidas e dos monumentos naturais de âmbito nacional, bem como das áreas protegidas de âmbito regional ou local, é introduzida, com carácter inovatório, a ponderação casuística da necessidade de existência de planos de ordenamento para as duas primeiras tipologias - aquando da respectiva classificação - e a dispensa de elaboração de tais instrumentos de gestão territorial no caso dos monumentos naturais e das áreas protegidas de âmbito regional ou local.
 
-Em consequência das alterações introduzidas ao regime actual são revogadas as disposições ainda vigentes do Decreto-Lei n.º 19/93, de 23 de Janeiro. Relativamente à Rede Natura 2000, dado que a dimensão e a complexidade da respectiva regulamentação aconselham a que a mesma continue a constar de diploma próprio, aliado ao facto do respectivo regime, constante do Decreto-Lei n.º 140/99, de 24 de Abril, estar ainda em consolidação após uma profunda revisão efectuada pelo Decreto-Lei n.º 49/2005, de 24 de Fevereiro, no sentido de garantir a plena transposição da Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de Abril (Directiva Aves), e da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio (Directiva Habitats), o presente decreto-lei contém apenas uma remissão enquadradora. Tal sucede igualmente com alguns regimes de conservação e protecção decorrentes de iniciativa nacional, ao nível da protecção de espécies selvagens ao abrigo de legislação comunitária e ao nível de alguns regimes decorrentes de instrumentos jurídicos internacionais, nomeadamente da Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Selvagens Ameaçadas de Extinção ou da Convenção Relativa à Conservação da Vida Selvagem e dos Habitats Naturais da Europa (Convenção de Berna), cujas complexidade e especificidades, designadamente ao nível procedimental, aconselham também que a respectiva regulamentação nacional continue a constar de diplomas próprios.
+Em consequência das alterações introduzidas ao regime actual são revogadas as disposições ainda vigentes do Decreto-Lei n.º 19/93, de 23 de Janeiro. Relativamente à Rede Natura 2000, dado que a dimensão e a complexidade da respectiva regulamentação aconselham a que a mesma continue a constar de diploma próprio, aliado ao facto do respectivo regime, constante do Decreto-Lei n.º 140/99, de 24 de Abril, estar ainda em consolidação após uma profunda revisão efectuada pelo Decreto-Lei n.º 49/2005, de 24 de Fevereiro, no sentido de garantir a plena transposição da Directiva n.º 79/409/CEE, do Conselho, de 2 de Abril (Directiva Aves), e da Directiva n.º 92/43/CEE, do Conselho, de 21 de Maio (Directiva Habitats), o presente decreto-lei contém apenas uma remissão enquadradora. Tal sucede igualmente com alguns regimes de conservação e protecção decorrentes de iniciativa nacional, ao nível da protecção de espécies selvagens ao abrigo de legislação comunitária e ao nível de alguns regimes decorrentes de instrumentos jurídicos internacionais, nomeadamente da Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Selvagens Ameaçadas de Extinção ou da Convenção Relativa à Conservação da Vida Selvagem e dos Habitats Naturais da Europa (Convenção de Berna), cujas complexidade e especificidades, designadamente ao nível procedimental, aconselham também que a respectiva regulamentação nacional continue a constar de diplomas próprios.
 
 Por fim, quanto às áreas classificadas ao abrigo de compromissos internacionais assumidos pelo Estado Português, destaca-se a criação da figura dos espaços naturais protegidos de carácter transfronteiriço, designados «áreas protegidas transfronteiriças», e a consagração legal das áreas abrangidas por designações de conservação de carácter supranacional.
 
@@ -708,7 +716,7 @@ A sinalização para efeitos de identificação e informação relativa à conse
 
 ###### Artigo 25.º — Âmbito
 
-1 - A Rede Natura 2000 é uma rede ecológica de âmbito europeu resultante da aplicação da Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de Abril (Directiva Aves), alterada pelas Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0244" title="Link para Directiva da Comunidade Europeia">91/244/CEE</a>, da Comissão, de 6 de Março, <a href="eurlex.asp?ano=1994&id=394L0024" title="Link para Directiva da Comunidade Europeia">94/24/CE</a>, do Conselho, de 8 de Junho, e <a href="eurlex.asp?ano=1997&id=397L0049" title="Link para Directiva da Comunidade Europeia">97/49/CE</a>, da Comissão, de 29 de Junho, bem como da Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio (Directiva Habitats), com as alterações que lhe foram introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0062" title="Link para Directiva da Comunidade Europeia">97/62/CE</a>, do Conselho, de 27 de Outubro.
+1 - A Rede Natura 2000 é uma rede ecológica de âmbito europeu resultante da aplicação da Directiva n.º 79/409/CEE, do Conselho, de 2 de Abril (Directiva Aves), alterada pelas Directivas n.os 91/244/CEE, da Comissão, de 6 de Março, 94/24/CE, do Conselho, de 8 de Junho, e 97/49/CE, da Comissão, de 29 de Junho, bem como da Directiva n.º 92/43/CEE, do Conselho, de 21 de Maio (Directiva Habitats), com as alterações que lhe foram introduzidas pela Directiva n.º 97/62/CE, do Conselho, de 27 de Outubro.
 
 2 - A Rede Natura 2000 compreende as áreas classificadas como zona especial de conservação (ZEC) e as áreas classificadas como zona de protecção especial (ZPE), constando o respectivo regime de diploma próprio.
 

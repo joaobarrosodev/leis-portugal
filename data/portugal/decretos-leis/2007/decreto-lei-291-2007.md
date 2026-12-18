@@ -88,7 +88,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/291/2007/p/cons/20250320/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34563475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34563475
-  retrieved_at: '2026-10-22T11:53:06Z'
+  retrieved_at: '2026-12-18T10:18:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -99,7 +99,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:06Z'
+  generated_at: '2026-12-18T10:18:07Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-291-2007.versoes.json.
 reuse:
   status: permitted
@@ -194,6 +194,18 @@ relationships:
   label: null
   source: null
 - type: transposes
+  target: celex:31984L0005
+  label: null
+  source: null
+- type: transposes
+  target: celex:32000L0026
+  label: null
+  source: null
+- type: transposes
+  target: celex:32005L0014
+  label: null
+  source: null
+- type: transposes
   target: celex:32009L0103
   label: null
   source: null
@@ -206,14 +218,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:06Z'
+  checked_at: '2026-12-18T10:18:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 291/2007
 
-A transposição da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0014" title="Link para Directiva da Comunidade Europeia">2005/14/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Maio, que altera as Directivas n.os <a href="eurlex.asp?ano=1972&id=372L0166" title="Link para Directiva da Comunidade Europeia">72/166/CEE</a>, <a href="eurlex.asp?ano=1984&id=384L0005" title="Link para Directiva da Comunidade Europeia">84/5/CEE</a>, <a href="eurlex.asp?ano=1988&id=388L0357" title="Link para Directiva da Comunidade Europeia">88/357/CEE</a> e <a href="eurlex.asp?ano=1990&id=390L0232" title="Link para Directiva da Comunidade Europeia">90/232/CEE</a>, do Conselho, e a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0026" title="Link para Directiva da Comunidade Europeia">2000/26/CE</a>, relativas ao seguro de responsabilidade civil resultante da circulação de veículos automóveis («5.ª Directiva sobre o Seguro Automóvel»), constitui ensejo para proceder à actualização e substituição codificadora do diploma relativo ao sistema de protecção dos lesados por acidentes de viação baseado nesse seguro, que se justifica desde há muito.
+A transposição da Directiva n.º 2005/14/CE, do Parlamento Europeu e do Conselho, de 11 de Maio, que altera as Directivas n.os 72/166/CEE, 84/5/CEE, 88/357/CEE e 90/232/CEE, do Conselho, e a Directiva n.º 2000/26/CE, relativas ao seguro de responsabilidade civil resultante da circulação de veículos automóveis («5.ª Directiva sobre o Seguro Automóvel»), constitui ensejo para proceder à actualização e substituição codificadora do diploma relativo ao sistema de protecção dos lesados por acidentes de viação baseado nesse seguro, que se justifica desde há muito.
 
 O conjunto dessas alterações, ao fazer recair sobre o Fundo de Garantia Automóvel (FGA) parte fundamental da operacionalização do aumento de protecção dos lesados, bem como do aumento de eficácia do controlo do cumprimento da obrigação de segurar, reforça a conveniência de acentuar o carácter do Fundo como de último recurso para o ressarcimento das vítimas da circulação automóvel, concentrando-o no seu fim identitário, por forma a libertá-lo para o acréscimo de tarefas.
 
@@ -239,7 +251,7 @@ Por fim, no caso de pluralidade de seguros envolvendo seguros de garagista e de 
 
 Também o regime do direito de reembolso do FGA sofreu alterações de relevo, aconselhadas pela prática.
 
-A interpretação efectuada na 5.ª Directiva do Regulamento CE n.º <a href="eurlex.asp?ano=2001&id=301R0044" title="Link para Regulamento da Comunidade Europeia">44/2001</a>, do Conselho, de 22 de Dezembro (relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial) não carece de ser vertida na lei nacional, pois que o regulamento é directamente aplicável. Trata-se, concretamente do reconhecimento de que esse regulamento permite ao lesado por acidente de viação demandar judicialmente a empresa de seguros de responsabilidade civil do responsável no Estado membro do domicílio do lesado.
+A interpretação efectuada na 5.ª Directiva do Regulamento CE n.º 44/2001, do Conselho, de 22 de Dezembro (relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial) não carece de ser vertida na lei nacional, pois que o regulamento é directamente aplicável. Trata-se, concretamente do reconhecimento de que esse regulamento permite ao lesado por acidente de viação demandar judicialmente a empresa de seguros de responsabilidade civil do responsável no Estado membro do domicílio do lesado.
 
 Foi ouvida a Comissão Nacional de Protecção de Dados e o Conselho Nacional do Consumo.
 
@@ -1341,6 +1353,8 @@ a) A média dos últimos três anos de rendimentos líquidos declarados fiscalme
 
 b) O montante mensal recebido a título de subsídio de desemprego.
 
+> Nota: [Acórdão do Tribunal Constitucional n.º 221/2019 - Diário da República n.º 91/2019, Série I de 2019-05-13](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/221-2019-122286666) declara a inconstitucionalidade, com força obrigatória geral, por violação da reserva relativa de competência legislativa da Assembleia da República em matéria de direitos, liberdades e garantias prevista no artigo 165.º, n.º 1, alínea b), da Constituição, da norma constante no n.º 7 do artigo 64.º do Decreto-Lei n.º 291/2007, de 21 de agosto, na redação introduzida pelo Decreto-Lei n.º 153/2008, de 6 de agosto, segundo a qual, nas ações destinadas à efetivação da responsabilidade civil decorrente de acidente de viação, para efeitos de apuramento do rendimento mensal do lesado, no âmbito da determinação do montante da indemnização por danos patrimoniais a atribuir ao mesmo, o tribunal apenas pode valorar os rendimentos líquidos auferidos à data do acidente, que se encontrem fiscalmente comprovados, após cumprimento das obrigações declarativas legalmente fixadas para tal período.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 153/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2008-455419), em vigor a partir de 2008-08-11
 
 ## Título III — Da protecção em caso de acidente no estrangeiro
@@ -1419,7 +1433,7 @@ Tendo procedido ao pagamento nos termos do artigo anterior, o Fundo de Garantia 
 
 ###### Artigo 73.º — Sub-rogação
 
-1 - O Fundo de Garantia Automóvel, na qualidade de organismo de indemnização do Estado membro do estabelecimento da empresa de seguros do veículo cuja utilização causou o acidente, deve reembolsar o organismo de indemnização de outro Estado membro que assim lho solicite após indemnizar o lesado aí residente, nos termos do artigo 6.º da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0026" title="Link para Directiva da Comunidade Europeia">2000/26/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Maio.
+1 - O Fundo de Garantia Automóvel, na qualidade de organismo de indemnização do Estado membro do estabelecimento da empresa de seguros do veículo cuja utilização causou o acidente, deve reembolsar o organismo de indemnização de outro Estado membro que assim lho solicite após indemnizar o lesado aí residente, nos termos do artigo 6.º da Directiva n.º 2000/26/CE, do Parlamento Europeu e do Conselho, de 16 de Maio.
 
 2 - O Fundo de Garantia Automóvel fica sub-rogado nos direitos do lesado face à pessoa causadora do acidente e à respectiva empresa de seguros na medida em que tenha procedido ao reembolso previsto no número anterior.
 
@@ -1431,11 +1445,11 @@ Tendo procedido ao pagamento nos termos do artigo anterior, o Fundo de Garantia 
 
 2 - O presente artigo é também aplicável aos acidentes causados por veículos de um país terceiro aderente ao sistema da «carta verde».
 
-3 - A indemnização é paga nos termos e limites em que tenha ocorrido a transposição do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1984&id=384L0005" title="Link para Directiva da Comunidade Europeia">84/5/CEE</a>, do Conselho, de 30 de Dezembro de 1983, pelo Estado membro onde ocorreu o acidente.
+3 - A indemnização é paga nos termos e limites em que tenha ocorrido a transposição do artigo 1.º da Directiva n.º 84/5/CEE, do Conselho, de 30 de Dezembro de 1983, pelo Estado membro onde ocorreu o acidente.
 
 4 - O Fundo de Garantia Automóvel tem então o direito de apresentar um pedido de reembolso, nas condições previstas no artigo 72.º:
 
-a) Se não for possível identificar a empresa de seguros, junto do Fundo de Garantia criado ao abrigo do n.º 4 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1984&id=384L0005" title="Link para Directiva da Comunidade Europeia">84/5/CEE</a>, do Conselho, de 30 de Dezembro de 1983, do Estado membro onde o veículo tem o seu estacionamento habitual;
+a) Se não for possível identificar a empresa de seguros, junto do Fundo de Garantia criado ao abrigo do n.º 4 do artigo 1.º da Directiva n.º 84/5/CEE, do Conselho, de 30 de Dezembro de 1983, do Estado membro onde o veículo tem o seu estacionamento habitual;
 
 b) Se não for possível identificar o veículo, ou no caso de veículos de países terceiros, junto de idêntico Fundo de Garantia do Estado membro onde ocorreu o acidente.
 

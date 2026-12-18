@@ -88,7 +88,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/1/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156246137
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156246137
-  retrieved_at: '2026-10-22T12:38:12Z'
+  retrieved_at: '2026-12-18T10:16:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -99,7 +99,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:12Z'
+  generated_at: '2026-12-18T10:16:46Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-1-2007.versoes.json.
 reuse:
   status: permitted
@@ -154,18 +154,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:12Z'
+  checked_at: '2026-12-18T10:16:46Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 1/2007
 
-Decreto-Lei n.º 1/2007
-
-de 2 de Janeiro
-
-Os Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a> e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, ambos do Parlamento Europeu e do Conselho, de 29 de Abril, determinam que os estabelecimentos que procedem à transformação de produtos de origem animal devem ser sujeitos a aprovação, estabelecendo ainda algumas condições que devem ser observadas para o efeito.
+Os Regulamentos (CE) n.os 852/2004 e 853/2004, ambos do Parlamento Europeu e do Conselho, de 29 de Abril, determinam que os estabelecimentos que procedem à transformação de produtos de origem animal devem ser sujeitos a aprovação, estabelecendo ainda algumas condições que devem ser observadas para o efeito.
 
 Os locais de extracção e processamento de mel e produtos apícolas estão incluídos naqueles estabelecimentos, pelo que há que estabelecer no ordenamento jurídico nacional as normas de execução que permitem dar cumprimento a tais normativos.
 
@@ -257,7 +253,7 @@ b) No caso de pessoa coletiva, certidão permanente atualizada e cópia do cart�
 
 ###### Artigo 5.º — Condições de funcionamento
 
-As unidades de produção primária devem cumprir os requisitos de instalação e funcionamento previstos no anexo I do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>.
+As unidades de produção primária devem cumprir os requisitos de instalação e funcionamento previstos no anexo I do Regulamento (CE) n.º 852/2004.
 
 ###### Artigo 6.º — Aprovação e licenciamento dos estabelecimentos
 

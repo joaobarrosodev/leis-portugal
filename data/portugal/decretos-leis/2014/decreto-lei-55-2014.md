@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/55/2014/p/cons/20211215/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-175980889
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-175980889
-  retrieved_at: '2026-10-22T12:47:29Z'
+  retrieved_at: '2026-12-18T10:25:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 66bf4b445468c97f1a81f2dbe7abea6d07ac09948dd2829c801b765742e61282
+  source_sha256: 838d635e282f870c89cfea4fa48c1d85b59951cb85b8ff68380cd594466d812c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:47:29Z'
+  generated_at: '2026-12-18T10:25:41Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-55-2014.versoes.json.
 reuse:
   status: permitted
@@ -137,26 +137,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:47:29Z'
+  checked_at: '2026-12-18T10:25:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 55/2014
 
-Decreto-Lei n.º 55/2014
-
 de 9 de abril
 
 Tendo em consideração a atual conjuntura económica e financeira do País, considera-se que o setor energético também deve participar, numa ótica de repartição justa e equitativa de sacrifícios, no esforço de consolidação das contas públicas que tem sido exigido à sociedade portuguesa. Esta participação, contudo não deve pôr em causa este importante vetor da economia portuguesa e pilar fundamental para o crescimento e desenvolvimento sustentável do país.
 
-Assim, no âmbito dos compromissos assumidos no Memorando de Entendimento sobre as Condicionalidades de Política Económica celebrado, em maio de 2011, entre o Estado Português, o Fundo Monetário Internacional, a Comissão Europeia e o Banco Central Europeu, o artigo 228.º da Lei n.º 83-C/2013, de 31 de dezembro, que aprovou o Orçamento do Estado para 2014, veio criar a contribuição extraordinária sobre o setor energético, com o objetivo de financiar mecanismos que promovam a sustentabilidade sistémica do setor energético, designadamente através do financiamento de políticas do setor energético de cariz social e ambiental, de medidas relacionadas com a eficiência energética. Esta contribuição visa igualmente contribuir para a redução da dívida tarifária do Sistema Elétrico Nacional (SEN), designadamente, através da minimização dos encargos decorrentes de custos de interesse económico geral (CIEG), indo ao encontro dos princípios de apoio e proteção do consumidor de eletricidade decorrentes do Terceiro Pacote da Energia da União Europeia consubstanciado nas Diretivas n.º <a href="eurlex.asp?ano=2009&id=309L0072" title="Link para Diretiva da Comunidade Europeia">2009/72/CE</a>, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e n.º <a href="eurlex.asp?ano=2009&id=309L0073" title="Link para Diretiva da Comunidade Europeia">2009/73/CE</a>, do Parlamento Europeu e do Conselho, de 13 de julho de 2009. Para o efeito, foi determinada a consignação da receita obtida com a contribuição extraordinária sobre o setor energético ao Fundo para a Sustentabilidade Sistémica do Setor Energético (FSSSE), a criar no prazo de 60 dias a contar da entrada em vigor da referida lei.
+Assim, no âmbito dos compromissos assumidos no Memorando de Entendimento sobre as Condicionalidades de Política Económica celebrado, em maio de 2011, entre o Estado Português, o Fundo Monetário Internacional, a Comissão Europeia e o Banco Central Europeu, o artigo 228.º da Lei n.º 83-C/2013, de 31 de dezembro, que aprovou o Orçamento do Estado para 2014, veio criar a contribuição extraordinária sobre o setor energético, com o objetivo de financiar mecanismos que promovam a sustentabilidade sistémica do setor energético, designadamente através do financiamento de políticas do setor energético de cariz social e ambiental, de medidas relacionadas com a eficiência energética. Esta contribuição visa igualmente contribuir para a redução da dívida tarifária do Sistema Elétrico Nacional (SEN), designadamente, através da minimização dos encargos decorrentes de custos de interesse económico geral (CIEG), indo ao encontro dos princípios de apoio e proteção do consumidor de eletricidade decorrentes do Terceiro Pacote da Energia da União Europeia consubstanciado nas Diretivas n.º 2009/72/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e n.º 2009/73/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009. Para o efeito, foi determinada a consignação da receita obtida com a contribuição extraordinária sobre o setor energético ao Fundo para a Sustentabilidade Sistémica do Setor Energético (FSSSE), a criar no prazo de 60 dias a contar da entrada em vigor da referida lei.
 
 Foi ouvida a Entidade Reguladora dos Serviços Energéticos.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, produz efeitos a partir de 2022-01-01
 
 ###### Artigo 1.º — Objeto e natureza
 

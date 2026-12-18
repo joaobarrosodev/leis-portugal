@@ -170,7 +170,8 @@
     "213937030",
     "213937032",
     "213937031"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -180,7 +181,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 67/2003\n\nde 23 de Agosto\n\nTranspõe para a ordem jurídica nacional a Directiva n.º <a href=\"eurlex.asp?ano=2001&id=301L0055\" title=\"Link para Directiva da Comunidade Europeia\">2001/55/CE</a>, do Conselho, de 20 de Julho, relativa a normas mínimas em matéria de concessão de protecção temporária no caso de afluxo maciço de pessoas deslocadas e a medidas tendentes a assegurar uma repartição equilibrada do esforço assumido pelos Estados membros ao acolherem estas pessoas e suportarem as consequências decorrentes desse acolhimento.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "Transpõe para a ordem jurídica nacional a Directiva n.º 2001/55/CE, do Conselho, de 20 de Julho, relativa a normas mínimas em matéria de concessão de protecção temporária no caso de afluxo maciço de pessoas deslocadas e a medidas tendentes a assegurar uma repartição equilibrada do esforço assumido pelos Estados membros ao acolherem estas pessoas e suportarem as consequências decorrentes desse acolhimento.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "213936993": {
    "fragment_id": "213937082",
@@ -196,7 +197,7 @@
    "heading": "Artigo 1.º — Objecto",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objecto\n\nA presente lei transpõe para a ordem jurídica interna a Directiva n.º <a href=\"eurlex.asp?ano=2001&id=301L0055\" title=\"Link para Directiva da Comunidade Europeia\">2001/55/CE</a>, do Conselho, de 20 de Julho, e regula o regime de concessão de protecção temporária no caso de afluxo maciço de pessoas deslocadas de países terceiros, impossibilitadas de regressar em curto prazo ao seu país de origem, estabelecendo os procedimentos de aplicação deste regime."
+   "markdown": "###### Artigo 1.º — Objecto\n\nA presente lei transpõe para a ordem jurídica interna a Directiva n.º 2001/55/CE, do Conselho, de 20 de Julho, e regula o regime de concessão de protecção temporária no caso de afluxo maciço de pessoas deslocadas de países terceiros, impossibilitadas de regressar em curto prazo ao seu país de origem, estabelecendo os procedimentos de aplicação deste regime."
   },
   "213936995": {
    "fragment_id": "213937084",

@@ -104,7 +104,8 @@
     "1146457775",
     "1146457875",
     "1146457975"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -114,7 +115,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 1/2007\n\nde 2 de Janeiro\n\nOs Regulamentos (CE) n.os <a href=\"eurlex.asp?ano=2004&id=304R0852\" title=\"Link para Regulamento da Comunidade Europeia\">852/2004</a> e <a href=\"eurlex.asp?ano=2004&id=304R0853\" title=\"Link para Regulamento da Comunidade Europeia\">853/2004</a>, ambos do Parlamento Europeu e do Conselho, de 29 de Abril, determinam que os estabelecimentos que procedem à transformação de produtos de origem animal devem ser sujeitos a aprovação, estabelecendo ainda algumas condições que devem ser observadas para o efeito.\n\nOs locais de extracção e processamento de mel e produtos apícolas estão incluídos naqueles estabelecimentos, pelo que há que estabelecer no ordenamento jurídico nacional as normas de execução que permitem dar cumprimento a tais normativos.\n\nPara tanto, considerou-se que aquele sector comporta realidades díspares na dimensão, que importa regulamentar na devida proporção, não esquecendo que é necessário assegurar a higiene dos produtos da apicultura e, por esta via, a saúde pública.\n\nAssim, este decreto-lei prevê dois tipos de processos, de registo ou de aprovação, consoante a classificação do estabelecimento, que é determinada pela origem e destino do produto.\n\nForam ouvidos os órgãos de governo próprio das Regiões Autónomas e o Instituto do Consumidor.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "Os Regulamentos (CE) n.os 852/2004 e 853/2004, ambos do Parlamento Europeu e do Conselho, de 29 de Abril, determinam que os estabelecimentos que procedem à transformação de produtos de origem animal devem ser sujeitos a aprovação, estabelecendo ainda algumas condições que devem ser observadas para o efeito.\n\nOs locais de extracção e processamento de mel e produtos apícolas estão incluídos naqueles estabelecimentos, pelo que há que estabelecer no ordenamento jurídico nacional as normas de execução que permitem dar cumprimento a tais normativos.\n\nPara tanto, considerou-se que aquele sector comporta realidades díspares na dimensão, que importa regulamentar na devida proporção, não esquecendo que é necessário assegurar a higiene dos produtos da apicultura e, por esta via, a saúde pública.\n\nAssim, este decreto-lei prevê dois tipos de processos, de registo ou de aprovação, consoante a classificação do estabelecimento, que é determinada pela origem e destino do produto.\n\nForam ouvidos os órgãos de governo próprio das Regiões Autónomas e o Instituto do Consumidor.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "156250480": {
    "fragment_id": "156246139",
@@ -122,7 +123,7 @@
    "heading": "Artigo 1.º — Âmbito",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Âmbito\n\nO presente decreto-lei estabelece as condições de funcionamento dos locais de extracção e processamento de mel e outros produtos da apicultura destinados ao consumo humano, complementares aos Regulamentos (CE) n.os <a href=\"eurlex.asp?ano=2004&id=304R0852\" title=\"Link para Regulamento da Comunidade Europeia\">852/2004</a> e <a href=\"eurlex.asp?ano=2004&id=304R0853\" title=\"Link para Regulamento da Comunidade Europeia\">853/2004</a>, ambos do Parlamento Europeu e do Conselho, de 29 de Abril, instituindo o respectivo regime e condições de registo e aprovação."
+   "markdown": "###### Artigo 1.º — Âmbito\n\nO presente decreto-lei estabelece as condições de funcionamento dos locais de extracção e processamento de mel e outros produtos da apicultura destinados ao consumo humano, complementares aos Regulamentos (CE) n.os 852/2004 e 853/2004, ambos do Parlamento Europeu e do Conselho, de 29 de Abril, instituindo o respectivo regime e condições de registo e aprovação."
   },
   "156250481": {
    "fragment_id": "156246140",
@@ -130,7 +131,7 @@
    "heading": "Artigo 2.º — Classificação dos locais de extracção e processamento de produtos apícolas",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 2.º — Classificação dos locais de extracção e processamento de produtos apícolas\n\nPara efeitos de aprovação, os locais de extracção e processamento de produtos apícolas são classificados em:\n\na) «Unidades de produção primária» os que procedem às operações conexas constantes do anexo I do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2004&id=304R0852\" title=\"Link para Regulamento da Comunidade Europeia\">852/2004</a>, em mel ou outros produtos apícolas provenientes da sua própria exploração, com destino a:\n\ni) Estabelecimento, nos termos definidos na alínea b); ou\n\nii) Venda ou cedência, a qualquer título, ao consumidor final ou ao comércio a retalho local, nos limites do distrito de implantação da unidade, ou em representações temporárias de produtos regionais, até uma quantidade máxima a definir por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas;\n\nb) «Estabelecimentos» os que procedem à extracção ou processamento de mel ou outros produtos apícolas, com destino à introdução no mercado."
+   "markdown": "###### Artigo 2.º — Classificação dos locais de extracção e processamento de produtos apícolas\n\nPara efeitos de aprovação, os locais de extracção e processamento de produtos apícolas são classificados em:\n\na) «Unidades de produção primária» os que procedem às operações conexas constantes do anexo I do Regulamento (CE) n.º 852/2004, em mel ou outros produtos apícolas provenientes da sua própria exploração, com destino a:\n\ni) Estabelecimento, nos termos definidos na alínea b); ou\n\nii) Venda ou cedência, a qualquer título, ao consumidor final ou ao comércio a retalho local, nos limites do distrito de implantação da unidade, ou em representações temporárias de produtos regionais, até uma quantidade máxima a definir por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas;\n\nb) «Estabelecimentos» os que procedem à extracção ou processamento de mel ou outros produtos apícolas, com destino à introdução no mercado."
   },
   "156250482": {
    "fragment_id": "156246141",
@@ -154,7 +155,7 @@
    "heading": "Artigo 5.º — Condições de funcionamento",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 5.º — Condições de funcionamento\n\nAs unidades de produção primária devem cumprir os requisitos de instalação e funcionamento previstos no anexo I do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2004&id=304R0852\" title=\"Link para Regulamento da Comunidade Europeia\">852/2004</a>."
+   "markdown": "###### Artigo 5.º — Condições de funcionamento\n\nAs unidades de produção primária devem cumprir os requisitos de instalação e funcionamento previstos no anexo I do Regulamento (CE) n.º 852/2004."
   },
   "156250485": {
    "fragment_id": "156246144",
@@ -162,7 +163,7 @@
    "heading": "Artigo 6.º — Licenciamento dos estabelecimentos",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 6.º — Licenciamento dos estabelecimentos\n\n1 - O licenciamento dos estabelecimentos de extracção e processamento de produtos apícolas deve respeitar os requisitos estabelecidos no anexo I do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2004&id=304R0852\" title=\"Link para Regulamento da Comunidade Europeia\">852/2004</a> e segue, com as devidas adaptações, a tramitação processual prevista no Decreto-Lei n.º 69/2003, de 10 de Abril.\n\n2 - A aprovação é concedida no âmbito dos respectivos processos de licenciamento.\n\n3 - Para efeitos de licenciamento, a entidade coordenadora é a direcção regional de agricultura da área da localização do estabelecimento."
+   "markdown": "###### Artigo 6.º — Licenciamento dos estabelecimentos\n\n1 - O licenciamento dos estabelecimentos de extracção e processamento de produtos apícolas deve respeitar os requisitos estabelecidos no anexo I do Regulamento (CE) n.º 852/2004 e segue, com as devidas adaptações, a tramitação processual prevista no Decreto-Lei n.º 69/2003, de 10 de Abril.\n\n2 - A aprovação é concedida no âmbito dos respectivos processos de licenciamento.\n\n3 - Para efeitos de licenciamento, a entidade coordenadora é a direcção regional de agricultura da área da localização do estabelecimento."
   },
   "156250486": {
    "fragment_id": "156246145",
@@ -178,7 +179,7 @@
    "heading": "Artigo 8.º — Rotulagem",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 8.º — Rotulagem\n\n1 - Sem prejuízo do cumprimento da legislação relativa à rotulagem, os produtos finais devem ostentar:\n\na) O número de registo, quando sejam provenientes de unidades de produção primária; ou\n\nb) A marca de identificação prevista no artigo 5.º do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2004&id=304R0853\" title=\"Link para Regulamento da Comunidade Europeia\">853/2004</a>, quando sejam provenientes de estabelecimentos.\n\n2 - O país de origem dos lotes que compõem o produto deve ser descrito no rótulo."
+   "markdown": "###### Artigo 8.º — Rotulagem\n\n1 - Sem prejuízo do cumprimento da legislação relativa à rotulagem, os produtos finais devem ostentar:\n\na) O número de registo, quando sejam provenientes de unidades de produção primária; ou\n\nb) A marca de identificação prevista no artigo 5.º do Regulamento (CE) n.º 853/2004, quando sejam provenientes de estabelecimentos.\n\n2 - O país de origem dos lotes que compõem o produto deve ser descrito no rótulo."
   },
   "156250488": {
    "fragment_id": "156246147",
@@ -322,7 +323,7 @@
    "heading": "Artigo 5.º — Condições de funcionamento",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 5.º — Condições de funcionamento\n\nAs unidades de produção primária devem cumprir os requisitos de instalação e funcionamento previstos no anexo I do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2004&id=304R0852\" title=\"Link para Regulamento da Comunidade Europeia\">852/2004</a>."
+   "markdown": "###### Artigo 5.º — Condições de funcionamento\n\nAs unidades de produção primária devem cumprir os requisitos de instalação e funcionamento previstos no anexo I do Regulamento (CE) n.º 852/2004."
   },
   "1146457075": {
    "fragment_id": "156246144",

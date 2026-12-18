@@ -71,7 +71,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/9/2007/p/cons/20070801/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34526375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34526375
-  retrieved_at: '2026-10-22T11:48:53Z'
+  retrieved_at: '2026-12-18T10:17:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -82,7 +82,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:53Z'
+  generated_at: '2026-12-18T10:17:51Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-9-2007.versoes.json.
 reuse:
   status: permitted
@@ -130,6 +130,10 @@ relationships:
   target: pt:dre:615046:por
   label: null
   source: http://data.dre.pt/eli/dec-lei/292/2000/11/14/p/dre
+- type: transposes
+  target: celex:32002L0049
+  label: null
+  source: null
 article_structure:
   article_count: 41
   section_count: 8
@@ -139,7 +143,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:53Z'
+  checked_at: '2026-12-18T10:17:51Z'
   warnings: []
   errors: []
 ---
@@ -150,7 +154,7 @@ A prevenção do ruído e o controlo da poluição sonora visando a salvaguarda 
 
 O Decreto-Lei n.º 292/2000, de 14 de Novembro, que aprovou o regime legal sobre poluição sonora, revogou o referido decreto-lei de 1987 e reforçou a aplicação do princípio da prevenção em matéria de ruído.
 
-A transposição da directiva n.º <a href="eurlex.asp?ano=2002&id=302L0049" title="Link para Directiva da Comunidade Europeia">2002/49/CE</a>, do Parlamento Europeu e do Conselho, de 25 de Junho, relativa à avaliação e gestão do ruído ambiente, tornou premente proceder a ajustamentos ao regime legal sobre poluição sonora aprovado pelo Decreto-Lei n.º 292/2000, de 14 de Novembro, com as alterações introduzidas pelos Decretos-Leis n.os 76/2002, de 26 de Março, 259/2002, de 23 de Novembro, e 293/2003, de 19 de Novembro, de modo a compatibilizá-lo com as normas ora aprovadas, em especial a adopção de indicadores de ruído ambiente harmonizados.
+A transposição da directiva n.º 2002/49/CE, do Parlamento Europeu e do Conselho, de 25 de Junho, relativa à avaliação e gestão do ruído ambiente, tornou premente proceder a ajustamentos ao regime legal sobre poluição sonora aprovado pelo Decreto-Lei n.º 292/2000, de 14 de Novembro, com as alterações introduzidas pelos Decretos-Leis n.os 76/2002, de 26 de Março, 259/2002, de 23 de Novembro, e 293/2003, de 19 de Novembro, de modo a compatibilizá-lo com as normas ora aprovadas, em especial a adopção de indicadores de ruído ambiente harmonizados.
 
 Na oportunidade considerou-se importante proceder também à alteração de normas do regime legal sobre poluição sonora que revelaram alguma complexidade interpretativa com consequências para a eficácia do respectivo regime jurídico. Urge pois clarificar a articulação do novo Regulamento Geral do Ruído com outros regimes jurídicos, designadamente o da urbanização e da edificação e o de autorização e licenciamento de actividades.
 

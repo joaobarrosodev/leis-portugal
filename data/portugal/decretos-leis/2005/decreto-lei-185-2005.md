@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/185/2005/p/cons/20090624/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-164933970
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-164933970
-  retrieved_at: '2026-10-22T12:42:31Z'
+  retrieved_at: '2026-12-18T10:13:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c95ba62993280ee354b8799e11bc21be3ff9459f1e1c52afb32a8df404c7625e
+  source_sha256: 10fd8e1cb472b8a74eb724ef43bd677bbe195776006098bfb0f434b98deaca39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:42:31Z'
+  generated_at: '2026-12-18T10:13:22Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-185-2005.versoes.json.
 reuse:
   status: permitted
@@ -159,6 +159,14 @@ relationships:
   target: celex:32003L0074
   label: null
   source: http://data.europa.eu/eli/dir/2003/74/oj
+- type: transposes
+  target: celex:31996L0022
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0074
+  label: null
+  source: null
 article_structure:
   article_count: 24
   section_count: 2
@@ -168,22 +176,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:42:31Z'
+  checked_at: '2026-12-18T10:13:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 185/2005
 
-Decreto-Lei n.º 185/2005
+A Directiva n.º 96/22/CE, do Conselho, de 29 de Abril, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias beta-agonistas em produção animal, foi transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 150/99, de 7 de Maio.
 
-de 4 de Novembro
+A identificada directiva foi entretanto alterada pela Directiva n.º 2003/74/CE, do Parlamento Europeu e do Conselho, de 22 de Setembro, tendo em vista a protecção da saúde no que respeita aos resíduos presentes na carne de animais de exploração tratados com as hormonas em causa, utilizadas para estimular o crescimento, na observância dos princípios gerais da legislação alimentar estabelecidos no Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios, bem como as obrigações internacionais da Comunidade.
 
-A Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0022" title="Link para Directiva da Comunidade Europeia">96/22/CE</a>, do Conselho, de 29 de Abril, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias beta-agonistas em produção animal, foi transposta para o ordenamento jurídico nacional pelo Decreto-Lei n.º 150/99, de 7 de Maio.
-
-A identificada directiva foi entretanto alterada pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0074" title="Link para Directiva da Comunidade Europeia">2003/74/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro, tendo em vista a protecção da saúde no que respeita aos resíduos presentes na carne de animais de exploração tratados com as hormonas em causa, utilizadas para estimular o crescimento, na observância dos princípios gerais da legislação alimentar estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios, bem como as obrigações internacionais da Comunidade.
-
-A extensão das alterações introduzidas pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0074" title="Link para Directiva da Comunidade Europeia">2003/74/CE</a>, que é necessário transpor para o ordenamento jurídico nacional, aconselha a revogação da legislação nacional em vigor e a publicação de diploma que regulamente tal matéria.
+A extensão das alterações introduzidas pela Directiva n.º 2003/74/CE, que é necessário transpor para o ordenamento jurídico nacional, aconselha a revogação da legislação nacional em vigor e a publicação de diploma que regulamente tal matéria.
 
 Certas substâncias de efeito hormonal com acção estrogénica, androgénica ou gestagénica, devido aos resíduos que deixam na carne e noutros géneros alimentícios de origem animal, podem ser nocivas para os consumidores, representando um sério risco para a saúde humana, podendo afectar igualmente a qualidade dos géneros alimentícios de origem animal.
 
@@ -203,7 +207,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0022" title="Link para Directiva da Comunidade Europeia">96/22/CE</a>, do Conselho, de 29 de Abril, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias beta-agonistas em produção animal, com as alterações que lhe foram introduzidas pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0074" title="Link para Directiva da Comunidade Europeia">2003/74/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro.
+O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º 96/22/CE, do Conselho, de 29 de Abril, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias beta-agonistas em produção animal, com as alterações que lhe foram introduzidas pela Directiva n.º 2003/74/CE, do Parlamento Europeu e do Conselho, de 22 de Setembro.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -379,7 +383,7 @@ i) Que incluam produtos que se depositem;
 
 ii) Cujo intervalo de segurança seja superior a 15 dias após o ultimo tratamento;
 
-iii) Autorizadas ao abrigo de normas anteriores à alteração introduzida pelo Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R2309" title="Link para Regulamento da Comunidade Europeia">2309/93</a>, do Conselho, de 22 de Julho, que estabelece procedimentos comunitários de autorização e fiscalização de medicamentos de uso humano e veterinário e institui a Agência Europeia de Avaliação dos Medicamentos;
+iii) Autorizadas ao abrigo de normas anteriores à alteração introduzida pelo Regulamento (CEE) n.º 2309/93, do Conselho, de 22 de Julho, que estabelece procedimentos comunitários de autorização e fiscalização de medicamentos de uso humano e veterinário e institui a Agência Europeia de Avaliação dos Medicamentos;
 
 iv) Cujas condições de utilização não sejam conhecidas;
 
@@ -549,7 +553,7 @@ d) 60% para os cofres do Estado.
 
 ###### Artigo 21.º — Exclusão de benefícios
 
-1 - Sempre que num animal pertencente ao efectivo bovino de um produtor se revele, em aplicação do disposto no presente decreto-lei, a presença de resíduos de substâncias proibidas, de substâncias autorizadas mas utilizadas ilegalmente, ou sempre que seja encontrada uma substância ou produto não autorizado ou uma substância ou produto autorizado nos termos do presente decreto-lei mas detido ilegalmente numa exploração sob qualquer forma, o produtor é excluído, a título do ano civil da verificação dos factos, do benefício dos montantes previstos na secção I do Regulamento (CEE), do Conselho, n.º <a href="eurlex.asp?ano=1968&id=368R0805" title="Link para Regulamento da Comunidade Europeia">805/68</a>, de 27 de Junho, que estabelece a organização comum de mercado no sector da carne bovina, nomeadamente o prémio à manutenção das vacas aleitantes, o prémio especial aos produtores de carne bovina, os prémios à transformação e abate precoce de bovinos, bem como das ajudas relativas às indemnizações compensatórias previstas no Regulamento (CE), do Conselho, n.º <a href="eurlex.asp?ano=1997&id=397R0950" title="Link para Regulamento da Comunidade Europeia">950/97</a>, de 20 de Maio, relativo à melhoria da eficácia das estruturas agrícolas.
+1 - Sempre que num animal pertencente ao efectivo bovino de um produtor se revele, em aplicação do disposto no presente decreto-lei, a presença de resíduos de substâncias proibidas, de substâncias autorizadas mas utilizadas ilegalmente, ou sempre que seja encontrada uma substância ou produto não autorizado ou uma substância ou produto autorizado nos termos do presente decreto-lei mas detido ilegalmente numa exploração sob qualquer forma, o produtor é excluído, a título do ano civil da verificação dos factos, do benefício dos montantes previstos na secção I do Regulamento (CEE), do Conselho, n.º 805/68, de 27 de Junho, que estabelece a organização comum de mercado no sector da carne bovina, nomeadamente o prémio à manutenção das vacas aleitantes, o prémio especial aos produtores de carne bovina, os prémios à transformação e abate precoce de bovinos, bem como das ajudas relativas às indemnizações compensatórias previstas no Regulamento (CE), do Conselho, n.º 950/97, de 20 de Maio, relativo à melhoria da eficácia das estruturas agrícolas.
 
 2 - Em caso de reincidência, o período de exclusão pode, em função da gravidade da infracção, ser aumentado até cinco anos a contar do ano em que foi verificada a reincidência.
 

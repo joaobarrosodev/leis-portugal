@@ -75,7 +75,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/229/2003/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34518575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34518575
-  retrieved_at: '2026-10-22T11:48:20Z'
+  retrieved_at: '2026-12-18T10:12:05Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -86,7 +86,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:20Z'
+  generated_at: '2026-12-18T10:12:05Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-229-2003.versoes.json.
 reuse:
   status: permitted
@@ -123,6 +123,10 @@ relationships:
   target: celex:32000L0036
   label: null
   source: http://data.europa.eu/eli/dir/2000/36/oj
+- type: transposes
+  target: celex:32000L0036
+  label: null
+  source: null
 article_structure:
   article_count: 12
   section_count: 2
@@ -132,14 +136,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:20Z'
+  checked_at: '2026-12-18T10:12:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 229/2003
 
-A Directiva n.º <a href="eurlex.asp?ano=1973&id=373L0241" title="Link para Directiva da Comunidade Europeia">73/241/CEE</a>, do Conselho, de 24 de Julho, estabeleceu as definições bem como as regras comuns respeitantes à composição, às características de fabrico, ao condicionamento e à rotulagem dos produtos de cacau e de chocolate.
+A Directiva n.º 73/241/CEE, do Conselho, de 24 de Julho, estabeleceu as definições bem como as regras comuns respeitantes à composição, às características de fabrico, ao condicionamento e à rotulagem dos produtos de cacau e de chocolate.
 
 Esta directiva foi transposta para a ordem jurídica nacional através do Decreto-Lei n.º 44/89, de 6 de Fevereiro, posteriormente revogado pelo Decreto-Lei n.º 227/93, de 22 de Junho, que foi regulamentado pela Portaria n.º 671/93, de 17 de Julho, a qual foi alterada pela Portaria n.º 1067/95, de 30 de Agosto.
 
@@ -149,9 +153,9 @@ Além disso, passou a ser permitida, em todos os Estados membros, a adição aos
 
 Na rotulagem destes produtos, além da lista de ingredientes, deve ser facultada ao consumidor uma informação correcta, neutra e objectiva sobre os mesmos, podendo constar, designadamente, a indicação de que não foram adicionadas outras gorduras vegetais além da manteiga de cacau.
 
-As normas relativas aos produtos de cacau e de chocolate destinados à alimentação humana constam, actualmente, da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0036" title="Link para Directiva da Comunidade Europeia">2000/36/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Junho, que ora importa transpor para a ordem jurídica nacional.
+As normas relativas aos produtos de cacau e de chocolate destinados à alimentação humana constam, actualmente, da Directiva n.º 2000/36/CE, do Parlamento Europeu e do Conselho, de 23 de Junho, que ora importa transpor para a ordem jurídica nacional.
 
-Esta, quanto à rotulagem, remete para as regras da Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0112" title="Link para Directiva da Comunidade Europeia">79/112/CEE</a>, do Conselho, de 18 de Dezembro de 1978, a qual se encontra transposta para ordem jurídica nacional através do Decreto-Lei n.º 560/99, de 18 de Dezembro, entretanto alterado pelo Decreto-Lei n.º 183/2002, de 20 de Agosto.
+Esta, quanto à rotulagem, remete para as regras da Directiva n.º 79/112/CEE, do Conselho, de 18 de Dezembro de 1978, a qual se encontra transposta para ordem jurídica nacional através do Decreto-Lei n.º 560/99, de 18 de Dezembro, entretanto alterado pelo Decreto-Lei n.º 183/2002, de 20 de Agosto.
 
 Porém, nos termos do Decreto-Lei n.º 560/99, de 18 de Dezembro, os produtos de cacau e de chocolate não se encontram obrigados a conter na sua rotulagem a indicação quantitativa de ingredientes, consistindo este aspecto numa excepção que não se encontra estabelecida no diploma comunitário transposto.
 
@@ -163,7 +167,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0036" title="Link para Directiva da Comunidade Europeia">2000/36/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Junho, relativa aos produtos de cacau e de chocolate destinados à alimentação humana.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 2000/36/CE, do Parlamento Europeu e do Conselho, de 23 de Junho, relativa aos produtos de cacau e de chocolate destinados à alimentação humana.
 
 ###### Artigo 2.º — Âmbito
 

@@ -92,7 +92,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/137/1995/p/cons/19970515/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34523175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34523175
-  retrieved_at: '2026-10-22T11:48:39Z'
+  retrieved_at: '2026-12-18T10:05:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -103,7 +103,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:39Z'
+  generated_at: '2026-12-18T10:05:47Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-137-95.versoes.json.
 reuse:
   status: permitted
@@ -156,7 +156,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:39Z'
+  checked_at: '2026-12-18T10:05:47Z'
   warnings: []
   errors: []
 ---
@@ -186,6 +186,12 @@ Como condição da universabilidade do sistema agora instituído, apenas possív
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 119/97 - Diário da República n.º 112/1997, Série I-A de 1997-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1997-397133), em vigor a partir de 1997-06-14
+
+> Alterado pelo/a [Decreto-Lei n.º 278/95 - Diário da República n.º 247/1995, Série I-A de 1995-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1995-668291), em vigor a partir de 1995-10-30
+
+> Alterado pelo/a [Declaração de Rectificação n.º 75/95 - Diário da República n.º 149/1995, Suplemento n.º 1, Série I-A de 1995-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-1995-584648), em vigor a partir de 1995-06-30
 
 ###### Artigo 1.º
 
@@ -243,7 +249,7 @@ c) A venda do produtor ao consumidor, para o caso dos produtos embalados de form
 
 Estão isentos do pagamento da taxa a que se refere o n.º 1 do artigo 1.º:
 
-a) Os vinhos entregues para qualquer das destilações previstas no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1987&id=387R0822" title="Link para Regulamento da Comunidade Europeia">822/87</a>, do Conselho, de 16 de Março;
+a) Os vinhos entregues para qualquer das destilações previstas no Regulamento (CEE) n.º 822/87, do Conselho, de 16 de Março;
 
 b) Os álcoois com um título alcoométrico superior a 52% vol.;
 

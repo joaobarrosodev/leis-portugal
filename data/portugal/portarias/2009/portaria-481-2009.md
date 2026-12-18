@@ -67,7 +67,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/481/2009/p/cons/20190924/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-124952019
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-124952019
-  retrieved_at: '2026-10-22T12:29:10Z'
+  retrieved_at: '2026-12-18T10:32:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -78,7 +78,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:29:10Z'
+  generated_at: '2026-12-18T10:32:58Z'
   notes: 1 versão(ões); histórico completo em portaria-481-2009.versoes.json.
 reuse:
   status: permitted
@@ -138,7 +138,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:29:10Z'
+  checked_at: '2026-12-18T10:32:58Z'
   warnings: []
   errors: []
 ---
@@ -149,7 +149,7 @@ Portaria n.º 481/2009
 
 de 6 de Maio
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), estabelece como objectivos o aumento da competitividade da agricultura e da silvicultura, a melhoria do ambiente e da paisagem rural, bem como a promoção da qualidade de vida nas zonas rurais e da diversificação das actividades económicas. Inserida no objectivo de aumento da competitividade dos sectores agrícola e florestal, a medida n.º 4.3, «Serviços de apoio ao desenvolvimento», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, visa promover a oferta de serviços especializados para melhorar o desempenho global das empresas, proporcionar o acesso individual a serviços através da sua oferta organizada, melhorar o apoio técnico aos agricultores e produtores florestais e reforçar a orientação para o mercado e a integração horizontal e vertical das empresas. A referida medida é constituída por duas acções distintas, sendo a acção n.º 4.3.1 denominada «Serviços de aconselhamento agrícola», relativa à concessão de incentivos não reembolsáveis, destinada a facilitar, promover e potenciar as condições de funcionamento de um tipo de serviços que permitirão às explorações agrícolas melhorar o seu grau de adaptação às exigências regulamentares em vigor, quer do lado da oferta, quer do lado da procura. Com efeito, a elevada especificidade técnica e a abrangência das matérias envolvidas no processo de adaptação das explorações agrícolas às novas exigências em termos de condicionalidade e de segurança no trabalho torna necessária a concessão de apoios ao desenvolvimento de serviços de aconselhamento agrícola, de forma a promover uma adequada assistência técnica aos agricultores no processo de adaptação da sua actividade às exigências regulamentares vigentes. De igual forma, a natureza voluntária do serviço de aconselhamento, torna necessário proceder à atribuição de apoio à aquisição deste tipo de serviços por parte dos agricultores. Assim:
+O Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), estabelece como objectivos o aumento da competitividade da agricultura e da silvicultura, a melhoria do ambiente e da paisagem rural, bem como a promoção da qualidade de vida nas zonas rurais e da diversificação das actividades económicas. Inserida no objectivo de aumento da competitividade dos sectores agrícola e florestal, a medida n.º 4.3, «Serviços de apoio ao desenvolvimento», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, visa promover a oferta de serviços especializados para melhorar o desempenho global das empresas, proporcionar o acesso individual a serviços através da sua oferta organizada, melhorar o apoio técnico aos agricultores e produtores florestais e reforçar a orientação para o mercado e a integração horizontal e vertical das empresas. A referida medida é constituída por duas acções distintas, sendo a acção n.º 4.3.1 denominada «Serviços de aconselhamento agrícola», relativa à concessão de incentivos não reembolsáveis, destinada a facilitar, promover e potenciar as condições de funcionamento de um tipo de serviços que permitirão às explorações agrícolas melhorar o seu grau de adaptação às exigências regulamentares em vigor, quer do lado da oferta, quer do lado da procura. Com efeito, a elevada especificidade técnica e a abrangência das matérias envolvidas no processo de adaptação das explorações agrícolas às novas exigências em termos de condicionalidade e de segurança no trabalho torna necessária a concessão de apoios ao desenvolvimento de serviços de aconselhamento agrícola, de forma a promover uma adequada assistência técnica aos agricultores no processo de adaptação da sua actividade às exigências regulamentares vigentes. De igual forma, a natureza voluntária do serviço de aconselhamento, torna necessário proceder à atribuição de apoio à aquisição deste tipo de serviços por parte dos agricultores. Assim:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, o seguinte:
 
@@ -279,7 +279,7 @@ b) 2.º ano - 20 % do custo total elegível;
 
 c) 3.º ano - 10 % do custo total elegível.
 
-3 - O nível dos apoios referidos no número anterior é limitado ao valor máximo fixado no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1998" title="Link para Regulamento da Comunidade Europeia">1998/2006</a>, da Comissão, de 15 de Dezembro, para um período de três exercícios financeiros por cada entidade prestadora do serviço de aconselhamento.
+3 - O nível dos apoios referidos no número anterior é limitado ao valor máximo fixado no Regulamento (CE) n.º 1998/2006, da Comissão, de 15 de Dezembro, para um período de três exercícios financeiros por cada entidade prestadora do serviço de aconselhamento.
 
 ###### Artigo 11.º — Critérios de selecção dos pedidos de apoio
 
@@ -409,7 +409,7 @@ a) (euro) 1500 para os:
 
 i) Jovens agricultores;
 
-ii) Agricultores cuja actividade agrícola se desenvolva em áreas submetidas a obrigações no âmbito da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0676" title="Link para Directiva da Comunidade Europeia">91/676/CEE</a>, do Conselho, de 12 de Dezembro, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola;
+ii) Agricultores cuja actividade agrícola se desenvolva em áreas submetidas a obrigações no âmbito da Directiva n.º 91/676/CEE, do Conselho, de 12 de Dezembro, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola;
 
 iii) Agricultores cuja actividade agrícola se desenvolva em áreas submetidas a obrigações no âmbito da Rede Natura 2000;
 
@@ -419,9 +419,9 @@ b) (euro) 1250 para os restantes agricultores.
 
 1 - Os pedidos de apoio submetidos no âmbito da subacção n.º 4.3.1.2, «Aquisição de serviços de aconselhamento», e que cumpram os critérios de elegibilidade que lhe são aplicáveis, são hierarquizados pela seguinte ordem:
 
-a) Explorações localizadas em áreas submetidas a obrigações no âmbito da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0676" title="Link para Directiva da Comunidade Europeia">91/676/CEE</a>, do Conselho, de 12 de Dezembro, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola, que sejam detentoras de efectivo pecuário;
+a) Explorações localizadas em áreas submetidas a obrigações no âmbito da Directiva n.º 91/676/CEE, do Conselho, de 12 de Dezembro, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola, que sejam detentoras de efectivo pecuário;
 
-b) Explorações localizadas em áreas submetidas a obrigações no âmbito da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0676" title="Link para Directiva da Comunidade Europeia">91/676/CEE</a>, do Conselho, de 12 de Dezembro, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola, que não sejam detentoras de efectivo pecuário;
+b) Explorações localizadas em áreas submetidas a obrigações no âmbito da Directiva n.º 91/676/CEE, do Conselho, de 12 de Dezembro, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola, que não sejam detentoras de efectivo pecuário;
 
 c) Explorações localizadas em áreas submetidas a obrigações no âmbito da Rede Natura 2000 que sejam detentoras de efectivo pecuário;
 
@@ -481,7 +481,7 @@ Os pagamentos dos apoios são efectuados pelo IFAP, I. P., por transferência ba
 
 ###### Artigo 29.º — Controlo
 
-1 - No apoio concedido a título da subacção n.º 4.3.1.1, «Desenvolvimento de serviços de aconselhamento», a operação está sujeita a acções de controlo a partir da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - No apoio concedido a título da subacção n.º 4.3.1.1, «Desenvolvimento de serviços de aconselhamento», a operação está sujeita a acções de controlo a partir da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
@@ -491,7 +491,7 @@ Os pagamentos dos apoios são efectuados pelo IFAP, I. P., por transferência ba
 
 ###### Artigo 30.º — Reduções e exclusões
 
-Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis ao beneficiário as reduções e as exclusões previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1975" title="Link para Regulamento da Comunidade Europeia">1975/2006</a>, da Comissão, de 7 de Dezembro.
+Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis ao beneficiário as reduções e as exclusões previstas no Regulamento (CE) n.º 1975/2006, da Comissão, de 7 de Dezembro.
 
 ###### Artigo 31.º — Disposições transitórias
 

@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/100/2003/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156296250
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-156296250
-  retrieved_at: '2026-10-22T12:38:31Z'
+  retrieved_at: '2026-12-18T10:11:24Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 345a9dd8697ca61353e333e36ab07d3598e62f43fad347d80e7b4fcd0c3a21ab
+  source_sha256: 708d3f458095b243cf6eb10e929a614cac7c3c2fcda29a72b125fe49d6ac7a82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:31Z'
+  generated_at: '2026-12-18T10:11:24Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-100-2003.versoes.json.
 reuse:
   status: permitted
@@ -136,16 +136,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:31Z'
+  checked_at: '2026-12-18T10:11:24Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 100/2003
-
-Decreto-Lei n.º 100/2003
-
-de 23 de Maio
 
 O Decreto-Lei n.º 317/97, de 25 de Novembro, que cria o regime de instalação e funcionamento das instalações desportivas de uso público, prevê, no artigo 7.º, a regulamentação das condições técnicas das instalações desportivas.
 
@@ -159,7 +155,7 @@ São ainda estabelecidas obrigações de informação, através da aposição de
 
 Determina-se a obrigatoriedade de celebração de um seguro de responsabilidade civil por danos causados em consequência da deficiente instalação ou manutenção dos equipamentos desportivos, e é criado um regime sancionatório, de natureza contra-ordenacional, para os casos de incumprimento das obrigações de informação estatuídas no Regulamento agora aprovado.
 
-O presente diploma, por conter regras técnicas, foi sujeito ao procedimento previsto na Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">1998/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho.
+O presente diploma, por conter regras técnicas, foi sujeito ao procedimento previsto na Directiva n.º 1998/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho.
 
 Foram ouvidas a Associação Nacional dos Municípios Portugueses, as associações representativas dos utentes e as federações desportivas directamente relacionadas com o âmbito de aplicação do presente diploma.
 

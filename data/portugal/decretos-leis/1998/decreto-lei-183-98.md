@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/183/1998/p/cons/20150918/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-808124998
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-808124998
-  retrieved_at: '2026-10-22T13:01:20Z'
+  retrieved_at: '2026-12-18T10:08:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4fd9aef13c7ac98010275e277ad42cad7493d39f9068db473dcd6197a1c76b25
+  source_sha256: 7925c0b07b64c4d84584cac9b78b3614fab9a4c143177997e826f0e38002854a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:01:20Z'
+  generated_at: '2026-12-18T10:08:03Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-183-98.versoes.json.
 reuse:
   status: permitted
@@ -121,16 +121,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:01:20Z'
+  checked_at: '2026-12-18T10:08:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 183/98
-
-Decreto-Lei n.º 183/98
-
-de 4 de Julho
 
 O actual desenvolvimento extremamente rápido da ciência e das técnicas biológicas constitui, ao mesmo tempo, fonte de perspectivas admiráveis de progresso humano e de riscos acrescidos para a preservação de todos os seres vivos, em geral, e do homem, em particular.
 

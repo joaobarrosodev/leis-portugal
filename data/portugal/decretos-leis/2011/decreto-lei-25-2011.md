@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/25/2011/p/cons/20190829/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-124315127
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-124315127
-  retrieved_at: '2026-10-22T12:28:17Z'
+  retrieved_at: '2026-12-18T10:21:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 472ac64fba25aebfbc8d7e2a379fcaf14c80cd338cf2ede7506764bb70560bec
+  source_sha256: e07a0c52d903301eb01ed81038730c42dd828eb5b9a81d4de584f91e32c5619d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:28:17Z'
+  generated_at: '2026-12-18T10:21:59Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-25-2011.versoes.json.
 reuse:
   status: permitted
@@ -137,6 +137,18 @@ relationships:
   target: celex:32009L0142
   label: null
   source: http://data.europa.eu/eli/dir/2009/142/oj
+- type: transposes
+  target: celex:31990L0396
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0095
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0142
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 11
@@ -146,14 +158,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:28:17Z'
+  checked_at: '2026-12-18T10:21:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 25/2011
-
-Decreto-Lei n.º 25/2011
 
 de 14 de Fevereiro
 
@@ -169,15 +179,15 @@ Posteriormente, os distribuidores têm de comprovar a presença da marcação «
 
 No entanto, nem todos dos produtos têm de ostentar a marcação «CE», apenas estando obrigados a essa marcação os produtos fixados em legislação comunitária, como é o caso dos recipientes sob pressão, os aparelhos de gás e os brinquedos.
 
-Com a publicação do presente decreto-lei procede-se à transposição da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0142" title="Link para Directiva da Comunidade Europeia">2009/142/CE</a>, do Parlamento Europeu e do Conselho, de 30 de Novembro, consolidando-se num único decreto-lei a legislação aplicável aos aparelhos e equipamentos a gás que se acha dispersa em diversos diplomas, o que constitui para os agentes económicos um inegável benefício em termos de transparência, legibilidade e simplicidade.
+Com a publicação do presente decreto-lei procede-se à transposição da Directiva n.º 2009/142/CE, do Parlamento Europeu e do Conselho, de 30 de Novembro, consolidando-se num único decreto-lei a legislação aplicável aos aparelhos e equipamentos a gás que se acha dispersa em diversos diplomas, o que constitui para os agentes económicos um inegável benefício em termos de transparência, legibilidade e simplicidade.
 
-Com a transposição da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0396" title="Link para Directiva da Comunidade Europeia">90/396/CEE</a>, do Conselho, de 29 de Junho, pelo Decreto-Lei n.º 130/92, de 6 de Julho, foi aprovado o regime jurídico destinado à protecção da segurança e saúde das pessoas, dos animais domésticos e dos bens, contra os riscos decorrentes da utilização de aparelhos a gás e respectivos dispositivos de segurança.
+Com a transposição da Directiva n.º 90/396/CEE, do Conselho, de 29 de Junho, pelo Decreto-Lei n.º 130/92, de 6 de Julho, foi aprovado o regime jurídico destinado à protecção da segurança e saúde das pessoas, dos animais domésticos e dos bens, contra os riscos decorrentes da utilização de aparelhos a gás e respectivos dispositivos de segurança.
 
 Tal regime foi alterado pelo Decreto-Lei n.º 139/95, de 14 de Junho, e pelo Decreto-Lei n.º 374/98, de 24 de Novembro, e regulamentado pela Portaria n.º 1248/93, de 7 de Dezembro, alterada pela Portaria n.º 111/96, de 10 de Abril, tendo nomeadamente em conta as diversas alterações introduzidas na citada directiva.
 
-Por razões de clareza e racionalidade, essa directiva e as suas alterações foram agora objecto de codificação pela Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0142" title="Link para Directiva da Comunidade Europeia">2009/142/CE</a>, do Parlamento Europeu e do Conselho, de 30 de Novembro. Assim, importa reunir num só decreto-lei a regulação desta matéria, tornando-a mais acessível ao intérprete, tal como se fez quanto às respectivas directivas.
+Por razões de clareza e racionalidade, essa directiva e as suas alterações foram agora objecto de codificação pela Directiva n.º 2009/142/CE, do Parlamento Europeu e do Conselho, de 30 de Novembro. Assim, importa reunir num só decreto-lei a regulação desta matéria, tornando-a mais acessível ao intérprete, tal como se fez quanto às respectivas directivas.
 
-O presente decreto-lei introduz ainda as necessárias referências ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e ao Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao mesmo regulamento.
+O presente decreto-lei introduz ainda as necessárias referências ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e ao Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica nacional ao mesmo regulamento.
 
 Foram ouvidas, a título facultativo, as associações empresariais mais representativas do sector como a Associação de Fabricantes e Importadores de Equipamento de Queima e a Associação Empresarial dos Sectores Eléctrico, Electrodoméstico, Fotográfico e Electrónico.
 
@@ -185,11 +195,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 129/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2019-124283153), em vigor a partir de 2019-08-30
+
 ### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
-O presente decreto-lei fixa o regime jurídico destinado à protecção da segurança e saúde das pessoas, dos animais domésticos e dos bens, contra os riscos decorrentes da utilização de aparelhos a gás e respectivos dispositivos de segurança, transpondo a Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0142" title="Link para Directiva da Comunidade Europeia">2009/142/CE</a>, do Parlamento Europeu e do Conselho, de 30 de Novembro.
+O presente decreto-lei fixa o regime jurídico destinado à protecção da segurança e saúde das pessoas, dos animais domésticos e dos bens, contra os riscos decorrentes da utilização de aparelhos a gás e respectivos dispositivos de segurança, transpondo a Directiva n.º 2009/142/CE, do Parlamento Europeu e do Conselho, de 30 de Novembro.
 
 ###### Artigo 2.º — Âmbito
 
@@ -205,7 +217,7 @@ O presente decreto-lei fixa o regime jurídico destinado à protecção da segur
 
 ###### Artigo 3.º — Definições
 
-São aplicáveis ao presente decreto-lei as definições estabelecidas no artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos.
+São aplicáveis ao presente decreto-lei as definições estabelecidas no artigo 2.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos.
 
 ###### Artigo 4.º — Colocação e disponibilização no mercado e em serviço
 
@@ -263,7 +275,7 @@ d) Verificação CE.
 
 5 - Quando se verifique que um organismo notificado deixou de cumprir os critérios estabelecidos nos n.os 2 e 3, a sua notificação é retirada pelo IPQ, I. P.
 
-6 - Para efeitos de retirada pelo IPQ, I. P., da notificação de um organismo de avaliação da conformidade acreditado, o IPAC, I. P., informa aquele organismo das medidas por si adoptadas ao abrigo do n.º 4 do artigo 5.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+6 - Para efeitos de retirada pelo IPQ, I. P., da notificação de um organismo de avaliação da conformidade acreditado, o IPAC, I. P., informa aquele organismo das medidas por si adoptadas ao abrigo do n.º 4 do artigo 5.º do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 7 - O IPQ, I. P., publicita no seu site, através de ligação à base de dados disponibilizada e actualizada pela Comissão Europeia, a lista dos organismos notificados.
 
@@ -291,9 +303,9 @@ d) Verificação CE.
 
 1 - À marcação «CE» aplicam-se:
 
-a) Os princípios gerais previstos no artigo 30.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, Parlamento Europeu e do Conselho, de 9 de Julho;
+a) Os princípios gerais previstos no artigo 30.º do Regulamento (CE) n.º 765/2008, Parlamento Europeu e do Conselho, de 9 de Julho;
 
-b) O grafismo estabelecido no anexo ii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, Parlamento Europeu e do Conselho, de 9 de Julho.
+b) O grafismo estabelecido no anexo ii do Regulamento (CE) n.º 765/2008, Parlamento Europeu e do Conselho, de 9 de Julho.
 
 2 - As inscrições previstas no anexo v ao presente decreto-lei, do qual faz parte integrante, devem ser apostas de modo visível, facilmente legível e indelével, no aparelho a gás ou numa placa de características a ele fixada, que deve ser concebida de modo a não poder ser reutilizada.
 
@@ -313,7 +325,7 @@ b) O grafismo estabelecido no anexo ii do Regulamento (CE) n.º <a href="eurlex.
 
 ###### Artigo 12.º — Medidas restritivas
 
-1 - À adopção de qualquer medida de proibição, de restrição da disponibilização, de retirada ou de recolha do mercado de um aparelho ou equipamento a gás ao abrigo do presente decreto-lei aplica-se o estabelecido no artigo 21.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, Parlamento Europeu e do Conselho, de 9 de Julho, quanto à adopção de medidas restritivas.
+1 - À adopção de qualquer medida de proibição, de restrição da disponibilização, de retirada ou de recolha do mercado de um aparelho ou equipamento a gás ao abrigo do presente decreto-lei aplica-se o estabelecido no artigo 21.º do Regulamento (CE) n.º 765/2008, Parlamento Europeu e do Conselho, de 9 de Julho, quanto à adopção de medidas restritivas.
 
 2 - A competência para a adopção de medidas restritivas ao abrigo do presente decreto-lei rege-se pelo disposto nos artigos 3.º e 4.º do Decreto-Lei n.º 23/2011, de 11 de Fevereiro, que dá execução na ordem jurídica interna ao regulamento referido no número anterior.
 
@@ -367,7 +379,7 @@ b) Monitorizar a actividade dos organismos notificados e retirar a sua notifica�
 
 c) Publicitar a lista dos títulos e referências das normas harmonizadas referidas alínea a) do n.º 2 do artigo 6.º;
 
-d) Apresentar ao «Comité» Permanente instituído pelo artigo 5.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, as objecções, devidamente fundamentadas, às normas harmonizadas que considere que não respeitem inteiramente as exigências essenciais de segurança previstas no anexo i.
+d) Apresentar ao «Comité» Permanente instituído pelo artigo 5.º da Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, as objecções, devidamente fundamentadas, às normas harmonizadas que considere que não respeitem inteiramente as exigências essenciais de segurança previstas no anexo i.
 
 ###### Artigo 17.º — Acreditação
 
@@ -465,7 +477,7 @@ As instruções relativas à instalação, regulação, utilização e manutenç
 
 3.1.6 - A flutuação anormal ou a interrupção da alimentação de energia auxiliar ou o seu restabelecimento não devem constituir fontes de perigo.
 
-3.1.7 - Os aparelhos devem ser concebidos e construídos de modo a evitar riscos de origem eléctrica. No seu âmbito de aplicação, a observância dos objectivos de segurança relativos aos perigos eléctricos constantes do Decreto-Lei n.º 6/2008, de 10 de Janeiro, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0095" title="Link para Directiva da Comunidade Europeia">2006/95/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Dezembro, equivale à observância desse requisito.
+3.1.7 - Os aparelhos devem ser concebidos e construídos de modo a evitar riscos de origem eléctrica. No seu âmbito de aplicação, a observância dos objectivos de segurança relativos aos perigos eléctricos constantes do Decreto-Lei n.º 6/2008, de 10 de Janeiro, que transpõe para a ordem jurídica interna a Directiva n.º 2006/95/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro, equivale à observância desse requisito.
 
 3.1.8 - Todas as partes sob pressão de um aparelho devem suportar as tensões mecânicas e térmicas a que estão sujeitas, sem deformações que afectem a segurança.
 

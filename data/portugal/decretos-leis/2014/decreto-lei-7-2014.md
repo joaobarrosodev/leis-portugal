@@ -78,7 +78,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/7/2014/01/15/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-165274720
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-165274720
-  retrieved_at: '2026-11-23T15:30:47Z'
+  retrieved_at: '2026-12-18T10:25:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-09-03T00:00:00Z'
@@ -89,7 +89,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:30:47Z'
+  generated_at: '2026-12-18T10:25:36Z'
   notes: 1 versão(ões); histórico completo em decreto-lei-7-2014.versoes.json.
 reuse:
   status: permitted
@@ -157,7 +157,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:30:47Z'
+  checked_at: '2026-12-18T10:25:36Z'
   warnings: []
   errors: []
 ---
@@ -166,7 +166,7 @@ validation:
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente decreto-lei visa assegurar a execução e garantir o cumprimento, na ordem jurídica interna, das obrigações decorrentes para o Estado Português do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1177" title="Link para Regulamento da Comunidade Europeia">1177/2010</a>, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativo aos direitos dos passageiros dos serviços de transporte marítimo e por vias navegáveis interiores, que altera o Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R2006" title="Link para Regulamento da Comunidade Europeia">2006/2004</a>, adiante designado por Regulamento, nomeadamente, através da indicação da autoridade competente para efeitos da aplicação das disposições do regulamento, do quadro de fiscalização e contraordenacional aplicável.
+1 - O presente decreto-lei visa assegurar a execução e garantir o cumprimento, na ordem jurídica interna, das obrigações decorrentes para o Estado Português do Regulamento (UE) n.º 1177/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativo aos direitos dos passageiros dos serviços de transporte marítimo e por vias navegáveis interiores, que altera o Regulamento (CE) n.º 2006/2004, adiante designado por Regulamento, nomeadamente, através da indicação da autoridade competente para efeitos da aplicação das disposições do regulamento, do quadro de fiscalização e contraordenacional aplicável.
 
 2 - O presente decreto-lei consagra ainda a definição complementar de procedimentos e mecanismos funcionais de execução do Regulamento estabelecendo, designadamente, as regras para o tratamento das reclamações.
 

@@ -130,18 +130,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/24/2014/p/cons/20230303/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-73222992
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-73222992
-  retrieved_at: '2026-10-22T12:05:16Z'
+  retrieved_at: '2026-12-18T10:26:01Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5d37ea150808090729356a4cf496c9906dcfe208fd9326be3011fcbe41a7d881
+  source_sha256: 213430545bc1a094b7b0cf280893e67aa5f5a5a6abdc23cd16353cd4544ab924
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:05:16Z'
+  generated_at: '2026-12-18T10:26:01Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-24-2014.versoes.json.
 reuse:
   status: permitted
@@ -241,6 +241,26 @@ relationships:
   target: celex:32017R2394
   label: null
   source: null
+- type: transposes
+  target: celex:31985L0577
+  label: null
+  source: null
+- type: transposes
+  target: celex:31993L0013
+  label: null
+  source: null
+- type: transposes
+  target: celex:31997L0007
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0044
+  label: null
+  source: null
+- type: transposes
+  target: celex:32011L0083
+  label: null
+  source: null
 article_structure:
   article_count: 37
   section_count: 7
@@ -250,26 +270,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:05:16Z'
+  checked_at: '2026-12-18T10:26:01Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 24/2014
 
-Decreto-Lei n.º 24/2014
-
 de 14 de fevereiro
 
-Em Portugal, o primeiro regime jurídico aplicável aos contratos celebrados fora do estabelecimento comercial data de 1987, com a publicação do Decreto-Lei n.º 272/87, de 3 de abril, que transpôs a Diretiva n.º <a href="eurlex.asp?ano=1985&id=385L0577" title="Link para Diretiva da Comunidade Europeia">85/577/CEE</a>, do Conselho, de 20 de dezembro de 1985, relativa à proteção dos consumidores no caso de contratos negociados fora dos estabelecimentos comerciais. O referido decreto-lei, constituiu, então, um passo muito importante na prossecução da política de defesa do consumidor, designadamente ao impor o cumprimento de deveres de informação pré-contratual perante o consumidor, o respeito de determinados requisitos quanto à celebração desses contratos e reconhecer a existência do direito de resolução, a exercer no prazo de sete dias úteis a contar da celebração do contrato. Foi também no âmbito deste mesmo decreto-lei que se definiu o conceito das «vendas por correspondência» e se proibiram as vendas «em cadeia», «em pirâmide» ou em «bola de neve», bem como as «vendas forçadas». Decorridos mais de 10 anos sobre a data de entrada em vigor do Decreto-Lei n.º 272/87, de 3 de abril, o surgimento de novas formas de venda e a necessidade de transposição de novo instrumento de direito europeu - a Diretiva n.º <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Diretiva da Comunidade Europeia">97/7/CE</a>, do Parlamento Europeu e do Conselho, de 20 de maio de 1997, relativa à proteção dos consumidores em matéria de contratos celebrados à distância - impuseram uma alteração aprofundada do regime jurídico aplicável às vendas ao domicílio e contratos equiparados.
+Em Portugal, o primeiro regime jurídico aplicável aos contratos celebrados fora do estabelecimento comercial data de 1987, com a publicação do Decreto-Lei n.º 272/87, de 3 de abril, que transpôs a Diretiva n.º 85/577/CEE, do Conselho, de 20 de dezembro de 1985, relativa à proteção dos consumidores no caso de contratos negociados fora dos estabelecimentos comerciais. O referido decreto-lei, constituiu, então, um passo muito importante na prossecução da política de defesa do consumidor, designadamente ao impor o cumprimento de deveres de informação pré-contratual perante o consumidor, o respeito de determinados requisitos quanto à celebração desses contratos e reconhecer a existência do direito de resolução, a exercer no prazo de sete dias úteis a contar da celebração do contrato. Foi também no âmbito deste mesmo decreto-lei que se definiu o conceito das «vendas por correspondência» e se proibiram as vendas «em cadeia», «em pirâmide» ou em «bola de neve», bem como as «vendas forçadas». Decorridos mais de 10 anos sobre a data de entrada em vigor do Decreto-Lei n.º 272/87, de 3 de abril, o surgimento de novas formas de venda e a necessidade de transposição de novo instrumento de direito europeu - a Diretiva n.º 97/7/CE, do Parlamento Europeu e do Conselho, de 20 de maio de 1997, relativa à proteção dos consumidores em matéria de contratos celebrados à distância - impuseram uma alteração aprofundada do regime jurídico aplicável às vendas ao domicílio e contratos equiparados.
 
-Assim, em 2001, foi publicado o Decreto-Lei n.º 143/2001, de 26 de abril, alterado pelos Decretos-Leis n.os 57/2008, de 26 de março, 82/2008, de 20 de maio e 317/2009, de 30 de outubro, que, transpondo para a ordem jurídica nacional a referida Diretiva n.º <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Diretiva da Comunidade Europeia">97/7/CE</a>, veio adequar o regime ao novo contexto económico, melhorando algumas soluções e abarcando novas modalidades de venda com vista a proteger direitos e interesses dos consumidores. O mencionado Decreto-Lei n.º 143/2001, de 26 de abril, consagrou não só as regras aplicáveis aos contratos celebrados à distância e aos contratos celebrados no domicílio, mas também considerou ilegais determinadas formas de venda de bens ou de prestação de serviços assentes em processos de aliciamento enganosos e revogou expressamente o Decreto-Lei n.º 272/87, de 3 de abril.
+Assim, em 2001, foi publicado o Decreto-Lei n.º 143/2001, de 26 de abril, alterado pelos Decretos-Leis n.os 57/2008, de 26 de março, 82/2008, de 20 de maio e 317/2009, de 30 de outubro, que, transpondo para a ordem jurídica nacional a referida Diretiva n.º 97/7/CE, veio adequar o regime ao novo contexto económico, melhorando algumas soluções e abarcando novas modalidades de venda com vista a proteger direitos e interesses dos consumidores. O mencionado Decreto-Lei n.º 143/2001, de 26 de abril, consagrou não só as regras aplicáveis aos contratos celebrados à distância e aos contratos celebrados no domicílio, mas também considerou ilegais determinadas formas de venda de bens ou de prestação de serviços assentes em processos de aliciamento enganosos e revogou expressamente o Decreto-Lei n.º 272/87, de 3 de abril.
 
 Nesse mesmo ano, a Comissão Europeia aprovou uma proposta de diretiva relativa aos direitos dos consumidores que visava alterar profundamente diversos regimes aplicáveis aos contratos de consumo. A negociação desta proposta de diretiva foi complexa e difícil dada a abrangência das matérias e o facto de consagrar o princípio comunitário da harmonização total.
 
-Concluída a negociação, foi publicada no Jornal Oficial da União Europeia a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0083" title="Link para Diretiva da Comunidade Europeia">2011/83/UE</a>, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva n.º <a href="eurlex.asp?ano=1993&id=393L0013" title="Link para Diretiva da Comunidade Europeia">93/13/CEE</a> do Conselho, e a Diretiva n.º <a href="eurlex.asp?ano=1999&id=399L0044" title="Link para Diretiva da Comunidade Europeia">1999/44/CE</a>, do Parlamento Europeu e do Conselho, e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1985&id=385L0577" title="Link para Diretiva da Comunidade Europeia">85/577/CEE</a>, do Conselho e a Diretiva n.º <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Diretiva da Comunidade Europeia">97/7/CE</a>, do Parlamento Europeu e do Conselho. Esta Diretiva tem por objetivo contribuir, graças à consecução de um elevado nível de defesa dos consumidores, para o bom funcionamento do mercado interno, aproximando as legislações dos Estados Membros, em especial, nas matérias relativas à informação pré-contratual, aos requisitos formais e ao direito de livre resolução nos contratos celebrados à distância, e nos contratos celebrados fora do estabelecimento comercial estabelecendo, para esse efeito, o referido princípio da harmonização total.
+Concluída a negociação, foi publicada no Jornal Oficial da União Europeia a Diretiva n.º 2011/83/UE, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva n.º 93/13/CEE do Conselho, e a Diretiva n.º 1999/44/CE, do Parlamento Europeu e do Conselho, e que revoga a Diretiva n.º 85/577/CEE, do Conselho e a Diretiva n.º 97/7/CE, do Parlamento Europeu e do Conselho. Esta Diretiva tem por objetivo contribuir, graças à consecução de um elevado nível de defesa dos consumidores, para o bom funcionamento do mercado interno, aproximando as legislações dos Estados Membros, em especial, nas matérias relativas à informação pré-contratual, aos requisitos formais e ao direito de livre resolução nos contratos celebrados à distância, e nos contratos celebrados fora do estabelecimento comercial estabelecendo, para esse efeito, o referido princípio da harmonização total.
 
-É, pois, neste contexto, que o presente decreto-lei transpõe para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0083" title="Link para Diretiva da Comunidade Europeia">2011/83/UE</a>, estabelecendo, desde logo, um conjunto de regras aplicáveis aos contratos celebrados à distância e aos contratos celebrados fora do estabelecimento.
+É, pois, neste contexto, que o presente decreto-lei transpõe para a ordem jurídica nacional a Diretiva n.º 2011/83/UE, estabelecendo, desde logo, um conjunto de regras aplicáveis aos contratos celebrados à distância e aos contratos celebrados fora do estabelecimento.
 
 O presente decreto-lei vem, desta forma, reformular as regras aplicáveis aos contratos celebrados à distância e aos contratos celebrados fora do estabelecimento revogando o Decreto-Lei n.º 143/2001, de 26 de abril, alterado pelos Decretos-Leis n.os 57/2008, de 26 de março, 82/2008, de 20 de maio, e 317/2009, de 30 de outubro.
 
@@ -287,7 +305,7 @@ Para facilitar o exercício deste direito, o fornecedor de bens ou prestador de 
 
 Ainda quanto ao direito de livre resolução, estabelece-se que, nos casos em que o consumidor pretenda que a prestação do serviço se inicie durante o prazo em que decorre o exercício daquele direito, o prestador do serviço deve exigir que o consumidor apresente um pedido expresso através de suporte duradouro, sendo que se o consumidor, ainda assim, vier a exercer o direito de livre resolução deve pagar um montante proporcional ao que for efetivamente prestado.
 
-O presente decreto-lei estabelece igualmente o novo regime aplicável aos contratos celebrados à distância e aos contratos celebrados fora do estabelecimento comercial, bem como a outras modalidades contratuais de fornecimento de bens ou serviços, incorporando a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0083" title="Link para Diretiva da Comunidade Europeia">2011/83/UE</a>, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, e mantendo, dentro do possível, soluções que se traduzem num elevado nível de proteção dos consumidores.
+O presente decreto-lei estabelece igualmente o novo regime aplicável aos contratos celebrados à distância e aos contratos celebrados fora do estabelecimento comercial, bem como a outras modalidades contratuais de fornecimento de bens ou serviços, incorporando a Diretiva n.º 2011/83/UE, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, e mantendo, dentro do possível, soluções que se traduzem num elevado nível de proteção dos consumidores.
 
 Foi promovida a audição do Conselho Nacional do Consumo.
 
@@ -299,7 +317,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei transpõe para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0083" title="Link para Diretiva da Comunidade Europeia">2011/83/UE</a>, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva n.º <a href="eurlex.asp?ano=1993&id=393L0013" title="Link para Diretiva da Comunidade Europeia">93/13/CEE</a>, do Conselho, e a Diretiva n.º <a href="eurlex.asp?ano=1999&id=399L0044" title="Link para Diretiva da Comunidade Europeia">1999/44/CE</a>, do Parlamento Europeu e do Conselho, e que revoga a Diretiva n.º <a href="eurlex.asp?ano=1985&id=385L0577" title="Link para Diretiva da Comunidade Europeia">85/577/CEE</a>, do Conselho, e a Diretiva n.º <a href="eurlex.asp?ano=1997&id=397L0007" title="Link para Diretiva da Comunidade Europeia">97/7/CE</a>, do Parlamento Europeu e do Conselho.
+O presente decreto-lei transpõe para a ordem jurídica nacional a Diretiva n.º 2011/83/UE, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva n.º 93/13/CEE, do Conselho, e a Diretiva n.º 1999/44/CE, do Parlamento Europeu e do Conselho, e que revoga a Diretiva n.º 85/577/CEE, do Conselho, e a Diretiva n.º 97/7/CE, do Parlamento Europeu e do Conselho.
 
 ###### Artigo 2.º — Âmbito
 

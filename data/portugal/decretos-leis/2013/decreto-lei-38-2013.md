@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/38/2013/p/cons/20200406/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-105778952
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-105778952
-  retrieved_at: '2026-10-22T12:10:03Z'
+  retrieved_at: '2026-12-18T10:24:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 86a706b93bbf29c3455ac8ad05068fa4df7b10b23dc5e98eee6de7a9d2a2214e
+  source_sha256: 907107cddee8d1a0ab9cc6a8fc488ebe58e1eee9142c22bfaaae3c2f719ed44c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:10:03Z'
+  generated_at: '2026-12-18T10:24:12Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-38-2013.versoes.json.
 reuse:
   status: permitted
@@ -185,6 +185,14 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dec/2011/278/oj
 - type: cites
+  target: celex:32011R1193
+  label: null
+  source: null
+- type: cites
+  target: celex:32012R0600
+  label: null
+  source: null
+- type: cites
   target: celex:32012R0601
   label: null
   source: http://data.europa.eu/eli/reg/2012/601/oj
@@ -192,6 +200,22 @@ relationships:
   target: eli:http://data.europa.eu/eli/reg/2011
   label: null
   source: http://data.europa.eu/eli/reg/2011
+- type: transposes
+  target: celex:31996L0061
+  label: null
+  source: null
+- type: transposes
+  target: celex:32003L0087
+  label: null
+  source: null
+- type: transposes
+  target: celex:32004L0101
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0029
+  label: null
+  source: null
 article_structure:
   article_count: 37
   section_count: 11
@@ -201,22 +225,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:10:03Z'
+  checked_at: '2026-12-18T10:24:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 38/2013
 
-Decreto-Lei n.º 38/2013
-
 de 15 de março
 
 As medidas relativas às alterações climáticas têm constituído um elemento fundamental da política de ambiente, com óbvias implicações no futuro próximo, tendo sido construído, neste âmbito, um edifício inovador de políticas e medidas, pelo qual se conseguiram introduzir importantes elementos de interação com os agentes económicos, numa verdadeira concretização da responsabilidade partilhada.
 
-Dentro desta temática, merece destaque o regime de comércio europeu de licenças de emissão de gases com efeito de estufa (CELE), criado pela Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, alterada, designadamente, pela Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0101" title="Link para Directiva da Comunidade Europeia">2004/101/CE</a>, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, que adotou o primeiro instrumento de mercado intracomunitário de regulação das emissões de gases com efeito de estufa (GEE), contribuindo decisivamente para a resolução deste problema.
+Dentro desta temática, merece destaque o regime de comércio europeu de licenças de emissão de gases com efeito de estufa (CELE), criado pela Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, alterada, designadamente, pela Diretiva n.º 2004/101/CE, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, que adotou o primeiro instrumento de mercado intracomunitário de regulação das emissões de gases com efeito de estufa (GEE), contribuindo decisivamente para a resolução deste problema.
 
-Mais recentemente, no âmbito do Pacote Clima-Energia, foi publicada a Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0029" title="Link para Directiva da Comunidade Europeia">2009/29/CE</a>, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, que altera a Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, a fim de melhorar e alargar o regime comunitário de comércio de licenças de emissão de gases com efeito de estufa, adiante designada por «nova diretiva CELE», a qual apresenta o quadro legal do CELE para o período a partir de 2013. No seguimento do Decreto-Lei n.º 252/2012, de 26 de novembro, o presente diploma conclui a transposição, para a ordem jurídica nacional, da mencionada Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0029" title="Link para Directiva da Comunidade Europeia">2009/29/CE</a>, tendo em vista justamente a execução do novo quadro legal do CELE em Portugal.
+Mais recentemente, no âmbito do Pacote Clima-Energia, foi publicada a Diretiva n.º 2009/29/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, que altera a Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, a fim de melhorar e alargar o regime comunitário de comércio de licenças de emissão de gases com efeito de estufa, adiante designada por «nova diretiva CELE», a qual apresenta o quadro legal do CELE para o período a partir de 2013. No seguimento do Decreto-Lei n.º 252/2012, de 26 de novembro, o presente diploma conclui a transposição, para a ordem jurídica nacional, da mencionada Diretiva n.º 2009/29/CE, tendo em vista justamente a execução do novo quadro legal do CELE em Portugal.
 
 A nova diretiva CELE prevê reduções das emissões de GEE a fim de contribuir para atingir os níveis considerados cientificamente necessários para evitar as alterações climáticas. Esta diretiva estabelece igualmente disposições de avaliação e aplicação do compromisso de redução de emissões superior a 20%, a aplicar após a aprovação pela Comunidade de um acordo internacional sobre as alterações climáticas.
 
@@ -226,21 +248,21 @@ Nos dois primeiros períodos de aplicação do CELE, relativos, respetivamente, 
 
 No período a partir de 2013, que agora se regulamenta, as regras mudam consideravelmente, verificando-se um alargamento do âmbito com a introdução de novos gases e sectores, sendo a quantidade total de licenças de emissão determinada a nível comunitário e a atribuição de licenças de emissão efetuada por leilão, mantendo-se marginalmente a atribuição gratuita, mediante recurso a benchmarks definidos a nível comunitário.
 
-A partir de 2013, a venda exclusivamente através de leilão deverá constituir a regra no sector da eletricidade, tendo em conta a sua capacidade para repercutir o aumento do custo do CO(índice 2), não devendo, por conseguinte, ser atribuídas licenças de emissão a título gratuito para a captura e o armazenamento de CO(índice 2), visto que o incentivo para tal decorre do facto de não ser exigida a devolução das licenças de emissão respeitantes a emissões armazenadas. A fim de evitar distorções da concorrência, os produtores de eletricidade podem receber licenças de emissão a título gratuito para o aquecimento e o arrefecimento urbanos e para a produção de calor ou de frio através de cogeração com elevado nível de eficiência, conforme definido na Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0008" title="Link para Directiva da Comunidade Europeia">2004/8/CE</a>, do Parlamento Europeu e do Conselho, de 11 de fevereiro de 2004, relativa à promoção da cogeração com base na procura de calor útil no mercado interno da energia e que altera a Diretiva n.º <a href="eurlex.asp?ano=1992&id=392L0042" title="Link para Directiva da Comunidade Europeia">92/42/CEE</a>, sempre que esteja prevista a atribuição de licenças de emissão a título gratuito a essa produção de calor em instalações noutros sectores.
+A partir de 2013, a venda exclusivamente através de leilão deverá constituir a regra no sector da eletricidade, tendo em conta a sua capacidade para repercutir o aumento do custo do CO(índice 2), não devendo, por conseguinte, ser atribuídas licenças de emissão a título gratuito para a captura e o armazenamento de CO(índice 2), visto que o incentivo para tal decorre do facto de não ser exigida a devolução das licenças de emissão respeitantes a emissões armazenadas. A fim de evitar distorções da concorrência, os produtores de eletricidade podem receber licenças de emissão a título gratuito para o aquecimento e o arrefecimento urbanos e para a produção de calor ou de frio através de cogeração com elevado nível de eficiência, conforme definido na Diretiva n.º 2004/8/CE, do Parlamento Europeu e do Conselho, de 11 de fevereiro de 2004, relativa à promoção da cogeração com base na procura de calor útil no mercado interno da energia e que altera a Diretiva n.º 92/42/CEE, sempre que esteja prevista a atribuição de licenças de emissão a título gratuito a essa produção de calor em instalações noutros sectores.
 
 Efetivamente, este instrumento aplica-se ao sector energético e a outros, como a produção e transformação de metais ferrosos, cimento, cal, indústria vidreira, cerâmica e produção de pasta de papel, papel e cartão, que representam sensivelmente quase metade das emissões de GEE ao nível nacional. É agora alargado a outras atividades, de que se destacam a produção de ácido nítrico, a produção de amoníaco e o armazenamento geológico de carbono.
 
 Com base na experiência dos períodos de aplicação anteriores e face aos diferentes níveis detetados de atribuição gratuita de licenças a instalações semelhantes nos diversos Estados-Membros, tornou-se evidente a inexistência de regras idênticas para as instalações abrangidas, o que pode conduzir a distorções da concorrência e gerar sentimentos de injustiça entre os operadores. A análise mostrou também que o método de atribuição mais comum, baseado nas emissões históricas - o denominado «grandfathering» - teve o efeito perverso de beneficiar principalmente as instalações que produzem mais emissões.
 
-Assim, o presente diploma consagra uma nova abordagem, harmonizada a nível da União Europeia, para a atribuição de licenças, estabelecendo um regime transitório de atribuição de licenças a título gratuito, baseado em benchmarks. A atribuição gratuita corresponderá inicialmente a 80% da quantidade determinada através da aplicação da metodologia harmonizada e diminuirá anualmente em quantidades iguais, resultando em 30% a atribuição gratuita em 2020, tendo em vista chegar a 0% - e, portanto, nenhuma atribuição gratuita - em 2027. A metodologia de alocação foi estipulada pela Decisão da Comissão n.º <a href="eurlex.asp?ano=2011&id=311D0278" title="Link para Decisão da Comunidade Europeia">2011/278/UE</a>, de 27 de abril de 2011, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003. É criada uma exceção para as instalações de sectores ou subsectores expostos a um elevado risco de deslocalização, designado, no âmbito do CELE, por risco significativo de fugas de carbono, nos termos da Decisão da Comissão n.º <a href="eurlex.asp?ano=2010&id=310D0002" title="Link para Decisão da Comunidade Europeia">2010/2/UE</a>, de 24 de dezembro de 2009, para as quais podem ser atribuídas anualmente até 100% da quantidade de licenças de emissão a título gratuito inicialmente determinadas.
+Assim, o presente diploma consagra uma nova abordagem, harmonizada a nível da União Europeia, para a atribuição de licenças, estabelecendo um regime transitório de atribuição de licenças a título gratuito, baseado em benchmarks. A atribuição gratuita corresponderá inicialmente a 80% da quantidade determinada através da aplicação da metodologia harmonizada e diminuirá anualmente em quantidades iguais, resultando em 30% a atribuição gratuita em 2020, tendo em vista chegar a 0% - e, portanto, nenhuma atribuição gratuita - em 2027. A metodologia de alocação foi estipulada pela Decisão da Comissão n.º 2011/278/UE, de 27 de abril de 2011, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003. É criada uma exceção para as instalações de sectores ou subsectores expostos a um elevado risco de deslocalização, designado, no âmbito do CELE, por risco significativo de fugas de carbono, nos termos da Decisão da Comissão n.º 2010/2/UE, de 24 de dezembro de 2009, para as quais podem ser atribuídas anualmente até 100% da quantidade de licenças de emissão a título gratuito inicialmente determinadas.
 
-Dispõe-se ainda que, como já mencionado, a partir de 2013, as licenças de emissão que não sejam atribuídas a título gratuito são leiloadas, procedendo-se à operacionalização das questões relacionadas com a utilização das receitas desses leilões, que constituem receita do Fundo Português de Carbono e devem ser aplicadas em ações que contribuam para um desenvolvimento assente numa economia competitiva e de baixo carbono, incluindo medidas de apoio às instalações abrangidas pelo regime CELE, à eficiência energética, à mobilidade sustentável e à adaptação às alterações climáticas, e para o cumprimento dos compromissos nacionais, europeus e internacionais em matéria de alterações climáticas. As regras de funcionamento dos leilões de licenças de emissão são definidas através do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010, e de legislação própria tendo em vista assegurar a sua plena execução no ordenamento interno.
+Dispõe-se ainda que, como já mencionado, a partir de 2013, as licenças de emissão que não sejam atribuídas a título gratuito são leiloadas, procedendo-se à operacionalização das questões relacionadas com a utilização das receitas desses leilões, que constituem receita do Fundo Português de Carbono e devem ser aplicadas em ações que contribuam para um desenvolvimento assente numa economia competitiva e de baixo carbono, incluindo medidas de apoio às instalações abrangidas pelo regime CELE, à eficiência energética, à mobilidade sustentável e à adaptação às alterações climáticas, e para o cumprimento dos compromissos nacionais, europeus e internacionais em matéria de alterações climáticas. As regras de funcionamento dos leilões de licenças de emissão são definidas através do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, e de legislação própria tendo em vista assegurar a sua plena execução no ordenamento interno.
 
-Por sua vez, os planos nacionais de atribuição de licenças de emissão são substituídos, no período 2013-2020, por uma lista de instalações abrangidas pelo regime CELE e o respetivo montante de licenças de emissão a atribuir a título gratuito - a «Lista NIMs» -, elaborada com base nos dados verificados e submetidos para o efeito pelas instalações existentes elegíveis para atribuição de licenças de emissão a título gratuito, nos termos da referida Decisão da Comissão n.º <a href="eurlex.asp?ano=2011&id=311D0278" title="Link para Decisão da Comunidade Europeia">2011/278/UE</a>, de 27 de abril de 2011. Esta lista estabelece, no entanto, alocações preliminares, sujeitas a alterações por motivos, por exemplo, de cessação parcial de atividade ou redução do nível de atividade abaixo de determinados limiares.
+Por sua vez, os planos nacionais de atribuição de licenças de emissão são substituídos, no período 2013-2020, por uma lista de instalações abrangidas pelo regime CELE e o respetivo montante de licenças de emissão a atribuir a título gratuito - a «Lista NIMs» -, elaborada com base nos dados verificados e submetidos para o efeito pelas instalações existentes elegíveis para atribuição de licenças de emissão a título gratuito, nos termos da referida Decisão da Comissão n.º 2011/278/UE, de 27 de abril de 2011. Esta lista estabelece, no entanto, alocações preliminares, sujeitas a alterações por motivos, por exemplo, de cessação parcial de atividade ou redução do nível de atividade abaixo de determinados limiares.
 
 A nova diretiva CELE, através do seu artigo 27.º, abre a possibilidade de cada Estado-Membro introduzir um procedimento nacional que permita a exclusão de pequenas instalações, sujeitas contudo a "medidas equivalentes" de redução de emissões. Esta opção será reavaliada no âmbito da legislação comunitária aplicável, tendo igualmente em consideração a experiência decorrente da vigência do presente diploma, em particular com a instituição de uma taxa incidente sobre as emissões de gases com efeito de estufa integrada na tributação à energia.
 
-A figura da reserva de licenças de emissão para novas instalações mantém-se, sendo no entanto o montante definido e gerido a nível comunitário, competindo à Agência Portuguesa do Ambiente, I.P. (APA, I.P.) rececionar os pedidos de acesso das novas instalações e remetê-los à Comissão Europeia após serem sujeitos a processo de verificação nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, relativo à monitorização e comunicação de informações relativas às emissões de gases com efeito de estufa nos termos da Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003.
+A figura da reserva de licenças de emissão para novas instalações mantém-se, sendo no entanto o montante definido e gerido a nível comunitário, competindo à Agência Portuguesa do Ambiente, I.P. (APA, I.P.) rececionar os pedidos de acesso das novas instalações e remetê-los à Comissão Europeia após serem sujeitos a processo de verificação nos termos do Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, relativo à monitorização e comunicação de informações relativas às emissões de gases com efeito de estufa nos termos da Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003.
 
 De notar, ainda, que o presente diploma procedeu a uma importante desmaterialização do procedimento de atribuição do título de emissão de gases com efeito de estufa e respetiva atualização, quando legalmente imposta, tornando-o mais ágil e simplificado, com claras vantagens para os operadores de instalações abrangidas pelo regime CELE. Em concreto, destaca-se a introdução do regime do deferimento tácito na atribuição e atualização do referido título.
 
@@ -254,13 +276,15 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 ### Capítulo I — Disposições gerais
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma transpõe para a ordem jurídica nacional a Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade e que altera a Diretiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>, do Conselho, alterada pela Diretiva n.º <a href="eurlex.asp?ano=2004&id=304L0101" title="Link para Directiva da Comunidade Europeia">2004/101/CE</a>, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, no que diz respeito aos mecanismos baseados em projetos do Protocolo de Quioto, pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0219" title="Link para Regulamento da Comunidade Europeia">219/2009</a>, do Parlamento Europeu e do Conselho, de 11 de março de 2009, e pela Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0029" title="Link para Directiva da Comunidade Europeia">2009/29/CE</a>, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, a fim de melhorar e alargar o regime comunitário de comércio de licenças de emissão de gases com efeito de estufa, doravante designado regime CELE.
+O presente diploma transpõe para a ordem jurídica nacional a Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade e que altera a Diretiva n.º 96/61/CE, do Conselho, alterada pela Diretiva n.º 2004/101/CE, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, no que diz respeito aos mecanismos baseados em projetos do Protocolo de Quioto, pelo Regulamento (CE) n.º 219/2009, do Parlamento Europeu e do Conselho, de 11 de março de 2009, e pela Diretiva n.º 2009/29/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, a fim de melhorar e alargar o regime comunitário de comércio de licenças de emissão de gases com efeito de estufa, doravante designado regime CELE.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -350,13 +374,13 @@ w) «Unidade de redução de emissões» ou «URE», uma unidade emitida nos ter
 
 1 - Compete à Agência Portuguesa do Ambiente, I.P., doravante designada APA, I.P., enquanto autoridade competente no âmbito do regime CELE:
 
-a) Assegurar a aplicação das disposições constantes do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, relativo à monitorização e comunicação de informações relativas às emissões de gases com efeito de estufa nos termos da Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003;
+a) Assegurar a aplicação das disposições constantes do Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, relativo à monitorização e comunicação de informações relativas às emissões de gases com efeito de estufa nos termos da Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003;
 
-b) Assegurar, em matéria da sua competência, a aplicação das disposições constantes do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa, nos termos da Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade;
+b) Assegurar, em matéria da sua competência, a aplicação das disposições constantes do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa, nos termos da Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade;
 
 c) Avaliar o pedido de TEGEE, apresentado pelo operador nos termos do artigo 7.º, e proceder à respetiva emissão;
 
-d) Atualizar os TEGEE em caso de alterações na respetiva instalação, de acordo com o previsto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia!">601/2012</a>, da Comissão, de 21 de junho de 2012, ou no nome e, ou, morada da instalação ou do operador;
+d) Atualizar os TEGEE em caso de alterações na respetiva instalação, de acordo com o previsto no Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, ou no nome e, ou, morada da instalação ou do operador;
 
 e) Avaliar o montante preliminar de licenças de emissão a atribuir gratuitamente a novas instalações ou a alterações significativas da capacidade, nos termos da portaria referida no n.º 1 do artigo 11.º, e respetiva notificação à Comissão Europeia, se aplicável;
 
@@ -374,13 +398,13 @@ k) Colocar à disposição do público, de acordo com a Lei n.º 19/2006, de 12 
 
 l) Elaborar e enviar à Comissão Europeia o relatório anual sobre a aplicação do presente diploma;
 
-m) Atualizar, sempre que necessário, a lista com a alocação de licenças de emissão gratuitas, tendo nomeadamente em consideração, nos casos aplicáveis, as alterações à Decisão n.º <a href="eurlex.asp?ano=2010&id=310D0002" title="Link para Decisão da Comunidade Europeia">2010/2/UE</a>, de 24 de dezembro de 2009, que estabelece, nos termos da Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a> do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, uma lista dos sectores e subsectores considerados expostos a um risco significativo de fuga de carbono;
+m) Atualizar, sempre que necessário, a lista com a alocação de licenças de emissão gratuitas, tendo nomeadamente em consideração, nos casos aplicáveis, as alterações à Decisão n.º 2010/2/UE, de 24 de dezembro de 2009, que estabelece, nos termos da Diretiva n.º 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, uma lista dos sectores e subsectores considerados expostos a um risco significativo de fuga de carbono;
 
 n) Avaliar as cessações totais ou parciais de atividade das instalações, nos termos da portaria referida no n.º 1 do artigo 11.º, e respetiva notificação à Comissão Europeia, se aplicável.
 
-2 - Compete à APA, I.P., enquanto administrador nacional do Registo Português de Licenças de Emissão, integrado no Registo da União, estabelecido pelo Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011:
+2 - Compete à APA, I.P., enquanto administrador nacional do Registo Português de Licenças de Emissão, integrado no Registo da União, estabelecido pelo Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011:
 
-a) Assegurar a aplicação das disposições constantes do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011;
+a) Assegurar a aplicação das disposições constantes do Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011;
 
 b) Assegurar a gestão das contas nacionais no Registo Português de Licenças de Emissão.
 
@@ -434,11 +458,11 @@ c) Descrição das matérias-primas e das matérias secundárias suscetíveis de
 
 d) Descrição das fontes de emissão de GEE;
 
-e) Descrição da metodologia de monitorização e comunicação de informações sobre emissões, bem como todos os restantes elementos exigidos de acordo com o Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012;
+e) Descrição da metodologia de monitorização e comunicação de informações sobre emissões, bem como todos os restantes elementos exigidos de acordo com o Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012;
 
 f) Resumo não técnico dos elementos referidos nas alíneas anteriores.
 
-2 - O pedido de TEGEE é apresentado pelo operador junto da entidade competente pelo respetivo processo de licenciamento da atividade, mediante preenchimento de modelo próprio elaborado pela Comissão Europeia nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, e disponibilizado pela APA, I.P., no seu sítio na Internet.
+2 - O pedido de TEGEE é apresentado pelo operador junto da entidade competente pelo respetivo processo de licenciamento da atividade, mediante preenchimento de modelo próprio elaborado pela Comissão Europeia nos termos do Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, e disponibilizado pela APA, I.P., no seu sítio na Internet.
 
 3 - A entidade competente prevista no número anterior remete o pedido de TEGEE à APA, I.P., acompanhado do respetivo parecer no prazo de 10 dias úteis, sem prejuízo de outros prazos e procedimentos definidos em legislação específica relativa a licenciamento.
 
@@ -448,13 +472,13 @@ f) Resumo não técnico dos elementos referidos nas alíneas anteriores.
 
 6 - Decorrido o prazo para decisão sobre o pedido ou atualização do TEGEE, nos termos do n.º 4, sem que sobre o mesmo exista decisão expressa, considera-se tacitamente deferida a pretensão do operador, constituindo o comprovativo de entrega do pedido de TEGEE ou da respetiva atualização regularmente instruídos, acompanhado do comprovativo do pagamento da taxa devida, título bastante para os efeitos do artigo anterior.
 
-7 - Nas situações previstas no número anterior, a APA, I.P., deve comunicar ao operador a eventual não observância pelo respetivo plano de monitorização dos requisitos definidos no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, bem como a forma de a corrigir.
+7 - Nas situações previstas no número anterior, a APA, I.P., deve comunicar ao operador a eventual não observância pelo respetivo plano de monitorização dos requisitos definidos no Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, bem como a forma de a corrigir.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
 ###### Artigo 8.º — Condições, conteúdo e validade do TEGEE
 
-1 - A APA, I.P., emite o TEGEE, que permite a emissão dos gases constantes do anexo I, para uma parte ou para a totalidade da instalação, mediante prova de que o operador é capaz de monitorizar e comunicar as informações relativas a emissões de acordo com o Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012.
+1 - A APA, I.P., emite o TEGEE, que permite a emissão dos gases constantes do anexo I, para uma parte ou para a totalidade da instalação, mediante prova de que o operador é capaz de monitorizar e comunicar as informações relativas a emissões de acordo com o Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012.
 
 2 - O TEGEE pode abranger uma ou mais instalações no mesmo local, exploradas pelo mesmo operador.
 
@@ -472,7 +496,7 @@ c) Indicação das regras de comunicação de informações relativas a dados de
 
 d) Indicação da obrigação de devolver à APA, I.P., as licenças de emissão correspondentes ao total das emissões da instalação em cada ano civil, verificadas em conformidade com o artigo 23.º, no prazo de quatro meses a contar do termo do ano em causa;
 
-e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012.
+e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012.
 
 6 - O TEGEE é revogado pela APA, I.P., nas situações em que se verifique o encerramento da instalação, a caducidade do licenciamento, bem como a dispensa da sua obrigatoriedade, nomeadamente, por diminuição da capacidade instalada para valores inferiores aos fixados no anexo II.
 
@@ -490,7 +514,7 @@ e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (U
 
 4 - No caso de alteração das instalações, o disposto nos n.os 2 e 3 não prejudica as obrigações decorrentes de outros regimes legais aplicáveis.
 
-5 - Tratando-se de alterações não significativas da instalação nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, os operadores procedem à necessária alteração do plano de monitorização mencionado na alínea e) do n.º 5 do artigo anterior.
+5 - Tratando-se de alterações não significativas da instalação nos termos do Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, os operadores procedem à necessária alteração do plano de monitorização mencionado na alínea e) do n.º 5 do artigo anterior.
 
 6 - As alterações ao plano de monitorização efetuadas nos termos do número anterior são comunicadas à APA, I.P., durante os meses de junho e dezembro, consoante ocorram, respetivamente, no primeiro ou no segundo semestre do ano a que dizem respeito.
 
@@ -498,7 +522,7 @@ e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (U
 
 8 - Por aplicação do disposto no número anterior, quaisquer alterações efetivas que constituam uma redução significativa da capacidade de uma subinstalação ou a cessação parcial das atividades de uma instalação, devem ser sujeitas a procedimento de verificação por verificador acreditado, nos termos do artigo 23.º, previamente à sua comunicação à APA, I.P..
 
-9 - A comunicação da informação referida nos n.os 7 e 8 é apresentada pelo operador mediante preenchimento de modelo próprio elaborado pela Comissão Europeia, nos termos da Decisão da Comissão n.º <a href="eurlex.asp?ano=2011&id=311D0278" title="Link para Decisão da Comunidade Europeia">2011/278/UE</a>, de 27 de abril de 2011, e disponibilizado pela APA, I.P., no seu sítio na Internet.
+9 - A comunicação da informação referida nos n.os 7 e 8 é apresentada pelo operador mediante preenchimento de modelo próprio elaborado pela Comissão Europeia, nos termos da Decisão da Comissão n.º 2011/278/UE, de 27 de abril de 2011, e disponibilizado pela APA, I.P., no seu sítio na Internet.
 
 10 - A obrigação prevista no n.º 7 é aplicável ao ano de 2012, nos termos a definir pela APA, I.P..
 
@@ -524,15 +548,15 @@ e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (U
 
 ###### Artigo 11.º — Regras para atribuição de licenças de emissão gratuitas
 
-1 - Para o período com início a 1 de janeiro de 2013, o método de cálculo para efeitos de atribuição de licenças de emissão gratuitas às instalações abrangidas pelo regime CELE tem por base as medidas de execução plenamente harmonizadas que estabelecem parâmetros de referência (benchmark) ex ante, a nível comunitário, estabelecidas na Decisão da Comissão n.º <a href="eurlex.asp?ano=2011&id=311D0278" title="Link para Decisão da Comunidade Europeia">2011/278/UE</a>, de 27 de abril de 2011, sobre Regras Harmonizadas para a Atribuição de Licenças de Emissão Gratuitas, conforme portaria dos membros do Governo responsáveis pelas áreas da economia e do ambiente.
+1 - Para o período com início a 1 de janeiro de 2013, o método de cálculo para efeitos de atribuição de licenças de emissão gratuitas às instalações abrangidas pelo regime CELE tem por base as medidas de execução plenamente harmonizadas que estabelecem parâmetros de referência (benchmark) ex ante, a nível comunitário, estabelecidas na Decisão da Comissão n.º 2011/278/UE, de 27 de abril de 2011, sobre Regras Harmonizadas para a Atribuição de Licenças de Emissão Gratuitas, conforme portaria dos membros do Governo responsáveis pelas áreas da economia e do ambiente.
 
-2 - A quantidade absoluta de licenças de emissão a nível comunitário para 2013 é estipulada pela Decisão da Comissão n.º <a href="eurlex.asp?ano=2010&id=310D0634" title="Link para Decisão da Comunidade Europeia">2010/634/UE</a>, de 22 de outubro de 2010.
+2 - A quantidade absoluta de licenças de emissão a nível comunitário para 2013 é estipulada pela Decisão da Comissão n.º 2010/634/UE, de 22 de outubro de 2010.
 
 3 - A quantidade de licenças de emissão emitidas anualmente a partir de 2013 deve diminuir de forma linear a partir do ponto médio do período de 2008 a 2012 por um fator linear de 1,74% em comparação com a quantidade anual total média de licenças emitida pelos Estados-Membros ao abrigo das decisões da Comissão Europeia relativas aos seus planos nacionais de atribuição para o período de 2008 a 2012.
 
 4 - O montante de licenças de emissão disponível para atribuição gratuita em 2013 corresponde a 80% do montante determinado ao abrigo do número anterior, e deve diminuir anualmente em quantidades iguais até atingir 30% de atribuições a título gratuito em 2020, com vista a alcançar a eliminação total destas em 2027.
 
-5 - Excetuam-se do disposto no número anterior as instalações de sectores ou subsectores expostos a um risco significativo de fugas de carbono, nos termos da Decisão da Comissão n.º <a href="eurlex.asp?ano=2010&id=310D0002" title="Link para Decisão da Comunidade Europeia">2010/2/UE</a>, de 24 de dezembro de 2009, para as quais devem ser atribuídas anualmente até 100% da quantidade de licenças de emissão a título gratuito inicialmente determinada de acordo com o previsto no artigo anterior.
+5 - Excetuam-se do disposto no número anterior as instalações de sectores ou subsectores expostos a um risco significativo de fugas de carbono, nos termos da Decisão da Comissão n.º 2010/2/UE, de 24 de dezembro de 2009, para as quais devem ser atribuídas anualmente até 100% da quantidade de licenças de emissão a título gratuito inicialmente determinada de acordo com o previsto no artigo anterior.
 
 6 - Para além da atribuição de licenças gratuitas nos termos do número anterior, podem ser adotadas medidas a favor de sectores e subsectores expostos a riscos de fuga de carbono, nos termos da Comunicação da Comissão n.º 2012/C188/04, de 27 de junho de 2012, respeitante às orientações relativas a determinadas medidas de auxílio estatal no âmbito do regime CELE, mediante portaria dos membros do Governo responsáveis pelas áreas das finanças, da economia e do ambiente, a aprovar no prazo de 90 dias a contar da entrada em vigor do presente diploma.
 
@@ -564,7 +588,7 @@ c) Se o nível de atividade da subinstalação em apreço sofrer uma redução d
 
 6 - Qualquer situação de cessação parcial das atividades da instalação referida nos números anteriores não isenta o operador das obrigações decorrentes da aplicação do presente diploma, nomeadamente do cumprimento do disposto nos artigos 19.º e 22.º.
 
-7 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010.
+7 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -610,7 +634,7 @@ c) A instalação beneficiar de manutenção regular.
 
 8 - O operador da instalação na qual se tenha verificado uma paragem total do regime de funcionamento continua sujeito às obrigações constantes do presente diploma, nomeadamente ao cumprimento do disposto nos artigos 19.º e 22.º, relativamente ao período em que a instalação esteve em exercício da atividade.
 
-9 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010.
+9 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -642,7 +666,7 @@ a) Que sejam considerados «novo operador», conforme a definição constante da
 
 b) Em cuja instalação ocorra uma extensão significativa da capacidade, conforme a definição constante da alínea f) do artigo 2.º.
 
-3 - O acesso à reserva é requerido pelo operador utilizando o modelo próprio elaborado pela Comissão Europeia, nos termos da Decisão da Comissão n.º <a href="eurlex.asp?ano=2011&id=311D0278" title="Link para Decisão da Comunidade Europeia">2011/278/UE</a>, de 27 de abril de 2011, e disponibilizado pela APA, I.P., no seu sítio na Internet.
+3 - O acesso à reserva é requerido pelo operador utilizando o modelo próprio elaborado pela Comissão Europeia, nos termos da Decisão da Comissão n.º 2011/278/UE, de 27 de abril de 2011, e disponibilizado pela APA, I.P., no seu sítio na Internet.
 
 4 - A submissão à APA, I.P., do pedido de acesso à reserva, previamente sujeito a verificação por verificador independente, deve ocorrer, obrigatoriamente, até 1 ano após o início, consoante o caso, do funcionamento normal ou do início do funcionamento modificado da instalação ou da subinstalação.
 
@@ -652,7 +676,7 @@ b) Em cuja instalação ocorra uma extensão significativa da capacidade, confor
 
 7 - As regras para operacionalização dos procedimentos previstos no presente artigo são estabelecidas na portaria referida no n.º 1 do artigo 11.º.
 
-8 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010.
+8 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -710,7 +734,7 @@ a) Entre pessoas no interior da União Europeia;
 
 b) Entre pessoas no interior da União Europeia e pessoas de países terceiros, com os quais a União Europeia tenha celebrado acordos de reconhecimento mútuo de licenças de emissão.
 
-3 - As licenças de emissão concedidas por autoridade competente de outro Estado-Membro, em cumprimento da Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, são equiparadas às licenças de emissão concedidas pela APA, I.P., nos termos do presente diploma.
+3 - As licenças de emissão concedidas por autoridade competente de outro Estado-Membro, em cumprimento da Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, são equiparadas às licenças de emissão concedidas pela APA, I.P., nos termos do presente diploma.
 
 4 - O operador deve devolver as licenças de emissão correspondentes ao total das emissões dessa instalação durante o ano civil anterior, tal como verificadas nos termos do artigo 23.º, até 30 de abril de cada ano, procedendo a APA, I.P., à sua subsequente anulação.
 
@@ -720,7 +744,7 @@ b) Entre pessoas no interior da União Europeia e pessoas de países terceiros, 
 
 7 - As licenças de emissão podem, a qualquer momento, ser anuladas a pedido do seu titular.
 
-8 - As formalidades relativas à transferência, reconhecimento, devolução e anulação de licenças são as definidas pelo Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011.
+8 - As formalidades relativas à transferência, reconhecimento, devolução e anulação de licenças são as definidas pelo Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -734,17 +758,17 @@ b) Entre pessoas no interior da União Europeia e pessoas de países terceiros, 
 
 ###### Artigo 21.º — Registo
 
-1 - A criação e manutenção de um registo de dados normalizado protegido, que garanta uma contabilidade precisa sobre a concessão, detenção e transferência e anulação de licenças de emissão, rege-se pelo Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011.
+1 - A criação e manutenção de um registo de dados normalizado protegido, que garanta uma contabilidade precisa sobre a concessão, detenção e transferência e anulação de licenças de emissão, rege-se pelo Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011.
 
 2 - O registo de dados normalizado e seguro designa-se «Registo Português de Licenças de Emissão integrado no Registo da União», encontrando-se disponível na Internet.
 
 3 - A Direção-Geral de Energia e Geologia (DGEG) tem acesso aos dados relativos à concessão, detenção, transferência e anulação de licenças de emissão, mediante procedimento a estabelecer por protocolo a celebrar com a APA, I.P..
 
-4 - Qualquer operador de instalação que desenvolva atividades constantes do anexo II, para o qual tenha sido emitido um TEGEE, tem de possuir conta no «Registo Português de Licenças de Emissão integrado no Registo da União», nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011.
+4 - Qualquer operador de instalação que desenvolva atividades constantes do anexo II, para o qual tenha sido emitido um TEGEE, tem de possuir conta no «Registo Português de Licenças de Emissão integrado no Registo da União», nos termos do Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011.
 
 5 - O procedimento para a instrução do processo de abertura da conta referida no número anterior encontra-se publicitado no sítio na Internet da APA, I.P..
 
-6 - Na sequência da revogação do TEGEE, a APA, I.P., deve proceder ao encerramento da conta de depósito de operador de uma instalação, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011.
+6 - Na sequência da revogação do TEGEE, a APA, I.P., deve proceder ao encerramento da conta de depósito de operador de uma instalação, nos termos do Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011.
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
@@ -754,9 +778,9 @@ b) Entre pessoas no interior da União Europeia e pessoas de países terceiros, 
 
 ###### Artigo 22.º — Orientações para a monitorização e a comunicação de informações
 
-1 - Os operadores de instalações que, no período 2013-2020, desenvolvam qualquer atividade constante do anexo II, e de que resultem emissões de GEE, monitorizam e comunicam as respetivas emissões de acordo com as orientações gerais e as orientações específicas para cada atividade, fixadas em conformidade com o Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012.
+1 - Os operadores de instalações que, no período 2013-2020, desenvolvam qualquer atividade constante do anexo II, e de que resultem emissões de GEE, monitorizam e comunicam as respetivas emissões de acordo com as orientações gerais e as orientações específicas para cada atividade, fixadas em conformidade com o Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012.
 
-2 - A metodologia de monitorização de emissões aplicável a cada instalação é definida no respetivo plano de monitorização nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, podendo ser alterada de acordo com o previsto no artigo 9.º.
+2 - A metodologia de monitorização de emissões aplicável a cada instalação é definida no respetivo plano de monitorização nos termos do Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, podendo ser alterada de acordo com o previsto no artigo 9.º.
 
 3 - O operador deve enviar à APA, I.P., até 31 de março, um relatório, devidamente verificado nos termos do n.º 1 do artigo seguinte, que contenha as informações relativas às emissões da instalação ocorridas no ano civil anterior.
 
@@ -764,11 +788,11 @@ b) Entre pessoas no interior da União Europeia e pessoas de países terceiros, 
 
 ###### Artigo 23.º — Verificação
 
-1 - O relatório de emissões da instalação apresentado pelo operador, nos termos do n.º 3 do artigo anterior, é verificado por verificadores acreditados, em conformidade com os critérios estabelecidos no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0600" title="Link para Regulamento da Comunidade Europeia">600/2012</a>, da Comissão, de 21 de junho de 2012, relativo à verificação dos relatórios respeitantes às emissões de GEE e às toneladas-quilómetro e à acreditação de verificadores em conformidade com a Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0087" title="Link para Directiva da Comunidade Europeia">2003/87/CE</a>, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003.
+1 - O relatório de emissões da instalação apresentado pelo operador, nos termos do n.º 3 do artigo anterior, é verificado por verificadores acreditados, em conformidade com os critérios estabelecidos no Regulamento (UE) n.º 600/2012, da Comissão, de 21 de junho de 2012, relativo à verificação dos relatórios respeitantes às emissões de GEE e às toneladas-quilómetro e à acreditação de verificadores em conformidade com a Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003.
 
-2 - Os requisitos e condições de exercício da atividade de verificador são os definidos no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0600" title="Link para Regulamento da Comunidade Europeia">600/2012</a>, da Comissão, de 21 de junho de 2012, e na regulamentação própria aplicável.
+2 - Os requisitos e condições de exercício da atividade de verificador são os definidos no Regulamento (UE) n.º 600/2012, da Comissão, de 21 de junho de 2012, e na regulamentação própria aplicável.
 
-3 - A partir de 31 de março, a APA, I.P., impede a possibilidade de ocorrência de transferência de licenças de emissão, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011, por parte do operador da instalação cujo relatório de emissões não tenha sido entregue ou não tenha sido considerado satisfatório pelo verificador, até que o mesmo seja considerado satisfatório e entregue na APA, I.P..
+3 - A partir de 31 de março, a APA, I.P., impede a possibilidade de ocorrência de transferência de licenças de emissão, nos termos do Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011, por parte do operador da instalação cujo relatório de emissões não tenha sido entregue ou não tenha sido considerado satisfatório pelo verificador, até que o mesmo seja considerado satisfatório e entregue na APA, I.P..
 
 4 - A APA, I.P., pode ainda, no caso de o relatório ter sido considerado satisfatório, requerer a sua análise, para avaliação, assistindo-lhe a faculdade de o considerar não satisfatório, com as consequências previstas no número anterior.
 
@@ -834,9 +858,9 @@ c) A violação da obrigação de monitorização das emissões, nos termos prev
 
 d) A violação da obrigação de envio do relatório contendo as informações relativas às emissões da instalação, nos termos previstos no n.º 3 do artigo 22.º;
 
-e) A violação da obrigação de manter atualizada a informação relativa aos dados do operador e da instalação nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011;
+e) A violação da obrigação de manter atualizada a informação relativa aos dados do operador e da instalação nos termos do Regulamento (UE) n.º 1193/2011, da Comissão, de 18 de novembro de 2011;
 
-f) A violação da obrigação de comunicação das alterações significativas ao TEGEE ao abrigo dos n.os 1, 2 e 3 do artigo 15.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012.
+f) A violação da obrigação de comunicação das alterações significativas ao TEGEE ao abrigo dos n.os 1, 2 e 3 do artigo 15.º do Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012.
 
 3 - Constituem contraordenação ambiental leve, punível nos termos da Lei n.º 50/2006, de 29 de agosto, as seguintes condutas:
 
@@ -844,7 +868,7 @@ a) O incumprimento dos requisitos de monitorização constantes do TEGEE, de aco
 
 b) O incumprimento do prazo para envio do relatório contendo as informações relativas às emissões da instalação, de acordo com o previsto no n.º 3 do artigo 22.º;
 
-c) A violação da obrigação de envio do relatório de melhoria, nos termos previstos no n.º 1 do artigo 69.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a> da Comissão, de 21 de junho de 2012, sem prejuízo do disposto no n.º 3 do artigo 47.º do mesmo regulamento.
+c) A violação da obrigação de envio do relatório de melhoria, nos termos previstos no n.º 1 do artigo 69.º do Regulamento (UE) n.º 601/2012 da Comissão, de 21 de junho de 2012, sem prejuízo do disposto no n.º 3 do artigo 47.º do mesmo regulamento.
 
 4 - A tentativa e a negligência são puníveis.
 

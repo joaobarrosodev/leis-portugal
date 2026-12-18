@@ -76,18 +76,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/102/2011/p/cons/20160330/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-58908554
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-58908554
-  retrieved_at: '2026-10-22T11:56:23Z'
+  retrieved_at: '2026-12-18T10:22:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 902f5fa200a8189c52e3539eced4ab0b1acfb13648bc6cb083d95fa95d92a9ad
+  source_sha256: 564a1807fc0e623c751df305cc680de78a8e99f0bf8df01f7daad1dc973c9fc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:23Z'
+  generated_at: '2026-12-18T10:22:42Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-102-2011.versoes.json.
 reuse:
   status: permitted
@@ -136,14 +136,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:23Z'
+  checked_at: '2026-12-18T10:22:42Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 102/2011
-
-Decreto-Lei n.º 102/2011
 
 de 30 de Setembro
 
@@ -151,7 +149,7 @@ O Decreto-Lei n.º 138-A/2010, de 28 de Dezembro, e o Decreto-Lei n.º 101/2011,
 
 Procurou-se, pois, tornar efectiva a garantia de acesso de todos os consumidores aos bens essenciais que, hoje em dia, a energia eléctrica e o gás natural inequivocamente constituem, através da promoção, para os grupos sociais que se encontrem em situação economicamente mais vulnerável, de uma tendencial estabilidade tarifária mediante a concessão de descontos nas tarifas de acesso às redes.
 
-A prossecução destes objectivos decorre, aliás, também do Terceiro Pacote da Energia da União Europeia (Directivas n.os <a href="eurlex.asp?ano=2009&id=309L0072" title="Link para Directiva da Comunidade Europeia">2009/72/CE</a> e <a href="eurlex.asp?ano=2009&id=309L0073" title="Link para Directiva da Comunidade Europeia">2009/73/CE</a>, do Parlamento Europeu e do Conselho, de 13 de Julho) que, estabelecendo regras comuns para os mercados internos de electricidade e de gás natural, obriga à adopção de medidas de protecção dos consumidores vulneráveis.
+A prossecução destes objectivos decorre, aliás, também do Terceiro Pacote da Energia da União Europeia (Directivas n.os 2009/72/CE e 2009/73/CE, do Parlamento Europeu e do Conselho, de 13 de Julho) que, estabelecendo regras comuns para os mercados internos de electricidade e de gás natural, obriga à adopção de medidas de protecção dos consumidores vulneráveis.
 
 Face à actual conjuntura financeira e económica, é necessário adoptar medidas adicionais e complementares de protecção dos consumidores, tendo em conta, nomeadamente, o significativo aumento do preço do fornecimento de gás natural e de electricidade e os efeitos das medidas necessárias para consolidação das contas públicas e o relançamento da economia nacional, especialmente sentidos no universo de consumidores mais vulnerável.
 
@@ -166,6 +164,8 @@ Foi promovida a audição do Conselho Nacional do Consumo, que optou por se mani
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 215.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 ### Capítulo I — Disposições gerais
 

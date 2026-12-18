@@ -1227,7 +1227,8 @@
     "169619760",
     "896827433",
     "897100860"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -1237,7 +1238,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 232-A/2008\n\nde 11 de Março\n\nO Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2005&id=305R1698\" title=\"Link para Regulamento da Comunidade Europeia\">1698/2005</a>, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.\n\nA medida n.º 2.4, designada «Intervenções territoriais integradas», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, visa promover uma gestão dos sistemas agrícolas e florestais adequada à conservação de valores de biodiversidade e de manutenção da paisagem em áreas designadas da Rede Natura e na Zona Demarcada do Douro.\n\nOs pagamentos agro-ambientais e silvo-ambientais visam remunerar o serviço de conservação ou de manutenção da paisagem prestado.\n\nAssim:\n\nManda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do disposto no n.º 3 do artigo 4.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, o seguinte:"
+   "markdown": "de 11 de Março\n\nO Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro, que estabelece as regras gerais do apoio ao desenvolvimento rural sustentável, tem como objectivo, designadamente, a melhoria do ambiente e da paisagem rural.\n\nA medida n.º 2.4, designada «Intervenções territoriais integradas», do Programa de Desenvolvimento Rural do Continente, designado por PRODER, visa promover uma gestão dos sistemas agrícolas e florestais adequada à conservação de valores de biodiversidade e de manutenção da paisagem em áreas designadas da Rede Natura e na Zona Demarcada do Douro.\n\nOs pagamentos agro-ambientais e silvo-ambientais visam remunerar o serviço de conservação ou de manutenção da paisagem prestado.\n\nAssim:\n\nManda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do disposto no n.º 3 do artigo 4.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, o seguinte:"
   },
   "169617330": {
    "fragment_id": "169616806",
@@ -1317,7 +1318,7 @@
    "heading": "Artigo 5.º — Condicionalidade",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 5.º — Condicionalidade\n\nOs apoios previstos no presente Regulamento estão subordinados ao cumprimento, em toda a exploração agrícola, dos seguintes requisitos:\n\na) Requisitos legais de gestão e boas condições agrícolas e ambientais em conformidade com os artigos 4.º e 5.º e anexos iii e iv do Regulamento (CE) n.º <a href=\"eurlex.asp?ano=2003&id=303R1782\" title=\"Link para Regulamento da Comunidade Europeia\">1782/2003</a>, do Conselho, e correspondente legislação nacional;\n\nb) Adequada formação do aplicador de produtos fitofarmacêuticos, expressos no Decreto-Lei n.º 173/2005, de 21 de Outubro;\n\nc) Requisitos das zonas classificadas como de protecção às captações de água para abastecimento público, expressos no Decreto-Lei n.º 382/99, de 22 de Setembro."
+   "markdown": "###### Artigo 5.º — Condicionalidade\n\nOs apoios previstos no presente Regulamento estão subordinados ao cumprimento, em toda a exploração agrícola, dos seguintes requisitos:\n\na) Requisitos legais de gestão e boas condições agrícolas e ambientais em conformidade com os artigos 4.º e 5.º e anexos iii e iv do Regulamento (CE) n.º 1782/2003, do Conselho, e correspondente legislação nacional;\n\nb) Adequada formação do aplicador de produtos fitofarmacêuticos, expressos no Decreto-Lei n.º 173/2005, de 21 de Outubro;\n\nc) Requisitos das zonas classificadas como de protecção às captações de água para abastecimento público, expressos no Decreto-Lei n.º 382/99, de 22 de Setembro."
   },
   "169617341": {
    "fragment_id": "169616817",

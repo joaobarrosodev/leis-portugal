@@ -70,18 +70,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/28/2007/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156246154
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-156246154
-  retrieved_at: '2026-10-22T12:38:11Z'
+  retrieved_at: '2026-12-18T10:16:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d6713b596ed58f8425518e3e8cb71c362ce58f3e2b8cbc0e8863c21d1135e3e9
+  source_sha256: 118e68560aed5e2675b3b1cefd73697b0d8ee2276ae89adeb08a517ed1c2bece
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:38:11Z'
+  generated_at: '2026-12-18T10:16:46Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-28-2007.versoes.json.
 reuse:
   status: permitted
@@ -114,6 +114,10 @@ relationships:
   target: celex:31998L0034
   label: null
   source: http://data.europa.eu/eli/dir/1998/34/oj
+- type: transposes
+  target: celex:31989L0106
+  label: null
+  source: null
 article_structure:
   article_count: 10
   section_count: 0
@@ -123,24 +127,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:38:11Z'
+  checked_at: '2026-12-18T10:16:46Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 28/2007
 
-Decreto-Lei n.º 28/2007
-
-de 12 de Fevereiro
-
 De forma a garantir a protecção eficaz e a segurança de pessoas e bens impõe-se que os empreendimentos de construção, incluindo os edifícios e outras obras de construção e de engenharia civil, devam ser concebidos e realizados de modo a satisfazer determinadas exigências essenciais, o que implica a não utilização de produtos de construção cujas características, por inadequadas, as possam comprometer.
 
 O Decreto-Lei n.º 349-C/83, de 30 de Julho, que aprovou o Regulamento de Estruturas de Betão Armado e Pré-Esforçado, correspondeu a uma etapa importante no progresso dos conhecimentos, reflectindo a actividade internacional neste domínio.
 
-No sentido de aproximar as disposições legislativas, regulamentares e administrativas dos Estados membros no que respeita aos produtos de construção, foi igualmente adoptada a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a>, do Conselho, de 21 de Dezembro de 1988, transposta para o direito interno pelo Decreto-Lei n.º 113/93, de 10 de Abril, que definiu procedimentos a adoptar com vista a garantir que os produtos de construção sejam adequados ao fim a que se destinam e possam vir a ser colocados no mercado com a marcação CE.
+No sentido de aproximar as disposições legislativas, regulamentares e administrativas dos Estados membros no que respeita aos produtos de construção, foi igualmente adoptada a Directiva n.º 89/106/CEE, do Conselho, de 21 de Dezembro de 1988, transposta para o direito interno pelo Decreto-Lei n.º 113/93, de 10 de Abril, que definiu procedimentos a adoptar com vista a garantir que os produtos de construção sejam adequados ao fim a que se destinam e possam vir a ser colocados no mercado com a marcação CE.
 
-O n.º 3 do artigo 3.º do Decreto-Lei n.º 113/93, de 10 de Abril, estabelece que, na ausência de normas harmonizadas e de aprovações técnicas europeias, os produtos que satisfaçam disposições nacionais conformes com o <a href="eurlex/ec_cons_treaty_pt.asp">Tratado CEE</a> podem ser colocados no mercado, embora sem marcação CE.
+O n.º 3 do artigo 3.º do Decreto-Lei n.º 113/93, de 10 de Abril, estabelece que, na ausência de normas harmonizadas e de aprovações técnicas europeias, os produtos que satisfaçam disposições nacionais conformes com o Tratado CEE podem ser colocados no mercado, embora sem marcação CE.
 
 Foi neste enquadramento que oportunamente se aprovou o Decreto-Lei n.º 128/99, de 21 de Abril, relativo à colocação no mercado de varões de aço laminado a quente, do tipo nervurado, complementando as disposições relativas à classificação dos varões de aço previstas no artigo 23.º do Decreto-Lei n.º 349-C/83, de 30 de Julho.
 
@@ -178,7 +178,7 @@ O aço de pré-esforço definido no artigo anterior só pode ser colocado no mer
 
 2 - Nos processos de certificação, a recolha de amostras, a realização dos ensaios de controlo externo, bem como a elaboração dos relatórios de apreciação dos resultados dos ensaios de controlo interno e externo, fica a cargo de entidades devidamente acreditadas para o efeito, no âmbito do Sistema Português da Qualidade.
 
-3 - O reconhecimento dos relatórios e dos certificados de conformidade emitidos como resultado de ensaios e inspecções num Estado membro da União Europeia, na Turquia ou num Estado subscritor do Acordo sobre o Espaço Económico Europeu deve efectuar-se de acordo com o disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 113/93, de 10 de Abril, que transpõe a Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0106" title="Link para Directiva da Comunidade Europeia">89/106/CEE</a>, do Conselho, de 21 de Dezembro de 1988, relativa aos produtos de construção.
+3 - O reconhecimento dos relatórios e dos certificados de conformidade emitidos como resultado de ensaios e inspecções num Estado membro da União Europeia, na Turquia ou num Estado subscritor do Acordo sobre o Espaço Económico Europeu deve efectuar-se de acordo com o disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 113/93, de 10 de Abril, que transpõe a Directiva n.º 89/106/CEE, do Conselho, de 21 de Dezembro de 1988, relativa aos produtos de construção.
 
 ###### Artigo 6.º — Fiscalização
 
@@ -208,7 +208,7 @@ Sem prejuízo do disposto nos artigos 6.º e 7.º, compete à Direcção-Geral d
 
 ###### Artigo 9.º — Notificação prévia
 
-O presente decreto-lei foi notificado à Comissão Europeia, na fase de projecto, em cumprimento do disposto na Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, relativa ao procedimento de informação no domínio das normas e regras técnicas.
+O presente decreto-lei foi notificado à Comissão Europeia, na fase de projecto, em cumprimento do disposto na Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, relativa ao procedimento de informação no domínio das normas e regras técnicas.
 
 ###### Artigo 10.º — Entrada em vigor
 

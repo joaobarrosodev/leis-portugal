@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/11/1994/m/cons/20210311/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1994-159296032
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1994-159296032
-  retrieved_at: '2026-10-22T12:40:09Z'
+  retrieved_at: '2026-12-18T10:01:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e76149a0d955697a5f873e6aea1dcfa3a2ea5fbbf8303e24e1bd86a93ec37ac8
+  source_sha256: f87c06433459fb6372466fd05092552ada242c951d8b7f0782a015c810f08402
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:40:09Z'
+  generated_at: '2026-12-18T10:01:40Z'
   notes: 2 versão(ões); histórico completo em decreto-legislativo-regional-11-94-m.versoes.json.
 reuse:
   status: permitted
@@ -107,6 +107,10 @@ relationships:
   target: celex:31977L0062
   label: null
   source: http://data.europa.eu/eli/dir/1977/62/oj
+- type: transposes
+  target: celex:31977L0062
+  label: null
+  source: null
 article_structure:
   article_count: 40
   section_count: 9
@@ -116,14 +120,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:40:09Z'
+  checked_at: '2026-12-18T10:01:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 11/94/M
-
-Decreto Legislativo Regional n.º 11/94/M
 
 Orçamento da Região Autónoma da Madeira para 1994
 
@@ -293,7 +295,7 @@ b) Os elementos disponíveis permitam concluir que da anulação do processo e d
 
 3 - Aos processos de concurso público e limitado referidos nos números anteriores e, bem assim, ao processo de ajuste directo aplica-se, subsidiariamente, o disposto no Decreto-Lei n.º 442/91, de 15 de Novembro.
 
-4 - O disposto no presente diploma não prejudica a aplicação da Directiva n.º <a href="eurlex.asp?ano=1971&id=371L0305" title="Link para Directiva da Comunidade Europeia">71/305/CEE</a>, de 26 de Julho, transposta pelo Decreto-Lei n.º 235/86, de 18 de Agosto, e dos Decretos-Leis n.os 396/90, de 11 de Dezembro, e 405/93, de 10 de Dezembro, relativamente aos contratos de empreitadas de obras públicas, nem a aplicação da Directiva n.º <a href="eurlex.asp?ano=1977&id=377L0062" title="Link para Directiva da Comunidade Europeia">77/62/CEE</a>,  de 21 de Dezembro, e doDecreto-Lei n.º 24/92, de 25 de Fevereiro, com as alterações introduzidas pelo Decreto-Lei n.º 196/92, de 12 de Setembro, relativamente aos contratos de fornecimento de direito público, os quais prevalecem, em caso de colisão, sobre todas e quaisquer normas do presente diploma.
+4 - O disposto no presente diploma não prejudica a aplicação da Directiva n.º 71/305/CEE, de 26 de Julho, transposta pelo Decreto-Lei n.º 235/86, de 18 de Agosto, e dos Decretos-Leis n.os 396/90, de 11 de Dezembro, e 405/93, de 10 de Dezembro, relativamente aos contratos de empreitadas de obras públicas, nem a aplicação da Directiva n.º 77/62/CEE,  de 21 de Dezembro, e doDecreto-Lei n.º 24/92, de 25 de Fevereiro, com as alterações introduzidas pelo Decreto-Lei n.º 196/92, de 12 de Setembro, relativamente aos contratos de fornecimento de direito público, os quais prevalecem, em caso de colisão, sobre todas e quaisquer normas do presente diploma.
 
 5 - Nos concursos públicos a que se refere o presente artigo, a exigência de publicação do anúncio, designadamente para efeitos do prazo do concurso, considera-se reportada à 2.ª série do Jornal Oficial da Região Autónoma da Madeira, sem prejuízo da sua publicação no Diário da República e demais publicações exigidas por lei.
 

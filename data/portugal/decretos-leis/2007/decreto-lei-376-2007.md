@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/376/2007/p/cons/20150422/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-214874387
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-214874387
-  retrieved_at: '2026-10-22T12:57:32Z'
+  retrieved_at: '2026-12-18T10:17:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 14f1ba686dc2fdee14aa647c058a7bc225fd4a98ec02555628fce5a3e8abbd4c
+  source_sha256: 30a317204595ca6def3700240dec2077548115906a5aabe4353371ac031be2e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:57:32Z'
+  generated_at: '2026-12-18T10:17:19Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-376-2007.versoes.json.
 reuse:
   status: permitted
@@ -155,24 +155,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:57:32Z'
+  checked_at: '2026-12-18T10:17:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 376/2007
 
-Decreto-Lei n.º 376/2007
-
 de 8 de Novembro
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1082" title="Link para Regulamento da Comunidade Europeia">1082/2006</a>, do Parlamento Europeu e do Conselho, de 5 de Julho, cria a figura do agrupamento europeu de cooperação territorial (AECT). Trata-se de um novo instrumento jurídico para a cooperação territorial no âmbito da União Europeia, que se consubstancia na possibilidade de criação de entidades públicas, dotadas de personalidade jurídica, com o objectivo de facilitar e promover a cooperação territorial entre os seus membros, tendo em vista reforçar a coesão económica e social.
+O Regulamento (CE) n.º 1082/2006, do Parlamento Europeu e do Conselho, de 5 de Julho, cria a figura do agrupamento europeu de cooperação territorial (AECT). Trata-se de um novo instrumento jurídico para a cooperação territorial no âmbito da União Europeia, que se consubstancia na possibilidade de criação de entidades públicas, dotadas de personalidade jurídica, com o objectivo de facilitar e promover a cooperação territorial entre os seus membros, tendo em vista reforçar a coesão económica e social.
 
 A noção de cooperação territorial referida no regulamento comunitário citado comporta três realidades distintas: a cooperação transfronteiriça, a cooperação transnacional e a cooperação inter-regional. O AECT é uma figura jurídica particularmente adequada para executar acções ou projectos de cooperação, envolvendo parceiros estabelecidos em diferentes Estados membros, nomeadamente aqueles que possuam co-financiamento da União Europeia, através dos fundos estruturais.
 
-O Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1082" title="Link para Regulamento da Comunidade Europeia">1082/2006</a> determina que os Estados membros devem tomar as disposições adequadas para garantir a sua efectiva aplicação nos respectivos ordenamentos jurídicos. Neste contexto, o presente decreto-lei visa garantir a efectiva aplicação em Portugal do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1082" title="Link para Regulamento da Comunidade Europeia">1082/2006</a>, definindo quais as entidades portuguesas que podem ser membros de um AECT e quais os procedimentos a seguir para constituir um AECT ou para as entidades portuguesas poderem participar num AECT a constituir noutro Estado membro da União Europeia.
+O Regulamento (CE) n.º 1082/2006 determina que os Estados membros devem tomar as disposições adequadas para garantir a sua efectiva aplicação nos respectivos ordenamentos jurídicos. Neste contexto, o presente decreto-lei visa garantir a efectiva aplicação em Portugal do Regulamento (CE) n.º 1082/2006, definindo quais as entidades portuguesas que podem ser membros de um AECT e quais os procedimentos a seguir para constituir um AECT ou para as entidades portuguesas poderem participar num AECT a constituir noutro Estado membro da União Europeia.
 
-O presente decreto-lei dá cumprimento, igualmente, ao disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1082" title="Link para Regulamento da Comunidade Europeia">1082/2006</a> quanto à designação da autoridade nacional competente para receber as notificações dos futuros AECT, bem como à indicação da autoridade nacional competente em matéria de controlo da gestão de fundos públicos pelos AECT.
+O presente decreto-lei dá cumprimento, igualmente, ao disposto no Regulamento (CE) n.º 1082/2006 quanto à designação da autoridade nacional competente para receber as notificações dos futuros AECT, bem como à indicação da autoridade nacional competente em matéria de controlo da gestão de fundos públicos pelos AECT.
 
 Foi ouvida a Associação Nacional de Municípios Portugueses.
 
@@ -324,7 +322,7 @@ c) Um conselho fiscal.
 
 ###### Artigo 10.º — Cessação de funções
 
-Os AECT com sede estatutária em Portugal podem cessar funções, por decisão do membro do Governo responsável pelo desenvolvimento regional, caso se verifique que deixaram de cumprir os requisitos estabelecidos no n.º 2 do artigo 1.º ou no artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1082" title="Link para Regulamento da Comunidade Europeia">1082/2006</a>, do Parlamento Europeu e do Conselho, de 5 de Julho, ou, ainda, por violação de qualquer disposição de direito português que coloque em causa o prosseguimento das actividades do AECT em território nacional.
+Os AECT com sede estatutária em Portugal podem cessar funções, por decisão do membro do Governo responsável pelo desenvolvimento regional, caso se verifique que deixaram de cumprir os requisitos estabelecidos no n.º 2 do artigo 1.º ou no artigo 7.º do Regulamento (CE) n.º 1082/2006, do Parlamento Europeu e do Conselho, de 5 de Julho, ou, ainda, por violação de qualquer disposição de direito português que coloque em causa o prosseguimento das actividades do AECT em território nacional.
 
 ###### Artigo 11.º — Extinção
 

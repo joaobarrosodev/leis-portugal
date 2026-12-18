@@ -74,18 +74,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/254/2003/p/cons/20040819/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-108000655
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-108000655
-  retrieved_at: '2026-10-22T12:13:49Z'
+  retrieved_at: '2026-12-18T10:11:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 99f0a3be2f37a5527733c7d36705e353fea2417d86bba4eca9746e29b1d3ccaa
+  source_sha256: f2659f63779caaef294c777ce2c09fa6f4e09b6f26bfb158e0046e23ba289ba3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:13:49Z'
+  generated_at: '2026-12-18T10:11:10Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-254-2003.versoes.json.
 reuse:
   status: permitted
@@ -127,16 +127,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:13:49Z'
+  checked_at: '2026-12-18T10:11:10Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 254/2003
-
-Decreto-Lei n.º 254/2003
-
-de 18 de Outubro
 
 Nos últimos anos verificou-se um aumento do número de incidentes a bordo de aeronaves provocado pelo comportamento de passageiros que não respeitam as regras de conduta estabelecidas ou que não seguem as instruções dos membros da tripulação, perturbando a boa ordem e a disciplina a bordo e afectando assim a segurança do transporte aéreo.
 
@@ -144,7 +140,7 @@ De harmonia com a classificação internacional no âmbito da Organização de A
 
 A 33.ª Assembleia Geral da Organização da Aviação Civil Internacional, realizada em 2001, aprovou um projecto de legislação tipo, a ser adoptado por todos os Estados contratantes, de modo que estes legislem sobre as infracções praticadas por passageiros desordeiros.
 
-Saliente-se que, na mesma linha de orientação, e evidenciando as constantes e crescentes preocupações com o problema da segurança na aviação civil, foi publicado o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento e do Conselho, de 16 de Dezembro, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil.
+Saliente-se que, na mesma linha de orientação, e evidenciando as constantes e crescentes preocupações com o problema da segurança na aviação civil, foi publicado o Regulamento (CE) n.º 2320/2002, do Parlamento e do Conselho, de 16 de Dezembro, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil.
 
 Pretende-se, assim, dar execução à mencionada deliberação da Assembleia Geral da Organização da Aviação Civil Internacional, tendo em atenção o imposto pelo referido regulamento.
 

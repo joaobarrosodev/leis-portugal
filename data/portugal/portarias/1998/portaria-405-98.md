@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/405/1998/p/cons/20201209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1998-150731560
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1998-150731560
-  retrieved_at: '2026-10-22T12:36:02Z'
+  retrieved_at: '2026-12-18T10:31:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bfd5d6889002339d75e03bd312777cf4e9a192a06d848dc4f5a6fc121a0abc50
+  source_sha256: c9cc2b8dcac50701a38b00e66c70a039037b216aabafc016bf416307a19a2070
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:36:02Z'
+  generated_at: '2026-12-18T10:31:37Z'
   notes: 3 versão(ões); histórico completo em portaria-405-98.versoes.json.
 reuse:
   status: permitted
@@ -125,28 +125,26 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:36:02Z'
+  checked_at: '2026-12-18T10:31:37Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 405/98
 
-Portaria n.º 405/98
-
-de 11 de Julho
-
 O Decreto-Lei n.º 84/97, de 16 de Abril, que estabelece prescrições mínimas de protecção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes biológicos durante o trabalho, prevê que a lista dos agentes biológicos classificados nos grupos 2, 3 e 4 será aprovada por portaria dos Ministros da Saúde e do Trabalho e da Solidariedade.
 
 No âmbito da preparação da referida portaria, o respectivo projecto foi publicado, para apreciação pública, na separata do Boletim do Trabalho e Emprego, n.º 5, de 29 de Junho de 1995, não tendo as organizações representativas de trabalhadores e de empregadores formulado comentários ao referido projecto.
 
-A presente portaria tem em conta as alterações de natureza técnica introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0065" title="Link para Directiva da Comunidade Europeia">97/65/CE</a>, da Comissão, de 26 de Novembro, referentes à introdução do agente responsável pela encefalopatia espongiforme bovina (BSE) na classificação comunitária dos agentes biológicos e ao reforço das medidas de protecção dos trabalhadores a eles expostos.
+A presente portaria tem em conta as alterações de natureza técnica introduzidas pela Directiva n.º 97/65/CE, da Comissão, de 26 de Novembro, referentes à introdução do agente responsável pela encefalopatia espongiforme bovina (BSE) na classificação comunitária dos agentes biológicos e ao reforço das medidas de protecção dos trabalhadores a eles expostos.
 
 Assim:
 
 Ao abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 84/97, de 16 de Abril:
 
 Manda o Governo, pelos Ministros da Saúde e do Trabalho e da Solidariedade, o seguinte:
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-02
 
 ###### Artigo 1.º
 

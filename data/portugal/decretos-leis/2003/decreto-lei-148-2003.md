@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/148/2003/p/cons/20070326/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-169418529
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-169418529
-  retrieved_at: '2026-10-22T12:44:56Z'
+  retrieved_at: '2026-12-18T10:11:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 54be7c9e11241e6ecd2e57042d6e0758b6c5fe0a898d1116e1697e992555438e
+  source_sha256: 7827dee49418200e23466b454b7ae60a5d4f928012c0739f2f65c76d03bd94a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:44:56Z'
+  generated_at: '2026-12-18T10:11:45Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-148-2003.versoes.json.
 reuse:
   status: permitted
@@ -143,18 +143,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:44:56Z'
+  checked_at: '2026-12-18T10:11:45Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 148/2003
 
-Decreto-Lei n.º 148/2003
-
-de 11 de Julho
-
-A Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0723" title="Link para Directiva da Comunidade Europeia">80/723/CEE</a>, da Comissão, de 25 de Junho, com a última redacção que lhe foi dada pela Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0052" title="Link para Directiva da Comunidade Europeia">2000/52/CE</a>, de 26 de Julho, exige que os Estados membros garantam a transparência das relações financeiras entre as entidades públicas e determinadas empresas e que recolham e comuniquem à Comissão, a pedido desta, determinados dados financeiros, devendo ser fornecidas informações adicionais sob a forma de relatórios anuais.
+A Directiva n.º 80/723/CEE, da Comissão, de 25 de Junho, com a última redacção que lhe foi dada pela Directiva n.º 2000/52/CE, de 26 de Julho, exige que os Estados membros garantam a transparência das relações financeiras entre as entidades públicas e determinadas empresas e que recolham e comuniquem à Comissão, a pedido desta, determinados dados financeiros, devendo ser fornecidas informações adicionais sob a forma de relatórios anuais.
 
 Diversos sectores da economia que se caracterizavam no passado pela existência de monopólios nacionais, regionais ou locais foram ou estão a ser abertos parcial ou totalmente à concorrência, por força do Tratado que instituiu a Comunidade Europeia ou de normas adoptadas pelos Estados membros e a Comunidade. Este processo evidencia a importância de uma aplicação equitativa e efectiva a estes sectores das regras de concorrência do Tratado, nomeadamente para que não se verifique um abuso de posição dominante nos termos do artigo 82.º do Tratado, nem a concessão de auxílios estatais nos termos do artigo 87.º do Tratado, a menos que tal seja compatível com o mercado comum, sem prejuízo da eventual aplicação do n.º 2 do artigo 86.º do Tratado.
 

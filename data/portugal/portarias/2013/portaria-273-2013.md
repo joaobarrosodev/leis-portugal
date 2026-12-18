@@ -120,7 +120,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/273/2013/p/cons/20201218/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-70907873
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-70907873
-  retrieved_at: '2026-10-22T12:04:01Z'
+  retrieved_at: '2026-12-18T10:33:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -131,7 +131,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:04:01Z'
+  generated_at: '2026-12-18T10:33:55Z'
   notes: 3 versão(ões); histórico completo em portaria-273-2013.versoes.json.
 reuse:
   status: permitted
@@ -221,6 +221,14 @@ relationships:
   target: celex:32011R1214
   label: null
   source: http://data.europa.eu/eli/reg/2011/1214/oj
+- type: transposes
+  target: celex:32005L0036
+  label: null
+  source: null
+- type: transposes
+  target: celex:32006L0100
+  label: null
+  source: null
 article_structure:
   article_count: 126
   section_count: 44
@@ -230,7 +238,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:04:01Z'
+  checked_at: '2026-12-18T10:33:55Z'
   warnings: []
   errors: []
 ---
@@ -249,13 +257,13 @@ No quadro desta clarificação, as entidades consultoras de segurança privada, 
 
 No primeiro caso, embora seja uma função instrumental de segurança privada, as entidades consultoras não deixam de prosseguir as finalidades de segurança privada, ou seja, a proteção de pessoas e bens e a prevenção da prática de crimes.
 
-Importa atentar que esta atividade, tendo em conta a Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0123" title="Link para Directiva da Comunidade Europeia">2006/123/CE</a>, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, se encontra excluída da livre circulação, por se integrar no quadro dos serviços de segurança privada, princípio também expresso no Decreto-Lei n.º 92/2010, de 26 de julho, que transpõe para o ordenamento jurídico interno a referida Diretiva.
+Importa atentar que esta atividade, tendo em conta a Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, se encontra excluída da livre circulação, por se integrar no quadro dos serviços de segurança privada, princípio também expresso no Decreto-Lei n.º 92/2010, de 26 de julho, que transpõe para o ordenamento jurídico interno a referida Diretiva.
 
 No segundo caso, embora seja também uma função instrumental de segurança privada, importa harmonizar as normas técnicas aplicáveis e os requisitos exigidos no sentido de garantir a qualidade dos serviços prestados.
 
 Noutra vertente, e com o objetivo de aumentar os níveis de segurança e de eficácia da prevenção criminal, introduziram medidas de segurança específicas, a serem aplicadas por instituições de crédito, sociedades financeiras e outras entidades sujeitas a riscos específicos e, de igual modo, as regras aplicáveis à instalação e funcionamento de dispositivos de alarme que possuam sirene, independentemente da sua ligação a entidade autorizada a explorar e gerir centrais de receção e monitorização de alarmes, visando a sua harmonização com as normas técnicas aplicáveis no âmbito da União Europeia.
 
-Foram estabelecidos requisitos para as entidades formadoras tendo em vista a sua adaptação e conformação às normas comunitárias de reconhecimento e de verificação de qualificações profissionais, previstos na Lei n.º 9/2009, de 4 de março, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2005&id=305L0036" title="Link para Directiva da Comunidade Europeia">2005/36/CE</a>, do Parlamento Europeu e do Conselho, de 7 de setembro, relativa ao reconhecimento das qualificações profissionais, e a Diretiva n.º <a href="eurlex.asp?ano=2006&id=306L0100" title="Link para Directiva da Comunidade Europeia">2006/100/CE</a>, do Conselho, de 20 de novembro, que adapta determinadas diretivas no domínio da livre circulação de pessoas, em virtude da adesão da Bulgária e da Roménia, lei essa que foi alterada pela Lei n.º 41/2012, de 28 de agosto.
+Foram estabelecidos requisitos para as entidades formadoras tendo em vista a sua adaptação e conformação às normas comunitárias de reconhecimento e de verificação de qualificações profissionais, previstos na Lei n.º 9/2009, de 4 de março, que transpõe para a ordem jurídica interna a Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro, relativa ao reconhecimento das qualificações profissionais, e a Diretiva n.º 2006/100/CE, do Conselho, de 20 de novembro, que adapta determinadas diretivas no domínio da livre circulação de pessoas, em virtude da adesão da Bulgária e da Roménia, lei essa que foi alterada pela Lei n.º 41/2012, de 28 de agosto.
 
 De igual modo, foram definidos os requisitos das profissões regulamentadas do pessoal de segurança privada, clarificando-se as respetivas funções, requisitos e incompatibilidades, sendo que a respetiva habilitação é titulada por cartão profissional.
 

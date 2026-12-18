@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/200/2008/p/cons/20210521/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-163845989
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-163845989
-  retrieved_at: '2026-10-22T12:41:59Z'
+  retrieved_at: '2026-12-18T10:18:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3c0c71e18c9a2c21fab76a5fc91678041463e5ce2a65998af42cfdd96cc195d0
+  source_sha256: 52e45f9b480b676d407a0c565969e1a10cabb9854c3d4fd77e0ad7a935485b4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:41:59Z'
+  generated_at: '2026-12-18T10:18:58Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-200-2008.versoes.json.
 reuse:
   status: permitted
@@ -134,18 +134,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:41:59Z'
+  checked_at: '2026-12-18T10:18:58Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 200/2008
 
-Decreto-Lei n.º 200/2008
-
 de 9 de Outubro
 
-As Directivas n.os <a href="eurlex.asp?ano=2004&id=304L0017" title="Link para Directiva da Comunidade Europeia">2004/17/CE</a> e <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a> , ambas do Parlamento Europeu e do Conselho, de 31 de Março, relativas à coordenação dos processos de adjudicação dos contratos públicos de fornecimento, dos contratos públicos de serviços e dos contratos de empreitada de obras públicas, foram transpostas para a ordem jurídica portuguesa pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, que aprovou o Código dos Contratos Públicos (CCP).
+As Directivas n.os 2004/17/CE e 2004/18/CE , ambas do Parlamento Europeu e do Conselho, de 31 de Março, relativas à coordenação dos processos de adjudicação dos contratos públicos de fornecimento, dos contratos públicos de serviços e dos contratos de empreitada de obras públicas, foram transpostas para a ordem jurídica portuguesa pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, que aprovou o Código dos Contratos Públicos (CCP).
 
 Nos termos dos artigos 260.º e seguintes do CCP, as entidades adjudicantes podem constituir centrais de compras para centralizar a contratação de empreitadas de obras públicas, de locação e de aquisição de bens móveis e de aquisição de serviços.
 

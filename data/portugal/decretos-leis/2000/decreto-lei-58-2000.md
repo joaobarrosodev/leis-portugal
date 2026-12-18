@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/58/2000/p/cons/20200629/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-136788915
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-136788915
-  retrieved_at: '2026-10-22T12:32:58Z'
+  retrieved_at: '2026-12-18T10:09:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 641d35c68a2f20360aeda2d5da193c5b13d8c3a951b37818ed38cf3b28abeed4
+  source_sha256: dccb5083cb7df4900aaa53faac359f1b376145220b6a6bab30d8b5b0c1904d90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:32:58Z'
+  generated_at: '2026-12-18T10:09:08Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-58-2000.versoes.json.
 reuse:
   status: permitted
@@ -145,6 +145,14 @@ relationships:
   target: celex:31998L0048
   label: null
   source: http://data.europa.eu/eli/dir/1998/48/oj
+- type: transposes
+  target: celex:31998L0034
+  label: null
+  source: null
+- type: transposes
+  target: celex:31998L0048
+  label: null
+  source: null
 article_structure:
   article_count: 11
   section_count: 1
@@ -154,28 +162,24 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:32:58Z'
+  checked_at: '2026-12-18T10:09:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 58/2000
 
-Decreto-Lei n.º 58/2000
-
-de 18 de Abril
-
 Os serviços da sociedade da informação, em que se incluem as regras específicas dos serviços prestados a distância, necessitam de uma especial atenção naquilo que diz respeito à sua regulamentação.
 
 Esta matéria, bem como a que diz respeito às normas e regulamentações técnicas, tem contornos específicos que se prendem com a globalização dos mercados. Esta implica a necessidade de eliminar ou, pelo menos, reduzir os obstáculos ao comércio de produtos industriais e agrícolas, incluindo os provenientes da pesca, bem como a necessidade de assegurar a livre prestação de serviços no domínio da sociedade da informação no âmbito do território comunitário.
 
-Urge, pois, transpor para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, que altera a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, a qual se designa «directiva do Parlamento Europeu e do Conselho relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação».
+Urge, pois, transpor para a ordem jurídica interna a Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, que altera a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, a qual se designa «directiva do Parlamento Europeu e do Conselho relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação».
 
-A Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a> é codificadora de anteriores, como é o caso da Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0189" title="Link para Directiva da Comunidade Europeia">83/189/CEE</a>, do Conselho, de 28 de Março.
+A Directiva n.º 98/34/CE é codificadora de anteriores, como é o caso da Directiva n.º 83/189/CEE, do Conselho, de 28 de Março.
 
-Esta última directiva estabeleceu um procedimento de notificação prévia, no domínio das normas e das regulamentações técnicas, com a finalidade de permitir uma maior transparência das iniciativas nacionais e a livre circulação de mercadorias e de garantir o bom funcionamento do mercado interno. Posteriormente, foi alterada pela Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0182" title="Link para Directiva da Comunidade Europeia">88/182/CEE</a>, do Conselho, de 22 de Março, e pela Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0010" title="Link para Directiva da Comunidade Europeia">94/10/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Março, e transposta para o direito interno pelas Resoluções do Conselho de Ministros n.os 41/90, de 13 de Outubro, e 95/95, de 3 de Outubro.
+Esta última directiva estabeleceu um procedimento de notificação prévia, no domínio das normas e das regulamentações técnicas, com a finalidade de permitir uma maior transparência das iniciativas nacionais e a livre circulação de mercadorias e de garantir o bom funcionamento do mercado interno. Posteriormente, foi alterada pela Directiva n.º 88/182/CEE, do Conselho, de 22 de Março, e pela Directiva n.º 94/10/CE, do Parlamento Europeu e do Conselho, de 23 de Março, e transposta para o direito interno pelas Resoluções do Conselho de Ministros n.os 41/90, de 13 de Outubro, e 95/95, de 3 de Outubro.
 
-Foi, contudo, a directiva que agora se transpõe para a ordem jurídica interna, Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho, que veio modificar a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, ampliando o seu campo de aplicação.
+Foi, contudo, a directiva que agora se transpõe para a ordem jurídica interna, Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho, que veio modificar a Directiva n.º 98/34/CE, ampliando o seu campo de aplicação.
 
 Prevê-se no presente diploma que o organismo português responsável pelas actividades de normalização - Instituto Português da Qualidade - fique obrigado a proceder à notificação da Comissão Europeia e dos organismos europeus de normalização dos demais Estados membros das regras específicas que se prendem com normas técnicas e com os serviços prestados a distância e por via electrónica, relativamente aos serviços da sociedade da informação. Ficam também abrangidas por esse procedimento as regras que dizem respeito ao acesso ao exercício daquela actividade, como é o caso das relativas ao estabelecimento dos prestadores desses serviços, em especial as que se prendem com o regime de autorização e de licença, mesmo que essas regras estejam incluídas em regulamentação com um objectivo mais geral.
 
@@ -187,9 +191,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30
+
 ###### Artigo 1.º — Objectivo e âmbito de aplicação
 
-O presente diploma estabelece os procedimentos administrativos a que obedece a troca de informação no domínio das normas e das regulamentações técnicas, bem como das regras, relativas aos serviços da sociedade da informação, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.
+O presente diploma estabelece os procedimentos administrativos a que obedece a troca de informação no domínio das normas e das regulamentações técnicas, bem como das regras, relativas aos serviços da sociedade da informação, transpondo para a ordem jurídica interna a Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, alterada pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho.
 
 > Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30
 
@@ -269,7 +275,7 @@ c) Comunicar, nas condições referidas na alínea anterior, as alterações sig
 
 d) Comunicar, se for o caso, um resumo ou as referências dos dados pertinentes de um projecto de regra técnica que se destine, em especial, a limitar a comercialização ou a utilização de uma substância, de uma preparação ou de um produto químico, designadamente por razões de saúde pública, defesa dos consumidores ou protecção do ambiente;
 
-e) Comunicar também, se for o caso, um resumo ou as referências dos dados pertinentes relativos à substância, à preparação ou ao produto em causa e os referentes aos produtos alternativos conhecidos e disponíveis à medida que tais informações se tornem acessíveis, bem como os efeitos previsíveis da medida sobre a saúde pública, a defesa dos consumidores e a protecção do ambiente, efectuando, quando necessário, uma análise de risco, de acordo com os princípios gerais de avaliação de riscos dos produtos químicos referidos no n.º 4 do artigo 10.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0793" title="Link para Regulamento da Comunidade Europeia">793/93</a>, do Conselho, de 23 de Março, quando se trate de uma substância existente a que alude o artigo 7.º do Decreto-Lei n.º 82/95, de 22 de Abril, ou quando se trate de uma nova substância;
+e) Comunicar também, se for o caso, um resumo ou as referências dos dados pertinentes relativos à substância, à preparação ou ao produto em causa e os referentes aos produtos alternativos conhecidos e disponíveis à medida que tais informações se tornem acessíveis, bem como os efeitos previsíveis da medida sobre a saúde pública, a defesa dos consumidores e a protecção do ambiente, efectuando, quando necessário, uma análise de risco, de acordo com os princípios gerais de avaliação de riscos dos produtos químicos referidos no n.º 4 do artigo 10.º do Regulamento (CEE) n.º 793/93, do Conselho, de 23 de Março, quando se trate de uma substância existente a que alude o artigo 7.º do Decreto-Lei n.º 82/95, de 22 de Abril, ou quando se trate de uma nova substância;
 
 f) Comunicar, de imediato, à Comissão Europeia o texto definitivo de qualquer regra técnica, sem prejuízo do disposto no n.º 2 do artigo 6.º;
 
@@ -357,7 +363,7 @@ Os serviços não abrangidos pelo presente diploma são os indicados no anexo I 
 
 ###### Artigo 9.º — Referência às directivas
 
-A adopção de regras técnicas pela legislação nacional deve fazer referência à Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, com as alterações introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.
+A adopção de regras técnicas pela legislação nacional deve fazer referência à Directiva n.º 98/34/CE, do Parlamento Europeu e do Conselho, de 22 de Junho, com as alterações introduzidas pela Directiva n.º 98/48/CE, do Parlamento Europeu e do Conselho, de 20 de Julho.
 
 > Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30
 
@@ -395,13 +401,13 @@ Lista dos serviços que não estão abrangidos pelo presente diploma
 
 a) Aos serviços de radiodifusão sonora;
 
-b) Aos serviços de radiodifusão televisiva referidos na alínea a) do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0552" title="Link para Directiva da Comunidade Europeia">89/552/CEE</a>, do Conselho, de 3 de Outubro;
+b) Aos serviços de radiodifusão televisiva referidos na alínea a) do artigo 1.º da Directiva n.º 89/552/CEE, do Conselho, de 3 de Outubro;
 
-c) Às regras relativas a questões sujeitas à regulamentação comunitária em matéria de serviços de telecomunicações definidos na Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0387" title="Link para Directiva da Comunidade Europeia">90/387/CEE</a>, do Conselho, de 28 de Junho;
+c) Às regras relativas a questões sujeitas à regulamentação comunitária em matéria de serviços de telecomunicações definidos na Directiva n.º 90/387/CEE, do Conselho, de 28 de Junho;
 
 d) Às regras relativas a questões sujeitas à regulamentação comunitária em matéria de serviços financeiros;
 
-e) Às regras enunciadas pelos ou para os mercados regulamentados na acepção da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CE</a>, do Conselho, de 10 de Maio, outros mercados ou órgãos que efectuam operações de compensação ou de liquidação desses mercados, sem prejuízo do disposto na alínea f) do artigo 4.º do presente diploma.
+e) Às regras enunciadas pelos ou para os mercados regulamentados na acepção da Directiva n.º 93/22/CE, do Conselho, de 10 de Maio, outros mercados ou órgãos que efectuam operações de compensação ou de liquidação desses mercados, sem prejuízo do disposto na alínea f) do artigo 4.º do presente diploma.
 
 2 - O presente diploma também não é aplicável aos serviços prestados na presença física do prestador e do destinatário, ainda que a sua prestação implique a utilização de dispositivos electrónicos:
 

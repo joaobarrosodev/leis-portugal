@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/304/2001/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-137924788
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-137924788
-  retrieved_at: '2026-10-22T12:33:25Z'
+  retrieved_at: '2026-12-18T10:09:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a9484c19b5d8977a3e27aef944fc6fb2931cb50c00d5415e44dee0d4e3d2f80d
+  source_sha256: c66c9b3f506a9f7cb6a814f3a8924ad59fce323d55a050206fa3ed7e763ee181
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:25Z'
+  generated_at: '2026-12-18T10:09:53Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-304-2001.versoes.json.
 reuse:
   status: permitted
@@ -138,6 +138,14 @@ relationships:
   target: celex:31999L0094
   label: null
   source: http://data.europa.eu/eli/dir/1999/94/oj
+- type: transposes
+  target: celex:31970L0156
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0094
+  label: null
+  source: null
 article_structure:
   article_count: 13
   section_count: 4
@@ -147,16 +155,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:25Z'
+  checked_at: '2026-12-18T10:09:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 304/2001
-
-Decreto-Lei n.º 304/2001
-
-de 26 de Novembro
 
 Os veículos automóveis constituem uma importante fonte de emissão de dióxido de carbono para a atmosfera e, desta forma, um dos sectores mais relevantes em matéria de combate ao fenómeno das alterações climáticas.
 
@@ -166,7 +170,7 @@ Torna-se, portanto, indispensável assegurar o comportamento informado dos poten
 
 Neste sentido, o diploma agora aprovado cria um sistema de informação aos consumidores de veículos automóveis ligeiros de passageiros novos, de forma a permitir uma escolha informada e esclarecida sobre o consumo de combustível e as emissões de dióxido de carbono.
 
-Por outro lado, transpõe-se para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0094" title="Link para Directiva da Comunidade Europeia">1999/94/CE</a>, do Parlamento Europeu e do Conselho, relativa às informações sobre a economia de combustível e às emissões de dióxido de carbono disponíveis para o consumidor na comercialização de automóveis novos de passageiros.
+Por outro lado, transpõe-se para o ordenamento jurídico interno a Directiva n.º 1999/94/CE, do Parlamento Europeu e do Conselho, relativa às informações sobre a economia de combustível e às emissões de dióxido de carbono disponíveis para o consumidor na comercialização de automóveis novos de passageiros.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -182,17 +186,17 @@ O presente diploma estabelece um sistema de informação sobre economia de combu
 
 Para efeitos do presente diploma, entende-se por:
 
-a) «Automóvel de passageiros» qualquer veículo a motor da categoria M1, tal como definido no anexo II da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CE</a>, e na Portaria (de execução) n.º 427/87, de 22 de Maio, abrangido pela Directiva n.º <a href="eurlex.asp?ano=1980&id=380L1268" title="Link para Directiva da Comunidade Europeia">80/1268/CEE</a>, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 253/2000, de 16 de Outubro, com exclusão dos veículos para fins especiais, definidos no n.º 1, alínea a), segundo travessão, do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a>, e da referida portaria;
+a) «Automóvel de passageiros» qualquer veículo a motor da categoria M1, tal como definido no anexo II da Directiva n.º 70/156/CE, e na Portaria (de execução) n.º 427/87, de 22 de Maio, abrangido pela Directiva n.º 80/1268/CEE, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 253/2000, de 16 de Outubro, com exclusão dos veículos para fins especiais, definidos no n.º 1, alínea a), segundo travessão, do artigo 4.º da Directiva n.º 70/156/CEE, e da referida portaria;
 
 b) «Automóvel novo de passageiros» qualquer automóvel de passageiros que não tenha sido previamente vendido a uma pessoa que o comprou para um fim diferente ao da sua venda ou fornecimento;
 
-c) «Certificado de conformidade» o certificado especificado no artigo 6.º da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a> e na Portaria (de execução) n.º 427/87, de 22 de Maio;
+c) «Certificado de conformidade» o certificado especificado no artigo 6.º da Directiva n.º 70/156/CEE e na Portaria (de execução) n.º 427/87, de 22 de Maio;
 
 d) «Ponto de venda» um local, tal como um stande ou um átrio de exposição, em que automóveis novos de passageiros estão expostos ou são oferecidos para venda ou locação financeira aos potenciais compradores, incluindo as feiras comerciais, onde os automóveis novos de passageiros são apresentados ao público;
 
-e) «Consumo oficial de combustível» o consumo de combustível homologado pelas autoridades de homologação nos termos da Directiva n.º <a href="eurlex.asp?ano=1980&id=380L1268" title="Link para Directiva da Comunidade Europeia">80/1268/CEE</a>, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 253/2000, de 16 de Outubro, e mencionado no anexo VIII da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a> e na Portaria (de execução) n.º 427/87, de 22 de Maio, apenso à ficha de homologação CE ou no certificado de conformidade. Quando diferentes variantes e ou versões estejam agrupadas num mesmo modelo, o valor referente ao consumo de combustível a apresentar para esse modelo deverá basear-se na variante ou versão que registe o mais elevado consumo oficial de combustível nesse grupo;
+e) «Consumo oficial de combustível» o consumo de combustível homologado pelas autoridades de homologação nos termos da Directiva n.º 80/1268/CEE, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 253/2000, de 16 de Outubro, e mencionado no anexo VIII da Directiva n.º 70/156/CEE e na Portaria (de execução) n.º 427/87, de 22 de Maio, apenso à ficha de homologação CE ou no certificado de conformidade. Quando diferentes variantes e ou versões estejam agrupadas num mesmo modelo, o valor referente ao consumo de combustível a apresentar para esse modelo deverá basear-se na variante ou versão que registe o mais elevado consumo oficial de combustível nesse grupo;
 
-f) «Emissões específicas oficiais de CO(índice 2)», de um dado automóvel de passageiros, as respectivas emissões de CO(índice 2) medidas nos termos da Directiva n.º <a href="eurlex.asp?ano=1980&id=380L1268" title="Link para Directiva da Comunidade Europeia">80/1268/CEE</a>, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 253/2000, de 16 de Outubro, e mencionadas no anexo VIII da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a> e na Portaria (de execução) n.º 427/87, de 22 de Maio, apenso à ficha de homologação CE ou no certificado de conformidade. Quando diferentes variantes e ou versões estejam agrupadas num mesmo modelo, o valor referente às emissões de CO(índice 2) a apresentar para esse modelo deverá basear-se na variante e ou versão que registe o mais elevado de emissões de CO(índice 2) nesse grupo;
+f) «Emissões específicas oficiais de CO(índice 2)», de um dado automóvel de passageiros, as respectivas emissões de CO(índice 2) medidas nos termos da Directiva n.º 80/1268/CEE, transposta para o ordenamento jurídico interno pelo Decreto-Lei n.º 253/2000, de 16 de Outubro, e mencionadas no anexo VIII da Directiva n.º 70/156/CEE e na Portaria (de execução) n.º 427/87, de 22 de Maio, apenso à ficha de homologação CE ou no certificado de conformidade. Quando diferentes variantes e ou versões estejam agrupadas num mesmo modelo, o valor referente às emissões de CO(índice 2) a apresentar para esse modelo deverá basear-se na variante e ou versão que registe o mais elevado de emissões de CO(índice 2) nesse grupo;
 
 g) «Rótulo» ou «letreiro informativo de economia de combustível» uma etiqueta ou uma placa que contém informações para o consumidor sobre o consumo oficial de combustível e as emissões específicas oficiais de CO(índice 2) do veículo em que está afixada ou que lhe fica próximo e cujo modelo obrigatório consta do anexo I ao presente diploma, do qual faz parte integrante;
 
@@ -202,7 +206,7 @@ i) «Marca» o nome comercial do fabricante do automóvel, que consta do certifi
 
 j) «Modelo» a descrição comercial da marca, do tipo e, se pertinente, da variante e versão do automóvel de passageiros;
 
-l) «Tipo», «variante» e «versão» os veículos diferenciados de uma determinada marca que são declarados pelo fabricante, tal como descritos no anexo II-B da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a>, identificados de forma exclusiva pelos respectivos caracteres alfanuméricos de tipo, variante e versão;
+l) «Tipo», «variante» e «versão» os veículos diferenciados de uma determinada marca que são declarados pelo fabricante, tal como descritos no anexo II-B da Directiva n.º 70/156/CEE, identificados de forma exclusiva pelos respectivos caracteres alfanuméricos de tipo, variante e versão;
 
 m) 'Difusão por meios electrónicos' o envio inicial de informação e a sua recepção no destino, através de equipamento electrónico de tratamento (incluindo compressão digital) e armazenagem de dados, bem como a sua transmissão, transporte e recepção integrais por cabo, rádio, via óptica ou outros meios electromagnéticos;
 

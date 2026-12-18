@@ -120,18 +120,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/199/2006/p/cons/20221209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-120875665
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-120875665
-  retrieved_at: '2026-10-22T12:25:00Z'
+  retrieved_at: '2026-12-18T10:14:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b1df6745bfc5e7d673d54b33c59b4e5701ddc524b65c4d9f89913bebc32d0048
+  source_sha256: 2dfe9dca01e759c0548a8331383d87cd58a82d6f2ec1b65c5db41eac192e62ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:25:00Z'
+  generated_at: '2026-12-18T10:14:08Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-199-2006.versoes.json.
 reuse:
   status: permitted
@@ -221,18 +221,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:25:00Z'
+  checked_at: '2026-12-18T10:14:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 199/2006
 
-Decreto-Lei n.º 199/2006
-
-de 25 de Outubro
-
-Uma das principais finalidades do presente decreto-lei é proceder à transposição para a ordem jurídica portuguesa da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0024" title="Link para Directiva da Comunidade Europeia">2001/24/CE</a>, do Parlamento Europeu e do Conselho, de 4 de Abril, relativa ao saneamento e à liquidação de instituições de crédito. Trata-se de um conjunto de normas aplicáveis ao saneamento e liquidação de instituições de crédito que se encontrem estabelecidas em mais de um país do espaço comunitário.
+Uma das principais finalidades do presente decreto-lei é proceder à transposição para a ordem jurídica portuguesa da Directiva n.º 2001/24/CE, do Parlamento Europeu e do Conselho, de 4 de Abril, relativa ao saneamento e à liquidação de instituições de crédito. Trata-se de um conjunto de normas aplicáveis ao saneamento e liquidação de instituições de crédito que se encontrem estabelecidas em mais de um país do espaço comunitário.
 
 Na linha das recomendações do Livro Branco para a Realização do Mercado Interno, apresentado pela Comissão Europeia, em Junho de 1985, aquela directiva veio estabelecer normas visando a harmonização de procedimentos, na base do mútuo reconhecimento e com respeito pelos princípios da liberdade de estabelecimento e de prestação de serviços, da universalidade e da igualdade de tratamento dos credores.
 
@@ -252,7 +248,7 @@ No respeitante aos demais aspectos do novo regime de liquidação, salienta-se a
 
 A dissolução voluntária e a subsequente liquidação podem processar-se nos termos gerais da legislação comercial, de acordo com as deliberações dos sócios, acautelados que se mostrem os interesses dos credores e do sistema financeiro: havendo lugar à revogação da autorização, a regra é a da liquidação judicial, pelos motivos já indicados.
 
-O regime instituído no presente decreto-lei não interfere com as normas que transpuseram para o ordenamento jurídico nacional a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0026" title="Link para Directiva da Comunidade Europeia">98/26/CE</a>, do Parlamento Europeu e do Conselho, de 19 de Maio, relativa ao carácter definitivo da liquidação em caso de insolvência de um participante no sistema de liquidação, designadamente em sede de Código dos Valores Mobiliários.
+O regime instituído no presente decreto-lei não interfere com as normas que transpuseram para o ordenamento jurídico nacional a Directiva n.º 98/26/CE, do Parlamento Europeu e do Conselho, de 19 de Maio, relativa ao carácter definitivo da liquidação em caso de insolvência de um participante no sistema de liquidação, designadamente em sede de Código dos Valores Mobiliários.
 
 Na sistemática do presente decreto-lei, reservam-se os capítulos I e IV para disposições de âmbito geral, respectivamente introdutórias e finais; no capítulo II regula-se a liquidação de instituições de crédito e sociedades financeiras que tenham sede em Portugal; no capítulo III dispõe-se quanto ao saneamento e à liquidação das instituições de crédito, sempre que estas se encontrem estabelecidas em mais de um Estado membro.
 
@@ -266,7 +262,7 @@ No uso da autorização legislativa concedida pelos artigos 1.º a 10.º da Lei 
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei regula a liquidação de instituições de crédito e sociedades financeiras com sede em Portugal e suas sucursais criadas noutro Estado membro, procedendo à transposição para a ordem jurídica portuguesa da <a href=”https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02001L0024-20140702&qid=1671532910504”>Diretiva 2001/24/CE do Parlamento Europeu e do Conselho</a>, de 4 de Abril de 2001, relativa ao saneamento e à liquidação das instituições de crédito.
+1 - O presente decreto-lei regula a liquidação de instituições de crédito e sociedades financeiras com sede em Portugal e suas sucursais criadas noutro Estado membro, procedendo à transposição para a ordem jurídica portuguesa da Diretiva 2001/24/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa ao saneamento e à liquidação das instituições de crédito.
 
 2 - A aplicação de medidas de saneamento a instituições de crédito e sociedades financeiras com sede em Portugal rege-se pelo disposto no Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, adiante abreviadamente designado por RGICSF, sem prejuízo do que se estabelece no capítulo III do presente decreto-lei.
 
@@ -790,7 +786,7 @@ Sem prejuízo da respectiva obrigatoriedade, quando prevista, os administradores
 
 ###### Artigo 38.º — Reconhecimento de decisões
 
-As decisões de adopção de medidas de saneamento e de instauração de processos de liquidação tomadas pelas autoridades administrativas ou judiciais de outro Estado membro, em conformidade com o disposto na Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0024" title="Link para Directiva da Comunidade Europeia">2001/24/CE</a>, do Parlamento Europeu e do Conselho, de 4 de Abril, são reconhecidas em Portugal, independentemente de revisão, confirmação ou de outra formalidade de efeito equivalente.
+As decisões de adopção de medidas de saneamento e de instauração de processos de liquidação tomadas pelas autoridades administrativas ou judiciais de outro Estado membro, em conformidade com o disposto na Directiva n.º 2001/24/CE, do Parlamento Europeu e do Conselho, de 4 de Abril, são reconhecidas em Portugal, independentemente de revisão, confirmação ou de outra formalidade de efeito equivalente.
 
 ### Capítulo IV — Disposições finais e transitórias
 

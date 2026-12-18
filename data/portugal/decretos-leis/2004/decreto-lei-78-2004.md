@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/78/2004/p/cons/20180611/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-115299622
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-115299622
-  retrieved_at: '2026-10-22T12:18:52Z'
+  retrieved_at: '2026-12-18T10:12:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 416244d74e5cb5a11b063e28087aabd63b18cec9ff9c3324264e308319c3602b
+  source_sha256: f890fc8689bea55390055b7ab24a1324c0db680f233982487a2edea555652798
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:18:52Z'
+  generated_at: '2026-12-18T10:12:38Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-78-2004.versoes.json.
 reuse:
   status: permitted
@@ -119,6 +119,10 @@ relationships:
   target: celex:31996L0062
   label: null
   source: http://data.europa.eu/eli/dir/1996/62/oj
+- type: transposes
+  target: celex:31996L0062
+  label: null
+  source: null
 article_structure:
   article_count: 44
   section_count: 11
@@ -128,22 +132,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:18:52Z'
+  checked_at: '2026-12-18T10:12:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 78/2004
 
-Decreto-Lei n.º 78/2004
-
-de 3 de Abril
-
 A definição de valores limite de concentração de poluentes na atmosfera, ao nível do solo, que se reconheçam adequados à protecção da saúde humana e do ambiente é um dos principais instrumentos da política da qualidade do ar. Por outro lado, a fixação de valores limite de emissão na fonte para os poluentes mais significativos, pelos seus efeitos na saúde das populações e no ambiente em geral, constitui medida essencial para uma política de prevenção e controlo da poluição atmosférica. Estas duas vertentes fundamentais da estratégia da protecção do ambiente atmosférico têm, no quadro nacional, consagração legislativa desde há mais de uma década, no Decreto-Lei n.º 352/90, de 9 de Novembro, ao qual se reconhece o mérito de ter introduzido uma concepção, à época inovadora, no domínio da gestão do recurso ar.
 
 Esta norma estratégica tem vindo a ser definida ao nível da União Europeia, sobretudo desde a década de 80, em que se assistiu a numerosas iniciativas regulamentares visando reduzir e controlar quer os níveis de concentração de poluentes na atmosfera quer as emissões atmosféricas de certos poluentes com origem em fontes fixas. Aliás, o 5.º e o 6.º Programas de Acção em Matéria de Ambiente e Desenvolvimento Sustentável prevêem medidas destinadas a combater a acidificação, a eutrofização dos solos e a formação de ozono troposférico, implicando uma estratégia especialmente vocacionada para evitar que sejam excedidas as cargas críticas na exposição a poluentes atmosféricos acidificantes, eutrofizantes e fotoquímicos. O estabelecimento de valores limite de emissão aplicáveis às emissões de SO(índice 2), NO(índice x), COV, NH(índice 3), para além dos compostos halogenados, partículas e metais, constitui, pois, um meio eficaz de satisfazer os objectivos dessa estratégia que estão também em consonância com os definidos no Protocolo de Gotemburgo, de 1 de Dezembro de 1999, à Convenção de 1979 da Comissão Económica para a Europa das Nações Unidas (UNECE) sobre a Poluição Atmosférica Transfronteiras a Longa Distância, relativo à redução da acidificação, da eutrofização e do ozono troposférico.
 
-A transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0062" title="Link para Directiva da Comunidade Europeia">96/62/CE</a>, relativa à gestão da qualidade do ar, concretizada através da publicação do Decreto-Lei n.º 276/99, de 23 de Julho, veio, entretanto, dar início a um processo de reforma legislativa do Decreto-Lei n.º 352/90, de 9 de Novembro, revogando-o na parte correspondente aos objectivos de avaliação sistemática e da gestão de qualidade do ar, introduzindo mecanismos e instrumentos de intervenção mais eficazes e modernos.
+A transposição para o direito interno da Directiva n.º 96/62/CE, relativa à gestão da qualidade do ar, concretizada através da publicação do Decreto-Lei n.º 276/99, de 23 de Julho, veio, entretanto, dar início a um processo de reforma legislativa do Decreto-Lei n.º 352/90, de 9 de Novembro, revogando-o na parte correspondente aos objectivos de avaliação sistemática e da gestão de qualidade do ar, introduzindo mecanismos e instrumentos de intervenção mais eficazes e modernos.
 
 Contudo, a necessidade de introduzir uma profunda revisão do regime das emissões de poluentes, reconhecida ao nível dos mais diversos quadrantes, compreendendo operadores e agentes económicos, agentes da administração central e local e entidades fiscalizadoras, impunha a alteração da parte remanescente e ainda em vigor do referido Decreto-Lei n.º 352/90, de, 9 de Novembro, e da respectiva legislação complementar, conduzindo à sua completa reforma.
 
@@ -158,6 +158,8 @@ Foram ouvidos os órgãos de governo das Regiões Autónomas e a Associação Na
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 ### Capítulo I — Disposições gerais
 

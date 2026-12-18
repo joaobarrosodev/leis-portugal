@@ -132,18 +132,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/345/1998/p/cons/20190313/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-120920073
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-120920073
-  retrieved_at: '2026-10-22T12:25:06Z'
+  retrieved_at: '2026-12-18T10:07:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f7a9ffc5a450752cc5ba90212d6579badfb2f32eb288da9e4363740c1a6b6428
+  source_sha256: 4af5b559ee9c229b422f425f5f7c3e1111a9b3a8ba423fbbe1a31f5597abd0b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:25:06Z'
+  generated_at: '2026-12-18T10:07:22Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-345-98.versoes.json.
 reuse:
   status: permitted
@@ -227,18 +227,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:25:06Z'
+  checked_at: '2026-12-18T10:07:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 345/98
 
-Decreto-Lei n.º 345/98
-
-de 9 de Novembro
-
-A Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0019" title="Link para Directiva da Comunidade Europeia">94/19/CE</a>, do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos, estabeleceu que os Estados membros deveriam tomar medidas para que fossem instituídos sistemas destinados a assegurar à generalidade dos depositantes das instituições de crédito um âmbito e um nível mínimos de protecção dos depósitos caso se verificasse a indisponibilidade destes, designadamente em consequência de insolvência ou de falta de liquidez da instituição.
+A Directiva n.º 94/19/CE, do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos, estabeleceu que os Estados membros deveriam tomar medidas para que fossem instituídos sistemas destinados a assegurar à generalidade dos depositantes das instituições de crédito um âmbito e um nível mínimos de protecção dos depósitos caso se verificasse a indisponibilidade destes, designadamente em consequência de insolvência ou de falta de liquidez da instituição.
 
 Permitiu, porém, que os Estados membros não impusessem a obrigação de pertencer a um sistema de garantia de depósitos às instituições de crédito que beneficiassem de um sistema que garantisse a liquidez e solvabilidade das próprias instituições, assegurando aos respectivos depositantes uma protecção pelo menos equivalente à de um sistema de garantia de depósitos.
 
@@ -251,6 +247,8 @@ Visa-se, assim, reconverter o Fundo de Garantia do Crédito Agrícola Mútuo por
 Foi ouvido o Banco de Portugal.
 
 Assim, nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
 
 ###### Artigo 1.º — Regime jurídico
 

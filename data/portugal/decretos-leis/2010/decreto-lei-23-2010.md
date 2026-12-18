@@ -130,18 +130,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/23/2010/p/cons/20200910/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-117641524
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-117641524
-  retrieved_at: '2026-10-22T12:23:35Z'
+  retrieved_at: '2026-12-18T10:21:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 9fb6ab4dd7cc0f981043fa81ff42ce97bddeae8cd9a043ec763849f52bfdcaeb
+  source_sha256: 96da2e1bbe7546e786fceae26f85c13d11411ce88334e2554812812f3f1b8c80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:23:35Z'
+  generated_at: '2026-12-18T10:21:07Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-23-2010.versoes.json.
 reuse:
   status: permitted
@@ -229,24 +229,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:23:35Z'
+  checked_at: '2026-12-18T10:21:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 23/2010
 
-Decreto-Lei n.º 23/2010
-
 de 25 de Março
 
-O Decreto-Lei n.º 538/99, de 13 de Dezembro, alterado pelos Decretos-Leis n.os 312/2001, de 10 de Dezembro, e 313/2001, de 10 de Dezembro, estabeleceu as regras aplicáveis à produção combinada de calor e electricidade, vulgarmente conhecida como cogeração. Desde então, contudo, o sector energético, de uma forma geral, e o sector eléctrico, de uma forma particular, conheceram novos desafios organizacionais e ambientais. Por um lado, o desenvolvimento do mercado interno da energia levou à aprovação da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, de 26 de Junho, que aprofundou as reformas liberalizadoras na operação do mercado do sector e conduziu à reforma do seu enquadramento legal principalmente traduzida no Decreto-Lei n.º 29/2006, de 15 de Fevereiro, que define as bases gerais da organização e funcionamento do Sistema Eléctrico Nacional (SEN), e no Decreto-Lei n.º 172/2006, de 23 de Agosto, que desenvolve estas bases.
+O Decreto-Lei n.º 538/99, de 13 de Dezembro, alterado pelos Decretos-Leis n.os 312/2001, de 10 de Dezembro, e 313/2001, de 10 de Dezembro, estabeleceu as regras aplicáveis à produção combinada de calor e electricidade, vulgarmente conhecida como cogeração. Desde então, contudo, o sector energético, de uma forma geral, e o sector eléctrico, de uma forma particular, conheceram novos desafios organizacionais e ambientais. Por um lado, o desenvolvimento do mercado interno da energia levou à aprovação da Directiva n.º 2003/54/CE, de 26 de Junho, que aprofundou as reformas liberalizadoras na operação do mercado do sector e conduziu à reforma do seu enquadramento legal principalmente traduzida no Decreto-Lei n.º 29/2006, de 15 de Fevereiro, que define as bases gerais da organização e funcionamento do Sistema Eléctrico Nacional (SEN), e no Decreto-Lei n.º 172/2006, de 23 de Agosto, que desenvolve estas bases.
 
 Por outro lado, as crescentes preocupações com a defesa do ambiente tornaram necessário um maior estreitamento das políticas ambiental e energética, de forma a viabilizar o cumprimento dos compromissos assumidos internacionalmente, em particular quanto à limitação das emissões dos gases que provocam o efeito de estufa, objecto da Convenção Quadro das Nações Unidas para as Alterações Climáticas, do Protocolo de Quioto dela decorrente e recentemente do Acordo de Copenhaga.
 
 Neste contexto, a promoção da cogeração de elevada eficiência com base na procura de calor útil é considerada prioritária, devido ao seu potencial de poupança de energia primária e, consequentemente, de redução das emissões de CO(índice 2), bem como à diminuição significativa das perdas na rede associada à descentralização da produção eléctrica e também da potencial contribuição para a segurança de abastecimento.
 
-A entrada em vigor da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0008" title="Link para Directiva da Comunidade Europeia">2004/8/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Fevereiro, relativa à promoção da cogeração com base na procura de calor útil no mercado interno da energia e que altera a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0042" title="Link para Directiva da Comunidade Europeia">92/42/CEE</a>, de 21 de Maio, tornam necessária a adaptação do regime da actividade de cogeração.
+A entrada em vigor da Directiva n.º 2004/8/CE, do Parlamento Europeu e do Conselho, de 11 de Fevereiro, relativa à promoção da cogeração com base na procura de calor útil no mercado interno da energia e que altera a Directiva n.º 92/42/CEE, de 21 de Maio, tornam necessária a adaptação do regime da actividade de cogeração.
 
 Assim, o presente decreto-lei procede ao enquadramento da actividade de produção em cogeração, estabelecendo o respectivo regime jurídico e remuneratório.
 
@@ -1288,7 +1286,7 @@ h) ...
 
 i) ...
 
-j) As unidades de cogeração tal como definidas na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0008" title="Link para Directiva da Comunidade Europeia">2004/8/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Fevereiro, relativa à promoção da cogeração com base na procura do calor útil no mercado interno da energia.
+j) As unidades de cogeração tal como definidas na Directiva n.º 2004/8/CE, do Parlamento Europeu e do Conselho, de 11 de Fevereiro, relativa à promoção da cogeração com base na procura do calor útil no mercado interno da energia.
 
 2 - ...»
 

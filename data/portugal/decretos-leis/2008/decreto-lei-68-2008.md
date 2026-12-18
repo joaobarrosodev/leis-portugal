@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/68/2008/p/cons/20100823/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-214846028
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-214846028
-  retrieved_at: '2026-10-22T12:57:28Z'
+  retrieved_at: '2026-12-18T10:19:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 69e105a02a906be0951c560b715a8ed483ebaed7c4720ffc6966f8c8e102c037
+  source_sha256: aa2f6f2646519f2acf8ec8abba82efe7f588fd915fd1db8f23a4293f89041d9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:57:28Z'
+  generated_at: '2026-12-18T10:19:02Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-68-2008.versoes.json.
 reuse:
   status: permitted
@@ -130,14 +130,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:57:28Z'
+  checked_at: '2026-12-18T10:19:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 68/2008
-
-Decreto-Lei n.º 68/2008
 
 de 14 de Abril
 
@@ -149,7 +147,7 @@ A Resolução do Conselho de Ministros n.º 39/2006, de 21 de Abril, que aprova 
 
 O conceito de nomenclatura das unidades territoriais estatísticas (NUTS) foi introduzido pelo EUROSTAT com o propósito de criar um padrão único e uniforme para a produção de estatísticas e de repartição de fundos ao nível regional na União Europeia. Este conceito trouxe uma classificação única para as várias tipologias regionais existentes nos Estados membros, visando a harmonização de critérios para efeitos informativos e estatísticos comuns a todos os países da União Europeia.
 
-Mas foi apenas em 2003 que foi aprovado o Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1059" title="Link para Regulamento da Comunidade Europeia">1059/2003</a>, do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, publicado no Jornal Oficial n.º L 154 de 21 de Junho de 2003, referente a NUTS.
+Mas foi apenas em 2003 que foi aprovado o Regulamento (CE) n.º 1059/2003, do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, publicado no Jornal Oficial n.º L 154 de 21 de Junho de 2003, referente a NUTS.
 
 O presente decreto-lei adopta o conceito de unidades territoriais, definidas com base nas NUTS III existentes ajustadas com dinâmicas territoriais já estabilizadas.
 

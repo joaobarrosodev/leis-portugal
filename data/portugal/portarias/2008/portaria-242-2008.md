@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/242/2008/p/cons/20211019/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-173054129
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-173054129
-  retrieved_at: '2026-10-22T12:46:11Z'
+  retrieved_at: '2026-12-18T10:32:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: cc831d35fd8a540ca3c9c1a47ad96b935a2c9a9582ee68a74886d4d246bdadb4
+  source_sha256: a582eec6a44decbc8fc831b69a821800fffc2a1201cd36e3dfec73aa30029fc1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:46:11Z'
+  generated_at: '2026-12-18T10:32:40Z'
   notes: 3 versão(ões); histórico completo em portaria-242-2008.versoes.json.
 reuse:
   status: permitted
@@ -131,18 +131,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:46:11Z'
+  checked_at: '2026-12-18T10:32:40Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 242/2008
 
-Portaria n.º 242/2008
-
-de 18 de Março
-
-O Decreto-Lei n.º 45/2008, de 11 de Março, assegura a execução e garante o cumprimento, na ordem jurídica nacional, das obrigações decorrentes para o Estado Português do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, relativo à transferência de resíduos.
+O Decreto-Lei n.º 45/2008, de 11 de Março, assegura a execução e garante o cumprimento, na ordem jurídica nacional, das obrigações decorrentes para o Estado Português do Regulamento (CE) n.º 1013/2006, do Parlamento Europeu e do Conselho, de 14 de Junho, relativo à transferência de resíduos.
 
 Nos termos do n.º 1 do artigo 12.º do referido decreto-lei e do n.º 2 do artigo 59.º do Decreto-Lei n.º 178/2006, de 5 de Setembro, que estabelece o regime geral da gestão de resíduos, a apreciação dos procedimentos de notificação de transferência de resíduos está sujeita ao pagamento de taxas, a cobrar pela Agência Portuguesa do Ambiente (APA) ao notificador, cujos montantes são fixados por portaria do membro do Governo responsável pela área do ambiente.
 
@@ -171,6 +167,10 @@ b) A apreciação dos procedimentos relativos à notificação de transferência
 8.º A presente portaria entra em vigor no dia seguinte ao da sua publicação, sendo apenas aplicável a processos apresentados na APA em data posterior à da entrada em vigor da mesma.
 
 > Nota: [Artigo 8.º, Portaria n.º 213/2021 - Diário da República n.º 203/2021, Série I de 2021-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/213-2021-173054075) A revogação apenas é aplicável a procedimentos iniciados em data posterior à da sua entrada em vigor.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 213/2021 - Diário da República n.º 203/2021, Série I de 2021-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/213-2021-173054075), em vigor a partir de 2021-10-20
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 172/2012 - Diário da República n.º 101/2012, Série I de 2012-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/172-2012-178079), em vigor a partir de 2012-05-25
 
 O Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, Francisco Carlos da Graça Nunes Correia, em 11 de Março de 2008.
 

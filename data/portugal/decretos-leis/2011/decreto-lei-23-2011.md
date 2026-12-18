@@ -93,7 +93,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/23/2011/p/cons/20260626/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157115289
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-157115289
-  retrieved_at: '2026-10-22T12:39:26Z'
+  retrieved_at: '2026-12-18T10:22:11Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -104,7 +104,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:39:26Z'
+  generated_at: '2026-12-18T10:22:11Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-23-2011.versoes.json.
 reuse:
   status: permitted
@@ -176,18 +176,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:39:26Z'
+  checked_at: '2026-12-18T10:22:11Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 23/2011
 
-Decreto-Lei n.º 23/2011
-
 de 11 de Fevereiro
 
-O presente decreto-lei estabelece as disposições necessárias à aplicação dos requisitos de acreditação e de fiscalização do mercado e controlo das fronteiras, nomeadamente de produtos com marcação «CE», estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho, assegurando a sua execução na ordem jurídica nacional.
+O presente decreto-lei estabelece as disposições necessárias à aplicação dos requisitos de acreditação e de fiscalização do mercado e controlo das fronteiras, nomeadamente de produtos com marcação «CE», estabelecidos no Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de Julho, assegurando a sua execução na ordem jurídica nacional.
 
 A marcação «CE» indica a conformidade de um produto com os requisitos previstos na legislação de harmonização aplicável da União Europeia e viabiliza a livre circulação de produtos no mercado europeu. Através desta marcação o fabricante declara, sob sua responsabilidade, a conformidade do produto com as normas europeias, garantindo a validade do produto para venda no Espaço Económico Europeu e na Turquia.
 
@@ -197,7 +195,7 @@ Os distribuidores devem comprovar a presença da marcação «CE», mediante a a
 
 No entanto, nem todos dos produtos têm de ostentar a marcação «CE», apenas estando obrigados a essa marcação os produtos para os quais a mesma é exigida em legislação comunitária, como é o caso dos recipientes sob pressão, dos aparelhos de gás e dos brinquedos.
 
-Com o presente decreto-lei visa-se completar e reforçar o funcionamento da legislação comunitária, em especial a Decisão n.º <a href="eurlex.asp?ano=2008&id=308D0768" title="Link para Decisão da Comunidade Europeia">768/2008/CE</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+Com o presente decreto-lei visa-se completar e reforçar o funcionamento da legislação comunitária, em especial a Decisão n.º 768/2008/CE, do Parlamento Europeu e do Conselho, de 9 de Julho.
 
 Não obstante a obrigatoriedade da aplicabilidade directa do Regulamento em todos os Estados membros, torna-se necessário proceder à tipificação das condutas dos operadores económicos que constituem infracção a esse instrumento comunitário em causa e estabelecer as respectivas sanções na ordem jurídica nacional, bem como definir os termos da articulação deste novo regime sancionatório com aquele que se encontra já em vigor para produtos abrangidos por legislação comunitária de harmonização.
 

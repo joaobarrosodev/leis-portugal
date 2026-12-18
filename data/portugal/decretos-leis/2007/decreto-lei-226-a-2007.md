@@ -135,7 +135,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/226-a/2007/p/cons/20231010/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34479475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34479475
-  retrieved_at: '2026-10-22T11:44:23Z'
+  retrieved_at: '2026-12-18T10:17:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -146,7 +146,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:23Z'
+  generated_at: '2026-12-18T10:17:45Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-226-a-2007.versoes.json.
 reuse:
   status: permitted
@@ -251,6 +251,10 @@ relationships:
   target: celex:32000L0060
   label: null
   source: http://data.europa.eu/eli/dir/2000/60/oj
+- type: transposes
+  target: celex:32000L0060
+  label: null
+  source: null
 article_structure:
   article_count: 98
   section_count: 30
@@ -260,14 +264,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:23Z'
+  checked_at: '2026-12-18T10:17:45Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 226-A/2007
 
-A Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), transpôs para o ordenamento jurídico nacional a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0060" title="Link para Directiva da Comunidade Europeia">2000/60/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Outubro (Directiva Quadro da Água), e estabeleceu as bases para a gestão sustentável das águas e o quadro institucional para o respectivo sector, assente no princípio da região hidrográfica como unidade principal de planeamento e gestão, tal como imposto pela mencionada directiva.
+A Lei n.º 58/2005, de 29 de Dezembro (Lei da Água), transpôs para o ordenamento jurídico nacional a Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, de 23 de Outubro (Directiva Quadro da Água), e estabeleceu as bases para a gestão sustentável das águas e o quadro institucional para o respectivo sector, assente no princípio da região hidrográfica como unidade principal de planeamento e gestão, tal como imposto pela mencionada directiva.
 
 Nesse contexto, a Lei da Água determina que a reformulação do regime de utilização de recursos hídricos por si iniciada seja completada mediante a aprovação de um novo regime sobre as utilizações dos recursos hídricos e respectivos títulos, tarefa a que o presente decreto-lei visa corresponder.
 

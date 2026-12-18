@@ -126,18 +126,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/144/2012/p/cons/20250312/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75437532
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75437532
-  retrieved_at: '2026-10-22T12:08:27Z'
+  retrieved_at: '2026-12-18T10:24:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 767f3f2b1ab9d05d82c6543f8cea8238b5a59a118f7d6ef0d9f8ace4bc46a296
+  source_sha256: 193128cfdbc5dfb037845c9233acdc00ee0f0c8c2152b2f5b63bf734aded2454
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:08:27Z'
+  generated_at: '2026-12-18T10:24:17Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-144-2012.versoes.json.
 reuse:
   status: permitted
@@ -226,6 +226,22 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2010/48/oj
 - type: transposes
+  target: celex:31996L0096
+  label: null
+  source: null
+- type: transposes
+  target: celex:31999L0052
+  label: null
+  source: null
+- type: transposes
+  target: celex:32009L0040
+  label: null
+  source: null
+- type: transposes
+  target: celex:32010L0048
+  label: null
+  source: null
+- type: transposes
   target: celex:32014L0045
   label: null
   source: null
@@ -238,24 +254,22 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:08:27Z'
+  checked_at: '2026-12-18T10:24:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 144/2012
 
-Decreto-Lei n.º 144/2012
-
 de 11 de julho
 
 O controlo das condições técnicas de circulação de veículos a motor e seus reboques é um imperativo nacional e comunitário, que tem em vista a melhoria das condições de circulação dos veículos através da verificação periódica das suas características e das suas condições de segurança, com particular importância para a salvaguarda da segurança rodoviária.
 
-A experiência adquirida no decurso da vigência do Decreto-Lei n.º 554/99, de 16 de dezembro, alterado pelos Decretos-Leis n.os 107/2002, de 16 de abril, 109/2004, de 12 de maio, 136/2008, de 21 de julho, 112/2009, de 18 de maio, e pela Lei n.º 46/2010, de 7 de setembro, que transpõe para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=1996&id=396L0096" title="Link para Directiva da Comunidade Europeia">96/96/CE</a>, do Conselho, de 20 de dezembro de 1996, alterada pela Diretiva n.º <a href="eurlex.asp?ano=1999&id=399L0052" title="Link para Directiva da Comunidade Europeia">1999/52/CE</a>, da Comissão, de 26 de maio de 1999, relativa ao controlo técnico dos veículos e seus reboques e regula as inspeções técnicas periódicas para atribuição de matrículas e inspeções extraordinárias de automóveis ligeiros, pesados e reboques, veio demonstrar a necessidade de introduzir alguns ajustamentos a este regime, no sentido de o tornar mais eficaz e de o conformar com as disposições comunitárias.
+A experiência adquirida no decurso da vigência do Decreto-Lei n.º 554/99, de 16 de dezembro, alterado pelos Decretos-Leis n.os 107/2002, de 16 de abril, 109/2004, de 12 de maio, 136/2008, de 21 de julho, 112/2009, de 18 de maio, e pela Lei n.º 46/2010, de 7 de setembro, que transpõe para a ordem jurídica interna a Diretiva n.º 96/96/CE, do Conselho, de 20 de dezembro de 1996, alterada pela Diretiva n.º 1999/52/CE, da Comissão, de 26 de maio de 1999, relativa ao controlo técnico dos veículos e seus reboques e regula as inspeções técnicas periódicas para atribuição de matrículas e inspeções extraordinárias de automóveis ligeiros, pesados e reboques, veio demonstrar a necessidade de introduzir alguns ajustamentos a este regime, no sentido de o tornar mais eficaz e de o conformar com as disposições comunitárias.
 
 Com o presente diploma, pretende-se regular as inspeções técnicas periódicas, as inspeções para atribuição de matrícula e as inspeções extraordinárias de veículos a motor e seus reboques, previstas no artigo 116.º do Código da Estrada, alargando o universo de veículos a sujeitar a inspeção, designadamente a motociclos, triciclos e quadriciclos com cilindrada superior a 250 cm3, bem como reboques e semirreboques com peso superior a 750 kg.
 
-Com este desiderato, procede-se à transposição para a ordem jurídica interna da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0040" title="Link para Directiva da Comunidade Europeia">2009/40/CE</a>, do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa ao controlo técnico dos veículos a motor e seus reboques, e a Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0048" title="Link para Directiva da Comunidade Europeia">2010/48/UE</a>, da Comissão, de 5 de julho de 2010, que adapta ao progresso técnico a referida Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0040" title="Link para Directiva da Comunidade Europeia">2009/40/CE</a>, do Parlamento Europeu e do Conselho, de 6 de maio de 2009.
+Com este desiderato, procede-se à transposição para a ordem jurídica interna da Diretiva n.º 2009/40/CE, do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa ao controlo técnico dos veículos a motor e seus reboques, e a Diretiva n.º 2010/48/UE, da Comissão, de 5 de julho de 2010, que adapta ao progresso técnico a referida Diretiva n.º 2009/40/CE, do Parlamento Europeu e do Conselho, de 6 de maio de 2009.
 
 No âmbito da transposição optou-se por manter as exceções ao regime das inspeções periódicas já consignadas no Decreto-Lei n.º 554/99, de 16 de dezembro, as quais foram então devidamente autorizadas pelas competentes instâncias comunitárias.
 

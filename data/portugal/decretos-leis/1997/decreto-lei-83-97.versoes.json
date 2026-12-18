@@ -78,7 +78,8 @@
     "108210642",
     "108210643",
     "108210644"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -87,8 +88,11 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2016-01-01",
-   "changed_by": [],
-   "markdown": "A cultura da vinha encontra-se, desde há décadas, condicionada à observação de disposições administrativas que visam no seu conjunto assegurar estabilidade ao viticultor através da promoção de uma adequada regularidade na produção de uva e, consequentemente, do vinho e dos produtos vínicos, bem como de uma constante melhoria da sua qualidade.\n\nAs regras administrativas de condicionamento da cultura da vinha devem, todavia, favorecer o desenvolvimento de uma política vitivinícola assente na valorização do potencial produtivo do nosso património vitícola por forma a reforçar as vantagens comparativas que o vinho português comporta relativamente aos nossos principais concorrentes.\n\nNesta perspectiva, importa reformular diversas disposições contidas nos Decretos-Leis n.os 513-D/79, de 24 de Dezembro, e 504-I/85, de 30 de Dezembro, acolhendo por inteiro as regras previstas nesta matéria na Organização Comum de Mercado Vitivinícola e criando os instrumentos que favoreçam uma adequada intervenção da Administração Pública na gestão do sistema, na emissão e actualização dos direitos, no controlo da aplicação das medidas de intervenção no mercado e na recolha e tratamento de informação estatística.\n\nForam ouvidos os órgãos de governo próprio das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01",
+    "Alterado pelo/a [Decreto-Lei n.º 423/99 - Diário da República n.º 246/1999, Série I-A de 1999-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1999-667355), em vigor a partir de 1999-10-26"
+   ],
+   "markdown": "A cultura da vinha encontra-se, desde há décadas, condicionada à observação de disposições administrativas que visam no seu conjunto assegurar estabilidade ao viticultor através da promoção de uma adequada regularidade na produção de uva e, consequentemente, do vinho e dos produtos vínicos, bem como de uma constante melhoria da sua qualidade.\n\nAs regras administrativas de condicionamento da cultura da vinha devem, todavia, favorecer o desenvolvimento de uma política vitivinícola assente na valorização do potencial produtivo do nosso património vitícola por forma a reforçar as vantagens comparativas que o vinho português comporta relativamente aos nossos principais concorrentes.\n\nNesta perspectiva, importa reformular diversas disposições contidas nos Decretos-Leis n.os 513-D/79, de 24 de Dezembro, e 504-I/85, de 30 de Dezembro, acolhendo por inteiro as regras previstas nesta matéria na Organização Comum de Mercado Vitivinícola e criando os instrumentos que favoreçam uma adequada intervenção da Administração Pública na gestão do sistema, na emissão e actualização dos direitos, no controlo da aplicação das medidas de intervenção no mercado e na recolha e tratamento de informação estatística.\n\nForam ouvidos os órgãos de governo próprio das Regiões Autónomas.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01\n\n> Alterado pelo/a [Decreto-Lei n.º 423/99 - Diário da República n.º 246/1999, Série I-A de 1999-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1999-667355), em vigor a partir de 1999-10-26"
   },
   "51163875": {
    "fragment_id": "36134875",
@@ -96,7 +100,7 @@
    "heading": "Artigo 1.º — Objectivo",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 1.º — Objectivo\n\nO disposto no presente decreto-lei destina-se a estabelecer as regras a observar pelos detentores de vinhas com mais de 1000 m2 de vinha estreme, ou área equivalente em produtividade pelas outras superfícies de vinha, no plantio e na cultura da vinha, qualquer que seja a categoria da sua utilização, bem como a fixar os procedimentos administrativos para a gestão e controlo do potencial vitícola, sem prejuízo do disposto sobre a matéria, na Organização Comum de Mercado Vitivinícola e, em particular, no título I do Regulamento (CEE) n.º <a href=\"eurlex.asp?ano=1987&id=387R0822\" title=\"Link para Regulamento da Comunidade Europeia\">822/87</a>, do Conselho, de 16 de Março."
+   "markdown": "###### Artigo 1.º — Objectivo\n\nO disposto no presente decreto-lei destina-se a estabelecer as regras a observar pelos detentores de vinhas com mais de 1000 m2 de vinha estreme, ou área equivalente em produtividade pelas outras superfícies de vinha, no plantio e na cultura da vinha, qualquer que seja a categoria da sua utilização, bem como a fixar os procedimentos administrativos para a gestão e controlo do potencial vitícola, sem prejuízo do disposto sobre a matéria, na Organização Comum de Mercado Vitivinícola e, em particular, no título I do Regulamento (CEE) n.º 822/87, do Conselho, de 16 de Março."
   },
   "51163975": {
    "fragment_id": "36134975",
@@ -198,7 +202,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01"
    ],
-   "markdown": "###### Artigo 1.º — Objectivo\n\nO disposto no presente decreto-lei destina-se a estabelecer as regras a observar pelos detentores de vinhas com mais de 1000 m2 de vinha estreme, ou área equivalente em produtividade pelas outras superfícies de vinha, no plantio e na cultura da vinha, qualquer que seja a categoria da sua utilização, bem como a fixar os procedimentos administrativos para a gestão e controlo do potencial vitícola, sem prejuízo do disposto sobre a matéria, na Organização Comum de Mercado Vitivinícola e, em particular, no título I do Regulamento (CEE) n.º <a href=\"eurlex.asp?ano=1987&id=387R0822\" title=\"Link para Regulamento da Comunidade Europeia\">822/87</a>, do Conselho, de 16 de Março.\n\n> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01"
+   "markdown": "###### Artigo 1.º — Objectivo\n\nO disposto no presente decreto-lei destina-se a estabelecer as regras a observar pelos detentores de vinhas com mais de 1000 m2 de vinha estreme, ou área equivalente em produtividade pelas outras superfícies de vinha, no plantio e na cultura da vinha, qualquer que seja a categoria da sua utilização, bem como a fixar os procedimentos administrativos para a gestão e controlo do potencial vitícola, sem prejuízo do disposto sobre a matéria, na Organização Comum de Mercado Vitivinícola e, em particular, no título I do Regulamento (CEE) n.º 822/87, do Conselho, de 16 de Março.\n\n> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01"
   },
   "108210636": {
    "fragment_id": "36134975",

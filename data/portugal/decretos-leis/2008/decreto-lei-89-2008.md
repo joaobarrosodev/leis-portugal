@@ -143,7 +143,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/89/2008/p/cons/20171211/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-114340417
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-114340417
-  retrieved_at: '2026-10-22T13:56:46Z'
+  retrieved_at: '2026-12-18T10:18:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-09-22T00:00:00Z'
@@ -154,7 +154,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:56:46Z'
+  generated_at: '2026-12-18T10:18:36Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-89-2008.versoes.json.
 reuse:
   status: permitted
@@ -296,6 +296,10 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/62/2006/03/21/p/dre
 - type: transposes
+  target: celex:32005L0033
+  label: null
+  source: null
+- type: transposes
   target: celex:32009L0030
   label: null
   source: null
@@ -308,14 +312,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:56:46Z'
+  checked_at: '2026-12-18T10:18:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 89/2008
-
-Decreto-Lei n.º 89/2008
 
 de 30 de Maio
 
@@ -323,7 +325,7 @@ As especificações técnicas dos combustíveis encontram-se dispersas por diver
 
 A reunião dessas especificações num único diploma legal foi, por essa razão, proposta como uma das medidas do Simplex 2007, visando facilitar a consulta pelos agentes económicos.
 
-Para além deste objectivo importava, igualmente, proceder à actualização de alguns métodos analíticos das especificações das gasolinas e gasóleos, adequando-os à última publicação das normas EN 590 e EN 228, importando contudo referir que, à excepção do gasóleo de aquecimento, as especificações dos combustíveis objecto do Decreto-Lei n.º 281/2000, de 10 de Novembro, não são incluídas no presente decreto-lei, dado que as mesmas devem ser alteradas, em breve, para transposição da Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0033" title="Link para Directiva da Comunidade Europeia">2005/33/CE</a> , de 6 de Julho.
+Para além deste objectivo importava, igualmente, proceder à actualização de alguns métodos analíticos das especificações das gasolinas e gasóleos, adequando-os à última publicação das normas EN 590 e EN 228, importando contudo referir que, à excepção do gasóleo de aquecimento, as especificações dos combustíveis objecto do Decreto-Lei n.º 281/2000, de 10 de Novembro, não são incluídas no presente decreto-lei, dado que as mesmas devem ser alteradas, em breve, para transposição da Directiva n.º 2005/33/CE , de 6 de Julho.
 
 Passa agora a contemplar-se, neste âmbito de especificações, a nova realidade dos biocombustíveis e suas misturas com a gasolina e gasóleo, visando a sua promoção no mercado interno, clarificando-se também os termos para o seguimento da sua utilização, matéria tratada no Decreto-Lei n.º 62/2006, de 21 de Março, relativo à promoção dos biocombustíveis. Nesta perspectiva, é também prevista a obrigatoriedade da sua incorporação em determinados produtos, estabelecendo-se contudo limites máximos.
 

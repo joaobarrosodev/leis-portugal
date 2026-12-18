@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/318/1999/p/cons/20070427/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-221609110
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-221609110
-  retrieved_at: '2026-10-22T12:59:20Z'
+  retrieved_at: '2026-12-18T10:08:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5f1b13990aa0cddad64ea480b85f1a06865c9b4970c9c327e7940fe0c64c7075
+  source_sha256: ea614c9a17787e0d7b3d59c6160643a4caeffd4ef2b17240bb6b6b004529254e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:59:20Z'
+  generated_at: '2026-12-18T10:08:19Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-318-99.versoes.json.
 reuse:
   status: permitted
@@ -134,22 +134,18 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:59:20Z'
+  checked_at: '2026-12-18T10:08:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 318/99
 
-Decreto-Lei n.º 318/99
-
-de 11 de Agosto
-
 Portugal, como Estado Contratante da Convenção sobre Aviação Civil Internacional, assinada em Chicago em 7 de Dezembro de 1944 (Convenção de Chicago), assumiu numerosas obrigações internacionais destinadas a garantir a segurança da navegação aérea.
 
 Uma dessas obrigações é investigar os acidentes e incidentes aeronáuticos ocorridos no território nacional, com a finalidade exclusiva de os prevenir, devendo a investigação ser conduzida em conformidade com as normas e práticas recomendadas, estabelecidas no anexo n.º 13 à referida Convenção, cuja aplicação tornou obsoletas as disposições do capítulo VIII do regulamento de navegação aérea, aprovado pelo Decreto n.º 20062, de 13 de Julho de 1931, sobre a matéria.
 
-Embora seja mundialmente reconhecido o elevado nível de segurança alcançado na navegação aérea, nunca será de mais reforçá-lo, aperfeiçoando a eficácia do sistema, o que constitui o principal objectivo da Directiva do Conselho n.º <a href="eurlex.asp?ano=1994&id=394L0056" title="Link para Directiva da Comunidade Europeia">94/56/CE</a>, de 21 de Novembro, que no presente diploma legal se visa transpor.
+Embora seja mundialmente reconhecido o elevado nível de segurança alcançado na navegação aérea, nunca será de mais reforçá-lo, aperfeiçoando a eficácia do sistema, o que constitui o principal objectivo da Directiva do Conselho n.º 94/56/CE, de 21 de Novembro, que no presente diploma legal se visa transpor.
 
 A citada directiva prevê que a investigação seja da responsabilidade de um organismo independente da autoridade reguladora da aviação civil, pelo que o presente diploma consagra a criação de um gabinete para o exercício de atribuições até agora cometidas, sucessivamente, à Direcção-Geral da Aviação Civil e ao Instituto Nacional de Aviação Civil.
 

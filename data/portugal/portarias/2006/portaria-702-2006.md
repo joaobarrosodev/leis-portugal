@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/702/2006/p/cons/20060831/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-178637956
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-178637956
-  retrieved_at: '2026-10-22T12:49:15Z'
+  retrieved_at: '2026-12-18T10:32:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6f538d50ad77437e1408fad34715b7199c25b92d0776a180abf0656d66889401
+  source_sha256: c1255219df286da492478bd7da501a69c49b83457236ae1788814de203c0f804
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:49:15Z'
+  generated_at: '2026-12-18T10:32:10Z'
   notes: 2 versão(ões); histórico completo em portaria-702-2006.versoes.json.
 reuse:
   status: permitted
@@ -115,6 +115,10 @@ relationships:
   target: celex:32000R1896
   label: null
   source: http://data.europa.eu/eli/reg/2000/1896/oj
+- type: transposes
+  target: celex:31998L0008
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0
@@ -124,20 +128,16 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:49:15Z'
+  checked_at: '2026-12-18T10:32:10Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 702/2006
 
-Portaria n.º 702/2006
+O Decreto-Lei n.º 121 /2002, de 3 de Maio, que transpôs para o direito interno a Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação no mercado de produtos biocidas, prevê, no seu artigo 37.º, a fixação, por portaria conjunta dos Ministros das Finanças, da Agricultura, Desenvolvimento Rural e Pescas, da Saúde e das Cidades, Ordenamento do Território e Ambiente, dos montantes das taxas destinadas a pagar as despesas decorrentes da prestação do serviço correspondente aos actos relativos aos procedimentos previstos no diploma e respectivas condições de aplicação.
 
-de 13 de Julho
-
-O Decreto-Lei n.º 121 /2002, de 3 de Maio, que transpôs para o direito interno a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, relativa à colocação no mercado de produtos biocidas, prevê, no seu artigo 37.º, a fixação, por portaria conjunta dos Ministros das Finanças, da Agricultura, Desenvolvimento Rural e Pescas, da Saúde e das Cidades, Ordenamento do Território e Ambiente, dos montantes das taxas destinadas a pagar as despesas decorrentes da prestação do serviço correspondente aos actos relativos aos procedimentos previstos no diploma e respectivas condições de aplicação.
-
-Tendo sido, entretanto, publicado o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1896" title="Link para Regulamento da Comunidade Europeia">1896/2000</a>, da Comissão, de 7 de Setembro, referente à primeira fase do programa referido no n.º 2 do artigo 16.º da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu e do Conselho, e considerando-se aplicável o procedimento previsto no artigo 11.º daquela directiva, tornou-se necessário ajustar o sistema jurídico nacional às necessidades decorrentes da aplicação daquele regime, pelo que se procedeu à publicação do Decreto-Lei n.º 144/2004, de 15 de Junho.
+Tendo sido, entretanto, publicado o Regulamento (CE) n.º 1896/2000, da Comissão, de 7 de Setembro, referente à primeira fase do programa referido no n.º 2 do artigo 16.º da Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, e considerando-se aplicável o procedimento previsto no artigo 11.º daquela directiva, tornou-se necessário ajustar o sistema jurídico nacional às necessidades decorrentes da aplicação daquele regime, pelo que se procedeu à publicação do Decreto-Lei n.º 144/2004, de 15 de Junho.
 
 Este decreto-lei, ao abrigo da lei geral tributária, aprovada pelo Decreto-Lei n.º 398/98, de 17 de Dezembro, veio a estabelecer no seu artigo 6.º a aplicação de taxas que cubram os custos para as entidades intervenientes resultantes da execução dos procedimentos previstos relativos à participação no programa de trabalho destinado à análise sistemática das substâncias activas de produtos biocidas e substâncias de base, já colocadas no mercado comunitário em 14 de Maio de 2000, quando Portugal haja sido designado pela Comissão como Estado membro relator.
 
@@ -195,6 +195,10 @@ c) 75% para a entidade que procede à respectiva avaliação e elabora o relató
 
 Em 9 de Junho de 2006.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 76/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/76-2022-178602020), em vigor a partir de 2022-03-31
+
+> Retificado pelo/a [Declaração de Rectificação n.º 58/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/58-2006-540395)
+
 O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - O Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, Francisco Carlos da Graça Nunes Correia. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Medeiros Vieira, Secretário de Estado Adjunto, da Agricultura e das Pescas. - O Ministro da Saúde, António Fernando Correia de Campos.
 
 ANEXO
@@ -235,7 +239,7 @@ Taxas a aplicar pelos actos relativos aos procedimentos a que se reporta o Decre
 
 9 - Pedido de alteração de menções constantes na embalagem e rotulagem de produtos biocidas ... 250
 
-10 - Pedido de revisão de autorização anteriormente concedida de colocação no mercado de produto biocida, em resultado de decisão comunitária de inclusão da(s) respectiva(s) substância(s) activa(s) nos anexos I, I-A ou I-B da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0008" title="Link para Directiva da Comunidade Europeia">98/8/CE</a>, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, e das condições estabelecidas naqueles anexos para a(s) substância(s) activa(s):
+10 - Pedido de revisão de autorização anteriormente concedida de colocação no mercado de produto biocida, em resultado de decisão comunitária de inclusão da(s) respectiva(s) substância(s) activa(s) nos anexos I, I-A ou I-B da Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro, e das condições estabelecidas naqueles anexos para a(s) substância(s) activa(s):
 
 10.1 - Quando a autorização anterior haja sido concedida nos termos do artigo 38.º ... 1500
 

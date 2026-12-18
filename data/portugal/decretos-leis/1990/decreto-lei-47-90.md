@@ -70,7 +70,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/47/1990/p/cons/20210323/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-34477675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-34477675
-  retrieved_at: '2026-10-22T11:44:10Z'
+  retrieved_at: '2026-12-18T10:03:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -81,7 +81,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:10Z'
+  generated_at: '2026-12-18T10:03:35Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-47-90.versoes.json.
 reuse:
   status: permitted
@@ -113,7 +113,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:10Z'
+  checked_at: '2026-12-18T10:03:35Z'
   warnings: []
   errors: []
 ---
@@ -128,11 +128,13 @@ Nesta linha de orientação, o Governo autonomizou, dessas substâncias perigosa
 
 Por outro lado, algumas dessas substâncias são utilizadas em produtos têxteis e de vestuário, o que constitui risco grave para a saúde humana.
 
-Há, pois, que prevenir tais riscos, proibindo certos usos de tais substâncias, dando-se, assim, lugar à transposição das Directivas n.os <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a>, do Conselho, de 27 de Julho de 1976, <a href="eurlex.asp?ano=1979&id=379L0663" title="Link para Directiva da Comunidade Europeia">79/663/CEE</a>, do Conselho, de 24 de Julho de 1979, <a href="eurlex.asp?ano=1982&id=382L0806" title="Link para Directiva da Comunidade Europeia">82/806/CEE</a>, do Conselho, de 22 de Maio de 1983, e <a href="eurlex.asp?ano=1983&id=383L0264" title="Link para Directiva da Comunidade Europeia">83/264/CEE</a>, do Conselho, de 16 de Maio de 1983, sem prejuízo de, no contexto comunitário, se verificar a necessidade de actualização deste diploma motivada pelo progresso técnico e científico.
+Há, pois, que prevenir tais riscos, proibindo certos usos de tais substâncias, dando-se, assim, lugar à transposição das Directivas n.os 76/769/CEE, do Conselho, de 27 de Julho de 1976, 79/663/CEE, do Conselho, de 24 de Julho de 1979, 82/806/CEE, do Conselho, de 22 de Maio de 1983, e 83/264/CEE, do Conselho, de 16 de Maio de 1983, sem prejuízo de, no contexto comunitário, se verificar a necessidade de actualização deste diploma motivada pelo progresso técnico e científico.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 ###### Artigo 1.º — Objecto e âmbito de aplicação
 

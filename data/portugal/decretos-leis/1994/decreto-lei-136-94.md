@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/136/1994/p/cons/20100325/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-155941036
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-155941036
-  retrieved_at: '2026-10-22T12:37:43Z'
+  retrieved_at: '2026-12-18T10:05:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 89f45f6119d2ad3ff7308c3386b43bac11cd67d41ba0a5fc670bfef913dc97e1
+  source_sha256: a92efb9631a601b3b27177daf2d9413ffbf1db9b236900d60fd8100c1410ee42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:37:43Z'
+  generated_at: '2026-12-18T10:05:19Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-136-94.versoes.json.
 reuse:
   status: permitted
@@ -129,18 +129,14 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:37:43Z'
+  checked_at: '2026-12-18T10:05:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 136/94
 
-Decreto-Lei n.º 136/94
-
-de 20 de Maio
-
-No âmbito da promoção da eficácia energética, o Conselho das Comunidades Europeias adoptou a Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0042" title="Link para Directiva da Comunidade Europeia">92/42/CEE</a>, de 21 de Maio, que procura harmonizar os níveis de rendimento aplicáveis às novas caldeiras de água quente alimentadas com combustíveis líquidos ou gasosos.
+No âmbito da promoção da eficácia energética, o Conselho das Comunidades Europeias adoptou a Directiva n.º 92/42/CEE, de 21 de Maio, que procura harmonizar os níveis de rendimento aplicáveis às novas caldeiras de água quente alimentadas com combustíveis líquidos ou gasosos.
 
 O dispositivo daquela directiva insere-se numa filosofia de utilização racional de energia, conciliável com uma adequada política do ambiente, nomeadamente no que se refere à estabilização das emissões de CO(índice 2) a nível comunitário.
 

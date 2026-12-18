@@ -109,18 +109,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/237/2000/p/cons/20231117/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-115494496
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-115494496
-  retrieved_at: '2026-10-22T12:19:41Z'
+  retrieved_at: '2026-12-18T10:09:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a4dc3ed84d149ed7e0984c08816f6e36c494ce31170c52a6fb484977eaff470a
+  source_sha256: 45de9ac266147bb8ad69ed04feb0186eeb1959c10f1c7fbfc5fcfebfe86be62d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:19:41Z'
+  generated_at: '2026-12-18T10:09:02Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-237-2000.versoes.json.
 reuse:
   status: permitted
@@ -229,24 +229,20 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:19:41Z'
+  checked_at: '2026-12-18T10:09:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 237/2000
 
-Decreto-Lei n.º 237/2000
+Atendendo à importância crescente da produção e comercialização das plantas ornamentais e à implementação do mercado único, foram adoptadas na União Europeia as Directivas n.os 91/682/CEE, do Conselho, de 19 de Dezembro, 93/49/CEE, de 23 de Junho, 93/63/CEE, de 6 de Julho, e 93/78/CEE, de 21 de Setembro, todas da Comissão, as quais foram transpostas para o direito interno através do Decreto-Lei n.º 277/91, de 8 de Agosto, da Portaria n.º 105/96, de 8 de Abril, e do Despacho Normativo n.º 17/96, de 27 de Abril.
 
-de 26 de Setembro
+Tendo em vista a consolidação do mercado interno e considerando-se necessário ultrapassar dificuldades de interpretação daquelas directivas pelos diversos Estados membros que pudessem restringir a circulação na União Europeia de forma livre e harmonizada dos materiais de propagação de plantas ornamentais, foi adoptada a Directiva n.º 98/56/CE, do Conselho, de 20 de Julho.
 
-Atendendo à importância crescente da produção e comercialização das plantas ornamentais e à implementação do mercado único, foram adoptadas na União Europeia as Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0682" title="Link para Directiva da Comunidade Europeia">91/682/CEE</a>, do Conselho, de 19 de Dezembro, <a href="eurlex.asp?ano=1993&id=393L0049" title="Link para Directiva da Comunidade Europeia">93/49/CEE</a>, de 23 de Junho, <a href="eurlex.asp?ano=1993&id=393L0063" title="Link para Directiva da Comunidade Europeia">93/63/CEE</a>, de 6 de Julho, e <a href="eurlex.asp?ano=1993&id=393L0078" title="Link para Directiva da Comunidade Europeia">93/78/CEE</a>, de 21 de Setembro, todas da Comissão, as quais foram transpostas para o direito interno através do Decreto-Lei n.º 277/91, de 8 de Agosto, da Portaria n.º 105/96, de 8 de Abril, e do Despacho Normativo n.º 17/96, de 27 de Abril.
+A Directiva n.º 98/56/CE apresenta divergências com o disposto no Decreto-Lei n.º 277/91, de 8 de Agosto, que serviu de suporte legal às legislações específicas dos diversos materiais de propagação, devendo ser revogada a parte deste diploma relativa às plantas ornamentais.
 
-Tendo em vista a consolidação do mercado interno e considerando-se necessário ultrapassar dificuldades de interpretação daquelas directivas pelos diversos Estados membros que pudessem restringir a circulação na União Europeia de forma livre e harmonizada dos materiais de propagação de plantas ornamentais, foi adoptada a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0056" title="Link para Directiva da Comunidade Europeia">98/56/CE</a>, do Conselho, de 20 de Julho.
-
-A Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0056" title="Link para Directiva da Comunidade Europeia">98/56/CE</a> apresenta divergências com o disposto no Decreto-Lei n.º 277/91, de 8 de Agosto, que serviu de suporte legal às legislações específicas dos diversos materiais de propagação, devendo ser revogada a parte deste diploma relativa às plantas ornamentais.
-
-Tomando ainda em consideração que, em consequência da evolução científica e técnica, é possível proceder à modificação genética de organismos vegetais, há que salvaguardar o definido na Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, de 23 de Abril, relativa à libertação deliberada no ambiente de materiais de propagação vegetativa de organismos geneticamente modificados, criando legislação que fixe as condições em que estes materiais podem ser comercializados.
+Tomando ainda em consideração que, em consequência da evolução científica e técnica, é possível proceder à modificação genética de organismos vegetais, há que salvaguardar o definido na Directiva n.º 90/220/CEE, de 23 de Abril, relativa à libertação deliberada no ambiente de materiais de propagação vegetativa de organismos geneticamente modificados, criando legislação que fixe as condições em que estes materiais podem ser comercializados.
 
 Sendo essencial assegurar a conservação dos recursos genéticos das plantas, é necessário criar legislação no âmbito dos materiais de propagação de plantas ornamentais para efeito de conservação de espécies ou grupos de plantas ameaçados de erosão genética, bem como fixar as condições em que podem ser comercializados os materiais de propagação de plantas ornamentais que venham a ser, eventualmente, destinados à produção biológica.
 
@@ -692,7 +688,7 @@ ii) Sementes de determinadas espécies ou grupos de plantas, quando se destinem 
 
 b) Normas a aplicar à produção e à comercialização de materiais de propagação de plantas ornamentais que sejam:
 
-i) Organismos geneticamente modificados, conforme a definição da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CE</a>, do Conselho;
+i) Organismos geneticamente modificados, conforme a definição da Directiva n.º 90/220/CE, do Conselho;
 
 ii) Destinados à produção de produtos biológicos;
 
@@ -718,7 +714,7 @@ i) Normas de execução das inspecções oficiais previstas no n.º 1 do artigo 
 
 1 - São revogados a alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 277/91, de 8 de Agosto, a Portaria n.º 105/96, de 8 de Abril, e o Despacho Normativo n.º 17/96, de 24 de Abril.
 
-2 - O disposto no número anterior apenas produz efeitos na data da entrada em vigor do diploma previsto no artigo 25.º que transponha para o direito interno as directivas da Comissão complementares da Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0056" title="Link para Directiva da Comunidade Europeia">98/56/CE</a>, do Conselho.
+2 - O disposto no número anterior apenas produz efeitos na data da entrada em vigor do diploma previsto no artigo 25.º que transponha para o direito interno as directivas da Comissão complementares da Directiva n.º 98/56/CE, do Conselho.
 
 ## Anexo
 

@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/180/2009/p/cons/20170316/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-67267490
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-67267490
-  retrieved_at: '2026-10-22T11:59:30Z'
+  retrieved_at: '2026-12-18T10:20:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0b1b1e3eebfd8a9acac3ed6fa5116e3724c36cbdc860355e6f6714f32e0db23a
+  source_sha256: d20821397728597888483a312523398cabc489ddce854c2f8efd3a9a99adf362
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:30Z'
+  generated_at: '2026-12-18T10:20:44Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-180-2009.versoes.json.
 reuse:
   status: permitted
@@ -143,6 +143,10 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/2007/2/oj
 - type: transposes
+  target: celex:32007L0002
+  label: null
+  source: null
+- type: transposes
   target: celex:32008L0056
   label: null
   source: null
@@ -155,14 +159,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:30Z'
+  checked_at: '2026-12-18T10:20:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 180/2009
-
-Decreto-Lei n.º 180/2009
 
 de 7 de Agosto
 
@@ -188,7 +190,7 @@ Com efeito, a evolução registada no domínio das tecnologias de informação e
 
 Abrem-se assim domínios de colaboração potenciadores de melhorias de resposta e de economias, designadamente na produção de informação estatística para monitorização de fenómenos dinâmicos, associados a aspectos tão distintos como os riscos naturais e tecnológicos, a criminalidade, as epidemias ou os factores ambientais.
 
-Neste sentido, o Parlamento Europeu e o Conselho aprovaram a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, de 14 de Março, que estabelece a Infra-Estrutura de Informação Espacial na Comunidade Europeia (INSPIRE), em vigor desde 15 de Maio de 2007.
+Neste sentido, o Parlamento Europeu e o Conselho aprovaram a Directiva n.º 2007/2/CE, de 14 de Março, que estabelece a Infra-Estrutura de Informação Espacial na Comunidade Europeia (INSPIRE), em vigor desde 15 de Maio de 2007.
 
 De acordo com o estabelecido na Directiva INSPIRE, a infra-estrutura nacional de informação geográfica portuguesa e as outras infra-estruturas regionais e locais ou temáticas existentes ou que venham a ser estabelecidas no País devem garantir que:
 
@@ -220,7 +222,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei procede à revisão do Sistema Nacional de Informação Geográfica, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), e fixando as normas gerais para a constituição de infra-estruturas de informação geográfica em Portugal.
+1 - O presente decreto-lei procede à revisão do Sistema Nacional de Informação Geográfica, transpondo para a ordem jurídica interna a Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), e fixando as normas gerais para a constituição de infra-estruturas de informação geográfica em Portugal.
 
 2 - O presente decreto-lei cria o Registo Nacional de Dados Geográficos, integrado no Sistema Nacional de Informação Geográfica.
 
@@ -432,7 +434,7 @@ a) Presidir ao Conselho de Orientação do SNIG;
 
 b) Propor ao Conselho de Orientação do SNIG as acções a desenvolver pelas autoridades públicas integradas no SNIG, para os efeitos do presente decreto-lei, a programação dos trabalhos e os planos de financiamento que permitam a constituição e operacionalidade efectiva do SNIG, e, sempre que necessário, o estabelecimento de protocolos específicos de colaboração;
 
-c) Actuar como ponto de contacto com a Comissão Europeia, de acordo com o previsto no n.º 2 do artigo 19.º da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE).
+c) Actuar como ponto de contacto com a Comissão Europeia, de acordo com o previsto no n.º 2 do artigo 19.º da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE).
 
 ###### Artigo 7.º — Geoportal do SNIG
 
@@ -440,13 +442,13 @@ c) Actuar como ponto de contacto com a Comissão Europeia, de acordo com o previ
 
 2 - Para assegurar a interoperabilidade entre os sistemas integrados no SNIG e entre estes e os utilizadores externos, as soluções tecnológicas aplicadas devem cumprir as normas nacionais em matéria de informação geográfica, as disposições de execução aprovadas para o efeito por regulamento comunitário, as especificações técnicas emanadas pelo Open Geospatial Consortium (OGC) e ainda as normas ISO da série 19100.
 
-3 - O geoportal do SNIG deve viabilizar o acesso aos serviços referidos no n.º 1 do artigo 11.º da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), através do geoportal INSPIRE.
+3 - O geoportal do SNIG deve viabilizar o acesso aos serviços referidos no n.º 1 do artigo 11.º da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), através do geoportal INSPIRE.
 
-4 - O geoportal do SNIG deve conter informações actualizadas sobre o processo de evolução da implementação e regulamentação da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE) e ligações para o seu sítio.
+4 - O geoportal do SNIG deve conter informações actualizadas sobre o processo de evolução da implementação e regulamentação da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE) e ligações para o seu sítio.
 
 ###### Artigo 8.º — Regulamentação do funcionamento do SNIG e outras infra-estruturas de informação geográfica
 
-1 - O funcionamento do SNIG deve obedecer às disposições de execução aprovadas para o efeito por regulamento comunitário, nos termos da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE).
+1 - O funcionamento do SNIG deve obedecer às disposições de execução aprovadas para o efeito por regulamento comunitário, nos termos da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE).
 
 2 - As disposições de execução referidas no número anterior abrangem a definição dos aspetos técnicos da interoperabilidade e, se exequível, da harmonização dos conjuntos e serviços de dados geográficos e, ainda, a classificação de objetos geográficos pertinentes para os conjuntos de dados geográficos relacionados com as categorias temáticas enumeradas nos anexos I, II e III ao presente decreto-lei.
 
@@ -712,9 +714,9 @@ d) Acordos de partilha de dados entre autoridades públicas;
 
 e) Custos e benefícios da aplicação do presente decreto-lei.
 
-2 - Para efeitos do disposto no número anterior, o IGP notifica as autoridades públicas com 30 dias de antecedência em relação à data de entrega dos dados e disponibiliza modelos de resposta em conformidade com as disposições de execução da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), referidas no artigo 8.º
+2 - Para efeitos do disposto no número anterior, o IGP notifica as autoridades públicas com 30 dias de antecedência em relação à data de entrega dos dados e disponibiliza modelos de resposta em conformidade com as disposições de execução da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), referidas no artigo 8.º
 
-3 - O IGP compila e envia à Comissão Europeia um relatório, de três em três anos, contendo informações actualizadas relativas aos elementos referidos no n.º 1 e de acordo com as disposições de execução da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), referidas no artigo 8.º
+3 - O IGP compila e envia à Comissão Europeia um relatório, de três em três anos, contendo informações actualizadas relativas aos elementos referidos no n.º 1 e de acordo com as disposições de execução da Directiva n.º 2007/2/CE, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE), referidas no artigo 8.º
 
 ###### Artigo 25.º — Alteração ao Decreto-Lei n.º 193/95, de 28 de Julho
 

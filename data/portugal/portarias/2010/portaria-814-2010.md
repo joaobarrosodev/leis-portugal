@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2010-08-27'
+  consolidation_date: '2026-12-18'
 version_history:
   file: portaria-814-2010.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2025-06-23'
   versions:
   - date: '2010-08-27'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-18'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/814/2010/p/cons/20101026/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/814/2010/p/cons/20101026/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-169471775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-169471775
-  retrieved_at: '2026-10-22T13:30:19Z'
+  retrieved_at: '2026-12-18T10:33:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2025-06-23T00:00:00Z'
 integrity:
-  source_sha256: ea02dd79b423573705d2e6df05eeb0b7bbc798a007f71e77427b26d53d42e2e2
+  source_sha256: 49b2dad59fed9b9e7249b6288ab70e093cd95e6b6695bbd357cbbdb772578cb7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:30:19Z'
-  notes: 1 versão(ões); histórico completo em portaria-814-2010.versoes.json.
+  generated_at: '2026-12-18T10:33:13Z'
+  notes: 2 versão(ões); histórico completo em portaria-814-2010.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -161,14 +166,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:30:19Z'
+  checked_at: '2026-12-18T10:33:13Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 814/2010
-
-Portaria n.º 814/2010
 
 de 27 de Agosto
 
@@ -200,7 +203,7 @@ Artigo 5.º
 
 Condicionalidade e requisitos mínimos
 
-Os beneficiários devem cumprir na exploração os requisitos legais de gestão e as boas condições agrícolas e ambientais, em conformidade com os artigos 5.º, 6.º e 8.º e os anexos ii e iii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0073" title="Link para Regulamento da Comunidade Europeia">73/2009</a>, do Conselho, de 19 de Janeiro, e com a correspondente legislação nacional.
+Os beneficiários devem cumprir na exploração os requisitos legais de gestão e as boas condições agrícolas e ambientais, em conformidade com os artigos 5.º, 6.º e 8.º e os anexos ii e iii do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de Janeiro, e com a correspondente legislação nacional.
 
 Artigo 6.º
 
@@ -328,7 +331,7 @@ t) ...
 
 u) ...
 
-v) «Requisitos mínimos relativos à utilização de adubos e produtos fitossanitários» as condições base exigidas para o acesso e atribuição dos apoios agro-ambientais, relativas à utilização dos adubos e produtos fitossanitários e em zonas classificadas como protecção às captações de água para abastecimento público, complementares às normas obrigatórias estabelecidas nos termos dos artigos 5.º e 6.º e os anexos ii e iii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0073" title="Link para Regulamento da Comunidade Europeia">73/2009</a>, do Conselho, de 19 de Janeiro.
+v) «Requisitos mínimos relativos à utilização de adubos e produtos fitossanitários» as condições base exigidas para o acesso e atribuição dos apoios agro-ambientais, relativas à utilização dos adubos e produtos fitossanitários e em zonas classificadas como protecção às captações de água para abastecimento público, complementares às normas obrigatórias estabelecidas nos termos dos artigos 5.º e 6.º e os anexos ii e iii do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de Janeiro.
 
 Artigo 5.º
 
@@ -336,7 +339,7 @@ Condicionalidade e requisitos mínimos
 
 Os beneficiários devem cumprir, na exploração objecto de apoio, os seguintes requisitos:
 
-a) Requisitos legais de gestão e boas condições agrícolas e ambientais, em conformidade com os artigos 5.º e 6.º e os anexos ii e iii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0073" title="Link para Regulamento da Comunidade Europeia">73/2009</a>, do Conselho, de 19 de Janeiro, e legislação nacional complementar;
+a) Requisitos legais de gestão e boas condições agrícolas e ambientais, em conformidade com os artigos 5.º e 6.º e os anexos ii e iii do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de Janeiro, e legislação nacional complementar;
 
 b) ...
 
@@ -462,7 +465,7 @@ b) Comunicar ao IFAP, I. P., a redução de animais objecto de apoio, excepto se
 
 2 - ...
 
-3 - Manter anualmente o número de CN inicialmente declaradas, nos seguintes períodos de compromisso:
+3 - Manter anualmente o número de CN inicialmente declaradas, nos seguintes períodos do compromisso:
 
 a) De 1 de Fevereiro a 1 de Agosto para os bovinos e os equídeos declarados;
 
@@ -624,6 +627,8 @@ ANEXO XI
 
 (ver documento original)
 
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
+
 ###### Artigo 4.º — Aditamento ao Regulamento aprovado pela Portaria n.º 229-B/20
 
 Ao Regulamento aprovado pela Portaria n.º 229-B/2008, de 6 de Março, é aditado o artigo 18.º-F, com a seguinte redacção:
@@ -762,7 +767,7 @@ Forma e nível dos apoios
 
 1 - ...
 
-2 - Os níveis de apoio são fixados no aviso de abertura, não podendo ultrapassar os níveis máximos estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+2 - Os níveis de apoio são fixados no aviso de abertura, não podendo ultrapassar os níveis máximos estabelecidos no Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 3 - (Revogado.)
 
@@ -914,7 +919,7 @@ Despesas elegíveis componente um - Produção
 
 ### Capítulo IV — Alteração ao Regulamento de Aplicação da Acção n.º 1.1.3, «Instalação de Jovens Agricultores», aprovado pela Portaria n.º 357-A/2008, de 9 de Maio
 
-###### Artigo 6.º
+###### Artigo 6.º — Alteração ao Regulamento aprovado pela Portaria n.º 357 -A/2008, de 9 de Maio
 
 Os artigos 6.º, 8.º, 10.º e 11.º do Regulamento de Aplicação da Acção n.º 1.1.3, «Instalação de Jovens Agricultores», aprovado pela Portaria n.º 357-A/2008, de 9 de Maio, passam a ter a seguinte redacção:
 
@@ -1066,7 +1071,7 @@ Análise dos pedidos de pagamento
 
 ### Capítulo VI — Alteração ao Regulamento de Aplicação da Acção n.º 4.2.1, «Formação Especializada», aprovado pela Portaria n.º 596-D/2008, de 8 de Julho
 
-###### Artigo 8.º
+###### Artigo 8.º — Alteração ao Regulamento aprovado pela Portaria n.º 596 -D/2008, de 8 de Julho
 
 Os artigos 8.º, 12.º, 13.º, 14.º, 17.º, 18.º e 20.º do Regulamento de Aplicação da Acção n.º 4.2.1, «Formação Especializada», aprovado pela Portaria n.º 596-D/2008, de 8 de Julho, passam a ter a seguinte redacção:
 
@@ -1150,7 +1155,7 @@ Artigo 20.º
 
 [...]
 
-1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
@@ -1270,7 +1275,7 @@ Artigo 21.º
 
 [...]
 
-1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
@@ -1432,6 +1437,8 @@ a) [...]
 
 b) [...]
 
+c) [...]
+
 3 - [...]
 
 4 - [...]
@@ -1447,6 +1454,8 @@ ANEXO III
 [...]
 
 O limite máximo do apoio é de (euro) 150 000 por beneficiário.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
 
 ### Capítulo IX — Alteração ao Regulamento de Aplicação da Acção n.º 1.3.1, «Melhoria Produtiva dos Povoamentos», aprovado pela Portaria n.º 828/2008, de 8 de Agosto
 
@@ -1548,11 +1557,11 @@ d) ...
 
 e) ...
 
-f) Os critérios de selecção e respectivos factores e fórmulas, em função dos objectivos e prioridade fixados;
+f) ...
 
 g) ...
 
-h) Os critérios de selecção e respectivos factores e fórmulas, em função dos objectivos e prioridades fixados.
+h) ...
 
 2 - Os avisos de abertura dos concursos e os anúncios dos períodos de apresentação dos pedidos de apoio são divulgados em www.proder.pt e publicitados em dois órgãos de comunicação social.
 
@@ -1618,7 +1627,7 @@ Artigo 24.º
 
 [...]
 
-1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
@@ -1697,6 +1706,8 @@ ANEXO V
 [...]
 
 O limite máximo do apoio é de (euro) 2 500 000 por beneficiário.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
 
 ### Capítulo X — Alteração ao Regulamento de Aplicação da Acção n.º 1.3.3, «Modernização e Capacitação das Empresas Florestais», aprovado pela Portaria n.º 846/2008, de 12 de Agosto
 
@@ -2056,7 +2067,7 @@ Artigo 14.º
 
 [...]
 
-1 - O secretariado técnico analisa e emite parecer sobre os pedidos de apoio, do qual consta a apreciação do cumprimento dos critérios de elegibilidade da operação e do beneficiário, a aplicação dos factores referidos no anexo i e o apuramento do montante do custo total elegível, e procedem à hierarquização dos pedidos de apoio em função da pontuação obtida no cálculo da valia global da operação.
+1 - O secretariado técnico analisa e emite parecer sobre os pedidos de apoio, do qual consta a apreciação do cumprimento dos critérios de elegibilidade da operação e do beneficiário, a aplicação dos factores referidos no artigo 11.º e o apuramento do montante do custo total elegível, e procedem à hierarquização dos pedidos de apoio em função da pontuação obtida no cálculo da valia global da operação.
 
 2 - São solicitados aos candidatos, quando se justifique, pelo secretariado técnico, os documentos exigidos ou elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta fundamentos para a não aprovação do pedido.
 
@@ -2098,11 +2109,13 @@ Artigo 22.º
 
 [...]
 
-1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
 3 - As acções de controlo podem ser efectuadas sem aviso prévio, sendo o beneficiário notificado para se pronunciar no prazo de 10 dias úteis sobre o respectivo relatório da visita.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
 
 ###### Artigo 17.º — Aditamento ao Regulamento aprovado pela Portaria n.º 1137-A/2008, de 9 de Outubro
 
@@ -2162,7 +2175,11 @@ f) ...
 
 g) ...
 
-h) Possuir o registo da exploração no sistema de identificação parcelar (SIP), quando se trate de operações relativas à florestação de terras agrícolas, de terras agrícolas abandonadas e instalação de sistemas agro-florestais.
+h) Possuir o registo da exploração no sistema de identificação parcelar (SIP), quando se trate de operações relativas à florestação de terras agrícolas, de terras agrícolas abandonadas e instalação de sistemas agro-florestais;
+
+i) ...
+
+j) ...
 
 2 - ...
 
@@ -2309,6 +2326,8 @@ ANEXO X
 (ver documento original)
 
 [...]»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
 
 ### Capítulo XIV — Alteração ao Regulamento de Aplicação da Acção n.º 2.3.1, «Minimização de Riscos», aprovado pela Portaria n.º 1137-C/2008, de 9 de Outubro
 
@@ -2581,6 +2600,8 @@ ANEXO IV
 (ver documento original)
 
 [...]»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
 
 ### Capítulo XV — Alteração ao Regulamento de Aplicação da Acção n.º 2.3.3, «Valorização Ambiental dos Espaços Florestais», aprovado pela Portaria n.º 1137-D/2008, de 9 de Outubro
 
@@ -3038,7 +3059,7 @@ Artigo 22.º
 
 [...]
 
-1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
@@ -3234,7 +3255,7 @@ Artigo 21.º
 
 [...]
 
-1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1698" title="Link para Regulamento da Comunidade Europeia">1698/2005</a>, do Conselho, de 20 de Setembro.
+1 - A operação está sujeita a acções de controlo a partir da data da celebração de contrato de financiamento, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
 
 2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
 
@@ -3680,7 +3701,11 @@ h) ...
 
 2 - São elegíveis as despesas das operações anteriores à apresentação do pedido de apoio, quando efectuadas após a data de encerramento do último concurso ou do último período de apresentação de pedidos de apoio a que respeitem, desde que as respectivas operações não estejam concluídas antes da aprovação dos pedidos de apoio.
 
-3 - Excepcionalmente, e dentro dos limites da elegibilidade temporal do programa, o aviso pode alargar o período de elegibilidade das despesas.
+3 - ...
+
+4 - São elegíveis as despesas das operações anteriores à apresentação do pedido de apoio, quando efectuadas após a data de encerramento do último concurso ou do último período de apresentação de pedidos de apoio a que respeitem, desde que as respectivas operações não estejam concluídas antes da aprovação dos pedidos de apoio.
+
+5 - Excepcionalmente, e dentro dos limites da elegibilidade temporal do programa, o aviso pode alargar o período de elegibilidade das despesas.
 
 Artigo 10.º
 
@@ -3825,6 +3850,8 @@ ANEXO I
 Acção n.º 3.1.1
 
 Unidades de alojamento turístico nas tipologias de turismo de habitação, turismo no espaço rural nos grupos de agro-turismo ou casas de campo, parques de campismo e caravanismo e de turismo da natureza nas tipologias referidas - CAE 55202; 55204; 553; 559.
+
+Serviços de recreação e lazer - 93293; 91042; 93294 (desde que declaradas de interesse para o turismo, nos termos do Decreto Regulamentar n.º 22/98, de 21 de Setembro, na redacção dada pelo Decreto Regulamentar n.º 1/2002, de 3 de Janeiro).
 
 Outras CAE a definir pelos GAL em sede de avisos de abertura dos concursos, com excepção da CAE 031. Nas CAE da divisão 01 são elegíveis as actividades dos serviços relacionados com a agricultura 01610.
 
@@ -4023,6 +4050,8 @@ Notas
 [...]»
 
 > Nota: [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176) Na tabela constante do presente artigo, onde se lê: «> 5 000 e < 300 000» deve ler-se §� 5 000 e ≤ 300 000»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
 
 ###### Artigo 27.º — Aditamento ao Regulamento aprovado pela Portaria n.º 520/2009, de 14 de Maio
 
@@ -4518,6 +4547,8 @@ b) [...]
 
 c) [...]»
 
+> Retificado pelo/a [Declaração de Rectificação n.º 32-A/2010 - Diário da República n.º 208/2010, 1º Suplemento, Série I de 2010-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2010-297176), produz efeitos a partir de 2010-08-28
+
 ### Capítulo XXIV — Alteração ao Regulamento de Aplicação da Acção n.º 4.2.2, «Redes Temáticas de Informação e Divulgação», aprovado pela Portaria n.º 745/2009, de 13 de Julho
 
 ###### Artigo 30.º — Alteração ao Regulamento aprovado pela Portaria n.º 745/2009, de 13 de Julho
@@ -4694,7 +4725,7 @@ Os pedidos de apoio que tenham sido objecto de parecer favorável e que não ten
 
 ### Capítulo XXVI — Alteração ao Regulamento de Aplicação da Acção n.º 4.3.2, «Serviços de Apoio às Empresas», aprovado pela Portaria n.º 813/2009, de 28 de Julho
 
-###### Artigo 32.º
+###### Artigo 32.º — Alteração ao Regulamento aprovado pela Portaria n.º 813/2009, de 28 de Julho
 
 Os artigos 7.º, 9.º, 11.º, 12.º, 13.º, 14.º, 15.º, 18.º e 19.º e o anexo iii do Regulamento de Aplicação da Acção n.º 4.3.2, «Serviços de Apoio às Empresas», aprovado pela Portaria n.º 813/2009, de 28 de Julho, passam a ter a seguinte redacção:
 
@@ -5311,3 +5342,5 @@ b) O disposto nas subalíneas i) das alíneas d) do artigo 8.º, b) do n.º 1 do
 ###### Artigo 40.º — Entrada em vigor
 
 A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, António Manuel Soares Serrano, em 23 de Agosto de 2010.
