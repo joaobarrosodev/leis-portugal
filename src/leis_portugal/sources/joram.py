@@ -182,6 +182,15 @@ def _of_year(number: str, year: int) -> bool:
 _BOILERPLATE = re.compile(r"PDF elaborado pela DATAJURIS|Imagem de acordo com (?:o )?original", re.I)
 
 
+# Títulos e nomes com letras espaçadas no PDF («A b r e u», «M A C H I C O»): juntam-se as letras, para a
+# pesquisa e para a limpeza de nomes as reconhecer como palavras.
+_SPACED_WORD = re.compile(r"(?<![\w])(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ] (?:[a-záéíóúâêôãõç] ){2,}[a-záéíóúâêôãõç]|[A-ZÁÉÍÓÚÂÊÔÃÕÇ](?: [A-ZÁÉÍÓÚÂÊÔÃÕÇ]){3,})(?![\w])")
+
+
+def join_spaced_letters(text: str) -> str:
+    return _SPACED_WORD.sub(lambda match: match.group(0).replace(" ", ""), text)
+
+
 def unwrap_macbinary(content: bytes) -> bytes:
     """Alguns PDF antigos vêm embrulhados em MacBinary (128 bytes de cabeçalho do Mac, tipo «PDF » ou «TEXT»):
     o PDF é o «data fork», a partir do byte 128, com o comprimento dado nos bytes 83 a 86."""
@@ -201,7 +210,7 @@ def to_issue(listed: Listed, content: bytes, *, retrieved_at: str | None = None)
         raise MetadataError(f"joram {listed.filename}: o ficheiro não é um PDF")
     parsed = parse_filename(listed.filename)
     extracted = safe_extract(pdf)
-    text = extracted.text if extracted else None
+    text = join_spaced_letters(extracted.text) if extracted else None
     scanned = bool(text and "DATAJURIS" in text[:500].upper())
     if text and scanned and len(re.sub(r"\W", "", _BOILERPLATE.sub("", text))) < 40:
         text = None  # só a nota da DATAJURIS: a digitalização não tem OCR

@@ -119,3 +119,9 @@ def test_digitalizacao_sem_ocr_fica_sem_texto(monkeypatch):
     monkeypatch.setattr(pdftext, "extract", lambda content, **kwargs: pdftext.PdfText(text=note))
     issue = joram.to_issue(joram.Listed("1serie", 1982, "ISerie-024-1982-08-19.pdf"), b"%PDF-1.2")
     assert issue.digitalizado is True and issue.texto is None
+
+
+def test_letras_espacadas():
+    assert joram.join_spaced_letters("J... A n t ó n i o\nFernandes e S... A b r e u ,") == "J... António\nFernandes e S... Abreu ,"
+    assert joram.join_spaced_letters("VIA RÁPIDA M A C H I C O / C A N I Ç A L") == "VIA RÁPIDA MACHICO / CANIÇAL"
+    assert joram.join_spaced_letters("a e o processo; artigo 5 e 6") == "a e o processo; artigo 5 e 6"

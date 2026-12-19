@@ -53,7 +53,8 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
         "identificacao",
         re.compile(r"(?i:\b(?:B\.?I\.?|bilhete\s+de\s+identidade|passaporte|cart[ãa]o\s+de\s+cidad[ãa]o)\b\D{0,25})([A-Z]?\d{6,9})\b"),
     ),
-    ("telefone", re.compile(r"(?<![\d/.,-])(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?!\d|[/.,-]\d)")),
+    # Uma vírgula ao lado só protege um número com casas decimais («…,15»); numa lista «207008815,207018115» são dois.
+    ("telefone", re.compile(r"(?<![\d/.-])(?<!\b\d,)(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?!\d|[/.-]\d|,\d{1,2}(?!\d))")),
     ("matricula", re.compile(r"\b(?:[A-Z]{2}-\d{2}-\d{2}|\d{2}-[A-Z]{2}-\d{2}|\d{2}-\d{2}-[A-Z]{2}|[A-Z]{2}-\d{2}-[A-Z]{2})\b")),
     ("codigo_postal", re.compile(r"\b\d{4}-\d{3}\b")),
     ("utente", re.compile(r"(?i:\b(?:n[úu]mero\s+de\s+utente|utente(?:\s+do\s+SNS)?|SNS)\b\D{0,20})(\d{9})\b")),
@@ -341,22 +342,75 @@ def person_entities(nlp, text: str) -> list[tuple[int, int, str]]:
     return [(ent.start_char, ent.end_char, ent.text) for ent in nlp(text).ents if ent.label_ == "PER"]
 
 
+# Nomes próprios de uma lista grande (`config/nomes-proprios.txt`). Só servem para «nome + apelido» e para os nomes
+# em maiúsculas: um nome destes sozinho («Mota», «Mercedes») é muitas vezes apelido ou marca, por isso não conta.
+EXTRA_FIRST_NAMES: set[str] = set()
+
+
 def load_first_names(path) -> int:
-    """Junta à lista de nomes próprios os de um ficheiro (um por linha), por exemplo a lista de nomes admitidos do
-    IRN. Devolve quantos nomes novos entraram."""
+    """Junta os nomes próprios de um ficheiro (um por linha; as linhas com # são comentários), por exemplo a lista
+    de `config/nomes-proprios.txt` ou a do IRN. Devolve quantos nomes novos entraram."""
     from pathlib import Path
 
-    before = len(FIRST_NAMES)
+    before = len(EXTRA_FIRST_NAMES)
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        name = line.strip()
+        if re.fullmatch(_CAP, name) and name not in _NOT_NAME and name not in FIRST_NAMES:
+            EXTRA_FIRST_NAMES.add(name)
+    return len(EXTRA_FIRST_NAMES) - before
+
+
+# Apelidos (`config/apelidos.txt`): só servem para os nomes em maiúsculas que não começam por um nome próprio
+# conhecido («O TO PELÁGIO MENDONÇA GOUVEIA», OCR mau de «MARIA LUDOVINA GOMES CÂMARA ANDRADE»).
+SURNAMES: set[str] = set()
+
+
+def load_surnames(path) -> int:
+    """Junta os apelidos de um ficheiro (um por linha; as linhas com # são comentários). Devolve quantos entraram."""
+    from pathlib import Path
+
+    before = len(SURNAMES)
     for line in Path(path).read_text(encoding="utf-8").splitlines():
         name = line.strip()
         if re.fullmatch(_CAP, name) and name not in _NOT_NAME:
-            FIRST_NAMES.add(name)
-    global _FIRST_NAME_RE
-    _FIRST_NAME_RE = None
-    return len(FIRST_NAMES) - before
+            SURNAMES.add(name)
+    return len(SURNAMES) - before
+
+
+def is_first_name(word: str) -> bool:
+    return word in FIRST_NAMES or word in EXTRA_FIRST_NAMES
 
 
 _FIRST_NAME_RE: re.Pattern[str] | None = None
+
+
+class _Span:
+    def __init__(self, text: str, start: int, end: int) -> None:
+        self._text, self._start, self._end = text, start, end
+
+    def start(self) -> int:
+        return self._start
+
+    def end(self) -> int:
+        return self._end
+
+    def group(self, index: int = 0) -> str:
+        return self._text[self._start : self._end]
+
+
+def _candidate_names(text: str):
+    """Para cada sequência com maiúscula, os começos possíveis de um nome: cada nome próprio da lista que tenha
+    pelo menos mais uma palavra a seguir («EB1 de São Roque Liliana Afonso Ribeiro»: «Roque…» e «Liliana…»)."""
+    for match in _FIRST_NAME_RE.finditer(text):
+        starts = []
+        for word in re.finditer(_CAP, match.group(0)):
+            if is_first_name(word.group(0)) and re.search(_CAP, text[match.start() + word.end() : match.end()]):
+                starts.append(_Span(text, match.start() + word.start(), match.end()))
+        if starts:
+            yield starts
+
+
+_CITY_SURNAMES = {"Lisboa", "Porto", "Coimbra", "Évora", "Guimarães"}
 
 
 def list_entities(text: str) -> list[tuple[int, int, str]]:
@@ -365,18 +419,22 @@ def list_entities(text: str) -> list[tuple[int, int, str]]:
     as entidades do spaCy (juízes, autores, nomes públicos, assinaturas), por isso só se juntam a elas."""
     global _FIRST_NAME_RE
     if _FIRST_NAME_RE is None:
-        alternation = "|".join(sorted(map(re.escape, FIRST_NAMES), key=len, reverse=True))
-        _FIRST_NAME_RE = re.compile(
-            rf"(?<![\w.])(?:{alternation})(?:[ \t]+(?:{alternation}))*(?:[ \t]*\n?[ \t]*(?<=\s)(?:d[aoe]s?\s+)?{_CAP})+(?![\w])"
-        )
+        # Uma sequência de palavras com maiúscula; o nome próprio procura-se depois, num conjunto (uma alternância
+        # com milhares de nomes no regex tornava a limpeza dezenas de vezes mais lenta).
+        _FIRST_NAME_RE = re.compile(rf"(?<![\w.]){_CAP}(?:[ \t]*\n?[ \t]*(?<=\s)(?:d[aoe]s?\s+)?{_CAP})+(?![\w])")
     found = []
-    for match in _FIRST_NAME_RE.finditer(text):
-        words = _words(match.group(0))
-        if any(word in _NOT_NAME for word in words):
-            continue
-        if _NOT_A_PERSON_BEFORE.search(text[max(0, match.start() - 40) : match.start()]):
-            continue  # «Santa Maria da Feira», «Rua Miguel Bombarda», «Madre Teresa de Calcutá» fica
-        found.append((match.start(), match.end(), match.group(0)))
+    for starts in _candidate_names(text):
+        # Fica o primeiro começo que passe os filtros: «Rua João Augusto…» não, «São Roque Liliana…» sim a partir de
+        # «Liliana». Um nome cortado a meio deixa no máximo o nome próprio de antes, que é o erro admitido.
+        for match in starts:
+            words = _words(match.group(0))
+            # Uma cidade que também é apelido («Rosa Cristina Guimarães de Matos») não impede o nome.
+            if words[0] in _NOT_NAME or any(word in _NOT_NAME and word not in _CITY_SURNAMES for word in words[1:]):
+                continue
+            if _NOT_A_PERSON_BEFORE.search(text[max(0, match.start() - 40) : match.start()]):
+                continue  # «Santa Maria da Feira», «Rua Miguel Bombarda», «Madre Teresa de Calcutá» fica
+            found.append((match.start(), match.end(), match.group(0)))
+            break
     return found
 
 
@@ -473,9 +531,108 @@ def anonymize(
     text = _replace_first_name_beside_pseudonym(text, replacements)
     single = {name for name in names if len(_words(name)) == 1 and not _PSEUDO.fullmatch(name)}
     text = _replace_lone_first_names(text, replacements, extra=single)
+    text = _replace_labelled_names(text, replacements)
+    text = _replace_uppercase_names(text, replacements)
+    text = _replace_introduced_names(text, replacements)
     text, identifiers = remove_identifiers(text)
     replacements.extend(Replacement(kind, value, "...") for kind, value in identifiers)
     return text, replacements
+
+
+# Nas fichas de sociedades (IV Série do JORAM) os nomes vêm em maiúsculas ou depois de um rótulo («Nome/Firma: …»),
+# onde o reconhecimento de nomes não os vê. Uma firma (LDA, S.A., UNIPESSOAL…) fica.
+_COMPANY = re.compile(
+    r"\b(?:LDA|LIMITADA|UNIPESSOAL|S\.\s?A\.?|SGPS|CRL|LTD|LIMITED|INC|GMBH|S\.L\.|SOCIEDADE|COMPANHIA|ASSOCIA[ÇC][ÃA]O|"
+    r"FUNDA[ÇC][ÃA]O|COOPERATIVA|CLUBE|BANCO|HOLDING|GROUP|GRUPO|MUNIC[ÍI]PIO|C[ÂA]MARA|REGI[ÃA]O|GOVERNO|SECRETARIA|"
+    r"DIRE[ÇC][ÃA]O|INSTITUTO|SERVI[ÇC]OS?|ESCOLA|HOSPITAL|TRIBUNAL|EDIF[ÍI]CIO|RUA|AVENIDA|ESTRADA|TRAVESSA|ZONA)\b",
+    re.I,
+)
+_LABELLED = re.compile(
+    r"(?im)(?P<label>\b(?:Nome(?:\s*/\s*Firma)?|S[óo]ci[oa]s?|Gerentes?|Titular(?:es)?|Administrador(?:a|es|as)?|"
+    r"Requerente|Interessad[oa]s?|Propriet[áa]ri[oa]s?|Herdeir[oa]s?)\s*:[ \t]*)(?P<value>(?:(?![ \t]+(?:NIF|NIPC|Cargo|Resid[êe]ncia|Sede|Data|Causa|Morada)\b)[^\n;]){3,120})"
+)
+_UPPER_WORD = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}"
+_UPPER_NAME = re.compile(rf"(?<![\w.])(?P<name>{_UPPER_WORD}(?:[ \t]+(?:D[AOE]S?[ \t]+|E[ \t]+)?{_UPPER_WORD}){{1,7}})(?![\w])")
+
+
+def _to_initials(value: str) -> str:
+    words = [word for word in re.findall(r"[^\W\d_]+", value) if word.lower() not in ("de", "da", "do", "dos", "das", "e")]
+    return " ".join(word[0].upper() + "..." for word in words)
+
+
+def _replace_labelled_names(text: str, replacements: list[Replacement]) -> str:
+    def replace(match: re.Match[str]) -> str:
+        value = match.group("value").strip()
+        if "..." in value and not re.search(_CAP + r"\s+" + _CAP, value) or _COMPANY.search(value) or re.fullmatch(r"[\W\d]*", value):
+            return match.group(0)
+        words = [word.title() for word in re.findall(r"[^\W\d_]+", value)]
+        if not words or (not is_first_name(words[0]) and not re.fullmatch(_CAP + r"(?:\s+(?:d[aoe]s?\s+|e\s+)?" + _CAP + r")+", value.title())):
+            return match.group(0)
+        replacement = _to_initials(value)
+        replacements.append(Replacement("rotulo", value, replacement))
+        return match.group("label") + replacement
+
+    return _LABELLED.sub(replace, text)
+
+
+def _replace_uppercase_names(text: str, replacements: list[Replacement]) -> str:
+    def replace(match: re.Match[str]) -> str:
+        name = match.group("name")
+        words = [word for word in re.split(r"\s+", name) if word not in ("DA", "DE", "DO", "DAS", "DOS", "E")]
+        titled = [word.title() for word in words]
+        following = text[match.end() : match.end() + 40]
+        if len(words) < 2:
+            return match.group(0)
+        # A partir do primeiro nome próprio da sequência («O TO PELÁGIO MENDONÇA GOUVEIA»), ou a sequência toda se
+        # acabar em dois apelidos (OCR mau: «MARI AL UDOVIN AGOMES CÂMARA ANDRADE»).
+        first = next((i for i, word in enumerate(titled[:-1]) if is_first_name(word) and word not in _NOT_NAME), None)
+        two_surnames = len(words) >= 2 and all(word in SURNAMES for word in titled[-2:])
+        if first is None and not two_surnames:
+            return match.group(0)
+        company_text = re.sub(r"\bC[ÂA]MARA(?!\s+(?:MUNICIPAL|DE|DO|DA|DOS|DAS|REGIONAL)\b)", "", name)
+        if _COMPANY.search(company_text) or re.match(r"\s*[,–&-]?\s*(?:LDA|LIMITADA|UNIPESSOAL|S\.?\s?A\b|SGPS|&)", following, re.I):
+            return match.group(0)
+        if re.search(r"&\s*$", text[max(0, match.start() - 4) : match.start()]):
+            return match.group(0)  # «FREITAS & LAURENTINA, LIMITADA»
+        if re.match(rf",\s*{_CAP}\b", following):
+            return match.group(0)  # «SIMAS SANTOS, Manuel, in …»: a forma de citar um autor
+        if first is not None and not two_surnames:
+            # Só o nome a partir do nome próprio; o que vem antes («O TO») fica.
+            offset = [m.start() for m in re.finditer(r"\S+", name) if m.group(0) not in ("DA", "DE", "DO", "DAS", "DOS", "E")][first]
+            kept, name = name[:offset], name[offset:]
+        else:
+            kept = ""
+        replacement = _to_initials(name)
+        replacements.append(Replacement("maiusculas", name, replacement))
+        return kept + replacement
+
+    return _UPPER_NAME.sub(replace, text)
+
+
+# «o Sr. Paul McDonald», «a Sra. D. Maria …», «representada por Virgílio de Sousa Encarnação», «Arnalda Mª Vale
+# Fernandes»: depois de um tratamento, de «representado por» ou de «Mª», o que vem com maiúscula é o nome de uma pessoa.
+_NAME_WORD = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõçàüèA-Z'’]*[a-záéíóúâêôãõçàüè]"
+_INTRODUCED_NAME = re.compile(
+    r"(?P<intro>(?:\b(?:Sr|Sra|Srª|Exm[oa]|Ex\.m[oa])\.?|\b(?:[Ss]enhora?|Dona)|\brepresentad[oa]s?\s+(?:neste\s+a(?:c)?to\s+)?(?:por|pel[oa])"
+    r"|(?<![\w.])M\.?ª)[ \t]+(?:(?:D|Dr|Dra|Drª|Eng|Engª|Eng\.º)\.?[ \t]+)?)"
+    # O primeiro nome pode vir partido pelo OCR («Vi rgílio»).
+    rf"(?P<name>(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóú]?[ \t](?!(?:d[aoe]s?|e)\b)[a-záéíóúâêôãõçàüè]{{3,}}|{_NAME_WORD})(?:[ \t]*\n?[ \t]*(?:(?:d[aoe]s?|e)[ \t]+)?{_NAME_WORD}){{0,6}})"
+)
+
+
+def _replace_introduced_names(text: str, replacements: list[Replacement]) -> str:
+    def replace(match: re.Match[str]) -> str:
+        name = match.group("name")
+        words = _words(name)
+        if words[0] in _NOT_NAME or _COMPANY.search(name) or words[0] in {"Presidente", "Secretário", "Secretária", "Diretor", "Director", "Diretora", "Directora"}:
+            return match.group(0)
+        # Uma palavra só depois de «Sr.» pode ser um cargo («Sr. Vereador»): só sai se for nome próprio ou apelido.
+        if len(words) == 1 and not (is_first_name(words[0]) or words[0] in SURNAMES):
+            return match.group(0)
+        replacements.append(Replacement("tratamento", name, initials(name)))
+        return match.group("intro") + initials(name)
+
+    return _INTRODUCED_NAME.sub(replace, text)
 
 
 # «os referidos José e GG», «AA e Maria»: um nome próprio solto ao lado de um pseudónimo é uma pessoa do processo.
@@ -489,7 +646,7 @@ _BESIDE_PSEUDONYM = re.compile(
 # «A... J... S... P... de Abreu Sepúlveda Monteiro», «D... I... M... e Lencastre da Silva Prates»: o que vem logo a
 # seguir a iniciais já cortadas é o resto do mesmo nome (o NER ou a lista só apanharam o princípio).
 _AFTER_INITIALS = re.compile(
-    rf"(?P<initials>(?:\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.\.\.[ \t\n]+){{2,}}(?:(?:d[aoe]s?|e)[ \t\n]+)?)"
+    rf"(?P<initials>(?:\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.\.\.[ \t\n]+){{2,}}(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.[ \t]*)*(?:(?:d[aoe]s?|e)[ \t\n]+)?)"
     rf"(?P<rest>{_CAP}(?:[ \t\n]+(?:(?:d[aoe]s?|e)[ \t\n]+)?{_CAP})*)"
 )
 
@@ -499,7 +656,16 @@ def _replace_after_initials(text: str, replacements: list[Replacement]) -> str:
 
     def replace(match: re.Match[str]) -> str:
         rest = match.group("rest")
+        # O nome acaba antes da primeira palavra que não é nome («S.S. Amorim Em processo…»: fica «Em processo»).
+        cut = next((m.start() for m in re.finditer(_CAP, rest) if m.group(0) in _NOT_NAME), None)
+        if cut is not None and cut > 0:
+            rest = rest[:cut].rstrip()
+            tail_text = match.group("rest")[len(rest) :]
+        else:
+            tail_text = ""
         words = _words(rest)
+        if not words:
+            return match.group(0)
         if (
             match.start("rest") >= tail  # assinaturas dos juízes
             or any(word in _NOT_NAME or len(word) < 3 for word in words)
@@ -508,7 +674,7 @@ def _replace_after_initials(text: str, replacements: list[Replacement]) -> str:
         ):
             return match.group(0)
         replacements.append(Replacement("resto_de_nome", rest, initials(rest)))
-        return match.group("initials") + initials(rest)
+        return match.group("initials") + initials(rest) + tail_text
 
     return _AFTER_INITIALS.sub(replace, text)
 
@@ -560,13 +726,23 @@ def _replace_lone_first_names(text: str, replacements: list[Replacement], *, ext
         replacements.append(Replacement("nome_proprio", name, initials(name)))
         return initials(name)
 
-    candidates = FIRST_NAMES | set(extra)  # e os nomes que a regra dos papéis já achou («o filho Dany»)
-    common = {name for name in candidates if re.search(rf"(?<![\w]){re.escape(name.lower())}(?![\w])", text)}
-    names = [name for name in candidates if name not in common]
-    if not names:
-        return text
-    pattern = re.compile(rf"(?<![\w.])(?:{'|'.join(sorted(map(re.escape, names), key=len, reverse=True))})(?![\w])")
-    return pattern.sub(replace, text)
+    extra = set(extra)  # e os nomes que a regra dos papéis já achou («o filho Dany»)
+    # Um nome que também aparece em minúsculas no texto é palavra comum aqui («rosa», «clara»). Procura-se por
+    # palavras num conjunto: com milhares de nomes na lista, um regex por nome tornava isto muito lento.
+    lower_words = set(re.findall(r"[^\W\d_]+", text))
+    multiword = [name for name in extra if not re.fullmatch(_CAP, name)]
+
+    def is_candidate(word: str) -> bool:
+        return (word in FIRST_NAMES or word in extra) and word.lower() not in lower_words
+
+    def replace_word(match: re.Match[str]) -> str:
+        return replace(match) if is_candidate(match.group(0)) else match.group(0)
+
+    text = re.sub(rf"(?<![\w.]){_CAP}(?![\w])", replace_word, text)
+    for name in multiword:
+        if name.lower() not in text:
+            text = re.sub(rf"(?<![\w.]){re.escape(name)}(?![\w])", replace, text)
+    return text
 
 
 def _replace_loose_surnames(
@@ -614,3 +790,15 @@ def _replace_loose_surnames(
             replacements.append(Replacement(names[name], surname, replacement))
             text = new_text
     return text
+
+
+def ocr_noise(vocab, text: str | None, *, limit: int = 200_000) -> float:
+    """Fração das palavras (3+ letras, não em maiúsculas) que o vocabulário do modelo não conhece.
+
+    O OCR mau («J0nilÀL 0FlilÀL», «Gonç alves») sobe este número; num texto bom fica perto de 0,01. Um texto com
+    muito ruído não se publica: a limpeza de nomes não é de confiança quando as palavras vêm partidas."""
+    words = [word for word in re.findall(r"[A-Za-zÀ-ÿ]{3,}", (text or "")[:limit]) if not word.isupper()]
+    if not words:
+        return 0.0
+    unknown = sum(1 for word in words if not vocab.has_vector(word.lower()) and not vocab.has_vector(word))
+    return unknown / len(words)

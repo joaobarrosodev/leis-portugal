@@ -7,10 +7,21 @@ from collections import defaultdict
 from pathlib import Path
 
 from leis_portugal.cli.output import progress, warn
-from leis_portugal.services.anonimizacao import PublicNames, anonymize, normalize_name, person_entities
+from leis_portugal.services.anonimizacao import (
+    PublicNames,
+    anonymize,
+    find_names,
+    load_first_names,
+    load_surnames,
+    normalize_name,
+    ocr_noise,
+    person_entities,
+)
 
 
 SPACY_MODEL = "pt_core_news_lg"
+# Na amostra de 19/12/2026 (TdC e JORAM), os textos bons ficam abaixo de 0,05 e o OCR mau dos anos 70 e 80 acima de 0,06.
+OCR_NOISE_LIMIT = 0.06
 
 
 def register(commands) -> None:
@@ -35,6 +46,24 @@ def register(commands) -> None:
         "--sem-ner",
         action="store_true",
         help="Sem o reconhecimento de nomes (spaCy): só a regra dos papéis e os identificadores. NÃO serve para publicar.",
+    )
+    parser.add_argument(
+        "--limiar-ocr",
+        type=float,
+        default=OCR_NOISE_LIMIT,
+        help=f"Fração de palavras desconhecidas a partir da qual o texto conta como OCR mau e vai para revisão (por omissão {OCR_NOISE_LIMIT:g}).",
+    )
+    parser.add_argument(
+        "--nomes-proprios",
+        type=Path,
+        default=Path(__file__).resolve().parents[3] / "config" / "nomes-proprios.txt",
+        help="Ficheiro com mais nomes próprios, um por linha, para a regra «nome + apelido» (por omissão config/nomes-proprios.txt).",
+    )
+    parser.add_argument(
+        "--apelidos",
+        type=Path,
+        default=Path(__file__).resolve().parents[3] / "config" / "apelidos.txt",
+        help="Ficheiro com apelidos, um por linha, para os nomes em maiúsculas (por omissão config/apelidos.txt).",
     )
     parser.set_defaults(handler=run)
 
@@ -76,6 +105,10 @@ def _texts(record: dict, fields: list[str]) -> dict[str, str]:
 def run(args) -> int:
     fields = [item.strip() for item in args.campos.split(",") if item.strip()]
     nlp = _load_nlp(args.sem_ner)
+    if args.nomes_proprios and args.nomes_proprios.exists():
+        progress(f"Nomes próprios juntados de {args.nomes_proprios}: {load_first_names(args.nomes_proprios)}")
+    if args.apelidos and args.apelidos.exists():
+        progress(f"Apelidos juntados de {args.apelidos}: {load_surnames(args.apelidos)}")
     files = sorted(args.entrada.glob("*.jsonl"))
     files = [path for path in files if not path.name.endswith(".falhas.jsonl")]
     if not files:
@@ -111,8 +144,11 @@ def run(args) -> int:
 
     # 2.ª passagem: a limpeza. O registo das substituições tem os nomes originais: fica só na pasta local.
     totals: dict[str, int] = defaultdict(int)
-    documents = changed = 0
-    with (args.saida / "substituicoes.jsonl").open("w", encoding="utf-8") as log:
+    documents = changed = held = 0
+    # `por_rever.jsonl` tem os nomes originais que ficaram: tal como `substituicoes.jsonl`, só local, nunca no git.
+    with (args.saida / "substituicoes.jsonl").open("w", encoding="utf-8") as log, (args.saida / "por_rever.jsonl").open(
+        "w", encoding="utf-8"
+    ) as review:
         for path in files:
             cache = {item["id"]: item["entidades"] for item in _records(cache_dir / path.name)}
             with (args.saida / path.name).open("w", encoding="utf-8") as out:
@@ -121,8 +157,22 @@ def run(args) -> int:
                     entities = cache.get(record["id"], {})
                     keep = [record.get("relator")]
                     record_changes = []
+                    residual: list[str] = []
+                    noisy = False
                     for name, text in _texts(record, fields).items():
                         clean, replacements = anonymize(text, entities=entities.get(name, ()), public=public, keep=keep)
+                        if nlp is not None and clean:
+                            # 2.ª leitura do texto já limpo: o reconhecimento de nomes vê pessoas que antes estavam
+                            # coladas a outras ou partidas pelo PDF.
+                            clean, again = anonymize(clean, entities=person_entities(nlp, clean), public=public, keep=keep)
+                            replacements = replacements + again
+                            # Barreira final: o que uma 3.ª leitura ainda der como nome, ou um texto de OCR mau, não se
+                            # publica; o registo vai para revisão (critério do João: no máximo, um primeiro nome solto).
+                            residual += [
+                                found for found in find_names(clean, person_entities(nlp, clean), public, keep=keep)
+                                if len(found.split()) >= 2
+                            ]
+                            noisy = noisy or ocr_noise(nlp.vocab, clean) > args.limiar_ocr
                         if name.startswith("outros_campos."):
                             record["outros_campos"][name.split(".", 1)[1]] = clean
                         else:
@@ -134,7 +184,15 @@ def run(args) -> int:
                         changed += 1
                         log.write(json.dumps({"id": record["id"], "substituicoes": record_changes}, ensure_ascii=False) + "\n")
                     record["anonimizacao"] = {"ner": nlp is not None, "substituicoes": len(record_changes)}
+                    if residual or noisy:
+                        held += 1
+                        reasons = (["ocr_mau"] if noisy else []) + (["nomes_por_tirar"] if residual else [])
+                        review.write(json.dumps({"id": record["id"], "motivos": reasons, "nomes": sorted(set(residual))}, ensure_ascii=False) + "\n")
+                        continue
                     out.write(json.dumps(record, ensure_ascii=False) + "\n")
     summary = ", ".join(f"{kind}: {count}" for kind, count in sorted(totals.items())) or "nenhuma"
-    print(f"anonimizar: {documents} documentos, {changed} com substituições ({summary}); em {args.saida}")
+    print(
+        f"anonimizar: {documents} documentos, {changed} com substituições ({summary}); "
+        f"{held} ficaram de fora, para revisão (por_rever.jsonl); em {args.saida}"
+    )
     return 0

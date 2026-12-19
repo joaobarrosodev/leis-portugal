@@ -213,3 +213,67 @@ def test_restos_de_nomes_e_cargos():
     clean, _ = anonymize(text, entities=list_entities(text))
     for word in ("Sepúlveda", "Santos Alves", "Sousa", "Veiga"):
         assert word not in clean, word
+
+
+def test_telefones_numa_lista_separada_por_virgulas():
+    from leis_portugal.services.anonimizacao import remove_identifiers
+
+    assert remove_identifiers("processos 207008815,207018115 e outros")[0] == "processos ...,... e outros"
+    assert remove_identifiers("valor de 1.234,56 euros")[0] == "valor de 1.234,56 euros"
+    assert remove_identifiers("€ 291 234 567,89")[0] == "€ 291 234 567,89"
+
+
+def test_ruido_de_ocr():
+    from leis_portugal.services.anonimizacao import ocr_noise
+
+    class Vocab:
+        known = {"nomeia", "funcionário", "direcção", "regional", "turismo", "para", "lugar"}
+
+        def has_vector(self, word):
+            return word in self.known
+
+    good = "Nomeia o funcionário da Direcção Regional de Turismo para o lugar"
+    bad = "Nomeia o fu'ncionário da Direcção Regional de Turis- rno para o luEar"
+    assert ocr_noise(Vocab(), good) == 0
+    assert ocr_noise(Vocab(), bad) > 0.3
+    assert ocr_noise(Vocab(), "") == 0
+
+
+def test_nomes_em_maiusculas_e_depois_de_rotulos():
+    from leis_portugal.services.anonimizacao import anonymize
+
+    assert anonymize("Nome/Firma: BRUNO SA FIGUEIRA NIF/NIPC: 123456789 Cargo: Gerente")[0].startswith(
+        "Nome/Firma: B... S... F... NIF/NIPC:"
+    )
+    assert anonymize("“ALGOPLANT, LDA” e JOÃO MANUEL SILVA FERREIRA, gerente")[0] == "“ALGOPLANT, LDA” e J... M... S... F..., gerente"
+    assert anonymize("Sócios: Maria Joana Lopes e Rui Silva")[0] == "Sócios: M... J... L... e R... S..."
+    # firmas, sedes e serviços públicos em maiúsculas ficam
+    for kept in ("SECRETARIA REGIONAL DAS FINANÇAS", "Sede: EDIFÍCIO MARINA CLUB, AVENIDA ARRIAGA", "Nome/Firma: JOÃO SILVA, LDA"):
+        assert anonymize(kept)[0] == kept
+
+
+def test_nomes_depois_de_tratamentos_listas_e_ocr_mau():
+    from leis_portugal.services import anonimizacao as module
+    from leis_portugal.services.anonimizacao import anonymize
+
+    module.SURNAMES.update({"Câmara", "Andrade", "Gouveia", "Mendonça"})
+    module.EXTRA_FIRST_NAMES.update({"Liliana"})
+    try:
+        cases = {
+            "a cooptação do Sr. Paul McDonald deliberada": "a cooptação do Sr. P... M... deliberada",
+            "representada por Vi rgílio de Sousa Encarnação; b)": "representada por V... r... S... E...; b)",
+            "Vogais: - Arnalda Mª Vale Fernandes, Directora": "Vogais: - Arnalda Mª V... F..., Directora",
+            "Demandada: F... C... L... S.S. Amorim Em processo": "Demandada: F... C... L... S.S. A... Em processo",
+            "- MARI AL UDOVIN AGOMES CÂMARA ANDRADE, foi nomeada": "- M... A... U... A... C... A..., foi nomeada",
+        }
+        for text, expected in cases.items():
+            assert anonymize(text)[0] == expected
+        # numa tabela, o nome vem colado ao nome da escola: sai a partir do nome próprio
+        text = "EB1/PE de São Roque Liliana Afonso Ribeiro 110 (1.º Ciclo)"
+        assert anonymize(text, entities=list_entities(text))[0] == "EB1/PE de São Roque L... A... R... 110 (1.º Ciclo)"
+        # cargos, firmas e serviços ficam
+        for kept in ("O Sr. Vereador disse", "FREITAS & LAURENTINA, LIMITADA", "CÂMARA MUNICIPAL DO FUNCHAL"):
+            assert anonymize(kept)[0] == kept
+    finally:
+        module.SURNAMES.difference_update({"Câmara", "Andrade", "Gouveia", "Mendonça"})
+        module.EXTRA_FIRST_NAMES.discard("Liliana")
