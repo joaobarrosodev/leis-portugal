@@ -176,9 +176,9 @@ _BOILERPLATE = re.compile(r"PDF elaborado pela DATAJURIS|Imagem de acordo com (?
 
 
 def unwrap_macbinary(content: bytes) -> bytes:
-    """Alguns PDF antigos vêm embrulhados em MacBinary (128 bytes de cabeçalho do Mac, tipo «PDF »):
+    """Alguns PDF antigos vêm embrulhados em MacBinary (128 bytes de cabeçalho do Mac, tipo «PDF » ou «TEXT»):
     o PDF é o «data fork», a partir do byte 128, com o comprimento dado nos bytes 83 a 86."""
-    if len(content) > 132 and content[0] == 0 and content[65:69] == b"PDF " and content[128:132] == b"%PDF":
+    if len(content) > 132 and content[0] == 0 and content[128:132] == b"%PDF":
         length = int.from_bytes(content[83:87], "big")
         return content[128 : 128 + length] if 0 < length <= len(content) - 128 else content[128:]
     return content
