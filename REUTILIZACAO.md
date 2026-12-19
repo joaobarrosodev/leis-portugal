@@ -9,6 +9,24 @@ Este guia resume o que se aplica a quem reutiliza os dados do acervo — num sit
 | Código, scripts, esquemas, configuração e documentação do projeto | Licença MIT ([`LICENSE`](LICENSE)) |
 | Textos e metadados recolhidos das fontes oficiais (`data/`, `exports/`) | As condições de cada fonte (abaixo); a licença MIT **não** se aplica |
 
+## Enquadramento legal comum
+
+É a leitura do projeto, não um parecer jurídico. Vale para todas as fontes, e as condições de cada uma (abaixo) somam-se a ela.
+
+- **Os textos oficiais não são protegidos.** O artigo 8.º, n.º 1, do Código do Direito de Autor e dos Direitos Conexos (anexo ao Decreto-Lei n.º 63/85) diz que os textos de leis, regulamentos e decisões administrativas ou judiciais, e as suas traduções oficiais, não beneficiam de proteção.
+- **A compilação pode ser protegida.** O artigo 3.º, n.º 1, alínea c), do mesmo Código equipara a obras originais as compilações sistemáticas ou anotadas desses textos. O texto de um acórdão é livre, mas a base que o publica pode não ser.
+- **O direito sobre bases de dados** (Decreto-Lei n.º 122/2000) protege o fabricante contra a extração de uma parte substancial da base. A Lei n.º 26/2016, alterada pela Lei n.º 68/2021 (que transpõe a Diretiva (UE) 2019/1024), impede os organismos públicos que abrange de usar esse direito para travar a reutilização. Ainda não se confirmou se abrange as bases de decisões judiciais.
+- **As condições publicadas por cada site contam.** Quando uma fonte publica termos (avisos legais, `robots.txt`), o projeto segue-os ou pede autorização antes de recolher.
+
+Por isso, as fontes que publicam condições restritivas, ou cuja recolha seria a extração de uma base inteira, só se recolhem com autorização escrita:
+
+| Fonte | Estado |
+|---|---|
+| ANACOM | Não se recolhe. O `robots.txt` fecha o site a quem não é motor de busca, e os avisos legais pedem notificação e excluem utilizações derivadas. Pedido enviado a 1/12/2026, com lembrete a 18/12/2026. |
+| Bases Jurídico-Documentais (dgsi.pt, IGFEJ) | Não se recolhe por agora. O site não publica termos nem `robots.txt`, mas a recolha seria a base inteira. Pedido enviado a 23/11/2026, com lembrete a 18/12/2026. |
+
+Um editor que queira algo corrigido ou retirado do acervo pode abrir uma *issue* no repositório.
+
 ## Condições por fonte
 
 Cada registo traz as condições da sua fonte no bloco `reuse`:
