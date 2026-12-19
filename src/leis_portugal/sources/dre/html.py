@@ -24,6 +24,17 @@ _DIVISIONS = (
     (re.compile(r"^SEC[ÇC][ÃA]O\b", re.IGNORECASE), "####"),
     (re.compile(r"^(SUBSEC[ÇC][ÃA]O|DIVIS[ÃA]O)\b", re.IGNORECASE), "#####"),
 )
+# O que vem a seguir à palavra de uma divisão verdadeira: um número romano ou árabe, uma letra («SECÇÃO A»), um
+# ordinal por extenso ou «único», «preliminar» («TÍTULO II», «CAPÍTULO ÚNICO», «Secção 2 - Atividades»).
+_DIVISION_WORD = re.compile(
+    r"^(PARTE|LIVRO|SUBT[ÍI]TULO|T[ÍI]TULO|ANEXO|SUBCAP[ÍI]TULO|CAP[ÍI]TULO|SUBSEC[ÇC][ÃA]O|SEC[ÇC][ÃA]O|SUBDIVIS[ÃA]O|DIVIS[ÃA]O)\b\s*",
+    re.IGNORECASE,
+)
+_DIVISION_NUMBER = re.compile(
+    r"^(?:[IVXLCDM]+|\d+|[A-Z])(?:\.?[ºª°])?(?:[-‑–][A-Z0-9]+)?(?![\wÀ-ÿ])"
+    r"|^(?i:[úu]nic[oa]|preliminar|primeir[oa]|segund[oa]|terceir[oa]|quart[oa]|quint[oa]|sext[oa]|s[ée]tim[oa]|oitav[oa]"
+    r"|non[oa]|d[ée]cim[oa])(?![\wÀ-ÿ])"
+)
 _HEADING_CLASSES = {"paragraph-center", "paragraph-bold-center", "paragraph-bold-center-14px"}
 _EPIGRAPH_CLASSES = {"paragraph-bold-center-14px", "paragraph-bold-center"}
 _TITLE_CLASS = "paragraph-title-bold-center-18px"
@@ -77,11 +88,9 @@ class DreHtmlConverter:
             if heading:
                 title = re.sub(r"\s+", " ", text).strip()
                 following = blocks[index + 1] if index + 1 < len(blocks) else None
-                if (
-                    following
-                    and following[0] == "p"
-                    and following[2] & _EPIGRAPH_CLASSES
-                    and not self._heading_prefix(following[1])
+                if following and following[0] == "p" and (
+                    (following[2] & _EPIGRAPH_CLASSES and not self._heading_prefix(following[1]))
+                    or (heading == "######" and following[2] & _HEADING_CLASSES and self._division_like_epigraph(following[1]))
                 ):
                     epigraph = re.sub(r"\s+", " ", following[1]).strip()
                     title = f"{title} — {epigraph}"
@@ -103,6 +112,31 @@ class DreHtmlConverter:
             if pattern.match(stripped) and len(stripped) < 80:
                 return prefix
         return None
+
+    @classmethod
+    def _division_like_epigraph(cls, text: str) -> bool:
+        """A epígrafe de um artigo que começa pela palavra de uma divisão («Livro de reclamações», «Título executivo»,
+        «Divisão de Informática»). Só se chama à linha logo a seguir a um «Artigo N.º» sem epígrafe.
+
+        É divisão, e fica título, a linha com o número da divisão («TÍTULO II», «Capítulo II - Vertente de ensino»),
+        «PARTE GERAL» ou «PARTE ESPECIAL» em maiúsculas e a palavra sozinha em maiúsculas («ANEXO»). O número seguido
+        de uma palavra em minúscula é a epígrafe de um artigo que fala da divisão («Título VI da lei de enquadramento
+        orçamental»)."""
+        stripped = re.sub(r"\s+", " ", text).strip()
+        if cls._heading_prefix(stripped) in (None, "######"):
+            return False
+        match = _DIVISION_WORD.match(stripped)
+        if not match:
+            return False
+        rest = stripped[match.end():]
+        if not rest:
+            return not stripped.isupper()
+        number = _DIVISION_NUMBER.match(rest)
+        if number:
+            return bool(re.match(r"\s+[a-zà-ÿ]", rest[number.end():]))
+        if stripped.isupper() and re.match(r"(?:GERAL|ESPECIAL)\b", rest):
+            return False
+        return True
 
     def _blocks(self, node: Tag):
         """Percorre o documento e devolve (tipo, texto Markdown, classes) por bloco.

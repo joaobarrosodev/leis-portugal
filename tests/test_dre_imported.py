@@ -81,3 +81,19 @@ def test_cli_imported_limited_to_types(repo_root: Path, monkeypatch, capsys):
     assert "0 registo(s) com o texto da importação inicial" in capsys.readouterr().err
     assert main(["--root", str(repo_root), "collect", "dre", "--imported", "--types", "decreto-lei"]) == 0
     assert "Diplomas: 1; atualizados: 1" in capsys.readouterr().out
+
+
+def test_cli_recollects_a_list_of_refs(repo_root: Path, monkeypatch, capsys):
+    # A lista para converter de novo os registos (`reports/…jsonl`, com `dre_path`), sem repetidos.
+    _imported(repo_root, "data/portugal/decretos-leis/2026/decreto-lei-202-2026.md")
+    monkeypatch.setattr(
+        "leis_portugal.cli.collect.DreIngestion",
+        lambda acervo, **options: DreIngestion(acervo, source_factory=lambda: DreSource(acervo.types, DreClient(FakeSession())), **options),
+    )
+    refs = repo_root / "reports" / "lista.jsonl"
+    refs.parent.mkdir(parents=True, exist_ok=True)
+    refs.write_text(f'{{"dre_path": "{REF}", "artigos": 1}}\n# comentário\n{REF}\n', encoding="utf-8")
+    assert main(["--root", str(repo_root), "collect", "dre", "--refs", str(refs), "--workers", "2"]) == 0
+    out = capsys.readouterr()
+    assert "1 diploma(s) da lista" in out.err
+    assert "Diplomas: 1; atualizados: 1" in out.out
