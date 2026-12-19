@@ -372,6 +372,37 @@ Os ficheiros estão em `resultados/casos4/`:
 
 Os números estão em `rag/resultados/`: `casos4-fluxo.json` (pesquisa), `casos4-completar.json` e `casos4-juizes.json`.
 
+### Conjunto casos5: penal, processo penal, âmbito e transitórias (19/12/2026)
+
+**Para que serve.** Cobre o que os conjuntos anteriores deixaram de fora, o direito penal e o processo penal, e o padrão das parciais do `casos4`: leis pensadas que não servem por causa de uma norma de âmbito, de exclusão ou transitória. Ainda não foi medido nem serviu para afinar nada.
+
+| Área | Casos | Base | Média | Alta |
+|---|--:|--:|--:|--:|
+| Penal (`caso5-pen-*`) | 8 | 2 | 3 | 3 |
+| Processo penal (`caso5-pp-*`) | 8 | 2 | 3 | 3 |
+| Âmbito e transitórias noutros ramos (`caso5-amb-*`) | 8 | 2 | 3 | 3 |
+| **Total** | **24** | **6** | **9** | **9** |
+
+- 104 artigos essenciais e 43 leis pensadas que não servem ou servem só em parte, em todos os 24 casos.
+- Data de referência 19/12/2026. Alguns factos são anteriores a 2025, quando o caso depende disso (a amnistia de 2023, um contrato de 2021). As regras próprias estão na secção «O casos5» do [`REGRAS.md`](REGRAS.md).
+- Entram as alterações recentes que o acervo já tem: a Lei n.º 34/2026 ao CPP e ao CP (em vigor a 1/9/2026, sem norma transitória, por isso pelo CPP 5.º), a Lei n.º 53/2026 ao CP, a Lei n.º 26/2025 ao 143.º do CP, o DL 48/2024 ao direito de retenção, e os DL 97/2026 e 222/2026.
+
+**Como se fizeram.**
+- **Escrita:** 3 subagentes Opus, um por área, com as regras de `REGRAS.md`. Não abriram `rag/`, o resto de `avaliacao/`, o `casos4` nem os resultados. Leram cada artigo do acervo com `artigo.py`.
+- **Verificação mecânica:** `artigo.py verificar` dá 0 erros.
+- **Revisão adversarial:** 2 subagentes Opus, 12 casos cada, com os prazos recontados. 18 passaram sem mudança ou só com notas em `fora_da_lei_escrita`, e 6 foram corrigidos:
+  - `caso5-pen-05`: faltava o 206.º do CP (a reparação integral antes da audiência obriga a atenuar);
+  - `caso5-pen-06`: aplicava a factos de 2023 a pena do 143.º, n.º 2, criada pela Lei n.º 26/2025;
+  - `caso5-amb-05`: faltava a norma de âmbito subjetivo do anexo II do DL 97/2026 (só pessoas singulares fora de atividade empresarial);
+  - `caso5-amb-04`: o fim dos 60 dias da impugnação do despedimento caía em férias judiciais;
+  - `caso5-pp-01` e `caso5-pp-08`: ressalvas e artigos úteis (a redação anterior do 107.º-A, o tribunal da reclamação, o 357.º).
+- **Sem jurista.** Como nos outros conjuntos, a referência foi escrita e revista por modelos.
+
+**Ressalvas.**
+- Várias respostas dependem de redações antigas que o acervo não guarda (o 160.º do CP antes da Lei n.º 53/2026, o 107.º e o 107.º-A do CPP antes da Lei n.º 34/2026, o 759.º do CC antes do DL 48/2024). Os casos não citam esse texto como certo e dizem-no em `fora_da_lei_escrita`.
+- Uma parte das questões transitórias (se a prescrição entra na lei mais favorável, se a arguição prévia do novo 399.º, n.º 2, do CPP agrava a posição do arguido) é jurisprudência e fica fora da conclusão.
+- O `caso5-pp-06` é o mais discutível: depende de a palavra «invalidades» do novo 399.º, n.º 2, abranger as irregularidades.
+
 **O que isto quer dizer.** Com os artigos certos à frente, o raciocínio chega lá em quase todos os casos (com a ressalva acima). Com a pesquisa de hoje, chega em 5 de 39. Partir o caso em consultas jurídicas, com o código e o vocabulário da lei, leva a 31 de 39. As questões do advogado sozinhas não chegam, porque não trazem o código e perdem a narrativa. O que falta, por ordem:
 1. Fazer do passo de partir o caso uma peça do sistema e medi-la também com outro modelo. A peça está em `rag/caso.py` (26/11/2026), com as regras em `rag/CASO-PARTIR.md` e `rag/CASO-ANALISE.md`, as mesmas desta medição. O `medir.py --decomposicao` passou a usar essa pesquisa. As consultas escritas pelo Sonnet e pelo Haiku estão medidas na secção «A peça do sistema e outro modelo».
 2. Garantir os artigos dos prazos e das formalidades, onde estão as erradas. Feito em parte com a 2.ª volta (secção acima): 10 → 14 de 16 certas nos casos novos. A conta dos prazos é agora feita pelo sistema (`rag/prazos.py`, secção acima). Os erros de prazos descem de 4 para 2 nos 55 casos, mas uma conta mal pedida (sem a dilação, por exemplo) continua errada.
@@ -393,6 +424,7 @@ O modo público não foi medido. Existe por causa do regime da consulta jurídic
 - `casos2.jsonl`: os 16 casos novos, para confirmar mudanças desenhadas nos 39.
 - `casos3.jsonl`: 24 casos novos (30/11/2026), para confirmar o fluxo e os avisos dos prazos. Já serviu: é conjunto de desenho.
 - `casos4.jsonl`: 24 casos novos (1/12/2026), o **conjunto de confirmação** das próximas mudanças ao fluxo de caso. Não se afina nada com ele.
+- `casos5.jsonl`: 24 casos novos (19/12/2026) de penal, processo penal e normas de âmbito e transitórias. Ainda não foi medido nem usado para afinar.
 - `completar.py`: a 2.ª volta por lotes (os artigos que a análise disse que faltavam, e as contas dos prazos).
 - `prazos-referencia.jsonl`: os prazos das referências passados a contas, para verificar `rag/prazos.py`.
 - `REGRAS.md`: como se escrevem e o que não se pode abrir.
