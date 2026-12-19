@@ -417,7 +417,7 @@ def _consolidated(repo_root: Path, name: str, frag: str, retrieved: str) -> None
 
 
 def test_oldest_entries_rotate_with_the_main_codes_first(repo_root: Path):
-    from datetime import datetime, timezone
+    from datetime import UTC, datetime
 
     from leis_portugal.services.versions import oldest_entries
     from leis_portugal.sources.dre.consolidated import ConsolidatedEntry
@@ -428,7 +428,7 @@ def test_oldest_entries_rotate_with_the_main_codes_first(repo_root: Path):
     _consolidated(repo_root, "codigo-recente", "4", "2026-12-17T00:00:00Z")
     entries = [ConsolidatedEntry(url=f"u{n}", tipo="decreto-lei", ano=2000, frag_id=str(n)) for n in (1, 2, 3, 4, 5)]
     priority = frozenset({"data/portugal/decretos-leis/2000/codigo.md", "data/portugal/decretos-leis/2000/codigo-recente.md"})
-    now = datetime(2026, 12, 18, tzinfo=timezone.utc)
+    now = datetime(2026, 12, 18, tzinfo=UTC)
     chosen = oldest_entries(Acervo(repo_root), entries, 4, priority=priority, now=now)
     # O código recolhido há mais de 7 dias, o que não está no acervo, e depois os mais antigos.
     assert [entry.url for entry in chosen] == ["u3", "u5", "u2", "u1"]

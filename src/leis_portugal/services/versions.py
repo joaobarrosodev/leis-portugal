@@ -21,7 +21,7 @@ import time
 from collections import defaultdict
 from collections.abc import Callable
 from dataclasses import dataclass, field
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -407,7 +407,7 @@ def oldest_entries(
 
     Os de `priority` (caminhos dos `.md` relativos à raiz) vêm primeiro quando a última
     recolha tem mais de `priority_days` dias; os que não estão no acervo, depois desses."""
-    now = now or datetime.now(timezone.utc)
+    now = now or datetime.now(UTC)
     limit = (now - timedelta(days=priority_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     paths: dict[str, Path] = {}
     for history_file, content in acervo.histories():
