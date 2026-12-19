@@ -42,6 +42,8 @@ def test_nomes_dos_pdf():
     assert joram.parse_filename("ISerie-058-2026-04-01sup.pdf")["suplemento"] == 1
     assert joram.parse_filename("ISerie-217-1990-12-31supl8.pdf")["suplemento"] == 8
     assert joram.parse_filename("ISerie-001-2026-01-05.pdf")["suplemento"] == 0
+    assert joram.parse_filename("IISerie-228-2026-12-18Supl2.pdf") == {"numero": 228, "data": "2026-12-18", "suplemento": 2}
+    assert joram.parse_filename("IIISerie-24-1990-12-17Supl.pdf")["suplemento"] == 1
     assert joram.parse_filename("outro.pdf")["numero"] is None
 
 
@@ -49,6 +51,9 @@ def test_atos_do_ano_sem_os_citados():
     assert joram.acts(TEXT, 2026) == ["Portaria n.º 727/2026", "Resolução n.º 1287/2026"]
     assert "Decreto Legislativo Regional n.º 7/2012/M" in joram.acts(TEXT)
     assert joram.acts("Portaria n.º 303/90\n", 1990) == ["Portaria n.º 303/90"]
+    assert joram.acts("Portaria de extensão n.º 49/2026 - Portaria de extensão do acordo…\n", 2026) == [
+        "Portaria de extensão n.º 49/2026"
+    ]
 
 
 def test_url_com_espacos():

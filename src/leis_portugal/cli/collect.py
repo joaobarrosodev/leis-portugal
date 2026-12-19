@@ -240,7 +240,11 @@ def register(commands) -> None:
 
     joram_parser = sources.add_parser(
         "joram",
-        help="Recolher a I Série do JORAM (Madeira) para uma pasta local fora do git; não escreve no data/.",
+        help="Recolher a I, II e III Séries do JORAM (Madeira) para uma pasta local fora do git; não escreve no data/.",
+    )
+    joram_parser.add_argument(
+        "--series", default=",".join(joram.SERIES),
+        help=f"Séries, separadas por vírgulas (por omissão e válidas: {','.join(joram.SERIES)}; a IV Série não se recolhe).",
     )
     joram_parser.add_argument(
         "--anos", default=None,
@@ -753,27 +757,38 @@ def collect_joram(args) -> int:
     from leis_portugal.infrastructure.http import HttpClient
     from leis_portugal.sources.recolha_local import JsonlStore
 
-    series = "1serie"
+    all_series = [item.strip().lower() for item in args.series.split(",") if item.strip()]
+    unknown = [item for item in all_series if item not in joram.SERIES]
+    if unknown:
+        raise ValueError(f"Séries do JORAM desconhecidas: {', '.join(unknown)} (válidas: {', '.join(joram.SERIES)})")
     client = joram.JoramClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
-    years = _years(args.anos, client.years(series))
-    if not years:
+    plan = [(series, _years(args.anos, client.years(series))) for series in all_series]
+    if not any(years for _, years in plan):
         raise ValueError(f"Nenhum ano do JORAM corresponde a «{args.anos}».")
     if args.contar:
         total = 0
-        for year in years:
-            count = len(client.files(series, year))
-            total += count
-            print(f"{year}\t{count}")
-        print(f"total\t{total}")
+        for series, years in plan:
+            for year in years:
+                count = len(client.files(series, year))
+                total += count
+                print(f"{series}\t{year}\t{count}")
+        print(f"total\t\t{total}")
         return 0
     if not extractor_available():
         progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): os números ficam só com os metadados.")
     _quiet_pdf_warnings()
     folder = args.saida or Path(args.root) / "recolhas" / "joram"
     store = JsonlStore(folder, key="chave")
-    summary = joram.collect(client, store, series, years, limit=args.limit, progress=progress)
+    summary = joram.RunSummary()
+    for series, years in plan:
+        left = None if args.limit is None else args.limit - summary.saved - summary.failed
+        if left is not None and left <= 0:
+            break
+        part = joram.collect(client, store, series, years, limit=left, progress=progress)
+        for name in vars(summary):
+            setattr(summary, name, getattr(summary, name) + getattr(part, name))
     print(
-        f"JORAM, I Série: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"JORAM ({', '.join(joram.SERIES[item] for item in all_series)}): {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
         f"(com texto: {summary.with_text}; digitalizados: {summary.scanned}; com alertas de dados pessoais: "
         f"{summary.with_alerts}); falhas: {summary.failed} (em {folder})"
     )
