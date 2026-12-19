@@ -69,3 +69,13 @@ Os códigos mais usados:
 | Acidentes de trabalho | Lei n.º 98/2009 |
 
 Se o `diploma` não encontrar um título, procura com `find data -path "*/<ano>/*-<número>-<ano>*.md"`.
+
+## O casos5 (19/12/2026): penal, processo penal, âmbito e transitórias
+
+O `casos5` cobre o que os conjuntos anteriores deixaram de fora: direito penal, processo penal e casos que se decidem por uma norma de âmbito (a que diz a que factos, pessoas ou contratos uma lei se aplica, ou o que exclui) ou por uma norma transitória (a que diz que lei vale para factos ou processos de antes de uma alteração). Valem as regras acima, com estas diferenças:
+- **`data_referencia` é `2026-12-19`.** Os prazos contam-se e dizem-se passados ou não a essa data.
+- **Os factos podem ser anteriores a 2025** quando o caso depende disso (uma amnistia, uma lei que mudou depois dos factos, um contrato antigo). O texto que conta é o do acervo: a redação em vigor e, quando a lei nova manda aplicar a antiga, as notas do artigo e a norma transitória do diploma que alterou. Uma redação antiga que não esteja no acervo não se cita como certa.
+- **Nos casos de âmbito e transitórios**, a norma de âmbito, de exclusão ou transitória é sempre um artigo essencial, com o excerto que a decide.
+- **As áreas** são `penal`, `processo_penal` e `ambito_transitorias` (esta última com casos de outros ramos: trabalho, consumo, contraordenações, fiscal, insolvência e outros). Os ids são `caso5-pen-NN`, `caso5-pp-NN` e `caso5-amb-NN`.
+- Não se repetem os temas das leis pensadas afastadas por âmbito nos conjuntos anteriores: o 2.º do DL 24/2014 (livre resolução) e as normas transitórias do NRAU.
+- Os casos penais são escritos do lado de quem os advogados representam (arguido, assistente, ofendido, lesado). Não pedem estratégias para esconder provas, fugir à justiça ou prejudicar a vítima.

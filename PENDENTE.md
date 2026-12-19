@@ -92,6 +92,7 @@ O pormenor está em `reports/parlamento-e-anacom.md`. A recolha da AR está feit
 - O `casos4` (`avaliacao/casos/casos4.jsonl`, 24 casos) é o conjunto de confirmação das próximas mudanças ao fluxo de caso; não se afina nada com ele. Medição de base: 22 de 24 certas, 0 erradas (n = 24, sem jurista; não é número para dizer em público).
 - **Padrão por corrigir:** as 2 parciais (`caso4-arr-02` e `caso4-cons-01`) são leis pensadas afastadas por uma norma de âmbito, de exclusão ou transitória, que não chegou ao contexto (`avaliacao/casos/README.md`).
 - Quando o `casos4` confirmar uma mudança, passa a conjunto de desenho, e a mudança seguinte precisa de um `casos5`.
+- O `casos5` já existe (`avaliacao/casos/casos5.jsonl`, 24 casos, 19/12/2026): penal, processo penal e normas de âmbito e transitórias, ainda por medir. Serve para confirmar uma mudança que ataque o padrão acima, e não se afina nada com ele.
 
 ## Histórico git das versões
 
