@@ -18,12 +18,12 @@ Este guia resume o que se aplica a quem reutiliza os dados do acervo — num sit
 - **O direito sobre bases de dados** (Decreto-Lei n.º 122/2000) protege o fabricante contra a extração de uma parte substancial da base. A Lei n.º 26/2016, alterada pela Lei n.º 68/2021 (que transpõe a Diretiva (UE) 2019/1024), impede os organismos públicos que abrange de usar esse direito para travar a reutilização. Ainda não se confirmou se abrange as bases de decisões judiciais.
 - **As condições publicadas por cada site contam.** Quando uma fonte publica termos (avisos legais, `robots.txt`), o projeto segue-os ou pede autorização antes de recolher.
 
-Por isso, as fontes que publicam condições restritivas, ou cuja recolha seria a extração de uma base inteira, só se recolhem com autorização escrita:
+Por isso, as fontes que publicam condições restritivas só se recolhem com autorização escrita, e as que não publicam condições recolhem-se com os cuidados indicados:
 
 | Fonte | Estado |
 |---|---|
 | ANACOM | Não se recolhe. O `robots.txt` fecha o site a quem não é motor de busca, e os avisos legais pedem notificação e excluem utilizações derivadas. Pedido enviado a 1/12/2026, com lembrete a 18/12/2026. |
-| Bases Jurídico-Documentais (dgsi.pt, IGFEJ) | Não se recolhe por agora. O site não publica termos nem `robots.txt`, mas a recolha seria a base inteira. Pedido enviado a 23/11/2026, com lembrete a 18/12/2026. |
+| Bases Jurídico-Documentais (dgsi.pt, IGFEJ) | Recolhe-se desde 19/12/2026, sem esperar pela resposta ao pedido (enviado a 23/11/2026, lembrete a 18/12/2026), ao abrigo do artigo 8.º, n.º 1, do CDADC e da Lei n.º 26/2016. O site não publica termos nem `robots.txt`. A recolha fica primeiro só em local, fora do `data/` e do git; só se publica depois de uma verificação de nomes próprios que tenham escapado à pseudonimização. A pseudonimização mantém-se tal como vem, e o que for pedido é retirado. |
 
 Um editor que queira algo corrigido ou retirado do acervo pode abrir uma *issue* no repositório.
 
