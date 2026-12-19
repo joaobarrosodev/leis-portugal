@@ -1,0 +1,69 @@
+{
+ "configuracao": {
+  "reranker": "cruzado",
+  "limiar": 3.5,
+  "llm": false,
+  "reescrita": false,
+  "reranker_com_perguntas": true,
+  "estavel": true
+ },
+ "resumo": {
+  "literal": {
+   "n": 177,
+   "nao_sei": 3,
+   "respondidas": 174,
+   "certas": 170,
+   "artigo@1": 171,
+   "texto@1": 171,
+   "artigo@5": 174,
+   "texto@5": 174,
+   "artigo@10": 176,
+   "texto@10": 176,
+   "com_fonte": 177
+  },
+  "revogada": {
+   "n": 19,
+   "nao_sei": 0,
+   "respondidas": 19,
+   "certas": 19,
+   "artigo@1": 19,
+   "texto@1": 19,
+   "artigo@5": 19,
+   "texto@5": 19,
+   "artigo@10": 19,
+   "texto@10": 19,
+   "com_fonte": 19,
+   "avisa_revogacao@1": 19,
+   "revogado_por_certo@1": 19
+  },
+  "sem_resposta": {
+   "n": 25,
+   "nao_sei": 25,
+   "respondidas": 0,
+   "certas": 0,
+   "certas_nao_sei": 25,
+   "artigo@1": 0,
+   "texto@1": 0,
+   "artigo@5": 0,
+   "texto@5": 0,
+   "artigo@10": 0,
+   "texto@10": 0,
+   "com_fonte": 0
+  },
+  "total": {
+   "n": 221,
+   "nao_sei": 28,
+   "respondidas": 193,
+   "certas": 189,
+   "artigo@1": 190,
+   "texto@1": 190,
+   "artigo@5": 193,
+   "texto@5": 193,
+   "artigo@10": 195,
+   "texto@10": 195,
+   "com_fonte": 196,
+   "avisa_revogacao@1": 19,
+   "revogado_por_certo@1": 19
+  }
+ }
+}

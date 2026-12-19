@@ -81,16 +81,18 @@ class DreHtmlConverter:
                 index += 1
                 continue
             quoted = quote_depth > 0 or text.lstrip().startswith("«")
-            heading = (
-                self._heading_prefix(text) if kind == "p" and classes & _HEADING_CLASSES and not quoted else None
-            )
+            heading = self._heading_prefix(text) if kind == "p" and classes & _HEADING_CLASSES and not quoted else None
             quote_depth = max(0, quote_depth + text.count("«") - text.count("»"))
             if heading:
                 title = re.sub(r"\s+", " ", text).strip()
                 following = blocks[index + 1] if index + 1 < len(blocks) else None
-                if following and following[0] == "p" and (
-                    (following[2] & _EPIGRAPH_CLASSES and not self._heading_prefix(following[1]))
-                    or (heading == "######" and following[2] & _HEADING_CLASSES and self._division_like_epigraph(following[1]))
+                if (
+                    following
+                    and following[0] == "p"
+                    and (
+                        (following[2] & _EPIGRAPH_CLASSES and not self._heading_prefix(following[1]))
+                        or (heading == "######" and following[2] & _HEADING_CLASSES and self._division_like_epigraph(following[1]))
+                    )
                 ):
                     epigraph = re.sub(r"\s+", " ", following[1]).strip()
                     title = f"{title} — {epigraph}"
@@ -128,12 +130,12 @@ class DreHtmlConverter:
         match = _DIVISION_WORD.match(stripped)
         if not match:
             return False
-        rest = stripped[match.end():]
+        rest = stripped[match.end() :]
         if not rest:
             return not stripped.isupper()
         number = _DIVISION_NUMBER.match(rest)
         if number:
-            return bool(re.match(r"\s+[a-zà-ÿ]", rest[number.end():]))
+            return bool(re.match(r"\s+[a-zà-ÿ]", rest[number.end() :]))
         if stripped.isupper() and re.match(r"(?:GERAL|ESPECIAL)\b", rest):
             return False
         return True
@@ -160,8 +162,10 @@ class DreHtmlConverter:
         name = tag.name.lower()
         if any(cls.startswith("paragraph") for cls in _classes(tag)):
             return False  # as classes de parágrafo do DRE marcam títulos e epígrafes
-        return name not in _BLOCK_TAGS and name not in {"br", "div", "style", "script"} and not any(
-            isinstance(item, Tag) and item.name in _BLOCK_TAGS | {"br", "div"} for item in tag.descendants
+        return (
+            name not in _BLOCK_TAGS
+            and name not in {"br", "div", "style", "script"}
+            and not any(isinstance(item, Tag) and item.name in _BLOCK_TAGS | {"br", "div"} for item in tag.descendants)
         )
 
     def _run(self, run: list):

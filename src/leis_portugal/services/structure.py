@@ -85,8 +85,13 @@ def analyse(path: str, root: str) -> dict[str, Any] | None:
     anchors = [article.anchor for article in articles]
     eif = (
         extract(
-            articles, body, publication=metadata.get("publication_date"), signature=metadata.get("official_date"),
-            document_type=metadata.get("document_type"), series=publication.get("series"), jurisdiction=metadata.get("jurisdiction"),
+            articles,
+            body,
+            publication=metadata.get("publication_date"),
+            signature=metadata.get("official_date"),
+            document_type=metadata.get("document_type"),
+            series=publication.get("series"),
+            jurisdiction=metadata.get("jurisdiction"),
         )
         if quality == "texto"
         else None
@@ -238,7 +243,9 @@ SEGMENTS = {
 APPROVED_SEGMENTS: frozenset[str] = frozenset()
 
 
-def proof_signals(source: dict[str, Any], repeal: Repeal, target: dict[str, Any] | None, by_id: dict[str, dict[str, Any]]) -> dict[str, Any]:
+def proof_signals(
+    source: dict[str, Any], repeal: Repeal, target: dict[str, Any] | None, by_id: dict[str, dict[str, Any]]
+) -> dict[str, Any]:
     """Os sinais de uma revogação total lida no texto: a identidade do diploma ligado e o que a contraria."""
     state, signals = identity(repeal, target)
     signals = list(signals)
@@ -286,7 +293,10 @@ def proof_signals(source: dict[str, Any], repeal: Repeal, target: dict[str, Any]
     return {"identidade": state, "sinais": sorted(set(signals)), "nacional": national}
 
 
-_CITED_SERIES = re.compile(r"(?P<two>\b2\.?\s*[ªa]\s*s[ée]rie|\(2\.ª\s+s[ée]rie\)|II\s+s[ée]rie)|(?P<one>\b1\.?\s*[ªa]\s*s[ée]rie)|(?P<regional>Jornal\s+Oficial)", re.IGNORECASE)
+_CITED_SERIES = re.compile(
+    r"(?P<two>\b2\.?\s*[ªa]\s*s[ée]rie|\(2\.ª\s+s[ée]rie\)|II\s+s[ée]rie)|(?P<one>\b1\.?\s*[ªa]\s*s[ée]rie)|(?P<regional>Jornal\s+Oficial)",
+    re.IGNORECASE,
+)
 
 
 def _cited_series(text: str) -> str | None:
@@ -307,8 +317,12 @@ def _series_group(series: str | None, jurisdiction: str | None) -> str | None:
 _REPRISTINATED = re.compile(r"rep[õo]e\s+em\s+vigor|repristin", re.IGNORECASE)
 _IN_CONTRARY = re.compile(r"em\s+contr[áa]rio", re.IGNORECASE)
 _REGULATORS = {
-    "banco de portugal": "bdp", "valores mobili": "cmvm", "cmvm": "cmvm", "seguros de portugal": "seguros",
-    "supervisão de seguros": "seguros", "supervisao de seguros": "seguros",
+    "banco de portugal": "bdp",
+    "valores mobili": "cmvm",
+    "cmvm": "cmvm",
+    "seguros de portugal": "seguros",
+    "supervisão de seguros": "seguros",
+    "supervisao de seguros": "seguros",
 }
 
 
@@ -337,11 +351,19 @@ def _against_dre(row: dict[str, Any], repeals: list[Repeal], proposal: Any, by_i
             continue
         source = by_id.get(repeal.source) or {}
         signals = proof_signals(source, repeal, row, by_id)
-        proofs.append({
-            "alvo": row["id"], "revogador": repeal.source, "artigo": repeal.article, "excerto": repeal.text,
-            "rotulo": repeal.label, "data_citada": repeal.cited_date, "entidade_citada": repeal.cited_entity,
-            **signals, "segmento": proof_segment(signals),
-        })
+        proofs.append(
+            {
+                "alvo": row["id"],
+                "revogador": repeal.source,
+                "artigo": repeal.article,
+                "excerto": repeal.text,
+                "rotulo": repeal.label,
+                "data_citada": repeal.cited_date,
+                "entidade_citada": repeal.cited_entity,
+                **signals,
+                "segmento": proof_segment(signals),
+            }
+        )
     approved = [item for item in proofs if item["segmento"] in APPROVED_SEGMENTS]
     against = any(item.status in ("partially_repealed", "unclear") for item in proposal.evidence)
     if not approved or against or any(item["segmento"] not in APPROVED_SEGMENTS for item in proofs):
@@ -351,7 +373,13 @@ def _against_dre(row: dict[str, Any], repeals: list[Repeal], proposal: Any, by_i
     segment = min(item["segmento"] for item in approved)
     return {
         "provas": proofs,
-        "proposta": {"status": "repealed", "category": AGAINST_DRE_CATEGORY, "dre_status": "in_force", "segmento": segment, "evidence": evidence},
+        "proposta": {
+            "status": "repealed",
+            "category": AGAINST_DRE_CATEGORY,
+            "dre_status": "in_force",
+            "segmento": segment,
+            "evidence": evidence,
+        },
     }
 
 
@@ -486,16 +514,28 @@ def aggregate(rows: list[dict[str, Any]], *, today: str) -> StructureReport:
         if proposal.status:
             proposed[proposal.status] += 1
         outside = inferred_exclusion(
-            status=row["legal_status"], category=proposal.category, has_evidence=bool(proposal.evidence),
-            document_type=row["document_type"], series=row["series"], publication_date=row["publication_date"],
-            text_quality=row["text_quality"], temporary=bool(row.get("temporary_summary")), limited=bool(row.get("limited_text")),
-            entry_date=eif.get("date"), today=today,
+            status=row["legal_status"],
+            category=proposal.category,
+            has_evidence=bool(proposal.evidence),
+            document_type=row["document_type"],
+            series=row["series"],
+            publication_date=row["publication_date"],
+            text_quality=row["text_quality"],
+            temporary=bool(row.get("temporary_summary")),
+            limited=bool(row.get("limited_text")),
+            entry_date=eif.get("date"),
+            today=today,
         )
         if outside is None:
-            report.inferred.append({
-                "id": row["id"], "path": row["path"], "title": row["title"], "document_type": row["document_type"],
-                "publication_date": row["publication_date"],
-            })
+            report.inferred.append(
+                {
+                    "id": row["id"],
+                    "path": row["path"],
+                    "title": row["title"],
+                    "document_type": row["document_type"],
+                    "publication_date": row["publication_date"],
+                }
+            )
         elif outside != "fora_do_universo":
             not_inferred[outside] += 1
         if proposal.evidence or proposal.category == "retificacao":
@@ -566,8 +606,13 @@ def aggregate(rows: list[dict[str, Any]], *, today: str) -> StructureReport:
 # por natureza (Lei n.º 51/2023, política criminal para o biénio de 2023-2025, já findo). O sumário passou depois a
 # excluir biénios, planos anuais e períodos com anos; a regra de hoje aceita um subconjunto do que foi medido.
 INFERRED_SAMPLE: dict[str, Any] = {
-    "data": "2026-11-20", "sementes": [20261120, 20261121, 20261122], "conferidos": 300, "aceites_pela_regra": 283,
-    "revogados": 0, "erros": 1, "limite_superior_95": 0.017,
+    "data": "2026-11-20",
+    "sementes": [20261120, 20261121, 20261122],
+    "conferidos": 300,
+    "aceites_pela_regra": 283,
+    "revogados": 0,
+    "erros": 1,
+    "limite_superior_95": 0.017,
     "erro": "Lei n.º 51/2023: lei de política criminal para o biénio de 2023-2025, já findo; a regra do sumário foi alargada depois",
 }
 
@@ -576,11 +621,15 @@ AGAINST_DRE_SAMPLE = {
     "limiar": 0.98,
     "primeira": {"data": "2026-11-13", "amostra": 113, "certos": 78, "errados": 33, "duvidas": 2},
     "afinacao": {
-        "a": {"amostra": 54, "certos": 54}, "b": {"amostra": 9, "certos": 9}, "c": {"amostra": 23, "certos": 14},
+        "a": {"amostra": 54, "certos": 54},
+        "b": {"amostra": 9, "certos": 9},
+        "c": {"amostra": 23, "certos": 14},
         "fora": {"amostra": 27, "certos": 1, "nota": "o certo cortado: os mapas anexos ao revogado ficam em vigor noutro artigo"},
     },
     "segunda": {
-        "data": "2026-11-14", "seed": 20261114, "amostra": 150,
+        "data": "2026-11-14",
+        "seed": 20261114,
+        "amostra": 150,
         "auditoria": {"casos": 45, "concordam": 43},
         "por_segmento": {
             "a": {"amostra": 95, "certos": 89, "ponderada": 0.936, "wilson_95": [0.867, 0.970]},
@@ -732,7 +781,9 @@ def run(
 
 # Prova -> `legal_status_basis.source`.
 _BASIS_SOURCES = {
-    "norma revogatória": "norma_revogatoria", "DRE repealed_by": "relacao_dre", "cláusula de vigência": "clausula_vigencia",
+    "norma revogatória": "norma_revogatoria",
+    "DRE repealed_by": "relacao_dre",
+    "cláusula de vigência": "clausula_vigencia",
     "prova manual": "prova_manual",
 }
 # Entrada em vigor que se grava: lida numa cláusula ou pela regra supletiva (sem cláusula, nada).
@@ -879,7 +930,9 @@ def legal_status_basis(proposal: dict[str, Any]) -> dict[str, Any]:
         # Norma revogatória contra o estado do DRE (segmento aprovado): o estado do DRE fica guardado
         # e volta se a prova deixar de existir.
         return {
-            "source": AGAINST_DRE_SOURCE, "dre_status": proposal["dre_status"], "segment": proposal["segmento"],
+            "source": AGAINST_DRE_SOURCE,
+            "dre_status": proposal["dre_status"],
+            "segment": proposal["segmento"],
             "evidence": [dict(item) for item in proposal["evidence"]],
         }
     return {"source": source, "evidence": [dict(item) for item in proposal["evidence"]]}
@@ -1062,14 +1115,14 @@ def render_markdown(report: StructureReport) -> str:
         "### Como se resolve com prova",
         "",
         "- **Só uma revogação total fixa o estado** (`repealed`). Conta a norma revogatória de outro diploma do acervo "
-        "(\"É revogado o [Decreto-Lei n.º 253/86]…\", com a ligação ao diploma) e a etiqueta da relação do DRE "
-        "(\"Revogado pelo DEC LEI…\"). Proveniência: `norma revogatória: <id do revogador>#<artigo>` ou `DRE repealed_by: <id>`.",
-        "- **Revogação parcial não resolve**: \"os artigos 3.º e 5.º do…\" ou \"Revogado o nº 5 pela…\" ficam registados como prova, "
+        '("É revogado o [Decreto-Lei n.º 253/86]…", com a ligação ao diploma) e a etiqueta da relação do DRE '
+        '("Revogado pelo DEC LEI…"). Proveniência: `norma revogatória: <id do revogador>#<artigo>` ou `DRE repealed_by: <id>`.',
+        '- **Revogação parcial não resolve**: "os artigos 3.º e 5.º do…" ou "Revogado o nº 5 pela…" ficam registados como prova, '
         "mas o resto do diploma continua de vigência desconhecida (não se conclui que está em vigor).",
-        "- **Revogações condicionais ou diferidas não contam** (\"a partir da entrada em vigor da portaria…\", \"mantido transitoriamente…\"), "
-        "e uma ligação noutro papel (\"na redação dada pelo…\", \"aprovado pelo…\") também não.",
-        "- **Relação `repealed_by` sem etiqueta**: não diz se é total ou parcial; fica \"por confirmar\" até haver o texto do revogador.",
-        "- **Caducidade**: só quando o próprio diploma fixa o fim (\"vigora até 31 de dezembro de 2013\"), a data já passou e o diploma "
+        '- **Revogações condicionais ou diferidas não contam** ("a partir da entrada em vigor da portaria…", "mantido transitoriamente…"), '
+        'e uma ligação noutro papel ("na redação dada pelo…", "aprovado pelo…") também não.',
+        '- **Relação `repealed_by` sem etiqueta**: não diz se é total ou parcial; fica "por confirmar" até haver o texto do revogador.',
+        '- **Caducidade**: só quando o próprio diploma fixa o fim ("vigora até 31 de dezembro de 2013"), a data já passou e o diploma '
         "não foi alterado depois (uma alteração pode ter prorrogado a vigência). Proveniência: `cláusula de vigência: <artigo>`.",
         "- **Declarações de retificação** não têm vigência própria: seguem o diploma retificado (relação `corrects`).",
         "- **Só PDF e anteriores a 1960**: sem texto não há prova; ficam marcados como históricos e saem do índice de lei atual, "
@@ -1126,19 +1179,25 @@ def _inferred_lines(v: dict[str, Any]) -> list[str]:
         "Não há provas (`evidence` vazio): é a falta delas que a regra usa.",
         "- **Desfaz-se sozinha:** se aparecer uma revogação, uma caducidade ou um estado do DRE, o estado inferido sai. "
         "`leis-portugal structure --sem-vigencia-inferida` devolve todos a `unknown`.",
-        f"- **Diplomas:** {_n(v['diplomas'])}" + (
-            " (" + ", ".join(f"{kind}: {_n(count)}" for kind, count in v["por_tipo"].items()) + ")." if v.get("por_tipo") else "."
-        ) + ("" if v.get("ligada", True) else " A regra está desligada nesta passagem."),
+        f"- **Diplomas:** {_n(v['diplomas'])}"
+        + (" (" + ", ".join(f"{kind}: {_n(count)}" for kind, count in v["por_tipo"].items()) + ")." if v.get("por_tipo") else ".")
+        + ("" if v.get("ligada", True) else " A regra está desligada nesta passagem."),
     ]
     if v.get("fora_da_regra"):
-        lines.append("- **Ficam de fora, de vigência desconhecida:** " + "; ".join(f"{_INFERRED_LABELS.get(key, key)}: {_n(count)}" for key, count in v["fora_da_regra"].items()) + ".")
+        lines.append(
+            "- **Ficam de fora, de vigência desconhecida:** "
+            + "; ".join(f"{_INFERRED_LABELS.get(key, key)}: {_n(count)}" for key, count in v["fora_da_regra"].items())
+            + "."
+        )
     if sample:
         lines.append(
             f"- **Amostra conferida ({sample['data']}):** {sample['conferidos']} diplomas ao acaso, {sample['aceites_pela_regra']} aceites pela regra; "
             f"{sample['revogados']} com revogação e {sample['erros']} com vigência limitada que a regra não viu ({sample['erro']}). "
             "Limite superior do erro a 95 %: " + f"{sample['limite_superior_95'] * 100:.1f}".replace(".", ",") + " %."
         )
-    lines.append("- **O que quer dizer:** que não se conhece revogação nem caducidade. Um ato de alteração fica «em vigor» mesmo com o conteúdo já gasto.")
+    lines.append(
+        "- **O que quer dizer:** que não se conhece revogação nem caducidade. Um ato de alteração fica «em vigor» mesmo com o conteúdo já gasto."
+    )
     lines.append("- Lista: `vigencia-inferida.jsonl`.")
     return lines
 
@@ -1165,7 +1224,7 @@ def _against_dre_lines(v: dict[str, Any]) -> list[str]:
         f"revogatória de outro diploma do acervo ({_n(against['provas'])} provas). Cada prova tem um segmento: a identidade do "
         "diploma ligado (o número do rótulo, a data citada até 20 dias antes da publicação, a entidade e a série) e os sinais "
         "contra (alteração registada no DRE depois do revogador, outro revogador ou revogação parcial no DRE, repristinação, "
-        "declaração de retificação, \"legislação em contrário\").",
+        'declaração de retificação, "legislação em contrário").',
         "",
         "| Segmento | Provas | Amostra às cegas | Certos | Precisão ponderada | Wilson 95 % |",
         "| --- | --: | --: | --: | --: | --: |",
@@ -1183,7 +1242,7 @@ def _against_dre_lines(v: dict[str, Any]) -> list[str]:
     lines += [
         "",
         f"Amostra de {second['data']} (seed {second['seed']}, {second['amostra']} casos nunca verificados, estratificada por segmento "
-        f"e tipo): verificadores às cegas e auditoria de todos os \"não\" e de 20 \"sim\" ({second['auditoria']['concordam']} de "
+        f'e tipo): verificadores às cegas e auditoria de todos os "não" e de 20 "sim" ({second["auditoria"]["concordam"]} de '
         f"{second['auditoria']['casos']} concordam; prevalece a auditoria). A primeira amostra ({first['data']}, {first['amostra']} casos: "
         f"{first['certos']} certos, {_pct(first['certos'], first['amostra'])}) serviu para afinar a regra e não conta para a medida. "
         "Os erros que ficam: outro diploma com o mesmo número e data próxima (só a matéria os distingue), ressalvas de situações em "

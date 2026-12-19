@@ -100,13 +100,20 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
             when = clean_date(modification.get("DataEntradaVigor"))
             if not when:
                 continue
-            if info["published"] and when < info["published"] and not any(item["act"] == info["title"] and item["date"] == when for item in suspect):
+            if (
+                info["published"]
+                and when < info["published"]
+                and not any(item["act"] == info["title"] and item["date"] == when for item in suspect)
+            ):
                 suspect.append({"act": info["title"], "date": when, "published": info["published"]})
             if info not in acts_by_date[when]:
                 acts_by_date[when].append(info)
             label = " ".join(
                 part
-                for part in ((modification.get("TipoModificacao") or "").strip(), (modification.get("FragmentoDestinoModificacao") or "").strip())
+                for part in (
+                    (modification.get("TipoModificacao") or "").strip(),
+                    (modification.get("FragmentoDestinoModificacao") or "").strip(),
+                )
                 if part
             )
             if label and label not in changes_by_date[when]:
@@ -134,7 +141,11 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
             # O DRE às vezes não tem texto para uma das datas (p. ex. a original, ou uma
             # alteração ainda por consolidar): salta-se essa data e fica registada.
             unavailable.append(when)
-    if extra_today and today in snapshots and (suspect or any(ids(snapshots[when]) == ids(snapshots[today]) for when in snapshots if when > today)):
+    if (
+        extra_today
+        and today in snapshots
+        and (suspect or any(ids(snapshots[when]) == ids(snapshots[today]) for when in snapshots if when > today))
+    ):
         # O DRE dá para hoje o texto de uma alteração que só entra em vigor depois (fica a
         # versão com a data dessa alteração), ou a cronologia tem datas impossíveis e o texto
         # de hoje pode ser o de uma alteração futura: o pedido de hoje não conta.
@@ -157,7 +168,13 @@ def collect_history(entry: ConsolidatedEntry, client: DreClient, *, today: str |
             # registado, mas não é apresentado como autor da versão anterior.
             versions[-1].setdefault("acts_without_text_change", []).extend({**act, "date": when} for act in acts_by_date.get(when, []))
             continue
-        version = {"date": when, "future": when > today, "acts": list(acts_by_date.get(when, [])), "changes": changes_by_date.get(when, []), "fragments": keys}
+        version = {
+            "date": when,
+            "future": when > today,
+            "acts": list(acts_by_date.get(when, [])),
+            "changes": changes_by_date.get(when, []),
+            "fragments": keys,
+        }
         if extra_today and when == today:
             version["date_note"] = COLLECTION_DATE_NOTE
         versions.append(version)
@@ -289,7 +306,9 @@ def advance_due_versions(acervo: Acervo, *, today: str | None = None, progress: 
     today = today or date.today().isoformat()
     written: list[Path] = []
     for history_file, index in acervo.histories():
-        if not str(index.get("id") or "").startswith("pt:") or not any(v.get("future") and v["date"] <= today for v in index.get("versions", [])):
+        if not str(index.get("id") or "").startswith("pt:") or not any(
+            v.get("future") and v["date"] <= today for v in index.get("versions", [])
+        ):
             continue
         path = history_file.with_name(history_file.name.removesuffix(HISTORY_SUFFIX) + ".md")
         history = acervo.read_history(path)
@@ -308,7 +327,9 @@ def advance_due_versions(acervo: Acervo, *, today: str | None = None, progress: 
         fragments = history["fragments"]
         current_types = [fragments[key]["type"] for key in current["fragments"]]
         now = utc_now()
-        record.version = Version(kind="consolidated", label="Versão consolidada pelo DRE", language="por", consolidation_date=current["date"])
+        record.version = Version(
+            kind="consolidated", label="Versão consolidada pelo DRE", language="por", consolidation_date=current["date"]
+        )
         record.version_history = summarize(history, history_file.name)
         record.article_structure = ArticleStructure(
             article_count=sum(1 for kind in current_types if kind in ARTICLE_TYPES),
@@ -358,8 +379,11 @@ def entries_for_urls(urls: list[str], sitemap: list[ConsolidatedEntry]) -> list[
     for url in urls:
         entry = consolidated_entry(url)
         known = by_frag.get(entry.frag_id)
-        entries.append(ConsolidatedEntry(url=entry.url, tipo=entry.tipo, ano=entry.ano, frag_id=entry.frag_id,
-                                         lastmod=known.lastmod if known else None))
+        entries.append(
+            ConsolidatedEntry(
+                url=entry.url, tipo=entry.tipo, ano=entry.ano, frag_id=entry.frag_id, lastmod=known.lastmod if known else None
+            )
+        )
     return entries
 
 

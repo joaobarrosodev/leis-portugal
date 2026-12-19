@@ -16,16 +16,22 @@ def register(commands) -> None:
         help="Artigos com id estável, datas de entrada em vigor e vigência: relatório de cobertura e escrita nos registos.",
     )
     parser.add_argument(
-        "--dry-run", action="store_true",
+        "--dry-run",
+        action="store_true",
         help="Só medir e escrever o relatório, sem alterar registos.",
     )
     parser.add_argument("--output", default="reports", help="Pasta do relatório, relativa à raiz (por omissão: reports).")
     parser.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1), help="Processos paralelos (1: sem paralelismo).")
-    parser.add_argument("--validation-sample", type=int, default=300, help="Consolidados a comparar com os fragmentos do DRE (0: não validar).")
-    parser.add_argument("--today", type=date.fromisoformat, default=date.today(), help="Data de referência (AAAA-MM-DD; por omissão: hoje).")
+    parser.add_argument(
+        "--validation-sample", type=int, default=300, help="Consolidados a comparar com os fragmentos do DRE (0: não validar)."
+    )
+    parser.add_argument(
+        "--today", type=date.fromisoformat, default=date.today(), help="Data de referência (AAAA-MM-DD; por omissão: hoje)."
+    )
     parser.add_argument("--limit", type=int, default=None, help="Ler só os primeiros N registos (para testes).")
     parser.add_argument(
-        "--sem-vigencia-inferida", action="store_true",
+        "--sem-vigencia-inferida",
+        action="store_true",
         help="Desligar a regra «em vigor por inferência»: os estados inferidos já gravados voltam a desconhecidos.",
     )
     parser.set_defaults(handler=structure_command)
@@ -35,11 +41,18 @@ def structure_command(args) -> int:
     repository = acervo(args)
     output = Path(args.output) if Path(args.output).is_absolute() else repository.root / args.output
     report = run(
-        repository, workers=args.workers, today=args.today.isoformat(), validation_sample=args.validation_sample,
-        limit=args.limit, infer=not args.sem_vigencia_inferida, progress=progress,
+        repository,
+        workers=args.workers,
+        today=args.today.isoformat(),
+        validation_sample=args.validation_sample,
+        limit=args.limit,
+        infer=not args.sem_vigencia_inferida,
+        progress=progress,
     )
     articles, entry, validity = report.summary["artigos"], report.summary["entrada_em_vigor"], report.summary["vigencia"]
-    print(f"Diplomas com texto: {articles['com_texto']}; com artigos: {articles['com_artigos']}; só com números: {articles['por_unidade'].get('numeros', 0)}")
+    print(
+        f"Diplomas com texto: {articles['com_texto']}; com artigos: {articles['com_artigos']}; só com números: {articles['por_unidade'].get('numeros', 0)}"
+    )
     print(
         f"Entrada em vigor: {entry['calculadas_do_texto']} calculadas; {entry['so_regra']} só com a regra; "
         f"{entry['supletivas']} pela regra supletiva; {entry['sem_clausula']} sem cláusula"

@@ -174,7 +174,9 @@ class DreMapper:
             territory = regional["territory"]
         else:
             issuers = [name for name in [(detail.get("Emissor") or "").strip()] if name]
-            territory = self.types.territory_for(document_type=tipo, official_number=official_number, issuer=issuers[0] if issuers else None)
+            territory = self.types.territory_for(
+                document_type=tipo, official_number=official_number, issuer=issuers[0] if issuers else None
+            )
         pdf_url = (detail.get("URL_PDF") or "").strip() or None
         html = detail.get("TextoFormatado") or ""
         warnings: list[str] = []
@@ -190,7 +192,9 @@ class DreMapper:
                 body = f"# {title}\n\n{plain}"
                 warnings.append("Sem TextoFormatado; usado o texto simples do DRE.")
             elif pdf_url:
-                body = f"# {title}\n\n> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original]({pdf_url})"
+                body = (
+                    f"# {title}\n\n> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original]({pdf_url})"
+                )
                 warnings.append("Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.")
             else:
                 has_text = False
@@ -232,7 +236,9 @@ class DreMapper:
             or clean_date(detail.get("DataDistribuicao"))
             or clean_date(detail.get("DataDisponibilizacao")),
             publication=Publication(
-                gazette="Jornal Oficial dos Açores" if regional else (reference.split(" n.º", 1)[0] if reference and " n.º" in reference else None),
+                gazette="Jornal Oficial dos Açores"
+                if regional
+                else (reference.split(" n.º", 1)[0] if reference and " n.º" in reference else None),
                 reference=reference,
                 number=regional["number"] if regional else ((detail.get("DiarioRepublica") or {}).get("Numero") or "").strip() or None,
                 series=regional["series"] if regional else (detail.get("Serie") or "").strip() or None,

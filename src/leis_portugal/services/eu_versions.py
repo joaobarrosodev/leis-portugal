@@ -131,7 +131,7 @@ def collect_eu_history(celex: str, client: CellarClient, *, publication_date: st
         # título e muda em todas as versões: os atos dele vão para `acts`.
         title_line = re.search(r"^# ", markdown, re.MULTILINE)
         if title_line:
-            markdown = markdown[title_line.start():]
+            markdown = markdown[title_line.start() :]
         for item in split_fragments(markdown):
             key, fragment = _fragment(item)
             fragments.setdefault(key, fragment)
@@ -250,7 +250,9 @@ def collect_eu_versions(
     def work(celex: str, client: CellarClient) -> str:
         path = present.get(celex)
         if path is None:
-            summary.failures.append({"celex": celex, "motivo": "fora_do_acervo", "error": "Ato não está no acervo (recolher primeiro com collect eurlex)."})
+            summary.failures.append(
+                {"celex": celex, "motivo": "fora_do_acervo", "error": "Ato não está no acervo (recolher primeiro com collect eurlex)."}
+            )
             return f"{celex}: não está no acervo"
         try:
             record: LegalRecord = acervo.read(path)[0]

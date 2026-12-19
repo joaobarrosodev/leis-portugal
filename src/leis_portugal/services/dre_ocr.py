@@ -93,8 +93,16 @@ def boxes(pdf: bytes, tool: str) -> str:
 
 
 def apply_text(
-    record: LegalRecord, text: str, *, pdf_url: str, pdf_sha256: str, pages: int, today: str,
-    method: str | None = None, warning: str | None = None, extraction: str = "OCR do PDF oficial",
+    record: LegalRecord,
+    text: str,
+    *,
+    pdf_url: str,
+    pdf_sha256: str,
+    pages: int,
+    today: str,
+    method: str | None = None,
+    warning: str | None = None,
+    extraction: str = "OCR do PDF oficial",
 ) -> str:
     """Põe o texto do OCR no registo (nota, aviso, conteúdo-fonte) e devolve o corpo a gravar.
 
@@ -102,11 +110,7 @@ def apply_text(
     topo do texto (por omissão, «Texto obtido por OCR do PDF oficial: pode ter erros de reconhecimento.»)."""
     how = method or "OCR (Vision, macOS) das páginas do PDF oficial"
     banner = warning or "Texto obtido por OCR do PDF oficial: pode ter erros de reconhecimento."
-    body = (
-        f"# {record.title}\n\n"
-        f"> {banner} [Ver documento original]({pdf_url})\n\n"
-        f"{text}\n"
-    )
+    body = f"# {record.title}\n\n> {banner} [Ver documento original]({pdf_url})\n\n{text}\n"
     record.notes = [note for note in record.notes if not note.startswith(OCR_NOTE_PREFIX)] + [
         f"{OCR_NOTE_PREFIX} ({pages} página(s) do Diário, {today}): {how}; cortado do título do diploma ao título seguinte; "
         "pode ter erros. Faz fé o PDF."

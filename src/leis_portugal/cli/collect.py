@@ -37,11 +37,17 @@ def register(commands) -> None:
     target.add_argument("--from", dest="date_from", type=date.fromisoformat, help="Início do intervalo (AAAA-MM-DD); usar com --to.")
     target.add_argument("--ref", help="Caminho DRE de um diploma, por exemplo /dr/detalhe/lei/29-2026-1135578391.")
     target.add_argument(
-        "--refs", type=Path, metavar="FICHEIRO",
+        "--refs",
+        type=Path,
+        metavar="FICHEIRO",
         help="Recolher de novo os diplomas de uma lista: um caminho DRE por linha, ou JSONL com o campo dre_path.",
     )
-    target.add_argument("--imported", action="store_true", help="Recolher de novo do DRE os registos que ainda têm o texto da importação inicial.")
-    target.add_argument("--missing", action="store_true", help="Comparar o acervo com os sitemaps do DRE e recolher os documentos em falta.")
+    target.add_argument(
+        "--imported", action="store_true", help="Recolher de novo do DRE os registos que ainda têm o texto da importação inicial."
+    )
+    target.add_argument(
+        "--missing", action="store_true", help="Comparar o acervo com os sitemaps do DRE e recolher os documentos em falta."
+    )
     target.add_argument(
         "--referenced", action="store_true", help="Recolher os diplomas do DRE referidos por documentos do acervo e ainda sem registo."
     )
@@ -49,16 +55,26 @@ def register(commands) -> None:
     dre.add_argument("--no-relations", action="store_true", help="Não recolher alterações e retificações (análise jurídica).")
     dre.add_argument("--no-subjects", action="store_true", help="Não recolher os descritores temáticos.")
     dre.add_argument("--workers", type=int, default=1, help="Sessões DRE em paralelo (por omissão: 1).")
-    dre.add_argument("--limit", type=int, default=None, help="Com --refs, --imported, --missing ou --referenced: recolher no máximo N diplomas.")
-    dre.add_argument("--types", default=None, help="Com --imported ou --missing: só estes tipos, separados por vírgulas (p. ex. lei,decreto-lei).")
-    dre.add_argument("--all", action="store_true", help="Com --missing: recolher também os tipos sobretudo da 2.ª Série (despachos, avisos...).")
+    dre.add_argument(
+        "--limit", type=int, default=None, help="Com --refs, --imported, --missing ou --referenced: recolher no máximo N diplomas."
+    )
+    dre.add_argument(
+        "--types", default=None, help="Com --imported ou --missing: só estes tipos, separados por vírgulas (p. ex. lei,decreto-lei)."
+    )
+    dre.add_argument(
+        "--all", action="store_true", help="Com --missing: recolher também os tipos sobretudo da 2.ª Série (despachos, avisos...)."
+    )
     dre.add_argument("--dry-run", action="store_true", help="Com --missing ou --referenced: só contar, sem recolher.")
     dre.add_argument(
-        "--only-missing", action="store_true",
+        "--only-missing",
+        action="store_true",
         help="Com --date ou --from: recolher só os diplomas listados que ainda não estão no acervo (para varrer muitos anos).",
     )
     dre.add_argument(
-        "--listed-on", type=date.fromisoformat, default=None, metavar="AAAA-MM-DD",
+        "--listed-on",
+        type=date.fromisoformat,
+        default=None,
+        metavar="AAAA-MM-DD",
         help="Com --ref: se a página do diploma vier vazia no DRE, gravá-lo só com os dados da lista do Diário da República "
         "desse dia (número, data, emissor e sumário). Não substitui um registo que já exista.",
     )
@@ -67,7 +83,9 @@ def register(commands) -> None:
     eurlex = sources.add_parser("eurlex", help="Recolher atos da UE via EUR-Lex/CELLAR.")
     eu_target = eurlex.add_mutually_exclusive_group(required=True)
     eu_target.add_argument("--celex", help="Identificador CELEX, por exemplo 32016R0679.")
-    eu_target.add_argument("--from", dest="date_from", type=date.fromisoformat, help="Atos publicados no JO a partir desta data (AAAA-MM-DD).")
+    eu_target.add_argument(
+        "--from", dest="date_from", type=date.fromisoformat, help="Atos publicados no JO a partir desta data (AAAA-MM-DD)."
+    )
     eu_target.add_argument("--date", type=date.fromisoformat, help="Atos publicados no JO numa data (AAAA-MM-DD).")
     eu_target.add_argument("--referenced", action="store_true", help="Atos da UE referidos por documentos do acervo e ainda em falta.")
     eu_target.add_argument("--existing", action="store_true", help="Voltar a recolher todos os atos da UE já presentes no acervo.")
@@ -84,7 +102,12 @@ def register(commands) -> None:
         "eurlex-sem-pt",
         help="Descarregar noutra língua (inglês, francês…) os atos da UE em vigor sem versão portuguesa, para tradução.",
     )
-    without_pt.add_argument("--celex", action="append", default=None, help="CELEX (repetível); por omissão, os 'sem_texto_na_fonte' de reports/eurlex_em_vigor_failures.jsonl.")
+    without_pt.add_argument(
+        "--celex",
+        action="append",
+        default=None,
+        help="CELEX (repetível); por omissão, os 'sem_texto_na_fonte' de reports/eurlex_em_vigor_failures.jsonl.",
+    )
     without_pt.add_argument("--workers", type=int, default=4, help="Sessões CELLAR em paralelo (por omissão: 4).")
     without_pt.set_defaults(handler=collect_eurlex_without_pt)
 
@@ -92,13 +115,17 @@ def register(commands) -> None:
         "eurlex-traducao",
         help="Gravar no acervo as traduções PT-PT (.cache/ue-traduzir/<CELEX>.pt.md) dos atos da UE sem versão portuguesa.",
     )
-    translation.add_argument("--tradutor", required=True, help="Quem traduziu, para a nota do registo (p. ex. 'Claude (claude-sonnet-5-5)').")
+    translation.add_argument(
+        "--tradutor", required=True, help="Quem traduziu, para a nota do registo (p. ex. 'Claude (claude-sonnet-5-5)')."
+    )
     translation.set_defaults(handler=collect_eurlex_translation)
 
     eu_history = sources.add_parser(
         "eurlex-consolidated", help="Histórico de versões consolidadas dos atos da UE já presentes no acervo (EUR-Lex)."
     )
-    eu_history.add_argument("--celex", action="append", default=None, help="CELEX de um ato (repetível); por omissão, todos os atos da UE do acervo.")
+    eu_history.add_argument(
+        "--celex", action="append", default=None, help="CELEX de um ato (repetível); por omissão, todos os atos da UE do acervo."
+    )
     eu_history.add_argument("--limit", type=int, default=None, help="Verificar no máximo N atos.")
     eu_history.add_argument("--workers", type=int, default=4, help="Sessões CELLAR em paralelo (por omissão: 4).")
     eu_history.set_defaults(handler=collect_eurlex_consolidated)
@@ -106,11 +133,16 @@ def register(commands) -> None:
     consolidated = sources.add_parser(
         "dre-consolidated", help="Histórico de versões consolidadas do DRE (uma versão por data de entrada em vigor)."
     )
-    consolidated.add_argument("--url", action="append", default=None, help="Ligação de legislação consolidada (repetível); por omissão, todo o sitemap do DRE.")
+    consolidated.add_argument(
+        "--url", action="append", default=None, help="Ligação de legislação consolidada (repetível); por omissão, todo o sitemap do DRE."
+    )
     consolidated.add_argument("--stale", action="store_true", help="Só os diplomas cuja data de atualização no sitemap mudou.")
     consolidated.add_argument("--limit", type=int, default=None, help="Recolher no máximo N diplomas.")
     consolidated.add_argument(
-        "--oldest", type=int, default=None, help="Recolher os N diplomas recolhidos há mais tempo (rotação: apanha o que o DRE muda sem mudar o sitemap)."
+        "--oldest",
+        type=int,
+        default=None,
+        help="Recolher os N diplomas recolhidos há mais tempo (rotação: apanha o que o DRE muda sem mudar o sitemap).",
     )
     consolidated.add_argument(
         "--priority",
@@ -118,7 +150,10 @@ def register(commands) -> None:
         help="Com --oldest: ficheiro com caminhos de .md (um por linha, # para comentários) que passam à frente quando a última recolha tem mais de 7 dias.",
     )
     consolidated.add_argument(
-        "--max-minutes", type=float, default=None, help="Parar de começar diplomas novos ao fim de M minutos (os que faltam ficam para a corrida seguinte)."
+        "--max-minutes",
+        type=float,
+        default=None,
+        help="Parar de começar diplomas novos ao fim de M minutos (os que faltam ficam para a corrida seguinte).",
     )
     consolidated.add_argument("--workers", type=int, default=2, help="Sessões DRE em paralelo (por omissão: 2).")
     consolidated.set_defaults(handler=collect_consolidated)
@@ -127,7 +162,9 @@ def register(commands) -> None:
         "dre-ocr", help="Texto por OCR dos diplomas que o DRE só tem em PDF (digitalizações; macOS, fora de um sandbox)."
     )
     ocr_parser.add_argument(
-        "--status", action="append", default=None,
+        "--status",
+        action="append",
+        default=None,
         help="Só os registos com este estado de vigência (repetível; p. ex. in_force); por omissão, todos.",
     )
     ocr_parser.add_argument("--paths", type=str, default=None, help="Ficheiro com os caminhos dos registos a tratar (um por linha).")
@@ -136,9 +173,12 @@ def register(commands) -> None:
     ocr_parser.add_argument("--retry-rejected", action="store_true", help=f"Tentar de novo os registos de {dre_ocr.REJECTED_FILE}.")
     ocr_parser.set_defaults(handler=collect_dre_ocr)
 
-    cnpd_parser = sources.add_parser("cnpd", help="Recolher decisões da CNPD (pareceres, deliberações, diretrizes, registos, autorizações...).")
+    cnpd_parser = sources.add_parser(
+        "cnpd", help="Recolher decisões da CNPD (pareceres, deliberações, diretrizes, registos, autorizações...)."
+    )
     cnpd_parser.add_argument(
-        "--types", default=",".join(cnpd.TYPES),
+        "--types",
+        default=",".join(cnpd.TYPES),
         help=f"Tipos, separados por vírgulas, pela ordem de recolha (por omissão: {','.join(cnpd.TYPES)}).",
     )
     cnpd_parser.add_argument("--from-year", type=int, default=cnpd.FIRST_YEAR, help=f"Primeiro ano (por omissão: {cnpd.FIRST_YEAR}).")
@@ -146,22 +186,32 @@ def register(commands) -> None:
     cnpd_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N decisões.")
     cnpd_parser.add_argument("--refresh", action="store_true", help="Descarregar de novo as decisões já gravadas.")
     cnpd_parser.add_argument(
-        "--without-text", action="store_true",
+        "--without-text",
+        action="store_true",
         help="Só as decisões já gravadas sem texto (PDF digitalizado), para as tratar de novo com OCR.",
     )
     cnpd_parser.set_defaults(handler=collect_cnpd)
 
     tc_parser = sources.add_parser("tc", help="Recolher acórdãos do Tribunal Constitucional (do ano mais recente para o mais antigo).")
-    tc_parser.add_argument("--from-year", type=int, default=None, help=f"Ano mais antigo (por omissão: {tc.FIRST_YEAR}; {tc.SUMARIAS.first_year} nas decisões sumárias).")
+    tc_parser.add_argument(
+        "--from-year",
+        type=int,
+        default=None,
+        help=f"Ano mais antigo (por omissão: {tc.FIRST_YEAR}; {tc.SUMARIAS.first_year} nas decisões sumárias).",
+    )
     tc_parser.add_argument("--to-year", type=int, default=date.today().year, help="Ano mais recente (por omissão: o atual).")
     tc_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N acórdãos.")
     tc_parser.add_argument("--refresh", action="store_true", help="Descarregar de novo os acórdãos já gravados.")
     tc_parser.add_argument(
-        "--sumarias", action="store_true",
+        "--sumarias",
+        action="store_true",
         help="Recolher as decisões sumárias (desde 1998) em vez dos acórdãos; falhas em reports/tc_sumarias_failures.jsonl.",
     )
     tc_parser.add_argument(
-        "--access-grace", type=int, default=0, metavar="DIAS",
+        "--access-grace",
+        type=int,
+        default=0,
+        metavar="DIAS",
         help="Uma falha de acesso ao site só dá código de saída 1 quando dura há DIAS dias seguidos ou mais "
         "(por omissão 0: conta logo). Na atualização diária, o site recusa por vezes a ligação aos servidores do GitHub.",
     )
@@ -172,26 +222,33 @@ def register(commands) -> None:
         help="Recolher iniciativas legislativas dos dados abertos da Assembleia da República, com o texto e a tramitação.",
     )
     ar_parser.add_argument(
-        "--legislaturas", default=None,
+        "--legislaturas",
+        default=None,
         help="Legislaturas, em numeração romana e separadas por vírgulas (por omissão: todas, da mais recente para a mais antiga).",
     )
     ar_parser.add_argument(
-        "--tipos", default=",".join(parlamento.LEGISLATIVE_TYPES),
+        "--tipos",
+        default=",".join(parlamento.LEGISLATIVE_TYPES),
         help=f"Tipos de iniciativa, separados por vírgulas, pela ordem de recolha, ou «todos» (por omissão: {','.join(parlamento.LEGISLATIVE_TYPES)}).",
     )
     ar_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N iniciativas.")
     ar_parser.add_argument("--refresh", action="store_true", help="Descarregar de novo as iniciativas já gravadas.")
     ar_parser.add_argument("--sem-texto", action="store_true", help="Não descarregar o texto de cada iniciativa (só a tramitação).")
     ar_parser.add_argument(
-        "--refazer-sem-texto", action="store_true",
+        "--refazer-sem-texto",
+        action="store_true",
         help="Só as iniciativas já gravadas cujo documento não deu texto (p. ex. uma descarga cortada a meio), para as tratar de novo.",
     )
     ar_parser.add_argument(
-        "--ids", type=Path, default=None, metavar="FICHEIRO",
+        "--ids",
+        type=Path,
+        default=None,
+        metavar="FICHEIRO",
         help="Só as iniciativas cujo id (pt:ar:iniciativa:N) está no ficheiro, uma por linha, descarregadas de novo.",
     )
     ar_parser.add_argument(
-        "--religar", action="store_true",
+        "--religar",
+        action="store_true",
         help="Sem rede: ligar as iniciativas já gravadas (alvos pt:numero:…) aos registos das leis que entretanto existem no acervo.",
     )
     ar_parser.set_defaults(handler=collect_parlamento)
@@ -201,18 +258,23 @@ def register(commands) -> None:
         help="Recolher acórdãos do dgsi.pt (IGFEJ) para uma pasta local fora do git; não escreve no data/.",
     )
     dgsi_parser.add_argument(
-        "--tribunais", default=",".join(dgsi.COMMON_COURTS),
+        "--tribunais",
+        default=",".join(dgsi.COMMON_COURTS),
         help=f"Bases, separadas por vírgulas, ou «todas» (por omissão, o STJ e as Relações: {','.join(dgsi.COMMON_COURTS)}; "
         f"todas: {','.join(dgsi.BASES)}).",
     )
     dgsi_parser.add_argument("--desde", type=date.fromisoformat, default=None, help="Só os acórdãos desta data em diante (AAAA-MM-DD).")
     dgsi_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N acórdãos nesta corrida.")
     dgsi_parser.add_argument(
-        "--saida", type=Path, default=None,
+        "--saida",
+        type=Path,
+        default=None,
         help="Pasta dos ficheiros JSONL (por omissão: recolhas/dgsi na raiz do repositório, que o git ignora).",
     )
     dgsi_parser.add_argument(
-        "--intervalo", type=float, default=dgsi.MIN_INTERVAL,
+        "--intervalo",
+        type=float,
+        default=dgsi.MIN_INTERVAL,
         help=f"Segundos entre pedidos (por omissão {dgsi.MIN_INTERVAL:g}; não se recomenda menos).",
     )
     dgsi_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos acórdãos tem cada base (um pedido por base).")
@@ -314,7 +376,9 @@ def collect_dre(args) -> int:
         summary = service.ingest_many(refs[: args.limit] if args.limit else refs, workers=args.workers, progress=progress)
         write_failures(repository.root / "reports" / "dre_refs_failures.jsonl", summary.failures)
         changed = sum(1 for result in summary.documents if result.changed)
-        print(f"Diplomas: {len(summary.documents)}; atualizados: {changed}; ignorados: {len(summary.skipped)}; falhas: {len(summary.failures)}")
+        print(
+            f"Diplomas: {len(summary.documents)}; atualizados: {changed}; ignorados: {len(summary.skipped)}; falhas: {len(summary.failures)}"
+        )
         return 1 if summary.failures and not summary.documents else 0
     if args.imported:
         refs = imported_references(repository)
@@ -325,7 +389,9 @@ def collect_dre(args) -> int:
         summary = service.ingest_many(refs[: args.limit] if args.limit else refs, workers=args.workers, progress=progress)
         write_failures(repository.root / "reports" / "dre_imported_failures.jsonl", summary.failures)
         changed = sum(1 for result in summary.documents if result.changed)
-        print(f"Diplomas: {len(summary.documents)}; atualizados: {changed}; ignorados: {len(summary.skipped)}; falhas: {len(summary.failures)}")
+        print(
+            f"Diplomas: {len(summary.documents)}; atualizados: {changed}; ignorados: {len(summary.skipped)}; falhas: {len(summary.failures)}"
+        )
         return 1 if summary.failures and not summary.documents else 0
     if args.missing:
         return collect_missing(args, repository, service)
@@ -421,9 +487,7 @@ def _failure_detail(confirmed: int, tolerated: int = 0) -> str:
     return f" ({'; '.join(parts)})" if parts else ""
 
 
-def _kept_failures(
-    repository, previous: list[dict], types: set[str], attempted: list[str], coverage: list[TypeCoverage]
-) -> list[dict]:
+def _kept_failures(repository, previous: list[dict], types: set[str], attempted: list[str], coverage: list[TypeCoverage]) -> list[dict]:
     """Com --types, as falhas do relatório anterior que esta recolha não substitui: as dos
     outros tipos e as dos pedidos ainda em falta que ficaram de fora (--limit)."""
     tried = set(attempted)
@@ -475,7 +539,8 @@ def collect_eurlex(args) -> int:
     elif args.referenced:
         counts = missing_references(repository).celex
         missing = [
-            celex for celex, count in sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+            celex
+            for celex, count in sorted(counts.items(), key=lambda item: (-item[1], item[0]))
             if count >= args.min_references and celex[5] in args.types.upper()
         ]
         progress(f"{len(missing)} ato(s) da UE referidos no acervo ainda sem registo")
@@ -484,7 +549,9 @@ def collect_eurlex(args) -> int:
         write_failures(repository.root / "reports" / "eurlex_referenced_failures.jsonl", summary.failures, sort_key="celex")
     else:
         start = args.date or args.date_from
-        summary = service.ingest_dates(start, args.date or args.date_to or date.today(), types=args.types, workers=args.workers, progress=progress)
+        summary = service.ingest_dates(
+            start, args.date or args.date_to or date.today(), types=args.types, workers=args.workers, progress=progress
+        )
     print(f"Atos recolhidos: {len(summary.results)}; alterados: {summary.changed}; falhas: {len(summary.failures)}")
     for failure in summary.failures:
         print(f"Falha: {failure['celex']}: {failure['error']}", file=sys.stderr)
@@ -495,9 +562,7 @@ def collect_eurlex_without_pt(args) -> int:
     repository = acervo(args)
     celex_list = args.celex or eu_translation.pending_celex(repository.root)
     progress(f"{len(celex_list)} ato(s) da UE sem versão portuguesa a preparar")
-    summary = eu_translation.prepare(
-        celex_list, repository.root / eu_translation.CACHE, workers=args.workers, progress=progress
-    )
+    summary = eu_translation.prepare(celex_list, repository.root / eu_translation.CACHE, workers=args.workers, progress=progress)
     languages = ", ".join(f"{eu_translation.LANGUAGES[k][0]}: {n}" for k, n in sorted(summary.prepared.items()))
     print(
         f"Preparados: {sum(summary.prepared.values())} ({languages or '—'}); já na cache: {summary.skipped}; "
@@ -562,7 +627,10 @@ def collect_dre_ocr(args) -> int:
 
     tool = os.environ.get("LEIS_PORTUGAL_PDFTEXT")
     if not tool or not os.access(tool, os.X_OK):
-        print("Erro: falta o utilitário de OCR (compilar scripts/pdftext.swift e indicar o caminho em LEIS_PORTUGAL_PDFTEXT).", file=sys.stderr)
+        print(
+            "Erro: falta o utilitário de OCR (compilar scripts/pdftext.swift e indicar o caminho em LEIS_PORTUGAL_PDFTEXT).",
+            file=sys.stderr,
+        )
         return 2
     repository = acervo(args)
     if args.paths:
@@ -621,9 +689,7 @@ def collect_cnpd(args) -> int:
     only = ids_without_text(repository.data / ENTITIES_SCOPE / "cnpd") if args.without_text else None
     if only is not None:
         progress(f"Decisões sem texto a tratar de novo: {len(only)}")
-    service = CnpdIngestion(
-        repository, refresh=args.refresh, only=only, failures_path=repository.root / "reports" / "cnpd_failures.jsonl"
-    )
+    service = CnpdIngestion(repository, refresh=args.refresh, only=only, failures_path=repository.root / "reports" / "cnpd_failures.jsonl")
     years = list(range(args.to_year, args.from_year - 1, -1))
     summary = service.ingest(types=types, years=years, limit=args.limit, progress=progress)
     return _decision_report(summary, "CNPD")
@@ -638,7 +704,10 @@ def collect_parlamento(args) -> int:
     if only is not None:
         progress(f"Iniciativas a tratar de novo: {len(only)}")
     service = ParlamentoIngestion(
-        repository, refresh=args.refresh, with_text=not args.sem_texto, only=only,
+        repository,
+        refresh=args.refresh,
+        with_text=not args.sem_texto,
+        only=only,
         failures_path=repository.root / "reports" / "parlamento_failures.jsonl",
     )
     if args.religar:

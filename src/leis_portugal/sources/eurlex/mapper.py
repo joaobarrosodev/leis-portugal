@@ -31,7 +31,12 @@ SOURCE_ID = "eurlex-cellar"
 SOURCE_NAME = "EUR-Lex / CELLAR"
 LEGAL_NOTICE_URL = "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
 
-DOCUMENT_TYPES = {"R": ("regulation", "Regulamento"), "L": ("directive", "Diretiva"), "D": ("decision", "Decisão"), "E": ("treaty", "Tratado")}
+DOCUMENT_TYPES = {
+    "R": ("regulation", "Regulamento"),
+    "L": ("directive", "Diretiva"),
+    "D": ("decision", "Decisão"),
+    "E": ("treaty", "Tratado"),
+}
 # Subtipo a partir do ELI (`reg_del`, `dir_impl`, ...).
 ELI_SUBTYPES = {"del": "Delegado", "impl": "de Execução"}
 OUTGOING_TYPES = {
@@ -235,8 +240,11 @@ class EurLexMapper:
         body, structure, date_hint = self._body(content, title=title, warnings=warnings)
         published = published or date_hint
         number_text, number_note = official_number(
-            (year, number), celex=(parts.year, parts.number), title=title,
-            publication_year=int(published[:4]) if published else None, authors=authors,
+            (year, number),
+            celex=(parts.year, parts.number),
+            title=title,
+            publication_year=int(published[:4]) if published else None,
+            authors=authors,
         )
         lang_code = "PT" if language == "por" else language.upper()
         consolidation_date = None
@@ -271,7 +279,9 @@ class EurLexMapper:
             language=language,
             version=Version(
                 kind="consolidated" if consolidated_celex else "original",
-                label="Versão consolidada (EUR-Lex), sem valor jurídico" if consolidated_celex else "Texto original publicado no Jornal Oficial",
+                label="Versão consolidada (EUR-Lex), sem valor jurídico"
+                if consolidated_celex
+                else "Texto original publicado no Jornal Oficial",
                 language=language,
                 consolidation_date=consolidation_date,
             ),
@@ -329,8 +339,12 @@ class EurLexMapper:
             # Texto consolidado: começa pelas notas do EUR-Lex; o título do ato passa a H1.
             markdown = re.sub(r"^# ", "## ", markdown, flags=re.MULTILINE)
             markdown = f"# {title}\n\n{markdown}"
-        return markdown, ArticleStructure(
-            article_count=conversion.article_count,
-            section_count=conversion.section_count,
-            extraction_method="Classes XHTML do CELLAR (oj-ti-art / title-article-norm)",
-        ), conversion.publication_date_hint
+        return (
+            markdown,
+            ArticleStructure(
+                article_count=conversion.article_count,
+                section_count=conversion.section_count,
+                extraction_method="Classes XHTML do CELLAR (oj-ti-art / title-article-norm)",
+            ),
+            conversion.publication_date_hint,
+        )

@@ -37,6 +37,11 @@ dev = [
 export = [
   "pyarrow>=14"
 ]
+# Limpeza de nomes nas recolhas de decisões (`leis-portugal anonimizar`); o modelo instala-se à parte:
+# python -m spacy download pt_core_news_lg
+anonimizar = [
+  "spacy>=3.7"
+]
 # Texto dos PDF da CNPD (alternativa no macOS: scripts/pdftext.swift)
 pdf = [
   "pypdf>=5"

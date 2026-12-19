@@ -133,7 +133,9 @@ def _year(value: str | None, reference: str | None) -> str | None:
     return None
 
 
-def diploma_key(document_type: str | None, official_number: str | None, *, publication_date: str | None, territory: str | None) -> DiplomaKey | None:
+def diploma_key(
+    document_type: str | None, official_number: str | None, *, publication_date: str | None, territory: str | None
+) -> DiplomaKey | None:
     """Chave de um registo: `decreto-lei`, `"51/94"`, 1994-07-07 -> (decreto-lei, 51, 1994, p)."""
     if not document_type or not official_number:
         return None
@@ -197,18 +199,31 @@ class DiplomaIndex:
 
 # Abreviaturas da análise jurídica antiga do DRE ("pelo DEC LEI.189/90", "PELA PORT 12/91").
 _ABBREVIATIONS = {
-    "PORT": "portaria", "PORTARIA": "portaria",
-    "DEC LEI": "decreto-lei", "DECRETO LEI": "decreto-lei", "DL": "decreto-lei",
+    "PORT": "portaria",
+    "PORTARIA": "portaria",
+    "DEC LEI": "decreto-lei",
+    "DECRETO LEI": "decreto-lei",
+    "DL": "decreto-lei",
     "LEI": "lei",
-    "DN": "despacho-normativo", "DESPACHO NORMATIVO": "despacho-normativo",
-    "DECLARACAO DE RECTIFICACAO": "declaracao-retificacao", "DECLARACAO RECTIFICACAO": "declaracao-retificacao",
-    "DECLARACAO DE RETIFICACAO": "declaracao-retificacao", "RECTIFICACAO": "declaracao-retificacao",
-    "DR": "decreto-regulamentar", "DEC REG": "decreto-regulamentar", "DECRETO REGULAMENTAR": "decreto-regulamentar",
-    "DRR": "decreto-regulamentar-regional", "DECRETO REGULAMENTAR REGIONAL": "decreto-regulamentar-regional",
-    "DLR": "decreto-legislativo-regional", "DECRETO LEGISLATIVO REGIONAL": "decreto-legislativo-regional",
-    "DEC": "decreto", "DECRETO": "decreto",
-    "RES": "resolucao", "RESOLUCAO": "resolucao",
-    "RCM": "resolucao-conselho-ministros", "RESOLUCAO DO CONSELHO DE MINISTROS": "resolucao-conselho-ministros",
+    "DN": "despacho-normativo",
+    "DESPACHO NORMATIVO": "despacho-normativo",
+    "DECLARACAO DE RECTIFICACAO": "declaracao-retificacao",
+    "DECLARACAO RECTIFICACAO": "declaracao-retificacao",
+    "DECLARACAO DE RETIFICACAO": "declaracao-retificacao",
+    "RECTIFICACAO": "declaracao-retificacao",
+    "DR": "decreto-regulamentar",
+    "DEC REG": "decreto-regulamentar",
+    "DECRETO REGULAMENTAR": "decreto-regulamentar",
+    "DRR": "decreto-regulamentar-regional",
+    "DECRETO REGULAMENTAR REGIONAL": "decreto-regulamentar-regional",
+    "DLR": "decreto-legislativo-regional",
+    "DECRETO LEGISLATIVO REGIONAL": "decreto-legislativo-regional",
+    "DEC": "decreto",
+    "DECRETO": "decreto",
+    "RES": "resolucao",
+    "RESOLUCAO": "resolucao",
+    "RCM": "resolucao-conselho-ministros",
+    "RESOLUCAO DO CONSELHO DE MINISTROS": "resolucao-conselho-ministros",
 }
 _BY_ACT = re.compile(
     r"\bpel[oa](?:\(a\))?\s+(?P<kind>[A-ZÇÃÉÁÍÓÚÂÊÔ][A-Za-zÇÃÉÁÍÓÚÂÊÔçãéáíóúâêô .-]{0,45}?)\s*[.]?\s*"

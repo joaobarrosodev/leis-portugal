@@ -27,17 +27,62 @@ from leis_portugal.domain.articles import Article
 
 
 MONTHS = {
-    "janeiro": 1, "fevereiro": 2, "março": 3, "marco": 3, "abril": 4, "maio": 5, "junho": 6,
-    "julho": 7, "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12,
+    "janeiro": 1,
+    "fevereiro": 2,
+    "março": 3,
+    "marco": 3,
+    "abril": 4,
+    "maio": 5,
+    "junho": 6,
+    "julho": 7,
+    "agosto": 8,
+    "setembro": 9,
+    "outubro": 10,
+    "novembro": 11,
+    "dezembro": 12,
 }
 _NUMBER_WORDS = {
-    "um": 1, "uma": 1, "dois": 2, "duas": 2, "três": 3, "quatro": 4, "cinco": 5, "seis": 6, "sete": 7, "oito": 8,
-    "nove": 9, "dez": 10, "doze": 12, "quinze": 15, "vinte": 20, "trinta": 30, "quarenta": 40,
-    "quarenta e cinco": 45, "sessenta": 60, "noventa": 90, "cento e vinte": 120, "cento e oitenta": 180,
+    "um": 1,
+    "uma": 1,
+    "dois": 2,
+    "duas": 2,
+    "três": 3,
+    "quatro": 4,
+    "cinco": 5,
+    "seis": 6,
+    "sete": 7,
+    "oito": 8,
+    "nove": 9,
+    "dez": 10,
+    "doze": 12,
+    "quinze": 15,
+    "vinte": 20,
+    "trinta": 30,
+    "quarenta": 40,
+    "quarenta e cinco": 45,
+    "sessenta": 60,
+    "noventa": 90,
+    "cento e vinte": 120,
+    "cento e oitenta": 180,
     "trezentos e sessenta e cinco": 365,
-    "primeiro": 1, "segundo": 2, "terceiro": 3, "quarto": 4, "quinto": 5, "sexto": 6, "sétimo": 7, "oitavo": 8,
-    "nono": 9, "décimo": 10, "décimo quinto": 15, "vigésimo": 20, "trigésimo": 30, "quadragésimo quinto": 45,
-    "sexagésimo": 60, "nonagésimo": 90, "centésimo vigésimo": 120, "centésimo octogésimo": 180,
+    "primeiro": 1,
+    "segundo": 2,
+    "terceiro": 3,
+    "quarto": 4,
+    "quinto": 5,
+    "sexto": 6,
+    "sétimo": 7,
+    "oitavo": 8,
+    "nono": 9,
+    "décimo": 10,
+    "décimo quinto": 15,
+    "vigésimo": 20,
+    "trigésimo": 30,
+    "quadragésimo quinto": 45,
+    "sexagésimo": 60,
+    "nonagésimo": 90,
+    "centésimo vigésimo": 120,
+    "centésimo octogésimo": 180,
 }
 _WORDS = "|".join(sorted((re.escape(word) for word in _NUMBER_WORDS), key=len, reverse=True))
 _N = rf"(?:\d+(?:\.\s?º|º|\.o)?|{_WORDS})"
@@ -48,10 +93,19 @@ SUPPLETIVE_FROM = "1983-07-30"
 SUPPLETIVE_DAYS = 5
 SUPPLETIVE_RULE = "5.º dia após a publicação (regra supletiva: Lei n.º 74/98, art. 2.º, n.º 2)"
 # Tipos de ato a que se aplica a regra supletiva (atos legislativos e regulamentos da 1.ª série).
-SUPPLETIVE_TYPES = frozenset({
-    "lei", "lei-organica", "lei-constitucional", "decreto-lei", "decreto-regulamentar", "decreto", "portaria",
-    "despacho-normativo", "resolucao-conselho-ministros",
-})
+SUPPLETIVE_TYPES = frozenset(
+    {
+        "lei",
+        "lei-organica",
+        "lei-constitucional",
+        "decreto-lei",
+        "decreto-regulamentar",
+        "decreto",
+        "portaria",
+        "despacho-normativo",
+        "resolucao-conselho-ministros",
+    }
+)
 
 _VERB = re.compile(
     r"\b(?P<verb>"
@@ -78,7 +132,9 @@ _EPIGRAPH = re.compile(r"vigor|vig[êe]ncia|efeitos|in[íi]cio|aplica[çc][ãa]o
 _EVENT = r"(?P<event>publica[çc][ãa]o|assinatura|aprova[çc][ãa]o|distribui[çc][ãa]o|homologa[çc][ãa]o|notifica[çc][ãa]o)"
 _FILLER = re.compile(r"\b(?:sua|seu|respe[c]?tiva|respe[c]?tivo|presente)\s+", re.IGNORECASE)
 
-_NEXT_DAY = re.compile(rf"^(?:a\s+partir\s+d)?(?:n?o\s+)?dia\s+(?P<util>útil\s+)?(?:seguinte|imediato|subsequente|imediatamente\s+a\s+seguir|a\s+seguir|após)\s+(?:ao|à|a|d[ao])\s+(?:d[ao]\s+)?(?:data\s+d[ae]\s+)?{_EVENT}")
+_NEXT_DAY = re.compile(
+    rf"^(?:a\s+partir\s+d)?(?:n?o\s+)?dia\s+(?P<util>útil\s+)?(?:seguinte|imediato|subsequente|imediatamente\s+a\s+seguir|a\s+seguir|após)\s+(?:ao|à|a|d[ao])\s+(?:d[ao]\s+)?(?:data\s+d[ae]\s+)?{_EVENT}"
+)
 _SAME_DAY = re.compile(
     rf"^(?:a\s+partir\s+d[ae]\s+|desde\s+[ao]\s+|n[ao]\s+|à\s+|a\s+|com\s+[ao]\s+|após\s+[ao]\s+)(?:própria\s+)?(?:dia\s+|data\s+)?(?:d[ae]\s+|da\s+)?{_EVENT}"
 )
@@ -101,7 +157,9 @@ _MONTHS_AFTER = re.compile(
 )
 _EXPLICIT = re.compile(
     r"^(?:(?:com\s+efeitos\s+)?(?:retroa[ct]?tivos\s+|reportados\s+)?(?:a\s+partir\s+d[eoa]|desde|em|no|na|a|à|até|com\s+efeitos\s+(?:a\s+partir\s+)?d?[ea]|retroa[ct]?tivamente\s+a|reportados?\s+a)\s+)?"
-    r"(?:(?:o\s+)?dia\s+)?(?:(?P<day>\d{1,2}|primeiro)(?:\.\s?º|º)?\s+de\s+(?P<month>" + _MONTH + r")\s+(?:de|do\s+ano\s+de)\s+(?P<year>\d{4})"
+    r"(?:(?:o\s+)?dia\s+)?(?:(?P<day>\d{1,2}|primeiro)(?:\.\s?º|º)?\s+de\s+(?P<month>"
+    + _MONTH
+    + r")\s+(?:de|do\s+ano\s+de)\s+(?P<year>\d{4})"
     r"|(?P<d2>\d{1,2})[-./](?P<m2>\d{1,2})[-./](?P<y2>\d{4})|(?P<y3>\d{4})-(?P<m3>\d{2})-(?P<d3>\d{2}))"
 )
 _YEAR = re.compile(r"^(?:durante\s+)?(?:o|no)\s+ano\s+(?:de\s+)?(?P<year>\d{4})")
@@ -145,9 +203,14 @@ class EntryIntoForce:
 
     def to_dict(self) -> dict[str, object]:
         return {
-            "date": self.date, "rule": self.rule, "method": self.method, "article": self.article,
-            "effects_date": self.effects_date, "effects_rule": self.effects_rule,
-            "end_date": self.end_date, "end_rule": self.end_rule,
+            "date": self.date,
+            "rule": self.rule,
+            "method": self.method,
+            "article": self.article,
+            "effects_date": self.effects_date,
+            "effects_rule": self.effects_rule,
+            "end_date": self.end_date,
+            "end_rule": self.end_rule,
         }
 
 
@@ -208,8 +271,15 @@ def compute(tail: str, *, publication: str | None, signature: str | None = None)
     if year:
         return None, f"ano de {year.group('year')}"
 
-    for pattern, kind in ((_NEXT_DAY, "next"), (_SAME_DAY, "same"), (_DAYS_AFTER, "days"), (_NTH_DAY, "nth"),
-                          (_MONTH_DAY, "month"), (_MONTH_DAY_ALT, "month"), (_MONTHS_AFTER, "months")):
+    for pattern, kind in (
+        (_NEXT_DAY, "next"),
+        (_SAME_DAY, "same"),
+        (_DAYS_AFTER, "days"),
+        (_NTH_DAY, "nth"),
+        (_MONTH_DAY, "month"),
+        (_MONTH_DAY_ALT, "month"),
+        (_MONTHS_AFTER, "months"),
+    ):
         match = pattern.match(lowered)
         if not match:
             continue
@@ -329,7 +399,10 @@ def extract(
         ordered = [a for a in own if _EPIGRAPH.search(a.heading)] + [a for a in own if not _EPIGRAPH.search(a.heading)]
         for article in ordered:
             clauses += clauses_in(
-                article.text, article=article.anchor, publication=publication, signature=signature,
+                article.text,
+                article=article.anchor,
+                publication=publication,
+                signature=signature,
                 epigraph_scope=bool(_EPIGRAPH.search(article.heading)) or article.kind == "numero",
             )
     else:
@@ -345,7 +418,11 @@ def extract(
             result.effects_date, result.effects_rule = clause.date, clause.rule
         elif clause.kind == "termo" and result.end_rule is None:
             result.end_date, result.end_rule = clause.date, clause.rule
-    if result.rule is None and not any(c.kind == "vigor" for c in clauses) and _suppletive(publication, document_type, series, jurisdiction):
+    if (
+        result.rule is None
+        and not any(c.kind == "vigor" for c in clauses)
+        and _suppletive(publication, document_type, series, jurisdiction)
+    ):
         result.date = (date.fromisoformat(publication) + timedelta(days=SUPPLETIVE_DAYS)).isoformat()
         result.rule, result.method = SUPPLETIVE_RULE, "supletiva"
     return result
@@ -353,7 +430,10 @@ def extract(
 
 def _suppletive(publication: str | None, document_type: str | None, series: str | None, jurisdiction: str | None) -> bool:
     return bool(
-        publication and publication >= SUPPLETIVE_FROM and series == "I" and jurisdiction == "portugal"
+        publication
+        and publication >= SUPPLETIVE_FROM
+        and series == "I"
+        and jurisdiction == "portugal"
         and document_type in SUPPLETIVE_TYPES
     )
 

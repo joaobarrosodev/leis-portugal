@@ -81,7 +81,12 @@ def _read_failures(path: Path | None) -> list[dict[str, str]]:
 
 class _Ingestion:
     def __init__(
-        self, acervo: Acervo, *, refresh: bool = False, only: set[str] | None = None, failures_path: Path | None = None,
+        self,
+        acervo: Acervo,
+        *,
+        refresh: bool = False,
+        only: set[str] | None = None,
+        failures_path: Path | None = None,
         today: date | None = None,
     ) -> None:
         self.acervo = acervo
@@ -205,8 +210,14 @@ class CnpdIngestion(_Ingestion):
                     self._flush(summary)
                     return summary
                 self._run(
-                    listed, key=cnpd.record_id, collect=collect, known=known, summary=summary,
-                    progress=progress, label=f"CNPD {decision_type.label} {year}", limit=remaining,
+                    listed,
+                    key=cnpd.record_id,
+                    collect=collect,
+                    known=known,
+                    summary=summary,
+                    progress=progress,
+                    label=f"CNPD {decision_type.label} {year}",
+                    limit=remaining,
                 )
         self._flush(summary)
         return summary
@@ -233,7 +244,11 @@ class TcIngestion(_Ingestion):
         self.client = client_factory()
 
     def ingest(
-        self, *, years: list[int], limit: int | None = None, progress: Progress = silent,
+        self,
+        *,
+        years: list[int],
+        limit: int | None = None,
+        progress: Progress = silent,
         collection: tc.Collection = tc.ACORDAOS,
     ) -> DecisionRunSummary:
         summary = DecisionRunSummary()
@@ -265,8 +280,14 @@ class TcIngestion(_Ingestion):
                 self._flush(summary)
                 return summary
             self._run(
-                listed, key=tc.record_id, collect=collect, known=known, summary=summary,
-                progress=progress, label=f"{label} {year}", limit=remaining,
+                listed,
+                key=tc.record_id,
+                collect=collect,
+                known=known,
+                summary=summary,
+                progress=progress,
+                label=f"{label} {year}",
+                limit=remaining,
             )
         self._flush(summary)
         return summary
@@ -283,8 +304,12 @@ class ParlamentoIngestion(_Ingestion):
     pelo número dos Diplomas Aprovados; sem registo, fica o alvo `pt:numero:lei:N/AAAA`."""
 
     def __init__(
-        self, acervo: Acervo, *, client_factory: Callable[[], parlamento.ParlamentoClient] = parlamento.ParlamentoClient,
-        with_text: bool = True, **kwargs,
+        self,
+        acervo: Acervo,
+        *,
+        client_factory: Callable[[], parlamento.ParlamentoClient] = parlamento.ParlamentoClient,
+        with_text: bool = True,
+        **kwargs,
     ) -> None:
         super().__init__(acervo, **kwargs)
         self.client = client_factory()
@@ -329,7 +354,11 @@ class ParlamentoIngestion(_Ingestion):
         return found
 
     def ingest(
-        self, *, legislatures: list[str], types: Iterable[str] | None = None, limit: int | None = None,
+        self,
+        *,
+        legislatures: list[str],
+        types: Iterable[str] | None = None,
+        limit: int | None = None,
         progress: Progress = silent,
     ) -> DecisionRunSummary:
         import json
@@ -380,8 +409,14 @@ class ParlamentoIngestion(_Ingestion):
                 self._flush(summary)
                 return summary
             self._run(
-                items, key=parlamento.record_id, collect=collect, known=known, summary=summary,
-                progress=progress, label=f"AR {legislature}", limit=remaining,
+                items,
+                key=parlamento.record_id,
+                collect=collect,
+                known=known,
+                summary=summary,
+                progress=progress,
+                label=f"AR {legislature}",
+                limit=remaining,
             )
         self._flush(summary)
         return summary
