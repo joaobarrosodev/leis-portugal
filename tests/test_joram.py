@@ -45,6 +45,10 @@ def test_nomes_dos_pdf():
     assert joram.parse_filename("IISerie-228-2026-12-18Supl2.pdf") == {"numero": 228, "data": "2026-12-18", "suplemento": 2}
     assert joram.parse_filename("IIISerie-24-1990-12-17Supl.pdf")["suplemento"] == 1
     assert joram.parse_filename("IVSerie-063-2018-11-19.pdf")["numero"] == 63
+    # nomes irregulares que existem no site
+    assert joram.parse_filename("III Serie-04-1992-02-17.pdf")["data"] == "1992-02-17"
+    assert joram.parse_filename("ISerie-016-2004-02-12-2sup.pdf")["suplemento"] == 2
+    assert joram.parse_filename("IISerie-200-1989-27-11.pdf")["data"] == "1989-11-27"
     assert joram.parse_filename("Separata-01-2024-09-25.pdf")["data"] == "2024-09-25"
     assert joram.parse_filename("outro.pdf")["numero"] is None
 

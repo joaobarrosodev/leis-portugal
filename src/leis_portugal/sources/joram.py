@@ -128,7 +128,8 @@ def parse_years(page: str) -> list[int]:
     return sorted(years, reverse=True)
 
 
-_FILENAME = re.compile(r"^(?:I{0,3}V?Serie|Separata)-(?P<numero>\d+)-(?P<ano>\d{4})-(?P<mes>\d{2})-(?P<dia>\d{2})(?P<sup>supl?\d*)?\.pdf$", re.I)
+_FILENAME = re.compile(r"^(?:I{0,3}V?\s?Serie|Separata)-(?P<numero>\d+)-(?P<ano>\d{4})-(?P<mes>\d{2})-(?P<dia>\d{2})"
+    r"(?P<sup>-?\d*supl?\d*)?\.pdf$", re.I)
 
 
 def parse_filename(filename: str) -> dict[str, int | str | None]:
@@ -136,8 +137,11 @@ def parse_filename(filename: str) -> dict[str, int | str | None]:
     match = _FILENAME.match(filename)
     if not match:
         return {"numero": None, "data": None, "suplemento": None}
+    year, month, day = int(match.group("ano")), int(match.group("mes")), int(match.group("dia"))
+    if month > 12 >= day:
+        month, day = day, month  # «IISerie-200-1989-27-11»: dia e mês trocados no nome
     try:
-        when = date(int(match.group("ano")), int(match.group("mes")), int(match.group("dia"))).isoformat()
+        when = date(year, month, day).isoformat()
     except ValueError:
         when = None
     sup = match.group("sup")
