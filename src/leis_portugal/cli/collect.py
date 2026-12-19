@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi"""
+"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram"""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
-from leis_portugal.sources import cnpd, dgsi, parlamento, tc
+from leis_portugal.sources import cnpd, dgsi, joram, parlamento, tc, tcontas
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
@@ -217,6 +217,46 @@ def register(commands) -> None:
     )
     dgsi_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos acórdãos tem cada base (um pedido por base).")
     dgsi_parser.set_defaults(handler=collect_dgsi)
+
+    tcontas_parser = sources.add_parser(
+        "tcontas",
+        help="Recolher acórdãos, sentenças e decisões do Tribunal de Contas para uma pasta local fora do git; não escreve no data/.",
+    )
+    tcontas_parser.add_argument(
+        "--colecoes", default="todas",
+        help=f"Coleções, separadas por vírgulas, ou «todas» (válidas: {','.join(tcontas.COLLECTIONS)}).",
+    )
+    tcontas_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N documentos nesta corrida.")
+    tcontas_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta dos ficheiros JSONL (por omissão: recolhas/tcontas na raiz do repositório, que o git ignora).",
+    )
+    tcontas_parser.add_argument(
+        "--intervalo", type=float, default=tcontas.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {tcontas.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    tcontas_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos documentos tem cada coleção.")
+    tcontas_parser.set_defaults(handler=collect_tcontas)
+
+    joram_parser = sources.add_parser(
+        "joram",
+        help="Recolher a I Série do JORAM (Madeira) para uma pasta local fora do git; não escreve no data/.",
+    )
+    joram_parser.add_argument(
+        "--anos", default=None,
+        help=f"Anos, por exemplo 2026 ou 2000-2026 (por omissão, todos os que o site lista, desde {joram.FIRST_YEAR}).",
+    )
+    joram_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N números nesta corrida.")
+    joram_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta dos ficheiros JSONL (por omissão: recolhas/joram na raiz do repositório, que o git ignora).",
+    )
+    joram_parser.add_argument(
+        "--intervalo", type=float, default=joram.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {joram.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    joram_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos PDF tem cada ano.")
+    joram_parser.set_defaults(handler=collect_joram)
 
 
 def _refs_from_file(path: Path) -> list[str]:
@@ -650,5 +690,91 @@ def collect_dgsi(args) -> int:
         f"dgsi.pt: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
         f"(com texto integral: {summary.with_text}; com alertas de dados pessoais: {summary.with_alerts}); "
         f"falhas: {summary.failed} (em {folder})"
+    )
+    return 1 if summary.failed and not summary.saved else 0
+
+
+def _quiet_pdf_warnings() -> None:
+    import logging
+
+    # O pypdf avisa de cada tipo de letra que não lê por inteiro; o texto sai na mesma.
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
+
+
+def collect_tcontas(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    if args.colecoes.strip().lower() in ("todas", "todos"):
+        collections = list(tcontas.COLLECTIONS)
+    else:
+        collections = [item.strip().lower() for item in args.colecoes.split(",") if item.strip()]
+    unknown = [item for item in collections if item not in tcontas.COLLECTIONS]
+    if unknown:
+        raise ValueError(f"Coleções do Tribunal de Contas desconhecidas: {', '.join(unknown)} (válidas: {', '.join(tcontas.COLLECTIONS)})")
+    client = tcontas.TcontasClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
+    if args.contar:
+        total = 0
+        for collection in collections:
+            count = client.total(collection)
+            total += count
+            print(f"{collection}\t{tcontas.COLLECTIONS[collection].name}\t{count}")
+        print(f"total\t\t{total}")
+        return 0
+    if not extractor_available():
+        progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): os documentos ficam só com os metadados.")
+    _quiet_pdf_warnings()
+    folder = args.saida or Path(args.root) / "recolhas" / "tcontas"
+    store = JsonlStore(folder, key="item_id")
+    summary = tcontas.collect(client, store, collections, limit=args.limit, progress=progress)
+    print(
+        f"Tribunal de Contas: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"(com texto: {summary.with_text}; com alertas de dados pessoais: {summary.with_alerts}); "
+        f"falhas: {summary.failed} (em {folder})"
+    )
+    return 1 if summary.failed and not summary.saved else 0
+
+
+def _years(value: str | None, available: list[int]) -> list[int]:
+    if not value:
+        return available
+    wanted: set[int] = set()
+    for part in value.split(","):
+        part = part.strip()
+        if "-" in part:
+            start, end = (int(item) for item in part.split("-", 1))
+            wanted.update(range(min(start, end), max(start, end) + 1))
+        elif part:
+            wanted.add(int(part))
+    return [year for year in available if year in wanted]
+
+
+def collect_joram(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    series = "1serie"
+    client = joram.JoramClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
+    years = _years(args.anos, client.years(series))
+    if not years:
+        raise ValueError(f"Nenhum ano do JORAM corresponde a «{args.anos}».")
+    if args.contar:
+        total = 0
+        for year in years:
+            count = len(client.files(series, year))
+            total += count
+            print(f"{year}\t{count}")
+        print(f"total\t{total}")
+        return 0
+    if not extractor_available():
+        progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): os números ficam só com os metadados.")
+    _quiet_pdf_warnings()
+    folder = args.saida or Path(args.root) / "recolhas" / "joram"
+    store = JsonlStore(folder, key="chave")
+    summary = joram.collect(client, store, series, years, limit=args.limit, progress=progress)
+    print(
+        f"JORAM, I Série: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"(com texto: {summary.with_text}; digitalizados: {summary.scanned}; com alertas de dados pessoais: "
+        f"{summary.with_alerts}); falhas: {summary.failed} (em {folder})"
     )
     return 1 if summary.failed and not summary.saved else 0

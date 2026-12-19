@@ -24,6 +24,8 @@ Por isso, as fontes que publicam condições restritivas só se recolhem com aut
 |---|---|
 | ANACOM | Não se recolhe. O `robots.txt` fecha o site a quem não é motor de busca, e os avisos legais pedem notificação e excluem utilizações derivadas. Pedido enviado a 1/12/2026, com lembrete a 18/12/2026. |
 | Bases Jurídico-Documentais (dgsi.pt, IGFEJ) | Recolhe-se desde 19/12/2026, sem esperar pela resposta ao pedido (enviado a 23/11/2026, lembrete a 18/12/2026), ao abrigo do artigo 8.º, n.º 1, do CDADC e da Lei n.º 26/2016. O site não publica termos nem `robots.txt`. A recolha fica primeiro só em local, fora do `data/` e do git; só se publica depois de uma verificação de nomes próprios que tenham escapado à pseudonimização. A pseudonimização mantém-se tal como vem, e o que for pedido é retirado. |
+| Tribunal de Contas (www.tcontas.pt) | Recolhe-se desde 19/12/2026 (decisão do João), com a mesma base e os mesmos cuidados da DGSI: acórdãos, sentenças e decisões, só em local (`collect tcontas`, em `recolhas/tcontas/`). O site não publica termos nem `robots.txt`. Nada se publica sem a limpeza de nomes, contactos e identificadores de pessoas singulares e sem medir quantos escapam. |
+| Jornal Oficial da Madeira, I Série (joram.madeira.gov.pt) | Recolhe-se desde 19/12/2026 (decisão do João), só a I Série e só em local (`collect joram`, em `recolhas/joram/`). O `robots.txt` não proíbe nada. A II, III e IV Séries não se recolhem, porque são quase só atos sobre pessoas. Nada se publica sem a mesma limpeza e medição. |
 
 Um editor que queira algo corrigido ou retirado do acervo pode abrir uma *issue* no repositório.
 
