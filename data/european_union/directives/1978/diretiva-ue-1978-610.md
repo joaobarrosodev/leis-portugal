@@ -79,15 +79,15 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/51fd33b3-06d4-4283-b44e-6027f3f4b82f
   date: '1957-03-25'
-- type: cited_by
-  target: pt:dre:616576:por
-  label: null
-  source: null
 - type: repealed_by
   target: celex:31999L0038
   label: null
   source: http://publications.europa.eu/resource/cellar/1851f1b6-d2a2-4ea7-a28e-a31537a7e30b
   date: '1999-06-09'
+- type: transposed_by
+  target: pt:dre:616576:por
+  label: null
+  source: null
 article_structure:
   article_count: 12
   section_count: 2

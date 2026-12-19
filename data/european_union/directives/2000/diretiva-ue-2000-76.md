@@ -116,14 +116,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:499546:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:532798:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:553447:por
   label: null
   source: null
@@ -270,6 +262,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:454822:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499546:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:532798:por
   label: null
   source: null
 article_structure:

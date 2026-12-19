@@ -168,10 +168,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:239247:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:491414:por
   label: null
   source: null
@@ -254,6 +250,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/cc2e71e2-b1b5-4b7c-8b58-b4d6b30a6d0d
   date: '1990-12-17'
+- type: transposed_by
+  target: pt:dre:239247:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

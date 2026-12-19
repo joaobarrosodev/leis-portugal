@@ -348,18 +348,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:241223:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:241224:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:246504:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:248178:por
   label: null
   source: null
@@ -739,6 +727,18 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:202959162:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:241223:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:241224:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:246504:por
   label: null
   source: null
 - type: transposed_by

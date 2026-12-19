@@ -111,10 +111,6 @@ relationships:
   target: pt:dre:264286:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:571436:por
-  label: null
-  source: null
 - type: cites
   target: celex:11997E005
   label: null
@@ -155,6 +151,10 @@ relationships:
   date: '2014-04-29'
 - type: transposed_by
   target: pt:dre:114276584:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571436:por
   label: null
   source: null
 article_structure:

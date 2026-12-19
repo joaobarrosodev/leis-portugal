@@ -112,10 +112,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/02c67ba9-51c1-45ab-8685-ac85ab96f560
   date: '1985-12-31'
 - type: cited_by
-  target: pt:dre:438383:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:583784:por
   label: null
   source: null
@@ -150,6 +146,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/dbc694be-f15d-4e5d-bd09-cdf37f5100c0
   date: '2007-03-30'
+- type: transposed_by
+  target: pt:dre:438383:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

@@ -109,15 +109,7 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:456812:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:493766:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:608057:por
   label: null
   source: null
 - type: cited_by
@@ -177,6 +169,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:184356510:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:456812:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:608057:por
   label: null
   source: null
 - type: transposed_by

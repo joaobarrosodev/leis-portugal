@@ -194,10 +194,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:174777:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:174799:por
   label: null
   source: null
@@ -215,10 +211,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:178993:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:179059:por
   label: null
   source: null
 - type: cited_by
@@ -314,10 +306,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:257806:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:258767:por
   label: null
   source: null
@@ -346,10 +334,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:260454:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:2621794:por
   label: null
   source: null
@@ -362,27 +346,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:277581:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:279423:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:279446:por
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:286770:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:2890041:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:307671:por
   label: null
   source: null
 - type: cited_by
@@ -443,14 +411,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:333519:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:334094:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:334338:por
   label: null
   source: null
 - type: cited_by
@@ -554,27 +514,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:553038:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:55733176:por
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:571052:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:571898:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:571931:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:572446:por
   label: null
   source: null
 - type: cited_by
@@ -603,10 +547,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:614975:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:670018:por
   label: null
   source: null
 - type: cited_by
@@ -1239,7 +1179,15 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:174777:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:174802:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:179059:por
   label: null
   source: null
 - type: transposed_by
@@ -1331,11 +1279,27 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:257806:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:260454:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:2654197:por
   label: null
   source: null
 - type: transposed_by
   target: pt:dre:2711374:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:277581:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:279423:por
   label: null
   source: null
 - type: transposed_by
@@ -1367,11 +1331,19 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:286770:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:2899343:por
   label: null
   source: null
 - type: transposed_by
   target: pt:dre:2984495:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:307671:por
   label: null
   source: null
 - type: transposed_by
@@ -1396,6 +1368,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:3311878:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:334094:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:334338:por
   label: null
   source: null
 - type: transposed_by
@@ -1443,6 +1423,10 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:553038:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:55536474:por
   label: null
   source: null
@@ -1456,6 +1440,18 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:56384930:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571052:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571931:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:572446:por
   label: null
   source: null
 - type: transposed_by
@@ -1480,6 +1476,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:66528824:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:670018:por
   label: null
   source: null
 - type: transposed_by

@@ -395,10 +395,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:640893:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:906249927:por
   label: null
   source: null
@@ -459,6 +455,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/f002acef-c425-11e6-a6db-01aa75ed71a1
   date: '2016-12-17'
+- type: transposed_by
+  target: pt:dre:640893:por
+  label: null
+  source: null
 article_structure:
   article_count: 4
   section_count: 107

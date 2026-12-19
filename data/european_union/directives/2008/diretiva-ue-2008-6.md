@@ -109,19 +109,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:244541:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:25344738:por
   label: null
   source: null
 - type: cited_by
   target: pt:dre:504161:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:553038:por
   label: null
   source: null
 - type: cited_by
@@ -208,6 +200,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:215097638:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:244541:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:553038:por
   label: null
   source: null
 - type: transposed_by

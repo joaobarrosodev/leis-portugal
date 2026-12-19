@@ -139,6 +139,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23
   date: '2009-11-11'
+- type: transposed_by
+  target: pt:dre:610909:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

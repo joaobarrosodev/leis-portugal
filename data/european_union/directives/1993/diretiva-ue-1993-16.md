@@ -304,6 +304,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/6ebefac1-7aac-4c1e-8621-c6fbcd78741a
   date: '1990-12-17'
+- type: transposed_by
+  target: pt:dre:604779:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

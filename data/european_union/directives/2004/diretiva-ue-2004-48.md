@@ -98,10 +98,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:179529:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:246532:por
   label: null
   source: null
@@ -339,6 +335,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/d482349d-3eed-11f1-814f-01aa75ed71a1
   date: '2026-04-23'
+- type: transposed_by
+  target: pt:dre:179529:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:186362050:por
   label: null

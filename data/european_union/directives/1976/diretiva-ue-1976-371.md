@@ -80,6 +80,10 @@ relationships:
   target: pt:dre:170314:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:601372:por
+  label: null
+  source: null
 - type: repealed_by
   target: celex:32009R0152
   label: null

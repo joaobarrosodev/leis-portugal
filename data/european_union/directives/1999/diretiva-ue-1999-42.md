@@ -317,6 +317,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/4725af1a-c017-4623-a884-4a9ee3f9848c
   date: '1982-07-27'
+- type: transposed_by
+  target: pt:dre:604779:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

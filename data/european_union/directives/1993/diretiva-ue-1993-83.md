@@ -108,10 +108,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:406485:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:641122:por
   label: null
   source: null
@@ -178,6 +174,10 @@ relationships:
   date: '2023-05-25'
 - type: transposed_by
   target: pt:dre:214524781:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:406485:por
   label: null
   source: null
 article_structure:

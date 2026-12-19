@@ -93,10 +93,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/68248bf6-f090-48f0-a610-89eead354ad8
   date: '1999-05-31'
 - type: cited_by
-  target: pt:dre:446373:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:583779:por
   label: null
   source: null
@@ -145,6 +141,10 @@ relationships:
   date: '1973-12-27'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:446373:por
   label: null
   source: null
 article_structure:

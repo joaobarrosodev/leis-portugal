@@ -336,10 +336,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:520650:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:641706:por
   label: null
   source: null
@@ -412,6 +408,10 @@ relationships:
   date: '2010-03-08'
 - type: transposed_by
   target: pt:dre:302099:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:520650:por
   label: null
   source: null
 article_structure:

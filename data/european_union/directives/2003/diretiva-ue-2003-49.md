@@ -171,10 +171,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:669556:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:673004:por
   label: null
   source: null
@@ -229,6 +225,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/f8d77371-1877-11f1-8870-01aa75ed71a1
   date: '2026-03-05'
+- type: transposed_by
+  target: pt:dre:669556:por
+  label: null
+  source: null
 article_structure:
   article_count: 11
   section_count: 4

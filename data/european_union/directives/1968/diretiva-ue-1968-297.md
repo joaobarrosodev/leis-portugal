@@ -113,6 +113,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/b08a2eb9-ff54-4472-b7d7-34152b024412
   date: '1998-12-09'
+- type: transposed_by
+  target: pt:dre:610909:por
+  label: null
+  source: null
 article_structure:
   article_count: 6
   section_count: 0

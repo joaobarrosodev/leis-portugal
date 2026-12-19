@@ -89,10 +89,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:197685:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:953220529:por
   label: null
   source: null
@@ -136,6 +132,10 @@ relationships:
   date: '2014-01-17'
 - type: transposed_by
   target: pt:dre:108021179:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:197685:por
   label: null
   source: null
 article_structure:

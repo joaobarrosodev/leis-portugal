@@ -304,10 +304,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:669556:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:673005:por
   label: null
   source: null
@@ -404,6 +400,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/5b5b28a9-8dc6-11e5-b8b7-01aa75ed71a1
   date: '2015-11-18'
+- type: transposed_by
+  target: pt:dre:669556:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:912653926:por
   label: null

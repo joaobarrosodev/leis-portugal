@@ -113,10 +113,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:439403:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:439404:por
   label: null
   source: null
@@ -210,6 +206,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/07f3e89e-6e53-4a2a-8f78-7b4983a18641
   date: '2008-04-29'
+- type: transposed_by
+  target: pt:dre:439403:por
+  label: null
+  source: null
 article_structure:
   article_count: 21
   section_count: 1

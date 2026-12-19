@@ -107,6 +107,10 @@ relationships:
   target: celex:52023AE4234
   label: null
   source: http://publications.europa.eu/resource/cellar/c74d8724-c492-11ee-95d9-01aa75ed71a1
+- type: transposed_by
+  target: pt:dre:1206654098:por
+  label: null
+  source: null
 article_structure:
   article_count: 3
   section_count: 0

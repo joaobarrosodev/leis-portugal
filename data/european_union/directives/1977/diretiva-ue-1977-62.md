@@ -104,10 +104,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/51fd33b3-06d4-4283-b44e-6027f3f4b82f
   date: '1957-03-25'
 - type: cited_by
-  target: pt:dre:157622:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:165037:por
   label: null
   source: null
@@ -187,6 +183,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/97452e0b-8be3-4b5b-be1d-bfbe377cd33b
   date: '1993-08-09'
+- type: transposed_by
+  target: pt:dre:157622:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

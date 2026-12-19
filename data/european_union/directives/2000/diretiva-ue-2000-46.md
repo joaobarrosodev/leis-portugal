@@ -87,10 +87,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/77d8f3bb-cfe1-43e0-a854-f8c51b9ccda8
   date: '1999-05-31'
 - type: cited_by
-  target: pt:dre:191534:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:240775:por
   label: null
   source: null
@@ -132,6 +128,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/bb562081-8f79-4ee2-9f0d-13a01ceb66b6
   date: '2009-10-13'
+- type: transposed_by
+  target: pt:dre:191534:por
+  label: null
+  source: null
 article_structure:
   article_count: 13
   section_count: 0

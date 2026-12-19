@@ -274,10 +274,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:540627:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:588860:por
   label: null
   source: null
@@ -446,6 +442,10 @@ relationships:
   date: '1997-02-05'
 - type: transposed_by
   target: pt:dre:353945:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:540627:por
   label: null
   source: null
 - type: transposed_by

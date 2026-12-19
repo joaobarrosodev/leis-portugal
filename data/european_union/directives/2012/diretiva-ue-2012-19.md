@@ -134,10 +134,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:25343745:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:962602460:por
   label: null
   source: null
@@ -286,6 +282,10 @@ relationships:
   date: '2008-03-21'
 - type: transposed_by
   target: pt:dre:1123540004:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:25343745:por
   label: null
   source: null
 - type: transposed_by

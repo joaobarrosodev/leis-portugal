@@ -90,18 +90,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/77d8f3bb-cfe1-43e0-a854-f8c51b9ccda8
   date: '1999-05-31'
 - type: cited_by
-  target: pt:dre:226235:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:306463:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:537251:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:541269:por
   label: null
   source: null
@@ -122,6 +110,18 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/58ec690a-8747-11ee-99ba-01aa75ed71a1
   date: '2023-11-20'
+- type: transposed_by
+  target: pt:dre:226235:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:306463:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:537251:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:56474691:por
   label: null

@@ -184,10 +184,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:522981:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:642016:por
   label: null
   source: null
@@ -247,6 +243,10 @@ relationships:
   date: '2020-11-12'
 - type: transposed_by
   target: pt:dre:176714549:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:522981:por
   label: null
   source: null
 - type: transposed_by

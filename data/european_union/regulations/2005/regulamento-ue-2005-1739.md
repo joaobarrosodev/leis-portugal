@@ -95,6 +95,10 @@ relationships:
   target: pt:dre:490439:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:670027:por
+  label: null
+  source: null
 - type: cites
   target: celex:31964L0432
   label: null

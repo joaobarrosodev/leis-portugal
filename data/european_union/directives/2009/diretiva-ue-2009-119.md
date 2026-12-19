@@ -120,10 +120,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/1083ec98-1d8c-468e-8a35-dcc7484db4e6
   date: '2007-01-31'
 - type: cited_by
-  target: pt:dre:483938:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:572467:por
   label: null
   source: null
@@ -207,6 +203,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:2473325:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:483938:por
   label: null
   source: null
 - type: transposed_by

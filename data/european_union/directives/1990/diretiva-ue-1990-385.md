@@ -121,6 +121,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:258706:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:293320:por
   label: null
   source: null
@@ -130,10 +134,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:457043:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:494558:por
   label: null
   source: null
 - type: cited_by
@@ -183,6 +183,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/83bdc18f-315d-11e7-9412-01aa75ed71a1
   date: '2017-05-05'
+- type: transposed_by
+  target: pt:dre:494558:por
+  label: null
+  source: null
 article_structure:
   article_count: 17
   section_count: 6

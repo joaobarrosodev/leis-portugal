@@ -134,10 +134,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:456188:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:473498:por
   label: null
   source: null
@@ -196,6 +192,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/d891e9b6-ca7e-4f14-91f1-010e1f65f75a
   date: '1992-08-10'
+- type: transposed_by
+  target: pt:dre:456188:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

@@ -97,15 +97,15 @@ relationships:
   target: pt:dre:489213:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:493507:por
-  label: null
-  source: null
 - type: corrected_by
   target: celex:32008L0117R(01)
   label: null
   source: http://publications.europa.eu/resource/cellar/643b9cce-fe5c-11e1-8e28-01aa75ed71a1
   date: '2012-09-14'
+- type: transposed_by
+  target: pt:dre:493507:por
+  label: null
+  source: null
 article_structure:
   article_count: 5
   section_count: 1

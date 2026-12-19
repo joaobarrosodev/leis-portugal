@@ -195,10 +195,6 @@ relationships:
   target: pt:dre:493026:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:494212:por
-  label: null
-  source: null
 - type: corrected_by
   target: celex:32006L0103R(01)
   label: null
@@ -221,6 +217,10 @@ relationships:
   date: '2009-11-18'
 - type: transposed_by
   target: pt:dre:150757539:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:494212:por
   label: null
   source: null
 article_structure:

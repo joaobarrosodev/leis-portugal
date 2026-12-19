@@ -178,10 +178,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:583786:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:654711:por
   label: null
   source: null
@@ -269,6 +265,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/7fab5a3a-0ac8-45a6-81f0-6242cf6bae31
   date: '1988-05-21'
+- type: transposed_by
+  target: pt:dre:583786:por
+  label: null
+  source: null
 article_structure:
   article_count: 19
   section_count: 5

@@ -103,18 +103,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/5aa487e2-a9aa-40c2-b8a7-3d9d9d53ab06
   date: '2007-01-31'
-- type: cited_by
-  target: pt:dre:243747:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:493507:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:647296:por
-  label: null
-  source: null
 - type: cites
   target: celex:32003Q1231(01)
   label: null
@@ -173,6 +161,18 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/4d1e2fbd-e603-4e6d-aa32-af6eee3066ce
   date: '1979-12-27'
+- type: transposed_by
+  target: pt:dre:243747:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:493507:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:647296:por
+  label: null
+  source: null
 article_structure:
   article_count: 31
   section_count: 1

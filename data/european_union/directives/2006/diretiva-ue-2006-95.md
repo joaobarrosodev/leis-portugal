@@ -96,15 +96,7 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:279778:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:386826:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:456188:por
   label: null
   source: null
 - type: cited_by
@@ -134,6 +126,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/a8afa938-76db-4585-bce7-3d23a4923016
   date: '1973-03-26'
+- type: transposed_by
+  target: pt:dre:279778:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:456188:por
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 0

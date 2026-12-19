@@ -106,10 +106,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:344942:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:552023:por
   label: null
   source: null
@@ -174,6 +170,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:261156:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:344942:por
   label: null
   source: null
 - type: transposed_by

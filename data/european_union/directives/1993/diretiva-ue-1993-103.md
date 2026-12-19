@@ -141,14 +141,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/cf6c7e44-b9fd-4d1f-9a21-b3e7b48b000b
   date: '1992-08-31'
 - type: cited_by
-  target: pt:dre:385205:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:571052:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -178,6 +170,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:150570706:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:385205:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571052:por
   label: null
   source: null
 article_structure:

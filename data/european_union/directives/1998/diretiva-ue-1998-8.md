@@ -1130,19 +1130,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:493058:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:494558:por
   label: null
   source: null
 - type: cited_by
   target: pt:dre:497401:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:537446:por
   label: null
   source: null
 - type: cited_by
@@ -1382,6 +1374,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:454822:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:493058:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:537446:por
   label: null
   source: null
 article_structure:

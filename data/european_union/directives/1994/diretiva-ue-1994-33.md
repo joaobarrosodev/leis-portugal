@@ -181,11 +181,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:489755:por
+  target: pt:dre:490009:por
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:490009:por
+  target: pt:dre:502399:por
   label: null
   source: null
 - type: cited_by
@@ -221,6 +221,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/eac09692-6bc6-11ed-9887-01aa75ed71a1
   date: '2022-11-24'
+- type: transposed_by
+  target: pt:dre:489755:por
+  label: null
+  source: null
 article_structure:
   article_count: 20
   section_count: 13

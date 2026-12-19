@@ -832,10 +832,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:334094:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:335688:por
   label: null
   source: null
@@ -920,10 +916,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:517987:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:520842:por
   label: null
   source: null
@@ -973,6 +965,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:606308:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:609990:por
   label: null
   source: null
 - type: cited_by
@@ -1662,6 +1658,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/01978bf9-e9dc-499b-b055-970f1ab5301a
   date: '1993-08-09'
+- type: transposed_by
+  target: pt:dre:334094:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:517987:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:72970526:por
   label: null

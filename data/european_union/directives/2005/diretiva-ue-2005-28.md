@@ -89,7 +89,15 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/096d56ab-bf8e-45de-9c28-d3599733c923
   date: '2001-05-03'
 - type: cited_by
+  target: pt:dre:258706:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:520207:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:540387:por
   label: null
   source: null
 - type: cites

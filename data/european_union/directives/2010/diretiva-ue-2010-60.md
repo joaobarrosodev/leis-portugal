@@ -79,10 +79,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/8124de30-ce08-4cbe-9814-d4e602698b57
   date: '2010-03-08'
-- type: cited_by
-  target: pt:dre:552558:por
-  label: null
-  source: null
 - type: cites
   target: celex:31992L0043
   label: null
@@ -109,6 +105,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/102973bb-fd0f-4957-8ddb-09f805286a52
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:552558:por
   label: null
   source: null
 article_structure:

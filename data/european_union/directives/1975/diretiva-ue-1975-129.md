@@ -87,6 +87,10 @@ relationships:
   target: pt:dre:570510:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:632906:por
+  label: null
+  source: null
 - type: cites
   target: celex:31974Y0212(01)
   label: null

@@ -96,10 +96,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:243769:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:306581:por
   label: null
   source: null
@@ -109,14 +105,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:483974:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:493507:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:609990:por
   label: null
   source: null
 - type: cites
@@ -172,7 +160,19 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:243769:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:493507:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:58585557:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:609990:por
   label: null
   source: null
 article_structure:

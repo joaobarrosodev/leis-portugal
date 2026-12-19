@@ -105,6 +105,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1206704944:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:168697988:por
   label: null
   source: null

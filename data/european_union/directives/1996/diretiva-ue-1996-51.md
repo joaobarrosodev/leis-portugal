@@ -85,10 +85,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/a811ac5d-2d67-4dcd-bf4b-04dbcfbc927e
   date: '1992-08-31'
 - type: cited_by
-  target: pt:dre:346078:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:423653:por
   label: null
   source: null
@@ -201,6 +197,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/25a912a3-d57a-4428-ab48-e0aed4c29a05
   date: '1996-03-01'
+- type: transposed_by
+  target: pt:dre:346078:por
+  label: null
+  source: null
 article_structure:
   article_count: 36
   section_count: 7

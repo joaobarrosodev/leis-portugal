@@ -212,10 +212,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:673632:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:891107797:por
   label: null
   source: null
@@ -265,6 +261,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/cdf57d16-8905-11e9-9369-01aa75ed71a1
   date: '2019-06-07'
+- type: transposed_by
+  target: pt:dre:673632:por
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 0

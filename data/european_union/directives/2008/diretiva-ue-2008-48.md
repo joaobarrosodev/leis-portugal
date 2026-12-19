@@ -178,10 +178,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:191534:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:493054:por
   label: null
   source: null
@@ -434,6 +430,10 @@ relationships:
   date: '1987-02-12'
 - type: transposed_by
   target: pt:dre:174480833:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:191534:por
   label: null
   source: null
 - type: transposed_by

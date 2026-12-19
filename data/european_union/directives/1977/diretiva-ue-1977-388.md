@@ -302,10 +302,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:306907:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:476751:por
   label: null
   source: null
@@ -330,15 +326,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:570520:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:570523:por
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:621714:por
+  target: pt:dre:574957:por
   label: null
   source: null
 - type: cited_by
@@ -2939,6 +2931,18 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/99ab67a1-f672-4605-8a30-c93cf82973de
   date: '1967-04-14'
+- type: transposed_by
+  target: pt:dre:306907:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:570520:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:621714:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:689420:por
   label: null

@@ -114,14 +114,6 @@ relationships:
   target: pt:dre:346359:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:346743:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:601368:por
-  label: null
-  source: null
 - type: cites
   target: celex:31994D0371
   label: null
@@ -416,6 +408,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/5a1988e1-9646-4e5a-bfa1-73c96dea5d93
   date: '1994-12-31'
+- type: transposed_by
+  target: pt:dre:346743:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:601368:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

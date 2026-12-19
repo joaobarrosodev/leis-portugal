@@ -99,6 +99,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/e43c06b8-6973-429a-973f-1f031015968f
   date: '1983-04-23'
+- type: cited_by
+  target: pt:dre:610909:por
+  label: null
+  source: null
 - type: repealed_by
   target: celex:32009R1186
   label: null

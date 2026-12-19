@@ -113,14 +113,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:352528:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:520260:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:527180:por
   label: null
   source: null
@@ -167,6 +159,14 @@ relationships:
   date: '1976-04-26'
 - type: transposed_by
   target: pt:dre:1070724089:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:352528:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:520260:por
   label: null
   source: null
 article_structure:

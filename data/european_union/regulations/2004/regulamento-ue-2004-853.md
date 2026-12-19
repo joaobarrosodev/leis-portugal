@@ -1200,6 +1200,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:670027:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:670275:por
   label: null
   source: null

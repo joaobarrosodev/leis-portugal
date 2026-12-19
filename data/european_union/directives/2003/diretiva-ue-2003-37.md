@@ -148,10 +148,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:456188:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:473498:por
   label: null
   source: null
@@ -208,6 +204,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/b35f46fc-8809-46e5-a4d0-16ae94c03a01
   date: '1974-03-28'
+- type: transposed_by
+  target: pt:dre:456188:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:580330:por
   label: null

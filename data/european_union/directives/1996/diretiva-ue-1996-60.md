@@ -120,6 +120,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/780db64f-2fce-49b2-baf3-e064bb3c89bb
   date: '1992-10-13'
 - type: cited_by
+  target: pt:dre:286756:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:308097:por
   label: null
   source: null

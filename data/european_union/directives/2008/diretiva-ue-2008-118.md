@@ -250,10 +250,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:609990:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -449,6 +445,10 @@ relationships:
   date: '1992-03-23'
 - type: transposed_by
   target: pt:dre:335474:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:609990:por
   label: null
   source: null
 article_structure:
