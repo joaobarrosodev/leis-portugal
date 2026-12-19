@@ -100,10 +100,7 @@ def within_access_grace(item: dict, *, days: int, today: date) -> bool:
 def failures_to_treat(failures: list[dict], *, access_grace: int = 0, today: date | None = None) -> list[dict]:
     """As falhas que pedem atenção: nem lacunas conferidas, nem falhas de acesso dentro da tolerância."""
     today = today or date.today()
-    return [
-        item for item in failures
-        if not confirmed_gap(item) and not within_access_grace(item, days=access_grace, today=today)
-    ]
+    return [item for item in failures if not confirmed_gap(item) and not within_access_grace(item, days=access_grace, today=today)]
 
 
 def note_source_gap(acervo: Acervo, exc: NoSourceText, text: str, *, path: Path | None = None) -> bool:

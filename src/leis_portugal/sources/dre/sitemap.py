@@ -20,9 +20,7 @@ SITEMAP_INDEX = "https://files.diariodarepublica.pt/sitemap/sitemap.xml"
 # legislação consolidada, análise jurídica, versão inglesa): não vale a pena descarregá-las.
 NON_DOCUMENT_FAMILIES = frozenset({"geral", "geral-sitemap", "lexionario", "legislacao-consolidada", "analise-juridica", "en"})
 
-_FILE = re.compile(
-    r"<loc>\s*(https://[^<\s]+/([a-z0-9-]+?)-sitemap-[0-9]+\.xml)\s*</loc>\s*(?:<lastmod>\s*([^<\s]+)\s*</lastmod>)?"
-)
+_FILE = re.compile(r"<loc>\s*(https://[^<\s]+/([a-z0-9-]+?)-sitemap-[0-9]+\.xml)\s*</loc>\s*(?:<lastmod>\s*([^<\s]+)\s*</lastmod>)?")
 _DOCUMENT = re.compile(r"<loc>\s*https://diariodarepublica\.pt(/dr/detalhe/([a-z0-9-]+)/(?:[^<\s]*?[-/])?([0-9]+))\s*</loc>")
 
 

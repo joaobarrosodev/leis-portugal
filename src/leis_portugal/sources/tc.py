@@ -66,8 +66,12 @@ class Collection:
 
 ACORDAOS = Collection("acordaos", "acordao", "Acórdão do Tribunal Constitucional", DOCUMENT_TYPE, FIRST_YEAR, "")
 SUMARIAS = Collection(
-    "decsumarias", "decisao-sumaria", "Decisão sumária do Tribunal Constitucional",
-    "decisao-sumaria-tribunal-constitucional", 1998, " --sumarias",
+    "decsumarias",
+    "decisao-sumaria",
+    "Decisão sumária do Tribunal Constitucional",
+    "decisao-sumaria-tribunal-constitucional",
+    1998,
+    " --sumarias",
 )
 
 
@@ -262,7 +266,10 @@ def decision_date(item: Listed, text: str) -> tuple[str | None, str | None]:
         if listed and (day, month) == (listed.day, listed.month) and str(item.year).startswith(year):
             fixed = _valid(item.year, listed.month, listed.day)
             if fixed:
-                return fixed.isoformat(), f"Data corrigida: o site dá {shown}; o ano é o do número do acórdão, e o dia e o mês batem com a assinatura."
+                return (
+                    fixed.isoformat(),
+                    f"Data corrigida: o site dá {shown}; o ano é o do número do acórdão, e o dia e o mês batem com a assinatura.",
+                )
         if len(year) == 4 and int(year) == item.year and (fixed := _valid(item.year, month, day)):
             return fixed.isoformat(), f"Data corrigida: o site dá {shown}; usada a data da assinatura do acórdão."
     return None, f"Sem data: o site dá {shown}, que não é do ano do número do acórdão, e a assinatura não a confirma."
@@ -295,7 +302,9 @@ def to_document(item: Listed, content: SourceContent, *, dre_id: str | None = No
         official_number=item.official_number,
         official_date=official_date,
         notes=notes,
-        version=Version(kind="original", label="Texto publicado no site do Tribunal Constitucional (sem carácter autêntico)", language="por"),
+        version=Version(
+            kind="original", label="Texto publicado no site do Tribunal Constitucional (sem carácter autêntico)", language="por"
+        ),
         identifiers=Identifiers(dre=dre_id, internal=record_id(item)),
         source=Source(
             id=SOURCE_ID,
@@ -306,7 +315,9 @@ def to_document(item: Listed, content: SourceContent, *, dre_id: str | None = No
             retrieval_method=RETRIEVAL_METHOD,
         ),
         integrity=Integrity(source_sha256=content.sha256),
-        provenance=Provenance(collector="leis-portugal Tribunal Constitucional", generated_by=f"leis-portugal collect tc{collection.option}"),
+        provenance=Provenance(
+            collector="leis-portugal Tribunal Constitucional", generated_by=f"leis-portugal collect tc{collection.option}"
+        ),
         reuse=REUSE,
     )
     return SourceDocument(record=record, body=f"# {title}\n\n{text}", content=content)

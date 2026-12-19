@@ -121,9 +121,16 @@ def load_manual_texts(root: Path) -> dict[str, ManualText]:
         if body_sha256(body) != entry["corpo_sha256"]:
             raise StorageError(f"{MANUAL_TEXTS_FILE}:{number}: o texto {entry['corpo']} não é o conferido (sha256 diferente)")
         texts[entry["id"]] = ManualText(
-            id=entry["id"], motivo=entry["motivo"], pdf_url=entry["pdf_url"], pdf_sha256=entry["pdf_sha256"],
-            paginas=str(entry["paginas"]), conferido_em=entry["conferido_em"], corpo=entry["corpo"],
-            corpo_sha256=entry["corpo_sha256"], body=body, texto_servido_pela_fonte=entry.get("texto_servido_pela_fonte"),
+            id=entry["id"],
+            motivo=entry["motivo"],
+            pdf_url=entry["pdf_url"],
+            pdf_sha256=entry["pdf_sha256"],
+            paginas=str(entry["paginas"]),
+            conferido_em=entry["conferido_em"],
+            corpo=entry["corpo"],
+            corpo_sha256=entry["corpo_sha256"],
+            body=body,
+            texto_servido_pela_fonte=entry.get("texto_servido_pela_fonte"),
             metadados=metadata,
         )
     return texts
@@ -138,9 +145,7 @@ def apply_manual_text(record: LegalRecord, body: str, texts: dict[str, ManualTex
     manual = texts.get(record.id)
     if manual is None:
         return body
-    record.notes = [
-        note for note in record.notes if not note.startswith((MANUAL_NOTE_PREFIX, SOURCE_GAP_PREFIX))
-    ] + [manual.note()]
+    record.notes = [note for note in record.notes if not note.startswith((MANUAL_NOTE_PREFIX, SOURCE_GAP_PREFIX))] + [manual.note()]
     for name, value in manual.metadados.items():
         *parents, attribute = name.split(".")
         target: Any = record
@@ -151,7 +156,8 @@ def apply_manual_text(record: LegalRecord, body: str, texts: dict[str, ManualTex
         setattr(target, attribute, list(value) if isinstance(value, list) else value)
     if manual.texto_servido_pela_fonte:
         record.relationships = [
-            relation for relation in record.relationships
+            relation
+            for relation in record.relationships
             if not (relation.type == "cites" and relation.target == manual.texto_servido_pela_fonte)
         ]
     return manual.body

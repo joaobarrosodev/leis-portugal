@@ -58,8 +58,12 @@ PARLIAMENT_DIRECTORIES = {
     "projeto-de-regimento": "projetos-de-regimento",
 }
 _CNPD_DIRECTORIES = {
-    "parecer": "pareceres", "deliberacao": "deliberacoes", "diretriz": "diretrizes",
-    "regulamento": "regulamentos", "registo": "registos", "autorizacao": "autorizacoes",
+    "parecer": "pareceres",
+    "deliberacao": "deliberacoes",
+    "diretriz": "diretrizes",
+    "regulamento": "regulamentos",
+    "registo": "registos",
+    "autorizacao": "autorizacoes",
 }
 
 

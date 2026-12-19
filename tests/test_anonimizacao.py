@@ -1,0 +1,279 @@
+"""Limpeza de nomes, contactos e identificadores nas decisões recolhidas (sem spaCy: entidades dadas à mão)."""
+
+from __future__ import annotations
+
+import json
+
+from leis_portugal.cli import main
+from leis_portugal.services.anonimizacao import PublicNames, anonymize, initials, list_entities, remove_identifiers
+
+
+def spans(text: str, *names: str) -> list[tuple[int, int, str]]:
+    """As entidades PER como o spaCy as daria: a primeira ocorrência de cada nome."""
+    found = []
+    for name in names:
+        start = text.index(name)
+        found.append((start, start + len(name), name))
+    return found
+
+
+def test_iniciais():
+    assert initials("João Vargas") == "J... V..."
+    assert initials("Maria da Conceição") == "M... C..."
+    assert initials("CC Mota") == "CC M..."
+
+
+def test_regra_dos_papeis_sem_ner():
+    text = "Recorre o arguido Carlos Manuel Dias Santos do despacho. Depôs a testemunha Joaquim Branco."
+    clean, replacements = anonymize(text)
+    assert "Carlos" not in clean and "Branco" not in clean
+    assert "o arguido C... M... D... S... do despacho" in clean
+    assert {item.kind for item in replacements} == {"papel"}
+
+
+def test_palavras_depois_do_papel_que_nao_sao_nomes():
+    text = "A ré Neste caso não contestou. O autor Foi notificado. A ré Casa Pia de Lisboa contestou."
+    clean, replacements = anonymize(text)
+    assert clean == text
+    assert replacements == []
+
+
+def test_nome_de_uma_palavra_so_no_sitio_do_papel():
+    text = "Depôs a testemunha Maria. Lisboa, 3 de maio de 2020. Maria Amélia Ribeiro (Relatora)"
+    clean, _ = anonymize(text)
+    assert "a testemunha M..." in clean
+    assert "Maria Amélia Ribeiro" in clean
+
+
+def test_ner_tira_partes_e_mantem_autores_e_juizes():
+    text = (
+        "Através de David Moura, os arguidos exigiram testes. Como ensina Antunes Varela, in Das Obrigações, p. 12, "
+        "e a Desembargadora Ana Paula Boularot decidiu. " + "x" * 800 + " Évora, 30 de junho de 2026. Henrique Pavão"
+    )
+    entities = spans(text, "David Moura", "Antunes Varela", "Ana Paula Boularot", "Henrique Pavão")
+    clean, replacements = anonymize(text, entities=entities)
+    assert "David Moura" not in clean and "D... M..." in clean
+    assert "Antunes Varela" in clean  # autor citado: obra a seguir
+    assert "Ana Paula Boularot" in clean  # juíza: cargo antes
+    assert "Henrique Pavão" in clean  # assinatura no fim
+    assert [item.original for item in replacements] == ["David Moura"]
+
+
+def test_nomes_publicos_e_relator():
+    text = "No acórdão de Abrantes Geraldes e no de Maria Graça Trigo, o relator Rui Machado e Silva."
+    entities = spans(text, "Abrantes Geraldes", "Maria Graça Trigo", "Rui Machado e Silva")
+    public = PublicNames.from_counts({"Abrantes Geraldes": {"1", "2", "3"}, "Maria Graça Trigo": {"1"}}, minimum=3)
+    clean, _ = anonymize(text, entities=entities, public=public, keep=["Rui Machado e Silva"])
+    assert "Abrantes Geraldes" in clean  # em 3 processos: público
+    assert "Maria Graça Trigo" not in clean  # num só processo: retira-se
+    assert "Rui Machado e Silva" in clean
+
+
+def test_apelido_depois_de_pseudonimo():
+    text = "Nas declarações da testemunha CC Mota, registadas no sistema."
+    clean, _ = anonymize(text, entities=spans(text, "CC Mota"))
+    assert "Mota" not in clean and "CC M..." in clean
+
+
+def test_identificadores():
+    text = (
+        "O NIF 123 456 789 e o NISS 12345678901, cartão de cidadão 12345678 9 ZZ1, telefone 244767853 e "
+        "+351 912 345 678, correio aa@exemplo.pt, IBAN PT50 0002 0123 1234 5678 9015 4, matrícula 12-AB-34, "
+        "morada na Rua Cónego Barreiros, n.º 270, 4000-123 Porto. O arguido, residente no Vale do Barreiro, n.º 20, "
+        "Soutocico, Arrabal, Leiria, imputando-se-lhe o crime. Era residente em França.\nFoi ouvido. O art. 21.º, n.º 1, do DL 72/2008 de 16 de abril."
+    )
+    clean, found = remove_identifiers(text)
+    kinds = {kind for kind, _ in found}
+    assert {"nif", "niss", "cartao_cidadao", "telefone", "email", "iban", "matricula", "morada", "codigo_postal", "residencia"} <= kinds
+    for value in ("123 456 789", "12345678901", "244767853", "912 345 678", "aa@exemplo.pt", "12-AB-34", "Cónego", "4000-123"):
+        assert value not in clean
+    assert "O NIF ..." in clean and "na Rua ..." in clean
+    assert "residente no ..., imputando-se-lhe" in clean and "Soutocico" not in clean
+    assert "residente em França.\nFoi ouvido" in clean
+    assert "art. 21.º, n.º 1, do DL 72/2008 de 16 de abril" in clean  # a lei fica
+
+
+def test_estrada_sem_numero_nao_e_morada():
+    text = "Na Estrada Nacional, o condutor é punido com prisão até 3 anos."
+    assert remove_identifiers(text)[0] == text
+
+
+def test_comando_sem_ner(tmp_path):
+    entrada = tmp_path / "dgsi"
+    entrada.mkdir()
+    record = {
+        "id": "pt:dgsi:jtre:1",
+        "processo": "1/26",
+        "relator": "Henrique Pavão",
+        "sumario": "I - Sumário.",
+        "texto": "O arguido João Vargas, telefone 963938647, recorreu.",
+        "outros_campos": {"Objecto": "Despacho contra a executada Rosa Martins."},
+    }
+    (entrada / "jtre.jsonl").write_text(json.dumps(record, ensure_ascii=False) + "\n", encoding="utf-8")
+    (entrada / "jtre.falhas.jsonl").write_text("{}\n", encoding="utf-8")
+    saida = tmp_path / "limpo"
+    assert main(["anonimizar", "--entrada", str(entrada), "--saida", str(saida), "--sem-ner"]) == 0
+    clean = json.loads((saida / "jtre.jsonl").read_text(encoding="utf-8"))
+    assert clean["texto"] == "O arguido J... V..., telefone ..., recorreu."
+    assert clean["outros_campos"]["Objecto"] == "Despacho contra a executada R... M...."
+    assert clean["anonimizacao"] == {"ner": False, "substituicoes": 3}
+    log = json.loads((saida / "substituicoes.jsonl").read_text(encoding="utf-8"))
+    assert {item["original"] for item in log["substituicoes"]} == {"João Vargas", "963938647", "Rosa Martins"}
+
+
+def test_apelido_solto_depois_do_nome_completo():
+    text = (
+        "A testemunha António Alface ouviu a conversa. Alface disse que o arguido mentiu. "
+        "Como escrevem Pires de Lima e Antunes Varela, o regime é outro."
+    )
+    public = PublicNames({"Pires De Lima", "Antunes Varela"})
+    clean, _ = anonymize(text, entities=spans(text, "Pires de Lima", "Antunes Varela"), public=public)
+    assert "Alface" not in clean
+    assert "A... A... ouviu" in clean and "A... disse" in clean
+    assert "Pires de Lima e Antunes Varela" in clean
+
+
+def test_nome_proprio_ao_lado_de_pseudonimo():
+    clean, _ = anonymize("Os referidos José e GG parcelaram o prédio; depois AA e Maria venderam-no.")
+    assert clean == "Os referidos J... e GG parcelaram o prédio; depois AA e M... venderam-no."
+
+
+def test_nome_curto_so_e_publico_se_for_o_mesmo():
+    public = PublicNames()
+    for name in ("Luís Filipe Sousa", "António Santos Abrantes Geraldes", "Conselheiro Sebastião Póvoas"):
+        public.add(name)
+    assert "Abrantes Geraldes" in public
+    assert "Sebastião Póvoas" in public
+    assert "Filipe Sousa" not in public  # outra pessoa pode chamar-se assim
+    assert "José António" not in PublicNames.from_counts({"José António": {"1", "2", "3", "4"}})
+
+
+def test_nome_proprio_sozinho():
+    text = (
+        "O autor intentou a ação contra José, pedindo a condenação. O réu cedeu a Rosa a exploração. "
+        "Como refere José Lebre de Freitas, e SIMAS SANTOS, Manuel, in Recursos Penais, e Abrantes Geraldes, António, o Teatro São Carlos fica. "
+        "A Clara decide; é clara a lei."
+    )
+    clean, _ = anonymize(text, public=PublicNames({"José Lebre De Freitas"}))
+    assert "contra J..., pedindo" in clean and "cedeu a R... a exploração" in clean
+    assert "Geraldes, António" in clean and "José Lebre de Freitas" in clean and "SIMAS SANTOS, Manuel" in clean and "São Carlos" in clean
+    assert "A Clara decide" in clean  # «clara» também é palavra comum neste texto
+
+
+def test_nome_de_uma_palavra_que_o_ner_da_como_pessoa():
+    text = "Regulou-se o poder paternal do filho Dany, nascido em 1989. Dany vive com a mãe; a autora TERESA … herdou."
+    clean, _ = anonymize(text, entities=spans(text, "Dany"))
+    assert "Dany" not in clean and "TERESA" not in clean
+
+
+def test_imei_e_conta():
+    clean, found = remove_identifiers('Telemóvel com IMEI "356755031918526" e a conta bancária n.º 28297600190 do réu.')
+    assert "356755031918526" not in clean and "28297600190" not in clean
+    assert "IMEI" in clean and "conta bancária n.º ..." in clean
+
+
+def test_lista_de_nomes_em_qualquer_sitio():
+    text = "Ficou provado que Joaquim Ferreira Leite entregou o dinheiro. Depois, Maria da Conceição Rosa assinou."
+    clean, _ = anonymize(text)
+    assert clean == "Ficou provado que J... F... L... entregou o dinheiro. Depois, M... C... R... assinou."
+
+
+def test_outros_identificadores():
+    text = (
+        "Utente n.º 123456789, carta de condução n.º L-1234567 1, nascido a 11 de Abril de 1989 e o irmão nascido em "
+        "03/05/1990; acedeu do IP 192.168.10.20. O prédio inscrito na matriz predial urbana da freguesia de X sob o "
+        "artigo 1234 e descrito na Conservatória do Registo Predial de Y sob o n.º 567/19980101; o artigo rústico 89. "
+        "Beneficiário n.º 11223344556, número mecanográfico 4521, licença de uso e porte de arma n.º C12345/2010. "
+        "Nos termos do artigo 1305.º do Código Civil e do artigo 21.º, n.º 1."
+    )
+    clean, found = remove_identifiers(text)
+    for value in (
+        "123456789",
+        "1234567",
+        "Abril de 1989",
+        "03/05/1990",
+        "192.168.10.20",
+        "1234 e",
+        "567/19980101",
+        "rústico 89",
+        "11223344556",
+        "4521",
+        "C12345/2010",
+    ):
+        assert value not in clean, value
+    assert "artigo 1305.º do Código Civil e do artigo 21.º, n.º 1." in clean
+    assert "nascido a ..." in clean
+
+
+def test_restos_de_nomes_e_cargos():
+    text = (
+        "Nomeados: A... J... S... de Abreu Sepúlveda Monteiro e 'Manuel dos\nSantos Alves. "
+        "Disse o Sr. Assessor do Desporto Prof. Jaime Sousa que sim; esteve o Senhor doutor Amândio Veiga."
+    )
+    clean, _ = anonymize(text, entities=list_entities(text))
+    for word in ("Sepúlveda", "Santos Alves", "Sousa", "Veiga"):
+        assert word not in clean, word
+
+
+def test_telefones_numa_lista_separada_por_virgulas():
+    from leis_portugal.services.anonimizacao import remove_identifiers
+
+    assert remove_identifiers("processos 207008815,207018115 e outros")[0] == "processos ...,... e outros"
+    assert remove_identifiers("valor de 1.234,56 euros")[0] == "valor de 1.234,56 euros"
+    assert remove_identifiers("€ 291 234 567,89")[0] == "€ 291 234 567,89"
+
+
+def test_ruido_de_ocr():
+    from leis_portugal.services.anonimizacao import ocr_noise
+
+    class Vocab:
+        known = {"nomeia", "funcionário", "direcção", "regional", "turismo", "para", "lugar"}
+
+        def has_vector(self, word):
+            return word in self.known
+
+    good = "Nomeia o funcionário da Direcção Regional de Turismo para o lugar"
+    bad = "Nomeia o fu'ncionário da Direcção Regional de Turis- rno para o luEar"
+    assert ocr_noise(Vocab(), good) == 0
+    assert ocr_noise(Vocab(), bad) > 0.3
+    assert ocr_noise(Vocab(), "") == 0
+
+
+def test_nomes_em_maiusculas_e_depois_de_rotulos():
+    from leis_portugal.services.anonimizacao import anonymize
+
+    assert anonymize("Nome/Firma: BRUNO SA FIGUEIRA NIF/NIPC: 123456789 Cargo: Gerente")[0].startswith(
+        "Nome/Firma: B... S... F... NIF/NIPC:"
+    )
+    assert anonymize("“ALGOPLANT, LDA” e JOÃO MANUEL SILVA FERREIRA, gerente")[0] == "“ALGOPLANT, LDA” e J... M... S... F..., gerente"
+    assert anonymize("Sócios: Maria Joana Lopes e Rui Silva")[0] == "Sócios: M... J... L... e R... S..."
+    # firmas, sedes e serviços públicos em maiúsculas ficam
+    for kept in ("SECRETARIA REGIONAL DAS FINANÇAS", "Sede: EDIFÍCIO MARINA CLUB, AVENIDA ARRIAGA", "Nome/Firma: JOÃO SILVA, LDA"):
+        assert anonymize(kept)[0] == kept
+
+
+def test_nomes_depois_de_tratamentos_listas_e_ocr_mau():
+    from leis_portugal.services import anonimizacao as module
+    from leis_portugal.services.anonimizacao import anonymize
+
+    module.SURNAMES.update({"Câmara", "Andrade", "Gouveia", "Mendonça"})
+    module.EXTRA_FIRST_NAMES.update({"Liliana"})
+    try:
+        cases = {
+            "a cooptação do Sr. Paul McDonald deliberada": "a cooptação do Sr. P... M... deliberada",
+            "representada por Vi rgílio de Sousa Encarnação; b)": "representada por V... r... S... E...; b)",
+            "Vogais: - Arnalda Mª Vale Fernandes, Directora": "Vogais: - Arnalda Mª V... F..., Directora",
+            "Demandada: F... C... L... S.S. Amorim Em processo": "Demandada: F... C... L... S.S. A... Em processo",
+            "- MARI AL UDOVIN AGOMES CÂMARA ANDRADE, foi nomeada": "- M... A... U... A... C... A..., foi nomeada",
+        }
+        for text, expected in cases.items():
+            assert anonymize(text)[0] == expected
+        # numa tabela, o nome vem colado ao nome da escola: sai a partir do nome próprio
+        text = "EB1/PE de São Roque Liliana Afonso Ribeiro 110 (1.º Ciclo)"
+        assert anonymize(text, entities=list_entities(text))[0] == "EB1/PE de São Roque L... A... R... 110 (1.º Ciclo)"
+        # cargos, firmas e serviços ficam
+        for kept in ("O Sr. Vereador disse", "FREITAS & LAURENTINA, LIMITADA", "CÂMARA MUNICIPAL DO FUNCHAL"):
+            assert anonymize(kept)[0] == kept
+    finally:
+        module.SURNAMES.difference_update({"Câmara", "Andrade", "Gouveia", "Mendonça"})
+        module.EXTRA_FIRST_NAMES.discard("Liliana")

@@ -71,7 +71,9 @@ class EurLexIngestion:
         run_parallel(celex_list, work, context=self.source_factory, workers=workers, progress=progress)
         return summary
 
-    def ingest_dates(self, start: date, end: date, *, types: str = "RLD", workers: int = 1, progress: Progress = silent) -> EurLexRunSummary:
+    def ingest_dates(
+        self, start: date, end: date, *, types: str = "RLD", workers: int = 1, progress: Progress = silent
+    ) -> EurLexRunSummary:
         """Atos publicados no Jornal Oficial entre duas datas (inclusive)."""
         discovered = self.source_factory().discover(start, end, types=types)
         progress(f"{start.isoformat()} a {end.isoformat()}: {len(discovered)} ato(s) no Jornal Oficial")

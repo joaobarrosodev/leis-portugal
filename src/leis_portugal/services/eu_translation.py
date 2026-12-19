@@ -136,7 +136,7 @@ def parse_translation(text: str) -> tuple[str, str | None, str]:
     if not match:
         raise ValueError("A tradução tem de começar por 'título: …', opcionalmente 'resumo: …', e '---'.")
     summary = (match.group("summary") or "").strip() or None
-    return match.group("title").strip(), summary, text[match.end():].strip()
+    return match.group("title").strip(), summary, text[match.end() :].strip()
 
 
 def translated_record(data: dict, translation: str, *, translator: str, today: date) -> tuple[LegalRecord, str]:

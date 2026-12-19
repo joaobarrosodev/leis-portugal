@@ -222,7 +222,9 @@ class CellarXhtmlMarkdownConverter:
                     pending.clear()
 
                 for child in element.children:
-                    if isinstance(child, Tag) and (child.name in {"p", "table"} or self._has_block_children(child) or "grid-container" in set(child.get("class", []))):
+                    if isinstance(child, Tag) and (
+                        child.name in {"p", "table"} or self._has_block_children(child) or "grid-container" in set(child.get("class", []))
+                    ):
                         flush()
                         process_element(child)
                     else:
@@ -373,7 +375,9 @@ class CellarXhtmlMarkdownConverter:
     def _table_to_markdown(self, table: Tag, source_url: str | None) -> list[str]:
         rows: list[list[str]] = []
         for row in table.find_all("tr"):
-            cells = [self._normalize_block_text(self._inline_text(cell, source_url)) for cell in row.find_all(["td", "th"], recursive=False)]
+            cells = [
+                self._normalize_block_text(self._inline_text(cell, source_url)) for cell in row.find_all(["td", "th"], recursive=False)
+            ]
             if any(cells):
                 rows.append(cells)
         if not rows:

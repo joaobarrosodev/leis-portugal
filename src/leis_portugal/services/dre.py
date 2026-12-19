@@ -178,7 +178,9 @@ class DreIngestion:
                 if ref:
                     refs.append(ref)
                 else:
-                    failures.append({"ref": json.dumps(item, ensure_ascii=False)[:200], "motivo": "metadados_em_falta", "error": "Sem LinkSitemap"})
+                    failures.append(
+                        {"ref": json.dumps(item, ensure_ascii=False)[:200], "motivo": "metadados_em_falta", "error": "Sem LinkSitemap"}
+                    )
         return list(dict.fromkeys(refs)), failures
 
     def ingest_dates_parallel(
