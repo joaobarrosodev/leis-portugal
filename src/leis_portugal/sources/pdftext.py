@@ -71,7 +71,7 @@ def extract(content: bytes, *, pages_filter: Callable[[list[str]], list[str]] | 
     marker = re.match(r"%%PAGINAS (\d+) (\d+) (\d+)\n", raw)
     if marker:
         pages, ocr_pages, empty_pages = (int(value) for value in marker.groups())
-        raw = raw[marker.end():]
+        raw = raw[marker.end() :]
     if pages_filter is not None:
         raw = "\f".join(pages_filter(raw.split("\f")))
     text = clean_pdf_text(raw)

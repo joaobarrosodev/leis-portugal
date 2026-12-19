@@ -36,18 +36,52 @@ PDF_ONLY = "não está disponível em formato eletrónico"
 
 # Colunas da tabela `documentos`, pela ordem de exportação. As listas ficam como JSON no SQLite.
 DOCUMENT_COLUMNS = (
-    "id", "title", "summary", "jurisdiction", "territory", "document_type", "document_type_label",
-    "official_number", "official_date", "publication_date", "legal_status", "language",
-    "version_kind", "consolidation_date", "version_count", "text_quality", "article_count",
-    "eli", "dre", "celex", "gazette", "publication_reference", "series", "pdf_url", "official_url",
-    "issuing_authority", "subjects", "retrieved_at", "path",
+    "id",
+    "title",
+    "summary",
+    "jurisdiction",
+    "territory",
+    "document_type",
+    "document_type_label",
+    "official_number",
+    "official_date",
+    "publication_date",
+    "legal_status",
+    "language",
+    "version_kind",
+    "consolidation_date",
+    "version_count",
+    "text_quality",
+    "article_count",
+    "eli",
+    "dre",
+    "celex",
+    "gazette",
+    "publication_reference",
+    "series",
+    "pdf_url",
+    "official_url",
+    "issuing_authority",
+    "subjects",
+    "retrieved_at",
+    "path",
 )
 LIST_COLUMNS = frozenset({"issuing_authority", "subjects"})
 INTEGER_COLUMNS = frozenset({"version_count", "article_count"})
 RELATION_COLUMNS = ("source_id", "type", "target", "target_id", "date", "label")
 CATALOG_COLUMNS = (
-    "id", "title", "document_type", "official_number", "publication_date", "legal_status", "text_quality",
-    "version_count", "article_count", "eli", "official_url", "path",
+    "id",
+    "title",
+    "document_type",
+    "official_number",
+    "publication_date",
+    "legal_status",
+    "text_quality",
+    "version_count",
+    "article_count",
+    "eli",
+    "official_url",
+    "path",
 )
 
 
@@ -130,8 +164,10 @@ class TargetResolver:
         for document in documents:
             if document.get("jurisdiction") in ("portugal", "regional"):
                 key = diploma_key(
-                    document.get("document_type"), document.get("official_number"),
-                    publication_date=document.get("publication_date"), territory=document.get("territory"),
+                    document.get("document_type"),
+                    document.get("official_number"),
+                    publication_date=document.get("publication_date"),
+                    territory=document.get("territory"),
                 )
                 self.diplomas.add(document["id"], key, publication_date=document.get("publication_date"), series=document.get("series"))
 

@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 
 from leis_portugal.cli import main
-from leis_portugal.services.anonimizacao import PublicNames, anonymize, initials, remove_identifiers
+from leis_portugal.services.anonimizacao import PublicNames, anonymize, initials, list_entities, remove_identifiers
 
 
 def spans(text: str, *names: str) -> list[tuple[int, int, str]]:
@@ -176,3 +176,40 @@ def test_lista_de_nomes_em_qualquer_sitio():
     text = "Ficou provado que Joaquim Ferreira Leite entregou o dinheiro. Depois, Maria da Conceição Rosa assinou."
     clean, _ = anonymize(text)
     assert clean == "Ficou provado que J... F... L... entregou o dinheiro. Depois, M... C... R... assinou."
+
+
+def test_outros_identificadores():
+    text = (
+        "Utente n.º 123456789, carta de condução n.º L-1234567 1, nascido a 11 de Abril de 1989 e o irmão nascido em "
+        "03/05/1990; acedeu do IP 192.168.10.20. O prédio inscrito na matriz predial urbana da freguesia de X sob o "
+        "artigo 1234 e descrito na Conservatória do Registo Predial de Y sob o n.º 567/19980101; o artigo rústico 89. "
+        "Beneficiário n.º 11223344556, número mecanográfico 4521, licença de uso e porte de arma n.º C12345/2010. "
+        "Nos termos do artigo 1305.º do Código Civil e do artigo 21.º, n.º 1."
+    )
+    clean, found = remove_identifiers(text)
+    for value in (
+        "123456789",
+        "1234567",
+        "Abril de 1989",
+        "03/05/1990",
+        "192.168.10.20",
+        "1234 e",
+        "567/19980101",
+        "rústico 89",
+        "11223344556",
+        "4521",
+        "C12345/2010",
+    ):
+        assert value not in clean, value
+    assert "artigo 1305.º do Código Civil e do artigo 21.º, n.º 1." in clean
+    assert "nascido a ..." in clean
+
+
+def test_restos_de_nomes_e_cargos():
+    text = (
+        "Nomeados: A... J... S... de Abreu Sepúlveda Monteiro e 'Manuel dos\nSantos Alves. "
+        "Disse o Sr. Assessor do Desporto Prof. Jaime Sousa que sim; esteve o Senhor doutor Amândio Veiga."
+    )
+    clean, _ = anonymize(text, entities=list_entities(text))
+    for word in ("Sepúlveda", "Santos Alves", "Sousa", "Veiga"):
+        assert word not in clean, word

@@ -28,9 +28,7 @@ from leis_portugal.sources.dre.sitemap import SITEMAP_INDEX
 BASE = f"{DRE_BASE_URL}/dr"
 SITEMAP_CONSOLIDATED = "https://files.diariodarepublica.pt/sitemap/legislacao-consolidada-sitemap-1.xml"
 
-_CALL_DATA_ACTION = re.compile(
-    r'callDataAction\s*\(\s*"([^"]+)"\s*,\s*(?:"[0-9a-f-]{36}"\s*,\s*)?"([^"]+)"\s*,\s*"([^"]+)"'
-)
+_CALL_DATA_ACTION = re.compile(r'callDataAction\s*\(\s*"([^"]+)"\s*,\s*(?:"[0-9a-f-]{36}"\s*,\s*)?"([^"]+)"\s*,\s*"([^"]+)"')
 _CSRF_PATTERNS = (
     r'AnonymousCSRFToken\s*=\s*"([^"]+)"',
     r'"X-CSRFToken","([^"]+)"',
@@ -158,9 +156,7 @@ class DreSession:
             "screenData": {"variables": variables},
             "clientVariables": {},
         }
-        response = self.http.post(
-            url, json=body, headers={"X-CSRFToken": self._csrf, "Content-Type": "application/json; charset=UTF-8"}
-        )
+        response = self.http.post(url, json=body, headers={"X-CSRFToken": self._csrf, "Content-Type": "application/json; charset=UTF-8"})
         try:
             payload = response.json()
         except ValueError as exc:
@@ -177,27 +173,76 @@ class DreSession:
 
 # Estruturas vazias que os ecrãs do DRE esperam receber de volta.
 _ASSOC_INVERSA_EMPTY = {
-    "Data": "", "Texto": "", "Sumario": "", "Diploma": "", "TipoDiploma": "", "NumeroAJ": "",
-    "NumeroDiploma": "", "LinkSitemapAnaliseJuridica": "", "DiplomaLegisId": "0", "DiplomaDGOId": "0",
-    "DiplomaRegTrabId": "0", "DiplomaLegacorId": "0", "DiplomaDGAPId": "0", "ActoSocietarioId": "0",
-    "AcordaoSTADiplomaId": "0", "ContratoPublicoId": "0",
+    "Data": "",
+    "Texto": "",
+    "Sumario": "",
+    "Diploma": "",
+    "TipoDiploma": "",
+    "NumeroAJ": "",
+    "NumeroDiploma": "",
+    "LinkSitemapAnaliseJuridica": "",
+    "DiplomaLegisId": "0",
+    "DiplomaDGOId": "0",
+    "DiplomaRegTrabId": "0",
+    "DiplomaLegacorId": "0",
+    "DiplomaDGAPId": "0",
+    "ActoSocietarioId": "0",
+    "AcordaoSTADiplomaId": "0",
+    "ContratoPublicoId": "0",
 }
 _ASSOC_DIRETA_EMPTY = {
-    "Data": "1900-01-01", "Texto": "", "AssociacaoAnaliseJuridicaId": "0", "HasLink": False,
-    "HasInversa": False, "DiplomaLinkId": "0", "Numero": "", "Tipo": "",
+    "Data": "1900-01-01",
+    "Texto": "",
+    "AssociacaoAnaliseJuridicaId": "0",
+    "HasLink": False,
+    "HasInversa": False,
+    "DiplomaLinkId": "0",
+    "Numero": "",
+    "Tipo": "",
 }
 _EMPTY_SEARCH: dict[str, Any] = {
-    "tipoConteudo": {"List": [], "EmptyListItem": ""}, "serie": {"List": [], "EmptyListItem": ""},
-    "numero": "", "ano": "0", "suplemento": "0", "dataPublicacao": "",
-    "dataPublicacaoDe": "1900-01-01", "dataPublicacaoAte": "1900-01-01", "parte": "", "apendice": "",
-    "fasciculo": "", "tipo": {"List": [], "EmptyListItem": ""}, "emissor": {"List": [], "EmptyListItem": ""},
-    "texto": "", "sumario": "", "entidadeProponente": {"List": [], "EmptyListItem": ""}, "numeroDR": "",
-    "paginaInicial": "0", "paginaFinal": "0", "dataAssinatura": "", "dataDistribuicao": "",
-    "entidadePrincipal": {"List": [], "EmptyListItem": ""}, "entidadeEmitente": {"List": [], "EmptyListItem": ""},
-    "docType": "", "proferido": "", "processo": "", "assunto": "", "recorrente": "", "recorrido": "",
-    "relator": "", "empresa": "", "concelho": "", "nif": "", "anuncio": "", "numeroDoc": "",
-    "DataAssinaturaDe": "1900-01-01", "DataAssinaturaAte": "1900-01-01", "DataDistribuicaoDe": "1900-01-01",
-    "DataDistribuicaoAte": "1900-01-01", "semestre": "", "IsLegConsolidadaSelected": False, "IsFromData": False,
+    "tipoConteudo": {"List": [], "EmptyListItem": ""},
+    "serie": {"List": [], "EmptyListItem": ""},
+    "numero": "",
+    "ano": "0",
+    "suplemento": "0",
+    "dataPublicacao": "",
+    "dataPublicacaoDe": "1900-01-01",
+    "dataPublicacaoAte": "1900-01-01",
+    "parte": "",
+    "apendice": "",
+    "fasciculo": "",
+    "tipo": {"List": [], "EmptyListItem": ""},
+    "emissor": {"List": [], "EmptyListItem": ""},
+    "texto": "",
+    "sumario": "",
+    "entidadeProponente": {"List": [], "EmptyListItem": ""},
+    "numeroDR": "",
+    "paginaInicial": "0",
+    "paginaFinal": "0",
+    "dataAssinatura": "",
+    "dataDistribuicao": "",
+    "entidadePrincipal": {"List": [], "EmptyListItem": ""},
+    "entidadeEmitente": {"List": [], "EmptyListItem": ""},
+    "docType": "",
+    "proferido": "",
+    "processo": "",
+    "assunto": "",
+    "recorrente": "",
+    "recorrido": "",
+    "relator": "",
+    "empresa": "",
+    "concelho": "",
+    "nif": "",
+    "anuncio": "",
+    "numeroDoc": "",
+    "DataAssinaturaDe": "1900-01-01",
+    "DataAssinaturaAte": "1900-01-01",
+    "DataDistribuicaoDe": "1900-01-01",
+    "DataDistribuicaoAte": "1900-01-01",
+    "semestre": "",
+    "IsLegConsolidadaSelected": False,
+    "IsFromData": False,
     "DescritorList": {"List": [], "EmptyListItem": ""},
 }
 
@@ -210,24 +255,63 @@ def _consolidated_screen(tipo: str, ano: int, frag_id: str, legis_id: str, when:
     do índice vai vazia: o pedido do site com o índice tem vários MB.
     """
     return {
-        "HasJurisprudenciaAssociadaVar": True, "DiplomaLegisId": legis_id, "IsRended": True,
-        "ShowFragAlteracoes": False, "ShowFragDiferencas": False, "DiplomaFragId": frag_id,
-        "DataSelecionada": when, "FragmentoVersaoId": "0", "ELI_HTML": "", "hasFragIdLink": False,
-        "Ano": ano, "DataAux": when, "Mensagem": {"Texto": "", "IsActive": False, "AlertId": ""},
-        "TituloComFragmento": "", "Description": "", "ShowRevogados": True, "LoadFiltro": False,
-        "FragVersaoIndice": "0", "ShowZoom": False, "CurrentZoom": "1", "IsPageTracked": True,
-        "FragmentoVersaoIdAux": "0", "IndexLinhaToScrollId": "", "IsShowConteudoRelacionado": True,
-        "ShowZoomButtons": True, "TituloAux": "",
+        "HasJurisprudenciaAssociadaVar": True,
+        "DiplomaLegisId": legis_id,
+        "IsRended": True,
+        "ShowFragAlteracoes": False,
+        "ShowFragDiferencas": False,
+        "DiplomaFragId": frag_id,
+        "DataSelecionada": when,
+        "FragmentoVersaoId": "0",
+        "ELI_HTML": "",
+        "hasFragIdLink": False,
+        "Ano": ano,
+        "DataAux": when,
+        "Mensagem": {"Texto": "", "IsActive": False, "AlertId": ""},
+        "TituloComFragmento": "",
+        "Description": "",
+        "ShowRevogados": True,
+        "LoadFiltro": False,
+        "FragVersaoIndice": "0",
+        "ShowZoom": False,
+        "CurrentZoom": "1",
+        "IsPageTracked": True,
+        "FragmentoVersaoIdAux": "0",
+        "IndexLinhaToScrollId": "",
+        "IsShowConteudoRelacionado": True,
+        "ShowZoomButtons": True,
+        "TituloAux": "",
         "TipoConteudosBools": {
             key: False
-            for key in ("AcordaosSTA", "Atos1", "Atos2", "AtosSocietarios", "DGAP", "DGODOUT",
-                        "DiarioRepublica", "Jurisprudencia", "Legacor", "REGTRAB")
+            for key in (
+                "AcordaosSTA",
+                "Atos1",
+                "Atos2",
+                "AtosSocietarios",
+                "DGAP",
+                "DGODOUT",
+                "DiarioRepublica",
+                "Jurisprudencia",
+                "Legacor",
+                "REGTRAB",
+            )
         },
-        "EmissorVar": "", "PesquisaAvancada_Struct": _EMPTY_SEARCH, "IsPrint": False,
-        "IsLoadingPDFConsolidacao": False, "Comes": "", "WithConteudoRevogado": True, "ModificanteFragId": "0",
-        "IndiceList": {"List": [], "EmptyListItem": {}}, "IsFiltrar": False, "WithAlteracoes": True,
-        "SumarioAux": "", "Tipo": tipo, "_tipoInDataFetchStatus": 1, "Key": f"{ano}-{frag_id}",
-        "_keyInDataFetchStatus": 1, "GetDiplomaFragByIdAndApplicationSetting": header or {},
+        "EmissorVar": "",
+        "PesquisaAvancada_Struct": _EMPTY_SEARCH,
+        "IsPrint": False,
+        "IsLoadingPDFConsolidacao": False,
+        "Comes": "",
+        "WithConteudoRevogado": True,
+        "ModificanteFragId": "0",
+        "IndiceList": {"List": [], "EmptyListItem": {}},
+        "IsFiltrar": False,
+        "WithAlteracoes": True,
+        "SumarioAux": "",
+        "Tipo": tipo,
+        "_tipoInDataFetchStatus": 1,
+        "Key": f"{ano}-{frag_id}",
+        "_keyInDataFetchStatus": 1,
+        "GetDiplomaFragByIdAndApplicationSetting": header or {},
     }
 
 
@@ -251,17 +335,21 @@ class DreClient:
     def documents_by_date(self, iso_date: str) -> list[dict[str, Any]]:
         """Todos os documentos da 1.ª Série publicados numa data."""
         return [
-            document
-            for issue in self.issues_by_date(iso_date)
-            for document in ((issue.get("DiplomaLegiList") or {}).get("List") or [])
+            document for issue in self.issues_by_date(iso_date) for document in ((issue.get("DiplomaLegiList") or {}).get("List") or [])
         ]
 
     def published_detail(self, ref: str) -> dict[str, Any]:
         tipo, key = split_sitemap_ref(ref)
         data = self.session.call(
             "published_detail",
-            {"Tipo": tipo, "_tipoInDataFetchStatus": 1, "Key": key, "_keyInDataFetchStatus": 1,
-             "ParteId": "0", "_parteIdInDataFetchStatus": 1},
+            {
+                "Tipo": tipo,
+                "_tipoInDataFetchStatus": 1,
+                "Key": key,
+                "_keyInDataFetchStatus": 1,
+                "ParteId": "0",
+                "_parteIdInDataFetchStatus": 1,
+            },
         )
         detail = data.get("DetalheConteudo")
         # Uma chave desconhecida devolve um registo "por omissão" (Id 0, 1900-01-01).
@@ -278,25 +366,43 @@ class DreClient:
         return self.session.call(
             "associations",
             {
-                "MaxRecordsInversas": 1000, "MaxRecordsDiretas": 1000,
+                "MaxRecordsInversas": 1000,
+                "MaxRecordsDiretas": 1000,
                 "TableValuesInversas": {"List": [], "EmptyListItem": {"Data": "", "Diploma": "", "Link": "", "Texto": ""}},
                 "TableValuesDiretas": {"List": [], "EmptyListItem": {"Data": "", "Diploma": "", "Texto": ""}},
-                "StartIndex": 0, "IsListaCompleta": True, "StartIndexInversas": 0,
+                "StartIndex": 0,
+                "IsListaCompleta": True,
+                "StartIndexInversas": 0,
                 "InversasAuxList": {"List": [], "EmptyListItem": _ASSOC_INVERSA_EMPTY},
                 "DiretasAuxList": {"List": [], "EmptyListItem": _ASSOC_DIRETA_EMPTY},
-                "IsWordExportAux": False, "IsExcelExportAux": False, "IsRendered": True, "IsDone": False,
-                "ListaCompletaDiretas": False, "ListaCompletaInversas": False,
-                "TipoAssociacaoId": association_id, "_tipoAssociacaoIdInDataFetchStatus": 1,
-                "ConteudoId": key.rsplit("-", 1)[-1], "_conteudoIdInDataFetchStatus": 1,
-                "IsFrom": "AJ", "_isFromInDataFetchStatus": 1,
-                "IsWordExport": False, "_isWordExportInDataFetchStatus": 1,
-                "TipoExportacao": "", "_tipoExportacaoInDataFetchStatus": 1,
-                "Titulo": "", "_tituloInDataFetchStatus": 1,
-                "IsExcelExport": False, "_isExcelExportInDataFetchStatus": 1,
-                "Tipo": "modificacoes", "_tipoInDataFetchStatus": 1,
-                "Key": key, "_keyInDataFetchStatus": 1,
-                "IsPrint": False, "_isPrintInDataFetchStatus": 1,
-                "DataPublicacao": "1900-01-01", "_dataPublicacaoInDataFetchStatus": 1,
+                "IsWordExportAux": False,
+                "IsExcelExportAux": False,
+                "IsRendered": True,
+                "IsDone": False,
+                "ListaCompletaDiretas": False,
+                "ListaCompletaInversas": False,
+                "TipoAssociacaoId": association_id,
+                "_tipoAssociacaoIdInDataFetchStatus": 1,
+                "ConteudoId": key.rsplit("-", 1)[-1],
+                "_conteudoIdInDataFetchStatus": 1,
+                "IsFrom": "AJ",
+                "_isFromInDataFetchStatus": 1,
+                "IsWordExport": False,
+                "_isWordExportInDataFetchStatus": 1,
+                "TipoExportacao": "",
+                "_tipoExportacaoInDataFetchStatus": 1,
+                "Titulo": "",
+                "_tituloInDataFetchStatus": 1,
+                "IsExcelExport": False,
+                "_isExcelExportInDataFetchStatus": 1,
+                "Tipo": "modificacoes",
+                "_tipoInDataFetchStatus": 1,
+                "Key": key,
+                "_keyInDataFetchStatus": 1,
+                "IsPrint": False,
+                "_isPrintInDataFetchStatus": 1,
+                "DataPublicacao": "1900-01-01",
+                "_dataPublicacaoInDataFetchStatus": 1,
             },
         )
 
@@ -306,16 +412,39 @@ class DreClient:
         parts = key.rsplit("-", 2)
         numero, ano, conteudo_id = parts if len(parts) == 3 else ("", "", key.rsplit("-", 1)[-1])
         variables: dict[str, Any] = {
-            "Associacao": "informacoes-gerais", "_associacaoInDataFetchStatus": 1,
-            "Tipo": tipo, "_tipoInDataFetchStatus": 1, "Key": key, "_keyInDataFetchStatus": 1,
-            "ConteudoId": conteudo_id, "Numero": numero, "Year": int(ano) if ano.isdigit() else 0,
-            "TipoAssociacaoIdAux": "0", "HasAssociacoesEcra": True, "DiplomaFragId": "0", "IsRended": True,
-            "DiplomaLegisId": "0", "DiplomaDGOId": "0", "DiplomaRegTrabId": "0", "DiplomaLegacorId": "0",
-            "DiplomaDGAPId": "0", "TipoAssociacaoId": "0", "AssociacaoAnaliseJuridicaId": "0",
-            "IsWordExport": False, "IsExcelExport": False, "TipoExportacao": "", "CountEcra": 0,
-            "HasJurisprudenciaAssociadaVar": False, "IsDiretaChecked": True, "IsInversaChecked": True,
-            "AssociacoesCounter": 0, "IsPageTracked": True, "IsShowConteudoRelacionado": True, "Print": False,
-            "TotalAssociacoes": 0, "HasAssociacoesFetched": False,
+            "Associacao": "informacoes-gerais",
+            "_associacaoInDataFetchStatus": 1,
+            "Tipo": tipo,
+            "_tipoInDataFetchStatus": 1,
+            "Key": key,
+            "_keyInDataFetchStatus": 1,
+            "ConteudoId": conteudo_id,
+            "Numero": numero,
+            "Year": int(ano) if ano.isdigit() else 0,
+            "TipoAssociacaoIdAux": "0",
+            "HasAssociacoesEcra": True,
+            "DiplomaFragId": "0",
+            "IsRended": True,
+            "DiplomaLegisId": "0",
+            "DiplomaDGOId": "0",
+            "DiplomaRegTrabId": "0",
+            "DiplomaLegacorId": "0",
+            "DiplomaDGAPId": "0",
+            "TipoAssociacaoId": "0",
+            "AssociacaoAnaliseJuridicaId": "0",
+            "IsWordExport": False,
+            "IsExcelExport": False,
+            "TipoExportacao": "",
+            "CountEcra": 0,
+            "HasJurisprudenciaAssociadaVar": False,
+            "IsDiretaChecked": True,
+            "IsInversaChecked": True,
+            "AssociacoesCounter": 0,
+            "IsPageTracked": True,
+            "IsShowConteudoRelacionado": True,
+            "Print": False,
+            "TotalAssociacoes": 0,
+            "HasAssociacoesFetched": False,
         }
         element_type = self.session.call("aj_element_type", variables)
         if element_type.get("IsNullElementType"):
@@ -351,14 +480,24 @@ class DreClient:
         data = self.session.call(
             "cons_timeline",
             {
-                "DiplomaLegisId": legis_id, "_diplomaLegisIdInDataFetchStatus": 1,
-                "DiplomaFragId": frag_id, "_diplomaFragIdInDataFetchStatus": 1,
-                "Data": "2100-01-01", "_dataInDataFetchStatus": 1,
-                "ModificanteFragId": "0", "_modificanteFragIdInDataFetchStatus": 1,
+                "DiplomaLegisId": legis_id,
+                "_diplomaLegisIdInDataFetchStatus": 1,
+                "DiplomaFragId": frag_id,
+                "_diplomaFragIdInDataFetchStatus": 1,
+                "Data": "2100-01-01",
+                "_dataInDataFetchStatus": 1,
+                "ModificanteFragId": "0",
+                "_modificanteFragIdInDataFetchStatus": 1,
                 "Modificacoes": {"List": [], "EmptyListItem": {}},
-                "IsRendered": True, "IsRenderingFragmentoVersao": False, "IsLoadingChangesForNewDate": False,
-                "ShowAllAlteracoes": True, "SelectedDiploLegisId": "0", "SelectedDataValidacao": "1900-01-01",
-                "SelectedModificanteFragId": "0", "ModificanteFragIdAux": "", "DataAux": "2100-01-01",
+                "IsRendered": True,
+                "IsRenderingFragmentoVersao": False,
+                "IsLoadingChangesForNewDate": False,
+                "ShowAllAlteracoes": True,
+                "SelectedDiploLegisId": "0",
+                "SelectedDataValidacao": "1900-01-01",
+                "SelectedModificanteFragId": "0",
+                "ModificanteFragIdAux": "",
+                "DataAux": "2100-01-01",
             },
         )
         return (data.get("ModificacoesList") or {}).get("List") or []

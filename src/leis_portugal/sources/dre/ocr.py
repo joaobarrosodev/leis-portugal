@@ -55,9 +55,7 @@ def parse(tsv: str) -> list[Line]:
 
 # Uma linha que passa o meio da página com folga ocupa as duas colunas.
 WIDE = 0.6
-_RUNNING_HEAD = re.compile(
-    r"S[ÉE]RIE|DI[ÁA]RIO\s+DO\s+GOV|N[ÚU]MERO|^\d{1,4}$|^\d{1,2}\s+DE\s+[A-ZÇ]{3,}\s+DE\s+\S{2,4}$", re.IGNORECASE
-)
+_RUNNING_HEAD = re.compile(r"S[ÉE]RIE|DI[ÁA]RIO\s+DO\s+GOV|N[ÚU]MERO|^\d{1,4}$|^\d{1,2}\s+DE\s+[A-ZÇ]{3,}\s+DE\s+\S{2,4}$", re.IGNORECASE)
 _PRINTER = re.compile(r"IMPRENSA\s+NACIONAL", re.IGNORECASE)
 # Os pedaços de uma linha têm o centro a menos de 0,45 da altura de uma linha.
 ROW = 0.45
@@ -78,7 +76,8 @@ def reading_order(lines: list[Line]) -> list[Line]:
     for page in sorted({line.page for line in lines}):
         on_page = sorted((line for line in lines if line.page == page), key=lambda line: (line.y0, line.x0))
         on_page = [
-            line for line in on_page
+            line
+            for line in on_page
             if not (line.y1 < 0.07 and _RUNNING_HEAD.search(line.text)) and not (line.y0 > 0.9 and _PRINTER.search(line.text))
         ]
         # O cabeçalho do número: o título «DIÁRIO DO GOVERNO» e, por baixo, as caixas do preço e das assinaturas.
@@ -118,8 +117,10 @@ def _rows(lines: list[Line]) -> list[Line]:
     for line in sorted(lines, key=lambda line: ((line.y0 + line.y1) / 2, line.x0)):
         middle = (line.y0 + line.y1) / 2
         row = rows[-1] if rows else None
-        if row and abs(middle - sum((item.y0 + item.y1) / 2 for item in row) / len(row)) < tolerance and all(
-            line.x0 >= item.x1 - 0.005 or line.x1 <= item.x0 + 0.005 for item in row
+        if (
+            row
+            and abs(middle - sum((item.y0 + item.y1) / 2 for item in row) / len(row)) < tolerance
+            and all(line.x0 >= item.x1 - 0.005 or line.x1 <= item.x0 + 0.005 for item in row)
         ):
             row.append(line)
         else:
@@ -127,10 +128,16 @@ def _rows(lines: list[Line]) -> list[Line]:
     merged: list[Line] = []
     for row in rows:
         row.sort(key=lambda line: line.x0)
-        merged.append(Line(
-            row[0].page, min(item.x0 for item in row), min(item.y0 for item in row), max(item.x1 for item in row),
-            max(item.y1 for item in row), " ".join(item.text for item in row),
-        ))
+        merged.append(
+            Line(
+                row[0].page,
+                min(item.x0 for item in row),
+                min(item.y0 for item in row),
+                max(item.x1 for item in row),
+                max(item.y1 for item in row),
+                " ".join(item.text for item in row),
+            )
+        )
     return merged
 
 
@@ -141,10 +148,33 @@ def _plain(text: str) -> str:
 
 _TITLE = re.compile(r"^(?P<kind>[a-z][a-z! -]{1,45}?)\s*n\W{0,3}[o0]?\W{0,3}(?P<number>\d[\d .:]*\d|\d)\s*\.?$")
 _KINDS = (
-    "lei", "creto", "portaria", "despacho", "rectifica", "retifica", "aviso", "resolu", "decis", "acord", "assento",
-    "edital", "instru", "regulamento", "alvara", "carta", "parecer", "declara", "contrato", "conven", "tratado",
+    "lei",
+    "creto",
+    "portaria",
+    "despacho",
+    "rectifica",
+    "retifica",
+    "aviso",
+    "resolu",
+    "decis",
+    "acord",
+    "assento",
+    "edital",
+    "instru",
+    "regulamento",
+    "alvara",
+    "carta",
+    "parecer",
+    "declara",
+    "contrato",
+    "conven",
+    "tratado",
     # erros do OCR no título: «Deoreto-lel», «Lci», «Ler», «Le!»
-    "reto", "lel", "lci", "ler", "le!",
+    "reto",
+    "lel",
+    "lci",
+    "ler",
+    "le!",
 )
 _HEADER = re.compile(
     r"^(?:minist|direc|repart|gabinete|secretaria|subsecretariado|inspec|presid|comiss|junta|servi|administra|"
@@ -183,10 +213,7 @@ def _bounds(lines: list[Line]) -> dict[tuple[int, str], tuple[float, float]]:
         key = (line.page, _column(line))
         starts.setdefault(key, []).append(line.x0)
         ends.setdefault(key, []).append(line.x1)
-    return {
-        key: (sorted(starts[key])[len(starts[key]) // 5], sorted(ends[key])[(4 * len(ends[key])) // 5])
-        for key in starts
-    }
+    return {key: (sorted(starts[key])[len(starts[key]) // 5], sorted(ends[key])[(4 * len(ends[key])) // 5]) for key in starts}
 
 
 def _centered(line: Line, bounds: dict[tuple[int, str], tuple[float, float]]) -> bool:
@@ -240,12 +267,10 @@ def cut(lines: list[Line], official_number: str) -> list[Line] | None:
     if not wanted:
         return None
     bounds = _bounds(lines)
-    start = next(
-        (index for index, line in enumerate(lines) if title_number(line.text) == wanted and _centered(line, bounds)), None
-    )
+    start = next((index for index, line in enumerate(lines) if title_number(line.text) == wanted and _centered(line, bounds)), None)
     if start is None:
         return None
-    end = next((index for index in range(start + 1, len(lines)) if _boundary(lines[index], bounds, lines[start + 1:index])), len(lines))
+    end = next((index for index in range(start + 1, len(lines)) if _boundary(lines[index], bounds, lines[start + 1 : index])), len(lines))
     # O cabeçalho do ministério (e da direcção, repartição…, às vezes em duas linhas) é do diploma
     # seguinte: corta-se na primeira linha de cabeçalho das últimas, sem passar por uma frase acabada.
     keep = end
@@ -257,10 +282,11 @@ def cut(lines: list[Line], official_number: str) -> list[Line] | None:
         elif text.endswith((".", ";", ":")) or _CLOSING.search(_plain(text)):
             break
     end = keep
-    body = lines[start + 1:end]
+    body = lines[start + 1 : end]
     # No fim, o rodapé e os restos da vinheta («coccico», «DEC»): linhas curtas sem uma palavra com vogal e consoante.
     while body and (
-        _FOOTER.search(_plain(body[-1].text)) or not re.search(r"\w", body[-1].text)
+        _FOOTER.search(_plain(body[-1].text))
+        or not re.search(r"\w", body[-1].text)
         or (len(body[-1].text.strip()) <= 10 and not re.search(r"[A-Za-zÀ-ÿ]{2,}[.;:]$", body[-1].text.strip()))
     ):
         body.pop()
@@ -327,10 +353,13 @@ def _side_by_side(lines: list[Line]) -> int:
     As células curtas dos quadros não contam."""
     count = 0
     for index, line in enumerate(lines):
-        for other in lines[max(0, index - 6):index + 7]:
+        for other in lines[max(0, index - 6) : index + 7]:
             if (
-                other is not line and other.page == line.page and _column(other) == _column(line)
-                and abs(other.y0 - line.y0) < 0.004 and (other.x0 >= line.x1 or other.x1 <= line.x0)
+                other is not line
+                and other.page == line.page
+                and _column(other) == _column(line)
+                and abs(other.y0 - line.y0) < 0.004
+                and (other.x0 >= line.x1 or other.x1 <= line.x0)
                 and min(line.width, other.width) >= TEXT_WIDTH
             ):
                 count += 1

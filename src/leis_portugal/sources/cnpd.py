@@ -200,7 +200,9 @@ def missing_at_source(content: SourceContent) -> bool:
 def to_document(item: Listed, content: SourceContent) -> SourceDocument:
     decision_type = item.decision_type
     number = item.number
-    title = f"{decision_type.label} da CNPD n.º {number}" if number else f"{decision_type.label} da CNPD ({item.heading or item.download_id})"
+    title = (
+        f"{decision_type.label} da CNPD n.º {number}" if number else f"{decision_type.label} da CNPD ({item.heading or item.download_id})"
+    )
     is_pdf = content.content[:4] == b"%PDF" or (content.media_type == "application/pdf" and not content.content.startswith(WORD_MAGIC))
     extracted = extract(content.content) if is_pdf else None
     text = extracted.text if extracted else None

@@ -228,7 +228,21 @@ def parse_initiatives(content: bytes) -> list[dict]:
 
 _W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 _FALLBACK = "{http://schemas.openxmlformats.org/markup-compatibility/2006}Fallback"
-_ROMAN_VALUES = ((1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"), (50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i"))
+_ROMAN_VALUES = (
+    (1000, "m"),
+    (900, "cm"),
+    (500, "d"),
+    (400, "cd"),
+    (100, "c"),
+    (90, "xc"),
+    (50, "l"),
+    (40, "xl"),
+    (10, "x"),
+    (9, "ix"),
+    (5, "v"),
+    (4, "iv"),
+    (1, "i"),
+)
 
 
 def _roman(value: int) -> str:
@@ -293,7 +307,9 @@ class _Numbering:
                 properties = style.find(f"{_W}pPr")
                 numbering_properties = properties.find(f"{_W}numPr") if properties is not None else None
                 self.styles[style.get(f"{_W}styleId", "")] = (
-                    _val(numbering_properties, "numId"), _val(numbering_properties, "ilvl"), _val(style, "basedOn"),
+                    _val(numbering_properties, "numId"),
+                    _val(numbering_properties, "ilvl"),
+                    _val(style, "basedOn"),
                 )
 
     def _from_style(self, style: str | None) -> tuple[str | None, str | None]:
@@ -425,9 +441,7 @@ class ExtractedText:
 
 # Códigos de campo do Word que o textutil deixa no texto de um .doc: a instrução de uma ligação
 # (`HYPERLINK "url" \h`, seguida do texto que se vê) e o `\* MERGEFORMAT`.
-_LINK_FIELD = re.compile(
-    r'[ \t]*HYPERLINK[ \t]+(?:\\l[ \t]+)?(?:"[^"\n]*"|[^\s"]+)(?:[ \t]+\\[a-z](?:[ \t]+"[^"\n]*")?)*[ \t]?'
-)
+_LINK_FIELD = re.compile(r'[ \t]*HYPERLINK[ \t]+(?:\\l[ \t]+)?(?:"[^"\n]*"|[^\s"]+)(?:[ \t]+\\[a-z](?:[ \t]+"[^"\n]*")?)*[ \t]?')
 _MERGEFORMAT = re.compile(r"[ \t]*\\\*[ \t]*MERGEFORMAT[ \t]*")
 # Campos de numeração automática (o número do artigo, do quadro): o textutil não os calcula.
 NUMBER_FIELD = re.compile(r"\b(?:AUTONUM(?:LGL|OUT)?|LISTNUM|SEQ[ \t]+\S+)\b")
@@ -462,7 +476,9 @@ def document_text(content: SourceContent) -> ExtractedText:
         if extracted and extracted.ocr_pages:
             notes.append(f"Texto obtido por OCR em {extracted.ocr_pages} de {extracted.pages} página(s): pode ter erros de reconhecimento.")
         if extracted and extracted.empty_pages:
-            notes.append(f"Texto incompleto: {extracted.empty_pages} de {extracted.pages} página(s) do PDF sem texto (digitalização sem OCR).")
+            notes.append(
+                f"Texto incompleto: {extracted.empty_pages} de {extracted.pages} página(s) do PDF sem texto (digitalização sem OCR)."
+            )
             warnings.append("Texto incompleto: páginas digitalizadas sem OCR.")
         text = reflow(extracted.text) if extracted and extracted.text else None
         return ExtractedText(text, "pdf", notes, warnings)
@@ -537,7 +553,9 @@ class ParlamentoClient:
                 return SourceContent(url=original, content=content, media_type=media_type, sha256=sha256(content))
         response = self.http.get(url)
         return SourceContent(
-            url=url, content=response.content, media_type=response.headers.get("Content-Type", "application/octet-stream"),
+            url=url,
+            content=response.content,
+            media_type=response.headers.get("Content-Type", "application/octet-stream"),
             sha256=sha256(response.content),
         )
 
@@ -625,7 +643,11 @@ def _votes(votes: list | None, prefix: str = "") -> list[str]:
         detail = _plain(vote.get("detalhe"))
         unanimous = (vote.get("unanime") or "").strip().lower() == "unanime"
         description = _plain(vote.get("descricao"))
-        parts = [part for part in (description, result, "por unanimidade" if unanimous and "unanim" not in detail.lower() else "", detail) if part]
+        parts = [
+            part
+            for part in (description, result, "por unanimidade" if unanimous and "unanim" not in detail.lower() else "", detail)
+            if part
+        ]
         if parts:
             lines.append(f"{prefix}  - Votação: {'. '.join(parts)}")
     return lines
@@ -696,7 +718,10 @@ def procedure_markdown(initiative: Initiative) -> list[str]:
 
 
 def to_document(
-    initiative: Initiative, text_content: SourceContent | None, *, acervo_ids: dict[str, str] | None = None,
+    initiative: Initiative,
+    text_content: SourceContent | None,
+    *,
+    acervo_ids: dict[str, str] | None = None,
 ) -> SourceDocument:
     raw = initiative.raw
     title = initiative.title
@@ -733,7 +758,9 @@ def to_document(
         if extracted.kind == "doc":
             notes.append("Texto extraído do documento Word (.doc) que a AR publica.")
     elif text_content:
-        sections.append(f"O texto não foi extraído do documento da AR ({extracted.kind if extracted else 'desconhecido'}): [{text_content.url}]({text_content.url}).")
+        sections.append(
+            f"O texto não foi extraído do documento da AR ({extracted.kind if extracted else 'desconhecido'}): [{text_content.url}]({text_content.url})."
+        )
         notes.append(f"Fonte sem texto: o documento da iniciativa ({extracted.kind if extracted else 'desconhecido'}) não deu texto.")
         warnings.append("Sem texto extraído do documento da iniciativa.")
     else:
@@ -759,7 +786,9 @@ def to_document(
         official_number=initiative.official_number,
         official_date=first_date,
         notes=notes,
-        version=Version(kind="original", label="Texto da iniciativa publicado nos dados abertos da Assembleia da República", language="por"),
+        version=Version(
+            kind="original", label="Texto da iniciativa publicado nos dados abertos da Assembleia da República", language="por"
+        ),
         identifiers=Identifiers(internal=record_id(initiative)),
         source=Source(
             id=SOURCE_ID,

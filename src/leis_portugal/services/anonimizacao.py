@@ -56,6 +56,33 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     ("telefone", re.compile(r"(?<![\d/.,-])(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?!\d|[/.,-]\d)")),
     ("matricula", re.compile(r"\b(?:[A-Z]{2}-\d{2}-\d{2}|\d{2}-[A-Z]{2}-\d{2}|\d{2}-\d{2}-[A-Z]{2}|[A-Z]{2}-\d{2}-[A-Z]{2})\b")),
     ("codigo_postal", re.compile(r"\b\d{4}-\d{3}\b")),
+    ("utente", re.compile(r"(?i:\b(?:n[úu]mero\s+de\s+utente|utente(?:\s+do\s+SNS)?|SNS)\b\D{0,20})(\d{9})\b")),
+    ("carta_conducao", re.compile(r"(?i:\bcarta\s+de\s+condu[çc][ãa]o\b\D{0,25})([A-Z]{0,2}-?\d{5,9}(?:\s?\d)?)\b")),
+    (
+        "nascimento",
+        re.compile(
+            r"(?i:\b(?:nascid[oa]s?\s+(?:a|em|no\s+dia|aos)\s+|data\s+de\s+nascimento\W{0,5}|n\.\s+(?=\d))(?:dia\s+)?)"
+            r"(\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}(?:\.?º)?\s+de\s+[A-Za-zçÇ]+\s+de\s+\d{4})"
+        ),
+    ),
+    ("ip", re.compile(r"(?i:\b(?:endere[çc]o\s+(?:de\s+)?)?IP\b\D{0,15})((?:\d{1,3}\.){3}\d{1,3})\b")),
+    (
+        "artigo_matricial",
+        re.compile(
+            r"(?i:\b(?:artigos?\s+(?:matriciais?\s+)?(?:urban[oa]s?|r[úu]stic[oa]s?|matriciais?)|inscrit[oa]s?\s+na\s+matriz[^.;\d]{0,60}?"
+            r"(?:sob\s+(?:o\s+)?)?(?:artigos?)?)\s*(?:n\.?\s?[º°o]s?\.?\s*)?)(\d[\d/-]*(?:\s*(?:,|e)\s*\d[\d/-]*)*)"
+        ),
+    ),
+    (
+        "descricao_predial",
+        re.compile(
+            r"(?i:\b(?:descrit[oa]s?\s+na\s+(?:Conservat[óo]ria|CRP)[^.;]{0,80}?|descri[çc][ãa]o\s+predial\s*)"
+            r"(?:sob\s+(?:o\s+)?)?(?:a\s+)?(?:ficha\s*)?(?:n\.?\s?[º°o]\.?\s*)?)(\d+(?:/\d+)?)"
+        ),
+    ),
+    ("beneficiario", re.compile(r"(?i:\bbenefici[áa]rio\s+(?:n\.?\s?[º°o]\.?\s*)?)(\d{6,})\b")),
+    ("mecanografico", re.compile(r"(?i:\bmecanogr[áa]fico\D{0,10})(\d{3,})\b")),
+    ("licenca_arma", re.compile(r"(?i:\blicen[çc]a\s+de\s+uso\s+e\s+porte\s+de\s+arma\D{0,25})([A-Z]?\d[\d/.-]*\d)")),
     ("imei", re.compile(r"(?i:\bIMEI\b\D{0,5})(\d{14,16})\b")),
     (
         "conta",
@@ -103,7 +130,24 @@ _COUNTRIES = set(
 ) | {"Reino Unido", "Cabo Verde", "Países Baixos", "Estados Unidos", "Estados Unidos da América", "São Tomé e Príncipe"}
 
 # Só o número é retirado, não a palavra que o anuncia (NIF, rua…): o grupo 1, quando existe.
-_KEEP_PREFIX = {"nif", "niss", "identificacao", "morada", "residencia", "imei", "conta"}
+_KEEP_PREFIX = {
+    "nif",
+    "niss",
+    "identificacao",
+    "morada",
+    "residencia",
+    "imei",
+    "conta",
+    "utente",
+    "carta_conducao",
+    "nascimento",
+    "ip",
+    "artigo_matricial",
+    "descricao_predial",
+    "beneficiario",
+    "mecanografico",
+    "licenca_arma",
+}
 
 
 def remove_identifiers(text: str) -> tuple[str, list[tuple[str, str]]]:
@@ -172,7 +216,8 @@ _AUTHOR_AFTER = re.compile(
     re.I,
 )
 _AUTHOR_BEFORE = re.compile(
-    r"(?:Prof(?:essor|essora|\.)?|Doutor|Doutora|ensina|ensinam|escreve|escrevem|defende|defendem|opinião de|lição de|"
+    # «Prof.» e «Doutor» sozinhos não chegam: também se diz «o Prof. Jaime Sousa» de um assessor ou de uma testemunha.
+    r"(?:ensina|ensinam|escreve|escrevem|defende|defendem|opinião de|lição de|"
     r"palavras de|dizer de|cfr\.?|vide|apud|relator|relatora|relatado por|Cons\.|Des\.|Juiz Conselheiro|Juíza Conselheira)\s*$",
     re.I,
 )
@@ -321,7 +366,9 @@ def list_entities(text: str) -> list[tuple[int, int, str]]:
     global _FIRST_NAME_RE
     if _FIRST_NAME_RE is None:
         alternation = "|".join(sorted(map(re.escape, FIRST_NAMES), key=len, reverse=True))
-        _FIRST_NAME_RE = re.compile(rf"(?<![\w.])(?:{alternation})(?:[ \t]+(?:{alternation}))*(?:[ \t]+(?:d[aoe]s?[ \t]+)?{_CAP})+(?![\w])")
+        _FIRST_NAME_RE = re.compile(
+            rf"(?<![\w.])(?:{alternation})(?:[ \t]+(?:{alternation}))*(?:[ \t]*\n?[ \t]*(?<=\s)(?:d[aoe]s?\s+)?{_CAP})+(?![\w])"
+        )
     found = []
     for match in _FIRST_NAME_RE.finditer(text):
         words = _words(match.group(0))
@@ -421,6 +468,7 @@ def anonymize(
         if pattern.search(text):
             text = pattern.sub(replacement, text)
             replacements.append(Replacement(names[name], name, replacement))
+    text = _replace_after_initials(text, replacements)
     text = _replace_loose_surnames(text, names, entities, replacements)
     text = _replace_first_name_beside_pseudonym(text, replacements)
     single = {name for name in names if len(_words(name)) == 1 and not _PSEUDO.fullmatch(name)}
@@ -436,6 +484,33 @@ _BESIDE_PSEUDONYM = re.compile(
     rf"(?P<before>\b([A-Z])\2{{1,2}}\s+e\s+)(?P<name>{_FIRST_NAME_ALT})\b"
     rf"|\b(?P<name2>{_FIRST_NAME_ALT})(?P<after>\s+e\s+([A-Z])\6{{1,2}}\b)"
 )
+
+
+# «A... J... S... P... de Abreu Sepúlveda Monteiro», «D... I... M... e Lencastre da Silva Prates»: o que vem logo a
+# seguir a iniciais já cortadas é o resto do mesmo nome (o NER ou a lista só apanharam o princípio).
+_AFTER_INITIALS = re.compile(
+    rf"(?P<initials>(?:\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.\.\.[ \t\n]+){{2,}}(?:(?:d[aoe]s?|e)[ \t\n]+)?)"
+    rf"(?P<rest>{_CAP}(?:[ \t\n]+(?:(?:d[aoe]s?|e)[ \t\n]+)?{_CAP})*)"
+)
+
+
+def _replace_after_initials(text: str, replacements: list[Replacement]) -> str:
+    tail = signature_start(text)
+
+    def replace(match: re.Match[str]) -> str:
+        rest = match.group("rest")
+        words = _words(rest)
+        if (
+            match.start("rest") >= tail  # assinaturas dos juízes
+            or any(word in _NOT_NAME or len(word) < 3 for word in words)
+            or re.match(r"\W{0,3}(?:Lda|L\.da|S\.?\s?A\b|Unipessoal)", rest[len(words[0]) :] if len(words) == 1 else "")
+            or words[0] in {"Lda", "Voto", "Equipamentos"}
+        ):
+            return match.group(0)
+        replacements.append(Replacement("resto_de_nome", rest, initials(rest)))
+        return match.group("initials") + initials(rest)
+
+    return _AFTER_INITIALS.sub(replace, text)
 
 
 def _replace_first_name_beside_pseudonym(text: str, replacements: list[Replacement]) -> str:

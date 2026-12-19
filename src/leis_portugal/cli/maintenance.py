@@ -32,7 +32,10 @@ def register(commands) -> None:
     export = commands.add_parser("export", help="Exportar o índice de relações e os metadados (JSONL, SQLite, Parquet).")
     export.add_argument("--output", default="exports", help="Pasta de destino, relativa à raiz do repositório (por omissão: exports).")
     export.add_argument(
-        "--format", dest="formats", action="append", choices=("jsonl", "sqlite", "parquet", "catalogo"),
+        "--format",
+        dest="formats",
+        action="append",
+        choices=("jsonl", "sqlite", "parquet", "catalogo"),
         help="Formato a gerar (repetível); por omissão, todos os disponíveis.",
     )
     export.set_defaults(handler=export_command)
@@ -47,12 +50,14 @@ def versoes_futuras(args) -> int:
 def link(args) -> int:
     repository = acervo(args)
     summary = link_eu_records(repository)
-    print(f"Atos da UE no acervo: {summary.eu_records}; atualizados: {summary.updated}; ligações a diplomas portugueses: {summary.relations}")
+    print(
+        f"Atos da UE no acervo: {summary.eu_records}; atualizados: {summary.updated}; ligações a diplomas portugueses: {summary.relations}"
+    )
     entries = scan_entries(repository)
     resolved = resolve_references(repository, entries=entries)
     print(
         f"Referências por ELI: {resolved.checked} registo(s) verificados; resolvidas: {resolved.resolved}; "
-        f"\"sem diploma\" passadas a número: {resolved.by_number}; ligações partidas removidas: {resolved.removed}; "
+        f'"sem diploma" passadas a número: {resolved.by_number}; ligações partidas removidas: {resolved.removed}; '
         f"registos atualizados: {resolved.updated}"
     )
     republished = link_republications(repository, entries=entries)
@@ -102,7 +107,9 @@ def reports(args) -> int:
 
 def sources(args) -> int:
     for source in load_source_registry(args.root):
-        print(f"{source.get('id')}: {source.get('status', {}).get('operational', 'desconhecido')}; reutilização={source.get('reuse', {}).get('status', 'desconhecido')}")
+        print(
+            f"{source.get('id')}: {source.get('status', {}).get('operational', 'desconhecido')}; reutilização={source.get('reuse', {}).get('status', 'desconhecido')}"
+        )
     return 0
 
 

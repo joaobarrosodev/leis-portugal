@@ -26,12 +26,25 @@ _LINK = re.compile(r"<a\b[^>]*href=\"?([^\"\s>]+)\"?[^>]*>(.*?)</a>", re.IGNOREC
 
 # TipoFragmentoId do DRE -> nível de cabeçalho Markdown (None: corpo de texto).
 FRAGMENT_LEVELS: dict[int, int | None] = {
-    4: 2, 12: 2, 13: 2, 5: 2, 14: 2,  # Parte, Livro, Título, Subtítulo, Anexo
-    1: 3, 10: 3,  # Capítulo, Subcapítulo
+    4: 2,
+    12: 2,
+    13: 2,
+    5: 2,
+    14: 2,  # Parte, Livro, Título, Subtítulo, Anexo
+    1: 3,
+    10: 3,  # Capítulo, Subcapítulo
     8: 4,  # Secção
-    3: 5, 9: 5, 6: 5,  # Subsecção, Divisão, Subdivisão
-    11: 6, 2: 6,  # Artigo, Base
-    15: None, 7: None, 16: None, 17: None, 18: None, 0: None,  # preâmbulo, assinatura, números, alíneas
+    3: 5,
+    9: 5,
+    6: 5,  # Subsecção, Divisão, Subdivisão
+    11: 6,
+    2: 6,  # Artigo, Base
+    15: None,
+    7: None,
+    16: None,
+    17: None,
+    18: None,
+    0: None,  # preâmbulo, assinatura, números, alíneas
 }
 ARTICLE_TYPES = {11, 2}
 DIVISION_LEVELS = {2, 3, 4, 5}
@@ -77,9 +90,7 @@ def _plain(value: str | None) -> str:
 def _markdown_links(value: str) -> str:
     """HTML inline do DRE (com marcadores [L]…[/L]) -> Markdown com ligações absolutas."""
     text = (value or "").replace("[L]", "").replace("[/L]", "")
-    text = _LINK.sub(
-        lambda m: f"[{_plain(m.group(2))}]({DRE_BASE_URL + m.group(1) if m.group(1).startswith('/') else m.group(1)})", text
-    )
+    text = _LINK.sub(lambda m: f"[{_plain(m.group(2))}]({DRE_BASE_URL + m.group(1) if m.group(1).startswith('/') else m.group(1)})", text)
     return re.sub(r"\s+", " ", html.unescape(_TAG.sub("", text))).strip()
 
 
@@ -115,7 +126,7 @@ def _plain_line(line: str) -> str:
 # (`</`\ufffd, da Comissão`), em vez de `</a>`. Medido a 18/12/2026: 57 diplomas consolidados.
 _BROKEN_LINK_CLOSE = re.compile("</`\ufffd+")
 # O mesmo estrago no fecho do `title` da ligação: `title="Link…!\ufffd2011/96/CE</a>` em vez de `">`.
-_BROKEN_TITLE_CLOSE = re.compile("(<a\\b[^>]*?title=\"[^\"<>]*?)!\ufffd+")
+_BROKEN_TITLE_CLOSE = re.compile('(<a\\b[^>]*?title="[^"<>]*?)!\ufffd+')
 
 
 def _body_text(value: str) -> str:
@@ -127,7 +138,9 @@ def _body_text(value: str) -> str:
         return DreHtmlConverter().convert(text).markdown
     # Uma ligação pode vir partida por uma mudança de linha («pelo <a href=…>Decreto-Lei\nn.º 50/2019</a>»):
     # converte-se no texto todo antes de o partir em linhas, senão cada metade ficava em HTML cru.
-    text = re.sub(r"<a\b[^>]*>[^<]*</a>", lambda m: _LINK.sub(_link, m.group(0)) if "\n" in m.group(0) or "\r" in m.group(0) else m.group(0), text)
+    text = re.sub(
+        r"<a\b[^>]*>[^<]*</a>", lambda m: _LINK.sub(_link, m.group(0)) if "\n" in m.group(0) or "\r" in m.group(0) else m.group(0), text
+    )
     lines = [_plain_line(line) for line in re.split(r"\r\n|\r|\n", text)]
     return "\n\n".join(line for line in lines if line)
 

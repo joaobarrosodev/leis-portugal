@@ -39,9 +39,14 @@ _REPUBLICATION_NOTE = re.compile(
     r"(?P<number>[0-9]+(?:-[A-Z])?)/(?P<year>[0-9]{2,4})(?:/(?P<region>[AM]))?",
 )
 _NOTE_KINDS = {
-    "Decreto Legislativo Regional": "decreto-legislativo-regional", "Decreto Regulamentar Regional": "decreto-regulamentar-regional",
-    "Decreto Regulamentar": "decreto-regulamentar", "Decreto-Lei": "decreto-lei", "Decreto": "decreto",
-    "Lei Orgânica": "lei-organica", "Lei": "lei", "Portaria": "portaria",
+    "Decreto Legislativo Regional": "decreto-legislativo-regional",
+    "Decreto Regulamentar Regional": "decreto-regulamentar-regional",
+    "Decreto Regulamentar": "decreto-regulamentar",
+    "Decreto-Lei": "decreto-lei",
+    "Decreto": "decreto",
+    "Lei Orgânica": "lei-organica",
+    "Lei": "lei",
+    "Portaria": "portaria",
 }
 REPUBLICATION_LABEL = "Texto em vigor: versão consolidada pelo DRE com base na republicação deste diploma"
 # Relação no diploma português -> relação inversa no ato da UE.
@@ -142,7 +147,12 @@ def _references(path: str) -> Entry:
     targets = tuple(_TARGET.findall(front))
     pending = "/sem-diploma/" in front or any(target.startswith("eli:") or not valid_target(target) for target in targets)
     return Entry(
-        path, read_record_id(path), eli.group(1) if eli else None, pending, {name: _value(front, name) for name in _FIELDS}, targets,
+        path,
+        read_record_id(path),
+        eli.group(1) if eli else None,
+        pending,
+        {name: _value(front, name) for name in _FIELDS},
+        targets,
         republication_reference(front),
     )
 
@@ -166,7 +176,10 @@ class ReferenceResolver:
             if entry.record_id:
                 fields = entry.fields
                 key = diploma_key(
-                    fields["document_type"], fields["official_number"], publication_date=fields["publication_date"], territory=fields["territory"]
+                    fields["document_type"],
+                    fields["official_number"],
+                    publication_date=fields["publication_date"],
+                    territory=fields["territory"],
                 )
                 self.diplomas.add(entry.record_id, key, publication_date=fields["publication_date"], series=fields["series"])
 

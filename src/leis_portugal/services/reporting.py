@@ -54,7 +54,9 @@ def build_coverage(acervo: Acervo, records: list[dict[str, Any]] | None = None) 
     by_status = Counter(record["metadata"].get("legal_status", "unknown") for record in records)
     # Texto da importação inicial vs. recolhido diretamente da fonte.
     by_origin = Counter(
-        "importacao_inicial" if (record["metadata"].get("integrity") or {}).get("source_sha256_scope") == "imported_derived_markdown" else "recolha_direta"
+        "importacao_inicial"
+        if (record["metadata"].get("integrity") or {}).get("source_sha256_scope") == "imported_derived_markdown"
+        else "recolha_direta"
         for record in records
     )
     relationships = Counter(
@@ -84,7 +86,9 @@ def build_coverage(acervo: Acervo, records: list[dict[str, Any]] | None = None) 
         "relationships_by_type": dict(sorted(relationships.items())),
         "by_validation_status": dict(sorted(validation.items())),
         "documents_listed": len(records) <= MAX_LISTED_DOCUMENTS,
-        "documents": [] if len(records) > MAX_LISTED_DOCUMENTS else [
+        "documents": []
+        if len(records) > MAX_LISTED_DOCUMENTS
+        else [
             {
                 "id": record["metadata"].get("id"),
                 "path": record["path"],
@@ -152,6 +156,7 @@ def _coverage_markdown(coverage: dict[str, Any], source_status: dict[str, Any], 
                 scope=(source["verified_scope"] or "—").replace("|", "\\|"),
             )
         )
+
     def counter_table(title: str, header: str, values: dict[str, int], unit: str = "Documentos") -> None:
         lines.extend(["", f"## {title}", "", f"| {header} | {unit} |", "|---|---:|"])
         lines.extend(f"| {key} | {count} |" for key, count in values.items())
@@ -187,46 +192,52 @@ def _coverage_markdown(coverage: dict[str, Any], source_status: dict[str, Any], 
         detail = "; ".join(f"{REASON_LABELS.get(reason, reason)}: {count}" for reason, count in sorted(reasons.items())) or "—"
         rows.append(f"| [{name}]({name}) | {description} | {len(entries)} | {detail} |")
     if rows:
-        lines.extend([
-            "",
-            "## Falhas de recolha registadas",
-            "",
-            "\"A fonte não tem o texto\" não é um erro: o documento existe mas o DRE ou o EUR-Lex não publicam o texto"
-            " (em formato eletrónico ou em português). Nesses casos o próprio registo tem uma nota \"Fonte sem texto\".",
-            "",
-            "| Ficheiro | O que contém | Registos | Por motivo |",
-            "|---|---|---:|---|",
-            *rows,
-        ])
+        lines.extend(
+            [
+                "",
+                "## Falhas de recolha registadas",
+                "",
+                '"A fonte não tem o texto" não é um erro: o documento existe mas o DRE ou o EUR-Lex não publicam o texto'
+                ' (em formato eletrónico ou em português). Nesses casos o próprio registo tem uma nota "Fonte sem texto".',
+                "",
+                "| Ficheiro | O que contém | Registos | Por motivo |",
+                "|---|---|---:|---|",
+                *rows,
+            ]
+        )
 
     sitemap_path = coverage_dir / "dre_sitemap_coverage.json"
     if sitemap_path.exists():
         sitemap = json.loads(sitemap_path.read_text(encoding="utf-8"))
-        lines.extend([
-            "",
-            "## Cobertura face aos sitemaps do DRE",
-            "",
-            f"Verificado em {sitemap['checked']} com `leis-portugal collect dre --missing`: documentos que o DRE lista"
-            f" nos sitemaps públicos ({sitemap['listed']}), dos quais {sitemap['present']} estão no acervo"
-            f" e {sitemap['missing']} faltam. Os sitemaps incluem o catálogo do Jornal Oficial dos Açores que o DRE guarda."
-            " Tipos marcados com * são sobretudo da 2.ª Série.",
-            "",
-            "| Tipo | No DRE | No acervo | Em falta |",
-            "|---|---:|---:|---:|",
-            *(
-                f"| {entry['label']}{' *' if entry['optional'] else ''} | {entry['listed']} | {entry['present']} | {entry['missing']} |"
-                for entry in sitemap["types"]
-            ),
-        ])
+        lines.extend(
+            [
+                "",
+                "## Cobertura face aos sitemaps do DRE",
+                "",
+                f"Verificado em {sitemap['checked']} com `leis-portugal collect dre --missing`: documentos que o DRE lista"
+                f" nos sitemaps públicos ({sitemap['listed']}), dos quais {sitemap['present']} estão no acervo"
+                f" e {sitemap['missing']} faltam. Os sitemaps incluem o catálogo do Jornal Oficial dos Açores que o DRE guarda."
+                " Tipos marcados com * são sobretudo da 2.ª Série.",
+                "",
+                "| Tipo | No DRE | No acervo | Em falta |",
+                "|---|---:|---:|---:|",
+                *(
+                    f"| {entry['label']}{' *' if entry['optional'] else ''} | {entry['listed']} | {entry['present']} | {entry['missing']} |"
+                    for entry in sitemap["types"]
+                ),
+            ]
+        )
 
     lines.extend(["", "## Registos existentes", ""])
     if not coverage["documents_listed"]:
         lines.append(f"Com mais de {MAX_LISTED_DOCUMENTS} registos, a lista individual é omitida; consulte `data/`.")
     elif coverage["documents"]:
-        lines.extend([
-            "| Documento | Tipo | Data oficial | Fonte | Validação |",
-            "|---|---|---|---|---|",
-        ])
+        lines.extend(
+            [
+                "| Documento | Tipo | Data oficial | Fonte | Validação |",
+                "|---|---|---|---|---|",
+            ]
+        )
         for document in coverage["documents"]:
             title = (document["title"] or "").replace("|", "\\|")
             lines.append(
@@ -235,29 +246,31 @@ def _coverage_markdown(coverage: dict[str, Any], source_status: dict[str, Any], 
             )
     else:
         lines.append("Ainda não existem documentos recolhidos.")
-    lines.extend([
-        "",
-        "## Lacunas conhecidas",
-        "",
-        "- O conector DRE usa endpoints internos da aplicação web (sem API pública documentada) e pode falhar após um deploy do DRE.",
-        "- Diplomas anteriores a 1960 existem no DRE sobretudo como digitalização: esses registos ligam ao PDF oficial e não têm"
-        " texto pesquisável (\"Qualidade do texto\": `pdf`) até haver OCR.",
-        "- O Jornal Oficial dos Açores entra pelo catálogo que o DRE guarda; muitas entradas têm só os metadados (sem texto nem PDF).",
-        "- 2.ª Série: estão no acervo os documentos já recolhidos; despachos, avisos, editais e deliberações são contados nos"
-        " sitemaps do DRE mas só recolhidos a pedido (`collect dre --missing --all`).",
-        "- Vigência: o DRE não indica o estado de vigência de muitos diplomas (`legal_status: unknown`). Uma revogação lida no texto"
-        " de outro diploma só muda o estado depois de verificada à mão (`reports/vigencia-manual.jsonl`); as outras ficam como"
-        " propostas (`reports/vigencia-proposta.jsonl`).",
-        "- Datas de entrada em vigor (`entry_into_force`): lidas na cláusula do próprio diploma ou, sem cláusula, dadas pela regra"
-        " supletiva da lei formulário (só 1.ª Série nacional, desde 30/07/1983); nos outros ficam vazias. A cobertura está em"
-        " `reports/estrutura.md`.",
-        "- Atos da UE: recolhidos os publicados no JO nos intervalos executados e os referidos por documentos do acervo; não é o"
-        " acervo completo do EUR-Lex. Referências entre atos da UE a atos não recolhidos ficam por resolver no índice de relações.",
-        "- As transposições de diretivas são detetadas no texto português (\"transpõe…\") e podem ter falsos negativos.",
-        "- A jurisprudência (tribunais portugueses e TJUE), materiais parlamentares e orientações de reguladores estão fora da"
-        " coleção até serem integrados como categorias próprias.",
-        "",
-    ])
+    lines.extend(
+        [
+            "",
+            "## Lacunas conhecidas",
+            "",
+            "- O conector DRE usa endpoints internos da aplicação web (sem API pública documentada) e pode falhar após um deploy do DRE.",
+            "- Diplomas anteriores a 1960 existem no DRE sobretudo como digitalização: esses registos ligam ao PDF oficial e não têm"
+            ' texto pesquisável ("Qualidade do texto": `pdf`) até haver OCR.',
+            "- O Jornal Oficial dos Açores entra pelo catálogo que o DRE guarda; muitas entradas têm só os metadados (sem texto nem PDF).",
+            "- 2.ª Série: estão no acervo os documentos já recolhidos; despachos, avisos, editais e deliberações são contados nos"
+            " sitemaps do DRE mas só recolhidos a pedido (`collect dre --missing --all`).",
+            "- Vigência: o DRE não indica o estado de vigência de muitos diplomas (`legal_status: unknown`). Uma revogação lida no texto"
+            " de outro diploma só muda o estado depois de verificada à mão (`reports/vigencia-manual.jsonl`); as outras ficam como"
+            " propostas (`reports/vigencia-proposta.jsonl`).",
+            "- Datas de entrada em vigor (`entry_into_force`): lidas na cláusula do próprio diploma ou, sem cláusula, dadas pela regra"
+            " supletiva da lei formulário (só 1.ª Série nacional, desde 30/07/1983); nos outros ficam vazias. A cobertura está em"
+            " `reports/estrutura.md`.",
+            "- Atos da UE: recolhidos os publicados no JO nos intervalos executados e os referidos por documentos do acervo; não é o"
+            " acervo completo do EUR-Lex. Referências entre atos da UE a atos não recolhidos ficam por resolver no índice de relações.",
+            '- As transposições de diretivas são detetadas no texto português ("transpõe…") e podem ter falsos negativos.',
+            "- A jurisprudência (tribunais portugueses e TJUE), materiais parlamentares e orientações de reguladores estão fora da"
+            " coleção até serem integrados como categorias próprias.",
+            "",
+        ]
+    )
     return "\n".join(lines)
 
 
@@ -297,18 +310,20 @@ def _progress_markdown(coverage: dict[str, Any], source_status: dict[str, Any]) 
             f"| {source['id']} | {source['operational_status'] or 'desconhecido'} | "
             f"{source['last_verified_at'] or '—'} | {source['documents_in_repository']} |"
         )
-    lines.extend([
-        "",
-        "## Próximos passos",
-        "",
-        "1. Tornar a atualização diária autónoma: recuperar dias em falta, repetir falhas temporárias, atualizar consolidados"
-        " e diplomas alterados, e verificar semanalmente os sitemaps do DRE.",
-        "2. OCR dos diplomas que só têm o PDF oficial (sobretudo 1910–1959).",
-        "3. Datas de entrada em vigor e identificadores estáveis por artigo.",
-        "4. Novas categorias: tratados e jurisprudência do TJUE (EUR-Lex), jurisprudência portuguesa, trabalhos parlamentares.",
-        "5. Comparar as transposições detetadas no texto com as medidas nacionais de execução registadas no CELLAR.",
-        "",
-    ])
+    lines.extend(
+        [
+            "",
+            "## Próximos passos",
+            "",
+            "1. Tornar a atualização diária autónoma: recuperar dias em falta, repetir falhas temporárias, atualizar consolidados"
+            " e diplomas alterados, e verificar semanalmente os sitemaps do DRE.",
+            "2. OCR dos diplomas que só têm o PDF oficial (sobretudo 1910–1959).",
+            "3. Datas de entrada em vigor e identificadores estáveis por artigo.",
+            "4. Novas categorias: tratados e jurisprudência do TJUE (EUR-Lex), jurisprudência portuguesa, trabalhos parlamentares.",
+            "5. Comparar as transposições detetadas no texto com as medidas nacionais de execução registadas no CELLAR.",
+            "",
+        ]
+    )
     return "\n".join(lines)
 
 
@@ -334,8 +349,7 @@ def generate_reports(acervo: Acervo, *, output_dir: str | Path | None = None) ->
     outputs["coverage_json"].write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     outputs["source_status_json"].write_text(json.dumps(source_status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     failure_lines = [
-        json.dumps({"generated_at": _today(), "path": issue.path, "message": issue.message}, ensure_ascii=False)
-        for issue in issues
+        json.dumps({"generated_at": _today(), "path": issue.path, "message": issue.message}, ensure_ascii=False) for issue in issues
     ]
     outputs["failures_jsonl"].write_text(("\n".join(failure_lines) + "\n") if failure_lines else "", encoding="utf-8", newline="\n")
     return outputs

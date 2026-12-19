@@ -43,12 +43,21 @@ _LETTER = r"(?:\s?[-‐‑]\s?[A-Z]{1,3}\b|–[A-Z]{1,2}\b|(?<=[º°o])[A-Z]{1,2
 # acordos da UE («2.1», «J.1»). O mesmo leitor está em `avaliacao/comum.py`, para o índice do RAG.
 _COMPOUND = r"(?:[A-Z]{1,3}|\d+)(?:\s?[-/.]\s?(?:[A-Z]{1,3}|\d+))+(?:\s?\.?\s?º)?(?:\s?-\s?[A-Z]{1,2}\b)?"
 _NUMBER = (
-    r"(?:\d+(?:\s?\.?\s?[º°]|\.?o\.?(?![a-z])|g\.|\.)?(?:" + _LETTER + r")?|" + _COMPOUND
+    r"(?:\d+(?:\s?\.?\s?[º°]|\.?o\.?(?![a-z])|g\.|\.)?(?:"
+    + _LETTER
+    + r")?|"
+    + _COMPOUND
     + r"|[IVXLCDM]+\b(?:-[A-Z]\b)?|[ÚúUu]nic[oa]\b|ÚNIC[OA]\b|UNIC[OA]\b)"
 )
 _LABELS = {
-    "artigo": "artigo", "art.": "artigo", "artº": "artigo", "art.º": "artigo",
-    "base": "base", "cláusula": "clausula", "clausula": "clausula", "article": "artigo",
+    "artigo": "artigo",
+    "art.": "artigo",
+    "artº": "artigo",
+    "art.º": "artigo",
+    "base": "base",
+    "cláusula": "clausula",
+    "clausula": "clausula",
+    "article": "artigo",
 }
 _LABEL = r"(?P<label>Artigo|ARTIGO|Art\.º|Artº|Art\.|ART\.|Base|BASE|Cláusula|CLÁUSULA|Clausula|CLAUSULA|Article|ARTICLE)"
 # Título de artigo: o número acaba no fim da linha, num travessão ou num ponto.
@@ -396,8 +405,12 @@ def _parse_plain(lines: list[str]) -> list[Article]:
             rest = match.group("rest")
             heading_text, first_line = _plain_rest(rest)
             builder.open_article(
-                _canonical_label(match.group("label")), _clean_number(match.group("number")), heading_text, "texto",
-                quoted=redaction, line=stripped,
+                _canonical_label(match.group("label")),
+                _clean_number(match.group("number")),
+                heading_text,
+                "texto",
+                quoted=redaction,
+                line=stripped,
             )
             if first_line:
                 builder.add(first_line)

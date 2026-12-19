@@ -63,8 +63,22 @@ _ANNEX_TYPES = {14}
 _ARTICLE_LABEL = re.compile(r"^(artigo|base)\b", re.IGNORECASE)
 _ANNEX_LABEL = re.compile(r"^anexo\b", re.IGNORECASE)
 _PREAMBLE_LABELS = {"diploma", "ato"}
-_DIVISION_WORDS = {"princípios", "parte", "livro", "título", "subtítulo", "capítulo", "subcapítulo", "secção", "subsecção",
-                   "divisão", "disposições", "assinatura", "nota", "notas"}
+_DIVISION_WORDS = {
+    "princípios",
+    "parte",
+    "livro",
+    "título",
+    "subtítulo",
+    "capítulo",
+    "subcapítulo",
+    "secção",
+    "subsecção",
+    "divisão",
+    "disposições",
+    "assinatura",
+    "nota",
+    "notas",
+}
 _LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
 _INDEX_LINK = re.compile(r"^\[[^\n]*\]\(([a-z0-9][a-z0-9/-]*\.md)\)$")
 
@@ -183,9 +197,7 @@ def is_source_repeat(key: str, seen: set[str]) -> bool:
     return key.isdigit() and key in seen
 
 
-def version_tree(
-    history: dict[str, Any], version: dict[str, Any], *, title: str, preferred: dict[str, str] | None = None
-) -> VersionTree:
+def version_tree(history: dict[str, Any], version: dict[str, Any], *, title: str, preferred: dict[str, str] | None = None) -> VersionTree:
     """Divide uma versão em ficheiros, um por artigo, e o índice com a ordem.
 
     O nome de cada ficheiro vem do rótulo do fragmento («Artigo 5.º» -> `artigo-0005.md`, e
@@ -268,7 +280,15 @@ def version_tree(
         files[path] = markdown + "\n"
         paths[key] = path
         lines.append(f"[{text}]({path})")
-    return VersionTree(files=files, index="\n\n".join(lines) + "\n", paths=paths, repeated=repeated, collisions=collisions, renamed=renamed, articles=articles)
+    return VersionTree(
+        files=files,
+        index="\n\n".join(lines) + "\n",
+        paths=paths,
+        repeated=repeated,
+        collisions=collisions,
+        renamed=renamed,
+        articles=articles,
+    )
 
 
 def has_articles(tree: VersionTree) -> bool:
@@ -546,9 +566,7 @@ def split_by_act(
     Um ficheiro em que as notas novas (as que não estavam na versão anterior) ligam a um só
     dos atos da versão vai num commit desse ato, com a mesma data. Os outros (nenhum ou
     vários atos nas notas, o índice, o README) ficam no commit da versão, com todos os atos."""
-    patterns = [
-        re.compile(re.escape(act["dre_path"]) + r"(?![\w-])") if act.get("dre_path") else None for act in version.get("acts") or []
-    ]
+    patterns = [re.compile(re.escape(act["dre_path"]) + r"(?![\w-])") if act.get("dre_path") else None for act in version.get("acts") or []]
     groups: dict[int, list[tuple[str, Any]]] = {}
     for path, content in changes:
         name = path[len(folder) + 1 :]
@@ -651,7 +669,9 @@ def diploma_commits(history_path: Path, data_root: Path, *, until: str, keep_for
         groups = split_by_act(version, changes, current, folder) if author.kind == "atos" else []
         for act_index, act_changes in groups:
             act = version["acts"][act_index]
-            act_author = Author(_clean(short_act_title(act.get("title") or act.get("id") or "")), _clean(act.get("id") or ""), "ato_separado")
+            act_author = Author(
+                _clean(short_act_title(act.get("title") or act.get("id") or "")), _clean(act.get("id") or ""), "ato_separado"
+            )
             note = (
                 f"Esta versão foi produzida por {len(version['acts'])} atos. Este commit tem só os ficheiros em que "
                 f"as notas da fonte indicam o/a {act_author.name}; o resto da versão vai no último commit desta data."

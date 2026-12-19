@@ -54,8 +54,14 @@ class Repeal:
 
     def to_dict(self) -> dict[str, str | None]:
         return {
-            "target": self.target, "scope": self.scope, "source": self.source, "article": self.article, "text": self.text,
-            "label": self.label, "cited_date": self.cited_date, "cited_entity": self.cited_entity,
+            "target": self.target,
+            "scope": self.scope,
+            "source": self.source,
+            "article": self.article,
+            "text": self.text,
+            "label": self.label,
+            "cited_date": self.cited_date,
+            "cited_entity": self.cited_entity,
         }
 
 
@@ -278,7 +284,9 @@ def saving_clauses(blocks: list[str], repeals: list[Repeal]) -> set[str]:
 
 # "A regulamentação emitida ao abrigo do [Decreto-Lei n.º 129/93] mantém-se em vigor": o que fica é
 # outro ato, não o revogado.
-_DERIVED = re.compile(r"(?:ao\s+abrigo|emitid[oa]s?|regulamenta[çc][ãa]o|regulamentos?|aprovad[oa]s?\s+(?:ao\s+abrigo|nos\s+termos))\s+(?:d[oa]s?|n[oa]s?|pel[oa]s?)\s+(?:\[\s*)?(?:[\w.º-]+\s+){0,3}$")
+_DERIVED = re.compile(
+    r"(?:ao\s+abrigo|emitid[oa]s?|regulamenta[çc][ãa]o|regulamentos?|aprovad[oa]s?\s+(?:ao\s+abrigo|nos\s+termos))\s+(?:d[oa]s?|n[oa]s?|pel[oa]s?)\s+(?:\[\s*)?(?:[\w.º-]+\s+){0,3}$"
+)
 
 
 def _mentions(text: str, needle: str) -> bool:
@@ -336,10 +344,18 @@ def _paragraph_repeals(paragraph: str, *, source: str, article: str | None, lead
         target = pt_record_id(link.group("id"))
         if target == source:
             continue
-        repeals.append(Repeal(
-            target, scope, source, article, re.sub(r"\]\([^)]*\)", "]", clause).strip()[:300],
-            label=link.group("label"), cited_date=dates.get(index), cited_entity=_entity(masked[link.end() : link.end() + 160]),
-        ))
+        repeals.append(
+            Repeal(
+                target,
+                scope,
+                source,
+                article,
+                re.sub(r"\]\([^)]*\)", "]", clause).strip()[:300],
+                label=link.group("label"),
+                cited_date=dates.get(index),
+                cited_entity=_entity(masked[link.end() : link.end() + 160]),
+            )
+        )
     return repeals
 
 
@@ -348,8 +364,19 @@ _DESCRIPTIVE = re.compile(
     r"\]\([x]*\)[^\[\];]{0,200}?\bque\s+(?:[^\[\];.]{0,200}?\s)?(?:revoga|revogam|revogou)$|[a-zà-ú)\]]\.\s+Revoga\s*$"
 )
 _MONTHS = {
-    "janeiro": 1, "fevereiro": 2, "março": 3, "marco": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7, "agosto": 8,
-    "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12,
+    "janeiro": 1,
+    "fevereiro": 2,
+    "março": 3,
+    "marco": 3,
+    "abril": 4,
+    "maio": 5,
+    "junho": 6,
+    "julho": 7,
+    "agosto": 8,
+    "setembro": 9,
+    "outubro": 10,
+    "novembro": 11,
+    "dezembro": 12,
 }
 _DATE = r"(?P<day>\d{1,2})(?:\.?\s*[º°o])?\s+de\s+(?P<month>[A-Za-zçÇ]+)(?:\s*(?:de\s+)?(?P<year>1[89]\d\d|20\d\d))?"
 # A data citada a seguir à ligação: ", de 19 de Junho [de 1998]", ", publicado no Diário da República, 1.ª série-B, de 28 de Setembro de 2002".
@@ -454,7 +481,11 @@ def label_scope(relation_type: str, label: str | None) -> str | None:
         if not re.match(r"^revoga\b", text, re.IGNORECASE):
             return None
         head = re.sub(r"^revoga\s+", "", text, flags=re.IGNORECASE)
-        if re.match(r"^(?:o|a|os|as)\s+(?:artigos?|art\.|n\.?\s*º|n\.os|al[íi]neas?|anexos?|pontos?|n[úu]meros?|cap[íi]tulos?|quadros?)", head, re.IGNORECASE):
+        if re.match(
+            r"^(?:o|a|os|as)\s+(?:artigos?|art\.|n\.?\s*º|n\.os|al[íi]neas?|anexos?|pontos?|n[úu]meros?|cap[íi]tulos?|quadros?)",
+            head,
+            re.IGNORECASE,
+        ):
             return "parcial"
         if re.match(r"^(?:o|a)\s+(?:lei|decreto|portaria|despacho|resolu|aviso|regulamento|delibera|dec\b|port\b)", head, re.IGNORECASE):
             return "parcial" if re.search(r"\bna\s+parte|parcialmente|com\s+exce|exce[tp]", head, re.IGNORECASE) else "total"
@@ -536,7 +567,9 @@ def propose(
 # Medida em 2026-11-20 (reports/camada-1-falhas-de-dados.md): amostras ao acaso conferidas contra o
 # DRE do dia e contra todas as menções de revogação no acervo.
 INFERRED_SOURCE = "sem_revogacao_conhecida"
-INFERRED_TYPES = frozenset({"lei", "lei-organica", "lei-constitucional", "decreto-lei", "decreto-regulamentar", "decreto-legislativo-regional"})
+INFERRED_TYPES = frozenset(
+    {"lei", "lei-organica", "lei-constitucional", "decreto-lei", "decreto-regulamentar", "decreto-legislativo-regional"}
+)
 INFERRED_SINCE = "2014-01-01"
 INFERRED_RULE = (
     "Diploma legislativo da 1.ª Série publicado de 2014 em diante, com texto, sem revogação conhecida (nenhuma relação "
