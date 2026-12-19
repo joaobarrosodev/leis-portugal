@@ -56,6 +56,14 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     ("telefone", re.compile(r"(?<![\d/.,-])(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?!\d|[/.,-]\d)")),
     ("matricula", re.compile(r"\b(?:[A-Z]{2}-\d{2}-\d{2}|\d{2}-[A-Z]{2}-\d{2}|\d{2}-\d{2}-[A-Z]{2}|[A-Z]{2}-\d{2}-[A-Z]{2})\b")),
     ("codigo_postal", re.compile(r"\b\d{4}-\d{3}\b")),
+    ("imei", re.compile(r"(?i:\bIMEI\b\D{0,5})(\d{14,16})\b")),
+    (
+        "conta",
+        re.compile(
+            r"(?i:\b(?:conta(?:\s+banc[áa]ria|\s+de\s+dep[óo]sitos?(?:\s+[àa]\s+ordem)?)?|NIB)\s+(?:n\.?\s?[º°o]s?\.?\s*)?)"
+            r"(\d[\d\s-]{5,23}\d)\b"
+        ),
+    ),
     (
         "morada",
         # «Rua Cónego Barreiros, n.º 12», «Avenida da República 45»: a palavra com maiúscula, o nome com maiúscula
@@ -95,7 +103,7 @@ _COUNTRIES = set(
 ) | {"Reino Unido", "Cabo Verde", "Países Baixos", "Estados Unidos", "Estados Unidos da América", "São Tomé e Príncipe"}
 
 # Só o número é retirado, não a palavra que o anuncia (NIF, rua…): o grupo 1, quando existe.
-_KEEP_PREFIX = {"nif", "niss", "identificacao", "morada", "residencia"}
+_KEEP_PREFIX = {"nif", "niss", "identificacao", "morada", "residencia", "imei", "conta"}
 
 
 def remove_identifiers(text: str) -> tuple[str, list[tuple[str, str]]]:
@@ -134,7 +142,8 @@ _ROLES = (
     r"queixos[oa]|interveniente|habilitad[oa]s?|inventariad[oa]s?|cabe[çc]a[- ]de[- ]casal|de cujus|"
     r"sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora|chamad[oa]|de nome|nome de"
 )
-_ROLE_NAME = re.compile(rf"\b(?P<role>(?i:{_ROLES}))\s*,?\s*(?i:o |a |os |as |seu |sua )?({_NAME})")
+_UPPER_NAME = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:D[AOE]S?\s+)?[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}){0,4}"  # «a autora TERESA …»
+_ROLE_NAME = re.compile(rf"\b(?P<role>(?i:{_ROLES}))\s*,?\s*(?i:o |a |os |as |seu |sua )?({_NAME}|{_UPPER_NAME})\b")
 # Tratamentos: depois deles vêm também juízes, ministros e autores, por isso passam pelos mesmos filtros do
 # reconhecimento de entidades (nomes públicos, contexto de juiz ou de autor).
 _HONORIFICS = re.compile(r"(?i:sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora)")
@@ -286,6 +295,43 @@ def person_entities(nlp, text: str) -> list[tuple[int, int, str]]:
     return [(ent.start_char, ent.end_char, ent.text) for ent in nlp(text).ents if ent.label_ == "PER"]
 
 
+def load_first_names(path) -> int:
+    """Junta à lista de nomes próprios os de um ficheiro (um por linha), por exemplo a lista de nomes admitidos do
+    IRN. Devolve quantos nomes novos entraram."""
+    from pathlib import Path
+
+    before = len(FIRST_NAMES)
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        name = line.strip()
+        if re.fullmatch(_CAP, name) and name not in _NOT_NAME:
+            FIRST_NAMES.add(name)
+    global _FIRST_NAME_RE
+    _FIRST_NAME_RE = None
+    return len(FIRST_NAMES) - before
+
+
+_FIRST_NAME_RE: re.Pattern[str] | None = None
+
+
+def list_entities(text: str) -> list[tuple[int, int, str]]:
+    """Nomes achados pela lista de nomes próprios, em qualquer sítio do texto: um nome próprio seguido de um ou
+    mais nomes com maiúscula («Joaquim Ferreira Leite», «Maria da Conceição Rosa»). Passam pelos mesmos filtros que
+    as entidades do spaCy (juízes, autores, nomes públicos, assinaturas), por isso só se juntam a elas."""
+    global _FIRST_NAME_RE
+    if _FIRST_NAME_RE is None:
+        alternation = "|".join(sorted(map(re.escape, FIRST_NAMES), key=len, reverse=True))
+        _FIRST_NAME_RE = re.compile(rf"(?<![\w.])(?:{alternation})(?:[ \t]+(?:{alternation}))*(?:[ \t]+(?:d[aoe]s?[ \t]+)?{_CAP})+(?![\w])")
+    found = []
+    for match in _FIRST_NAME_RE.finditer(text):
+        words = _words(match.group(0))
+        if any(word in _NOT_NAME for word in words):
+            continue
+        if _NOT_A_PERSON_BEFORE.search(text[max(0, match.start() - 40) : match.start()]):
+            continue  # «Santa Maria da Feira», «Rua Miguel Bombarda», «Madre Teresa de Calcutá» fica
+        found.append((match.start(), match.end(), match.group(0)))
+    return found
+
+
 def find_names(text: str, entities: Iterable[tuple[int, int, str]], public: PublicNames, *, keep: Iterable[str] = ()) -> dict[str, str]:
     """Os nomes de pessoas a retirar do texto: nome -> origem («papel» ou «ner»)."""
     keep_lower = {item.lower() for item in keep if item}
@@ -297,7 +343,18 @@ def find_names(text: str, entities: Iterable[tuple[int, int, str]], public: Publ
         words = _words(name)
         if not words or name.lower() in keep_lower:
             continue
-        if words[0] not in FIRST_NAMES and not (len(words) >= 2 and name in entity_names):
+        if all(_PSEUDO.fullmatch(word) or re.fullmatch(r"([A-Z])\1+", word) for word in words):
+            continue  # «o arguido CCC» já vem pseudonimizado
+        if (
+            words[0].title() not in FIRST_NAMES
+            and not (
+                name in entity_names
+                and re.fullmatch(_CAP, words[0])  # um nome só em maiúsculas («ZURICH», «IPATH») é quase sempre uma empresa
+                and words[0] not in _NOT_NAME
+                and not re.search(rf"(?<![\w]){re.escape(words[0].lower())}(?![\w])", text)  # «Fidelidade», «Condene»
+                and not re.match(r"\W{0,3}(?:,?\s*(?:S\.?\s?A\b|Lda|L\.da|Unipessoal|Seguros|Companhia|Banco))", text[match.end(2) :])
+            )
+        ):
             continue
         if _HONORIFICS.fullmatch(match.group("role")):
             following = text[match.end(2) : match.end(2) + 45]
@@ -346,6 +403,7 @@ def anonymize(
     if not text:
         return text, []
     replacements: list[Replacement] = []
+    entities = list(entities) + list_entities(text)
     names = find_names(text, entities, public or PublicNames(), keep=keep)
     for name in sorted(names, key=len, reverse=True):
         replacement = initials(name)
@@ -362,7 +420,8 @@ def anonymize(
             replacements.append(Replacement(names[name], name, replacement))
     text = _replace_loose_surnames(text, names, entities, replacements)
     text = _replace_first_name_beside_pseudonym(text, replacements)
-    text = _replace_lone_first_names(text, replacements)
+    single = {name for name in names if len(_words(name)) == 1 and not _PSEUDO.fullmatch(name)}
+    text = _replace_lone_first_names(text, replacements, extra=single)
     text, identifiers = remove_identifiers(text)
     replacements.extend(Replacement(kind, value, "...") for kind, value in identifiers)
     return text, replacements
@@ -393,11 +452,11 @@ _NOT_A_PERSON_BEFORE = re.compile(
     r"(?:\bS\.|\bSão|\bSanta|\bSanto|\bD\.|\bDom|\bRua|\bAvenida|\bAv\.|\bTravessa|\bLargo|\bPraça|\bTeatro|"
     r"\bHospital|\bEscola|\bColégio|\bIgreja|\bInstituto|\bFundação|\bQuinta|\bBairro|\bVila|\bPapa|\bRei|"
     r"\bRainha|\bInfante|\bPadre|\bFrei|\bNossa\s+Senhora|\bCentro|\bClínica|\bAgrupamento|\bExternato|\bCasa|"
-    r"\b(?:freguesia|concelho|lugar|localidade|cidade|vila|aldeia|paróquia|santuário)\s+(?:d[aoe]s?|em))\s+$"
+    r"\bMadre|\bBeato|\bBeata|\bIrmã|\b(?:freguesia|concelho|lugar|localidade|cidade|vila|aldeia|paróquia|santuário)\s+(?:d[aoe]s?|em))\s+$"
 )
 
 
-def _replace_lone_first_names(text: str, replacements: list[Replacement]) -> str:
+def _replace_lone_first_names(text: str, replacements: list[Replacement], *, extra: Iterable[str] = ()) -> str:
     """«contra José, pedindo…», «cederam a Rosa a exploração»: um nome próprio sozinho também é uma pessoa do processo.
 
     Fica quando faz parte de um nome maior («José Lebre de Freitas», «Pires da Graça»), quando é o nome de uma rua,
@@ -423,8 +482,9 @@ def _replace_lone_first_names(text: str, replacements: list[Replacement]) -> str
         replacements.append(Replacement("nome_proprio", name, initials(name)))
         return initials(name)
 
-    common = {name for name in FIRST_NAMES if re.search(rf"(?<![\w]){re.escape(name.lower())}(?![\w])", text)}
-    names = [name for name in FIRST_NAMES if name not in common]
+    candidates = FIRST_NAMES | set(extra)  # e os nomes que a regra dos papéis já achou («o filho Dany»)
+    common = {name for name in candidates if re.search(rf"(?<![\w]){re.escape(name.lower())}(?![\w])", text)}
+    names = [name for name in candidates if name not in common]
     if not names:
         return text
     pattern = re.compile(rf"(?<![\w.])(?:{'|'.join(sorted(map(re.escape, names), key=len, reverse=True))})(?![\w])")

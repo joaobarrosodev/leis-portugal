@@ -154,7 +154,25 @@ def test_nome_proprio_sozinho():
         "Como refere José Lebre de Freitas, e SIMAS SANTOS, Manuel, in Recursos Penais, e Abrantes Geraldes, António, o Teatro São Carlos fica. "
         "A Clara decide; é clara a lei."
     )
-    clean, _ = anonymize(text)
+    clean, _ = anonymize(text, public=PublicNames({"José Lebre De Freitas"}))
     assert "contra J..., pedindo" in clean and "cedeu a R... a exploração" in clean
     assert "Geraldes, António" in clean and "José Lebre de Freitas" in clean and "SIMAS SANTOS, Manuel" in clean and "São Carlos" in clean
     assert "A Clara decide" in clean  # «clara» também é palavra comum neste texto
+
+
+def test_nome_de_uma_palavra_que_o_ner_da_como_pessoa():
+    text = "Regulou-se o poder paternal do filho Dany, nascido em 1989. Dany vive com a mãe; a autora TERESA … herdou."
+    clean, _ = anonymize(text, entities=spans(text, "Dany"))
+    assert "Dany" not in clean and "TERESA" not in clean
+
+
+def test_imei_e_conta():
+    clean, found = remove_identifiers('Telemóvel com IMEI "356755031918526" e a conta bancária n.º 28297600190 do réu.')
+    assert "356755031918526" not in clean and "28297600190" not in clean
+    assert "IMEI" in clean and "conta bancária n.º ..." in clean
+
+
+def test_lista_de_nomes_em_qualquer_sitio():
+    text = "Ficou provado que Joaquim Ferreira Leite entregou o dinheiro. Depois, Maria da Conceição Rosa assinou."
+    clean, _ = anonymize(text)
+    assert clean == "Ficou provado que J... F... L... entregou o dinheiro. Depois, M... C... R... assinou."
