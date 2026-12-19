@@ -146,7 +146,7 @@ O João não quer tratar dados de clientes, e um servidor MCP ou uma API recebem
 
 O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, sem aceitar os termos).
 
-- se e como isto se diz em público (`COMUNICACAO.md`). Nada foi para o site nem para o README principal;
+- se e como isto se diz em público (`COMUNICACAO.md`). Proposta de 19/12: a página `pages/comparacao/` e uma linha no `COMUNICACAO.md`, num PR à espera da revisão do João. Até ele juntar, nada vai para o site;
 - se vale medir também o serviço alojado, o que obriga a aceitar os termos.
 
 ## Atualização diária: o que falta ver

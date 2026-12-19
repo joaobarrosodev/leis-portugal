@@ -40,6 +40,7 @@ Contagens do acervo conferidas a 19 de dezembro de 2026 com o [`reports/COBERTUR
 | Responde a mais de 8 em cada 10 perguntas | idem (83% no teste, 89% em linguagem comum) |
 | Cerca de 4 em cada 5 perguntas recebem resposta certa | idem (79% e 84%) |
 | Recusa perguntas sobre leis que não existem | idem (78 de 80) |
+| Com um assistente de IA a conduzir, o artigo certo em 1.º em 87 de 105 perguntas com a nossa pesquisa e em 24 com a da lexifina (61 contando o ato inteiro). Diz-se sempre com as ressalvas: uma corrida a 1/12/2026, perguntas escritas sobre o nosso acervo, reprodução local e não o serviço alojado | [`pages/comparacao/`](pages/comparacao/index.html), [`rag/resultados/lexifina-2026-12-01.md`](rag/resultados/lexifina-2026-12-01.md) |
 
 ## O que não se pode dizer
 
