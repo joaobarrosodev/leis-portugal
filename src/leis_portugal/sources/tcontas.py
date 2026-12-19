@@ -13,9 +13,9 @@ O site é SharePoint. Cada coleção (os acórdãos da 1.ª Secção em plenári
 CDADC). A recolha faz-se, por decisão do João a 19/12/2026, ao abrigo desse artigo e da Lei
 n.º 26/2016, como a do dgsi.pt.
 
-**Dados pessoais.** As sentenças e os acórdãos vêm, em geral, pseudonimizados pelo Tribunal (AA, BB; F1,
-F2 nos antigos). Os demandados são quase sempre titulares de cargos públicos, mas o texto pode trazer
-nomes de particulares, contactos ou identificadores que escaparam. O texto guarda-se como vem, só em
+**Dados pessoais.** A pseudonimização do Tribunal (AA, BB; F1, F2) não é constante: numa amostra ao
+acaso de 80 documentos (19/12/2026, 76 com texto), pelo menos 13 traziam nomes completos de
+demandados ou de outras pessoas (de 2006 a 2024), e 13 tinham telefones, e-mails ou NIF. O texto guarda-se como vem, só em
 local; cada registo leva em `alertas_dados_pessoais` a contagem do que parece ter escapado, e nada se
 publica sem passar pela limpeza comum (nomes, contactos, identificadores) e sem a medição do que escapa.
 

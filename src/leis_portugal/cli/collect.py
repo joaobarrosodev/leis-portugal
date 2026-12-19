@@ -240,11 +240,11 @@ def register(commands) -> None:
 
     joram_parser = sources.add_parser(
         "joram",
-        help="Recolher a I, II e III Séries do JORAM (Madeira) para uma pasta local fora do git; não escreve no data/.",
+        help="Recolher as séries e as separatas do JORAM (Madeira) para uma pasta local fora do git; não escreve no data/.",
     )
     joram_parser.add_argument(
         "--series", default=",".join(joram.SERIES),
-        help=f"Séries, separadas por vírgulas (por omissão e válidas: {','.join(joram.SERIES)}; a IV Série não se recolhe).",
+        help=f"Séries, separadas por vírgulas (por omissão, todas: {','.join(joram.SERIES)}).",
     )
     joram_parser.add_argument(
         "--anos", default=None,

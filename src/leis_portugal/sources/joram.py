@@ -1,7 +1,8 @@
-"""I, II e III Séries do Jornal Oficial da Região Autónoma da Madeira (joram.madeira.gov.pt).
+"""As quatro séries e as separatas do Jornal Oficial da Região Autónoma da Madeira (joram.madeira.gov.pt).
 
 O JORAM publica cada número em PDF, numa listagem de pastas do Apache:
-`/joram/<série>/Ano de AAAA/ISerie-NNN-AAAA-MM-DD[sup|supN|suplN].pdf` (`IISerie-…`, `IIISerie-…`). Um PDF tem um ou mais atos
+`/joram/<série>/Ano de AAAA/ISerie-NNN-AAAA-MM-DD[sup|supN|suplN].pdf` (`IISerie-…`, `IIISerie-…`,
+`IVSerie-…`, `Separata-…`). Um PDF tem um ou mais atos
 (decretos legislativos regionais, decretos regulamentares regionais, resoluções, portarias,
 despachos…), cada um com o seu «Sumário:» e «Texto:» nos números recentes. Os números antigos (de
 1977 até cerca de 2000) são digitalizações com OCR («PDF elaborado pela DATAJURIS»), com muitos
@@ -11,9 +12,11 @@ erros de leitura.
 resoluções, portarias). A II Série mistura despachos e avisos com efeito geral (por exemplo, os
 preços máximos dos combustíveis) com atos sobre pessoas (nomeações, licenças, louvores): tem muito
 mais nomes, e a limpeza tem de ser mais apertada. A III Série são as relações de trabalho
-(convenções coletivas, portarias de extensão e de condições de trabalho). A IV Série (atos de
-sociedades: constituições, sedes, gerentes) não se recolhe: pouco valor jurídico e muitos nomes de
-sócios (decisão de 19/12/2026).
+(convenções coletivas, portarias de extensão e de condições de trabalho). A IV Série são atos de
+sociedades (constituições, sedes, gerentes), com muitos nomes de sócios e gerentes. As separatas são
+números avulsos. O João decidiu a 19/12/2026 recolher tudo, série a série, e passar tudo pela limpeza
+antes de publicar. A pasta «Fichas de atos de Entidades» da II Série (uma ficha por sociedade) fica
+de fora: é um índice de nomes de empresas e não um número do jornal.
 
 **Condições.** O `robots.txt` do JORAM não proíbe nada (`User-agent: *` sem regras, lido a
 19/12/2026). Os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC).
@@ -50,7 +53,7 @@ SOURCE_ID = "joram"
 SOURCE_NAME = "Jornal Oficial da Região Autónoma da Madeira (joram.madeira.gov.pt)"
 # Um pedido a cada 2 segundos (decisão do João para as fontes novas, 19/12/2026).
 MIN_INTERVAL = 2.0
-SERIES = {"1serie": "I Série", "2serie": "II Série", "3serie": "III Série"}
+SERIES = {"1serie": "I Série", "2serie": "II Série", "3serie": "III Série", "4serie": "IV Série", "separatas": "Separatas"}
 FIRST_YEAR = 1977
 
 
@@ -125,7 +128,7 @@ def parse_years(page: str) -> list[int]:
     return sorted(years, reverse=True)
 
 
-_FILENAME = re.compile(r"^I{0,3}Serie-(?P<numero>\d+)-(?P<ano>\d{4})-(?P<mes>\d{2})-(?P<dia>\d{2})(?P<sup>supl?\d*)?\.pdf$", re.I)
+_FILENAME = re.compile(r"^(?:I{0,3}V?Serie|Separata)-(?P<numero>\d+)-(?P<ano>\d{4})-(?P<mes>\d{2})-(?P<dia>\d{2})(?P<sup>supl?\d*)?\.pdf$", re.I)
 
 
 def parse_filename(filename: str) -> dict[str, int | str | None]:
