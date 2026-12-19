@@ -92,3 +92,24 @@ def test_recolha_retoma(tmp_path):
     assert record["serie"] == "I Série" and record["suplemento"] == 5 and record["digitalizado"] is False
     failing = joram.collect(FakeClient(failing=frozenset({"ISerie-228-2026-12-18"})), JsonlStore(tmp_path / "b", key="chave"), "1serie", [2026])
     assert failing.failed == 1 and failing.saved == 1
+
+
+def test_pdf_antigo_em_macbinary():
+    pdf = b"%PDF-1.2 conteudo"
+    header = bytearray(128)
+    header[1] = 24
+    header[2:26] = b"ISerie-024-1982-08-19.pdf"[:24]
+    header[65:73] = b"PDF CARO"
+    header[83:87] = len(pdf).to_bytes(4, "big")
+    wrapped = bytes(header) + pdf + b"\0" * 20
+    assert joram.unwrap_macbinary(wrapped) == pdf
+    assert joram.unwrap_macbinary(pdf) == pdf
+    issue = joram.to_issue(joram.Listed("1serie", 1982, "ISerie-024-1982-08-19.pdf"), wrapped)
+    assert issue.numero == 24
+
+
+def test_digitalizacao_sem_ocr_fica_sem_texto(monkeypatch):
+    note = "PDF Elaborado pela DATAJURIS\nImagem de acordo com original"
+    monkeypatch.setattr(pdftext, "extract", lambda content, **kwargs: pdftext.PdfText(text=note))
+    issue = joram.to_issue(joram.Listed("1serie", 1982, "ISerie-024-1982-08-19.pdf"), b"%PDF-1.2")
+    assert issue.digitalizado is True and issue.texto is None

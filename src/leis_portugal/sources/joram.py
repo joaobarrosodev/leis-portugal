@@ -172,16 +172,32 @@ def _of_year(number: str, year: int) -> bool:
     return any(part in (str(year), f"{year % 100:02d}") for part in parts)
 
 
+_BOILERPLATE = re.compile(r"PDF elaborado pela DATAJURIS|Imagem de acordo com (?:o )?original", re.I)
+
+
+def unwrap_macbinary(content: bytes) -> bytes:
+    """Alguns PDF antigos vêm embrulhados em MacBinary (128 bytes de cabeçalho do Mac, tipo «PDF »):
+    o PDF é o «data fork», a partir do byte 128, com o comprimento dado nos bytes 83 a 86."""
+    if len(content) > 132 and content[0] == 0 and content[65:69] == b"PDF " and content[128:132] == b"%PDF":
+        length = int.from_bytes(content[83:87], "big")
+        return content[128 : 128 + length] if 0 < length <= len(content) - 128 else content[128:]
+    return content
+
+
 def record_id(series: str, key: str) -> str:
     return f"pt:joram:{series}:{key}"
 
 
 def to_issue(listed: Listed, content: bytes, *, retrieved_at: str | None = None) -> Issue:
-    if not content.startswith(b"%PDF"):
+    pdf = unwrap_macbinary(content)
+    if not pdf.startswith(b"%PDF"):
         raise MetadataError(f"joram {listed.filename}: o ficheiro não é um PDF")
     parsed = parse_filename(listed.filename)
-    extracted = safe_extract(content)
+    extracted = safe_extract(pdf)
     text = extracted.text if extracted else None
+    scanned = bool(text and "DATAJURIS" in text[:500].upper())
+    if text and scanned and len(re.sub(r"\W", "", _BOILERPLATE.sub("", text))) < 40:
+        text = None  # só a nota da DATAJURIS: a digitalização não tem OCR
     issue = Issue(
         id=record_id(listed.series, listed.key),
         serie=SERIES[listed.series],
@@ -190,7 +206,7 @@ def to_issue(listed: Listed, content: bytes, *, retrieved_at: str | None = None)
         numero=parsed["numero"],  # type: ignore[arg-type]
         data=parsed["data"],  # type: ignore[arg-type]
         suplemento=parsed["suplemento"],  # type: ignore[arg-type]
-        digitalizado=bool(text and "DATAJURIS" in text[:500].upper()),
+        digitalizado=scanned,
         atos=acts(text, listed.year),
         texto=text,
         paginas=extracted.pages if extracted else None,
