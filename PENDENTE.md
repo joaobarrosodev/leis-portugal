@@ -39,17 +39,23 @@ Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/
 - **Nas 221 da UE e da 2.ª Série, sem LLM:** os totais são iguais aos da 0.1.2 (189 certas em 193 respondidas).
 - **Nas 1.298:** não se mediu; ficou substituído pelo índice de 7/12, abaixo.
 
-## Índice de 7/12, com o OCR do DRE: publicado no HF e em uso
+## Índice de 18/12 e aplicação 0.1.3: publicado no HF e em uso (19/12)
+
+O `rag/indice/indice-1812.sqlite` é o índice em uso desde 19/12 (`rag/indice/indice.sqlite` é uma cópia dele) e está publicado no HF como versão `2026-12-18`, com os extras. O `indice-0712.sqlite` ficou ao lado, para se poder voltar atrás. Os números estão no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3»: nas 1.298 deu 858 certas contra 859 e o artigo em 1.º em 909 contra 909; nas 221 ficou igual.
+- **Por verificar no código: o desempate entre versões com texto igual.** Na lit-144, o art. 14.º do DL 99-A/2009 tem duas entradas com o mesmo texto depois da consolidação de 2026-12-18. A pesquisa devolve a antiga, com o aviso «não a atual», e a pergunta passa a errada. Pode acontecer em qualquer diploma consolidado de novo em que o artigo não muda.
+
+## Índice de 7/12, com o OCR do DRE: substituído pelo de 18/12
+
 
 O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `structure` de `0e36e3819dd`. Números no `rag/README.md`, secção «Índice de 07/12/2026».
 - **Medido com a configuração da 0.1.2:** igual à `app012` nas 221 e nas 1.298 (784 certas em 986 respondidas, 75 das 80 «sem resposta» com «não sei»). Só uma composta perde o artigo nos 10 primeiros.
 - **Publicado no Hugging Face a 7/12** como versão `2026-12-07` (delta de 53,5 MB), por decisão do João. A descarga como a aplicação faz dá o mesmo índice.
-- **É também o índice de uso local desde 7/12** (decisão do João): `rag/indice/indice.sqlite` é uma cópia do `indice-0712.sqlite`; o de 27/11 ficou em `rag/indice/indice-2711.sqlite`.
+- **Foi o índice de uso local de 7/12 a 19/12;** o de 27/11 ficou em `rag/indice/indice-2711.sqlite`.
 - **Por medir, depois:** o aviso de vigência e, à parte, `RAG_VIGENCIA_PRIOR=1`; o texto alterado pelo bloco 3 da consolidação, antes e depois (`consolidacao/README.md`).
 
 ## Aplicação, HF e MCP: o que falta ligar
 
-- **A `vigencia-revista.jsonl` e a `revogados-por-prova.jsonl` já seguem com o índice (18/12, `8fef5cdec4e`):** o `rag.dados` publica-as no manifesto (`extras`) e descarrega-as quando o sha256 muda; `--sem-extras` publica sem elas. Só chegam a quem usa a aplicação na próxima publicação no HF, que é decisão do João, e pedem medir outra vez antes.
+- **A `vigencia-revista.jsonl` e a `revogados-por-prova.jsonl` já seguem com o índice (18/12, `8fef5cdec4e`):** o `rag.dados` publica-as no manifesto (`extras`) e descarrega-as quando o sha256 muda; `--sem-extras` publica sem elas. Foram publicadas no HF a 19/12 com a versão `2026-12-18`, e a aplicação 0.1.3 descarrega-as. As medições de 7/12 e de 18/12 já as leem.
 - **O servidor MCP (`mcp/servidor.py`)** passou a usar o `rag.pesquisa.abrir()` (18/12): o mesmo reranker da aplicação, a ler as perguntas.
 - **A leitura nova das revogações** só chega a quem usa a aplicação com uma versão nova, que é decisão do João (`reports/revogacoes-por-ler-no-indice.md`).
 

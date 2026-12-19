@@ -1396,6 +1396,34 @@ Nas compostas, o «em 1.º» não se aplica (são vários artigos); conta-se se 
 
 **O que falta para ligar (decisão do João):** onde alojar 4,0 GB em 413 mil ficheiros, que não cabem no GitHub Pages (`rag/navegador/estatico/README.md`).
 
+## Índice de 18/12/2026 e aplicação 0.1.3
+
+Construído a 18/12 no checkout principal, sobre `dd8e0e50b22`: o OCR de 18/12 (302 diplomas), o `structure` de 18/12 e os consolidados recolhidos de novo. O registo está em `rag/indice/construir-1812.log` (fora do git). O ficheiro é `rag/indice/indice-1812.sqlite`.
+
+| | 07/12 | 18/12 |
+|---|--:|--:|
+| Diplomas | 364.242 | 364.802 |
+| Pedaços | 2.726.384 | 2.731.973 |
+| Artigos com perguntas | 14.435 | 14.435 |
+| Atos só pela referência | 90.253 | 90.321 |
+
+**Medição, sem LLM e com a configuração da 0.1.2** (`--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`, máximo 30, candidatos 100):
+- **Nas 221 da UE e da 2.ª Série** (`indice1812-ue-s2` contra `indice0712-ue-s2`): resumo igual em tudo.
+- **Nas 1.298** (`indice1812` contra `indice0712`, pergunta a pergunta, com os mesmos ids e o mesmo texto): 858 certas contra 859, ou 783 contra 784 no resumo, que não conta os 75 «não sei» certos das «sem resposta». O topo certo fica em 899 nas duas, o «responde» em 986 e o artigo em 1.º em 909, com −1 nas literais e +1 nas coloquiais. Nos 3 primeiros: 1.072 → 1.071. Nos 10 primeiros: 1.136 → 1.135. Os outros tipos ficam iguais. Só 2 perguntas mudam:
+  - **lit-144 passa de certa a errada:** é a pergunta do direito de preferência no DL 99-A/2009, com o art. 14.º como fonte. O topo é o mesmo artigo, com a mesma nota do reranker (9,96). Com a consolidação de 2026-12-18, o diploma passou a ter duas versões: há 2 entradas do art. 14.º com texto igual, uma até 2026-12-18 e outra desde essa data. O topo devolvido é a redação antiga, com o aviso «não a atual», e por isso a avaliação não a conta. É um desempate entre versões de texto igual e não uma pesquisa pior, mas não se verificou no código (`PENDENTE.md`).
+  - **col-339:** o topo passa do art. 1.º para o art. 7.º do DL 308/2007, que é a fonte, mas a pergunta continua errada.
+
+**Ressalvas:**
+- A medição de 7/12 não gravou o máximo nem os candidatos. `rag/avaliar.py` não muda desde 20/11, por isso deviam ser os valores por omissão (30 e 100).
+- As 1.298 correram em quatro partes, de 18/12 a 19/12, porque o Mac adormeceu. A retoma e as notas estáveis existem para dar o mesmo resultado, mas isso não se confirmou à parte.
+- As duas medições leem a mesma `vigencia-revista.jsonl` e a mesma `revogados-por-prova.jsonl`.
+
+**Em uso local desde 19/12:** `rag/indice/indice.sqlite` é uma cópia do `indice-1812.sqlite`. O `indice-0712.sqlite` ficou intacto ao lado, para se poder voltar atrás.
+
+**Publicado no Hugging Face a 19/12** (decisão do João) como delta de `2026-12-07` para `2026-12-18`: 11,4 MB e 691 diplomas mudados, com `--com-so-referencia --com-perguntas`. Seguem pela primeira vez os extras, a `vigencia-revista.jsonl` e a `revogados-por-prova.jsonl`. Não se apagou nenhum ficheiro do alojamento. O cliente xet do `huggingface_hub` não passa o proxy do sandbox (certificado), e por isso os ficheiros preparados pelo `publicar` foram enviados com `HF_HUB_DISABLE_XET=1` (registo em `dist/dados/publicar-2026-12-18.log`). O manifesto remoto e o sha256 do delta conferem. A versão descarregada como a aplicação faz (`python -m rag.dados descarregar`, 75 minutos: a completa de 16/11 e os oito deltas) dá o mesmo índice que o `dist/dados/publicado.sqlite`: as mesmas contagens (364.802 diplomas, 2.731.973 pedaços, 207.985 relações, 14.435 perguntas, 90.321 atos só pela referência) e a mesma impressão nos 364.802 diplomas. Os dois extras descarregados são iguais aos de `consolidacao/auditoria/`. Na tabela `meta` ficam as contagens da completa, como a 7/12.
+
+**Aplicação 0.1.3:** a versão em `app/leis-portugal.spec` e no site e a etiqueta `app-v0.1.3`. Traz o índice com os extras: a aplicação descarrega-os quando o sha256 muda (`8fef5cdec4e`).
+
 ## A pesquisa da lexifina nas nossas perguntas públicas (01/12/2026)
 
 Comparação com o `lexifina/portugal-law`, o maior repositório público de legislação portuguesa. O relatório completo está em [`resultados/lexifina-2026-12-01.md`](resultados/lexifina-2026-12-01.md) e o código em `avaliacao/lexifina/`.

@@ -106,7 +106,7 @@ O site está em `pages/` e é publicado pelo workflow `.github/workflows/site.ym
 ## Lançar uma versão nova
 
 1. Subir a versão em `app/leis-portugal.spec` (`CFBundleShortVersionString`) e no site (`pages/index.html`, no cabeçalho e no rodapé).
-2. Pôr a etiqueta e enviá-la: `git tag -a app-v0.1.2 -m "…" && git push origin app-v0.1.2`.
+2. Pôr a etiqueta e enviá-la: `git tag -a app-v0.1.3 -m "…" && git push origin app-v0.1.3`.
 3. O workflow constrói as três versões e publica a Release, marcada como «última»; o site descarrega sempre a última (`releases/latest/download/…`).
    - A Release dos dados (`exportacao.yml`) cria-se com `--latest=false`. Se outra Release ficar como «última», os botões do site dão 404, como aconteceu de 27/11 a 30/11/2026. Repõe-se com `gh release edit app-vX.Y.Z --latest`.
 4. Confirmar os tamanhos dos `.zip` e, se mudaram, acertá-los na caixa de descarga do site. Na execução manual 46446004790 (30/11/2026, código da 0.1.1), os `.zip` tinham: Mac com chip Apple 81 MB (81 266 625 bytes), Mac com Intel 90 MB (89 876 772 bytes) e Windows 87 MB (86 735 325 bytes).
