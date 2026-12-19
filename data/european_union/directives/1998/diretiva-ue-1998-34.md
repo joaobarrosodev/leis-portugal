@@ -312,19 +312,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:303262:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:31359450:por
   label: null
   source: null
 - type: cited_by
   target: pt:dre:334116:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:335205:por
   label: null
   source: null
 - type: cited_by
@@ -341,10 +333,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:456188:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:468999:por
   label: null
   source: null
 - type: cited_by
@@ -368,27 +356,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:520642:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:520833:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:520837:por
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:522389:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:522798:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:537244:por
   label: null
   source: null
 - type: cited_by
@@ -433,10 +405,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:628781:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:629137:por
   label: null
   source: null
 - type: cited_by
@@ -666,7 +634,39 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/e843d7ce-82d4-4205-920c-a7f76623774d
   date: '1996-02-10'
 - type: transposed_by
+  target: pt:dre:303262:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:335205:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:468999:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:520642:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:520833:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:522389:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:537244:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:540003:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:629137:por
   label: null
   source: null
 - type: transposed_by

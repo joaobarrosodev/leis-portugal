@@ -154,10 +154,6 @@ relationships:
   target: pt:dre:544668:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:616576:por
-  label: null
-  source: null
 - type: cites
   target: celex:31967L0548
   label: null
@@ -186,6 +182,10 @@ relationships:
   date: '2004-07-09'
 - type: transposed_by
   target: pt:dre:137703603:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:616576:por
   label: null
   source: null
 - type: transposed_by

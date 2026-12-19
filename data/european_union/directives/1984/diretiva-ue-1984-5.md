@@ -161,10 +161,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:640637:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:660327:por
   label: null
   source: null
@@ -317,6 +313,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d
   date: '2009-10-07'
+- type: transposed_by
+  target: pt:dre:640637:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:911648872:por
   label: null

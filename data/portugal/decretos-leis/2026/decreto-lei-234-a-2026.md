@@ -1,0 +1,155 @@
+---
+schema_version: '1.0'
+id: pt:dre:1206654089:por
+title: Decreto-Lei n.º 234-A/2026
+short_title: null
+summary: Estabelece um suplemento extraordinário de abono de família para crianças e jovens e de abono de família pré-natal.
+jurisdiction: portugal
+territory: null
+document_type: decreto-lei
+document_type_label: Decreto-Lei
+issuing_authority:
+- Presidência do Conselho de Ministros
+proposing_entity: Trabalho, Solidariedade e Segurança Social
+official_number: 234-A/2026
+official_date: null
+publication_date: '2026-12-18'
+publication:
+  gazette: Diário da República
+  reference: Diário da República n.º 244/2026, Suplemento, Série I de 2026-12-18
+  number: '244'
+  series: I
+  supplement: null
+  pages: 2 - 3
+  pdf_url: https://files.diariodarepublica.pt/1s/2026/12/24401/0000200003.pdf
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto publicado no Diário da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: https://data.dre.pt/eli/dec-lei/234-a/2026/12/18/p/dre/pt/html
+  oj: null
+  dre: '1206654089'
+  dre_path: /dr/detalhe/decreto-lei/234-a-2026-1206654089
+  internal: pt:dre:1206654089:por
+source:
+  id: dre
+  name: Diário da República Eletrónico
+  official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-a-2026-1206654089
+  metadata_url: https://data.dre.pt/eli/dec-lei/234-a/2026/12/18/p/dre/pt/html
+  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-a-2026-1206654089
+  consolidated_url: null
+  retrieved_at: '2026-12-19T06:35:37Z'
+  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
+  source_modified_at: null
+integrity:
+  source_sha256: 622c55706cd7e96892f608c9287dad8730c930702cc5aecc638034ec45e32c8a
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal DRE
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect dre
+  generated_at: '2026-12-19T06:35:37Z'
+  notes: null
+reuse:
+  status: permitted
+  attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
+  reference: http://data.dre.pt/eli/dec-lei/83/2016/p/dr/pt/html
+  notes: Acesso universal e gratuito ao Diário da República (artigo 3.º do Decreto-Lei n.º 83/2016) e regime de dados abertos
+    (Lei n.º 68/2021). A edição eletrónica do DR é a que faz fé.
+subjects: []
+relationships:
+- type: cites
+  target: pt:dre:522781:por
+  label: null
+  source: null
+article_structure:
+  article_count: 6
+  section_count: 0
+  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+derived_material:
+  machine_generated: true
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-19T06:35:37Z'
+  warnings: []
+  errors: []
+---
+
+# Decreto-Lei n.º 234-A/2026
+
+de 18 de dezembro
+
+O Programa do XXV Governo Constitucional assume como prioridades o apoio às famílias, à parentalidade e às crianças, a promoção do rendimento disponível e o combate à pobreza e à exclusão social, com particular atenção às situações de maior vulnerabilidade económica.
+
+Neste quadro, o Governo mantém o compromisso de reforçar a proteção das famílias, em especial daquelas que dispõem de menores rendimentos ou que suportam encargos familiares acrescidos, prosseguindo uma política de valorização dos rendimentos e de reforço da proteção social.
+
+Esta orientação tem vindo a ser concretizada através de medidas destinadas a reforçar o rendimento disponível e a mitigar os efeitos do aumento do custo de vida, designadamente através da redução do imposto sobre o rendimento das pessoas singulares e da atribuição, em 2026, de um suplemento extraordinário de pensões.
+
+O abono de família para crianças e jovens e o abono de família pré-natal constituem instrumentos essenciais desta política, permitindo adequar a intensidade do apoio à situação económica e familiar dos respetivos beneficiários.
+
+Estas prestações abrangem atualmente 1 026 615 crianças e jovens beneficiários de abono de família e 18 610 beneficiárias de abono de família pré-natal, correspondendo a 695 018 agregados familiares.
+
+Num contexto internacional marcado pela persistência de fatores de instabilidade geopolítica, com reflexos nos preços da energia e noutros custos suportados pelas famílias, e não obstante as medidas adotadas ao longo de 2026, o aumento acumulado do custo de vida continua a repercutir-se nos encargos dos agregados familiares.
+
+Assim, e tendo em conta as condições económicas, sociais e orçamentais verificadas em 2026, o Governo considera reunidas as condições para atribuir, a título excecional, um suplemento extraordinário aos beneficiários do abono de família para crianças e jovens e do abono de família pré-natal.
+
+O presente decreto-lei estabelece, por isso, a atribuição de um suplemento extraordinário, de concessão única e circunscrito ao ano de 2026, correspondente a 100 % do montante da prestação devida relativamente ao mês de dezembro de 2026, incluindo as majorações legalmente aplicáveis.
+
+A atribuição de medidas desta natureza depende da avaliação das condições económicas, sociais e orçamentais e da disponibilidade financeira necessária para suportar o respetivo encargo, não assumindo carácter periódico ou permanente.
+
+Foi promovida a audição dos órgãos de governo próprio das Regiões Autónomas.
+
+Assim:
+
+No desenvolvimento do regime jurídico estabelecido pela [Lei n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/lei/4-2007-522781), de 16 de janeiro, e nos termos das alíneas a) e c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+###### Artigo 1.º — Objeto
+
+O presente decreto-lei estabelece a atribuição, em 2026, de um suplemento extraordinário de abono de família, de concessão única, adiante designado por suplemento.
+
+###### Artigo 2.º — Âmbito pessoal
+
+São abrangidos pelo presente decreto-lei os titulares de abono de família para crianças e jovens e de abono de família pré-natal que tenham direito à respetiva prestação relativamente ao mês de dezembro de 2026.
+
+###### Artigo 3.º — Suplemento extraordinário de abono de família
+
+O valor do suplemento corresponde a 100 % do montante mensal da prestação de abono de família para crianças e jovens ou de abono de família pré-natal a que o titular tenha direito no mês de dezembro de 2026, incluindo as majorações aplicáveis à respetiva prestação.
+
+###### Artigo 4.º — Atribuição e pagamento
+
+1 - O pagamento do suplemento é efetuado no mês de dezembro de 2026.
+
+2 - O suplemento é atribuído e pago oficiosamente pelo Instituto da Segurança Social, I. P., ou pelos serviços competentes das Regiões Autónomas, quando a prestação que determina a respetiva atribuição seja por estes processada.
+
+3 - O suplemento é atribuído e pago oficiosamente pelas entidades processadoras de remunerações da Administração Pública ou pela Caixa Geral de Aposentações, I. P., consoante o caso, quando a prestação que determina a respetiva atribuição seja processada no âmbito do regime de proteção social convergente.
+
+###### Artigo 5.º — Financiamento
+
+Os encargos decorrentes da atribuição deste suplemento são suportados pelo Orçamento do Estado via capítulo 60.
+
+###### Artigo 6.º — Entrada em vigor
+
+O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+Visto e aprovado em Conselho de Ministros de 16 de dezembro de 2026. - Luís Montenegro - Joaquim Miranda Sarmento - Rosário Palma Ramalho.
+
+Promulgado em 17 de dezembro de 2026.
+
+Publique-se.
+
+O Presidente da República, António José Martins Seguro.
+
+Referendado em 17 de dezembro de 2026.
+
+O Primeiro-Ministro, Luís Montenegro.
+
+119950169

@@ -118,14 +118,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:421437:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:483938:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:572467:por
   label: null
   source: null
@@ -170,6 +162,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/e3a0f320-bd6f-49fd-8775-8b2999ecce0f
   date: '1972-12-28'
+- type: transposed_by
+  target: pt:dre:421437:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:483938:por
+  label: null
+  source: null
 article_structure:
   article_count: 7
   section_count: 1

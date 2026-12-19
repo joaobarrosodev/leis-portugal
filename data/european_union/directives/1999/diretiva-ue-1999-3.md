@@ -93,10 +93,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/cc299c53-3d01-42ec-ad9d-05195509c52e
   date: '1992-08-31'
-- type: cited_by
-  target: pt:dre:536242:por
-  label: null
-  source: null
 - type: cites
   target: celex:31999L0002
   label: null
@@ -108,6 +104,10 @@ relationships:
   date: '2026-01-07'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:536242:por
   label: null
   source: null
 article_structure:

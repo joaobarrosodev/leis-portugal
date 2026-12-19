@@ -135,10 +135,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:279778:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:288221:por
   label: null
   source: null
@@ -205,6 +201,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/848c4f5a-42ff-4446-9adf-29a20b9b5201
   date: '1984-11-19'
+- type: transposed_by
+  target: pt:dre:279778:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

@@ -177,10 +177,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:574566:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:611962:por
   label: null
   source: null
@@ -276,6 +272,10 @@ relationships:
   date: '1992-08-11'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:574566:por
   label: null
   source: null
 article_structure:

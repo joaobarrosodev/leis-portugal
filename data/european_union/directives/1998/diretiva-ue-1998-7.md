@@ -94,10 +94,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:494264:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:517238:por
   label: null
   source: null
@@ -108,6 +104,10 @@ relationships:
   date: '2008-04-23'
 - type: transposed_by
   target: pt:dre:276440:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:494264:por
   label: null
   source: null
 article_structure:

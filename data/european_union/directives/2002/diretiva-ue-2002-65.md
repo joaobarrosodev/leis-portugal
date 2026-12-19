@@ -191,15 +191,7 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:191534:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:246504:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:286078:por
   label: null
   source: null
 - type: cited_by
@@ -302,6 +294,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/ba0121b2-8d8f-11ee-8aa6-01aa75ed71a1
   date: '2023-11-28'
+- type: transposed_by
+  target: pt:dre:191534:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:286078:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:483411:por
   label: null

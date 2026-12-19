@@ -115,10 +115,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:315878:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:584399:por
   label: null
   source: null
@@ -138,6 +134,10 @@ relationships:
   date: '2001-08-10'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:315878:por
   label: null
   source: null
 article_structure:

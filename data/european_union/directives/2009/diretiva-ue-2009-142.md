@@ -86,10 +86,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:279778:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -128,6 +124,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/b4b5ebb0-783b-4f58-9871-8f295effa742
   date: '1990-07-26'
+- type: transposed_by
+  target: pt:dre:279778:por
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 8

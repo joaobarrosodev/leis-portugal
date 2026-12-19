@@ -94,6 +94,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/d4cafc70-73f6-4f49-9e1c-d1fb683f4708
   date: '1987-06-26'
+- type: cited_by
+  target: pt:dre:629134:por
+  label: null
+  source: null
 - type: cites
   target: celex:31986D0404
   label: null

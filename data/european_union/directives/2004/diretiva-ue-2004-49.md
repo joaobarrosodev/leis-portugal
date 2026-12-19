@@ -278,15 +278,7 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:628001:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:628003:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:639146:por
   label: null
   source: null
 - type: cited_by
@@ -361,6 +353,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:58273537:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:628001:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:639146:por
   label: null
   source: null
 - type: transposed_by

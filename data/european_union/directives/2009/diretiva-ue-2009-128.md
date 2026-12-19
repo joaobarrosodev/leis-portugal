@@ -220,14 +220,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:260454:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:334338:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:456188:por
   label: null
   source: null
@@ -389,6 +381,14 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:185043376:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:260454:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:334338:por
   label: null
   source: null
 - type: transposed_by

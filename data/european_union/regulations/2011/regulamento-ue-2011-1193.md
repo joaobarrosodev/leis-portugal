@@ -97,6 +97,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/f325d296-5505-40ad-a117-46b7331e48be
   date: '2004-02-20'
+- type: cited_by
+  target: pt:dre:259892:por
+  label: null
+  source: null
 - type: cites
   target: celex:31995L0046
   label: null

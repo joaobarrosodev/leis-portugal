@@ -135,10 +135,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:306907:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:693248:por
   label: null
   source: null
@@ -147,6 +143,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6
   date: '2006-12-12'
+- type: transposed_by
+  target: pt:dre:306907:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

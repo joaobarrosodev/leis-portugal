@@ -633,6 +633,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:601372:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:604644:por
   label: null
   source: null

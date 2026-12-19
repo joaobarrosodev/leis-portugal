@@ -169,15 +169,7 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:453550:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:456784:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:499546:por
   label: null
   source: null
 - type: cited_by
@@ -194,10 +186,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:617076:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:639155:por
   label: null
   source: null
 - type: cited_by
@@ -248,7 +236,19 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:453550:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:454822:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499546:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:639155:por
   label: null
   source: null
 article_structure:

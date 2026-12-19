@@ -540,6 +540,10 @@ relationships:
   target: pt:dre:3405807:por
   label: null
   source: null
+- type: transposed_by
+  target: pt:dre:494558:por
+  label: null
+  source: null
 article_structure:
   article_count: 11
   section_count: 0

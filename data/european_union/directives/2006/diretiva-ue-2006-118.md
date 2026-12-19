@@ -188,10 +188,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:438700:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:482861:por
   label: null
   source: null
@@ -276,6 +272,10 @@ relationships:
   date: '2020-05-28'
 - type: transposed_by
   target: pt:dre:114627305:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:438700:por
   label: null
   source: null
 article_structure:

@@ -678,10 +678,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:259892:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:308736:por
   label: null
   source: null
@@ -1034,6 +1030,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:175923959:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:259892:por
   label: null
   source: null
 - type: transposed_by

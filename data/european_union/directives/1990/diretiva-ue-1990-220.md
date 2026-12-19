@@ -199,6 +199,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/303dd4fa-07a8-4d20-86a8-0baaf0518d22
   date: '2001-03-12'
+- type: transposed_by
+  target: pt:dre:258706:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:540387:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

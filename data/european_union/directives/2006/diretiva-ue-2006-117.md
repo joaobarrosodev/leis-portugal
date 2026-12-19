@@ -110,6 +110,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/643eb33c-cd86-42e1-82d8-09d632c52793
   date: '1992-02-12'
 - type: transposed_by
+  target: pt:dre:146215:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:75468668:por
   label: null
   source: null

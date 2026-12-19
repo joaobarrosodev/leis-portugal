@@ -105,15 +105,15 @@ relationships:
   target: pt:dre:657441:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:689420:por
-  label: null
-  source: null
 - type: repealed_by
   target: celex:32011L0016
   label: null
   source: http://publications.europa.eu/resource/cellar/9c0b4723-7e53-4595-9fa7-1b78e5ddf337
   date: '2011-02-15'
+- type: transposed_by
+  target: pt:dre:689420:por
+  label: null
+  source: null
 article_structure:
   article_count: 3
   section_count: 0

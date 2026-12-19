@@ -123,35 +123,11 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:335205:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:343387:por
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:468999:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:496707:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:520642:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:520833:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:522389:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:537244:por
   label: null
   source: null
 - type: cited_by
@@ -164,10 +140,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:628308:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:629137:por
   label: null
   source: null
 - type: cited_by
@@ -248,7 +220,35 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/a857b646-5cfd-11e5-afbf-01aa75ed71a1
   date: '2015-09-17'
 - type: transposed_by
+  target: pt:dre:335205:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:468999:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:520642:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:520833:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:522389:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:537244:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:540003:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:629137:por
   label: null
   source: null
 - type: transposed_by

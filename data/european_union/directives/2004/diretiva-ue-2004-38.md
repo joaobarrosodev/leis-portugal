@@ -193,10 +193,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:538604:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:66761452:por
   label: null
   source: null
@@ -732,6 +728,10 @@ relationships:
   date: '1993-12-18'
 - type: transposed_by
   target: pt:dre:213881448:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:538604:por
   label: null
   source: null
 article_structure:

@@ -90,10 +90,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/66000dae-3211-4086-ba73-6c40c3027803
   date: '1976-09-27'
-- type: cited_by
-  target: pt:dre:584861:por
-  label: null
-  source: null
 - type: corrected_by
   target: celex:31999L0086R(01)
   label: null
@@ -109,6 +105,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/79ce6e68-96dc-418f-b104-a0c0b7130cee
   date: '2013-03-01'
+- type: transposed_by
+  target: pt:dre:584861:por
+  label: null
+  source: null
 article_structure:
   article_count: 6
   section_count: 1

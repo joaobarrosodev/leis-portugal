@@ -725,10 +725,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:258706:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:2590781:por
   label: null
   source: null
@@ -762,10 +758,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:493999:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:494558:por
   label: null
   source: null
 - type: cited_by
@@ -1242,6 +1234,14 @@ relationships:
   date: '1992-10-13'
 - type: transposed_by
   target: pt:dre:115172415:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:258706:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:494558:por
   label: null
   source: null
 - type: transposed_by

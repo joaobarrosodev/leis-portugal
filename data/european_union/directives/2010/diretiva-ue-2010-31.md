@@ -189,31 +189,7 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:263692:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:263693:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:331868:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:499237:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:544430:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:647289:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:647290:por
   label: null
   source: null
 - type: cited_by
@@ -346,6 +322,30 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:205493469:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:263692:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:263693:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:331868:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499237:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:647289:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:647290:por
   label: null
   source: null
 - type: transposed_by

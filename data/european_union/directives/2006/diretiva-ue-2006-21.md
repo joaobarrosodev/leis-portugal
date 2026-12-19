@@ -153,14 +153,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:493485:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:617112:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -237,11 +229,23 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/128f22fd-54ab-11e6-89bd-01aa75ed71a1
   date: '2016-07-28'
 - type: transposed_by
+  target: pt:dre:146215:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:155732595:por
   label: null
   source: null
 - type: transposed_by
   target: pt:dre:454822:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:493485:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:617112:por
   label: null
   source: null
 - type: transposed_by

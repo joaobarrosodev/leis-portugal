@@ -182,10 +182,6 @@ relationships:
   target: pt:dre:203261350:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:498488:por
-  label: null
-  source: null
 - type: cites
   target: celex:31976L0768
   label: null
@@ -323,6 +319,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:219973656:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:498488:por
   label: null
   source: null
 - type: transposed_by

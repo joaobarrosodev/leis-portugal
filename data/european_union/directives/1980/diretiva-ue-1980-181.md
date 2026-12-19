@@ -128,10 +128,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:448753:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:509613:por
   label: null
   source: null
@@ -178,6 +174,10 @@ relationships:
   date: '1971-10-29'
 - type: transposed_by
   target: pt:dre:143741481:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:448753:por
   label: null
   source: null
 article_structure:

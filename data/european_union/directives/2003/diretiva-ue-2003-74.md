@@ -89,10 +89,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/6605ff4a-754d-4d10-bc74-9499a44ae68d
   date: '2003-02-11'
-- type: cited_by
-  target: pt:dre:583786:por
-  label: null
-  source: null
 - type: cites
   target: celex:21994A1223(05)
   label: null
@@ -105,6 +101,10 @@ relationships:
   target: celex:32002R0178
   label: null
   source: http://publications.europa.eu/resource/cellar/72de3b0c-c182-4754-9a9c-8cc5217c60f8
+- type: transposed_by
+  target: pt:dre:583786:por
+  label: null
+  source: null
 article_structure:
   article_count: 5
   section_count: 2

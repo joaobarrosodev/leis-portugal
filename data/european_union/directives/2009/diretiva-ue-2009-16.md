@@ -372,10 +372,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:553454:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -477,6 +473,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/dec5a6d8-2df7-46fa-914c-9cfe5f3f1a61
   date: '1995-07-07'
+- type: transposed_by
+  target: pt:dre:553454:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:66443116:por
   label: null

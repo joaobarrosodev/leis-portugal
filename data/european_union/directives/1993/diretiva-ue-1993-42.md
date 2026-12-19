@@ -135,6 +135,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:258706:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:261504:por
   label: null
   source: null
@@ -160,10 +164,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:476949:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:494558:por
   label: null
   source: null
 - type: cited_by
@@ -349,6 +349,10 @@ relationships:
   date: '1976-09-27'
 - type: transposed_by
   target: pt:dre:1100884:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:494558:por
   label: null
   source: null
 article_structure:

@@ -104,6 +104,10 @@ relationships:
   target: pt:dre:215737:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:604779:por
+  label: null
+  source: null
 - type: repealed_by
   target: celex:31999L0042
   label: null

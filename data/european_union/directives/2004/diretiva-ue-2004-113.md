@@ -95,10 +95,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/11395efa-428e-4a4c-90bc-4f73d3baea0b
   date: '2003-02-11'
 - type: cited_by
-  target: pt:dre:247035:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:248262:por
   label: null
   source: null
@@ -155,6 +151,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/b5b470dc-334c-11e4-8c3c-01aa75ed71a1
   date: '2014-09-03'
+- type: transposed_by
+  target: pt:dre:247035:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:66480819:por
   label: null

@@ -139,10 +139,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/95496a50-2bb0-4a3b-967a-b26b60040d60
   date: '1999-05-31'
-- type: cited_by
-  target: pt:dre:493699:por
-  label: null
-  source: null
 - type: cites
   target: celex:31969D0414
   label: null
@@ -177,6 +173,10 @@ relationships:
   date: '1973-08-16'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:493699:por
   label: null
   source: null
 article_structure:

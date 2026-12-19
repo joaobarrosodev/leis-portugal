@@ -87,6 +87,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/474447a2-317d-4e3d-943f-f3fca2ee18ea
   date: '1999-05-31'
 - type: cited_by
+  target: pt:dre:502399:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:632906:por
   label: null
   source: null

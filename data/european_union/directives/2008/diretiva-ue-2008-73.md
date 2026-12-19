@@ -256,10 +256,6 @@ relationships:
   target: pt:dre:190815:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:670027:por
-  label: null
-  source: null
 - type: repealed_by
   target: celex:32009L0157
   label: null
@@ -292,6 +288,10 @@ relationships:
   date: '2017-04-07'
 - type: transposed_by
   target: pt:dre:66414232:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:670027:por
   label: null
   source: null
 - type: transposed_by

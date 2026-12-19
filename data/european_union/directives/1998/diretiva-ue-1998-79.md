@@ -140,10 +140,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:341047:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:405479:por
   label: null
   source: null
@@ -230,6 +226,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/a536c970-315d-11e7-9412-01aa75ed71a1
   date: '2017-05-05'
+- type: transposed_by
+  target: pt:dre:341047:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:56346571:por
   label: null

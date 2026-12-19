@@ -166,10 +166,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:226806:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:235307:por
   label: null
   source: null
@@ -223,6 +219,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/07766443-4e36-444c-a511-e32b875e0d25
   date: '2009-05-25'
+- type: transposed_by
+  target: pt:dre:226806:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:454822:por
   label: null

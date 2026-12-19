@@ -225,15 +225,15 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:571052:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:891107797:por
   label: null
   source: null
 - type: transposed_by
   target: pt:dre:490009:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571052:por
   label: null
   source: null
 article_structure:

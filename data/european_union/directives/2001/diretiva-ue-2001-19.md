@@ -241,6 +241,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/820a2041-f082-43c0-a232-ee174d2e5e93
   date: '2004-07-30'
+- type: transposed_by
+  target: pt:dre:604779:por
+  label: null
+  source: null
 article_structure:
   article_count: 37
   section_count: 19

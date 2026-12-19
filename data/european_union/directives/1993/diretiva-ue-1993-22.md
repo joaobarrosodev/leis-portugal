@@ -132,10 +132,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:241223:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:241224:por
   label: null
   source: null
@@ -157,10 +153,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:391581:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:476110:por
   label: null
   source: null
 - type: cited_by
@@ -284,6 +276,14 @@ relationships:
   date: '2004-04-21'
 - type: transposed_by
   target: pt:dre:202959162:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:241223:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:476110:por
   label: null
   source: null
 article_structure:

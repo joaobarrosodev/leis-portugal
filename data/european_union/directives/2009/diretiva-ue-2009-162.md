@@ -94,10 +94,6 @@ relationships:
   target: pt:dre:306581:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:609990:por
-  label: null
-  source: null
 - type: cites
   target: celex:12006E187
   label: null
@@ -130,6 +126,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/2ebc418c-2ccd-11ec-bd8e-01aa75ed71a1
   date: '2021-10-14'
+- type: transposed_by
+  target: pt:dre:609990:por
+  label: null
+  source: null
 article_structure:
   article_count: 4
   section_count: 0

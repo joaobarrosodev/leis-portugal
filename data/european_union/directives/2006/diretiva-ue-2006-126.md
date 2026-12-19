@@ -205,10 +205,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:178550:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:494212:por
   label: null
   source: null
@@ -218,10 +214,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:571913:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:571931:por
   label: null
   source: null
 - type: cited_by
@@ -416,7 +408,15 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:178550:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:216406848:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571931:por
   label: null
   source: null
 - type: transposed_by

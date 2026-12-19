@@ -95,10 +95,6 @@ relationships:
   target: pt:dre:334961:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:335468:por
-  label: null
-  source: null
 - type: cites
   target: celex:31999D0468
   label: null
@@ -138,6 +134,10 @@ relationships:
   date: '1999-07-14'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:335468:por
   label: null
   source: null
 article_structure:

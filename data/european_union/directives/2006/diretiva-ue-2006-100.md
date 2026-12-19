@@ -211,10 +211,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:499243:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:542423:por
   label: null
   source: null
@@ -255,14 +251,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:571931:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:604779:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:912066256:por
   label: null
   source: null
@@ -290,11 +278,23 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:499243:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:542431:por
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:571931:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:592339:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:604779:por
   label: null
   source: null
 - type: transposed_by

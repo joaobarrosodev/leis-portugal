@@ -229,10 +229,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:507225:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:542417:por
   label: null
   source: null
@@ -311,6 +307,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:454822:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:507225:por
   label: null
   source: null
 - type: transposed_by

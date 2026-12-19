@@ -105,10 +105,6 @@ relationships:
   target: pt:dre:304554:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:625995:por
-  label: null
-  source: null
 - type: cites
   target: celex:11957E085
   label: null
@@ -158,6 +154,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:57531377:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:625995:por
   label: null
   source: null
 - type: transposed_by

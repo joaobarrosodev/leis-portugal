@@ -301,10 +301,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/51fd33b3-06d4-4283-b44e-6027f3f4b82f
   date: '1957-03-25'
 - type: cited_by
-  target: pt:dre:262159:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:476909:por
   label: null
   source: null
@@ -334,6 +330,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636
   date: '2009-09-03'
+- type: transposed_by
+  target: pt:dre:262159:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

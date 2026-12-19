@@ -195,10 +195,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:430457:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:438700:por
   label: null
   source: null
@@ -248,6 +244,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/5c835afb-2ec6-4577-bdf8-756d3d694eeb
   date: '2000-10-23'
+- type: transposed_by
+  target: pt:dre:430457:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

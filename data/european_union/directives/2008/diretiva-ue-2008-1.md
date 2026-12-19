@@ -168,14 +168,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:453550:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:499546:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:553447:por
   label: null
   source: null
@@ -258,7 +250,15 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/e81fef3f-8c7d-4683-93fc-c3bc9cacbb96
   date: '1996-10-16'
 - type: transposed_by
+  target: pt:dre:453550:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:454822:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499546:por
   label: null
   source: null
 - type: transposed_by

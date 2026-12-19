@@ -98,10 +98,6 @@ relationships:
   target: pt:dre:25343717:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:335447:por
-  label: null
-  source: null
 - type: cites
   target: celex:31967L0548
   label: null
@@ -126,6 +122,10 @@ relationships:
   date: '2016-07-13'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:335447:por
   label: null
   source: null
 article_structure:

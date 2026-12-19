@@ -190,10 +190,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/cdb7c074-fac1-42bf-b529-6a1b8e30d5b6
   date: '2010-04-28'
 - type: cited_by
-  target: pt:dre:499546:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:858167926:por
   label: null
   source: null
@@ -463,6 +459,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:207272800:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499546:por
   label: null
   source: null
 - type: transposed_by

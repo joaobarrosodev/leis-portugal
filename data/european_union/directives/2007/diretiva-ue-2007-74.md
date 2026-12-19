@@ -93,10 +93,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:243747:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -170,6 +166,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/faf8a6bd-ccc2-4924-a532-eac2c9180c7b
   date: '1969-06-04'
+- type: transposed_by
+  target: pt:dre:243747:por
+  label: null
+  source: null
 article_structure:
   article_count: 21
   section_count: 14

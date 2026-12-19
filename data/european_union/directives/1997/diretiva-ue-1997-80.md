@@ -82,6 +82,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/b86a5126-9bcd-4a14-982a-e82c9d09bf0e
   date: '1992-08-31'
+- type: cited_by
+  target: pt:dre:502399:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:632906:por
+  label: null
+  source: null
 - type: cites
   target: celex:11992E003B
   label: null

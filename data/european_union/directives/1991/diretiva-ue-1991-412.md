@@ -97,10 +97,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:454810:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:483106:por
   label: null
   source: null
@@ -116,6 +112,10 @@ relationships:
   target: celex:31981L0852
   label: null
   source: http://publications.europa.eu/resource/cellar/c6554479-976d-434d-99b4-d21e2dc0c81a
+- type: transposed_by
+  target: pt:dre:454810:por
+  label: null
+  source: null
 article_structure:
   article_count: 16
   section_count: 3

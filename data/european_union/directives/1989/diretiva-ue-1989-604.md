@@ -104,10 +104,6 @@ relationships:
   target: pt:dre:485065:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:686005:por
-  label: null
-  source: null
 - type: corrected_by
   target: celex:31989L0604R(01)
   label: null
@@ -120,6 +116,10 @@ relationships:
   date: '2009-06-12'
 - type: transposed_by
   target: pt:dre:163561196:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:686005:por
   label: null
   source: null
 article_structure:

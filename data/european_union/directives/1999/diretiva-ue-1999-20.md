@@ -102,10 +102,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/a811ac5d-2d67-4dcd-bf4b-04dbcfbc927e
   date: '1992-08-31'
 - type: cited_by
-  target: pt:dre:346078:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:423653:por
   label: null
   source: null
@@ -114,6 +110,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636
   date: '2009-09-03'
+- type: transposed_by
+  target: pt:dre:346078:por
+  label: null
+  source: null
 article_structure:
   article_count: 7
   section_count: 0

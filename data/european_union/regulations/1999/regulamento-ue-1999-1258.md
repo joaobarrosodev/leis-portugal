@@ -103,6 +103,10 @@ relationships:
   target: pt:dre:669556:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:689420:por
+  label: null
+  source: null
 - type: cites
   target: celex:11997E033
   label: null

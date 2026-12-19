@@ -816,10 +816,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:174777:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:179023:por
   label: null
   source: null
@@ -912,10 +908,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:334094:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:344383:por
   label: null
   source: null
@@ -945,14 +937,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:498561:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:499236:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:499243:por
   label: null
   source: null
 - type: cited_by
@@ -1009,10 +993,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:571898:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:571931:por
   label: null
   source: null
 - type: cited_by
@@ -1405,6 +1385,10 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:1206654098:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:125418405:por
   label: null
   source: null
@@ -1425,6 +1409,10 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:174777:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:174802:por
   label: null
   source: null
@@ -1437,7 +1425,19 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:334094:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:487081:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499236:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:499243:por
   label: null
   source: null
 - type: transposed_by
@@ -1454,6 +1454,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:56384930:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:571931:por
   label: null
   source: null
 - type: transposed_by

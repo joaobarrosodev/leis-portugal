@@ -225,10 +225,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:300845:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:668485:por
   label: null
   source: null
@@ -246,6 +242,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/fdfe27f6-de65-41ad-8bbb-f409c500fa82
 - type: transposed_by
   target: pt:dre:150570706:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:300845:por
   label: null
   source: null
 - type: transposed_by

@@ -394,10 +394,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:492428:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:493506:por
   label: null
   source: null
@@ -497,6 +493,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:269402:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:492428:por
   label: null
   source: null
 article_structure:

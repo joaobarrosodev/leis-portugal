@@ -138,10 +138,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:439403:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:439404:por
   label: null
   source: null
@@ -173,6 +169,10 @@ relationships:
   date: '2016-02-02'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:439403:por
   label: null
   source: null
 article_structure:

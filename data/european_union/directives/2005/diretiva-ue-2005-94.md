@@ -192,10 +192,6 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/757b23c4-c2b5-437d-a73b-f6c4aa6d3ee8
   date: '2003-02-11'
-- type: cited_by
-  target: pt:dre:519614:por
-  label: null
-  source: null
 - type: cites
   target: celex:31964L0432
   label: null
@@ -295,6 +291,10 @@ relationships:
   date: '1992-05-19'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:519614:por
   label: null
   source: null
 article_structure:

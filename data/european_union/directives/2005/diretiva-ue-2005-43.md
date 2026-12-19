@@ -83,10 +83,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/862c438d-474a-46cc-9354-984565002e96
   date: '2010-03-08'
 - type: cited_by
-  target: pt:dre:541592:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:627827:por
   label: null
   source: null
@@ -96,6 +92,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:541592:por
   label: null
   source: null
 article_structure:

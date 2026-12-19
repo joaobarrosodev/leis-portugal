@@ -565,6 +565,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/5a380587-970b-46c6-80b0-985dd1d4812d
   date: '2007-03-02'
 - type: transposed_by
+  target: pt:dre:146215:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:73986213:por
   label: null
   source: null

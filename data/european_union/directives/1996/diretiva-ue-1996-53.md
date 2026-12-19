@@ -139,14 +139,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:226235:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:537251:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:541269:por
   label: null
   source: null
@@ -241,6 +233,14 @@ relationships:
   date: '1992-03-02'
 - type: transposed_by
   target: pt:dre:108284890:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:226235:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:537251:por
   label: null
   source: null
 article_structure:

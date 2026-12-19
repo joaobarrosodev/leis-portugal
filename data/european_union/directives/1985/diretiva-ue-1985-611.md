@@ -346,10 +346,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:476110:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:539387:por
   label: null
   source: null
@@ -468,6 +464,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf
   date: '2009-07-13'
+- type: transposed_by
+  target: pt:dre:476110:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

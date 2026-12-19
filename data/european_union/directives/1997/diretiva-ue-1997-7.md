@@ -215,10 +215,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:286078:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:428858:por
   label: null
   source: null
@@ -228,10 +224,6 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:553919:por
-  label: null
-  source: null
-- type: cited_by
-  target: pt:dre:572450:por
   label: null
   source: null
 - type: cited_by
@@ -305,6 +297,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/6c8e7593-7a75-4b58-b709-542f06ee7a28
   date: '2011-11-22'
+- type: transposed_by
+  target: pt:dre:286078:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:572450:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

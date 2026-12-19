@@ -399,6 +399,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff
   date: '2005-10-05'
+- type: transposed_by
+  target: pt:dre:604779:por
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0

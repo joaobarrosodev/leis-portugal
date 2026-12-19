@@ -83,15 +83,15 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/97ebdf59-5b83-4403-a0ad-d0d31b1045c0
   date: '2000-05-08'
-- type: cited_by
-  target: pt:dre:141854:por
-  label: null
-  source: null
 - type: repealed_by
   target: celex:32020R1770
   label: null
   source: http://publications.europa.eu/resource/cellar/246e2bba-3087-11eb-b27b-01aa75ed71a1
   date: '2020-11-27'
+- type: transposed_by
+  target: pt:dre:141854:por
+  label: null
+  source: null
 article_structure:
   article_count: 5
   section_count: 0

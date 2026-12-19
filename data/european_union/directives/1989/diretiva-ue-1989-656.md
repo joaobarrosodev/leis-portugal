@@ -109,10 +109,6 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/9bbbf6e2-7a41-4ed7-a12f-cd3dc9716f28
   date: '1986-02-28'
 - type: cited_by
-  target: pt:dre:644960:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67283028:por
   label: null
   source: null
@@ -133,6 +129,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/007e7e08-b396-40a7-b3ee-30c2912b85b2
   date: '1991-03-06'
+- type: transposed_by
+  target: pt:dre:644960:por
+  label: null
+  source: null
 - type: transposed_by
   target: pt:dre:646298:por
   label: null

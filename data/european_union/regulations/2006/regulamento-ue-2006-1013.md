@@ -298,6 +298,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:146215:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:146238758:por
   label: null
   source: null
@@ -375,6 +379,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:493485:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:499546:por
   label: null
   source: null
 - type: cited_by

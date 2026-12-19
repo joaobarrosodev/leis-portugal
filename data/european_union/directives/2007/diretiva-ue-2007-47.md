@@ -124,10 +124,6 @@ relationships:
   target: pt:dre:293320:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:494558:por
-  label: null
-  source: null
 - type: cites
   target: celex:31999D0468
   label: null
@@ -198,6 +194,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:201773286:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:494558:por
   label: null
   source: null
 - type: transposed_by

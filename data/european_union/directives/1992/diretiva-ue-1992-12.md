@@ -288,10 +288,6 @@ relationships:
   target: pt:dre:662084:por
   label: null
   source: null
-- type: cited_by
-  target: pt:dre:689420:por
-  label: null
-  source: null
 - type: cites
   target: celex:11957E148
   label: null
@@ -509,6 +505,14 @@ relationships:
   date: '2008-12-16'
 - type: transposed_by
   target: pt:dre:335474:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:609990:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:689420:por
   label: null
   source: null
 article_structure:

@@ -157,10 +157,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:280914:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:308097:por
   label: null
   source: null
@@ -260,6 +256,10 @@ relationships:
   date: '2005-07-25'
 - type: transposed_by
   target: pt:dre:155732595:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:280914:por
   label: null
   source: null
 - type: transposed_by
