@@ -4,6 +4,31 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-18
+
+### Histórico de versões do DRE: o texto de hoje e as versões futuras
+- A recolha dos consolidados do DRE pede também o texto de hoje. Cada id de fragmento fica com o texto da última data pedida. Se o texto de hoje trouxer fragmentos novos sem data na cronologia do DRE, fica uma versão com a data da recolha e o campo novo `date_note` («Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.»), também no `version_history` do `.md`. Recolher outra vez não muda essa data enquanto os fragmentos forem os mesmos.
+- Se o texto de hoje for o de uma versão futura (o CPC com o DL 222/2026, em vigor a 2027-06-10), não conta: fica só a versão futura.
+- Quando a cronologia do DRE dá datas de entrada em vigor anteriores à publicação do ato que altera, essas datas ficam em `suspect_dates` no `.versoes.json`, e o texto de hoje não conta (o CIRE, com o DL 222/2026).
+- `leis-portugal versoes-futuras` (novo, também na atualização diária e na recolha semanal): nos consolidados do DRE com uma versão futura cuja data já chegou, o `.md` passa a mostrar essa versão, a partir do histórico, sem nova recolha.
+- **Esquema** (compatível): campo opcional `date_note` nas versões de `version_history`.
+
+### Consolidados do DRE: ligações reparadas e recolha semanal
+- O conversor repara três estragos do HTML do DRE nos consolidados: o fecho `</a>` estragado, o `title` mal fechado e a ligação partida por linhas.
+- `collect dre-consolidated --oldest N` recolhe os N recolhidos há mais tempo, com `--priority FICHEIRO` (os que passam à frente quando a última recolha tem mais de 7 dias) e `--max-minutes M`. Uma recolha parcial (`--url`, `--stale`, `--limit`) já não apaga as falhas dos outros diplomas.
+
+### Texto do DRE: epígrafes que começam pela palavra de uma divisão
+- Logo a seguir a um «Artigo N.º» sem epígrafe, a linha que começa por «Parte», «Livro», «Título», «Anexo», «Secção» ou «Divisão» sem o número da divisão passa a ser a epígrafe do artigo (antes ficava um título `## …` e o artigo perdia a epígrafe). Ficam divisões «TÍTULO II», «Capítulo II - …», «CAPÍTULO ÚNICO», «PARTE GERAL» e «ANEXO» em maiúsculas.
+- Só muda o `data/` quando os registos forem recolhidos de novo: são 6.920 artigos em 2.010 registos (`reports/epigrafes-divisao-reconverter.jsonl`), com o novo `collect dre --refs FICHEIRO`. Até lá, esses registos ficam como estavam.
+
+### Ids por artigo: o artigo depois de um anexo que continua a numeração
+- Se o primeiro artigo depois do título de um anexo continua a numeração do diploma, fica no diploma e não no anexo. Muda a parte do id por artigo (`#anexo-…/art-N` passa a `#art-N`) em 1.152 dos 63.631 registos com títulos de artigo e um título de nível 2; o número de artigos não muda em nenhum.
+
+## 2026-12-07
+
+### Texto dos diplomas do DRE só com PDF, por OCR
+- 6.642 diplomas de 1910 a 1959 que o DRE só tinha em PDF digitalizado passaram a ter texto (e mais 302 a 18/12): OCR (Tesseract) corrigido por um modelo de visão a ler as páginas. Cada registo diz o método numa nota em `notes`, em `derived_material.notes` e num aviso no topo do texto, e leva o aviso de OCR em `validation.warnings`. O `source.content_url` passa a ser o PDF e o `integrity.source_sha256` o do PDF. Quem quiser só texto convertido do HTML da fonte filtra por esse aviso.
+
 ## 2026-11-30
 
 ### Falhas da recolha: o que conta para o código de saída
