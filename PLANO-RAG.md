@@ -2,6 +2,8 @@
 
 27 de outubro de 2026 · João Barroso
 
+> **Estado a 19/12/2026.** Este plano é de 27/10 e os números abaixo são dessa data. O que se fez desde então, e os números medidos, estão no [`rag/README.md`](rag/README.md) (pesquisa e respostas), no [`consolidacao/README.md`](consolidacao/README.md) (texto em vigor) e no [`reports/estrutura.md`](reports/estrutura.md) (artigos, entrada em vigor e vigência). O que está em aberto está no [`PENDENTE.md`](PENDENTE.md).
+
 ## Resumo
 
 O objetivo é um RAG sobre o acervo Leis de Portugal em que pelo menos 95% das respostas dadas estejam certas, com meta de 99% ou mais. Hoje o acervo não chega lá: só 4.728 diplomas em vigor têm o texto atual garantido, e 27.086 diplomas em vigor foram alterados mas no acervo só têm o texto original.
@@ -216,10 +218,10 @@ Cada frente corre numa sessão própria, em worktree, e só toca na sua pasta. `
 
 ## Próximos passos
 
-- [ ] Gerar o conjunto de avaliação (sessão A) e verificá-lo às cegas com outro modelo (sessão B)
-- [ ] Escolher o método para aplicar alterações e testá-lo nos diplomas citados com uma só alteração
+- [x] Gerar o conjunto de avaliação (sessão A) e verificá-lo às cegas com outro modelo (sessão B): hoje são as 1.298 perguntas do `rag/README.md`
+- [x] Escolher o método para aplicar alterações e testá-lo nos diplomas citados com uma só alteração: piloto de 27/10 em `consolidacao/README.md`
 - [ ] Listar os 2.139 diplomas em vigor alterados com 10 ou mais citações e escolher os primeiros a consolidar
-- [ ] Construir o parser por artigo e os identificadores estáveis
+- [x] Construir o parser por artigo e os identificadores estáveis: id por artigo desde 27/10 (`CHANGELOG.md`)
 - [ ] Extrair as datas de entrada em vigor e resolver a vigência dos desconhecidos
 
 Decisão pedida: aceitar a definição de 95% acima (respostas dadas, com "não sei" permitido) como a meta do projeto.

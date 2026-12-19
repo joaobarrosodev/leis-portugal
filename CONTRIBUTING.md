@@ -53,7 +53,7 @@ O CI ([`testes.yml`](.github/workflows/testes.yml)) corre o lint e os testes com
 
 - **Não edite à mão os ficheiros de `data/`.** Os registos são gerados pelos conectores; uma correção manual desaparece na recolha seguinte. Corrija o conector ou a conversão e volte a recolher.
 - **A fonte oficial é a referência.** Cada registo liga à publicação oficial e guarda o SHA-256 dos bytes recebidos.
-- **Não inferir.** Datas, estados de vigência, revogações e outros efeitos jurídicos só entram quando a fonte os indica.
+- **Não inferir sem o dizer.** Datas, estados de vigência, revogações e outros efeitos jurídicos entram quando a fonte os indica ou quando há prova no texto. O que for inferido por regra fica marcado e reversível, como a vigência por inferência (`legal_status_basis.inferred: true`, ver [`CHANGELOG.md`](CHANGELOG.md), 2026-11-20).
 - **Distinguir dados em falta de dados não aplicáveis.** Quando a fonte não tem o texto, o registo diz isso ("Fonte sem texto") em vez de ficar vazio.
 - **Alterações ao formato** (novos campos, mudanças de significado, ficheiros gerados) entram no [`CHANGELOG.md`](CHANGELOG.md); uma alteração incompatível ao esquema muda `schema_version`.
 

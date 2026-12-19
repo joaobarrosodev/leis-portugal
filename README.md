@@ -11,7 +11,7 @@ O objetivo é tornar o ordenamento jurídico português mais acessível, pesquis
 ### O que este repositório junta
 
 - **Cobertura histórica:** a 1.ª Série do Diário da República desde 1833, praticamente completa face aos sitemaps do DRE, mais os diplomas regionais dos Açores e da Madeira.
-- **Direito da UE ao lado do nacional:** cerca de 54 mil atos, 96 % dos que estão em vigor, ligados às leis portuguesas que os transpõem.
+- **Direito da UE ao lado do nacional:** cerca de 55 mil atos, 96 % dos que estão em vigor, ligados às leis portuguesas que os transpõem.
 - **Decisões:** 29 mil acórdãos do Tribunal Constitucional e 122 mil decisões da CNPD, com as declarações de inconstitucionalidade com força obrigatória geral ligadas ao diploma.
 - **Relações e versões:**
   - 1,42 milhões de relações (alterações, revogações, retificações, transposições);
@@ -55,11 +55,11 @@ Para o RAG fora do MCP, use o id de cada diploma como identificador e o `legal_s
 
 > **Estado do projeto:** em desenvolvimento ativo. Os números exatos e atualizados estão sempre em [`reports/COBERTURA.md`](reports/COBERTURA.md) e [`reports/PROGRESSO.md`](reports/PROGRESSO.md), gerados a partir dos próprios dados.
 
-### O que já existe (novembro de 2026)
+### O que já existe (dezembro de 2026)
 
 | | |
 |---|---|
-| Registos | ~460 mil: ~375 mil da legislação nacional (1.ª Série desde 1833, praticamente completa face aos sitemaps do DRE, e parte da 2.ª Série), ~31 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~54 mil atos da UE (96 % dos que estão em vigor) |
+| Registos | ~460 mil: ~375 mil da legislação nacional (1.ª Série desde 1833, praticamente completa face aos sitemaps do DRE, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~55 mil atos da UE (96 % dos que estão em vigor) |
 | Texto | ~364 mil com texto pesquisável; ~70 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~27 mil só com metadados, porque a fonte não tem texto nem PDF |
 | Versões | ~10 mil diplomas e atos com o histórico de versões (`.versoes.json`) e consulta do texto numa data (`version-at`) |
 | Texto em vigor consolidado pelo leis-portugal | mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida: alterações aplicadas por regras ou por um LLM e verificadas às cegas por outro modelo; marcados como **sem valor oficial** (ver [`consolidacao/`](consolidacao/README.md)) |
@@ -158,7 +158,7 @@ O projeto privilegia fontes primárias e páginas institucionais.
 | [Diário da República Eletrónico](https://diariodarepublica.pt/) | Publicação oficial de diplomas, legislação consolidada e histórico de versões, análise jurídica (alterações, retificações) e descritores. | Operacional |
 | Jornal Oficial dos Açores (catálogo guardado pelo DRE) | Legislação regional dos Açores, com a publicação no Jornal Oficial da Região. | Operacional, através do DRE |
 | [EUR-Lex / CELLAR](https://eur-lex.europa.eu/) | Regulamentos, diretivas e decisões da UE, versões consolidadas, EuroVoc e relações. | Operacional |
-| [Assembleia da República](https://www.parlamento.pt/) | Informação parlamentar e trabalhos preparatórios. | Planeada |
+| [Assembleia da República](https://www.parlamento.pt/) | Iniciativas legislativas (propostas e projetos de lei), com a tramitação, as votações e a ligação à lei publicada, a partir dos dados abertos (`data/parlamento/`, 13.756 iniciativas, fora do índice de pesquisa). | Recolhida a 1/12/2026; o Diário da Assembleia (debates) ainda não ([`reports/parlamento-e-anacom.md`](reports/parlamento-e-anacom.md)) |
 | [Tribunal Constitucional](https://www.tribunalconstitucional.pt/) | Acórdãos de 1983 a 2026, numa coleção separada da legislação (`data/jurisprudencia/`), ligados ao DR quando lá publicados. | Operacional |
 | [Supremo Tribunal de Justiça](https://www.stj.pt/) | Jurisprudência, numa coleção separada. | Planeada (por agora só os acórdãos publicados no DR) |
 | [Supremo Tribunal Administrativo](https://www.stadministrativo.pt/) | Jurisprudência administrativa e fiscal. | Planeada (por agora só os acórdãos publicados no DR) |
@@ -467,8 +467,9 @@ O workflow [`.github/workflows/atualizacao-diaria.yml`](.github/workflows/atuali
 2. `leis-portugal collect eurlex` — regulamentos, diretivas e decisões publicados no Jornal Oficial da UE.
 3. `leis-portugal collect tc` e `leis-portugal collect cnpd` — acórdãos do Tribunal Constitucional e decisões da CNPD que ainda não estão no acervo. Estes sites não se pesquisam por data: a listagem do ano anterior e do atual é relida e só o que é novo é descarregado (cerca de 45 s e 30 s). Os PDF digitalizados da CNPD ficam sem texto até haver OCR (`collect cnpd --without-text`, num Mac).
 4. `leis-portugal link` — ligações entre os diplomas portugueses e os atos da UE, e referências por ELI resolvidas para ids do acervo.
-5. `leis-portugal validate` — se a validação falhar, nada é publicado.
-6. `leis-portugal reports` — cobertura e progresso.
+5. `leis-portugal versoes-futuras` — nos consolidados do DRE com uma versão futura cuja data de entrada em vigor já chegou, o `.md` passa a mostrar essa versão, a partir do histórico, sem nova recolha.
+6. `leis-portugal validate` — se a validação falhar, nada é publicado.
+7. `leis-portugal reports` — cobertura e progresso.
 
 As listas de falhas do TC e da CNPD (`reports/tc_failures.jsonl`, `reports/cnpd_failures.jsonl`) acumulam entre recolhas: uma recolha de dois anos só substitui as entradas desses anos, e uma página que volta a falhar mantém a nota que lhe foi acrescentada. Uma entrada com `nota` é uma lacuna da fonte já conferida à mão, como uma página do Tribunal sem texto ou uma ficha que o DRE devolve vazia (`reports/dre_missing_failures.jsonl`): a recolha volta a tentar o documento todos os dias, mas a falha já não dá código de saída 1. Uma falha nova fica sem nota, e a execução fica a vermelho até alguém a conferir. As falhas de acesso do TC e da CNPD levam `desde`, o primeiro dia seguido em que a fonte não respondeu.
 
@@ -480,7 +481,7 @@ Para recuperar dias em falta, execute o workflow manualmente em *Actions → Atu
 scripts/atualizacao_diaria.sh 2026-10-01 2026-10-22
 ```
 
-Limitações atuais da atualização diária, a resolver: recolhe só o dia anterior (um dia falhado tem de ser recuperado à mão), não repete automaticamente as falhas temporárias e não atualiza sozinha o histórico de versões consolidadas nem os diplomas alterados. Entretanto, `collect dre --missing` (sitemaps do DRE) e `collect dre-consolidated --stale` cobrem estas lacunas quando executados.
+Um dia falhado já não fica perdido: por omissão, a recolha vai do dia a seguir ao último recolhido (`reports/atualizacao_ultimo_dia.txt`) até ontem, no máximo 14 dias, e esse registo só avança se o DRE e o EUR-Lex correrem sem falhas e a validação passar ([`scripts/atualizacao_intervalo.py`](scripts/atualizacao_intervalo.py)). A legislação consolidada do DRE tem a sua própria recolha semanal, ao domingo às 03:41 UTC ([`.github/workflows/consolidados-semanais.yml`](.github/workflows/consolidados-semanais.yml), com [`scripts/consolidados_semanais.sh`](scripts/consolidados_semanais.sh)): recolhe os diplomas cuja data no sitemap mudou (`--stale`) e, em rotação, os 300 recolhidos há mais tempo (`--oldest`), com a Constituição e os códigos de [`config/consolidados-prioritarios.txt`](config/consolidados-prioritarios.txt) à frente quando a última recolha tem mais de 7 dias. Limitações que ficam: a atualização diária não repete automaticamente as falhas temporárias, e a rotação semanal leva meses a dar a volta aos 8 mil consolidados. `collect dre --missing` (sitemaps do DRE) cobre os diplomas em falta quando executado.
 
 ## Histórico e versões
 
@@ -672,6 +673,12 @@ Varrer muitos anos de Diário da República e recolher só os diplomas que ainda
 leis-portugal collect dre --from 1976-01-01 --to 2026-10-26 --only-missing --workers 8
 ```
 
+Recolher de novo os diplomas de uma lista (um caminho DRE por linha, ou JSONL com o campo `dre_path`), por exemplo depois de uma correção ao conversor:
+
+```bash
+leis-portugal collect dre --refs reports/epigrafes-divisao-reconverter.jsonl --workers 4
+```
+
 Para cada diploma são recolhidos o texto, os metadados, as alterações e retificações registadas na análise jurídica do DRE e os descritores temáticos (`--no-relations` e `--no-subjects` desligam os dois últimos). O DRE não tem API pública: o conector usa os endpoints internos da aplicação web, a 1 pedido por segundo. Se o DRE mudar esses endpoints, a recolha falha com um erro explícito em vez de gravar um dia vazio.
 
 Verificar o acervo contra os sitemaps públicos do DRE, que listam todos os documentos publicados por tipo, e recolher os que faltam:
@@ -732,6 +739,18 @@ leis-portugal collect dre-consolidated --workers 4
 
 ```bash
 leis-portugal collect dre-consolidated --stale
+```
+
+Em rotação, os recolhidos há mais tempo (o DRE muda textos consolidados sem mudar a data do sitemap), com uma lista que passa à frente e um limite de tempo; é o que faz a recolha semanal:
+
+```bash
+leis-portugal collect dre-consolidated --oldest 300 --priority config/consolidados-prioritarios.txt --max-minutes 110
+```
+
+Pôr no `.md` a versão do histórico cuja data de entrada em vigor já chegou (sem nova recolha; também corre na atualização diária):
+
+```bash
+leis-portugal versoes-futuras
 ```
 
 Atos da UE (versões consolidadas do EUR-Lex, `0…-AAAAMMDD`, mais o texto original do JO quando a primeira consolidação é posterior):
@@ -885,7 +904,7 @@ Quando as condições de uma fonte não cobrem esta reutilização, pedimos auto
 | Conselho Superior da Magistratura | Condições de reutilização das decisões do portal jurisprudencia.csm.org.pt, e se há exportação em bloco ou API | 23/11/2026 | Nenhuma | 18/12/2026 |
 | ANACOM | Autorização para recolher as decisões publicadas no site (sobretudo contraordenações) | 1/12/2026 | A 2/12/2026, que o pedido foi encaminhado para os serviços competentes (ref.ª XEO8448476811) | 18/12/2026 |
 
-Nenhuma entidade autorizou nem recusou até agora. Do STJ, das Relações e da ANACOM não se recolhe nada sem resposta. Os acórdãos do TC e as decisões da CNPD já estão no acervo e serão ajustados ou retirados conforme a resposta de cada entidade.
+Nenhuma entidade autorizou nem recusou até agora. Da ANACOM não se recolhe nada sem resposta, porque os avisos legais do site o excluem. Para os acórdãos do STJ e das Relações (dgsi.pt), decidiu-se a 19/12/2026 não esperar mais pela resposta e recolher ao abrigo do art. 8.º, n.º 1, do Código do Direito de Autor e dos Direitos Conexos e da Lei n.º 26/2016. O coletor (`collect dgsi`) está feito e grava fora do git; até agora não se recolheu nada para o acervo, e o que fica público ainda está por decidir ([`reports/jurisprudencia-dgsi-recolha.md`](reports/jurisprudencia-dgsi-recolha.md)). Os acórdãos do TC e as decisões da CNPD já estão no acervo e serão ajustados ou retirados conforme a resposta de cada entidade.
 
 ## Agradecimentos
 

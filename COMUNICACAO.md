@@ -2,7 +2,7 @@
 
 Textos prontos para apresentar o projeto (redes sociais, apresentações, candidaturas, imprensa), com números que estão medidos. Para mudar um número, confirma-o primeiro na fonte indicada; se não estiver medido, não entra.
 
-Contagens do acervo de 29 de novembro de 2026 ([`reports/COBERTURA.md`](reports/COBERTURA.md)). Números da qualidade das respostas de 12 de novembro de 2026.
+Contagens do acervo conferidas a 19 de dezembro de 2026 com o [`reports/COBERTURA.md`](reports/COBERTURA.md) (o número de diplomas só com PDF mudou a 18/12, depois do OCR de 7/12). Números da qualidade das respostas de 12 de novembro de 2026.
 
 ## Numa frase
 
@@ -30,11 +30,11 @@ Contagens do acervo de 29 de novembro de 2026 ([`reports/COBERTURA.md`](reports/
 
 | Frase | Fonte |
 |---|---|
-| Mais de 460 mil diplomas e atos | [README](README.md#o-que-já-existe-novembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
+| Mais de 460 mil diplomas e atos | [README](README.md#o-que-já-existe-dezembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
 | 1.ª Série do Diário da República desde 1833, praticamente completa | [README](README.md#cobertura-e-progresso) |
 | Cerca de 55 mil atos da UE (96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
 | Mais de 29 mil acórdãos do Tribunal Constitucional (1983–2026) | [README](README.md#cobertura-e-progresso) |
-| Cerca de 1,4 milhões de relações entre diplomas | [README](README.md#o-que-já-existe-novembro-de-2026) |
+| Cerca de 1,4 milhões de relações entre diplomas | [README](README.md#o-que-já-existe-dezembro-de-2026) |
 | Atualização diária, automática | [README](README.md#atualização-automática) |
 | Quando responde, acerta em cerca de 95% | [`rag/README.md`](rag/README.md), teste de 530 perguntas e 281 em linguagem comum |
 | Responde a mais de 8 em cada 10 perguntas | idem (83% no teste, 89% em linguagem comum) |
