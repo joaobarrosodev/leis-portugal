@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento"""
+"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi"""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
-from leis_portugal.sources import cnpd, parlamento, tc
+from leis_portugal.sources import cnpd, dgsi, parlamento, tc
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
@@ -195,6 +195,28 @@ def register(commands) -> None:
         help="Sem rede: ligar as iniciativas já gravadas (alvos pt:numero:…) aos registos das leis que entretanto existem no acervo.",
     )
     ar_parser.set_defaults(handler=collect_parlamento)
+
+    dgsi_parser = sources.add_parser(
+        "dgsi",
+        help="Recolher acórdãos do dgsi.pt (IGFEJ) para uma pasta local fora do git; não escreve no data/.",
+    )
+    dgsi_parser.add_argument(
+        "--tribunais", default=",".join(dgsi.COMMON_COURTS),
+        help=f"Bases, separadas por vírgulas, ou «todas» (por omissão, o STJ e as Relações: {','.join(dgsi.COMMON_COURTS)}; "
+        f"todas: {','.join(dgsi.BASES)}).",
+    )
+    dgsi_parser.add_argument("--desde", type=date.fromisoformat, default=None, help="Só os acórdãos desta data em diante (AAAA-MM-DD).")
+    dgsi_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N acórdãos nesta corrida.")
+    dgsi_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta dos ficheiros JSONL (por omissão: recolhas/dgsi na raiz do repositório, que o git ignora).",
+    )
+    dgsi_parser.add_argument(
+        "--intervalo", type=float, default=dgsi.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {dgsi.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    dgsi_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos acórdãos tem cada base (um pedido por base).")
+    dgsi_parser.set_defaults(handler=collect_dgsi)
 
 
 def _refs_from_file(path: Path) -> list[str]:
@@ -600,3 +622,33 @@ def collect_tc(args) -> int:
     summary = service.ingest(years=years, limit=args.limit, progress=progress, collection=collection)
     label = "Tribunal Constitucional (decisões sumárias)" if args.sumarias else "Tribunal Constitucional"
     return _decision_report(summary, label, access_grace=args.access_grace)
+
+
+def collect_dgsi(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+
+    if args.tribunais.strip().lower() in ("todas", "todos"):
+        bases = list(dgsi.BASES)
+    else:
+        bases = [item.strip().lower() for item in args.tribunais.split(",") if item.strip()]
+    unknown = [item for item in bases if item not in dgsi.BASES]
+    if unknown:
+        raise ValueError(f"Bases do dgsi.pt desconhecidas: {', '.join(unknown)} (válidas: {', '.join(dgsi.BASES)})")
+    client = dgsi.DgsiClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
+    if args.contar:
+        total = 0
+        for base in bases:
+            count = client.total(base)
+            total += count
+            print(f"{base}\t{dgsi.BASES[base].court}\t{count}")
+        print(f"total\t\t{total}")
+        return 0
+    folder = args.saida or Path(args.root) / "recolhas" / "dgsi"
+    store = dgsi.JsonlStore(folder)
+    summary = dgsi.collect(client, store, bases, since=args.desde, limit=args.limit, progress=progress)
+    print(
+        f"dgsi.pt: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"(com texto integral: {summary.with_text}; com alertas de dados pessoais: {summary.with_alerts}); "
+        f"falhas: {summary.failed} (em {folder})"
+    )
+    return 1 if summary.failed and not summary.saved else 0
