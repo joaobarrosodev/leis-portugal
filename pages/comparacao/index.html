@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A nossa pesquisa e a da lexifina · Leis de Portugal</title>
+<meta name="description" content="Uma comparação medida da pesquisa do leis-portugal com a da lexifina, nas mesmas 120 perguntas: o método, os números, os limites e onde cada um vai à frente.">
+<link rel="canonical" href="https://joaobarrosodev.github.io/leis-portugal/comparacao/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Leis de Portugal">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:url" content="https://joaobarrosodev.github.io/leis-portugal/comparacao/">
+<meta property="og:title" content="A nossa pesquisa e a da lexifina, nas mesmas perguntas">
+<meta property="og:description" content="Uma comparação medida, com o método, os números, os limites e o que cada projeto tem a mais. Medido a 1 de dezembro de 2026.">
+<meta property="og:image" content="https://joaobarrosodev.github.io/leis-portugal/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Leis de Portugal: a legislação portuguesa em formato aberto, ligada às fontes oficiais e atualizada todos os dias">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://joaobarrosodev.github.io/leis-portugal/social-preview.png">
+<meta name="color-scheme" content="light dark">
+<script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
+<link rel="icon" href="../icone-pequeno.png">
+<link rel="preload" href="../fontes/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<!-- Dados estruturados: o artigo e o caminho da página. Os números vêm de rag/resultados/lexifina-2026-12-01.md. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://joaobarrosodev.github.io/leis-portugal/comparacao/#artigo",
+      "headline": "A nossa pesquisa e a da lexifina, nas mesmas perguntas",
+      "description": "Comparação medida da pesquisa do leis-portugal com a da lexifina/portugal-law, numa amostra de 120 perguntas públicas, com um LLM a conduzir as duas pesquisas. Medida a 1 de dezembro de 2026.",
+      "url": "https://joaobarrosodev.github.io/leis-portugal/comparacao/",
+      "inLanguage": "pt-PT",
+      "datePublished": "2026-12-19",
+      "isBasedOn": "https://github.com/joaobarrosodev/leis-portugal/blob/main/rag/resultados/lexifina-2026-12-01.md",
+      "author": { "@type": "Organization", "name": "leis-portugal", "url": "https://github.com/joaobarrosodev/leis-portugal" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Leis de Portugal", "item": "https://joaobarrosodev.github.io/leis-portugal/" },
+        { "@type": "ListItem", "position": 2, "name": "Comparação com a lexifina", "item": "https://joaobarrosodev.github.io/leis-portugal/comparacao/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+<div class="folha">
+
+  <header class="cabecalho">
+    <div class="faixa-topo">
+      <span class="mono maiusculas">Open source · Dados abertos · Gratuito</span>
+      <nav aria-label="Páginas">
+        <a class="botao-nav" href="../">Aplicação</a>
+        <a class="botao-nav" href="../dados/">Dados abertos</a>
+        <a class="botao-nav" href="../mcp/">Servidor MCP</a>
+        <a class="botao-nav" href="https://github.com/joaobarrosodev/leis-portugal">GitHub ↗</a>
+        <button class="botao-nav" type="button" id="tema" aria-pressed="false">◐ <span>Modo escuro</span></button>
+      </nav>
+    </div>
+    <div class="titulo-gazeta">
+      <a class="marca" href="../">Leis de <em>Portugal</em></a>
+      <img src="../icone-pequeno.png" alt="" width="144" height="144">
+    </div>
+    <div class="edicao mono maiusculas">
+      <span>Comparação</span>
+      <span>Medida a 1 de dezembro de 2026</span>
+    </div>
+  </header>
+
+  <main id="conteudo">
+  <section class="abertura linha">
+    <div class="margem"><p class="rotulo mono maiusculas">Sumário</p></div>
+    <div class="texto">
+      <h1 class="titulo-pagina">A nossa pesquisa e a da lexifina, nas mesmas perguntas</h1>
+      <p class="sumario">Com um assistente de IA a conduzir as duas pesquisas, o artigo certo veio em 1.º lugar em <em>87 das 105 perguntas</em> com a nossa e em 24 com a da lexifina (61, se contar o ato certo inteiro).</p>
+      <p>É uma medição só, de 1 de dezembro de 2026, numa amostra pequena, com perguntas escritas sobre o nosso acervo e com uma reprodução local da pesquisa da lexifina, não o serviço que ela aloja. Esta página diz como se mediu, o que os números querem dizer e o que não dizem, e o que a lexifina tem e nós não.</p>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="o-que-se-comparou">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>1.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">O que se comparou</h2>
+      <p>A <a href="https://github.com/lexifina/portugal-law">lexifina/portugal-law</a> é o maior repositório público de legislação portuguesa que conhecemos. Faz parte do <a href="https://github.com/lexifina/global-law">lexifina/global-law</a>, que junta o direito de vários países num só histórico git, e publica o seu trabalho em domínio público (CC0). Tem uma pesquisa, uma API e um servidor MCP gratuitos.</p>
+      <p>Medimos as duas pesquisas nas mesmas perguntas e com o mesmo critério: o artigo da lei que responde à pergunta vem em 1.º lugar, ou nos 10 primeiros?</p>
+      <ol class="numeros">
+        <li><strong>Do lado da lexifina, uma reprodução local.</strong> Não aceitámos os termos de uso do serviço alojado, por isso não fizemos nenhum pedido à API nem ao servidor MCP deles. Copiámos os repositórios públicos e reproduzimos a pesquisa a partir do código e da documentação deles.</li>
+        <li><strong>Do nosso lado, o servidor MCP</strong>, só com a primeira fase da pesquisa (BM25), sem a reordenação que a aplicação usa. Isto prejudica-nos.</li>
+      </ol>
+    </div>
+    <aside class="lado nota-margem"><span class="mono">Porquê publicar isto</span>Quem escolhe uma ferramenta de legislação merece números com o método ao lado. Se encontrar um erro nesta comparação, <a href="https://github.com/joaobarrosodev/leis-portugal/issues">diga-nos</a>: corrigimos e mostramos a correção.</aside>
+  </section>
+
+  <section class="artigo linha" id="como-se-mediu">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>2.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">Como se mediu</h2>
+      <ol class="numeros">
+        <li><strong>As perguntas:</strong> 120 sorteadas (com uma semente fixa) das 790 perguntas públicas do projeto, por tipo: 20 que citam o texto da lei, 15 da 2.ª Série, 15 sobre a lei numa data passada, 15 sobre artigos com a redação alterada, 15 que pedem vários artigos, 15 sobre normas revogadas, 10 com uma premissa errada e 15 sem resposta na lei. Ficaram 105 com um artigo certo. Nenhuma pergunta real de pessoas entrou.</li>
+        <li><strong>Quem pesquisa:</strong> agentes de IA (Claude Opus), o mesmo modelo e as <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/avaliacao/lexifina/AGENTE.md">mesmas instruções</a> dos dois lados, em lotes de 10 perguntas. Só mudam as ferramentas: a pesquisa e a leitura de ficheiros da lexifina, ou a pesquisa e a leitura de artigos do nosso servidor MCP. Os agentes viam só a pergunta e a data, e entregavam até 10 artigos por ordem, ou «não sei».</li>
+        <li><strong>O critério estrito:</strong> conta o artigo certo, nas perguntas que pedem vários artigos, todos.</li>
+        <li><strong>O critério do ato inteiro,</strong> mais brando e só do lado da lexifina: muitos atos estão lá inteiros num só ficheiro, como foram publicados, sem divisão por artigo. Nesses, conta o ficheiro do ato certo quando tem o excerto que responde.</li>
+        <li><strong>A correspondência</strong> entre os ficheiros da lexifina e os nossos artigos é automática. Conferimos à mão 16 sorteadas e todas as divergências, e corrigimos dois erros antes destes números.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="resultados">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>3.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe" id="titulo-resultados">Os resultados</h2>
+      <div class="anexo">
+        <p class="anexo-titulo mono maiusculas">Artigo certo em 1.º lugar, por tipo de pergunta</p>
+        <div class="rolar" tabindex="0" role="region" aria-labelledby="titulo-resultados">
+          <table aria-labelledby="titulo-resultados">
+            <thead><tr><th scope="col">Perguntas</th><th scope="col">n</th><th scope="col">lexifina, artigo</th><th scope="col">lexifina, ato inteiro</th><th scope="col">Nossa</th><th scope="col">Nos 10 primeiros: lexifina · nossa</th></tr></thead>
+            <tbody>
+              <tr><td>Citam o texto da lei</td><td>20</td><td>7</td><td>15</td><td>19</td><td>8 · 20</td></tr>
+              <tr><td>2.ª Série</td><td>15</td><td>0</td><td>6</td><td>15</td><td>0 · 15</td></tr>
+              <tr><td>A lei numa data passada</td><td>15</td><td>8</td><td>9</td><td>15</td><td>9 · 15</td></tr>
+              <tr><td>Redação alterada</td><td>15</td><td>0</td><td>7</td><td>13</td><td>0 · 15</td></tr>
+              <tr><td>Vários artigos</td><td>15</td><td>0</td><td>0</td><td>0</td><td>8 · 14</td></tr>
+              <tr><td>Normas revogadas</td><td>15</td><td>0</td><td>14</td><td>15</td><td>0 · 15</td></tr>
+              <tr><td>Premissa errada</td><td>10</td><td>9</td><td>10</td><td>10</td><td>9 · 10</td></tr>
+              <tr><td><strong>Total com resposta</strong></td><td><strong>105</strong></td><td><strong>24</strong></td><td><strong>61</strong></td><td><strong>87</strong></td><td><strong>34 · 104</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <ol class="numeros">
+        <li>Nas perguntas que pedem vários artigos, nenhum dos lados tem um 1.º lugar que conte, porque é preciso tê-los todos. Nos 10 primeiros, 8 contra 14.</li>
+        <li>Nas 15 perguntas sem resposta na lei, os agentes disseram «não sei» em 13 dos dois lados.</li>
+        <li>Os agentes com as ferramentas da lexifina fizeram 3,9 chamadas por pergunta, e os nossos 1,5. São contas dos próprios agentes.</li>
+      </ol>
+    </div>
+    <aside class="lado nota-margem"><span class="mono">Sem assistente de IA</span>Também se mediu com a pergunta tal como está escrita, sem IA. A pesquisa da lexifina não põe nenhum artigo certo nos 10 primeiros, mas não foi feita para isso: espera palavras escolhidas, não perguntas inteiras. Por isso a comparação que conta é esta, com um assistente a escolher as palavras.</aside>
+  </section>
+
+  <section class="artigo linha" id="de-onde-vem">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>4.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe" id="titulo-cobertura">De onde vem a diferença</h2>
+      <p>Boa parte da diferença não é da pesquisa, é do acervo: o que cada um tem e em que forma. Separando as perguntas pelo que a cópia da lexifina tinha:</p>
+      <div class="anexo">
+        <div class="rolar" tabindex="0" role="region" aria-labelledby="titulo-cobertura">
+          <table aria-labelledby="titulo-cobertura">
+            <thead><tr><th scope="col">A lexifina tem</th><th scope="col">n</th><th scope="col">lexifina, artigo</th><th scope="col">lexifina, ato inteiro</th><th scope="col">Nossa</th></tr></thead>
+            <tbody>
+              <tr><td>O artigo, num ficheiro à parte</td><td>51</td><td>24</td><td>27</td><td>35</td></tr>
+              <tr><td>O artigo, ou o ato inteiro com o excerto</td><td>85</td><td>24</td><td>61</td><td>68</td></tr>
+              <tr><td>Nem um nem outro</td><td>20</td><td>0</td><td>0</td><td>19</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <ol class="numeros">
+        <li><strong>Onde os dois têm o artigo à parte, a diferença é menor:</strong> nas 36 dessas perguntas que pedem um só artigo, 24 contra 35.</li>
+        <li><strong>Com o critério brando do ato inteiro,</strong> 61 contra 68.</li>
+        <li><strong>Muitos atos estão na lexifina como foram publicados,</strong> inteiros e sem o texto em vigor hoje. Por isso as perguntas sobre redações alteradas e normas revogadas pesam tanto.</li>
+        <li><strong>Faltavam-lhe partes que nós temos:</strong> 23 dos 54 regulamentos e deliberações da 2.ª Série das nossas perguntas e os decretos regulamentares regionais dos Açores.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="cada-um">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>5.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">Onde cada um vai à frente</h2>
+      <p><strong>A lexifina tem o que nós não temos</strong> (pelo que ela própria descreve no seu repositório):</p>
+      <ol class="numeros">
+        <li>mais de 330 mil decisões dos tribunais, do dgsi.pt;</li>
+        <li>os registos da Assembleia da República: iniciativas, o Diário da Assembleia e os debates;</li>
+        <li>as decisões da ANACOM, os avisos do Banco de Portugal e o JORAM, o jornal oficial da Madeira, desde 1977;</li>
+        <li>um ficheiro por artigo com um commit por versão, em que o autor é o ato que fez a alteração: o <code>git blame</code> diz que lei escreveu cada linha;</li>
+        <li>uma pesquisa, uma API e um servidor MCP alojados e gratuitos, que se usam sem instalar nada, e outras ferramentas que esta comparação não usou, como procurar uma disposição pela citação;</li>
+        <li>o direito de outros países, no mesmo formato.</li>
+      </ol>
+      <p><strong>Nós temos o que a lexifina não tem:</strong></p>
+      <ol class="numeros">
+        <li>o direito da União Europeia em vigor;</li>
+        <li>o texto em vigor dos diplomas que o Diário da República dá como alterados mas não consolida, produzido por nós e marcado como sem valor oficial;</li>
+        <li>as normas revogadas marcadas como revogadas;</li>
+        <li>os diplomas de 1833 a 1910 e os decretos regulamentares regionais dos Açores;</li>
+        <li>uma pesquisa feita para perguntas escritas por pessoas, que diz «não sei» quando não encontra.</li>
+      </ol>
+    </div>
+    <aside class="lado nota-margem"><span class="mono">Os dois são abertos</span>Os dois projetos publicam os dados no GitHub, de graça. Para muitos usos, o melhor é usar os dois.</aside>
+  </section>
+
+  <section class="artigo linha" id="limites">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>6.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">O que estes números não dizem</h2>
+      <ol class="numeros">
+        <li><strong>As perguntas favorecem-nos.</strong> Foram escritas a partir dos nossos artigos, sobretudo as de redação alterada, as de normas revogadas e as da 2.ª Série. Esta medição não diz como as duas pesquisas se comparam em perguntas escritas sobre o acervo da lexifina.</li>
+        <li><strong>Não é o serviço alojado.</strong> A ordenação do índice deles não está publicada; seguimos a documentação, e a nossa reprodução pode ordenar pior ou melhor. Os agentes também não tinham todas as ferramentas do serviço alojado. Com elas, a lexifina teria provavelmente mais certas nas perguntas que citam o diploma.</li>
+        <li><strong>Uma corrida, n pequeno.</strong> 105 perguntas com resposta, entre 10 e 20 por tipo. Os números por tipo variam muito com poucas perguntas.</li>
+        <li><strong>A data.</strong> A cópia da lexifina é de 26 de novembro de 2026 (a nacional) e de 11 de novembro (as regiões); o nosso índice, de 27 de novembro a 1 de dezembro. Os dois projetos mudaram desde então.</li>
+        <li><strong>As perguntas sobre a lei numa data passada</strong> leram, do lado da lexifina, só o texto atual. O serviço alojado lê outras datas nos atos que têm histórico.</li>
+        <li><strong>Sem jurista.</strong> O critério é automático (o artigo está ou não está na lista), não o juízo de um jurista sobre a resposta.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="artigo linha" id="refazer">
+    <div class="margem"><p class="numero-artigo mono">Artigo<b>7.º</b></p></div>
+    <div class="texto">
+      <h2 class="epigrafe">Refazer a medição</h2>
+      <p>Tudo o que é preciso está no repositório:</p>
+      <ol class="numeros">
+        <li>o <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/rag/resultados/lexifina-2026-12-01.md">relatório completo</a>, com as duas variantes, a cobertura por tipo e os commits da lexifina que se mediram;</li>
+        <li>os <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/rag/resultados/lexifina-2026-12-01.json">números</a>;</li>
+        <li>o <a href="https://github.com/joaobarrosodev/leis-portugal/tree/main/avaliacao/lexifina">código, as instruções dos agentes e as respostas pergunta a pergunta</a>, com os passos para refazer.</li>
+      </ol>
+      <p>Para começar, a cópia da lexifina (cerca de 20 GB com o índice):</p>
+<pre tabindex="0"><code>git clone --depth 1 https://github.com/lexifina/portugal-law .cache/lexifina/portugal/national/acts
+git clone --depth 1 https://github.com/lexifina/portugal-azores-law .cache/lexifina/portugal/azores/acts
+git clone --depth 1 https://github.com/lexifina/portugal-madeira-law .cache/lexifina/portugal/madeira/acts
+python3 avaliacao/lexifina/pesquisa.py indexar</code></pre>
+      <p>Os passos seguintes, e como correr o nosso lado, estão no <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/avaliacao/lexifina/README.md">README da medição</a>. Uma corrida nova não dá os mesmos números, porque os dois acervos mudaram e os agentes não respondem sempre igual.</p>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="rodape mono">
+    <span>Leis de Portugal · Comparação</span>
+    <nav aria-label="Rodapé">
+      <a href="../">Aplicação</a>
+      <a href="../dados/">Dados abertos</a>
+      <a href="../mcp/">Servidor MCP</a>
+      <a href="https://github.com/joaobarrosodev/leis-portugal">GitHub</a>
+      <a href="https://github.com/joaobarrosodev/leis-portugal/blob/main/rag/resultados/lexifina-2026-12-01.md">Relatório</a>
+    </nav>
+  </footer>
+</div>
+
+<script src="../site.js" defer></script>
+</body>
+</html>
