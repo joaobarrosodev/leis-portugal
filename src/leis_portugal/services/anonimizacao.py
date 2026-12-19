@@ -392,7 +392,8 @@ def _replace_first_name_beside_pseudonym(text: str, replacements: list[Replaceme
 _NOT_A_PERSON_BEFORE = re.compile(
     r"(?:\bS\.|\bSão|\bSanta|\bSanto|\bD\.|\bDom|\bRua|\bAvenida|\bAv\.|\bTravessa|\bLargo|\bPraça|\bTeatro|"
     r"\bHospital|\bEscola|\bColégio|\bIgreja|\bInstituto|\bFundação|\bQuinta|\bBairro|\bVila|\bPapa|\bRei|"
-    r"\bRainha|\bInfante|\bPadre|\bFrei|\bNossa\s+Senhora|\bCentro|\bClínica|\bAgrupamento|\bExternato|\bCasa)\s+$"
+    r"\bRainha|\bInfante|\bPadre|\bFrei|\bNossa\s+Senhora|\bCentro|\bClínica|\bAgrupamento|\bExternato|\bCasa|"
+    r"\b(?:freguesia|concelho|lugar|localidade|cidade|vila|aldeia|paróquia|santuário)\s+(?:d[aoe]s?|em))\s+$"
 )
 
 
