@@ -166,7 +166,8 @@ _NOT_NAME = set(
     Primeiro Primeira Presidente Provedor Provedora Ministro Ministra Governo""".split()
 )
 _AUTHOR_AFTER = re.compile(
-    r"^\W{0,3}(?:,\s*)?(?:in\b|ob\.|op\.|obra|“|«|\"|\(?\d{4}\)?|pág|p\.\s*\d|pp\.|vol\.|Direito|Código|Comentário|Lições|"
+    # Sem atravessar a linha: numa lista numerada («Maria José Abreu\n1444 …») o número seguinte não é um ano de obra.
+    r"^[^\w\n]{0,3}(?:,\s*)?(?:in\b|ob\.|op\.|obra|“|«|\"|\(?(?:1[89]|20)\d{2}\)?(?!\d)|pág|p\.\s*\d|pp\.|vol\.|Direito|Código|Comentário|Lições|"
     r"Manual|Tratado|Noções|Estudos|Revista|RLJ|BMJ|Coimbra Editora|Almedina|anot|Teoria|Curso|Temas|Primeiras Notas|apud)",
     re.I,
 )
@@ -414,7 +415,9 @@ def anonymize(
             if count:
                 replacements.append(Replacement(names[name], name, replacement))
             continue
-        pattern = re.compile(rf"(?<![\w]){re.escape(name)}(?![\w])")
+        # O texto dos PDF parte os nomes ao fim da linha («Benvinda\nNeves Almeida»): qualquer espaço entre as palavras.
+        flexible = r"\s+".join(re.escape(word) for word in name.split())
+        pattern = re.compile(rf"(?<![\w]){flexible}(?![\w])")
         if pattern.search(text):
             text = pattern.sub(replacement, text)
             replacements.append(Replacement(names[name], name, replacement))
