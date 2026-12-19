@@ -23,7 +23,7 @@ Por isso, as fontes que publicam condições restritivas só se recolhem com aut
 | Fonte | Estado |
 |---|---|
 | ANACOM | Não se recolhe. O `robots.txt` fecha o site a quem não é motor de busca, e os avisos legais pedem notificação e excluem utilizações derivadas. Pedido enviado a 1/12/2026, com lembrete a 18/12/2026. |
-| Bases Jurídico-Documentais (dgsi.pt, IGFEJ) | Recolhe-se desde 19/12/2026 só para uso local, sem esperar pela resposta ao pedido (enviado a 23/11/2026, lembrete a 18/12/2026), ao abrigo do artigo 8.º, n.º 1, do CDADC e da Lei n.º 26/2016. O site não publica termos nem `robots.txt`. **Não se publica** (nem no GitHub nem no Hugging Face) até haver autorização: os acórdãos ficam fora do `data/` e do git. |
+| Bases Jurídico-Documentais (dgsi.pt, IGFEJ) | Recolhe-se desde 19/12/2026, sem esperar pela resposta ao pedido (enviado a 23/11/2026, lembrete a 18/12/2026), ao abrigo do artigo 8.º, n.º 1, do CDADC e da Lei n.º 26/2016. O site não publica termos nem `robots.txt`. A recolha fica primeiro só em local, fora do `data/` e do git; só se publica depois de uma verificação de nomes próprios que tenham escapado à pseudonimização. A pseudonimização mantém-se tal como vem, e o que for pedido é retirado. |
 
 Um editor que queira algo corrigido ou retirado do acervo pode abrir uma *issue* no repositório.
 
