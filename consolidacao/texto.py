@@ -62,6 +62,14 @@ def publicado(caminho: Path) -> str:
                 d = json.loads(linha)
                 _PUBLICADOS[d["id"]] = d["texto_original"]
     if meta["id"] not in _PUBLICADOS:
+        # O Código Comercial (`consolidacao/codigo_comercial.py`) não passou pela verificação às cegas: o publicado
+        # é a primeira versão do histórico, o texto da edição oficial.
+        historico = caminho.with_name(caminho.stem + ".versoes.json")
+        dados = json.loads(historico.read_text(encoding="utf-8")) if historico.exists() else {}
+        if str(dados.get("consolidated_by") or "").startswith("leis-portugal (consolidacao/codigo_comercial.py"):
+            fragmentos = dados["fragments"]
+            blocos = [fragmentos[c]["markdown"] for c in dados["versions"][0]["fragments"] if fragmentos[c]["markdown"]]
+            return "\n\n".join(blocos).strip() + "\n"
         raise ValueError(f"{caminho}: consolidado pelo leis-portugal sem entrada da verificação às cegas")
     return _PUBLICADOS[meta["id"]]
 

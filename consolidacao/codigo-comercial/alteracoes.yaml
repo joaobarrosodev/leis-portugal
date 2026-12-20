@@ -1,0 +1,326 @@
+# Alterações ao Código Comercial (Carta de Lei de 28/6/1888), por ordem de data.
+#
+# Cada evento cita o diploma do acervo que o faz (`alterador`, id do DRE) e uma frase desse diploma (`prova`), que o
+# `consolidacao/codigo_comercial.py` confirma letra a letra no texto do acervo antes de construir o consolidado.
+# O artigo do alterador tira-se do próprio texto (o título de artigo mais próximo antes da frase).
+#
+# tipo:
+#   alterado          nova redação (o texto final está em `redacoes`, mais abaixo)
+#   revogado          revogação expressa: o artigo fica «(Revogado.)»
+#   revogado-em-parte revogação só para uma matéria (`ambito`): o texto fica, com a nota
+#   retificado        declaração de retificação
+#   estendido         diploma que estende ou aplica o artigo a outros casos, sem mudar o texto (só nota)
+# vigor: data de entrada em vigor, quando o registo do acervo não a tem; sem ela, a nota não diz data.
+
+eventos:
+  - alterador: pt:dre:371607:por   # Lei 1505/1923
+    tipo: alterado
+    artigos: "688"
+    prova: "O artigo 688.º do Código Comercial fica assim redigido"
+  - alterador: pt:dre:164650:por   # Decreto 12251/1926
+    tipo: alterado
+    artigos: "183"
+    prova: "O § 3.º do artigo 183.º do Código Comercial passa a ter a redacção seguinte"
+  - alterador: pt:dre:252410:por   # Decreto 13004/1927
+    tipo: revogado
+    artigos: "341-342"
+    prova: "Fica revogada a legislação em contrário e em especial o disposto nos artigos 341.º e 342.º do Código Comercial"
+  - alterador: pt:dre:213034:por   # Decreto 19638/1931
+    tipo: alterado
+    artigos: "19, 21, 23"
+    prova: "São alterados os artigos 19.º e respetivo parágrafo, 21.º e 23.º do Código Comercial"
+  - alterador: pt:dre:502018:por   # Decreto 20332/1931
+    tipo: estendido
+    artigos: "183"
+    prova: "É extensiva à Caixa Geral de Depósitos, Crédito e Previdência e à Caixa Nacional de Crédito"
+    ambito: exceção do § 3.º estendida à Caixa Geral de Depósitos e à Caixa Nacional de Crédito
+  - alterador: pt:dre:180857:por   # DL 30441/1940
+    tipo: estendido
+    artigos: "183"
+    prova: "É tornado extensivo às colónias o disposto no § 3.º do artigo 183.º do Código Comercial"
+    ambito: § 3.º tornado extensivo às colónias
+  - alterador: pt:dre:293563:por   # DL 44350/1962
+    tipo: alterado
+    artigos: "196"
+    prova: "O § único do artigo 196.º do Código Comercial, aplicável às sociedades anónimas, passa a § 1.º"
+  - alterador: pt:dre:398370:por   # DL 41/72
+    tipo: alterado
+    artigos: "40"
+    prova: "O artigo 40.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:398136:por   # DL 55/72
+    tipo: revogado-em-parte
+    artigos: "169"
+    prova: "e o artigo 169.º do Código Comercial, na parte a que se refere o artigo 8.º do presente diploma"
+    ambito: na parte a que se refere o artigo 8.º do Decreto-Lei n.º 55/72
+  - alterador: pt:dre:680657:por   # DL 154/72
+    tipo: alterado
+    artigos: "183"
+    prova: "O artigo 183.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:411158:por   # DL 679/73
+    tipo: alterado
+    artigos: "196"
+    prova: "O § 2.º do artigo 196.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:502798:por   # Portaria 206/76
+    tipo: estendido
+    artigos: "40"
+    prova: "O prazo do artigo 40.º do Código Comercial é aplicável ao Banco de Portugal"
+    ambito: prazo aplicado ao Banco de Portugal
+  - alterador: pt:dre:409691:por   # DL 744/76
+    tipo: alterado
+    artigos: "207"
+    prova: "O artigo 207.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por   # DL 363/77
+    tipo: revogado
+    artigos: "9, 11, 16"
+    prova: "São revogados os artigos 8.º, 9.º, 11.º e 16.º do Código Comercial."
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "10"
+    prova: "O artigo 10.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "15"
+    prova: "O artigo 15.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "113"
+    prova: "O artigo 113.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "118"
+    prova: "O § 4.º do artigo 118.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "120"
+    prova: "O § 1.º do artigo 120.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "154-156"
+    prova: "Os artigos 154.º, 155.º e 156.º do Código Comercial passam a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: alterado
+    artigos: "467"
+    prova: "O n.º 1 do artigo 467.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:286509:por
+    tipo: revogado
+    artigos: "8"
+    prova: "São revogados os artigos 8.º, 9.º, 11.º e 16.º do Código Comercial."
+    vigor: "1978-04-01"
+    ambito: com efeitos desde a entrada em vigor da lei de adequação do Código Civil à Constituição (art. 10.º, n.º 2, do Decreto-Lei n.º 363/77), que é o Decreto-Lei n.º 496/77, em vigor a 1/4/1978
+  - alterador: pt:dre:226039:por   # DL 200-C/80
+    tipo: alterado
+    artigos: "102"
+    prova: "O artigo 102.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:462212:por   # DL 454/80 (Código Cooperativo)
+    tipo: revogado
+    artigos: "207-223"
+    prova: "São revogados o capítulo V do título II do Código Comercial"
+  - alterador: pt:dre:579479:por   # DL 231/81
+    tipo: revogado
+    artigos: "224-227"
+    prova: "São revogados os artigos 224.º a 227.º do Código Comercial."
+  - alterador: pt:dre:452042:por   # DL 262/83
+    tipo: alterado
+    artigos: "102"
+    prova: "É alterado pela forma seguinte o artigo 102.º do Código Comercial"
+  - alterador: pt:dre:384041:por   # DL 162/84
+    tipo: revogado
+    artigos: "445"
+    prova: "nomeadamente o artigo 445.º do Código Comercial"
+  - alterador: pt:dre:220107:por   # DL 262/86 (Código das Sociedades Comerciais)
+    tipo: revogado
+    artigos: "21-23, 104-206"
+    prova: "a) Os artigos 21.º a 23.º e 104.º a 206.º do Código Comercial;"
+    vigor: "1986-11-01"
+  - alterador: pt:dre:222269:por   # DL 349/86
+    tipo: revogado
+    artigos: "563-573"
+    prova: "São revogados os artigos 563.º a 573.º do Código Comercial."
+  - alterador: pt:dre:222249:por   # DL 352/86
+    tipo: revogado
+    artigos: "497, 538-540, 559-561"
+    prova: "São revogados os artigos 497.º, 538.º a 540.º e 559.º a 561.º do Código Comercial."
+  - alterador: pt:dre:665746:por   # DL 191/87
+    tipo: revogado
+    artigos: "541-562"
+    prova: "São revogados os artigos 541.º a 562.º do Código Comercial."
+  - alterador: pt:dre:610474:por   # DL 42/89
+    tipo: revogado
+    artigos: "19-20, 24-28"
+    prova: "a) Os artigos 19.º, 20.º e 24.º a 28.º do Código Comercial;"
+    vigor: "1989-03-05"
+  - alterador: pt:dre:322323:por   # DL 142-A/91 (Código do Mercado de Valores Mobiliários)
+    tipo: revogado
+    artigos: "352, 355-358, 361"
+    prova: "Código Comercial - artigos 351.º, § único, 352.º, 354.º, § único, 355.º a 358.º e 361.º;"
+  - alterador: pt:dre:322323:por
+    tipo: revogado-paragrafo
+    artigos: "351, 354"
+    paragrafo: "§ unico."
+    prova: "Código Comercial - artigos 351.º, § único, 352.º, 354.º, § único, 355.º a 358.º e 361.º;"
+  - alterador: pt:dre:322323:por
+    tipo: revogado-em-parte
+    artigos: "64-92, 351, 353, 354, 359, 360"
+    prova: "Código Comercial, no que se refere às bolsas de valores, seus corretores e operações sobre valores mobiliários - artigos 64.º a 81.º e 82.º a 92.º, corpo do artigo 351.º, artigo 353.º, corpo do artigo 354.º e artigos 359.º e 360.º;"
+    ambito: no que se refere às bolsas de valores, seus corretores e operações sobre valores mobiliários (nos arts. 351.º e 354.º, só o corpo)
+  - alterador: pt:dre:492203:por   # DL 257/96
+    tipo: alterado
+    artigos: "31, 32, 37"
+    prova: "Os artigos 31.º, 32.º e 37.º do Código Comercial passam a ter a seguinte redacção"
+  - alterador: pt:dre:574701:por   # Declaração de Retificação 5-A/97
+    tipo: retificado
+    artigos: "31"
+    prova: "No artigo 31.º, parágrafo 3.º, onde se lê «em conjuntos de 60,» deve ler-se «em conjuntos de sessenta,»."
+  - alterador: pt:dre:485052:por   # DL 201/98
+    tipo: revogado
+    artigos: "485-487, 489-491"
+    prova: "São revogados os artigos 485.º a 487.º e 489.º a 491.º do Código Comercial."
+  - alterador: pt:dre:485056:por   # DL 202/98
+    tipo: revogado
+    artigos: "492-495, 509"
+    prova: "São revogados os artigos 492.º a 495.º e 509.º do Código Comercial."
+  - alterador: pt:dre:485062:por   # DL 203/98
+    tipo: revogado
+    artigos: "676-691"
+    prova: "São revogados os artigos 676.º a 691.º do Código Comercial."
+  - alterador: pt:dre:556240:por   # DL 384/99
+    tipo: revogado
+    artigos: "496, 498-508, 510-537"
+    prova: "São revogados os artigos 496.º, 498.º a 508.º e 510.º a 537.º do Código Comercial."
+  - alterador: pt:dre:189484:por   # DL 32/2003
+    tipo: alterado
+    artigos: "102"
+    prova: "O artigo 102.º do Código Comercial passa a ter a seguinte redacção"
+  - alterador: pt:dre:483392:por   # DL 239/2003
+    tipo: revogado-em-parte
+    artigos: "366-393"
+    prova: "São revogados os artigos 366.º a 393.º do Código Comercial na parte aplicável ao contrato de transporte rodoviário de mercadorias."
+    ambito: na parte aplicável ao contrato de transporte rodoviário de mercadorias
+  - alterador: pt:dre:620286:por   # DL 76-A/2006
+    tipo: alterado
+    artigos: "29-31, 39-43, 62"
+    prova: "Os artigos 29.º, 30.º, 31.º, 39.º, 40.º, 41.º, 42.º, 43.º e 62.º do Código Comercial, aprovado pela Carta de Lei, de 28 de Junho de 1888, passam a ter a seguinte redacção"
+  - alterador: pt:dre:620286:por
+    tipo: epigrafe
+    titulo: TITULO VI
+    texto: Do balanço
+    prova: "O título VI do Código Comercial passa a ter como epígrafe «Do balanço»."
+  - alterador: pt:dre:620286:por
+    tipo: revogado
+    artigos: "32-36, 63"
+    prova: "d) Os artigos 32.º, 33.º, 34.º, 35.º, 36.º e 63.º do Código Comercial, aprovado pela Carta de Lei, de 28 de Junho de 1888;"
+  - alterador: pt:dre:249804:por   # DL 72/2008 (regime do contrato de seguro)
+    tipo: revogado
+    artigos: "425-462"
+    prova: "a) Os artigos 425.º a 462.º do Código Comercial aprovado por Carta de Lei de 28 de Junho de 1888;"
+  - alterador: pt:dre:396885:por   # DL 8/2009
+    tipo: alterado
+    artigos: "578"
+    prova: "O artigo 578.º do Código Comercial, aprovado pela Carta de Lei de 28 de Junho de 1888, passa a ter a seguinte redacção"
+  - alterador: pt:dre:261160:por   # DL 62/2013
+    tipo: alterado
+    artigos: "102"
+    prova: "O artigo 102.º do Código Comercial passa a ter a seguinte redação"
+  - alterador: pt:dre:116043536:por   # Lei 49/2018
+    tipo: alterado
+    artigos: "246, 349"
+    prova: "Os artigos 246.º e 349.º do Código Comercial, aprovado pela Carta de Lei de 28 de junho de 1888, passam a ter a seguinte redação"
+  - alterador: pt:dre:167133018:por   # DL 57/2021 (não está na lista do DRE)
+    tipo: revogado-em-parte
+    artigos: "366-393"
+    prova: "São revogados os artigos 366.º a 393.º do Código Comercial na parte aplicável ao contrato de transporte rodoviário de mercadorias."
+    ambito: na parte aplicável ao contrato de transporte rodoviário de mercadorias
+
+# Texto em vigor dos artigos cuja redação mudou e que não foram revogados depois.
+# Cada parágrafo diz de onde vem: `original` (a transcrição da edição oficial) ou o id do alterador, e tem de estar
+# letra a letra nessa fonte (no alterador, sem as aspas «» e com os espaços normalizados).
+redacoes:
+  "10":
+    - [pt:dre:286509:por, "Não há lugar à moratória estabelecida no n.º 1 do artigo 1696.º do Código Civil quando for exigido de qualquer dos cônjuges o cumprimento de uma obrigação emergente de acto de comércio, ainda que este o seja apenas em relação a uma das partes."]
+  "15":
+    - [pt:dre:286509:por, "As dívidas comerciais do cônjuge comerciante presume-se contraídas no exercício do seu comércio."]
+  "29":
+    - epigrafe: [pt:dre:620286:por, "Obrigatoriedade da escrituração mercantil"]
+    - [pt:dre:620286:por, "Todo o comerciante é obrigado a ter escrituração mercantil efectuada de acordo com a lei."]
+  "30":
+    - epigrafe: [pt:dre:620286:por, "Liberdade de organização da escrituração mercantil"]
+    - [pt:dre:620286:por, "O comerciante pode escolher o modo de organização da escrituração mercantil, bem como o seu suporte físico, sem prejuízo do disposto no artigo seguinte."]
+  "31":
+    - [pt:dre:620286:por, "1 - As sociedades comerciais são obrigadas a possuir livros para actas."]
+    - [pt:dre:620286:por, "2 - Os livros de actas podem ser constituídos por folhas soltas numeradas sequencialmente e rubricadas pela administração ou pelos membros do órgão social a que respeitam ou, quando existam, pelo secretário da sociedade ou pelo presidente da mesa da assembleia geral da sociedade, que lavram, igualmente, os termos de abertura e de encerramento, devendo as folhas soltas ser encadernadas depois de utilizadas."]
+  "37":
+    - [pt:dre:492203:por, "Os livros ou as folhas das actas das sociedades servirão para neles se lançarem as actas das reuniões de sócios, de administradores e dos órgãos sociais, devendo cada uma delas expressar a data em que foi celebrada, os nomes dos participantes ou referência à lista de presenças autenticada pela mesa, os votos emitidos, as deliberações tomadas e tudo o mais que possa servir para fazer conhecer e fundamentar estas, e ser assinada pela mesa, quando a houver, e, não a havendo, pelos participantes."]
+  "39":
+    - epigrafe: [pt:dre:620286:por, "Requisitos externos dos livros de actas"]
+    - [pt:dre:620286:por, "1 - Sem prejuízo da utilização de livros de actas em suporte electrónico, as actas devem ser lavradas sem intervalos em branco, entrelinhas ou rasuras."]
+    - [pt:dre:620286:por, "2 - No caso de erro, omissão ou rasura deve tal facto ser ressalvado antes da assinatura."]
+  "40":
+    - epigrafe: [pt:dre:620286:por, "Obrigação de arquivar a correspondência, a escrituração mercantil e os documentos"]
+    - [pt:dre:620286:por, "1 - Todo o comerciante é obrigado a arquivar a correspondência emitida e recebida, a sua escrituração mercantil e os documentos a ela relativos, devendo conservar tudo pelo período de 10 anos."]
+    - [pt:dre:620286:por, "2 - Os documentos referidos no número anterior podem ser arquivados com recurso a meios electrónicos."]
+  "41":
+    - epigrafe: [pt:dre:620286:por, "Inspecções à escrita"]
+    - [pt:dre:620286:por, "As autoridades administrativas ou judiciárias, ao analisarem se o comerciante organiza ou não devidamente a sua escrituração mercantil, devem respeitar as suas opções, realizadas nos termos do artigo 30.º"]
+  "42":
+    - epigrafe: [pt:dre:620286:por, "Exibição judicial da escrituração mercantil"]
+    - [pt:dre:620286:por, "A exibição judicial da escrituração mercantil e dos documentos a ela relativos, só pode ser ordenada a favor dos interessados, em questões de sucessão universal, comunhão ou sociedade e no caso de insolvência."]
+  "43":
+    - [pt:dre:620286:por, "1 - Fora dos casos previstos no artigo anterior, só pode proceder-se a exame da escrituração e dos documentos dos comerciantes, a instâncias da parte ou oficiosamente, quando a pessoa a quem pertençam tenha interesse ou responsabilidade na questão em que tal apresentação for exigida."]
+    - [pt:dre:620286:por, "2 - O exame da escrituração e dos documentos do comerciante ocorre no domicílio profissional ou sede deste, em sua presença, e é limitado à averiguação e extracção dos elementos que tenham relação com a questão."]
+  "62":
+    - [pt:dre:620286:por, "Todo o comerciante é obrigado a dar balanço anual ao seu activo e passivo nos três primeiros meses do ano imediato."]
+  "102":
+    - epigrafe: [pt:dre:452042:por, "(Obrigações de juros)"]
+    - [pt:dre:189484:por, "Há lugar ao decurso e contagem de juros em todos os actos comerciais em que for de convenção ou direito vencerem-se e nos mais casos especiais fixados no presente Código."]
+    - [original, "§ 1.º A taxa de juros commerciaes só póde ser fixada por escripto."]
+    - [pt:dre:189484:por, "§ 2.º Aplica-se aos juros comerciais o disposto nos artigos 559.º-A e 1146.º do Código Civil."]
+    - [pt:dre:189484:por, "§ 3.º Os juros moratórios legais e os estabelecidos sem determinação de taxa ou quantitativo, relativamente aos créditos de que sejam titulares empresas comerciais, singulares ou colectivas, são os fixados em portaria conjunta dos Ministros das Finanças e da Justiça."]
+    - [pt:dre:261160:por, "§4.º A taxa de juro referida no parágrafo anterior não poderá ser inferior ao valor da taxa de juro aplicada pelo Banco Central Europeu à sua mais recente operação principal de refinanciamento efetuada antes do 1.º dia de janeiro ou julho, consoante se esteja, respetivamente, no 1.º ou no 2.º semestre do ano civil, acrescida de sete pontos percentuais, sem prejuízo do disposto no parágrafo seguinte."]
+    - [pt:dre:261160:por, "§5.º No caso de transações comerciais sujeitas ao Decreto-Lei n.º 62/2013, de 10 de maio, a taxa de juro referida no parágrafo terceiro não poderá ser inferior ao valor da taxa de juro aplicada pelo Banco Central Europeu à sua mais recente operação principal de refinanciamento efetuada antes do 1.º dia de janeiro ou julho, consoante se esteja, respetivamente, no 1.º ou no 2.º semestre do ano civil, acrescida de oito pontos percentuais."]
+  "246":
+    - [pt:dre:116043536:por, "a) Terminado o mandato por morte de um dos contraentes, o mandatário, seus herdeiros ou representantes terão direito a uma compensação proporcional ao que teriam de receber no caso de execução completa;"]
+    - [pt:dre:116043536:por, "b) As pessoas referidas no número anterior gozam de igual direito em caso de o mandato terminar por instauração de acompanhamento que determine a atribuição de poderes de representação ao acompanhante ou a sujeição a autorização prévia relativamente aos atos abrangidos pelo mandato em benefício de um dos contraentes."]
+  "349":
+    - [pt:dre:116043536:por, "O contrato de conta corrente termina no prazo da convenção, e, na falta de prazo estipulado, por vontade de qualquer das partes e pelo decesso ou instauração de acompanhamento sujeito a representação ou a reserva de autorização."]
+  "467":
+    - [original, "Em commercio são permittidas:"]
+    - [pt:dre:286509:por, "1. A compra e venda de coisas incertas ou de esperanças, salvo o disposto nos artigos 876.º, 881.º, 2008.º e 2028.º do Código Civil."]
+    - [original, "2.º A venda de cousa que for propriedade de outrem."]
+    - [original, "§ unico. No caso do n.º 2.º d'este artigo o vendedor ficará obrigado a adquirir por titulo legitimo a propriedade da cousa vendida e a fazer a entrega ao comprador, sob pena de responder por perdas e damnos."]
+  "578":
+    - [original, "As dividas que têem privilegio sobre o navio são graduadas pela ordem seguinte:"]
+    - [original, "1.º As custas e despezas judiciaes feitas no interesse commum dos credores;"]
+    - [original, "2.º Os salarios devidos por assistencia e salvação;"]
+    - [pt:dre:396885:por, "3.º Os créditos garantidos por hipotecas e penhores sobre o navio."]
+    - [original, "4.º", "3.º As despezas de pilotagem e reboque da entrada no porto;"]
+    - [original, "5.º", "4.º Os direitos de tonelagem, pharoes, ancoradouro, saude publica e quaesquer outros de porto;"]
+    - [original, "6.º", "5.º As despezas com a guarda do navio e com a armazenagem dos seus pertences;"]
+    - [original, "7.º", "6.º As soldadas do capitão e tripulantes;"]
+    - [original, "8.º", "7.º As despezas de custeio e concerto do navio e dos seus aprestos e apparelhos;"]
+    - [original, "9.º", "8.º O embolso do preço de fazendas do carregamento, que o capitão precisou vender;"]
+    - [original, "10.º", "9.º Os premios do seguro;"]
+    - [original, "11.º", "10.º O preço em divida da ultima adquisição do navio;"]
+    - [original, "12.º", "11.º As despezas com o concerto do navio e seus aprestos e apparelhos nos ultimos tres annos anteriores á viagem e a contar do dia em que o concerto terminou;"]
+    - [original, "13.º", "12.º As dividas provenientes de contratos para a construcção do navio;"]
+    - [pt:dre:396885:por, "14.º Os prémios dos seguros feitos sobre o navio, se todo foi segurado, ou sobre a parte e acessórios que o foram, não compreendidos no n.º 10.º"]
+    - [original, "15.º", "14.º A indemnisação devida aos carregadores por falta de entrega das fazendas ou por avarias que estas soffressem."]
+    - [pt:dre:396885:por, "§ único. As dívidas mencionadas nos n.os 1.º a 10.º, com excepção das mencionadas no n.º 3.º, são contraídas durante a última viagem e por motivo dela."]
+
+# Epígrafes que um alterador deu a um artigo e que ficam, embora o texto do artigo seja o original ou outro.
+# (Nenhuma por agora: as epígrafes acima vão com o texto de cada artigo.)
+
+# Matérias que o DRE não dá como revogadas mas que hoje estão reguladas noutro diploma. O leis-portugal não
+# encontrou a revogação expressa no acervo: o texto fica, com esta nota em cada artigo, até haver fonte.
+sem_revogacao_registada:
+  - artigos: "45-61"
+    nota: "O DRE não regista a revogação deste artigo (título V, «Do registo»). O registo comercial é hoje regulado pelo Código do Registo Comercial (Decreto-Lei n.º 403/86), e antes dele pelo Decreto-Lei n.º 42644, de 1959. O leis-portugal não encontrou a norma que revogou este título: leia-o como texto histórico até haver fonte."
+  - artigos: "278-340, 343"
+    nota: "O DRE não regista a revogação deste artigo (título VI, «Das letras, livranças e cheques»). As letras, livranças e cheques são hoje regulados pelas Leis Uniformes das Convenções de Genebra, aprovadas para ratificação pelo Decreto-Lei n.º 23721, de 1934. O leis-portugal não encontrou a norma que revogou estes artigos: leia-os como texto histórico até haver fonte."
+  - artigos: "692-749"
+    nota: "O DRE não regista a revogação deste artigo (livro IV, «Das fallencias»). A insolvência é hoje regulada pelo Código da Insolvência e da Recuperação de Empresas (Decreto-Lei n.º 53/2004),. O leis-portugal não encontrou a norma que revogou este livro: leia-o como texto histórico até haver fonte."
+
+# Gralhas de numeração da edição de 1896: o texto fica como impresso, mas o artigo conta com o número certo.
+numeracao_impressa:
+  - {impresso: "Art. 366.º", depois_de: 359, certo: 360}
+  - {impresso: "Art. 616.º", depois_de: 614, certo: 615}
+  - {impresso: "Art. 639.", depois_de: 638, certo: 639}
